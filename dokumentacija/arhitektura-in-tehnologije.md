@@ -25,7 +25,8 @@ flowchart LR
     end
 
     UI <-->|"HTTPS / REST"| AUTH
-    UI <-->|"HTTPS / RLS"| DB
+    AUTH -->|"Ustvari ali sinhronizira profil users"| DB
+    UI <-->|"Supabase API"| DB
     UI <-->|"Vprašanje za AI"| EDGE
     EDGE <-->|"Vektorsko iskanje (RAG)"| DB
     EDGE <-->|"Generiranje odgovora"| GEMINI
@@ -43,22 +44,24 @@ flowchart LR
 * **Capacitor:** Omogoča pakiranje iste spletne kode v namestitveno datoteko **Android `.apk`** ter dostop do nativnih zmožnosti naprave (npr. potisna obvestila).
 
 ### Zaledni sistem (Backend) in baza podatkov
-* **Supabase (PostgreSQL).** Relacijska baza povezuje procese s koraki ter korake v posameznem procesu z zahtevanimi in pridobljenimi dokumenti. Hrani tudi uporabniški napredek in opomnike.
-* **Row Level Security (RLS):** Varnostna pravila na ravni vrstic omogočajo, da neprijavljeni uporabniki berejo javne podatke (procese, korake, dokumente), prijavljeni uporabniki pa lahko berejo in urejajo izključno svoj napredek ter opomnike.
-* **Supabase Auth.** Upravljanje registracije in prijave z e-pošto in geslom ali z računom Google.
+* **Supabase (PostgreSQL).** `proces_korak` določa vrstni red korakov, `korak_dokument` pa vlogo dokumenta pri koraku. Tabele `proces_prevod`, `korak_prevod` in `dokument_prevod` hranijo besedila po jezikih. [Podatkovni model](podatkovni-model.md) · [Inicialna SQL shema](../backend/schema-supabase-auth.sql)
+* **Dostop do podatkov.** Vlogi `anon` in `authenticated` imata dovoljenje za branje javnega kataloga. RLS ščiti profil `users`, državljanstva, napredek in opomnike. Zasebne zapise lahko prek API-ja bere in ureja njihov lastnik v okviru dodeljenih dovoljenj.
+* **Supabase Auth.** Upravlja registracijo in prijavo z e-pošto in geslom ali z računom Google. Prožilec na `auth.users` ustvari profil z istim UUID-jem in usklajuje e-poštni naslov.
 * **Supabase Edge Functions (TypeScript):** Varno izvajanje zaledne logike (klici na Gemini API in pošiljanje obvestil), tako da API ključi nikoli niso izpostavljeni na odjemalcu.
 
 ### AI asistent (RAG arhitektura)
 * **Google Gemini API + `pgvector`:** Za zanesljive in točne odgovore sistem uporablja pristop **RAG (Retrieval-Augmented Generation)**:
   1. Uporabnik pošlje vprašanje na Supabase Edge Function.
-  2. Funkcija pretvori vprašanje v vektor in v tabeli `baza_znanja_rag` (`pgvector`) poišče najbolj relevantne odseke preverjenih uradnih navodil.
+  2. Funkcija pretvori vprašanje v vektor in v tabeli `proces_rag` (`pgvector`) poišče ustrezne odlomke za izbrani proces in jezik. Shema uporablja `vector(1536)`, zato mora model za vektorizacijo vrniti 1536 dimenzij.
   3. Najdeni odseki in vprašanje se posredujejo modelu **Gemini API** z navodilom, naj odgovarja izključno na podlagi priloženih virov in navede povezave do njih.
   4. Če ustreznih podatkov v bazi znanja ni, asistent to jasno navede.
 * Pogovor z AI asistentom je **začasen** (shranjen le v pomnilniku odjemalca za čas seje), zato se zgodovina klepeta ne shranjuje v bazo.
+* Za prikaz citatov je treba odlomkom priložiti izvorne povezave. Trenutna tabela hrani besedilo in vektor ter zahteva `proces_id`.
 
 ### Obvestila in opomniki
-* Prijavljeni uporabniki lahko nastavijo opomnike za roke in dokumente.
+* `opomniki` hrani termin, stanje pošiljanja in stanje opravljenosti. Opomnik se lahko poveže s procesom, korakom ali dokumentom.
 * Načrtovana naloga (`pg_cron`) periodično sproži Edge Function, ki preveri zapadle opomnike in uporabniku pošlje **e-poštno sporočilo** (prek SMTP / Resend) in/ali **potisno obvestilo (Push)** (Web Push / Firebase Cloud Messaging prek Capacitorja).
+* Izbira kanala pošiljanja in registracija naprav za potisna obvestila sta del načrtovane dostave.
 
 ### Gostovanje in skladnost z GDPR
 * **Gostovanje odjemalca (PWA):** Vercel ali Netlify (samodejna objava ob spremembah v Git repozitoriju).
