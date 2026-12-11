@@ -16,7 +16,7 @@ Aplikacija omogoča takojšen dostop do vseh informacij brez obvezne registracij
 * **Sprememba jezika:** Preklop med slovenskim (`SL`), angleškim (`EN`) in srbskim (`SR`) jezikom.
 * **Izbira državljanstva.** Pred izbiro procesa uporabnik označi, ali je državljan EU ali tretje države.
 * **Izbira procesa na glavnem meniju.** Aplikacija prikaže procese za izbrano skupino in procese, namenjene obema skupinama.
-* **Pregled navodil po korakih (Roadmap):** Prost vpogled v vse korake procesa in njihove podrobnosti.
+* **Pregled navodil po korakih (Roadmap).** Vsaka postavka predstavlja eno opravilo. Podrobnosti koraka vsebujejo celotna navodila za izvedbo in seznam dokumentov, ki jih mora uporabnik pripraviti vnaprej. Če takih dokumentov ni, aplikacija prikaže »Ni potrebnih dokumentov«.
 * **Pregled seznama in podrobnosti dokumentov.** Seznam vključuje dokumente, zahtevane pri katerem koli koraku izbranega procesa ali na ravni celotnega procesa. Vsak dokument se prikaže enkrat, s pojasnili o namenu, načinu pridobitve in pristojni ustanovi.
 * **Dostop do uradnih obrazcev:** Neposredne povezave za prenos uradnih PDF obrazcev in dostop do pristojnih portalov.
 * **AI asistent:** Postavljanje vprašanj o procesih in dokumentih v začasnem pogovoru.

@@ -56,7 +56,7 @@ erDiagram
     koraki {
         uuid id PK
         jsonb naziv "SL, EN, SR"
-        jsonb opis "SL, EN, SR"
+        jsonb podroben_opis "Navodila za izvedbo (SL, EN, SR)"
     }
 
     proces_koraki {
@@ -137,7 +137,7 @@ erDiagram
 |---|---|
 | **`uporabniki`** | Profil uporabnika, povezan z `auth.users` prek `id`. Hrani polno ime, e-poštni naslov, tip državljanstva (`EU` ali `NON_EU`), jezik, čas nastanka profila in opcijski žeton za potisna obvestila. |
 | **`procesi`** | Šifrant administrativnih procesov (prvo dovoljenje, podaljšanje, bančni račun) s ciljno skupino `EU`, `NON_EU` ali `ALL`. |
-| **`koraki`** | Skupni katalog korakov z nazivom in opisom. Korak se lahko prek `proces_koraki` uporabi v procesih z različnimi ciljnimi skupinami. |
+| **`koraki`** | Skupni katalog korakov. Vsak zapis opisuje eno opravilo z nazivom in podrobnimi navodili (`podroben_opis`). Korak se lahko prek `proces_koraki` uporabi v več procesih. |
 | **`proces_koraki`** | Povezave med procesi in koraki. Vsaka povezava določa položaj koraka v izbranem procesu. |
 | **`dokumenti`** | Skupni katalog dokumentov z navodili za pridobitev, pristojno ustanovo in povezavo do uradnega obrazca (`obrazec_url`). |
 | **`proces_dokumenti`** | Povezave M:N med procesi in dokumenti. Oznaka `zahtevan_za_proces` določa, ali je dokument zahtevan na ravni celotnega procesa. |
@@ -155,6 +155,8 @@ Prijavo z Googlom upravlja Supabase Auth. Povezavo z Googlovim računom hrani v 
 
 ## 4. Vrstni red korakov v procesu
 
+Korak je eno opravilo na časovnici procesa. V `podroben_opis` so zapisana vsa navodila za izvedbo opravila, tudi kadar mora uporabnik obiskati več ustanov. Ko opravi celotno opravilo, v aplikaciji označi en korak kot opravljen.
+
 Za proces, ki ustreza uporabnikovi skupini, aplikacija prebere vse korake, povezane z izbranim `proces_id` v `proces_koraki`, in jih razvrsti po `vrstni_red` naraščajoče.
 
 - Primarni ključ `(proces_id, korak_id)` prepreči, da bi se isti korak v istem procesu pojavil večkrat.
@@ -168,13 +170,23 @@ Korak »Pridobi potrdilo o nekaznovanosti« ima en zapis v tabeli `koraki`. V ta
 | Prva pridobitev vizuma | 2 |
 | Podaljšanje vizuma | 4 |
 
+### Primer koraka pri pridobitvi vizuma
+
+| Polje | Primer vsebine |
+|---|---|
+| Naziv | Pridobi zdravstveno zavarovanje |
+| Podroben opis | Na socialni službi prevzemi obrazec za zdravstveno zavarovanje. Z obrazcem pojdi k izbranemu zdravniku in opravi pregled splošne medicine. Nato se vrni na socialno službo, kjer urediš zdravstveno zavarovanje. |
+| Potrebni dokumenti | Ni potrebnih dokumentov. |
+
+Prevzem obrazca, obisk zdravnika in vrnitev na socialno službo so navodila v enem `podroben_opis`. Ta korak ima v procesu eno povezavo v `proces_koraki` in nič povezav z vlogo `ZAHTEVAN`.
+
 ## 5. Dokumenti koraka in seznam dokumentov procesa
 
 Tabela `proces_dokumenti` povezuje procese z dokumenti iz skupnega kataloga. Njen primarni ključ je `(proces_id, dokument_id)`. Kadar lahko uporabnik v več procesih uporabi isti dokument, povezave uporabijo isti `dokument_id`.
 
-Uporabnik lahko pri posameznem koraku potrebuje ali pridobi več dokumentov. Isti dokument se lahko uporabi v več korakih. Vsaka povezava v `korak_dokumenti` ima eno od dveh vlog.
+Korak lahko vključuje nič, enega ali več zahtevanih dokumentov. Seznam potrebnih dokumentov pri koraku sestavljajo povezave z vlogo `ZAHTEVAN`. Obrazec, ki ga uporabnik prevzame med izvajanjem koraka, je lahko del navodil v `podroben_opis`. Isti dokument se lahko uporabi v več korakih. Vsaka povezava v `korak_dokumenti` ima eno od dveh vlog.
 
-- `ZAHTEVAN` pomeni, da uporabnik dokument potrebuje za izvedbo koraka.
+- `ZAHTEVAN` pomeni, da mora uporabnik pripraviti dokument pred izvedbo koraka.
 - `PRIDOBLJEN` pomeni, da uporabnik dokument pridobi z izvedbo koraka.
 
 Sestavljeni tuji ključ `(proces_id, korak_id)` kaže na `proces_koraki`. Tuji ključ `(proces_id, dokument_id)` kaže na `proces_dokumenti`. Oba ključa zagotavljata, da sta korak in dokument povezana z istim procesom. Primarni ključ `(proces_id, korak_id, dokument_id, vloga)` prepreči podvojitev iste vloge dokumenta pri istem koraku.
