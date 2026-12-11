@@ -44,8 +44,8 @@ flowchart LR
 * **Capacitor:** Omogoča pakiranje iste spletne kode v namestitveno datoteko **Android `.apk`** ter dostop do nativnih zmožnosti naprave (npr. potisna obvestila).
 
 ### Zaledni sistem (Backend) in baza podatkov
-* **Supabase (PostgreSQL).** `proces_korak` določa vrstni red korakov, `korak_dokument` pa vlogo dokumenta pri koraku. Tabele `proces_prevod`, `korak_prevod` in `dokument_prevod` hranijo besedila po jezikih. [Podatkovni model](podatkovni-model.md) · [Inicialna SQL shema](../backend/schema-supabase-auth.sql)
-* **Dostop do podatkov.** Vlogi `anon` in `authenticated` imata dovoljenje za branje javnega kataloga. RLS ščiti profil `users`, državljanstva, napredek in opomnike. Zasebne zapise lahko prek API-ja bere in ureja njihov lastnik v okviru dodeljenih dovoljenj.
+* **Supabase (PostgreSQL).** `proces_korak` določa vrstni red korakov, `korak_dokument` pa vlogo dokumenta pri koraku. Naziv in opis sta v tabelah `proces`, `korak` in `dokument`. [Podatkovni model](podatkovni-model.md) · [Inicialna SQL shema](../backend/schema-supabase-auth.sql)
+* **Dostop do podatkov.** Vlogi `anon` in `authenticated` imata dovoljenje za branje javnega kataloga. RLS ščiti profil `users`, napredek in opomnike. Zasebne zapise lahko prek API-ja bere in ureja njihov lastnik v okviru dodeljenih dovoljenj.
 * **Supabase Auth.** Upravlja registracijo in prijavo z e-pošto in geslom ali z računom Google. Prožilec na `auth.users` ustvari profil z istim UUID-jem in usklajuje e-poštni naslov.
 * **Supabase Edge Functions (TypeScript):** Varno izvajanje zaledne logike (klici na Gemini API in pošiljanje obvestil), tako da API ključi nikoli niso izpostavljeni na odjemalcu.
 

@@ -17,15 +17,15 @@ Aplikacija omogoča takojšen dostop do vseh informacij brez obvezne registracij
 * **Izbira državljanstva.** Pred izbiro procesa uporabnik označi, ali je državljan EU ali tretje države.
 * **Izbira procesa na glavnem meniju.** Aplikacija prikaže procese za izbrano skupino in procese, namenjene obema skupinama.
 * **Pregled navodil po korakih (Roadmap).** Vsaka postavka predstavlja eno opravilo. Podrobnosti koraka vsebujejo celotna navodila za izvedbo in seznam dokumentov, ki jih mora uporabnik pripraviti vnaprej. Če takih dokumentov ni, aplikacija prikaže »Ni potrebnih dokumentov«.
-* **Pregled seznama in podrobnosti dokumentov.** Seznam vključuje dokumente z vlogo `potreban` pri korakih izbranega procesa. Vsak dokument se prikaže enkrat, tudi kadar ga zahteva več korakov. Prevedeni opis lahko vsebuje namen, način pridobitve in pristojno ustanovo.
+* **Pregled seznama in podrobnosti dokumentov.** Seznam vključuje dokumente z vlogo `potreban` pri korakih izbranega procesa. Vsak dokument se prikaže enkrat, tudi kadar ga zahteva več korakov. Opis lahko vsebuje namen, način pridobitve in pristojno ustanovo.
 * **Dostop do uradnih obrazcev:** Neposredne povezave za prenos uradnih PDF obrazcev in dostop do pristojnih portalov.
 * **AI asistent:** Postavljanje vprašanj o procesih in dokumentih v začasnem pogovoru.
-* **Registracija in prijava.** Uporabnik se lahko prek Supabase Auth prijavi z e-pošto in geslom ali z računom Google. Ob nastavitvi profila izbere eno ali več državljanstev.
+* **Registracija in prijava.** Uporabnik se lahko prek Supabase Auth prijavi z e-pošto in geslom ali z računom Google. Ob nastavitvi profila izbere državljanstvo.
 
 ### Prijavljeni uporabnik (`Prijavljeni uporabnik`)
 Poleg vseh funkcionalnosti neprijavljenega uporabnika ima dostop še do:
-* **Shranjenega profila.** Profil vsebuje polno ime, e-poštni naslov in jezik. Aplikacija skupino EU ali ne-EU izračuna iz shranjenih državljanstev. Vsaj eno državljanstvo EU uvrsti uporabnika v skupino EU.
-* **Označevanja opravljenih korakov.** Opravljen korak se označi v vseh procesih, v katerih je uporabljen.
+* **Shranjenega profila.** Profil vsebuje polno ime, e-poštni naslov, jezik in tip državljanstva. Aplikacija pri prikazu procesov upošteva shranjeni tip državljanstva.
+* **Označevanja opravljenih korakov.** Aplikacija beleži opravljene korake uporabnika v izbranem procesu.
 * **Označevanja pripravljenih dokumentov.** Uporabnik označi zbrane dokumente in pri dokumentih z omejeno veljavnostjo vnese datum, do katerega veljajo. Pripravljenost, potek in obnovljeni datum veljajo v vseh procesih, ki uporabljajo isti dokument.
 * **Pregleda napredka.** Aplikacija prikaže napredek po korakih in število pripravljenih dokumentov z veljavnim rokom ali brez omejitve veljavnosti (npr. *2 / 5 dokumentov pripravljenih – 40 %*).
 * **Nastavitve opomnikov.** Uporabnik shrani termin za oddajo vloge ali preverjanje veljavnosti dokumenta. Dostava prek e-pošte in potisnih obvestil je načrtovana v zaledju.
@@ -43,10 +43,7 @@ flowchart TD
 
     C -- "Ne" --> D["Izbira tipa državljanstva (EU ali ne-EU)"]
     D --> B["Izbira procesa s filtriranega seznama"]
-    C -- "Da" --> P{"So državljanstva v profilu?"}
-    P -- "Da, izračunaj skupino" --> B
-    P -- "Ne" --> V["Izbira enega ali več državljanstev"]
-    V --> B
+    C -- "Da, uporabi tip iz profila" --> B
     B --> E["Prikaz korakov izbranega procesa"]
 
     E --> F["Pregled poljubnega koraka in podrobnosti"]
