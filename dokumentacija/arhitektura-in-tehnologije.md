@@ -43,9 +43,9 @@ flowchart LR
 * **Capacitor:** Omogoča pakiranje iste spletne kode v namestitveno datoteko **Android `.apk`** ter dostop do nativnih zmožnosti naprave (npr. potisna obvestila).
 
 ### Zaledni sistem (Backend) in baza podatkov
-* **Supabase (PostgreSQL):** Relacijska baza podatkov je najprimernejša za jasno hierarhijo podatkov (*postopek → koraki → dokumenti → napredek uporabnika → opomniki*).
-* **Row Level Security (RLS):** Varnostna pravila na ravni vrstic omogočajo, da neprijavljeni uporabniki berejo javne podatke (postopke, korake, dokumente), prijavljeni uporabniki pa lahko berejo in urejajo izključno svoj napredek ter opomnike.
-* **Supabase Auth:** Upravljanje registracije in prijave uporabnikov (e-pošta in geslo).
+* **Supabase (PostgreSQL).** Relacijska baza povezuje procese s koraki ter korake v posameznem procesu z zahtevanimi in pridobljenimi dokumenti. Hrani tudi uporabniški napredek in opomnike.
+* **Row Level Security (RLS):** Varnostna pravila na ravni vrstic omogočajo, da neprijavljeni uporabniki berejo javne podatke (procese, korake, dokumente), prijavljeni uporabniki pa lahko berejo in urejajo izključno svoj napredek ter opomnike.
+* **Supabase Auth.** Upravljanje registracije in prijave z e-pošto in geslom ali z računom Google.
 * **Supabase Edge Functions (TypeScript):** Varno izvajanje zaledne logike (klici na Gemini API in pošiljanje obvestil), tako da API ključi nikoli niso izpostavljeni na odjemalcu.
 
 ### AI asistent (RAG arhitektura)

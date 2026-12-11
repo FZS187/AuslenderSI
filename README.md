@@ -2,14 +2,14 @@
 
 **Mobilni pomočnik za tuje študente v Sloveniji.**
 
-Auslender SI je spletna in mobilna aplikacija (PWA + Android APK), ki tujim študentom pomaga pri urejanju ključnih administrativnih postopkov v Sloveniji. Namesto iskanja razpršenih informacij po različnih portalih aplikacija združuje preverjena navodila po korakih, sezname potrebnih dokumentov, povezave do uradnih obrazcev ter AI asistenta na enem mestu.
+Auslender SI je spletna in mobilna aplikacija (PWA + Android APK), ki tujim študentom pomaga pri urejanju ključnih administrativnih procesov v Sloveniji. Namesto iskanja razpršenih informacij po različnih portalih aplikacija združuje preverjena navodila po korakih, sezname potrebnih dokumentov, povezave do uradnih obrazcev ter AI asistenta na enem mestu.
 
 
 ## Glavne funkcionalnosti
 
-* **Dostop za vse uporabnike (tudi brez prijave):** Pregled postopkov, korakov, seznama dokumentov, uradnih obrazcev in uporaba AI asistenta brez obvezne registracije.
-* **Prilagoditev glede na državljanstvo:** Samodejno filtriranje korakov in dokumentov za državljane EU ter državljane tretjih držav (ne-EU).
-* **Interaktivni vodnik po korakih (Roadmap):** Jasen pregled poteka postopka od začetka do konca.
+* **Dostop za vse uporabnike (tudi brez prijave):** Pregled procesov, korakov, seznama dokumentov, uradnih obrazcev in uporaba AI asistenta brez obvezne registracije.
+* **Prilagoditev glede na državljanstvo.** Aplikacija za državljane EU in tretjih držav prikaže ustrezne procese.
+* **Interaktivni vodnik po korakih (Roadmap):** Jasen pregled poteka procesa od začetka do konca.
 * **Seznam potrebnih dokumentov in podrobnosti:** Pojasnila o namenu dokumenta, načinu pridobitve, pristojni ustanovi ter neposredne povezave za prenos uradnih obrazcev.
 * **Sledenje napredku (prijavljeni uporabniki):** Označevanje opravljenih korakov in pripravljenih dokumentov z vizualnim prikazom napredka.
 * **Opomniki in obvestila (prijavljeni uporabniki):** Nastavitev opomnikov za pomembne roke in dokumente z obveščanjem prek e-pošte in potisnih obvestil (Push).
@@ -51,7 +51,7 @@ Podrobnejša projektna in tehnična dokumentacija se nahaja v mapi `dokumentacij
 
 ## Stanje projekta
 
-Začetna struktura vsebuje spletni vmesnik, projekt Android in migracijo Supabase. Lokalni začetni podatki vsebujejo nazive in kratke opise treh načrtovanih postopkov v slovenščini, angleščini in srbščini. Uporabniške funkcionalnosti iz dokumentacije so načrt za MVP.
+Začetna struktura vsebuje spletni vmesnik, projekt Android in migracijo Supabase. Lokalni začetni podatki vsebujejo nazive in kratke opise treh načrtovanih procesov v slovenščini, angleščini in srbščini. Uporabniške funkcionalnosti iz dokumentacije so načrt za MVP.
 
 ## Kako zagnati projekt lokalno
 
