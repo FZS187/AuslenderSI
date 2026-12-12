@@ -1,0 +1,362 @@
+import assert from 'node:assert/strict'
+import test from 'node:test'
+import { setTimeout as delay } from 'node:timers/promises'
+import { api, createTestUser, deleteTestUser, ok, signIn, table, testIdentity, webOrigin } from './support/local-supabase.mjs'
+import { deleteTestEmails, waitForAuthMail } from './support/local-mailpit.mjs'
+import { studyPermitChecklist } from './support/study-permit.mjs'
+
+async function guide(code, checklistOnly = false) {
+  const query = {
+    koda: `eq.${code}`,
+    select: 'id,naziv,koraki(id,vrstni_red,naziv,opis),postopek_dokumenti(polozaj_na_seznamu,dokumenti(id,naziv,kratek_opis,obrazec_url,zakljuci_korak_id))',
+    'koraki.order': 'vrstni_red.asc',
+    'postopek_dokumenti.order': 'polozaj_na_seznamu.asc.nullslast',
+  }
+  if (checklistOnly) query['postopek_dokumenti.polozaj_na_seznamu'] = 'not.is.null'
+  const rows = ok(await api(table('postopki', query)), `Read ${code}`)
+  assert.equal(rows.length, 1, `Seeded process ${code} is required`)
+  const { postopek_dokumenti, ...process } = rows[0]
+  return { ...process, dokumenti: postopek_dokumenti.map((link) => ({
+    ...link.dokumenti, polozaj_na_seznamu: link.polozaj_na_seznamu,
+  })) }
+}
+
+async function account(t, scope, metadata) {
+  const user = await createTestUser(scope, metadata)
+  t.after(() => deleteTestUser(user))
+  const { access_token: token } = ok(await signIn(user), `Sign in ${scope} test user`)
+  return Object.assign(user, { token })
+}
+
+function authRedirectPath(endpoint, destination = '/') {
+  return `/auth/v1/${endpoint}?${new URLSearchParams({ redirect_to: webOrigin + destination })}`
+}
+
+function authErrorCode(result) {
+  return result.data?.error_code ?? result.data?.code
+}
+
+async function followAuthMail(message, expectedPath) {
+  const { response } = await api(message.path)
+  assert.ok(response.status === 302 || response.status === 303, 'Expected a local auth redirect')
+  const redirect = new URL(response.headers.get('location'))
+  assert.equal(redirect.origin, webOrigin)
+  assert.equal(redirect.pathname, expectedPath)
+  const tokens = new URLSearchParams(redirect.hash.slice(1))
+  assert.ok(tokens.has('access_token'), 'The verification link did not issue a session')
+  return tokens.get('access_token')
+}
+
+test('public catalog exposes ordered translated steps and the seven-document checklist', async () => {
+  const { koraki: steps, dokumenti: all } = await guide('prvo_dovoljenje')
+  const { dokumenti: checklist } = await guide('prvo_dovoljenje', true)
+  assert.deepEqual(steps.map((step) => step.vrstni_red), Array.from({ length: 10 }, (_, index) => index + 1))
+  assert.equal(all.length, 16)
+  assert.deepEqual(checklist.map((doc) => doc.polozaj_na_seznamu), [1, 2, 3, 4, 5, 6, 7])
+  assert.deepEqual(checklist.map((doc) => ({
+    document: doc.naziv.sr, step: steps.find((step) => step.id === doc.zakljuci_korak_id)?.vrstni_red,
+  })), studyPermitChecklist)
+  assert.match(checklist[6].obrazec_url, /^https:\/\/infotujci\.si\/.+\.pdf$/)
+  for (const language of ['sl', 'en', 'sr']) {
+    assert.ok(steps.every((step) => step.naziv[language]?.trim() && step.opis[language]?.trim()))
+    assert.ok(checklist.every((doc) => doc.naziv[language]?.trim() && doc.kratek_opis[language]?.trim()))
+  }
+  assert.match(steps[5].opis.sr, /imenik-sodnih-tolmacev/)
+  assert.match(steps[5].opis.sr, /pisrs\.si\/pregledPredpisa\?id=ZAKO6701/)
+  const submission = ok(await api(table('korak_dokumenti', {
+    korak_id: `eq.${steps[8].id}`, vloga: 'eq.potreban', obvezen: 'eq.true', select: 'dokument_id',
+  })), 'Read required submission documents')
+  assert.deepEqual(submission.map((row) => row.dokument_id).sort(), checklist.map((document) => document.id).sort())
+  const download = ok(await api(table('korak_dokumenti', {
+    korak_id: `eq.${steps[7].id}`, vloga: 'eq.za_preuzimanje', select: 'dokument_id',
+  })), 'Read form download link')
+  assert.deepEqual(download, [{ dokument_id: checklist[6].id }])
+  for (const code of ['podaljsanje_dovoljenja', 'bancni_racun']) {
+    const process = await guide(code, true)
+    assert.deepEqual(process.koraki.map((step) => step.vrstni_red), [1, 2, 3])
+    assert.ok(process.dokumenti.length > 0)
+  }
+  const catalog = ok(await api(table('postopki', { select: 'koda', order: 'vrstni_red' })), 'Read active MVP catalog')
+  assert.deepEqual(catalog.map((row) => row.koda), ['prvo_dovoljenje', 'podaljsanje_dovoljenja', 'bancni_racun'])
+  const countries = ok(await api(table('drzave', { select: 'koda,clanica_eu' })), 'Read public citizenship choices')
+  assert.equal(countries.length, 249)
+  assert.equal(countries.filter((country) => country.clanica_eu).length, 27)
+})
+
+test('the public catalog filters by country and EU group', async () => {
+  for (const [filters, expected] of [
+    [{ drzavljanstvo: 'RS' }, ['prvo_dovoljenje', 'podaljsanje_dovoljenja', 'bancni_racun']],
+    [{ drzavljanstvo: 'BA' }, ['podaljsanje_dovoljenja', 'bancni_racun']],
+    [{ skupina: 'NON_EU' }, ['podaljsanje_dovoljenja', 'bancni_racun']],
+    [{ drzavljanstvo: 'SI', skupina: 'NON_EU' }, ['bancni_racun']],
+  ]) {
+    const actual = ok(await api('/rest/v1/rpc/katalog_postopkov', { method: 'POST', body: filters }), 'Filter public catalog')
+    assert.deepEqual(actual.map((process) => process.koda), expected)
+  }
+})
+
+test('signup validates the password, confirms email, supports resend and resets credentials', { timeout: 45_000 }, async (t) => {
+  const identity = testIdentity('registration')
+  t.after(() => deleteTestEmails(identity.email))
+  const signupPath = authRedirectPath('signup')
+  const metadata = { puno_ime: 'Test Student', drzavljanstvo: 'RS' }
+  const weak = await api(signupPath, { method: 'POST', body: { ...identity, password: 'short', data: metadata } })
+  assert.equal(authErrorCode(weak), 'weak_password')
+  const registered = ok(await api(signupPath, { method: 'POST', body: { ...identity, data: metadata } }), 'Register')
+  t.after(() => deleteTestUser({ ...identity, id: registered.id }))
+
+  const unconfirmed = await signIn(identity)
+  assert.equal(authErrorCode(unconfirmed), 'email_not_confirmed')
+  const first = await waitForAuthMail(identity.email, 'signup')
+  const resend = () => api(authRedirectPath('resend'), { method: 'POST', body: { type: 'signup', email: identity.email } })
+  let resent = await resend()
+  if (resent.response.status === 429) {
+    // The local Auth config limits how quickly confirmation mail can be resent.
+    await delay(1_100)
+    resent = await resend()
+  }
+  ok(resent, 'Resend confirmation')
+  await followAuthMail(await waitForAuthMail(identity.email, 'signup', first.id), '/')
+
+  const session = ok(await signIn(identity), 'Sign in after confirming')
+  assert.equal(session.user.email, identity.email)
+  const profiles = table('uporabniki', { select: 'id,puno_ime,drzavljanstvo,drzavljanstvo_tip' })
+  assert.deepEqual(ok(await api(profiles, { token: session.access_token }), 'Read own profile'), [
+    { id: registered.id, ...metadata, drzavljanstvo_tip: 'NON_EU' },
+  ])
+  ok(await api(table('uporabniki', { id: `eq.${registered.id}` }), {
+    method: 'PATCH', token: session.access_token, body: { puno_ime: 'Novo Ime', drzavljanstvo: 'SI' },
+  }), 'Edit profile')
+  assert.deepEqual(ok(await api(profiles, { token: session.access_token }), 'Read edited profile'), [
+    { id: registered.id, puno_ime: 'Novo Ime', drzavljanstvo: 'SI', drzavljanstvo_tip: 'EU' },
+  ])
+
+  ok(await api('/auth/v1/logout?scope=local', { method: 'POST', token: session.access_token }), 'Sign out')
+  const refresh = await api('/auth/v1/token?grant_type=refresh_token', {
+    method: 'POST', body: { refresh_token: session.refresh_token },
+  })
+  assert.equal(refresh.response.ok, false, 'A logged-out session must not be refreshable')
+
+  ok(await api(authRedirectPath('recover', '/reset-password'), { method: 'POST', body: { email: identity.email } }), 'Request reset')
+  const recoveryToken = await followAuthMail(await waitForAuthMail(identity.email, 'recovery'), '/reset-password')
+  const password = `${identity.password}!New`
+  ok(await api('/auth/v1/user', { method: 'PUT', token: recoveryToken, body: { password } }), 'Update password')
+  assert.equal(authErrorCode(await signIn(identity)), 'invalid_credentials')
+  assert.equal(ok(await signIn({ ...identity, password }), 'Sign in with new password').user.id, registered.id)
+})
+
+test('profiles synchronize OAuth-style name, language and email and support incomplete citizenship', async (t) => {
+  const user = await account(t, 'onboarding', { full_name: 'Novi Student', locale: 'en-US' })
+  const endpoint = table('uporabniki', { select: 'id,email,puno_ime,jezik,drzavljanstvo,drzavljanstvo_tip' })
+  assert.deepEqual(ok(await api(endpoint, { token: user.token }), 'Read incomplete profile'), [
+    { id: user.id, email: user.email, puno_ime: 'Novi Student', jezik: 'en', drzavljanstvo: null, drzavljanstvo_tip: null },
+  ])
+  ok(await api(table('uporabniki', { id: `eq.${user.id}` }), {
+    method: 'PATCH', token: user.token, body: { puno_ime: 'Novo Ime', drzavljanstvo: 'HR' },
+  }), 'Complete profile')
+  const newEmail = testIdentity('changed-email').email
+  ok(await api(`/auth/v1/admin/users/${user.id}`, {
+    method: 'PUT', admin: true, body: { email: newEmail, email_confirm: true },
+  }), 'Update the Auth email')
+  user.email = newEmail
+  assert.deepEqual(ok(await api(endpoint, { token: user.token }), 'Read completed profile'), [
+    { id: user.id, email: newEmail, puno_ime: 'Novo Ime', jezik: 'en', drzavljanstvo: 'HR', drzavljanstvo_tip: 'EU' },
+  ])
+  const other = await account(t, 'name-fallback', { puno_ime: ' ', name: 'Drugi Student', jezik: 'sr' })
+  assert.deepEqual(ok(await api(endpoint, { token: other.token }), 'Read fallback metadata'), [
+    { id: other.id, email: other.email, puno_ime: 'Drugi Student', jezik: 'sr', drzavljanstvo: null, drzavljanstvo_tip: null },
+  ])
+})
+
+test('Google OAuth follows the local provider configuration', async () => {
+  const settings = ok(await api('/auth/v1/settings'), 'Read auth settings')
+  const authorization = await api(`/auth/v1/authorize?${new URLSearchParams({ provider: 'google', redirect_to: `${webOrigin}/` })}`)
+  if (settings.external.google) {
+    assert.equal(authorization.response.status, 302)
+    const google = new URL(authorization.response.headers.get('location'))
+    assert.equal(google.origin, 'https://accounts.google.com')
+    assert.ok(google.searchParams.has('state'))
+  } else {
+    assert.ok([400, 422].includes(authorization.response.status))
+    assert.equal(authorization.response.headers.has('location'), false)
+  }
+})
+
+test('process enrollment is idempotent and private progress is isolated per account', async (t) => {
+  const owner = await account(t, 'owner')
+  const visitor = await account(t, 'visitor')
+  const { id: processId, koraki: [step], dokumenti: [document] } = await guide('prvo_dovoljenje', true)
+  const enrollment = { uporabnik_id: owner.id, postopek_id: processId }
+  const stepProgress = { uporabnik_id: owner.id, korak_id: step.id, opravljeno: true }
+  const docProgress = { uporabnik_id: owner.id, dokument_id: document.id, pripravljeno: true }
+  const enrollments = table('uporabnik_postopki', { on_conflict: 'uporabnik_id,postopek_id' })
+  for (let attempt = 0; attempt < 2; attempt++) {
+    ok(await api(enrollments, {
+      method: 'POST', token: owner.token, body: enrollment, prefer: 'resolution=ignore-duplicates',
+    }), 'Enroll in the process')
+  }
+  assert.deepEqual(ok(await api(enrollments, { token: owner.token }), 'Read enrollment'), [enrollment])
+  ok(await api(table('uporabnik_koraki'), { method: 'POST', token: owner.token, body: stepProgress }), 'Save a step')
+
+  for (const [name, data] of Object.entries({ uporabnik_postopki: enrollment, uporabnik_koraki: stepProgress, uporabnik_dokumenti: docProgress })) {
+    const endpoint = table(name)
+    assert.ok([401, 403].includes((await api(endpoint)).response.status), `${name} must be private`)
+    assert.deepEqual(ok(await api(endpoint, { token: visitor.token }), `Read ${name} as another user`), [])
+    assert.equal((await api(endpoint, { method: 'POST', token: visitor.token, body: data })).response.status, 403)
+  }
+  const otherProfile = await api(table('uporabniki', { id: `eq.${owner.id}` }), { token: visitor.token })
+  assert.deepEqual(ok(otherProfile, 'Check profile visibility for another user'), [])
+  const edit = await api(table('uporabniki', { id: `eq.${owner.id}` }), {
+    method: 'PATCH', token: visitor.token, body: { puno_ime: 'Forbidden' }, prefer: 'return=representation',
+  })
+  assert.deepEqual(ok(edit, 'Check profile update permissions'), [])
+  for (const user of [visitor, owner]) {
+    ok(await api(table('uporabnik_postopki', { postopek_id: `eq.${processId}` }), {
+      method: 'DELETE', token: user.token,
+    }), 'Leave the process')
+    assert.equal(ok(await api(enrollments, { token: owner.token }), 'Read enrollment after withdrawal').length, user === owner ? 0 : 1)
+  }
+  assert.equal(ok(await api(table('uporabnik_koraki', { select: 'opravljeno' }), { token: owner.token }), 'Check progress after withdrawal')[0].opravljeno, true)
+})
+
+async function saveProgress(user, kind, id, checked) {
+  const step = kind === 'step'
+  const endpoint = step
+    ? table('uporabnik_koraki', { on_conflict: 'uporabnik_id,korak_id' })
+    : table('uporabnik_dokumenti', { on_conflict: 'uporabnik_id,dokument_id' })
+  const timestamp = checked ? new Date().toISOString() : null
+  const progress = step
+    ? { korak_id: id, opravljeno: checked, opravljeno_ob: timestamp }
+    : { dokument_id: id, pripravljeno: checked, pripravljeno_ob: timestamp }
+  ok(await api(endpoint, {
+    method: 'POST', token: user.token, body: { uporabnik_id: user.id, ...progress }, prefer: 'resolution=merge-duplicates',
+  }), `Save ${kind} with status ${checked}`)
+}
+
+async function pairStatus(user, document) {
+  const { token } = user
+  const [steps, documents] = await Promise.all([
+    api(table('uporabnik_koraki', { korak_id: `eq.${document.zakljuci_korak_id}` }), { token }),
+    api(table('uporabnik_dokumenti', { dokument_id: `eq.${document.id}` }), { token }),
+  ])
+  const [step] = ok(steps, 'Read mirrored step progress')
+  const [doc] = ok(documents, 'Read mirrored document progress')
+  assert.equal(step.opravljeno, doc.pripravljeno)
+  return { step, doc }
+}
+
+test('all seven pairs check and uncheck in both directions while unlinked items stay independent', async (t) => {
+  const user = await account(t, 'progress')
+  const main = await guide('prvo_dovoljenje', true)
+  for (const document of main.dokumenti) {
+    for (const [kind, id] of [['step', document.zakljuci_korak_id], ['document', document.id]]) {
+      for (const checked of [true, false]) {
+        await saveProgress(user, kind, id, checked)
+        const { step, doc } = await pairStatus(user, document)
+        assert.equal(step.opravljeno, checked)
+        assert.equal(step.opravljeno_ob, doc.pripravljeno_ob)
+        if (checked) assert.ok(step.opravljeno_ob)
+        else assert.equal(step.opravljeno_ob, null)
+      }
+    }
+  }
+
+  const [first] = main.dokumenti
+  await Promise.all([true, false, true, false].map((value) => saveProgress(user, 'step', first.zakljuci_korak_id, value)))
+  await pairStatus(user, first)
+  await saveProgress(user, 'step', first.zakljuci_korak_id, false)
+  const unlinkedStep = main.koraki.find((step) => step.vrstni_red === 6)
+  await saveProgress(user, 'step', unlinkedStep.id, true)
+  const documents = ok(await api(table('uporabnik_dokumenti', { pripravljeno: 'eq.true' }), { token: user.token }), 'Read obtained docs')
+  assert.deepEqual(documents, [])
+
+  const additional = await guide('bancni_racun', true)
+  await saveProgress(user, 'document', additional.dokumenti[0].id, true)
+  const steps = ok(await api(table('uporabnik_koraki', { opravljeno: 'eq.true', select: 'korak_id' }), { token: user.token }), 'Read completed steps')
+  assert.deepEqual(steps, [{ korak_id: unlinkedStep.id }])
+})
+
+test('partial updates normalize both timestamps, DELETE clears the counterpart, and validity is shared', async (t) => {
+  const user = await account(t, 'progress-edge-cases')
+  const [main, renewal] = await Promise.all([guide('prvo_dovoljenje', true), guide('podaljsanje_dovoljenja', true)])
+  const passport = main.dokumenti.find((document) => document.naziv.sr === 'Važeći pasoš')
+  assert.equal(renewal.dokumenti.find((document) => document.naziv.sr === 'Važeći pasoš').id, passport.id)
+  const step = table('uporabnik_koraki', { korak_id: `eq.${passport.zakljuci_korak_id}` })
+  const doc = table('uporabnik_dokumenti', { dokument_id: `eq.${passport.id}` })
+  const change = async (endpoint, method, body) => ok(await api(endpoint, { token: user.token, method, body }), `${method} progress`)
+
+  await saveProgress(user, 'document', passport.id, true)
+  await change(doc, 'PATCH', { vazi_do: '2032-01-01' })
+  await change(step, 'PATCH', { opravljeno: false })
+  assert.equal((await pairStatus(user, passport)).step.opravljeno_ob, null)
+  await change(doc, 'PATCH', { pripravljeno: true })
+  const completed = await pairStatus(user, passport)
+  assert.ok(completed.step.opravljeno_ob)
+  assert.equal(completed.step.opravljeno_ob, completed.doc.pripravljeno_ob)
+  await change(doc, 'PATCH', { pripravljeno: false })
+  assert.equal((await pairStatus(user, passport)).doc.pripravljeno_ob, null)
+  await change(step, 'PATCH', { opravljeno: true })
+  assert.equal((await pairStatus(user, passport)).doc.vazi_do, '2032-01-01')
+  await change(step, 'DELETE')
+  assert.deepEqual(ok(await api(step, { token: user.token }), 'Read deleted step'), [])
+  const [remainingDoc] = ok(await api(doc, { token: user.token }), 'Read document after deleting step')
+  assert.equal(remainingDoc.pripravljeno, false)
+  assert.equal(remainingDoc.pripravljeno_ob, null)
+  assert.equal(remainingDoc.vazi_do, '2032-01-01')
+
+  await saveProgress(user, 'step', passport.zakljuci_korak_id, true)
+  await change(doc, 'DELETE')
+  assert.deepEqual(ok(await api(doc, { token: user.token }), 'Read deleted document'), [])
+  const [remainingStep] = ok(await api(step, { token: user.token }), 'Read step after deleting document')
+  assert.equal(remainingStep.opravljeno, false)
+  assert.equal(remainingStep.opravljeno_ob, null)
+
+  const duplicate = await api(table('dokumenti'), { method: 'POST', admin: true, body: {
+    naziv: { en: 'Duplicate completion document' }, kratek_opis: {}, podroben_opis: {}, pristojna_ustanova: {},
+    zakljuci_korak_id: passport.zakljuci_korak_id,
+  } })
+  assert.equal(duplicate.data?.code, '23505', 'Only one document may complete a step')
+})
+
+test('progress keys cannot be moved to another step or document', async (t) => {
+  const user = await account(t, 'progress-keys')
+  const { dokumenti: [original, other] } = await guide('prvo_dovoljenje', true)
+  await saveProgress(user, 'step', original.zakljuci_korak_id, true)
+  const options = { method: 'PATCH', token: user.token }
+  const [stepMove, docMove] = await Promise.all([
+    api(table('uporabnik_koraki', { korak_id: `eq.${original.zakljuci_korak_id}` }), {
+      ...options, body: { korak_id: other.zakljuci_korak_id },
+    }),
+    api(table('uporabnik_dokumenti', { dokument_id: `eq.${original.id}` }), {
+      ...options, body: { dokument_id: other.id },
+    }),
+  ])
+  assert.equal(stepMove.data?.code, '23514', 'Updating the step key must be rejected')
+  assert.equal(docMove.data?.code, '23514', 'Updating the document key must be rejected')
+  const { step, doc } = await pairStatus(user, original)
+  assert.equal(step.opravljeno, true)
+  assert.equal(doc.pripravljeno, true)
+  assert.equal(step.opravljeno_ob, doc.pripravljeno_ob)
+})
+
+test('simultaneous writes from both sides of a progress pair succeed', async (t) => {
+  const user = await account(t, 'progress-concurrency')
+  const { dokumenti: [document] } = await guide('prvo_dovoljenje', true)
+  const stepPath = table('uporabnik_koraki', { uporabnik_id: `eq.${user.id}`, korak_id: `eq.${document.zakljuci_korak_id}` })
+  const docPath = table('uporabnik_dokumenti', { uporabnik_id: `eq.${user.id}`, dokument_id: `eq.${document.id}` })
+
+  for (const stepWriter of [{ token: user.token }, { admin: true }]) {
+    for (let attempt = 0; attempt < 4; attempt++) {
+      await saveProgress(user, 'step', document.zakljuci_korak_id, false)
+      const results = await Promise.all([
+        api(stepPath, { method: 'PATCH', ...stepWriter, body: { opravljeno: true } }),
+        api(docPath, { method: 'PATCH', token: user.token, body: { pripravljeno: true } }),
+      ])
+      results.forEach((result) => ok(result, 'Write linked progress concurrently'))
+      const { step, doc } = await pairStatus(user, document)
+      assert.equal(step.opravljeno, true)
+      assert.ok(step.opravljeno_ob)
+      assert.equal(step.opravljeno_ob, doc.pripravljeno_ob)
+    }
+  }
+})

@@ -38,7 +38,7 @@ Podrobnejša projektna in tehnična dokumentacija se nahaja v mapi `dokumentacij
 * [Opis projekta, funkcionalnosti in delovni tok](dokumentacija/opis-in-funkcionalnosti.md)
 * [Arhitektura sistema in načrtovane tehnologije](dokumentacija/arhitektura-in-tehnologije.md)
 * [Podatkovni model](dokumentacija/podatkovni-model.md)
-* [Samostojna inicialna shema za Supabase Auth](backend/schema-supabase-auth.sql)
+* [Backend in lokalni testi](backend/README.md)
 
 ---
 
@@ -52,9 +52,9 @@ Podrobnejša projektna in tehnična dokumentacija se nahaja v mapi `dokumentacij
 
 ## Stanje projekta
 
-Začetna struktura vsebuje spletni vmesnik, projekt Android in migracijo Supabase. Lokalni začetni podatki vsebujejo nazive in kratke opise treh načrtovanih procesov v slovenščini, angleščini in srbščini. Uporabniške funkcionalnosti iz dokumentacije so načrt za MVP.
+Repozitorij vsebuje spletno ogrodje, projekt Android in backend Supabase za prijavo, katalog in shranjevanje napredka. Lokalni začetni podatki vsebujejo vodiče za prvo študentsko dovoljenje za državljane Srbije, podaljšanje študentskega dovoljenja in odprtje bančnega računa v slovenščini, angleščini in srbščini.
 
-Podatkovni model opisuje samostojno shemo `backend/schema-supabase-auth.sql`. Spodnji lokalni zagon uporablja različico sheme iz migracij v `backend/supabase/migrations/`.
+[Podatkovni model](dokumentacija/podatkovni-model.md) opisuje shemo iz `backend/supabase/migrations/`.
 
 ## Kako zagnati projekt lokalno
 

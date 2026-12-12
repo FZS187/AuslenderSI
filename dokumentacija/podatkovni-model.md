@@ -1,148 +1,48 @@
 # Podatkovni model
 
-ER diagram prikazuje tabele, stolpce in tuje ključe inicialne sheme PostgreSQL za Supabase. [SQL shema](../backend/schema-supabase-auth.sql)
-
-## ER diagram
+Shemo PostgreSQL določajo [migracije Supabase](../backend/supabase/migrations/). Primeri za lokalni katalog so v [začetnih podatkih](../backend/supabase/seed.sql).
 
 ```mermaid
 erDiagram
-    proces ||--o{ proces_korak : "določa zaporedje"
-    korak ||--o{ proces_korak : "se uporablja v procesu"
-    korak ||--o{ korak_dokument : "določa vlogo dokumenta"
-    dokument ||--o{ korak_dokument : "se uporablja pri koraku"
-    users ||--o{ user_dokument : "pripravi dokument"
-    dokument ||--o{ user_dokument : "stanje dokumenta"
-    proces ||..o{ proces_rag : "ima odlomke"
-    korak |o..o{ proces_rag : "kontekst koraka"
-    users ||..o{ opomniki : "nastavi opomnik"
-    proces |o..o{ opomniki : "kontekst procesa"
-    korak |o..o{ opomniki : "kontekst koraka"
-    dokument |o..o{ opomniki : "kontekst dokumenta"
-    users ||--o{ user_korak : "označi korak"
-    proces ||--o{ user_korak : "stanje v procesu"
-    korak ||--o{ user_korak : "stanje koraka"
-
-    users {
-        uuid id PK, FK "auth.users.id"
-        text email UK
-        text puno_ime
-        text drzavljanstvo "Koda države"
-        tip_drzavljanstva tip_drzavljanstva
-        text jezik "Privzeto sr"
-    }
-
-    proces {
-        bigint id PK
-        text slug UK
-        text naziv
-        text opis
-        tip_drzavljanstva tip_drzavljanstva "eu, ne_eu ali svi"
-        boolean aktivan
-    }
-
-    korak {
-        bigint id PK
-        text slug UK
-        text naziv
-        text kratak_opis
-        text detaljan_opis "Markdown"
-    }
-
-    proces_korak {
-        bigint proces_id PK, FK
-        bigint korak_id PK, FK
-        int redosled
-        boolean obavezan
-    }
-
-    dokument {
-        bigint id PK
-        text naziv
-        text opis
-        tip_dokumenta tip
-        text file_url
-    }
-
-    korak_dokument {
-        bigint korak_id PK, FK
-        bigint dokument_id PK, FK
-        uloga_dokumenta uloga PK "potreban, dobijate ali za_preuzimanje"
-        boolean obavezan
-        text napomena
-    }
-
-    user_dokument {
-        uuid user_id PK, FK
-        bigint dokument_id PK, FK
-        boolean posjeduje
-        date vazi_do "Zadnji dan veljavnosti, opcijsko"
-    }
-
-    proces_rag {
-        bigint id PK
-        bigint proces_id FK
-        bigint korak_id FK "Opcijsko"
-        text jezik
-        text sadrzaj
-        vector embedding "1536 dimenzij"
-    }
-
-    opomniki {
-        bigint id PK
-        uuid user_id FK
-        bigint proces_id FK "Opcijsko"
-        bigint korak_id FK "Opcijsko"
-        bigint dokument_id FK "Opcijsko"
-        text naslov
-        text poruka
-        timestamptz datum_opomnika
-        boolean poslan
-        boolean zavrsen
-    }
-
-    user_korak {
-        uuid user_id PK, FK
-        bigint proces_id PK, FK
-        bigint korak_id PK, FK
-        boolean zavrsen
-        timestamptz zavrsen_at
-    }
-
+    auth_users ||--|| uporabniki : profil
+    drzave o|--o{ uporabniki : drzavljanstvo
+    drzave o|--o{ postopki : omejitev
+    postopki ||--o{ koraki : vsebuje
+    postopki ||--o{ postopek_dokumenti : kontrolni_seznam
+    dokumenti ||--o{ postopek_dokumenti : uporablja
+    postopek_dokumenti ||--o{ korak_dokumenti : uporablja
+    koraki ||--o{ korak_dokumenti : vloga_dokumenta
+    koraki o|--o| dokumenti : zakljucni_dokument
+    uporabniki ||--o{ uporabnik_postopki : prijava
+    postopki ||--o{ uporabnik_postopki : prijava
+    uporabniki ||--o{ uporabnik_koraki : napredek
+    koraki ||--o{ uporabnik_koraki : napredek
+    uporabniki ||--o{ uporabnik_dokumenti : napredek
+    dokumenti ||--o{ uporabnik_dokumenti : napredek
+    uporabniki ||--o{ opomniki : nastavi
+    postopki ||--o{ opomniki : postopek
+    koraki o|--o{ opomniki : korak
+    postopek_dokumenti o|--o{ opomniki : dokument
+    postopki o|--o{ baza_znanja_rag : viri
 ```
 
 ## Prijava in dostop
 
-`public.users.id` je UUID in tuji ključ na `auth.users.id`. Ob registraciji prožilec ustvari profil. `puno_ime` ob prvem vpisu prebere iz razpoložljivih metapodatkov, `email` pa usklajuje z naslovom v Supabase Auth. Vsi stolpci `user_id` uporabljajo isti UUID.
+`uporabniki.id` je UUID iz `auth.users`. Prožilec za vsak račun ustvari profil in usklajuje `email` iz Supabase Auth. Ime prebere iz `puno_ime`, `full_name` ali `name`. Za začetni jezik upošteva podprti `jezik`, `language` ali `locale`. Če ob registraciji državljanstvo ni znano, ga uporabnik vnese po prijavi. `drzave.clanica_eu` določa `drzavljanstvo_tip`.
 
-Gostje imajo pravico do branja kataloga procesov, korakov in dokumentov ter njihovih povezav. RLS uporabniku omogoča dostop do lastnega profila, stanja dokumentov, napredka in opomnikov. Odlomke iz `proces_rag` pridobiva zaledje.
+Javni katalog je dostopen vlogama `anon` in `authenticated`. RLS omeji profil, prijave na postopke, napredek in opomnike na lastnika računa. `uporabnik_postopki` je enoličen po paru `(uporabnik_id, postopek_id)`. Odjava iz postopka odstrani prijavo, uporabnik pa ohrani že zabeležen napredek.
 
-## Proces, koraki in dokumenti
+## Postopki, koraki in dokumenti
 
-`proces.tip_drzavljanstva` določa, ali je proces namenjen skupini `eu`, `ne_eu` ali `svi`. Profil hrani kodo države v `users.drzavljanstvo` in skupino v `users.tip_drzavljanstva`. `users.jezik` hrani nastavitev jezika.
+- `postopki.ciljna_skupina` je `ALL`, `EU` ali `NON_EU`. `drzava_koda` po potrebi omeji vodič na določeno državo. `katalog_postopkov(drzavljanstvo, skupina)` vrne ustrezne aktivne vodiče. Za prvo študentsko dovoljenje je v katalogu vodič za državljane Srbije.
+- `koraki.postopek_id` povezuje korak s postopkom, `vrstni_red` pa določa njegov položaj. `naziv` in `opis` sta večjezični polji JSONB.
+- `dokumenti` vsebuje en zapis za isti dokument. `postopek_dokumenti` povezuje dokument s postopkom. Izpolnjen `polozaj_na_seznamu` dokument uvrsti na glavni seznam za predajo, zaporedje pa je enolično znotraj postopka.
+- `korak_dokumenti` isti dokument poveže z več koraki. `vloga` označuje zahtevano listino (`potreban`), rezultat koraka (`dobijate`) ali gradivo za prenos (`za_preuzimanje`). `obvezen` loči obvezne listine od pogojnih. Korak za predajo prve prošnje ima sedem obveznih povezav v bazi.
 
-`proces_korak` povezuje proces s korakom. Par `(proces_id, korak_id)` je primarni ključ, `(proces_id, redosled)` pa je enoličen. Naziv, kratek opis in navodila za izvedbo so v tabeli `korak`.
+## Napredek in veljavnost listin
 
-### Primer koraka pri pridobitvi vizuma
+`uporabnik_koraki` hrani stanje po paru `(uporabnik_id, korak_id)`. `uporabnik_dokumenti` hrani `pripravljeno`, `pripravljeno_ob` in izbirni datum `vazi_do` po paru `(uporabnik_id, dokument_id)`. Postopki, ki uporabljajo isti `dokument_id`, preberejo isto stanje. Za števec zbranih in veljavnih dokumentov odjemalec upošteva pripravljene listine brez datuma izteka ali z datumom `vazi_do`, ki še ni potekel.
 
-| Podatek | Primer vsebine |
-|---|---|
-| Naziv | Pridobi zdravstveno zavarovanje |
-| Podroben opis | Na socialni službi prevzemi obrazec za zdravstveno zavarovanje. Z obrazcem pojdi k izbranemu zdravniku in opravi pregled splošne medicine. Nato se vrni na socialno službo, kjer urediš zdravstveno zavarovanje. |
-| Potrebni dokumenti | Ni potrebnih dokumentov. |
+`dokumenti.zakljuci_korak_id` poveže dokument s korakom, katerega izvedbo potrjuje. En korak ima največ en tak dokument. Prožilca uskladita stanje in čas označitve pri vpisu ali spremembi. Izbris ene oznake ponastavi povezano stanje. Pri ponastavitvi zaradi izbrisa koraka se datum veljavnosti dokumenta ohrani.
 
-To je en zapis v `korak` in ena povezava v `proces_korak` za izbrani proces. Vsa navodila so v `korak.detaljan_opis`.
-
-`korak_dokument` povezuje korake z dokumenti. Primarni ključ `(korak_id, dokument_id, uloga)` dopušča več vlog istega dokumenta pri istem koraku.
-
-- `potreban` pomeni, da uporabnik dokument potrebuje za izvedbo koraka.
-- `dobijate` pomeni, da uporabnik dokument pridobi z izvedbo koraka.
-- `za_preuzimanje` označuje gradivo za prenos ob koraku. Povezava do datoteke je v `dokument.file_url`.
-
-Spisek dokumentov izbranega procesa se bere prek `proces_korak` in `korak_dokument`. Primer poizvedbe v SQL-u vključuje vlogi `potreban` in `za_preuzimanje`.
-
-## Napredek, opomniki in AI
-
-- `user_korak` hrani `zavrsen` in `zavrsen_at` za par uporabnika in koraka v izbranem procesu. Ključ je `(user_id, proces_id, korak_id)`.
-- `user_dokument` hrani `posjeduje` in `vazi_do` za par `(user_id, dokument_id)`. Vsi procesi, ki uporabljajo isti dokument, preberejo isti rok za tega uporabnika.
-- `opomniki` hrani uporabnika, termin in stanje opomnika. `proces_id`, `korak_id` in `dokument_id` so opcijski ločeni tuji ključi.
-- `proces_rag` hrani besedilne odlomke za AI v določenem jeziku in vektorje s 1536 dimenzijami. Vsak odlomek pripada procesu. Povezava s korakom je opcijska.
+`opomniki` podpira povezavo na postopek in izbirno na korak ali dokument. `baza_znanja_rag` je predvidena za odlomke z izvornimi povezavami in vektorji s 768 dimenzijami. Dostava obvestil in AI asistent sta nadaljnji fazi.

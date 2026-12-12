@@ -14,8 +14,8 @@ Aplikacija omogoča takojšen dostop do vseh informacij brez obvezne registracij
 
 ### Neprijavljeni uporabnik (`Uporabnik`)
 * **Sprememba jezika:** Preklop med slovenskim (`SL`), angleškim (`EN`) in srbskim (`SR`) jezikom.
-* **Izbira državljanstva.** Pred izbiro procesa uporabnik označi, ali je državljan EU ali tretje države.
-* **Izbira procesa na glavnem meniju.** Aplikacija prikaže procese za izbrano skupino in procese, namenjene obema skupinama.
+* **Izbira državljanstva.** Pred izbiro procesa uporabnik izbere državo državljanstva ali skupino EU oziroma izven EU.
+* **Izbira procesa na glavnem meniju.** Aplikacija prikaže postopke, ki veljajo za izbrano skupino. Vodiči za določeno državo se prikažejo ob izbiri te države.
 * **Pregled navodil po korakih (Roadmap).** Vsaka postavka predstavlja eno opravilo. Podrobnosti koraka vsebujejo celotna navodila za izvedbo in seznam dokumentov, ki jih mora uporabnik pripraviti vnaprej. Če takih dokumentov ni, aplikacija prikaže »Ni potrebnih dokumentov«.
 * **Pregled seznama in podrobnosti dokumentov.** Seznam vključuje dokumente z vlogo `potreban` pri korakih izbranega procesa. Vsak dokument se prikaže enkrat, tudi kadar ga zahteva več korakov. Opis lahko vsebuje namen, način pridobitve in pristojno ustanovo.
 * **Dostop do uradnih obrazcev:** Neposredne povezave za prenos uradnih PDF obrazcev in dostop do pristojnih portalov.
@@ -25,6 +25,7 @@ Aplikacija omogoča takojšen dostop do vseh informacij brez obvezne registracij
 ### Prijavljeni uporabnik (`Prijavljeni uporabnik`)
 Poleg vseh funkcionalnosti neprijavljenega uporabnika ima dostop še do:
 * **Shranjenega profila.** Profil vsebuje polno ime, e-poštni naslov, jezik in tip državljanstva. Aplikacija pri prikazu procesov upošteva shranjeni tip državljanstva.
+* **Prijave na postopek.** Uporabnik se prijavi na postopek ali se z njega odjavi. Ob ponovni prijavi lahko nadaljuje s shranjenim napredkom.
 * **Označevanja opravljenih korakov.** Aplikacija beleži opravljene korake uporabnika v izbranem procesu.
 * **Označevanja pripravljenih dokumentov.** Uporabnik označi zbrane dokumente in pri dokumentih z omejeno veljavnostjo vnese datum, do katerega veljajo. Pripravljenost, potek in obnovljeni datum veljajo v vseh procesih, ki uporabljajo isti dokument.
 * **Pregleda napredka.** Aplikacija prikaže napredek po korakih in število pripravljenih dokumentov z veljavnim rokom ali brez omejitve veljavnosti (npr. *2 / 5 dokumentov pripravljenih – 40 %*).
