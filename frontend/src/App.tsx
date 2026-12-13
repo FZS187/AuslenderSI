@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import AuthPage, { type AccessMode } from './pages/AuthPage'
 import SplashIntro from './components/SplashIntro'
+import HomePage from './pages/HomePage'
 import { supabase } from './lib/supabase'
 
 function shouldShowIntro(): boolean {
@@ -43,19 +44,14 @@ export default function App() {
         {!access ? (
           <AuthPage onContinue={setAccess} />
         ) : (
-          <main className="mx-auto flex min-h-svh max-w-xl flex-col justify-center gap-5 px-7 text-center">
-            <h1 className="text-3xl font-bold text-[#102b55]">Auslender SI</h1>
-            <p className="text-lg text-slate-600">
-              {access === 'guest' ? 'Nadaljevali ste brez prijave.' : 'Uspešno ste prijavljeni.'}
-            </p>
-            <p className="text-sm text-slate-500">Tukaj bomo v naslednjem koraku dodali zaslon »Izberite postopek«.</p>
-            <button className="rounded-2xl bg-[#205887] p-4 font-semibold text-white" onClick={() => {
+          <HomePage
+            access={access}
+            onRequireLogin={() => setAccess(null)}
+            onSignOut={() => {
               if (access === 'authenticated') void supabase?.auth.signOut()
               setAccess(null)
-            }}>
-              {access === 'guest' ? 'Nazaj na prijavo' : 'Odjava'}
-            </button>
-          </main>
+            }}
+          />
         )}
       </div>
       {introVisible && <SplashIntro onComplete={completeIntro} />}
