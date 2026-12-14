@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { supabase } from '../lib/supabase'
-import { fetchProcesses, fetchStartedProcessIds } from '../services/processes'
-import type { Proces } from '../types/process'
+import { documentNames, notices } from '../services/details'
+import { fetchCatalog, myProcesses } from '../services/processes'
+import type { Group, Proces } from '../types/process'
 import ProcessPage from './ProcessPage'
 import '../auth.css'
 import '../home.css'
@@ -123,50 +123,80 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
   const [selectedProcess, setSelectedProcess] = useState<Proces | null>(null)
   const [processOrigin, setProcessOrigin] = useState<'home' | 'my'>('home')
   const [processes, setProcesses] = useState<Proces[]>([])
-    const [busy, setBusy] = useState(true)
+  const [busy, setBusy] = useState(true)
   const [language, setLanguage] = useState<Language>(getStoredLanguage)
   const [displayName, setDisplayName] = useState('')
   const [email, setEmail] = useState('')
   const [userId, setUserId] = useState<string | null>(null)
   const [profileOpen, setProfileOpen] = useState(false)
-  const [startedIds, setStartedIds] = useState<number[]>([])
+  const [started, setStarted] = useState<Proces[]>([])
+  const [group, setGroup] = useState<Group>('NON_EU')
+  const [catalogError, setCatalogError] = useState(false)
+  const [revision, setRevision] = useState(0)
+  const retry = () => setRevision(n => n + 1)
+  const [details, setDetails] = useState<{ id: string; title: string }[]>([])
+  const [detailError, setDetailError] = useState(false)
+  const [detailLoading, setDetailLoading] = useState(true)
   const [myLoading, setMyLoading] = useState(false)
   const [myError, setMyError] = useState(false)
   const text = labels[language]
+  const processId = selectedProcess?.id
 
   useEffect(() => {
     let mounted = true
-    void fetchProcesses().then((result) => {
+    async function load() {
+      setBusy(true)
+      setCatalogError(false)
+      const result = await fetchCatalog(language, access === 'authenticated')
       if (!mounted) return
       setProcesses(result.items)
-    }).finally(() => { if (mounted) setBusy(false) })
+      setGroup(result.group)
+      setUserId(result.profile?.id ?? null)
+      setEmail(result.profile?.email ?? '')
+      setDisplayName(result.profile?.puno_ime ?? result.profile?.email?.split('@')[0] ?? '')
+    }
+    void load().catch(() => { if (mounted) setCatalogError(true) })
+      .finally(() => { if (mounted) setBusy(false) })
     return () => { mounted = false }
-  }, [])
+  }, [access, language, revision])
 
   useEffect(() => {
-    if (access !== 'authenticated' || !supabase) return
+    if (!userId || (section !== 'my' && !(processOrigin === 'my' && processId))) return
+    const owner = userId
     let mounted = true
-    void supabase.auth.getUser().then(({ data }) => {
-      if (!mounted || !data.user) return
-      const user = data.user
-      setUserId(user.id)
-      setEmail(user.email ?? '')
-      const metadataName = user.user_metadata?.ime
-      setDisplayName(typeof metadataName === 'string' && metadataName.trim() ? metadataName.trim() : (user.email?.split('@')[0] ?? 'Uporabnik'))
-    }).catch(() => { /* Uporabnik še vedno vidi domačo stran. */ })
-    return () => { mounted = false }
-  }, [access])
-
-  useEffect(() => {
-    if (section !== 'my' || access !== 'authenticated' || !userId) return
-    let mounted = true
-    void Promise.resolve().then(() => { if (mounted) { setMyLoading(true); setMyError(false) } })
-    void fetchStartedProcessIds(userId).then((ids) => {
-      if (mounted) setStartedIds(ids)
-    }).catch(() => { if (mounted) setMyError(true) })
+    async function load() {
+      setMyLoading(true)
+      setMyError(false)
+      const rows = await myProcesses(language, group, owner)
+      if (mounted) setStarted(rows)
+    }
+    void load().catch(() => { if (mounted) setMyError(true) })
       .finally(() => { if (mounted) setMyLoading(false) })
     return () => { mounted = false }
-  }, [access, section, userId])
+  }, [userId, section, processOrigin, processId, language, group, revision])
+
+  const current = (processOrigin === 'my' ? started : processes)
+    .find(row => row.id === selectedProcess?.id) ?? selectedProcess
+
+  useEffect(() => {
+    const request = section === 'documents' && processId ? documentNames(processId, language)
+      : section === 'notifications' && userId ? notices(userId, language) : null
+    if (!request) return
+    let mounted = true
+    void Promise.resolve().then(() => {
+      if (mounted) { setDetailLoading(true); setDetailError(false) }
+    })
+    void request.then(rows => { if (mounted) setDetails(rows) })
+      .catch(() => { if (mounted) setDetailError(true) })
+      .finally(() => { if (mounted) setDetailLoading(false) })
+    return () => { mounted = false }
+  }, [section, processId, language, userId, revision])
+
+  function detailRows(empty: string) {
+    if (detailError || catalogError) return <p role="alert">{text.processError} <button className="home-action" onClick={retry}>{text.retry}</button></p>
+    if (detailLoading) return <p role="status">{text.loading}</p>
+    return details.length ? details.map(item => <p key={item.id}>{item.title}</p>) : <p>{empty}</p>
+  }
 
   function chooseLanguage(next: Language) {
     setLanguage(next)
@@ -175,6 +205,8 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
 
   function openSection(next: Section) {
     setProfileOpen(false)
+    setDetails([])
+    setDetailLoading(true)
     setSelectedProcess(null)
     setSection(next)
   }
@@ -224,16 +256,16 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
       <div className="home-main-area">
         {section === 'home' && <section className="home-view">
           <h1>{text.choose}</h1>
-          {busy ? <p className="home-state" role="status">{text.loading}</p> : processCards(processes)}
+          {catalogError ? <div className="home-info-panel"><p role="alert">{text.processError}</p><button className="home-action" onClick={retry}>{text.retry}</button></div> : busy ? <p className="home-state" role="status">{text.loading}</p> : processCards(processes)}
         </section>}
 
         {section === 'my' && <section className="home-view home-inner-view">
           <h1>{text.my}</h1>
           {access === 'guest' ? <div className="home-info-panel"><Icon name="my" size={35} /><p>{text.mustLogin}</p><button type="button" className="home-action" onClick={onRequireLogin}>{text.login}</button></div>
-            : myLoading ? <p className="home-state" role="status">{text.loading}</p>
-            : myError ? <div className="home-info-panel"><p>{text.processError}</p><button type="button" onClick={() => openSection('home')} className="home-action">{text.retry}</button></div>
-            : startedIds.length === 0 ? <div className="home-info-panel"><Icon name="my" size={35} /><p>{text.noStarted}</p><button className="home-action" type="button" onClick={() => openSection('home')}>{text.choose}</button></div>
-            : processCards(processes.filter((proces) => startedIds.includes(proces.id)))}
+            : busy || myLoading ? <p className="home-state" role="status">{text.loading}</p>
+            : myError || catalogError ? <div className="home-info-panel"><p>{text.processError}</p><button type="button" onClick={retry} className="home-action">{text.retry}</button></div>
+            : started.length === 0 ? <div className="home-info-panel"><Icon name="my" size={35} /><p>{text.noStarted}</p><button className="home-action" type="button" onClick={() => openSection('home')}>{text.choose}</button></div>
+            : processCards(started)}
         </section>}
 
         {section === 'assistant' && <section className="home-view home-inner-view">
@@ -241,27 +273,23 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
         </section>}
 
         {section === 'notifications' && <section className="home-view home-inner-view">
-          <h1>{text.noticesTitle}</h1><div className="home-info-panel"><Icon name="notices" size={38} /><p>{access === 'guest' ? text.mustLoginNotices : text.noNotices}</p>{access === 'guest' && <button className="home-action" type="button" onClick={onRequireLogin}>{text.login}</button>}</div>
+          <h1>{text.noticesTitle}</h1><div className="home-info-panel"><Icon name="notices" size={38} />{access === 'guest' ? <p>{text.mustLoginNotices}</p> : detailRows(text.noNotices)}{access === 'guest' && <button className="home-action" type="button" onClick={onRequireLogin}>{text.login}</button>}</div>
         </section>}
 
-        {section === 'process' && selectedProcess && <ProcessPage
-          process={selectedProcess}
+        {section === 'process' && current && <ProcessPage
+          process={current}
+          userId={userId}
           language={language}
           access={access}
           onBack={() => setSection(processOrigin)}
-          onDocuments={() => setSection('documents')}
+          onDocuments={() => { setDetailLoading(true); setSection('documents') }}
           onRequireLogin={onRequireLogin}
-          onProgressChanged={() => {
-            if (access === 'authenticated' && userId) {
-              void fetchStartedProcessIds(userId).then(setStartedIds).catch(() => setMyError(true))
-            }
-          }}
         />}
 
-        {section === 'documents' && selectedProcess && <section className="home-view home-inner-view">
+        {section === 'documents' && current && <section className="home-view home-inner-view">
           <button type="button" className="home-back-link" onClick={() => setSection('process')}><Icon name="back" size={19} />{text.back}</button>
-          <h1 className="home-process-heading">{selectedProcess.naziv}</h1>
-          <div className="home-info-panel"><Icon name="doc" size={34} /><p>{({ sl: 'Seznam dokumentov bomo dodali v naslednjem koraku.', en: 'The document list will be added next.', sr: 'Spisak dokumenata dodaćemo u sledećem koraku.', mk: 'Списокот на документи ќе го додадеме во следниот чекор.', bs: 'Spisak dokumenata dodat ćemo u sljedećem koraku.', cnr: 'Spisak dokumenata dodaćemo u sljedećem koraku.' } as const)[language]}</p></div>
+          <h1 className="home-process-heading">{current.naziv}</h1>
+          <div className="home-info-panel"><Icon name="doc" size={34} />{detailRows(({sl:'Ni dokumentov.',en:'No documents.',sr:'Nema dokumenata.',mk:'Нема документи.',bs:'Nema dokumenata.',cnr:'Nema dokumenata.'})[language])}</div>
         </section>}
       </div>
 

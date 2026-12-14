@@ -1,3 +1,4 @@
+import { contentLanguage } from '../services/common'
 import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent, type ReactNode } from 'react'
 import { supabase } from '../lib/supabase'
 import type { UserSignupMetadata } from '../types/database'
@@ -356,15 +357,13 @@ export default function AuthPage({ onContinue }: Props) {
   const [successMessage, setSuccessMessage] = useState('')
   const t = TRANSLATIONS[language]
 
-  // ER za zdaj nima tabele držav. Šifrant je opcijski; v vsakem primeru ponudimo samo 4 dogovorjene države.
   useEffect(() => {
-    const tableName = import.meta.env.VITE_COUNTRIES_TABLE as string | undefined
-    if (mode !== 'register' || !supabase || !tableName) return
+    if (mode !== 'register' || !supabase) return
     let cancelled = false
     void (async () => {
-      const { data, error } = await supabase.from(tableName).select('koda,naziv').order('naziv')
+      const { data, error } = await supabase.from('drzave').select('koda').in('koda', COUNTRY_CODES)
       if (cancelled || error || !Array.isArray(data)) return
-      const codes = data.map((item) => item.koda).filter((code): code is CountryCode => COUNTRY_CODES.includes(code))
+      const codes = data.map((item) => item.koda)
       if (codes.length > 0) setAvailableCountries(COUNTRY_CODES.filter((code) => codes.includes(code)))
     })()
     return () => { cancelled = true }
@@ -406,13 +405,11 @@ export default function AuthPage({ onContinue }: Props) {
         if (!country) throw new Error(t.missingCountry)
         if (password !== passwordRepeat) throw new Error(t.mismatch)
 
-        // Backend v dogovorjenem prožilcu ustvari public.users (id = auth.users.id).
-        // Metadata naj mapira v users.ime (preimenovan users.puno_ime), users.drzavljanstvo in users.jezik.
         const { data, error } = await supabase.auth.signUp({
           email: normalizedEmail,
           password,
           options: {
-            data: { ime: normalizedName, drzavljanstvo: country, jezik: language } satisfies UserSignupMetadata,
+            data: { puno_ime: normalizedName, drzavljanstvo: country, jezik: contentLanguage(language) } satisfies UserSignupMetadata,
           },
         })
         if (error) throw error

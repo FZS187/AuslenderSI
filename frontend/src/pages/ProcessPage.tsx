@@ -1,7 +1,7 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
 import type { Proces } from '../types/process'
-import type { KorakiSource, ProcesKorak } from '../types/step'
+import type { ProcesKorak } from '../types/step'
 import { fetchCompletedStepIds, fetchProcessSteps } from '../services/steps'
 import { saveStepCompletion } from '../services/processes'
 import '../process.css'
@@ -10,13 +10,13 @@ type Language = 'sl' | 'en' | 'sr' | 'mk' | 'bs' | 'cnr'
 type AccessMode = 'guest' | 'authenticated'
 
 type Props = {
+  userId: string | null
   process: Proces
   language: Language
   access: AccessMode
   onBack: () => void
   onDocuments: () => void
   onRequireLogin: () => void
-  onProgressChanged?: () => void
 }
 
 const translations = {
@@ -69,6 +69,15 @@ function Glyph({ name, size = 22 }: { name: string; size?: number }) {
   return <svg viewBox="0 0 24 24" width={size} height={size} fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{paths[name] ?? paths.paper}</svg>
 }
 
+// The seed uses inline emphasis and HTTPS links inside plain-text paragraphs.
+function guideText(value: string) {
+  return value.split(/(\*\*[^*\n]+\*\*|\[[^\]\n]+\]\(https:\/\/[^\s)]+\))/g).map((part, index) => {
+    if (part.startsWith('**') && part.endsWith('**')) return <strong key={index}>{part.slice(2, -2)}</strong>
+    const link = part.match(/^\[([^\]\n]+)\]\((https:\/\/[^\s)]+)\)$/)
+    return link ? <a key={index} href={link[2]} target="_blank" rel="noreferrer">{link[1]}</a> : part
+  })
+}
+
 function stepIcon(step: ProcesKorak, index: number): string {
   const token = `${step.korak.slug} ${step.korak.naziv}`.toLowerCase()
   if (token.includes('bank') || token.includes('racun') || token.includes('taks') || token.includes('plač')) return 'card'
@@ -78,29 +87,25 @@ function stepIcon(step: ProcesKorak, index: number): string {
   return index % 2 === 0 ? 'paper' : 'doc'
 }
 
-export default function ProcessPage({ process, language, access, onBack, onDocuments, onRequireLogin, onProgressChanged }: Props) {
+export default function ProcessPage({ process, language, access, onBack, onDocuments, onRequireLogin, userId }: Props) {
   const text = translations[language]
   const [steps, setSteps] = useState<ProcesKorak[]>([])
-  const [source, setSource] = useState<KorakiSource>('demo')
-  const [completedIds, setCompletedIds] = useState<number[]>([])
+  const [completedIds, setCompletedIds] = useState<string[]>([])
   const [loading, setLoading] = useState(true)
-  const [selectedId, setSelectedId] = useState<number | null>(null)
+  const [selectedId, setSelectedId] = useState<string | null>(null)
   const [loginNoticeOpen, setLoginNoticeOpen] = useState(false)
-  const [savingId, setSavingId] = useState<number | null>(null)
+  const [savingId, setSavingId] = useState<string | null>(null)
   const [error, setError] = useState('')
 
   useEffect(() => {
     let mounted = true
     void (async () => {
       try {
-        const result = await fetchProcessSteps(process.id, process.slug)
+        const rows = await fetchProcessSteps(process, language)
         if (!mounted) return
-        const completed = result.source === 'supabase' && access === 'authenticated'
-          ? await fetchCompletedStepIds(process.id)
-          : []
+        setSteps(rows)
+        const completed = userId ? await fetchCompletedStepIds(userId, rows) : []
         if (!mounted) return
-        setSteps(result.items)
-        setSource(result.source)
         setCompletedIds(completed)
         setError('')
       } catch {
@@ -110,7 +115,7 @@ export default function ProcessPage({ process, language, access, onBack, onDocum
       }
     })()
     return () => { mounted = false }
-  }, [process.id, process.slug, access, text.progressError])
+  }, [process, language, userId, text.progressError])
 
   useEffect(() => {
     if (selectedId === null && !loginNoticeOpen) return
@@ -125,21 +130,20 @@ export default function ProcessPage({ process, language, access, onBack, onDocum
 
   const selectedStep = steps.find((row) => row.korak_id === selectedId) ?? null
   const nextUnfinished = steps.findIndex((row) => !completedIds.includes(row.korak_id))
-  const isComplete = (id: number) => completedIds.includes(id)
+  const isComplete = (id: string) => completedIds.includes(id)
 
   async function toggleCompletion(row: ProcesKorak) {
     if (access === 'guest') { setLoginNoticeOpen(true); return }
     if (savingId !== null) return
-    if (source !== 'supabase') { setError(text.error); return }
+    if (!userId) { setError(text.error); return }
     const next = !isComplete(row.korak_id)
     setError('')
     setSavingId(row.korak_id)
     try {
-      await saveStepCompletion(process.id, row.korak_id, next)
+      await saveStepCompletion(userId, process.id, row.korak_id, next)
       setCompletedIds((previous) => next
         ? [...previous, row.korak_id]
         : previous.filter((id) => id !== row.korak_id))
-      onProgressChanged?.()
     } catch {
       setError(text.error)
     } finally {
@@ -167,7 +171,7 @@ export default function ProcessPage({ process, language, access, onBack, onDocum
             const done = isComplete(row.korak_id)
             const current = !done && nextUnfinished === index
             const status = done ? 'done' : current ? 'current' : 'pending'
-            return <div key={`${row.proces_id}-${row.korak_id}`} className={`process-roadmap-row process-roadmap-row--${index % 2 === 0 ? 'right' : 'left'}`}>
+            return <div key={`${process.id}-${row.korak_id}`} className={`process-roadmap-row process-roadmap-row--${index % 2 === 0 ? 'right' : 'left'}`}>
               {index < steps.length - 1 && <svg className={`process-roadmap-connector${done && isComplete(steps[index + 1].korak_id) ? ' process-roadmap-connector--done' : ''}`} viewBox="0 0 100 70" preserveAspectRatio="none" aria-hidden="true">
                 <path d={index % 2 === 0 ? 'M78 0 C85 35 23 25 22 70' : 'M22 0 C15 35 77 25 78 70'} />
               </svg>}
@@ -214,7 +218,7 @@ export default function ProcessPage({ process, language, access, onBack, onDocum
             <>
               <h2 id="process-modal-title">{selectedStep.korak.naziv}</h2>
               {selectedStep.korak.kratak_opis && <p className="process-modal-short">{selectedStep.korak.kratak_opis}</p>}
-              {selectedStep.korak.detaljan_opis && selectedStep.korak.detaljan_opis !== selectedStep.korak.kratak_opis && <div className="process-modal-description">{selectedStep.korak.detaljan_opis}</div>}
+              {selectedStep.korak.detaljan_opis && selectedStep.korak.detaljan_opis !== selectedStep.korak.kratak_opis && <div className="process-modal-description">{guideText(selectedStep.korak.detaljan_opis)}</div>}
               <label className="process-completion-row">
                 <input type="checkbox" checked={isComplete(selectedStep.korak_id)}
                   disabled={savingId !== null}

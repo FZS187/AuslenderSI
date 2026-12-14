@@ -1,71 +1,54 @@
-import { supabase } from '../lib/supabase'
-import { demoStepsForProcess } from '../data/demoSteps'
-import type { Korak, KorakiResult, ProcesKorak } from '../types/step'
+import type { Proces } from '../types/process'
+import type { ProcesKorak } from '../types/step'
+import { db, field, translated } from './common'
 
-// Supabase PostgREST vrne korak pri povezavi mnogo-proti-ena običajno kot objekt.
-// Normalizacija podpira tudi polje z enim elementom.
-function parseJoinedStep(value: unknown): Korak | null {
-  const item = Array.isArray(value) ? value[0] : value
-  if (!item || typeof item !== 'object') return null
-  const record = item as Record<string, unknown>
-  if (typeof record.id !== 'number' || typeof record.naziv !== 'string') return null
-  return {
-    id: record.id,
-    slug: typeof record.slug === 'string' ? record.slug : '',
-    naziv: record.naziv,
-    kratak_opis: typeof record.kratak_opis === 'string' ? record.kratak_opis : null,
-    detaljan_opis: typeof record.detaljan_opis === 'string' ? record.detaljan_opis : null,
-  }
-}
-
-/**
- * ER: public.proces_korak (proces_id, korak_id, redosled, obavezan)
- *     -> public.korak (id, slug, naziv, kratak_opis, detaljan_opis).
- * Ustrezna FK-povezava mora biti v Supabase shemi; RLS dovoljuje javno branje.
- */
-export async function fetchProcessSteps(procesId: number, procesSlug: string): Promise<KorakiResult> {
-  const demo = (): KorakiResult => ({ items: demoStepsForProcess(procesId, procesSlug), source: 'demo' })
-  if (!supabase) return demo()
-
-  try {
-    const { data, error } = await supabase
-      .from('proces_korak')
-      .select('proces_id, korak_id, redosled, obavezan, korak(id, slug, naziv, kratak_opis, detaljan_opis)')
-      .eq('proces_id', procesId)
-      .order('redosled', { ascending: true })
-
-    if (error || !data?.length) return demo()
-
-    const result: ProcesKorak[] = []
-    for (const raw of data) {
-      const joined = parseJoinedStep(raw.korak)
-      if (!joined) return demo()
-      result.push({
-        proces_id: Number(raw.proces_id),
-        korak_id: Number(raw.korak_id),
-        redosled: Number(raw.redosled),
-        obavezan: Boolean(raw.obavezan),
-        korak: joined,
-      })
+export async function fetchProcessSteps(
+  process: Pick<Proces, 'id' | 'group'>,
+  lang: string,
+): Promise<ProcesKorak[]> {
+  const { data } = await db()
+    .from('koraki')
+    .select('id,naziv,opis')
+    .eq('postopek_id', process.id)
+    .in('ciljna_skupina', ['ALL', process.group])
+    .order('vrstni_red')
+    .throwOnError()
+  return data.map((row) => {
+    const meta = field(row.opis, '_meta')
+    const required = field(meta, 'required')
+    const sources = field(meta, 'sources')
+    return {
+      korak_id: row.id,
+      obavezan: typeof required === 'boolean' ? required : undefined,
+      korak: {
+        slug: String(field(meta, 'slug') ?? ''),
+        naziv: translated(row.naziv, lang),
+        kratak_opis: translated(field(meta, 'summary'), lang),
+        detaljan_opis: translated(row.opis, lang),
+        sources: Array.isArray(sources)
+          ? sources.flatMap((source) => {
+              const url = field(source, 'url')
+              return typeof url === 'string' && url.startsWith('https://')
+                ? [{ url, title: String(field(source, 'title') ?? url) }]
+                : []
+            })
+          : [],
+      },
     }
-    return { items: result, source: 'supabase' }
-  } catch {
-    return demo()
-  }
+  })
 }
 
-/** Dokler ni prijave in pravih vrstic v bazi, uporabnikov napredek ni ponarejen. */
-export async function fetchCompletedStepIds(procesId: number): Promise<number[]> {
-  if (!supabase) return []
-  const { data: { user }, error: authError } = await supabase.auth.getUser()
-  if (authError || !user) return []
-
-  const { data, error } = await supabase
-    .from('user_korak')
+export async function fetchCompletedStepIds(user: string, steps: ProcesKorak[]) {
+  if (!steps.length) return []
+  const { data } = await db()
+    .from('uporabnik_koraki')
     .select('korak_id')
-    .eq('user_id', user.id)
-    .eq('proces_id', procesId)
-    .eq('zavrsen', true)
-  if (error) throw new Error('Napredka ni mogoče naložiti.')
-  return (data ?? []).map((row) => Number(row.korak_id))
+    .eq('uporabnik_id', user)
+    .in(
+      'korak_id',
+      steps.map((step) => step.korak_id),
+    )
+    .eq('opravljeno', true)
+    .throwOnError()
+  return data.map((row) => row.korak_id)
 }

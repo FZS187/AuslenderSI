@@ -1,62 +1,53 @@
-import { supabase } from '../lib/supabase'
-import { demoProcesses } from '../data/demoProcesses'
-import type { Proces, ProcesResult } from '../types/process'
+import { db, translated } from './common'
+import type { Group, Proces } from '../types/process'
+import type { Tables } from '../types/supabase'
 
-/**
- * Enotna vstopna točka za katalog. Ko je Supabase na voljo in vsebuje
- * aktivne procese, se podatki berejo iz public.proces.
- * Dokler baza še ni pripravljena, se uporabi začasen demo katalog.
- */
-export async function fetchProcesses(): Promise<ProcesResult> {
-  if (!supabase) return { items: demoProcesses, source: 'demo' }
-
-  try {
-    const { data, error } = await supabase
-      .from('proces')
-      .select('id, slug, naziv, opis, tip_drzavljanstva, aktivan')
-      .eq('aktivan', true)
-      .order('id', { ascending: true })
-
-    if (error || !data || data.length === 0) return { items: demoProcesses, source: 'demo' }
-    return { items: data as Proces[], source: 'supabase' }
-  } catch {
-    return { items: demoProcesses, source: 'demo' }
+function process(row: Tables<'postopki'>, language: string, group: Group): Proces {
+  return {
+    id: row.id,
+    slug: row.koda,
+    naziv: translated(row.naziv, language),
+    group: row.ciljna_skupina === 'ALL' ? group : row.ciljna_skupina === 'EU' ? 'EU' : 'NON_EU',
   }
 }
 
-/**
- * ER trenutno nima tabele user_proces. Začet postopek je zato tisti,
- * ki ima vsaj en zapis o napredku v public.user_korak.
- * Ne ustvarjamo izmišljenih uporabniških podatkov.
- */
-export async function fetchStartedProcessIds(userId: string): Promise<number[]> {
-  if (!supabase) return []
-  const { data, error } = await supabase
-    .from('user_korak')
-    .select('proces_id')
-    .eq('user_id', userId)
-    .eq('zavrsen', true)
-  if (error) throw new Error('Napredka trenutno ni mogoče naložiti.')
-  return [...new Set((data ?? []).map((row) => Number(row.proces_id)))]
+export async function fetchCatalog(language: string, authenticated: boolean) {
+  const profile = authenticated
+    ? (await db().from('uporabniki')
+        .select('id,email,puno_ime,drzavljanstvo,drzavljanstvo_tip')
+        .single().throwOnError()).data
+    : null
+  const group: Group = profile?.drzavljanstvo_tip === 'EU' ? 'EU' : 'NON_EU'
+  // Guests have no country selector. Show every published guide.
+  const { data } = profile?.drzavljanstvo
+    ? await db().rpc('katalog_postopkov', { drzavljanstvo: profile.drzavljanstvo }).throwOnError()
+    : await db().from('postopki').select('*').eq('aktiven', true).order('vrstni_red').order('koda').throwOnError()
+  return { profile, group, items: data.map(row => process(row, language, group)) }
 }
 
-/**
- * Shrani uporabnikov napredek. Pokliči iz bodočega zaslona korakov,
- * ko uporabnik označi ali odznači korak. Uporablja obstoječi sestavljeni PK
- * (user_id, proces_id, korak_id); nova tabela ni potrebna.
- * Funkcija zahteva prijavljeno sejo in konfiguriran Supabase.
- */
-export async function saveStepCompletion(procesId: number, korakId: number, completed: boolean): Promise<void> {
-  if (!supabase) throw new Error('Baza podatkov še ni povezana.')
-  const { data: { user }, error: authError } = await supabase.auth.getUser()
-  if (authError || !user) throw new Error('Za shranjevanje napredka se morate prijaviti.')
+export async function myProcesses(language: string, group: Group, user: string) {
+  const { data } = await db()
+    .from('uporabnik_postopki')
+    .select('postopki(*)')
+    .eq('uporabnik_id', user)
+    .throwOnError()
+  return data.flatMap(({ postopki }) => (postopki ? [process(postopki, language, group)] : []))
+}
 
-  const { error } = await supabase.from('user_korak').upsert({
-    user_id: user.id,
-    proces_id: procesId,
-    korak_id: korakId,
-    zavrsen: completed,
-    zavrsen_at: completed ? new Date().toISOString() : null,
-  }, { onConflict: 'user_id,proces_id,korak_id' })
-  if (error) throw new Error('Napredka ni mogoče shraniti.')
+export async function enroll(user: string, id: string) {
+  await db()
+    .from('uporabnik_postopki')
+    .upsert(
+      { uporabnik_id: user, postopek_id: id },
+      { onConflict: 'uporabnik_id,postopek_id', ignoreDuplicates: true },
+    )
+    .throwOnError()
+}
+
+export async function saveStepCompletion(user: string, id: string, step: string, done: boolean) {
+  await enroll(user, id)
+  await db()
+    .from('uporabnik_koraki')
+    .upsert({ uporabnik_id: user, korak_id: step, opravljeno: done }, { onConflict: 'uporabnik_id,korak_id' })
+    .throwOnError()
 }
