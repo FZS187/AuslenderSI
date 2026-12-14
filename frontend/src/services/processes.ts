@@ -25,10 +25,8 @@ export async function fetchProcesses(): Promise<ProcesResult> {
 }
 
 /**
- * Brez dodatne tabele user_proces: postopek se prikaže v »Moji postopki«,
- * ko ima prijavljeni uporabnik vsaj en zaključen korak (zavrsen=true)
- * v public.user_korak.
- * proces.aktivan označuje razpoložljivost postopka v katalogu, ne stanja uporabnika.
+ * ER trenutno nima tabele user_proces. Začet postopek je zato tisti,
+ * ki ima vsaj en zapis o napredku v public.user_korak.
  * Ne ustvarjamo izmišljenih uporabniških podatkov.
  */
 export async function fetchStartedProcessIds(userId: string): Promise<number[]> {

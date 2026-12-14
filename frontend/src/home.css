@@ -46,8 +46,9 @@
   z-index: -1;
   pointer-events: none;
 }
-.home-header-top { display: flex; align-items: center; justify-content: space-between; gap: 7px; }
-.home-header-actions { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.home-header-top { display: flex; align-items: center; justify-content: space-between; gap: 7px; min-width: 0; }
+/* Jezik in profil sta vedno v isti vrstici, tudi na ozkih telefonih. */
+.home-header-actions { display: flex; align-items: center; justify-content: flex-end; gap: 7px; flex: none; min-width: 0; }
 .home-brand {
   border: 0; background: transparent; padding: 0; cursor: pointer;
   display: inline-flex; gap: 8px; align-items: center;
@@ -63,15 +64,15 @@
 .home-language-menu { right: 0; top: calc(100% + 8px); }
 .home-profile-button {
   display: inline-flex; flex-direction: column; align-items: center; justify-content: center;
-  gap: 2px; max-width: 87px; min-width: 42px;
+  gap: 2px; max-width: 118px; min-width: 66px;
   background: transparent; border: 0; color: white; cursor: pointer;
   padding: 0 2px; text-align: center;
 }
-.home-header-profile { position: relative; z-index: 8; flex: none; }
+.home-header-profile { position: relative; z-index: 19; flex: none; }
 .home-avatar { height: 23px; width: 23px; border: 1px solid #ffffffad; background: #ffffff19; border-radius: 50%; display: grid; place-items: center; }
 .home-profile-name { font-size: 11px; line-height: 1.15; font-weight: 650; max-width: 114px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .home-profile-menu {
-  position: absolute; top: calc(100% + 10px); right: 0; min-width: 165px; max-width: 245px;
+  position: absolute; top: calc(100% + 9px); right: 0; min-width: 165px; max-width: 245px;
   padding: 9px; border-radius: 15px; background: white; border: 1px solid #d6e3f2;
   color: #0d2b54; box-shadow: 0 11px 26px #0f365c35;
 }
@@ -109,7 +110,6 @@
 .home-process-icon--renewal { background: #ffebde; }
 .home-process-icon--bank { background: #e2edff; }
 .home-process-name { line-height: 1.32; font-size: 15px; font-weight: 750; flex: 1; }
-.home-demo-label { font-size: 11px; color: #7a8aa0; text-align: right; margin: 10px 0 0; }
 .home-state { padding: 26px 0; font-size: 14px; color: #667996; }
 .home-bottom-nav {
   min-height: 79px;
@@ -147,15 +147,18 @@
   .home-header { flex-basis: 135px; height: 135px; padding: 30px 19px 10px; }
   .home-header-shape { height: 174px; }
   .home-header-actions { gap: 6px; }
+  .home-profile-button { min-width: 46px; max-width: 62px; }
+  .home-profile-name { max-width: 62px; }
   .home-hero { flex-basis: 175px; }
 }
 @media (max-width: 375px) {
   .home-header { padding-inline: 14px; }
   .home-header-actions { gap: 4px; }
-  .home-profile-name { max-width: 50px; font-size: 9px; }
+  .home-profile-button { min-width: 41px; max-width: 49px; }
+  .home-profile-name { max-width: 49px; }
   .home-brand-mark { width: 35px; }
   .home-brand { gap: 5px; font-size: 16px; }
-  .home-lang-trigger { min-width: 77px; padding-inline: 8px; gap: 5px; }
+  .home-lang-trigger { min-width: 85px; padding-inline: 8px; gap: 5px; }
   .home-flag { width: 24px; height: 24px; }
   .home-view { padding-inline: 18px; }
   .home-process-icon { flex-basis: 47px; height: 47px; width: 47px; }
@@ -163,11 +166,3 @@
   .home-nav-label { font-size: 9px; }
 }
 @media (prefers-reduced-motion: reduce) { .home-process-card { transition: none; } }
-
-@media (max-width: 395px) {
-  .home-brand-mark { width: 30px; height: 26px; }
-  .home-brand { font-size: 15px; gap: 4px; }
-  .home-lang-trigger { min-width: 68px; height: 36px; }
-  .home-profile-button { min-width: 36px; }
-  .home-header { padding-inline: 12px; }
-  }

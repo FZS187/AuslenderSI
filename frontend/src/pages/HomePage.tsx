@@ -1,13 +1,14 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { supabase } from '../lib/supabase'
 import { fetchProcesses, fetchStartedProcessIds } from '../services/processes'
-import type { Proces, ProcesSource } from '../types/process'
+import type { Proces } from '../types/process'
+import ProcessPage from './ProcessPage'
 import '../auth.css'
 import '../home.css'
 
 type AccessMode = 'guest' | 'authenticated'
 type Language = 'sl' | 'en' | 'sr' | 'mk' | 'bs' | 'cnr'
-type Section = 'home' | 'my' | 'assistant' | 'notifications' | 'process'
+type Section = 'home' | 'my' | 'assistant' | 'notifications' | 'process' | 'documents'
 type ProcessIconType = 'permit' | 'renewal' | 'bank'
 type Props = {
   access: AccessMode
@@ -54,6 +55,7 @@ function Icon({ name, size = 23 }: { name: string; size?: number }) {
     chevron: <path d="m9 5 7 7-7 7" />,
     back: <><path d="m14 5-7 7 7 7M7 12h14" /></>,
     logout: <><path d="M9 4H5v16h4M13 8l5 4-5 4M8 12h10" /></>,
+    doc: <><path d="M5 2h10l4 4v16H5zM15 2v5h5M8 11h8M8 15h8" /></>,
   }
   return <svg width={size} height={size} viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" fill="none" aria-hidden="true">{shapes[name] ?? shapes.permit}</svg>
 }
@@ -119,9 +121,9 @@ function typeForProcess(proces: Proces, index: number): ProcessIconType {
 export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
   const [section, setSection] = useState<Section>('home')
   const [selectedProcess, setSelectedProcess] = useState<Proces | null>(null)
+  const [processOrigin, setProcessOrigin] = useState<'home' | 'my'>('home')
   const [processes, setProcesses] = useState<Proces[]>([])
-  const [source, setSource] = useState<ProcesSource>('demo')
-  const [busy, setBusy] = useState(true)
+    const [busy, setBusy] = useState(true)
   const [language, setLanguage] = useState<Language>(getStoredLanguage)
   const [displayName, setDisplayName] = useState('')
   const [email, setEmail] = useState('')
@@ -137,7 +139,6 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
     void fetchProcesses().then((result) => {
       if (!mounted) return
       setProcesses(result.items)
-      setSource(result.source)
     }).finally(() => { if (mounted) setBusy(false) })
     return () => { mounted = false }
   }, [])
@@ -179,6 +180,7 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
   }
 
   function openProcess(process: Proces) {
+    setProcessOrigin(section === 'my' ? 'my' : 'home')
     setSelectedProcess(process)
     setSection('process')
   }
@@ -194,7 +196,7 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
   }
 
   return <main className="home-page" lang={language === 'cnr' ? 'sr' : language}>
-    <div className="home-shell">
+    <div className={`home-shell${section === 'process' || section === 'documents' ? ' home-shell--process' : ''}`}>
       <header className="home-header">
         <svg className="home-header-shape" viewBox="0 0 430 185" preserveAspectRatio="none" aria-hidden="true">
           <defs><linearGradient id="home-header-gradient" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#245b8e" /><stop offset="1" stopColor="#17486f" /></linearGradient></defs>
@@ -223,11 +225,10 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
         {section === 'home' && <section className="home-view">
           <h1>{text.choose}</h1>
           {busy ? <p className="home-state" role="status">{text.loading}</p> : processCards(processes)}
-          {source === 'demo' && !busy && <p className="home-demo-label">{text.demo}</p>}
         </section>}
 
         {section === 'my' && <section className="home-view home-inner-view">
-          <h1>{text.my}</h1><p className="home-subtitle">{text.mySubtitle}</p>
+          <h1>{text.my}</h1>
           {access === 'guest' ? <div className="home-info-panel"><Icon name="my" size={35} /><p>{text.mustLogin}</p><button type="button" className="home-action" onClick={onRequireLogin}>{text.login}</button></div>
             : myLoading ? <p className="home-state" role="status">{text.loading}</p>
             : myError ? <div className="home-info-panel"><p>{text.processError}</p><button type="button" onClick={() => openSection('home')} className="home-action">{text.retry}</button></div>
@@ -236,23 +237,37 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
         </section>}
 
         {section === 'assistant' && <section className="home-view home-inner-view">
-          <h1>{text.aiTitle}</h1><div className="home-info-panel"><Icon name="ai" size={42} /><p>{text.aiSoon}</p><small>{text.soon}</small></div>
+          <h1>{text.aiTitle}</h1><div className="home-info-panel"><Icon name="ai" size={42} /><p>{text.aiSoon}</p></div>
         </section>}
 
         {section === 'notifications' && <section className="home-view home-inner-view">
           <h1>{text.noticesTitle}</h1><div className="home-info-panel"><Icon name="notices" size={38} /><p>{access === 'guest' ? text.mustLoginNotices : text.noNotices}</p>{access === 'guest' && <button className="home-action" type="button" onClick={onRequireLogin}>{text.login}</button>}</div>
         </section>}
 
-        {section === 'process' && selectedProcess && <section className="home-view home-inner-view">
-          <button type="button" className="home-back-link" onClick={() => openSection('home')}><Icon name="back" size={19} />{text.back}</button>
+        {section === 'process' && selectedProcess && <ProcessPage
+          process={selectedProcess}
+          language={language}
+          access={access}
+          onBack={() => setSection(processOrigin)}
+          onDocuments={() => setSection('documents')}
+          onRequireLogin={onRequireLogin}
+          onProgressChanged={() => {
+            if (access === 'authenticated' && userId) {
+              void fetchStartedProcessIds(userId).then(setStartedIds).catch(() => setMyError(true))
+            }
+          }}
+        />}
+
+        {section === 'documents' && selectedProcess && <section className="home-view home-inner-view">
+          <button type="button" className="home-back-link" onClick={() => setSection('process')}><Icon name="back" size={19} />{text.back}</button>
           <h1 className="home-process-heading">{selectedProcess.naziv}</h1>
-          <div className="home-info-panel"><Icon name="my" size={34} /><p>{text.introProcess}</p><small>{text.soon}</small></div>
+          <div className="home-info-panel"><Icon name="doc" size={34} /><p>{({ sl: 'Seznam dokumentov bomo dodali v naslednjem koraku.', en: 'The document list will be added next.', sr: 'Spisak dokumenata dodaćemo u sledećem koraku.', mk: 'Списокот на документи ќе го додадеме во следниот чекор.', bs: 'Spisak dokumenata dodat ćemo u sljedećem koraku.', cnr: 'Spisak dokumenata dodaćemo u sljedećem koraku.' } as const)[language]}</p></div>
         </section>}
       </div>
 
       <nav className="home-bottom-nav" aria-label="Glavna navigacija">
         {([['home', 'home', text.home], ['my', 'my', text.my], ['assistant', 'ai', text.ai], ['notifications', 'notices', text.notices]] as const).map(([key, icon, label]) => (
-          <button key={key} type="button" className={`home-nav-item${section === key || (section === 'process' && key === 'home') ? ' home-nav-item--active' : ''}`} aria-current={section === key ? 'page' : undefined} onClick={() => openSection(key)}>
+          <button key={key} type="button" className={`home-nav-item${section === key || ((section === 'process' || section === 'documents') && key === processOrigin) ? ' home-nav-item--active' : ''}`} aria-current={section === key ? 'page' : undefined} onClick={() => openSection(key)}>
             <span className="home-nav-icon"><Icon name={icon} size={24} /></span><span className="home-nav-label">{label}</span>
           </button>
         ))}

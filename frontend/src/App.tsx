@@ -29,7 +29,7 @@ export default function App() {
 
     const { data: { subscription } } = supabase.auth.onAuthStateChange((_event, session) => {
       if (session) setAccess('authenticated')
-      else setAccess((previous: AccessMode | null) => previous === 'authenticated' ? null : previous)
+      else setAccess((previous) => previous === 'authenticated' ? null : previous)
     })
 
     return () => {
