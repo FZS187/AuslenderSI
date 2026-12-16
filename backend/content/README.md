@@ -34,6 +34,18 @@ python -B -m unittest discover -s backend/content -v
 
 Use only `--output` to regenerate the file offline. The project seed contains all published guides. Other SQL paths export the specified guide only. Use only `--apply-local` to update the specified guide in the running database. A failed database import rolls back the transaction. When both flags are given manually the snapshot is written before the import. Drafts support preview only.
 
+## Import tests
+
+Run the Python unit tests from the repository root with `python -B -m unittest discover -s backend/content -v`.
+To include the integration test, start local Supabase with the current migrations and run this in PowerShell.
+
+```powershell
+$env:RUN_LOCAL_SUPABASE_TESTS = '1'
+python -B -m unittest discover -s backend/content -v
+```
+
+In Linux CI, set `RUN_LOCAL_SUPABASE_TESTS=1` for the same test command after starting the local stack. The integration test uses the local importer and a transaction that rolls back its temporary guide, account and progress. It checks catalog IDs, checklist and role links, enrollment, and step and document progress, including timestamps and the validity date, after identical and edited Markdown imports.
+
 ## Content rules
 
 - Keep process codes, step slugs and document slugs stable. Step IDs depend on the process and slug. Document slugs identify shared documents across procedures. Use identical shared descriptions for the same slug. Repeated definitions in one guide must agree.
