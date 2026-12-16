@@ -3,6 +3,17 @@
   "target": "NON_EU",
   "status": "published",
   "order": 1,
+  "checklist": [
+    "study-permit-form-11-1",
+    "identity-photo",
+    "passport",
+    "health-insurance",
+    "means-of-support",
+    "criminal-record",
+    "study-admission",
+    "additional-evidence",
+    "right-to-reside-at-address"
+  ],
   "title": {
     "sl": "Prvo dovoljenje za začasno prebivanje zaradi študija",
     "en": "First temporary residence permit for studies",

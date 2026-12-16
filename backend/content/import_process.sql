@@ -1,86 +1,95 @@
--- Upserts the validated catalog rows in one PostgreSQL transaction.
--- Applies an AuslenderSI process bundle to the active Supabase schema.
-begin;
-set local standard_conforming_strings = on;
-
+-- Imports one validated guide atomically. Generated seed data comes from process.json and Markdown.
+-- Used by the AuslenderSI Python importer and local Supabase initialization.
 do $import$
 declare
     content jsonb := '__PROCESS_JSON__'::jsonb;
     process_id uuid;
     step record;
-    document record;
+    doc record;
+    doc_id uuid;
+    link jsonb;
+    document_ids jsonb := '{}';
 begin
-    insert into public.postopki (koda, naziv, opis, vrstni_red)
-    values (content->>'koda', content->'naziv', content->'opis', (content->>'vrstni_red')::integer)
+    insert into public.postopki as p (koda, naziv, opis, vrstni_red, ciljna_skupina, drzava_koda, aktiven)
+    values (content->>'koda', content->'naziv', content->'opis', (content->>'vrstni_red')::integer,
+            content->>'ciljna_skupina', content->>'drzava_koda', true)
     on conflict (koda) do update
-        set naziv = excluded.naziv, opis = excluded.opis, vrstni_red = excluded.vrstni_red
+        set naziv = p.naziv || excluded.naziv, opis = p.opis || excluded.opis,
+            vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina,
+            drzava_koda = excluded.drzava_koda, aktiven = true
     returning id into process_id;
 
-    for step in
-        select * from jsonb_to_recordset(content->'steps') as
-            data(id uuid, naziv jsonb, opis jsonb, vrstni_red integer, ciljna_skupina text, documents jsonb)
-    loop
-        if exists (
-            select 1 from public.koraki existing
-            where existing.postopek_id = process_id
-              and (
-                  existing.vrstni_red = step.vrstni_red
-                  or existing.opis#>>'{_meta,slug}' = step.opis#>>'{_meta,slug}'
-              )
-              and not exists (
-                  select 1 from jsonb_array_elements(content->'steps') imported
-                  where (imported->>'id')::uuid = existing.id
-              )
-        ) then
-            raise exception 'An existing step conflicts with step %', step.opis#>>'{_meta,slug}';
-        end if;
+    -- Never mix an unrelated demo or a renamed step with an existing user's guide.
+    if exists (
+        select 1 from public.koraki k where k.postopek_id = process_id
+        and not exists (select 1 from jsonb_array_elements(content->'steps') s
+                        where (s->>'id')::uuid = k.id)
+    ) then
+        raise exception 'Unmanaged steps in %. Review existing data before importing.', content->>'koda';
+    end if;
 
-        insert into public.koraki (id, postopek_id, naziv, opis, vrstni_red, ciljna_skupina)
+    -- Resolve old step-scoped UUIDs by slug. New documents have a shared, step-independent UUID.
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := coalesce(
+            (select d.id from public.dokumenti d where d.podroben_opis#>>'{_meta,slug}' = doc.key),
+            (doc.value->>'id')::uuid
+        );
+        document_ids := document_ids || jsonb_build_object(doc.key, doc_id);
+    end loop;
+    if exists (
+        select 1 from public.postopek_dokumenti pd
+        where pd.postopek_id = process_id
+          and not exists (select 1 from jsonb_each_text(document_ids) item where item.value::uuid = pd.dokument_id)
+    ) then
+        raise exception 'Unmanaged documents in %. Review existing links before importing.', content->>'koda';
+    end if;
+
+    -- Clear positions first so checklist items can swap places without a uniqueness conflict.
+    update public.postopek_dokumenti set polozaj_na_seznamu = null where postopek_id = process_id;
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := (document_ids->>doc.key)::uuid;
+        insert into public.dokumenti as d
+            (id, naziv, kratek_opis, podroben_opis, pristojna_ustanova, obrazec_url)
+        values (doc_id, doc.value->'naziv', doc.value->'kratek_opis', doc.value->'podroben_opis',
+                doc.value->'pristojna_ustanova', doc.value->>'obrazec_url')
+        on conflict (id) do update
+            set naziv = d.naziv || excluded.naziv, kratek_opis = d.kratek_opis || excluded.kratek_opis,
+                podroben_opis = d.podroben_opis || excluded.podroben_opis,
+                pristojna_ustanova = d.pristojna_ustanova || excluded.pristojna_ustanova,
+                obrazec_url = excluded.obrazec_url
+            where d.podroben_opis#>>'{_meta,slug}' = doc.key;
+        if not found then
+            raise exception 'Conflicting document ID for %', doc.key;
+        end if;
+        insert into public.postopek_dokumenti (postopek_id, dokument_id, polozaj_na_seznamu)
+        values (process_id, doc_id, (doc.value->>'polozaj_na_seznamu')::smallint)
+        on conflict (postopek_id, dokument_id) do update
+            set polozaj_na_seznamu = excluded.polozaj_na_seznamu;
+    end loop;
+
+    for step in select * from jsonb_to_recordset(content->'steps')
+        as data(id uuid, naziv jsonb, opis jsonb, vrstni_red integer, ciljna_skupina text)
+    loop
+        insert into public.koraki as k (id, postopek_id, naziv, opis, vrstni_red, ciljna_skupina)
         values (step.id, process_id, step.naziv, step.opis, step.vrstni_red, step.ciljna_skupina)
         on conflict (id) do update
-            set naziv = excluded.naziv, opis = excluded.opis,
+            set naziv = k.naziv || excluded.naziv, opis = k.opis || excluded.opis,
                 vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina
-            where koraki.postopek_id = excluded.postopek_id;
+            where k.postopek_id = process_id;
         if not found then
             raise exception 'Step % belongs to another process', step.id;
         end if;
 
-        for document in
-            select * from jsonb_to_recordset(step.documents) as
-                data(id uuid, naziv jsonb, kratek_opis jsonb, podroben_opis jsonb,
-                     pristojna_ustanova jsonb, obrazec_url text, ciljna_skupina text)
+        -- Replace only this step's role links, including placeholder roles from the catalog migration.
+        delete from public.korak_dokumenti where postopek_id = process_id and korak_id = step.id;
+        for link in select value from jsonb_array_elements(step.opis#>'{_meta,documents}')
         loop
-            if exists (
-                select 1 from public.dokumenti existing
-                where existing.postopek_id = process_id and existing.korak_id = step.id
-                  and existing.id <> document.id
-                  and (
-                      existing.obrazec_url = document.obrazec_url
-                      or existing.podroben_opis#>>'{_meta,slug}' = document.podroben_opis#>>'{_meta,slug}'
-                  )
-            ) then
-                raise exception 'An existing document conflicts with document %', document.podroben_opis#>>'{_meta,slug}';
-            end if;
-
-            insert into public.dokumenti (
-                id, postopek_id, korak_id, naziv, kratek_opis, podroben_opis,
-                pristojna_ustanova, obrazec_url, ciljna_skupina
-            )
-            values (
-                document.id, process_id, step.id, document.naziv, document.kratek_opis,
-                document.podroben_opis, document.pristojna_ustanova, document.obrazec_url, document.ciljna_skupina
-            )
-            on conflict (id) do update
-                set naziv = excluded.naziv, kratek_opis = excluded.kratek_opis,
-                    podroben_opis = excluded.podroben_opis, pristojna_ustanova = excluded.pristojna_ustanova,
-                    obrazec_url = excluded.obrazec_url, ciljna_skupina = excluded.ciljna_skupina
-                where dokumenti.postopek_id = excluded.postopek_id and dokumenti.korak_id = excluded.korak_id;
-            if not found then
-                raise exception 'Document % belongs to another process or step', document.id;
-            end if;
+            insert into public.korak_dokumenti (postopek_id, korak_id, dokument_id, vloga, obvezen)
+            select process_id, step.id, (document_ids->>(link->>'slug'))::uuid, role, link->>'requirement' = 'required'
+            from jsonb_array_elements_text(link->'roles') as roles(role);
         end loop;
     end loop;
 end
 $import$;
-
-commit;

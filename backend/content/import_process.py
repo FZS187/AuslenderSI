@@ -4,6 +4,7 @@
 import argparse
 import json
 import re
+import subprocess
 from pathlib import Path
 from urllib.parse import urlsplit
 from uuid import NAMESPACE_URL, uuid5
@@ -64,7 +65,7 @@ def read_markdown(files, folder):
     return localized(markdown, "step Markdown text")
 
 
-def prepare_document(document, code, step_slug, target, position):
+def prepare_document(document):
     slug = identifier(document["slug"], "document slug")
     title = localized(document["title"], f"{slug} title")
     summary = localized(document["summary"], f"{slug} summary")
@@ -82,23 +83,21 @@ def prepare_document(document, code, step_slug, target, position):
     if url is not None or "za_preuzimanje" in roles:
         https_url(url, f"{slug} download URL")
     return {
-        "id": catalog_id(code, "step", step_slug, "document", slug),
+        "id": catalog_id("document", slug),
         "naziv": title,
         "kratek_opis": summary,
         "podroben_opis": {
             **details,
-            "_meta": {
-                "slug": slug, "type": document["type"], "roles": roles,
-                "requirement": requirement, "condition": condition, "order": position,
-            },
+            "_meta": {"slug": slug, "type": document["type"]},
         },
         "pristojna_ustanova": authority,
         "obrazec_url": url,
-        "ciljna_skupina": target,
+    }, {
+        "slug": slug, "roles": roles, "requirement": requirement, "condition": condition,
     }
 
 
-def prepare_step(step, folder, code, target):
+def prepare_step(step, folder, code, target, catalog):
     slug = identifier(step["slug"], "step slug")
     markdown = read_markdown(step["markdown"], folder)
     title = localized(step["title"], f"{slug} title")
@@ -113,23 +112,23 @@ def prepare_step(step, folder, code, target):
     unique([source["url"] for source in sources], f"{slug} source URLs")
 
     require(isinstance(step["documents"], list), f"{slug} documents")
-    documents = [
-        prepare_document(document, code, slug, target, position)
-        for position, document in enumerate(step["documents"], start=1)
-    ]
-    unique([document["id"] for document in documents], f"{slug} document slugs")
-    unique([document["obrazec_url"] for document in documents if document["obrazec_url"]],
-           f"{slug} document URLs")
+    links = []
+    for entry in step["documents"]:
+        document, link = prepare_document(entry)
+        key = link["slug"]
+        require(catalog.setdefault(key, document) == document, f"conflicting definitions for {key}")
+        links.append(link)
+    unique([link["slug"] for link in links], f"{slug} document slugs")
     return {
         "id": catalog_id(code, "step", slug),
         "vrstni_red": order(step["order"], f"{slug} order"),
         "naziv": title,
         "opis": {
             **markdown,
-            "_meta": {"slug": slug, "summary": summary, "required": step["required"], "sources": sources},
+            "_meta": {"slug": slug, "summary": summary, "required": step["required"],
+                      "sources": sources, "documents": links},
         },
         "ciljna_skupina": target,
-        "documents": documents,
     }
 
 
@@ -141,11 +140,23 @@ def prepare_bundle(path):
     require(target in TARGETS, "process target")
     require(status in {"draft", "published"}, "process status")
     require(isinstance(manifest["steps"], list) and bool(manifest["steps"]), "process steps")
-    steps = [prepare_step(step, path.parent, code, target) for step in manifest["steps"]]
+    country = manifest.get("country")
+    require(country is None or (text(country) and re.fullmatch("[A-Z]{2}", country)), "country code")
+    catalog = {}
+    steps = [prepare_step(step, path.parent, code, target, catalog) for step in manifest["steps"]]
+    checklist = manifest["checklist"]
+    require(isinstance(checklist, list) and len(checklist) <= 32767, "checklist")
+    unique(checklist, "checklist")
+    for position, key in enumerate(checklist, 1):
+        require(key in catalog, f"checklist reference {key}")
+        catalog[key]["polozaj_na_seznamu"] = position
     unique([step["id"] for step in steps], "step slugs")
     unique([step["vrstni_red"] for step in steps], "step positions")
     return {
         "koda": code,
+        "ciljna_skupina": target,
+        "drzava_koda": country,
+        "documents": catalog,
         "naziv": localized(manifest["title"], "process title"),
         "opis": {
             **localized(manifest["summary"], "process summary"),
@@ -156,38 +167,51 @@ def prepare_bundle(path):
     }
 
 
+def render_sql(bundle):
+    require(bundle["opis"]["_meta"]["status"] == "published",
+            "publication status (drafts must stay off the public database)")
+    template = Path(__file__).with_name("import_process.sql")
+    # Keep manifest strings inside the SQL literal and the surrounding DO block.
+    payload = json.dumps(bundle, ensure_ascii=False, indent=2).replace("'", "''").replace("$", r"\u0024")
+    return template.read_text(encoding="utf-8").replace("__PROCESS_JSON__", payload, 1)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("manifest", type=Path)
     parser.add_argument("--output", type=Path, help="New or existing SQL file to write")
     parser.add_argument("--preview", action="store_true", help="List ordered steps and related documents")
+    parser.add_argument("--apply-local", action="store_true", help="Import into the local Supabase Docker container")
     args = parser.parse_args()
     try:
         manifest_path = args.manifest.resolve()
         bundle = prepare_bundle(manifest_path)
+        if args.output or args.apply_local:
+            sql = render_sql(bundle)
         if args.output:
-            require(bundle["opis"]["_meta"]["status"] == "published",
-                    "publication status (drafts must stay off the public database)")
             output_path = args.output.resolve()
             require(output_path.suffix.lower() == ".sql", "SQL output file extension")
             template = Path(__file__).with_name("import_process.sql").resolve()
             require(output_path != template, "SQL output file (would replace the import template)")
-            # Keep manifest strings inside the SQL literal and the surrounding DO block.
-            payload = json.dumps(bundle, ensure_ascii=False).replace("'", "''").replace("$", r"\u0024")
-            sql = template.read_text(encoding="utf-8").replace("__PROCESS_JSON__", payload, 1)
-            output_path.write_text(sql, encoding="utf-8")
-    except (OSError, ValueError, KeyError, TypeError) as error:
+            output_path.write_text(sql, encoding="utf-8", newline="\n")
+        if args.apply_local:
+            subprocess.run(["docker", "exec", "-i", "supabase_db_backend", "psql", "-X",
+                            "-U", "postgres", "-d", "postgres", "-v", "ON_ERROR_STOP=1"],
+                           input=sql.encode("utf-8"), check=True)
+            print("Imported into local Supabase.")
+    except (OSError, ValueError, KeyError, TypeError, subprocess.CalledProcessError) as error:
         parser.exit(1, f"Content import failed: {error}\n")
     print(f"Validated {bundle['koda']}: {len(bundle['steps'])} step(s).")
     if args.preview:
         for step in sorted(bundle["steps"], key=lambda row: row["vrstni_red"]):
             title = step["naziv"].get("sr") or next(iter(step["naziv"].values()))
             print(f"{step['vrstni_red']}. {title}")
-            for document in step["documents"]:
+            for metadata in step["opis"]["_meta"]["documents"]:
+                document = bundle["documents"][metadata["slug"]]
                 title = document["naziv"].get("sr") or next(iter(document["naziv"].values()))
-                metadata = document["podroben_opis"]["_meta"]
                 roles = ", ".join(metadata["roles"])
-                print(f"   - {title} [{roles}, {metadata['requirement']}]")
+                position = document.get("polozaj_na_seznamu", "-")
+                print(f"   {position} {title} [{roles}, {metadata['requirement']}]")
 
 
 if __name__ == "__main__":

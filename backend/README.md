@@ -13,9 +13,10 @@ API je na [127.0.0.1:54321](http://127.0.0.1:54321/), [Supabase Studio](http://1
 
 ```powershell
 npx.cmd supabase@3.2.0 migration up
-docker cp supabase/seed.sql supabase_db_backend:/tmp/auslender-si-seed.sql
-docker exec supabase_db_backend psql -U postgres -d postgres --single-transaction -v ON_ERROR_STOP=1 -f /tmp/auslender-si-seed.sql
+python -X utf8 content/import_process.py content/study-permit/process.json --apply-local
 ```
+
+The [content importer](content/README.md) generates the local seed from JSON and Markdown. The six-step study guide replaces the former demo catalog. An existing ten-step demo requires separate review before importing.
 
 ## Registracija in prijava
 
@@ -37,6 +38,8 @@ V Windows dvoklikni [api-demo.cmd](api-demo.cmd). Iz mape `backend/` ga lahko za
 Prijavi se z e-pošto in geslom lokalnega računa, izberi postopek in vnesi številko koraka ali dokumenta, da spremeniš njegovo stanje. Ukaz `d 1` prikaže podrobnosti prve postavke, `0` pa te vrne v prejšnji meni. Terminal pokaže HTTP status in telo odgovora. Izpis skrije geslo in žetone.
 
 ## Backend testi
+
+Run `python -B -m unittest discover -s content -v` from `backend/` to check the guide and generated seed. The Node tests for the old three-guide catalog and linked progress pairs still rely on the previous demo fixtures.
 
 Pri zagnanem lokalnem Supabase-u iz mape `backend/` zaženi teste z Node.js.
 

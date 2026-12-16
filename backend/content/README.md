@@ -1,73 +1,61 @@
 # Administrative content
 
-The first bundle covers the first Slovenian temporary residence permit for studies. It follows the six stages published by Infotujci, from filing the application to registering a temporary address. The guides and document descriptions are in Serbian Latin. The process title and summary also have Slovenian and English versions.
+Edit [process.json](study-permit/process.json) and the Markdown guides it references. Python validates the content and generates [the local Supabase seed](../supabase/seed.sql). The seed is a snapshot for fresh databases. Regenerate it after editing the guide.
 
-## Preview the order in Python
+## Preview and publish locally
 
-From the repository root in PowerShell, run the validator with `--preview` to print the numbered steps, linked documents, roles and requirements. This command works without a database.
-
-```powershell
-python backend/content/import_process.py backend/content/study-permit/process.json --preview
-```
-
-## Import into local Supabase
-
-Start Docker Desktop and follow the repository's [local Supabase setup](../../README.md#kako-zagnati-projekt-lokalno). From the repository root in PowerShell, generate the SQL and apply it to the local `supabase_db_backend` container.
+Run from the repository root. Preview works without Docker.
 
 ```powershell
-$catalogSql = Join-Path $env:TEMP 'auslender-study-permit.sql'
-python backend/content/import_process.py backend/content/study-permit/process.json --output $catalogSql
-if ($LASTEXITCODE -ne 0) { throw 'Content validation failed.' }
-docker cp $catalogSql supabase_db_backend:/tmp/auslender-study-permit.sql
-if ($LASTEXITCODE -ne 0) { throw 'Could not copy the catalog SQL to local Supabase.' }
-docker exec supabase_db_backend psql -X -U postgres -d postgres -v ON_ERROR_STOP=1 -f /tmp/auslender-study-permit.sql
+python -X utf8 backend/content/import_process.py backend/content/study-permit/process.json --preview
 ```
 
-Omit `--output` to validate the bundle on its own. This uses the Python standard library. The import updates the seeded `prvo_dovoljenje` row by `postopki.koda`. Do not reset the local database to apply content edits. Run the same import command again.
+With Docker and a fully migrated local Supabase running, rebuild the snapshot and apply the same SQL to the local database.
 
-To inspect the stored data, open the Supabase SQL Editor and run this query. The document counts for this bundle should be 8, 0, 0, 0, 1 and 1.
+```powershell
+python -X utf8 backend/content/import_process.py backend/content/study-permit/process.json --output backend/supabase/seed.sql --apply-local
+python -B -m unittest discover -s backend/content -v
+```
+
+Use only `--output` to regenerate the file offline. Use only `--apply-local` to update the running database without writing a file. The latter runs one atomic SQL statement through psql in `supabase_db_backend`. A failed database import leaves the database unchanged. If both flags are given the snapshot is written before the import. Drafts support preview only.
+
+## Content rules
+
+- Keep process codes, step slugs and document slugs stable. Step IDs depend on the process and slug. Document slugs identify shared documents across procedures. Use identical shared descriptions for the same slug. Repeated definitions in one guide must agree.
+- Set `target` to `ALL`, `EU` or `NON_EU`. The optional `country` is a two-letter code from `drzave`. The current guide applies to NON_EU without a country restriction.
+- Give each step a positive unique order, a title, a summary, a Markdown file per guide language and official source links. The current guide has Serbian Latin instructions and a trilingual process title and summary.
+- List the document slugs users should prepare in `checklist`, in display order. Include conditional items. Results such as the permit card stay off the list.
+- Assign one or more roles per document at each step. Downloads need an HTTPS URL. Conditional requirements need a localized `condition`. Exact requirements and conditions are stored on the step because the relationship has only a boolean flag.
+
+## Database mapping
+
+| Input | Destination |
+| --- | --- |
+| Process metadata | `postopki.koda`, `naziv`, `opis`, `vrstni_red`, `ciljna_skupina`, `drzava_koda`, `aktiven` |
+| Step and Markdown text | `koraki.naziv`, `vrstni_red`, `ciljna_skupina`, language entries of `opis` |
+| Step slug, summary, required flag, sources and document conditions | `koraki.opis._meta` |
+| Shared document details and form URL | `dokumenti.naziv`, `kratek_opis`, `podroben_opis`, `pristojna_ustanova`, `obrazec_url` |
+| Document membership and checklist position | `postopek_dokumenti`, nullable `polozaj_na_seznamu` |
+| Roles and required flag | One `korak_dokumenti` row per role, with `obvezen` true only for required items |
+
+The importer reuses earlier document IDs by slug and preserves existing translations and completion links. It refreshes roles for managed steps only. Unknown steps or linked documents stop the import to protect saved progress. This includes a database already populated with the old ten-step demo. Review those records separately before replacing them. Do not reset a database containing user data.
+
+## Verification
+
+Run the import twice. Expect six steps, ten distinct documents, nine checklist positions and eleven step-role links. The application form has two roles. The card has only the result role. Inspect the guide in the Supabase SQL editor.
 
 ```sql
-select k.vrstni_red, k.naziv->>'sr' as title, count(d.id) as documents
+select k.vrstni_red, k.naziv->>'sr' as title, length(k.opis->>'sr') as characters,
+       count(distinct kd.dokument_id) as documents, count(kd.vloga) as roles,
+       count(distinct pd.polozaj_na_seznamu) as checklist_items
 from public.postopki p
 join public.koraki k on k.postopek_id = p.id
-left join public.dokumenti d on d.postopek_id = p.id and d.korak_id = k.id
+left join public.korak_dokumenti kd on kd.korak_id = k.id
+left join public.postopek_dokumenti pd on pd.postopek_id = p.id and pd.dokument_id = kd.dokument_id
 where p.koda = 'prvo_dovoljenje'
 group by k.id
 order by k.vrstni_red;
 ```
-
-## Add content
-
-1. Copy the example bundle to its own directory for a new process. Assign a unique process code and an order.
-2. Use the stages defined by the official procedure to determine the number and order of steps. Give each step its own slug, title, summary and Markdown path for each guide language. Place the Markdown files inside the bundle directory.
-3. Add official sources to the step. Give each related document a stable slug. List its roles and set its requirement to `required`, `conditional` or `optional`. Provide a condition when the requirement is conditional. Give a download URL to documents with the `za_preuzimanje` role.
-4. Keep a draft in the content directory while reviewing it. Set `status` to `published`, then validate and import. Reload the catalog to check the new entry.
-
-Keep published step and document slugs stable because they determine database IDs. Updating an existing bundle edits its managed rows in place. Removing an entry from a manifest leaves its database row in place, together with any user references.
-
-## Active schema and data flow
-
-The [ER model](../../dokumentacija/podatkovni-model.md) and [standalone schema](../schema-supabase-auth.sql) describe a many-to-many catalog. The [active migration](../supabase/migrations/20261119000000_initial_schema.sql) assigns a step to one process and a document to at most one step. The import uses only the active tables and maps structured data as follows.
-
-| Content | Database destination |
-| --- | --- |
-| Process code, title, summary and order | `postopki.koda`, `naziv`, language entries of `opis`, `vrstni_red` |
-| Process audience and publication status | `postopki.opis._meta` |
-| Step title, order, audience and Markdown | `koraki.naziv`, `vrstni_red`, `ciljna_skupina`, language entries of `opis` |
-| Step slug, short summary, mandatory flag and official sources | `koraki.opis._meta` |
-| Document title, summary, details, issuing institution and download | `dokumenti.naziv`, `kratek_opis`, language entries of `podroben_opis`, `pristojna_ustanova`, `obrazec_url` |
-| Document slug, type, roles, requirement, condition and display order | `dokumenti.podroben_opis._meta` |
-| Document audience | `dokumenti.ciljna_skupina`, inherited from the process |
-| Relations | `koraki.postopek_id` and `dokumenti.(postopek_id, korak_id)` |
-
-JSON and Markdown feed the validator, which produces one transactional SQL import. A process code resolves its existing database ID. Step and document IDs are derived from stable content keys. The SQL upserts keep IDs and user references and fail on conflicting step positions or duplicate document URLs at the same step. One document row can carry several roles at its step. Reusing the same row at multiple steps would require a relationship table and an agreed schema change.
-
-Published catalog entries have `_meta.status` set to `published`. The public database policies permit direct reads of catalog rows, so draft bundles stay outside the database. The legacy seed contains two other process descriptions without publication metadata. They remain available to existing database consumers.
-
-## Verification
-
-Run the Python preview to check the guide order and document roles. Apply the same import twice and run the inspection query after each import. Expect the same six rows, stable IDs for existing content and document counts of 8, 0, 0, 0, 1 and 1. In the first step, confirm that health insurance evidence and additional evidence are conditional. The card in step 5 has the `dobijate` role.
 
 ## Official source review
 
