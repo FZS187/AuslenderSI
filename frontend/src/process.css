@@ -137,3 +137,88 @@
 .process-login-notice-icon { display: inline-grid; place-items: center; width: 58px; height: 58px; margin-bottom: 13px; border-radius: 20px; background: #e6effc; color: #245b8e; }
 .process-login-notice h2 { margin: 0 24px 12px; color: #102b55; }
 .process-login-notice p { margin: 0 3px 22px; color: #425975; font-size: 14px; line-height: 1.55; }
+
+/* Detailed step sheet: check status beside title, descriptions from JSONB are readable. */
+.process-modal-heading { display: flex; gap: 12px; align-items: flex-start; margin: 0 34px 12px 0; }
+.process-modal-heading h2 { flex: 1; min-width: 0; margin: 0; }
+.process-modal-quickcheck { flex: 0 0 33px; width: 33px; height: 33px; margin-top: 1px; position: relative; cursor: pointer; }
+.process-modal-quickcheck input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.process-modal-quickcheck span { display: grid; place-items: center; width: 33px; height: 33px; border: 2px solid #8da7c2; background: #f5f8fc; border-radius: 9px; color: transparent; }
+.process-modal-quickcheck input:checked + span { background: #258865; border-color: #258865; color: white; }
+.process-modal-quickcheck input:focus-visible + span { outline: 3px solid #79bafa; outline-offset: 3px; }
+.process-required-tag { background: #eaf3ff; border-radius: 9px; color: #295e8b; padding: 5px 8px; font-size: 11px; font-weight: 700; }
+.process-modal-description { margin: 17px 0 12px; white-space: normal; }
+.process-modal-description p { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0 0 13px; }
+.process-modal-description a { color: #185b9e; text-decoration: underline; }
+.process-modal-sources { border-top: 1px solid #dfe8f3; padding-top: 14px; margin-top: 17px; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.process-modal-sources h3 { margin: 0; font-size: 13px; }
+.process-modal-sources a { font-size: 12px; color: #195d9a; overflow-wrap: anywhere; }
+
+/* One meaningful step title per card; movement is animated in the React layout effect. */
+.process-step-text strong { font-size: 13px; line-height: 1.33; overflow-wrap: anywhere; }
+.process-roadmap-row { will-change: transform; }
+@media (prefers-reduced-motion: reduce) { .process-roadmap-row { will-change: auto; } }
+
+/* Back button remains accessible while the long list is scrolled. */
+.process-detail-title-row {
+  position: sticky; top: 0; z-index: 7;
+  padding: 9px 5px; margin: -4px -5px 9px;
+  background: #f9faffec; backdrop-filter: blur(12px);
+  border: 1px solid #e6edf57d; border-radius: 14px;
+}
+.process-back { width: 38px; min-height: 43px; border-radius: 12px; background: #e9f2ff; }
+.process-back:hover { background: #dceaff; }
+/* Compact the banner on the process and documents screens as well. */
+.home-shell--process .home-header { height: 94px; flex-basis: 94px; padding-top: 19px; }
+.home-shell--process .home-header-shape { height: 130px; }
+@media (max-width: 480px) {
+  .home-shell--process .home-header { height: 91px; flex-basis: 91px; padding-top: max(17px, env(safe-area-inset-top)); }
+  .home-shell--process .home-header-shape { height: 128px; }
+}
+
+/* Keep the Ljubljana skyline visible while leaving the blue header compact. */
+.home-shell--process .home-hero {
+  flex: 0 0 157px;
+  background-position: center 48%;
+  -webkit-mask-image: linear-gradient(#000 0%, #000 85%, transparent 100%);
+  mask-image: linear-gradient(#000 0%, #000 85%, transparent 100%);
+}
+
+/* The process heading and documents button are fixed above an independent list viewport. */
+.process-detail {
+  height: 100%;
+  padding: 5px 18px 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.process-fixed-top { flex: 0 0 auto; padding: 0 3px 8px; }
+.process-detail-title-row {
+  position: static;
+  display: flex;
+  gap: 10px;
+  margin: 0 0 10px;
+  min-height: 50px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  backdrop-filter: none;
+}
+.process-back { background: #e9f2ff; border-radius: 12px; width: 40px; min-height: 42px; }
+.process-title { flex: 1; min-width: 0; font-size: clamp(16px, 4.7vw, 21px); }
+.process-documents-cta { margin-bottom: 0; }
+.process-steps-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #bacadf transparent;
+  padding: 4px 4px 22px;
+}
+.process-steps-scroll:focus-visible { outline: 2px solid #78b3f4; outline-offset: -2px; }
+.process-roadmap { margin-top: 6px; }
+@media (max-width: 375px) {
+  .process-detail { padding-inline: 13px; }
+}

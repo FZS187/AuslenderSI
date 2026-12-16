@@ -1,14 +1,16 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { documentNames, notices } from '../services/details'
+import { notices } from '../services/details'
 import { fetchCatalog, myProcesses } from '../services/processes'
 import type { Group, Proces } from '../types/process'
 import ProcessPage from './ProcessPage'
+import DocumentsPage from './DocumentsPage'
+import ProfilePage from './ProfilePage'
 import '../auth.css'
 import '../home.css'
 
 type AccessMode = 'guest' | 'authenticated'
 type Language = 'sl' | 'en' | 'sr' | 'mk' | 'bs' | 'cnr'
-type Section = 'home' | 'my' | 'assistant' | 'notifications' | 'process' | 'documents'
+type Section = 'home' | 'my' | 'assistant' | 'notifications' | 'process' | 'documents' | 'profile'
 type ProcessIconType = 'permit' | 'renewal' | 'bank'
 type Props = {
   access: AccessMode
@@ -120,15 +122,14 @@ function typeForProcess(proces: Proces, index: number): ProcessIconType {
 
 export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
   const [section, setSection] = useState<Section>('home')
+  const mainScrollRef = useRef<HTMLDivElement>(null)
   const [selectedProcess, setSelectedProcess] = useState<Proces | null>(null)
   const [processOrigin, setProcessOrigin] = useState<'home' | 'my'>('home')
   const [processes, setProcesses] = useState<Proces[]>([])
   const [busy, setBusy] = useState(true)
   const [language, setLanguage] = useState<Language>(getStoredLanguage)
   const [displayName, setDisplayName] = useState('')
-  const [email, setEmail] = useState('')
   const [userId, setUserId] = useState<string | null>(null)
-  const [profileOpen, setProfileOpen] = useState(false)
   const [started, setStarted] = useState<Proces[]>([])
   const [group, setGroup] = useState<Group>('NON_EU')
   const [catalogError, setCatalogError] = useState(false)
@@ -142,6 +143,9 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
   const text = labels[language]
   const processId = selectedProcess?.id
 
+  // Main area is one shared scroll container: entering another screen starts at its top.
+  useEffect(() => { if (mainScrollRef.current) mainScrollRef.current.scrollTop = 0 }, [section, processId])
+
   useEffect(() => {
     let mounted = true
     async function load() {
@@ -152,8 +156,7 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
       setProcesses(result.items)
       setGroup(result.group)
       setUserId(result.profile?.id ?? null)
-      setEmail(result.profile?.email ?? '')
-      setDisplayName(result.profile?.puno_ime ?? result.profile?.email?.split('@')[0] ?? '')
+      setDisplayName(result.profile?.puno_ime ?? '')
     }
     void load().catch(() => { if (mounted) setCatalogError(true) })
       .finally(() => { if (mounted) setBusy(false) })
@@ -179,8 +182,7 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
     .find(row => row.id === selectedProcess?.id) ?? selectedProcess
 
   useEffect(() => {
-    const request = section === 'documents' && processId ? documentNames(processId, language)
-      : section === 'notifications' && userId ? notices(userId, language) : null
+    const request = section === 'notifications' && userId ? notices(userId, language) : null
     if (!request) return
     let mounted = true
     void Promise.resolve().then(() => {
@@ -204,7 +206,6 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
   }
 
   function openSection(next: Section) {
-    setProfileOpen(false)
     setDetails([])
     setDetailLoading(true)
     setSelectedProcess(null)
@@ -236,24 +237,12 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
         </svg>
         <div className="home-header-top">
           <button type="button" className="home-brand" onClick={() => openSection('home')} aria-label={text.app}><MountainLogo /><span>Auslender SI</span></button>
-          <div className="home-header-actions">
-          <LanguagePicker language={language} onSelect={chooseLanguage} label={text.chooseLanguage} />
-          <div className="home-header-profile">
-          <button type="button" className="home-profile-button" onClick={() => setProfileOpen(!profileOpen)} aria-expanded={profileOpen} aria-label={text.profileLabel}>
-            <span className="home-avatar"><Icon name="user" size={18} /></span><span className="home-profile-name">{access === 'guest' ? text.guest : displayName || text.profile}</span>
-          </button>
-          {profileOpen && <div className="home-profile-menu">
-            {email && <p className="home-profile-email">{email}</p>}
-            {access === 'guest' ? <button type="button" onClick={onRequireLogin}>{text.login}</button> : <button type="button" onClick={onSignOut}><Icon name="logout" size={18} /> {text.logout}</button>}
-          </div>}
-          </div>
-          </div>
         </div>
       </header>
 
       <section className="home-hero" aria-label="Ljubljana" />
 
-      <div className="home-main-area">
+      <div className={`home-main-area${section === 'process' || section === 'documents' ? ' home-main-area--detail' : ''}`} ref={mainScrollRef}>
         {section === 'home' && <section className="home-view">
           <h1>{text.choose}</h1>
           {catalogError ? <div className="home-info-panel"><p role="alert">{text.processError}</p><button className="home-action" onClick={retry}>{text.retry}</button></div> : busy ? <p className="home-state" role="status">{text.loading}</p> : processCards(processes)}
@@ -276,6 +265,15 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
           <h1>{text.noticesTitle}</h1><div className="home-info-panel"><Icon name="notices" size={38} />{access === 'guest' ? <p>{text.mustLoginNotices}</p> : detailRows(text.noNotices)}{access === 'guest' && <button className="home-action" type="button" onClick={onRequireLogin}>{text.login}</button>}</div>
         </section>}
 
+        {section === 'profile' && <ProfilePage
+          language={language}
+          languageControl={<LanguagePicker language={language} onSelect={chooseLanguage} label={text.chooseLanguage} />}
+          userId={access === 'authenticated' ? userId : null}
+          onRequireLogin={onRequireLogin}
+          onSignOut={onSignOut}
+          onProfileUpdated={retry}
+        />}
+
         {section === 'process' && current && <ProcessPage
           process={current}
           userId={userId}
@@ -286,15 +284,19 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
           onRequireLogin={onRequireLogin}
         />}
 
-        {section === 'documents' && current && <section className="home-view home-inner-view">
-          <button type="button" className="home-back-link" onClick={() => setSection('process')}><Icon name="back" size={19} />{text.back}</button>
-          <h1 className="home-process-heading">{current.naziv}</h1>
-          <div className="home-info-panel"><Icon name="doc" size={34} />{detailRows(({sl:'Ni dokumentov.',en:'No documents.',sr:'Nema dokumenata.',mk:'Нема документи.',bs:'Nema dokumenata.',cnr:'Nema dokumenata.'})[language])}</div>
-        </section>}
+        {section === 'documents' && current && <DocumentsPage
+          key={current.id}
+          process={current}
+          language={language}
+          userId={access === 'authenticated' ? userId : null}
+          onBack={() => setSection('process')}
+          onRequireLogin={onRequireLogin}
+          onProgressChanged={retry}
+        />}
       </div>
 
       <nav className="home-bottom-nav" aria-label="Glavna navigacija">
-        {([['home', 'home', text.home], ['my', 'my', text.my], ['assistant', 'ai', text.ai], ['notifications', 'notices', text.notices]] as const).map(([key, icon, label]) => (
+        {([['home', 'home', text.home], ['my', 'my', text.my], ['assistant', 'ai', text.ai], ['notifications', 'notices', text.notices], ['profile', 'user', access === 'authenticated' && displayName.trim() ? displayName.trim().split(/\s+/)[0] : text.profile]] as const).map(([key, icon, label]) => (
           <button key={key} type="button" className={`home-nav-item${section === key || ((section === 'process' || section === 'documents') && key === processOrigin) ? ' home-nav-item--active' : ''}`} aria-current={section === key ? 'page' : undefined} onClick={() => openSection(key)}>
             <span className="home-nav-icon"><Icon name={icon} size={24} /></span><span className="home-nav-label">{label}</span>
           </button>
