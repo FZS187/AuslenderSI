@@ -1,4 +1,4 @@
-import { useEffect, useState, type ReactNode } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
 import type { Proces } from '../types/process'
 import type { ProcesKorak } from '../types/step'
@@ -78,6 +78,12 @@ function guideText(value: string) {
   })
 }
 
+function StepDescription({ value }: { value: string }) {
+  return <div className="process-modal-description">
+    {value.split(/\n\s*\n/).map((part, i) => <p key={i}>{guideText(part.trim())}</p>)}
+  </div>
+}
+
 function stepIcon(step: ProcesKorak, index: number): string {
   const token = `${step.korak.slug} ${step.korak.naziv}`.toLowerCase()
   if (token.includes('bank') || token.includes('racun') || token.includes('taks') || token.includes('plač')) return 'card'
@@ -96,6 +102,8 @@ export default function ProcessPage({ process, language, access, onBack, onDocum
   const [loginNoticeOpen, setLoginNoticeOpen] = useState(false)
   const [savingId, setSavingId] = useState<string | null>(null)
   const [error, setError] = useState('')
+  const rowNodes = useRef(new Map<string, HTMLDivElement>())
+  const beforeMove = useRef(new Map<string, DOMRect>())
 
   useEffect(() => {
     let mounted = true
@@ -129,7 +137,34 @@ export default function ProcessPage({ process, language, access, onBack, onDocum
   }, [selectedId, loginNoticeOpen])
 
   const selectedStep = steps.find((row) => row.korak_id === selectedId) ?? null
-  const nextUnfinished = steps.findIndex((row) => !completedIds.includes(row.korak_id))
+  // Completed steps first, in their completion order. Unfinished retain database vrstni_red.
+  // Only the visual order changes: the stored progress and process steps are untouched.
+  const completedOrder = new Map(completedIds.map((id, index) => [id, index]))
+  const orderedSteps = [...steps].sort((a, b) => {
+    const aOrder = completedOrder.get(a.korak_id)
+    const bOrder = completedOrder.get(b.korak_id)
+    if (aOrder !== undefined && bOrder !== undefined) return aOrder - bOrder
+    if (aOrder !== undefined) return -1
+    if (bOrder !== undefined) return 1
+    return 0
+  })
+  const nextUnfinished = orderedSteps.findIndex((row) => !completedIds.includes(row.korak_id))
+  useLayoutEffect(() => {
+    if (!beforeMove.current.size) return
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      rowNodes.current.forEach((element, id) => {
+        const before = beforeMove.current.get(id)
+        if (!before) return
+        const after = element.getBoundingClientRect()
+        const offset = before.top - after.top
+        if (Math.abs(offset) > 1) element.animate(
+          [{ transform: `translateY(${offset}px)` }, { transform: 'translateY(0)' }],
+          { duration: 520, easing: 'cubic-bezier(.2,.8,.2,1)' },
+        )
+      })
+    }
+    beforeMove.current.clear()
+  }, [completedIds])
   const isComplete = (id: string) => completedIds.includes(id)
 
   async function toggleCompletion(row: ProcesKorak) {
@@ -141,6 +176,7 @@ export default function ProcessPage({ process, language, access, onBack, onDocum
     setSavingId(row.korak_id)
     try {
       await saveStepCompletion(userId, process.id, row.korak_id, next)
+      beforeMove.current = new Map(Array.from(rowNodes.current, ([id, element]) => [id, element.getBoundingClientRect()]))
       setCompletedIds((previous) => next
         ? [...previous, row.korak_id]
         : previous.filter((id) => id !== row.korak_id))
@@ -152,35 +188,37 @@ export default function ProcessPage({ process, language, access, onBack, onDocum
   }
 
   return <section className="process-detail" aria-label={process.naziv}>
-    <div className="process-detail-title-row">
-      <button type="button" className="process-back" onClick={onBack} aria-label={text.back}><Glyph name="back" /></button>
-      <span className="process-title-icon"><Glyph name="permit" size={27} /></span>
-      <h1 className="process-title">{process.naziv}</h1>
+    <div className="process-fixed-top">
+      <div className="process-detail-title-row">
+        <button type="button" className="process-back" onClick={onBack} aria-label={text.back}><Glyph name="back" /></button>
+        <h1 className="process-title">{process.naziv}</h1>
+      </div>
+
+      <button className="process-documents-cta" type="button" onClick={onDocuments}>
+        <span className="process-documents-cta-icon"><Glyph name="doc" size={22} /></span>
+        <span>{text.documents}</span>
+        <Glyph name="arrow" size={22} />
+      </button>
     </div>
 
-    <button className="process-documents-cta" type="button" onClick={onDocuments}>
-      <span className="process-documents-cta-icon"><Glyph name="doc" size={22} /></span>
-      <span>{text.documents}</span>
-      <Glyph name="arrow" size={22} />
-    </button>
-
+    <div className="process-steps-scroll" role="region" aria-label={text.detail} tabIndex={0}>
     {loading ? <p className="process-loading" role="status">{text.loading}</p>
       : steps.length === 0 ? <p className="process-loading">{text.empty}</p>
         : <div className="process-roadmap" aria-label={text.detail}>
-          {steps.map((row, index) => {
+          {orderedSteps.map((row, index) => {
             const done = isComplete(row.korak_id)
             const current = !done && nextUnfinished === index
             const status = done ? 'done' : current ? 'current' : 'pending'
-            return <div key={`${process.id}-${row.korak_id}`} className={`process-roadmap-row process-roadmap-row--${index % 2 === 0 ? 'right' : 'left'}`}>
-              {index < steps.length - 1 && <svg className={`process-roadmap-connector${done && isComplete(steps[index + 1].korak_id) ? ' process-roadmap-connector--done' : ''}`} viewBox="0 0 100 70" preserveAspectRatio="none" aria-hidden="true">
+            return <div ref={node => { if (node) rowNodes.current.set(row.korak_id, node); else rowNodes.current.delete(row.korak_id) }} key={`${process.id}-${row.korak_id}`} className={`process-roadmap-row process-roadmap-row--${index % 2 === 0 ? 'right' : 'left'}`}>
+              {index < steps.length - 1 && <svg className={`process-roadmap-connector${done && isComplete(orderedSteps[index + 1].korak_id) ? ' process-roadmap-connector--done' : ''}`} viewBox="0 0 100 70" preserveAspectRatio="none" aria-hidden="true">
                 <path d={index % 2 === 0 ? 'M78 0 C85 35 23 25 22 70' : 'M22 0 C15 35 77 25 78 70'} />
               </svg>}
               <div className={`process-step process-step--${status}`}>
                 <button type="button" className="process-step-open"
                   onClick={() => setSelectedId(row.korak_id)}
-                  aria-label={`${index + 1}. ${text.step}: ${row.korak.naziv}`}>
+                  aria-label={row.korak.naziv}>
                   <span className="process-step-symbol"><Glyph name={stepIcon(row, index)} size={26} /></span>
-                  <span className="process-step-text"><strong>{index + 1}. {text.step}</strong><span>{row.korak.naziv}</span></span>
+                  <span className="process-step-text"><strong>{row.korak.naziv}</strong></span>
                 </button>
                 <button type="button" className="process-step-toggle"
                   aria-pressed={done}
@@ -195,6 +233,7 @@ export default function ProcessPage({ process, language, access, onBack, onDocum
         </div>}
 
     {error && <p role="alert" className="process-error">{error}</p>}
+    </div>
 
     {(selectedStep || loginNoticeOpen) && createPortal(
       <div className="process-modal-overlay" onClick={() => {
@@ -216,15 +255,21 @@ export default function ProcessPage({ process, language, access, onBack, onDocum
             </div>
           ) : selectedStep ? (
             <>
-              <h2 id="process-modal-title">{selectedStep.korak.naziv}</h2>
+              <div className="process-modal-heading">
+                <h2 id="process-modal-title">{selectedStep.korak.naziv}</h2>
+                <label className="process-modal-quickcheck" title={text.checkbox}>
+                  <input type="checkbox" aria-label={`${text.checkbox}: ${selectedStep.korak.naziv}`}
+                    checked={isComplete(selectedStep.korak_id)} disabled={savingId !== null}
+                    onChange={() => { void toggleCompletion(selectedStep) }} />
+                  <span><Glyph name="check" size={17} /></span>
+                </label>
+              </div>
+              {selectedStep.obavezan === true && <span className="process-required-tag">{text.required}</span>}
               {selectedStep.korak.kratak_opis && <p className="process-modal-short">{selectedStep.korak.kratak_opis}</p>}
-              {selectedStep.korak.detaljan_opis && selectedStep.korak.detaljan_opis !== selectedStep.korak.kratak_opis && <div className="process-modal-description">{guideText(selectedStep.korak.detaljan_opis)}</div>}
-              <label className="process-completion-row">
-                <input type="checkbox" checked={isComplete(selectedStep.korak_id)}
-                  disabled={savingId !== null}
-                  onChange={() => { void toggleCompletion(selectedStep) }} />
-                <span>{text.checkbox}</span>
-              </label>
+              {selectedStep.korak.detaljan_opis && selectedStep.korak.detaljan_opis !== selectedStep.korak.kratak_opis && <StepDescription value={selectedStep.korak.detaljan_opis} />}
+              {selectedStep.korak.sources.length > 0 && <div className="process-modal-sources"><h3>{language === 'sl' ? 'Uradni viri' : language === 'en' ? 'Official sources' : language === 'mk' ? 'Официјални извори' : 'Zvanični izvori'}</h3>
+                {selectedStep.korak.sources.map((source) => <a key={source.url} href={source.url} rel="noopener noreferrer" target="_blank">{source.title}</a>)}
+              </div>}
               {savingId === selectedStep.korak_id && <p className="process-saving-note" role="status">{text.saving}</p>}
               {error && <p role="alert" className="process-error">{error}</p>}
             </>

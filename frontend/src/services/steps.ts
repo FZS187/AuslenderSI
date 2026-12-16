@@ -42,7 +42,7 @@ export async function fetchCompletedStepIds(user: string, steps: ProcesKorak[]) 
   if (!steps.length) return []
   const { data } = await db()
     .from('uporabnik_koraki')
-    .select('korak_id')
+    .select('korak_id,opravljeno_ob')
     .eq('uporabnik_id', user)
     .in(
       'korak_id',
@@ -50,5 +50,9 @@ export async function fetchCompletedStepIds(user: string, steps: ProcesKorak[]) 
     )
     .eq('opravljeno', true)
     .throwOnError()
-  return data.map((row) => row.korak_id)
+  return [...data].sort((a, b) => {
+    const aTime = a.opravljeno_ob ?? ''
+    const bTime = b.opravljeno_ob ?? ''
+    return aTime.localeCompare(bTime)
+  }).map((row) => row.korak_id)
 }
