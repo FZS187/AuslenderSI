@@ -6,7 +6,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from import_process import prepare_bundle, render_sql
+from import_process import prepare_bundle, render_sql, split_markdown_sections
 
 
 CONTENT = Path(__file__).resolve().parent
@@ -63,3 +63,52 @@ class ImportTests(unittest.TestCase):
         self.manifest["status"] = "draft"
         with self.assertRaisesRegex(ValueError, "drafts"):
             render_sql(self.prepare())
+
+    def test_sections_for_study_guide(self):
+        steps = self.prepare()["steps"]
+        sections = [step["opis"]["_meta"]["sections"]["sr"] for step in steps]
+        self.assertEqual([len(items) for items in sections], [9, 2, 2, 1, 2, 2])
+        guide = steps[0]["opis"]["sr"]
+        self.assertEqual([item["title"] for item in sections[0]],
+                         [line.removeprefix("## ") for line in guide.splitlines() if line.startswith("## ")])
+        form = sections[0][4]
+        self.assertEqual(form["title"], "Kako se popunjava obrazac?")
+        start = guide.index("\n", guide.index("## " + form["title"]))
+        end = guide.index("\n## Gde se predaje zahtev?", start)
+        self.assertEqual(form["markdown"], guide[start:end].strip("\n"))
+
+    def test_sections_preserve_intro_and_formatting(self):
+        body = "### Details\n\n- **Document**\n- [Form](https://example.com/form)"
+        markdown = f"Read this first.\n\n## Prepare ##\n\n{body}\n\n## Submit\n\nSign here."
+        self.assertEqual(split_markdown_sections(markdown, "en"), [
+            {"title": "Introduction", "markdown": "Read this first."},
+            {"title": "Prepare", "markdown": body},
+            {"title": "Submit", "markdown": "Sign here."},
+        ])
+
+    def test_sections_ignore_headings_in_code(self):
+        body = "````md\n## Example\n```\n## Still fenced\n````\n\n~~~\n## Second example\n~~~\n\n    ## Indented code"
+        markdown = f"## Examples\n\n{body}\n\n## Next\n\nContinue."
+        self.assertEqual(split_markdown_sections(markdown, "en"), [
+            {"title": "Examples", "markdown": body},
+            {"title": "Next", "markdown": "Continue."},
+        ])
+
+    def test_sections_by_language_with_full_text_fallback(self):
+        step = self.manifest["steps"][0]
+        for field in ("title", "summary"):
+            step[field].update({"sl": "Navodila", "en": "Instructions"})
+        step["markdown"].update({"sl": "step.sl.md", "en": "step.en.md"})
+        guides = {"sr": "## Priprema\n\nPripremi obrazac.",
+                  "sl": "## Priprava\n\nPripravi obrazec.",
+                  "en": "Sign the form."}
+        with patch("import_process.read_markdown", return_value=guides):
+            self.manifest["steps"] = [step]
+            self.manifest["checklist"] = [item["slug"] for item in step["documents"]]
+            description = self.prepare()["steps"][0]["opis"]
+        self.assertEqual(description["_meta"]["sections"], {
+            "sr": [{"title": "Priprema", "markdown": "Pripremi obrazac."}],
+            "sl": [{"title": "Priprava", "markdown": "Pripravi obrazec."}],
+            "en": [],
+        })
+        self.assertEqual({language: description[language] for language in guides}, guides)

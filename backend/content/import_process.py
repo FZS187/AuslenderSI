@@ -14,6 +14,9 @@ LANGUAGES = {"sr", "sl", "en"}
 TARGETS = {"ALL", "EU", "NON_EU"}
 DOCUMENT_TYPES = {"obrazac", "potvrda", "licni_dokument", "ostalo"}
 DOCUMENT_ROLES = {"potreban", "za_preuzimanje", "dobijate"}
+INTRODUCTION_TITLES = {"sr": "Uvod", "sl": "Uvod", "en": "Introduction"}
+SECTION_HEADING = re.compile(r"##([ \t].*)?")
+CODE_FENCE = re.compile(r" {0,3}(`{3,}|~{3,})(.*)")
 
 
 def require(condition, label):
@@ -61,8 +64,40 @@ def read_markdown(files, folder):
     for language, filename in localized(files, "step markdown").items():
         path = (folder / filename).resolve()
         require(path.is_relative_to(folder) and path.suffix == ".md", "Markdown file path")
-        markdown[language] = path.read_text(encoding="utf-8").strip()
+        markdown[language] = path.read_text(encoding="utf-8").strip("\n")
     return localized(markdown, "step Markdown text")
+
+
+def split_markdown_sections(markdown, language):
+    sections = []
+    section_title = None
+    body = []
+    open_fence = None
+
+    for line in markdown.split("\n"):
+        fence = CODE_FENCE.fullmatch(line)
+        if open_fence:
+            if (fence and fence[1][0] == open_fence[0]
+                    and len(fence[1]) >= len(open_fence) and not fence[2].strip()):
+                open_fence = None
+        elif fence and (fence[1][0] == "~" or "`" not in fence[2]):
+            open_fence = fence[1]
+        else:
+            heading = SECTION_HEADING.fullmatch(line)
+            title = re.sub(r"[ \t]+#+[ \t]*$", "", heading[1] or "").strip() if heading else ""
+            if title:
+                # Keep paragraph spacing and indentation inside each Markdown block.
+                previous = "\n".join(body).strip("\n")
+                if section_title is not None or previous.strip():
+                    sections.append({"title": section_title or INTRODUCTION_TITLES[language], "markdown": previous})
+                section_title = title
+                body = []
+                continue
+        body.append(line)
+
+    if section_title is not None:
+        sections.append({"title": section_title, "markdown": "\n".join(body).strip("\n")})
+    return sections
 
 
 def prepare_document(document):
@@ -126,7 +161,8 @@ def prepare_step(step, folder, code, target, catalog):
         "opis": {
             **markdown,
             "_meta": {"slug": slug, "summary": summary, "required": step["required"],
-                      "sources": sources, "documents": links},
+                      "sources": sources, "documents": links,
+                      "sections": {lang: split_markdown_sections(guide, lang) for lang, guide in markdown.items()}},
         },
         "ciljna_skupina": target,
     }
@@ -206,7 +242,12 @@ def main():
         for step in sorted(bundle["steps"], key=lambda row: row["vrstni_red"]):
             title = step["naziv"].get("sr") or next(iter(step["naziv"].values()))
             print(f"{step['vrstni_red']}. {title}")
-            for metadata in step["opis"]["_meta"]["documents"]:
+            meta = step["opis"]["_meta"]
+            for language, sections in meta["sections"].items():
+                print(f"   {language}: {len(sections)} section(s)")
+                for number, section in enumerate(sections, start=1):
+                    print(f"      {number}. {section['title']}")
+            for metadata in meta["documents"]:
                 document = bundle["documents"][metadata["slug"]]
                 title = document["naziv"].get("sr") or next(iter(document["naziv"].values()))
                 roles = ", ".join(metadata["roles"])

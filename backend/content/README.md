@@ -24,6 +24,7 @@ Use only `--output` to regenerate the file offline. Use only `--apply-local` to 
 - Keep process codes, step slugs and document slugs stable. Step IDs depend on the process and slug. Document slugs identify shared documents across procedures. Use identical shared descriptions for the same slug. Repeated definitions in one guide must agree.
 - Set `target` to `ALL`, `EU` or `NON_EU`. The optional `country` is a two-letter code from `drzave`. The current guide applies to NON_EU without a country restriction.
 - Give each step a positive unique order, a title, a summary, a Markdown file per guide language and official source links. The current guide has Serbian Latin instructions and a trilingual process title and summary.
+- Start each topic with `##` at the beginning of a line. Use `###` for headings within that topic. Keep the summary in `process.json` focused on the user's next action.
 - List the document slugs users should prepare in `checklist`, in display order. Include conditional items. Results such as the permit card stay off the list.
 - Assign one or more roles per document at each step. Downloads need an HTTPS URL. Conditional requirements need a localized `condition`. Exact requirements and conditions are stored on the step because the relationship has only a boolean flag.
 
@@ -33,19 +34,41 @@ Use only `--output` to regenerate the file offline. Use only `--apply-local` to 
 | --- | --- |
 | Process metadata | `postopki.koda`, `naziv`, `opis`, `vrstni_red`, `ciljna_skupina`, `drzava_koda`, `aktiven` |
 | Step and Markdown text | `koraki.naziv`, `vrstni_red`, `ciljna_skupina`, language entries of `opis` |
-| Step slug, summary, required flag, sources and document conditions | `koraki.opis._meta` |
+| Step slug, summary, required flag, sources, document conditions and guide sections | `koraki.opis._meta` |
 | Shared document details and form URL | `dokumenti.naziv`, `kratek_opis`, `podroben_opis`, `pristojna_ustanova`, `obrazec_url` |
 | Document membership and checklist position | `postopek_dokumenti`, nullable `polozaj_na_seznamu` |
 | Roles and required flag | One `korak_dokumenti` row per role, with `obvezen` true only for required items |
 
 The importer reuses earlier document IDs by slug and preserves existing translations and completion links. It refreshes roles for managed steps only. Unknown steps or linked documents stop the import to protect saved progress. This includes a database already populated with the old ten-step demo. Review those records separately before replacing them. Do not reset a database containing user data.
 
+## Step sections for the frontend
+
+Read `koraki.opis` from Supabase as usual. The ordered entries at `opis._meta.sections[language]` each provide a title and a Markdown body. This excerpt shows one topic from the submission step.
+
+```json
+{
+  "_meta": {
+    "sections": {
+      "sr": [
+        {
+          "title": "Kako se popunjava obrazac?",
+          "markdown": "### 1. Označi vrstu zahteva i dodaj fotografiju\n\nOznači **IZDAJO**."
+        }
+      ]
+    }
+  }
+}
+```
+
+Choose the available language for the guide and use that same key for the sections and the full text. Use each `title` as an expandable label and render its `markdown` as Markdown. An introductory block before the first heading appears first with a localized introduction title. If the sections are absent or empty, render the full `opis[language]` as Markdown. The full guide is stored for every imported language, including guides without section headings. Show a language fallback notice separately from the Markdown if the selected language is unavailable.
+
 ## Verification
 
-Run the import twice. Expect six steps, ten distinct documents, nine checklist positions and eleven step-role links. The application form has two roles. The card has only the result role. Inspect the guide in the Supabase SQL editor.
+Run the import twice. Expect six steps with 18 Serbian sections in total, ten distinct documents, nine checklist positions and eleven step-role links. The application form has two roles. The card has only the result role. Inspect the guide in the Supabase SQL editor.
 
 ```sql
 select k.vrstni_red, k.naziv->>'sr' as title, length(k.opis->>'sr') as characters,
+       jsonb_array_length(k.opis#>'{_meta,sections,sr}') as sections,
        count(distinct kd.dokument_id) as documents, count(kd.vloga) as roles,
        count(distinct pd.polozaj_na_seznamu) as checklist_items
 from public.postopki p
