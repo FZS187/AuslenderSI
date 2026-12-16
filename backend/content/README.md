@@ -1,6 +1,21 @@
 # Administrative content
 
-Edit [process.json](study-permit/process.json) and the Markdown guides it references. Python validates the content and generates [the local Supabase seed](../supabase/seed.sql). The seed is a snapshot for fresh databases. Regenerate it after editing the guide.
+Edit [process.json](study-permit/process.json) and the Markdown guides it references. Python validates the content and generates [the local Supabase seed](../supabase/seed.sql) for fresh databases.
+
+## Automatically sync saved guides
+
+Start Docker Desktop and [local Supabase](../README.md) with the current migrations. From the repository root, run the watcher once per editing session in a dedicated PowerShell terminal.
+
+```powershell
+python -B -X utf8 backend/content/watch_content.py
+```
+
+Wait for `Up to date`. The watcher imports all published guides on startup, including edits made while it was stopped. Save a referenced Markdown file or a `process.json` anywhere under `backend/content/`. After two matching scans one second apart, the watcher validates the catalog and imports changed guides in one transaction into `supabase_db_backend`. It then atomically replaces the seed with all published guides. Refresh the browser to see the change. Press Ctrl+C to stop.
+
+- Each guide needs a unique code. Shared document descriptions must match across guides. Checklist positions can differ.
+- A new draft stays local to the source files. Removing a previously published guide, changing its code or reverting it to draft pauses sync for review. Restore its published manifest to resume.
+- For invalid content, check the file and error in the terminal. The previous database content and seed stay available. A corrected save triggers another scan.
+- If Docker or Supabase is unavailable, start it again. The watcher retries every five seconds. If the database succeeds but the seed is locked, unlock the file for the next retry.
 
 ## Preview and publish locally
 
@@ -17,7 +32,7 @@ python -X utf8 backend/content/import_process.py backend/content/study-permit/pr
 python -B -m unittest discover -s backend/content -v
 ```
 
-Use only `--output` to regenerate the file offline. Use only `--apply-local` to update the running database without writing a file. The latter runs one atomic SQL statement through psql in `supabase_db_backend`. A failed database import leaves the database unchanged. If both flags are given the snapshot is written before the import. Drafts support preview only.
+Use only `--output` to regenerate the file offline. The project seed contains all published guides. Other SQL paths export the specified guide only. Use only `--apply-local` to update the specified guide in the running database. A failed database import rolls back the transaction. When both flags are given manually the snapshot is written before the import. Drafts support preview only.
 
 ## Content rules
 

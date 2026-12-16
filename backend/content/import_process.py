@@ -5,11 +5,14 @@ import argparse
 import json
 import re
 import subprocess
+import tempfile
 from pathlib import Path
 from urllib.parse import urlsplit
 from uuid import NAMESPACE_URL, uuid5
 
 
+CONTENT = Path(__file__).resolve().parent
+SEED = CONTENT.parent / "supabase" / "seed.sql"
 LANGUAGES = {"sr", "sl", "en"}
 TARGETS = {"ALL", "EU", "NON_EU"}
 DOCUMENT_TYPES = {"obrazac", "potvrda", "licni_dokument", "ostalo"}
@@ -168,8 +171,9 @@ def prepare_step(step, folder, code, target, catalog):
     }
 
 
-def prepare_bundle(path):
-    manifest = json.loads(path.read_text(encoding="utf-8"))
+def prepare_bundle(path, manifest=None):
+    if manifest is None:
+        manifest = json.loads(path.read_text(encoding="utf-8"))
     code = identifier(manifest["code"], "process code")
     target = manifest["target"]
     status = manifest["status"]
@@ -212,6 +216,58 @@ def render_sql(bundle):
     return template.read_text(encoding="utf-8").replace("__PROCESS_JSON__", payload, 1)
 
 
+def published_catalog(folder):
+    catalog = {}
+    documents = {}
+    for path in sorted(folder.rglob("process.json")):
+        try:
+            manifest = json.loads(path.read_text(encoding="utf-8"))
+            require(isinstance(manifest, dict), "process manifest")
+            if manifest.get("status") == "draft":
+                continue
+            bundle = prepare_bundle(path, manifest)
+            code = bundle["koda"]
+            require(code not in catalog, f"duplicate process code {code}")
+            for slug, document in bundle["documents"].items():
+                shared = {k: v for k, v in document.items() if k != "polozaj_na_seznamu"}
+                require(documents.setdefault(slug, shared) == shared, f"conflicting definitions for {slug}")
+            catalog[code] = render_sql(bundle)
+        except (OSError, ValueError, KeyError, TypeError) as error:
+            raise ValueError(f"{path.relative_to(folder)}: {error}") from error
+    return catalog
+
+
+def seed_sql(catalog):
+    require(catalog, "published guides")
+    return "\n".join(f"-- Guide: {code}\n{sql}" for code, sql in catalog.items())
+
+
+def write_sql(path, sql):
+    if path.exists() and path.read_text(encoding="utf-8") == sql:
+        return
+    # Replace the destination only after the complete file has been flushed.
+    file = tempfile.NamedTemporaryFile(dir=path.parent, delete=False, mode="w", encoding="utf-8", newline="\n")
+    temporary = Path(file.name)
+    try:
+        with file:
+            file.write(sql)
+        temporary.replace(path)
+    finally:
+        temporary.unlink(missing_ok=True)
+
+
+def apply_local(sql):
+    try:
+        subprocess.run(["docker", "exec", "-i", "supabase_db_backend", "psql", "-X", "-q",
+                        "-U", "postgres", "-d", "postgres", "-v", "ON_ERROR_STOP=1",
+                        "--single-transaction", "-f", "-"],
+                       input=sql.encode("utf-8"), check=True, capture_output=True, timeout=30)
+    except subprocess.CalledProcessError as error:
+        lines = error.stderr.decode("utf-8", errors="replace").splitlines()
+        message = next((line for line in lines if "ERROR:" in line), lines[0] if lines else "Docker failed")
+        raise RuntimeError(message) from error
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("manifest", type=Path)
@@ -229,13 +285,13 @@ def main():
             require(output_path.suffix.lower() == ".sql", "SQL output file extension")
             template = Path(__file__).with_name("import_process.sql").resolve()
             require(output_path != template, "SQL output file (would replace the import template)")
-            output_path.write_text(sql, encoding="utf-8", newline="\n")
+            output_sql = seed_sql(published_catalog(CONTENT)) if output_path == SEED else sql
+            write_sql(output_path, output_sql)
+            print(f"Generated {output_path}.")
         if args.apply_local:
-            subprocess.run(["docker", "exec", "-i", "supabase_db_backend", "psql", "-X",
-                            "-U", "postgres", "-d", "postgres", "-v", "ON_ERROR_STOP=1"],
-                           input=sql.encode("utf-8"), check=True)
+            apply_local(sql)
             print("Imported into local Supabase.")
-    except (OSError, ValueError, KeyError, TypeError, subprocess.CalledProcessError) as error:
+    except (OSError, ValueError, KeyError, TypeError, RuntimeError, subprocess.TimeoutExpired) as error:
         parser.exit(1, f"Content import failed: {error}\n")
     print(f"Validated {bundle['koda']}: {len(bundle['steps'])} step(s).")
     if args.preview:

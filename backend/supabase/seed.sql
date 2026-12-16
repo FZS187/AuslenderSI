@@ -1,3 +1,4 @@
+-- Guide: prvo_dovoljenje
 -- Imports one validated guide atomically. Generated seed data comes from process.json and Markdown.
 -- Used by the AuslenderSI Python importer and local Supabase initialization.
 do $import$
