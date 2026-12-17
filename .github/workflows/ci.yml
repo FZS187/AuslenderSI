@@ -1,0 +1,106 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  frontend:
+    name: Frontend (Lint, Test, Build)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Lint frontend
+        run: npm run lint
+
+      - name: Run frontend tests
+        run: npm test
+
+      - name: Build frontend
+        run: npm run build
+
+      - name: Upload frontend build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: frontend-dist
+          path: frontend/dist
+          retention-days: 14
+          if-no-files-found: error
+
+  python:
+    name: Python Content Importer Checks
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Ruff
+        run: python -m pip install --upgrade ruff
+
+      - name: Run Ruff static analysis
+        run: ruff check backend/content
+
+      - name: Validate bundled study-permit content
+        run: python backend/content/import_process.py backend/content/study-permit/process.json --preview
+
+      - name: Run Python importer unit tests
+        run: |
+          if [ -n "$(find backend/content -name 'test_*.py' -print -quit)" ]; then
+            python -m unittest discover -s backend/content -p "test_*.py" -v
+          else
+            echo "No Python unit tests found under backend/content yet (tracked in #14)."
+          fi
+
+  backend:
+    name: Backend Integration Tests (Supabase)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Start local Supabase
+        run: npx --yes supabase@3.2.0 start
+
+      - name: Run backend integration tests
+        run: node --test --test-reporter=spec tests/backend.test.mjs
+
+      - name: Stop local Supabase
+        if: always()
+        run: npx --yes supabase@3.2.0 stop --no-backup
