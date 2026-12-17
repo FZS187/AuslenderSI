@@ -1,0 +1,184 @@
+{
+  "code": "prijava_zacasnega_prebivalisca",
+  "target": "ALL",
+  "status": "published",
+  "order": 3,
+  "checklist": [
+    "right-to-reside-at-address",
+    "passport",
+    "national-identity-card",
+    "temporary-address-power-of-attorney"
+  ],
+  "title": {
+    "sr": "Prijava privremenog prebivališta u Sloveniji",
+    "sl": "Prijava začasnega prebivališča",
+    "en": "Registering a temporary address in Slovenia"
+  },
+  "summary": { "sr": "Proveri ko prijavljuje tvoju adresu, koje dokaze pripremaš i kada ističe rok za prijavu." },
+  "steps": [
+    {
+      "slug": "check-registration-duty",
+      "order": 1,
+      "required": true,
+      "title": { "sr": "Proveri ko prijavljuje adresu" },
+      "summary": { "sr": "Rok zavisi od datuma useljenja i od toga kada ti je uručen dokument o boravku." },
+      "markdown": { "sr": "check-registration-duty.sr.md" },
+      "sources": [
+        {
+          "title": "GOV.SI – Prebivališče",
+          "url": "https://www.gov.si/teme/prebivalisce/"
+        },
+        {
+          "title": "eUprava – Prijava, odjava začasnega prebivališča",
+          "url": "https://e-uprava.gov.si/si/podrocja/osebni-dokumenti-potrdila-selitev/selitev-prijava-odjava-prebivalisca/prijava-odjava-zacasnega-prebivalisca-zacasnega-naslova-v-tujini.html?lang=si"
+        }
+      ],
+      "documents": []
+    },
+    {
+      "slug": "prepare-address-proof",
+      "order": 2,
+      "required": true,
+      "title": { "sr": "Pripremi dokaz o pravu stanovanja" },
+      "summary": { "sr": "Izaberi dokumentaciju prema tome ko podnosi prijavu." },
+      "markdown": { "sr": "prepare-address-proof.sr.md" },
+      "sources": [
+        {
+          "title": "GOV.SI – Prebivališče",
+          "url": "https://www.gov.si/teme/prebivalisce/"
+        },
+        {
+          "title": "eUprava – Prijava ali odjava začasnega prebivališča",
+          "url": "https://e-uprava.gov.si/si/podrocja/vloge/vloga.html?id=6985&lang=si"
+        },
+        {
+          "title": "Vloga za prijavo začasnega prebivališča (DOCX)",
+          "url": "https://e-uprava.gov.si/.download/vloge/datoteka?file=22114"
+        }
+      ],
+      "documents": [
+        {
+          "slug": "right-to-reside-at-address",
+          "title": { "sr": "Dokaz o pravu stanovanja na adresi" },
+          "summary": { "sr": "Pripremi dokaz da imaš pravo da boraviš na adresi koju prijavljuješ." },
+          "details": { "sr": "Primeri su ugovor o zakupu ili podzakupu i saglasnost vlasnika. U zavisnosti od smeštaja, traži odgovarajući dokaz od vlasnika ili pružaoca smeštaja." },
+          "authority": { "sr": "Vlasnik ili pružalac smeštaja, prema vrsti dokaza" },
+          "type": "ostalo",
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": { "sr": "Prilažeš kada samostalno prijavljuješ adresu i za tebe ne važi zakonski izuzetak." }
+        },
+        {
+          "slug": "passport",
+          "title": { "sr": "Važeći pasoš" },
+          "summary": { "sr": "Pripremi važeći pasoš." },
+          "details": { "sr": "Ako ti treba novi pasoš, obrati se nadležnom organu svoje države. Način predaje i posebne uslove važenja proveri u uputstvu za korak." },
+          "authority": { "sr": "Organ tvoje države zadužen za izdavanje pasoša" },
+          "type": "licni_dokument",
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": { "sr": "Ako te prijavljuje dom i za identifikaciju koristiš pasoš, pokaži ga na uvid." }
+        },
+        {
+          "slug": "national-identity-card",
+          "title": { "sr": "Lična karta" },
+          "summary": { "sr": "Ličnom kartom možeš da dokažeš identitet." },
+          "details": { "sr": "Ličnu kartu izdaje nadležni organ države koja ti izdaje dokument." },
+          "authority": { "sr": "Organ tvoje države zadužen za izdavanje lične karte" },
+          "type": "licni_dokument",
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": { "sr": "Ako te prijavljuje dom i identifikuješ se ličnom kartom, pokaži je umesto pasoša." }
+        },
+        {
+          "slug": "temporary-address-power-of-attorney",
+          "title": { "sr": "Pisano punomoćje za prijavu adrese" },
+          "summary": { "sr": "Potrebno ako ovlastiš drugu osobu da prijavi tvoju adresu." },
+          "details": { "sr": "Daj potpisano punomoćje osobi koja podnosi prijavu u tvoje ime. Ona ga prilaže uz prijavu." },
+          "authority": { "sr": "Osoba koja daje punomoćje" },
+          "type": "ostalo",
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": { "sr": "Kada tvoj zahtev podnosi punomoćnik." }
+        }
+      ]
+    },
+    {
+      "slug": "submit-address-registration",
+      "order": 3,
+      "required": true,
+      "title": { "sr": "Podnesi prijavu ili proveri predaju preko doma" },
+      "summary": { "sr": "Ako te dom već prijavljuje, proveri predaju kod uprave doma i pređi na poslednji korak." },
+      "markdown": { "sr": "submit-address-registration.sr.md" },
+      "sources": [
+        {
+          "title": "eUprava – Prijava ali odjava začasnega prebivališča",
+          "url": "https://e-uprava.gov.si/si/podrocja/vloge/vloga.html?id=6985&lang=si"
+        },
+        {
+          "title": "Vloga za prijavo začasnega prebivališča (DOCX)",
+          "url": "https://e-uprava.gov.si/.download/vloge/datoteka?file=22114"
+        },
+        {
+          "title": "eUprava – Prijava, odjava začasnega prebivališča",
+          "url": "https://e-uprava.gov.si/si/podrocja/osebni-dokumenti-potrdila-selitev/selitev-prijava-odjava-prebivalisca/prijava-odjava-zacasnega-prebivalisca-zacasnega-naslova-v-tujini.html?lang=si"
+        }
+      ],
+      "documents": [
+        {
+          "slug": "temporary-address-registration-form",
+          "title": { "sr": "Vloga za prijavo začasnega prebivališča (DOCX)" },
+          "summary": { "sr": "Opcioni obrazac za prijavu privremene adrese." },
+          "details": { "sr": "U delu NASLOV PRIJAVE upiši opštinu (Občina), naselje, ulicu, kućni broj (Hišna številka) i broj stana (Številka stanovanja) ako postoji. U Kontaktni podatki navedi kontakt za dopunu. Odeljak 1.A služi za prijavu druge osobe ili maloletnog deteta." },
+          "authority": { "sr": "eUprava" },
+          "type": "obrazac",
+          "roles": [
+            "za_preuzimanje"
+          ],
+          "requirement": "optional",
+          "url": "https://e-uprava.gov.si/.download/vloge/datoteka?file=22114"
+        }
+      ]
+    },
+    {
+      "slug": "confirm-address-registration",
+      "order": 4,
+      "required": true,
+      "title": { "sr": "Proveri prijavu i po potrebi zatraži potvrdu" },
+      "summary": { "sr": "Proveri da li je upisana adresa na kojoj stvarno stanuješ." },
+      "markdown": { "sr": "confirm-address-registration.sr.md" },
+      "sources": [
+        {
+          "title": "GOV.SI – Prebivališče",
+          "url": "https://www.gov.si/teme/prebivalisce/"
+        },
+        {
+          "title": "eUprava – Potrdilo o prebivališčih",
+          "url": "https://e-uprava.gov.si/si/podrocja/osebni-dokumenti-potrdila-selitev/potrdila-izpiski/potrdilo-o-prebivaliscu.html?lang=si"
+        }
+      ],
+      "documents": [
+        {
+          "slug": "temporary-address-registration-certificate",
+          "title": { "sr": "Potvrda o prijavi ili odjavi privremenog prebivališta" },
+          "summary": { "sr": "Pripremi potvrdu koja dokazuje prijavu ili odjavu privremene adrese." },
+          "details": { "sr": "Potvrdu zatraži od organa koji je evidentirao prijavu ili odjavu privremenog prebivališta." },
+          "authority": { "sr": "Organ nadležan za evidenciju privremenog prebivališta" },
+          "type": "potvrda",
+          "roles": [
+            "dobijate"
+          ],
+          "requirement": "optional"
+        }
+      ]
+    }
+  ]
+}

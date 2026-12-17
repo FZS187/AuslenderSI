@@ -18,7 +18,10 @@ TARGETS = {"ALL", "EU", "NON_EU"}
 DOCUMENT_TYPES = {"obrazac", "potvrda", "licni_dokument", "ostalo"}
 DOCUMENT_ROLES = {"potreban", "za_preuzimanje", "dobijate"}
 INTRODUCTION_TITLES = {"sr": "Uvod", "sl": "Uvod", "en": "Introduction"}
+SECTION_TYPES = {"actions", "eligibility", "location", "deadline", "fees", "warning", "result"}
 SECTION_HEADING = re.compile(r"##([ \t].*)?")
+TYPED_TITLE = re.compile(r"([a-z][a-z_-]*) \| (.+)")
+BULLET_LINE = re.compile(r"-[ \t]+(\S.*)")
 CODE_FENCE = re.compile(r" {0,3}(`{3,}|~{3,})(.*)")
 
 
@@ -103,6 +106,28 @@ def split_markdown_sections(markdown, language):
     return sections
 
 
+def prepare_guide(markdown, language, label):
+    sections = split_markdown_sections(markdown, language)
+    if not any(TYPED_TITLE.match(section["title"]) for section in sections):
+        return markdown, sections
+
+    for section in sections:
+        heading = TYPED_TITLE.fullmatch(section["title"])
+        require(heading and heading[1] in SECTION_TYPES, f"{label} section heading: {section['title']}")
+        items = []
+        for line in section["markdown"].splitlines():
+            if line.strip():
+                bullet = BULLET_LINE.fullmatch(line)
+                require(bullet, f"{label} section '{heading[2]}' must use one-line bullets")
+                items.append(bullet[1].strip())
+        require(items, f"{label} section '{heading[2]}' needs at least one bullet")
+        section.update(type=heading[1], title=heading[2].strip(), items=items)
+
+    # Keep a readable Markdown fallback for clients that do not use structured sections.
+    fallback = "\n\n".join(f"## {section['title']}\n\n{section['markdown']}" for section in sections)
+    return fallback, sections
+
+
 def prepare_document(document):
     slug = identifier(document["slug"], "document slug")
     title = localized(document["title"], f"{slug} title")
@@ -141,6 +166,9 @@ def prepare_step(step, folder, code, target, catalog):
     title = localized(step["title"], f"{slug} title")
     summary = localized(step["summary"], f"{slug} summary")
     require(markdown.keys() <= title.keys() and markdown.keys() <= summary.keys(), f"{slug} translations")
+    sections = {}
+    for language, guide in markdown.items():
+        markdown[language], sections[language] = prepare_guide(guide, language, f"{slug}/{language}")
     require(type(step["required"]) is bool, f"{slug} required flag")
     require(isinstance(step["sources"], list) and bool(step["sources"]), f"{slug} sources")
     sources = []
@@ -165,7 +193,7 @@ def prepare_step(step, folder, code, target, catalog):
             **markdown,
             "_meta": {"slug": slug, "summary": summary, "required": step["required"],
                       "sources": sources, "documents": links,
-                      "sections": {lang: split_markdown_sections(guide, lang) for lang, guide in markdown.items()}},
+                      "sections": sections},
         },
         "ciljna_skupina": target,
     }

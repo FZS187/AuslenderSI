@@ -1,9 +1,11 @@
-## Šta treba da uradiš?
+## actions | Šta treba da uradiš?
 
-Prijavi adresu na kojoj stvarno boraviš u Sloveniji (prijava začasnega prebivališča). Ako si u domu ili drugom smeštaju koji prijavu obavlja za stanare, proveri s pružaocem smeštaja da li je on zadužen za tvoju prijavu.
+- Prijavi adresu na kojoj stvarno boraviš ili proveri da li prijavu obavlja tvoj smeštaj.
+- Ako prijavljuješ samostalno, koristi upravnu jedinicu ili eUpravu uz elektronsku identifikaciju.
+- Pripremi dokaz o pravu stanovanja ako je potreban za tvoj slučaj.
 
-Ako prijavljuješ adresu samostalno, obrati se upravnoj jedinici (upravna enota) ili koristi eUpravu ako imaš odgovarajuću elektronsku identifikaciju. Pripremi dokaz o pravu stanovanja na adresi ako se traži u tvom slučaju.
+## deadline | Koji je rok?
 
-## Rok
-
-Ako već stanuješ na adresi kad ti je dozvola uručena, prijava se po pravilu obavlja u roku od **osam dana od uručenja**. Ako se useljavaš nakon što si dobio dozvolu, rok je po pravilu **osam dana od useljenja**. Ako si kod pružaoca smeštaja koji te prvobitno vodi kao gosta, obavesti ga o uručenju dozvole u roku od tri dana kako bi mogao da izvrši prijavu.
+- Ako već stanuješ na adresi, prijava je u roku od 8 dana od uručenja dozvole.
+- Ako se useljavaš nakon dobijanja dozvole, rok je 8 dana od useljenja.
+- Ako te smeštaj vodi kao gosta, obavesti ga o uručenju dozvole u roku od 3 dana.
