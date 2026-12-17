@@ -1,0 +1,22 @@
+# <type>(<scope>): <short imperative summary> (#<issue>)
+#
+# Subject line: max ~72 characters, imperative mood, lowercase type & scope.
+# Allowed types:
+#   feat     - New feature
+#   fix      - Bug fix
+#   docs     - Documentation changes
+#   test     - Adding or updating tests
+#   refactor - Code refactoring without behavior change
+#   style    - Formatting, whitespace, lint-only changes
+#   ci       - CI/CD workflows, templates, and automation
+#   chore    - Maintenance, dependencies, and repository housekeeping
+#
+# Allowed scopes:
+#   frontend, backend, ai, ci, docs, repo
+#
+# Optional body (explain *why* this change is needed; wrap at ~72 chars):
+
+# Optional footers (issue tracking and RVIR 4.4 / 5.4 AI traceability):
+# Closes #<issue>
+# Refs #<issue>
+# AI-assisted: <tool>

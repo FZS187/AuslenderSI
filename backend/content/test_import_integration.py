@@ -28,7 +28,7 @@ class LocalImportTests(unittest.TestCase):
         manifest.update(code=code, title=title, steps=[step], checklist=[document_slug])
 
         with tempfile.TemporaryDirectory() as directory:
-            path = Path(directory) / "process.json"
+            path = Path(directory).resolve() / "process.json"
             path.write_text(json.dumps(manifest), encoding="utf-8")
             guide = path.with_name("guide.sr.md")
             guide.write_text("## actions | Instructions\n\n- Check your original instructions.", encoding="utf-8")

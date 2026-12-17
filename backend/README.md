@@ -39,12 +39,14 @@ Prijavi se z e-pošto in geslom lokalnega računa, izberi postopek in vnesi šte
 
 ## Backend testi
 
-Run `python -B -m unittest discover -s content -v` from `backend/` to check the guide and generated seed. The Node tests for the old three-guide catalog and linked progress pairs still rely on the previous demo fixtures.
+Run `python -B -m unittest discover -s content -v` from `backend/` to check the guide and generated seed. The Node tests read the published study permit through the local API. Citizenship and linked-progress tests create temporary catalog fixtures and remove them after each test. The tests do not require demo procedures in the seed.
 
 Pri zagnanem lokalnem Supabase-u iz mape `backend/` zaženi teste z Node.js.
 
 ```powershell
 node --test tests/backend.test.mjs
 ```
+
+For an isolated local Supabase stack on other loopback ports, set `AUSLENDERSI_TEST_API_PORT` and `AUSLENDERSI_TEST_MAILPIT_PORT` to the ports reported by that stack's CLI status.
 
 Testi uporabljajo lokalna Supabase API in Mailpit ter po koncu odstranijo začasne račune in njihovo pošto. Test Google OAuth preverja konfiguracijo in odziv lokalnega ponudnika. Dejanska prijava v Google zahteva konfiguriran odjemalec OAuth in ročni preizkus.

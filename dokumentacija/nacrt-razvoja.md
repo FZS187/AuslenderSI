@@ -50,4 +50,21 @@ Ekipa po potrditvi prvega procesa doda še preostale procese iz dogovorjenega ob
 
 ## Način sodelovanja
 
-Vsaka naloga ima GitHub Issue z opisom, merili sprejema, odgovorno osebo in prioriteto. Član za nalogo odpre vejo, v pull requestu navede povezani Issue in opiše, kako je preveril rezultat. Spremembo pred združitvijo v `main` pregleda drug član ekipe. Naloga je zaključena, ko so merila sprejema izpolnjena in je rezultat dostopen v repozitoriju.
+Ekipa uporablja delovni tok **veja na posamezen Issue** (*branch-per-issue*). Celoten postopek in pravila so podrobno opisana v [CONTRIBUTING.md](../CONTRIBUTING.md):
+
+1. **Issue najprej:** Pred začetkom dela ustvarimo ali izberemo GitHub Issue z opisom, merili sprejema, področjem in prioriteto prek predlog za prijavo napak ali novih funkcionalnosti ([`bug.yml`](../.github/ISSUE_TEMPLATE/bug.yml), [`feature.yml`](../.github/ISSUE_TEMPLATE/feature.yml)).
+2. **Sveža veja za vsak Issue:** Vedno izhajamo iz posodobljene veje `main` (`git pull --ff-only`) in ustvarimo vejo oblike `<tip>/<stevilka-issue>-<kratek-opis>` (npr. `feat/15-backend-integration` ali `ci/10-github-actions-and-templates`). Neposredni commiti na `main` niso dovoljeni.
+3. **Standardizirani commiti in sledljivost AI:** Uporabljamo predlogo sporočil [`.gitmessage`](../.gitmessage) in zapis Conventional Commits (`<tip>(<obseg>): <kratek opis> (#<issue>)`). Pri uporabi AI pomočnikov veljajo pravila sledljivosti iz [CONTRIBUTING.md](../CONTRIBUTING.md) ter lokalnih datotek z navodili za agente (`AGENTS.md`), vključno z obvezno pripisano vrstico `AI-assisted: <orodje>` v sporočilu commita (RVIR 4.4 in 5.4).
+4. **Pull Request in pregled kode:** Ob zaključku dela odpremo PR v `main` po predlogi [`.github/pull_request_template.md`](../.github/pull_request_template.md) in ga povežemo z `Closes #N`. Združitev v `main` izvedemo šele po uspešnem CI preverjanju ([`ci.yml`](../.github/workflows/ci.yml)) in vsaj **enem pregledu kolega** prek **Create a merge commit**, nato pa uporabljeno vejo izbrišemo lokalno in na GitHubu.
+
+### Kroženje pregledov kode (*Peer Review Rotation*)
+
+| Področje | Odgovorni član | Primarni pregledovalec |
+| --- | --- | --- |
+| **Backend** | Veljko Stojanović (`@Vstojanovic-dev`) | `@novakoviclola0-cpu` |
+| **Frontend** | Lola Novaković (`@novakoviclola0-cpu`) | `@FZS187` |
+| **AI in vzdrževanje CI/CD** *(po #10)* | Filip Sekulović (`@FZS187`) | `@Vstojanovic-dev` |
+
+### Prilagoditev načrta glede vzpostavitve CI/CD (RVIR 3.1)
+
+Po prvotnem načrtu je bila vzpostavitev GitHub Actions ([#10](https://github.com/FZS187/AuslenderSI/issues/10)) predvidena pri Filipu Sekuloviću (`@FZS187`). Zaradi uskladitve delovnega toka celotnega repozitorija, testov in gradnje Android APK ([`build.yml`](../.github/workflows/build.yml)) je začetno vzpostavitev CI/CD in predlog repozitorija v okviru `#10` izvedel **Veljko Stojanović (`@Vstojanovic-dev`)**, po zaključku naloge `#10` pa redno vzdrževanje ter nadaljnje prilagoditve CI/CD cevovodov prevzema **Filip Sekulović (`@FZS187`)** s pregledom s strani `@Vstojanovic-dev`.
