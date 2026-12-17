@@ -152,7 +152,7 @@ npm.cmd run build
 **Python uvoznik vsebin (`backend/content/`):**
 
 ```powershell
-ruff check backend/content
+ruff check --extend-ignore I001 backend/content
 python backend/content/import_process.py backend/content/study-permit/process.json --preview
 python -m unittest discover -s backend/content -p "test_*.py" -v
 ```

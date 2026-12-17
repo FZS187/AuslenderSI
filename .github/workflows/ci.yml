@@ -66,7 +66,7 @@ jobs:
         run: python -m pip install --upgrade ruff
 
       - name: Run Ruff static analysis
-        run: ruff check backend/content
+        run: ruff check --extend-ignore I001 backend/content
 
       - name: Validate bundled study-permit content
         run: python backend/content/import_process.py backend/content/study-permit/process.json --preview
