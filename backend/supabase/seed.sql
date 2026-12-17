@@ -1378,3 +1378,527 @@ begin
     end loop;
 end
 $import$;
+
+-- Guide: prijava_zacasnega_prebivalisca
+-- Imports one validated guide atomically. Generated seed data comes from process.json and Markdown.
+-- Used by the AuslenderSI Python importer and local Supabase initialization.
+do $import$
+declare
+    content jsonb := '{
+  "koda": "prijava_zacasnega_prebivalisca",
+  "ciljna_skupina": "ALL",
+  "drzava_koda": null,
+  "documents": {
+    "right-to-reside-at-address": {
+      "id": "8c533c0a-1f50-5038-8599-cc9d06316000",
+      "naziv": {
+        "sr": "Dokaz o pravu stanovanja na adresi"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi dokaz da imaš pravo da boraviš na adresi koju prijavljuješ."
+      },
+      "podroben_opis": {
+        "sr": "Primeri su ugovor o zakupu ili podzakupu i saglasnost vlasnika. U zavisnosti od smeštaja, traži odgovarajući dokaz od vlasnika ili pružaoca smeštaja.",
+        "_meta": {
+          "slug": "right-to-reside-at-address",
+          "type": "ostalo"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Vlasnik ili pružalac smeštaja, prema vrsti dokaza"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 1
+    },
+    "passport": {
+      "id": "3a80059b-4c17-5be4-b9e4-cfdba6774d6d",
+      "naziv": {
+        "sr": "Važeći pasoš"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi važeći pasoš."
+      },
+      "podroben_opis": {
+        "sr": "Ako ti treba novi pasoš, obrati se nadležnom organu svoje države. Način predaje i posebne uslove važenja proveri u uputstvu za korak.",
+        "_meta": {
+          "slug": "passport",
+          "type": "licni_dokument"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Organ tvoje države zadužen za izdavanje pasoša"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 2
+    },
+    "national-identity-card": {
+      "id": "4971891d-f595-50ea-b39c-5dace08e7a63",
+      "naziv": {
+        "sr": "Lična karta"
+      },
+      "kratek_opis": {
+        "sr": "Ličnom kartom možeš da dokažeš identitet."
+      },
+      "podroben_opis": {
+        "sr": "Ličnu kartu izdaje nadležni organ države koja ti izdaje dokument.",
+        "_meta": {
+          "slug": "national-identity-card",
+          "type": "licni_dokument"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Organ tvoje države zadužen za izdavanje lične karte"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 3
+    },
+    "temporary-address-power-of-attorney": {
+      "id": "63ccb865-aad8-57db-9a94-1d545ab00013",
+      "naziv": {
+        "sr": "Pisano punomoćje za prijavu adrese"
+      },
+      "kratek_opis": {
+        "sr": "Potrebno ako ovlastiš drugu osobu da prijavi tvoju adresu."
+      },
+      "podroben_opis": {
+        "sr": "Daj potpisano punomoćje osobi koja podnosi prijavu u tvoje ime. Ona ga prilaže uz prijavu.",
+        "_meta": {
+          "slug": "temporary-address-power-of-attorney",
+          "type": "ostalo"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Osoba koja daje punomoćje"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 4
+    },
+    "temporary-address-registration-form": {
+      "id": "957d8419-76e7-5d13-ba66-9e810cbc6a24",
+      "naziv": {
+        "sr": "Vloga za prijavo začasnega prebivališča (DOCX)"
+      },
+      "kratek_opis": {
+        "sr": "Opcioni obrazac za prijavu privremene adrese."
+      },
+      "podroben_opis": {
+        "sr": "U delu NASLOV PRIJAVE upiši opštinu (Občina), naselje, ulicu, kućni broj (Hišna številka) i broj stana (Številka stanovanja) ako postoji. U Kontaktni podatki navedi kontakt za dopunu. Odeljak 1.A služi za prijavu druge osobe ili maloletnog deteta.",
+        "_meta": {
+          "slug": "temporary-address-registration-form",
+          "type": "obrazac"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "eUprava"
+      },
+      "obrazec_url": "https://e-uprava.gov.si/.download/vloge/datoteka?file=22114"
+    },
+    "temporary-address-registration-certificate": {
+      "id": "3cce36db-31f0-5bd6-8c5e-84aadb0f54ce",
+      "naziv": {
+        "sr": "Potvrda o prijavi ili odjavi privremenog prebivališta"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi potvrdu koja dokazuje prijavu ili odjavu privremene adrese."
+      },
+      "podroben_opis": {
+        "sr": "Potvrdu zatraži od organa koji je evidentirao prijavu ili odjavu privremenog prebivališta.",
+        "_meta": {
+          "slug": "temporary-address-registration-certificate",
+          "type": "potvrda"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Organ nadležan za evidenciju privremenog prebivališta"
+      },
+      "obrazec_url": null
+    }
+  },
+  "naziv": {
+    "sr": "Prijava privremenog prebivališta u Sloveniji",
+    "sl": "Prijava začasnega prebivališča",
+    "en": "Registering a temporary address in Slovenia"
+  },
+  "opis": {
+    "sr": "Proveri ko prijavljuje tvoju adresu, koje dokaze pripremaš i kada ističe rok za prijavu.",
+    "_meta": {
+      "target": "ALL",
+      "status": "published"
+    }
+  },
+  "vrstni_red": 3,
+  "steps": [
+    {
+      "id": "31c6063f-b648-5d8e-982d-b519dd1ba4ac",
+      "vrstni_red": 1,
+      "naziv": {
+        "sr": "Proveri ko prijavljuje adresu"
+      },
+      "opis": {
+        "sr": "## Ko podnosi prijavu?\n\n- Ovaj vodič je za studente sa dozvolom za privremeni boravak, potvrdom o prijavi boravka ili dugoročnom vizom.\n- Ako u studentskom domu boraviš duže od 7 dana, proveri sa upravom doma da li je podnela prijavu.\n- U privatnom stanu obično prijavljuješ adresu sam, osim ako je za to zadužen registrovani pružalac smeštaja.\n\n## Od kada teče rok?\n\n- Ako već imaš dokument o boravku, rok je 8 dana od useljenja.\n- Ako već živiš na adresi, rok je 8 dana od uručenja dokumenta.\n- Ako te smeštaj vodi kao gosta, obavesti ga o uručenju dokumenta u roku od 3 dana.",
+        "_meta": {
+          "slug": "check-registration-duty",
+          "summary": {
+            "sr": "Rok zavisi od datuma useljenja i od toga kada ti je uručen dokument o boravku."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "GOV.SI – Prebivališče",
+              "url": "https://www.gov.si/teme/prebivalisce/"
+            },
+            {
+              "title": "eUprava – Prijava, odjava začasnega prebivališča",
+              "url": "https://e-uprava.gov.si/si/podrocja/osebni-dokumenti-potrdila-selitev/selitev-prijava-odjava-prebivalisca/prijava-odjava-zacasnega-prebivalisca-zacasnega-naslova-v-tujini.html?lang=si"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Ko podnosi prijavu?",
+                "markdown": "- Ovaj vodič je za studente sa dozvolom za privremeni boravak, potvrdom o prijavi boravka ili dugoročnom vizom.\n- Ako u studentskom domu boraviš duže od 7 dana, proveri sa upravom doma da li je podnela prijavu.\n- U privatnom stanu obično prijavljuješ adresu sam, osim ako je za to zadužen registrovani pružalac smeštaja.",
+                "type": "eligibility",
+                "items": [
+                  "Ovaj vodič je za studente sa dozvolom za privremeni boravak, potvrdom o prijavi boravka ili dugoročnom vizom.",
+                  "Ako u studentskom domu boraviš duže od 7 dana, proveri sa upravom doma da li je podnela prijavu.",
+                  "U privatnom stanu obično prijavljuješ adresu sam, osim ako je za to zadužen registrovani pružalac smeštaja."
+                ]
+              },
+              {
+                "title": "Od kada teče rok?",
+                "markdown": "- Ako već imaš dokument o boravku, rok je 8 dana od useljenja.\n- Ako već živiš na adresi, rok je 8 dana od uručenja dokumenta.\n- Ako te smeštaj vodi kao gosta, obavesti ga o uručenju dokumenta u roku od 3 dana.",
+                "type": "deadline",
+                "items": [
+                  "Ako već imaš dokument o boravku, rok je 8 dana od useljenja.",
+                  "Ako već živiš na adresi, rok je 8 dana od uručenja dokumenta.",
+                  "Ako te smeštaj vodi kao gosta, obavesti ga o uručenju dokumenta u roku od 3 dana."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "83bdf46f-99ff-5c86-a512-c118c0317b9e",
+      "vrstni_red": 2,
+      "naziv": {
+        "sr": "Pripremi dokaz o pravu stanovanja"
+      },
+      "opis": {
+        "sr": "## Ako prijavljuješ adresu sam\n\n- Pripremi jedan dokaz, na primer ugovor o zakupu ili podzakupu, ili saglasnost vlasnika ili jednog suvlasnika.\n- Ako te roditelji i nakon punoletstva moraju izdržavati i prijavljuješ se na njihovoj adresi, ovaj dokaz se ne traži.\n- Ako druga osoba prijavljuje adresu u tvoje ime, daj joj pisano punomoćje.\n\n## Ako te prijavljuje dom\n\n- Pokaži jednu važeću identifikacionu ispravu.\n- Daj domu ime, prezime, državljanstvo, EMŠO i podatak o važenju dokumenta o boravku.",
+        "_meta": {
+          "slug": "prepare-address-proof",
+          "summary": {
+            "sr": "Izaberi dokumentaciju prema tome ko podnosi prijavu."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "GOV.SI – Prebivališče",
+              "url": "https://www.gov.si/teme/prebivalisce/"
+            },
+            {
+              "title": "eUprava – Prijava ali odjava začasnega prebivališča",
+              "url": "https://e-uprava.gov.si/si/podrocja/vloge/vloga.html?id=6985&lang=si"
+            },
+            {
+              "title": "Vloga za prijavo začasnega prebivališča (DOCX)",
+              "url": "https://e-uprava.gov.si/.download/vloge/datoteka?file=22114"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "right-to-reside-at-address",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Prilažeš kada samostalno prijavljuješ adresu i za tebe ne važi zakonski izuzetak."
+              }
+            },
+            {
+              "slug": "passport",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ako te prijavljuje dom i za identifikaciju koristiš pasoš, pokaži ga na uvid."
+              }
+            },
+            {
+              "slug": "national-identity-card",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ako te prijavljuje dom i identifikuješ se ličnom kartom, pokaži je umesto pasoša."
+              }
+            },
+            {
+              "slug": "temporary-address-power-of-attorney",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Kada tvoj zahtev podnosi punomoćnik."
+              }
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Ako prijavljuješ adresu sam",
+                "markdown": "- Pripremi jedan dokaz, na primer ugovor o zakupu ili podzakupu, ili saglasnost vlasnika ili jednog suvlasnika.\n- Ako te roditelji i nakon punoletstva moraju izdržavati i prijavljuješ se na njihovoj adresi, ovaj dokaz se ne traži.\n- Ako druga osoba prijavljuje adresu u tvoje ime, daj joj pisano punomoćje.",
+                "type": "actions",
+                "items": [
+                  "Pripremi jedan dokaz, na primer ugovor o zakupu ili podzakupu, ili saglasnost vlasnika ili jednog suvlasnika.",
+                  "Ako te roditelji i nakon punoletstva moraju izdržavati i prijavljuješ se na njihovoj adresi, ovaj dokaz se ne traži.",
+                  "Ako druga osoba prijavljuje adresu u tvoje ime, daj joj pisano punomoćje."
+                ]
+              },
+              {
+                "title": "Ako te prijavljuje dom",
+                "markdown": "- Pokaži jednu važeću identifikacionu ispravu.\n- Daj domu ime, prezime, državljanstvo, EMŠO i podatak o važenju dokumenta o boravku.",
+                "type": "actions",
+                "items": [
+                  "Pokaži jednu važeću identifikacionu ispravu.",
+                  "Daj domu ime, prezime, državljanstvo, EMŠO i podatak o važenju dokumenta o boravku."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "3ffde704-397f-595c-a983-a299d7274254",
+      "vrstni_red": 3,
+      "naziv": {
+        "sr": "Podnesi prijavu ili proveri predaju preko doma"
+      },
+      "opis": {
+        "sr": "## Kako popunjavaš prijavu?\n\n- Obrazac je opcionalan. Za sebe upiši Ime, Priimek i EMŠO ali dat. roj. (EMŠO ili datum rođenja). Odeljak 1.A preskoči.\n- Prepiši adresu iz ugovora ili saglasnosti, uključujući broj stana ako postoji.\n- Naslov za vročanje v RS može biti samo prijavljena stalna ili privremena adresa u Sloveniji.\n\n## Kako predaješ prijavu?\n\n- Lično u bilo kojoj upravnoj jedinici (upravna enota) ili preko eUprave uz elektronsku prijavu i potpis.\n- Za poštu upiši mesto i datum, potpiši prijavu i pošalji je s prilozima. Sken možeš poslati i mejlom izabranoj upravnoj jedinici.\n\n## Troškovi\n\n- Prijava je besplatna.",
+        "_meta": {
+          "slug": "submit-address-registration",
+          "summary": {
+            "sr": "Ako te dom već prijavljuje, proveri predaju kod uprave doma i pređi na poslednji korak."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "eUprava – Prijava ali odjava začasnega prebivališča",
+              "url": "https://e-uprava.gov.si/si/podrocja/vloge/vloga.html?id=6985&lang=si"
+            },
+            {
+              "title": "Vloga za prijavo začasnega prebivališča (DOCX)",
+              "url": "https://e-uprava.gov.si/.download/vloge/datoteka?file=22114"
+            },
+            {
+              "title": "eUprava – Prijava, odjava začasnega prebivališča",
+              "url": "https://e-uprava.gov.si/si/podrocja/osebni-dokumenti-potrdila-selitev/selitev-prijava-odjava-prebivalisca/prijava-odjava-zacasnega-prebivalisca-zacasnega-naslova-v-tujini.html?lang=si"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "temporary-address-registration-form",
+              "roles": [
+                "za_preuzimanje"
+              ],
+              "requirement": "optional",
+              "condition": null
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Kako popunjavaš prijavu?",
+                "markdown": "- Obrazac je opcionalan. Za sebe upiši Ime, Priimek i EMŠO ali dat. roj. (EMŠO ili datum rođenja). Odeljak 1.A preskoči.\n- Prepiši adresu iz ugovora ili saglasnosti, uključujući broj stana ako postoji.\n- Naslov za vročanje v RS može biti samo prijavljena stalna ili privremena adresa u Sloveniji.",
+                "type": "actions",
+                "items": [
+                  "Obrazac je opcionalan. Za sebe upiši Ime, Priimek i EMŠO ali dat. roj. (EMŠO ili datum rođenja). Odeljak 1.A preskoči.",
+                  "Prepiši adresu iz ugovora ili saglasnosti, uključujući broj stana ako postoji.",
+                  "Naslov za vročanje v RS može biti samo prijavljena stalna ili privremena adresa u Sloveniji."
+                ]
+              },
+              {
+                "title": "Kako predaješ prijavu?",
+                "markdown": "- Lično u bilo kojoj upravnoj jedinici (upravna enota) ili preko eUprave uz elektronsku prijavu i potpis.\n- Za poštu upiši mesto i datum, potpiši prijavu i pošalji je s prilozima. Sken možeš poslati i mejlom izabranoj upravnoj jedinici.",
+                "type": "location",
+                "items": [
+                  "Lično u bilo kojoj upravnoj jedinici (upravna enota) ili preko eUprave uz elektronsku prijavu i potpis.",
+                  "Za poštu upiši mesto i datum, potpiši prijavu i pošalji je s prilozima. Sken možeš poslati i mejlom izabranoj upravnoj jedinici."
+                ]
+              },
+              {
+                "title": "Troškovi",
+                "markdown": "- Prijava je besplatna.",
+                "type": "fees",
+                "items": [
+                  "Prijava je besplatna."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "92d4c24c-36a5-51a4-9a7b-3630f0da10b9",
+      "vrstni_red": 4,
+      "naziv": {
+        "sr": "Proveri prijavu i po potrebi zatraži potvrdu"
+      },
+      "opis": {
+        "sr": "## Kako proveravaš prijavu?\n\n- Ako te prijavio dom, proveri sa upravom doma da li je prijava završena.\n- Ako ti treba dokaz, zatraži Potrdilo o prebivališčih preko eUprave ili lično u upravnoj jedinici.\n\n## Koliko važi prijava?\n\n- Prijava važi do 2 godine, odnosno kraće ako ti dokument o boravku ranije ističe.",
+        "_meta": {
+          "slug": "confirm-address-registration",
+          "summary": {
+            "sr": "Proveri da li je upisana adresa na kojoj stvarno stanuješ."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "GOV.SI – Prebivališče",
+              "url": "https://www.gov.si/teme/prebivalisce/"
+            },
+            {
+              "title": "eUprava – Potrdilo o prebivališčih",
+              "url": "https://e-uprava.gov.si/si/podrocja/osebni-dokumenti-potrdila-selitev/potrdila-izpiski/potrdilo-o-prebivaliscu.html?lang=si"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "temporary-address-registration-certificate",
+              "roles": [
+                "dobijate"
+              ],
+              "requirement": "optional",
+              "condition": null
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Kako proveravaš prijavu?",
+                "markdown": "- Ako te prijavio dom, proveri sa upravom doma da li je prijava završena.\n- Ako ti treba dokaz, zatraži Potrdilo o prebivališčih preko eUprave ili lično u upravnoj jedinici.",
+                "type": "actions",
+                "items": [
+                  "Ako te prijavio dom, proveri sa upravom doma da li je prijava završena.",
+                  "Ako ti treba dokaz, zatraži Potrdilo o prebivališčih preko eUprave ili lično u upravnoj jedinici."
+                ]
+              },
+              {
+                "title": "Koliko važi prijava?",
+                "markdown": "- Prijava važi do 2 godine, odnosno kraće ako ti dokument o boravku ranije ističe.",
+                "type": "result",
+                "items": [
+                  "Prijava važi do 2 godine, odnosno kraće ako ti dokument o boravku ranije ističe."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "ALL"
+    }
+  ]
+}'::jsonb;
+    process_id uuid;
+    step record;
+    doc record;
+    doc_id uuid;
+    link jsonb;
+    document_ids jsonb := '{}';
+begin
+    insert into public.postopki as p (koda, naziv, opis, vrstni_red, ciljna_skupina, drzava_koda, aktiven)
+    values (content->>'koda', content->'naziv', content->'opis', (content->>'vrstni_red')::integer,
+            content->>'ciljna_skupina', content->>'drzava_koda', true)
+    on conflict (koda) do update
+        set naziv = p.naziv || excluded.naziv, opis = p.opis || excluded.opis,
+            vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina,
+            drzava_koda = excluded.drzava_koda, aktiven = true
+    returning id into process_id;
+
+    -- Never mix an unrelated demo or a renamed step with an existing user's guide.
+    if exists (
+        select 1 from public.koraki k where k.postopek_id = process_id
+        and not exists (select 1 from jsonb_array_elements(content->'steps') s
+                        where (s->>'id')::uuid = k.id)
+    ) then
+        raise exception 'Unmanaged steps in %. Review existing data before importing.', content->>'koda';
+    end if;
+
+    -- Resolve old step-scoped UUIDs by slug. New documents have a shared, step-independent UUID.
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := coalesce(
+            (select d.id from public.dokumenti d where d.podroben_opis#>>'{_meta,slug}' = doc.key),
+            (doc.value->>'id')::uuid
+        );
+        document_ids := document_ids || jsonb_build_object(doc.key, doc_id);
+    end loop;
+    if exists (
+        select 1 from public.postopek_dokumenti pd
+        where pd.postopek_id = process_id
+          and not exists (select 1 from jsonb_each_text(document_ids) item where item.value::uuid = pd.dokument_id)
+    ) then
+        raise exception 'Unmanaged documents in %. Review existing links before importing.', content->>'koda';
+    end if;
+
+    -- Clear positions first so checklist items can swap places without a uniqueness conflict.
+    update public.postopek_dokumenti set polozaj_na_seznamu = null where postopek_id = process_id;
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := (document_ids->>doc.key)::uuid;
+        insert into public.dokumenti as d
+            (id, naziv, kratek_opis, podroben_opis, pristojna_ustanova, obrazec_url)
+        values (doc_id, doc.value->'naziv', doc.value->'kratek_opis', doc.value->'podroben_opis',
+                doc.value->'pristojna_ustanova', doc.value->>'obrazec_url')
+        on conflict (id) do update
+            set naziv = d.naziv || excluded.naziv, kratek_opis = d.kratek_opis || excluded.kratek_opis,
+                podroben_opis = d.podroben_opis || excluded.podroben_opis,
+                pristojna_ustanova = d.pristojna_ustanova || excluded.pristojna_ustanova,
+                obrazec_url = excluded.obrazec_url
+            where d.podroben_opis#>>'{_meta,slug}' = doc.key;
+        if not found then
+            raise exception 'Conflicting document ID for %', doc.key;
+        end if;
+        insert into public.postopek_dokumenti (postopek_id, dokument_id, polozaj_na_seznamu)
+        values (process_id, doc_id, (doc.value->>'polozaj_na_seznamu')::smallint)
+        on conflict (postopek_id, dokument_id) do update
+            set polozaj_na_seznamu = excluded.polozaj_na_seznamu;
+    end loop;
+
+    for step in select * from jsonb_to_recordset(content->'steps')
+        as data(id uuid, naziv jsonb, opis jsonb, vrstni_red integer, ciljna_skupina text)
+    loop
+        insert into public.koraki as k (id, postopek_id, naziv, opis, vrstni_red, ciljna_skupina)
+        values (step.id, process_id, step.naziv, step.opis, step.vrstni_red, step.ciljna_skupina)
+        on conflict (id) do update
+            set naziv = k.naziv || excluded.naziv, opis = k.opis || excluded.opis,
+                vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina
+            where k.postopek_id = process_id;
+        if not found then
+            raise exception 'Step % belongs to another process', step.id;
+        end if;
+
+        -- Replace only this step's role links, including placeholder roles from the catalog migration.
+        delete from public.korak_dokumenti where postopek_id = process_id and korak_id = step.id;
+        for link in select value from jsonb_array_elements(step.opis#>'{_meta,documents}')
+        loop
+            insert into public.korak_dokumenti (postopek_id, korak_id, dokument_id, vloga, obvezen)
+            select process_id, step.id, (document_ids->>(link->>'slug'))::uuid, role, link->>'requirement' = 'required'
+            from jsonb_array_elements_text(link->'roles') as roles(role);
+        end loop;
+    end loop;
+end
+$import$;
