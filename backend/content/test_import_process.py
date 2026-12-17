@@ -6,7 +6,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from import_process import prepare_bundle, render_sql, split_markdown_sections
+from import_process import prepare_bundle, published_catalog, render_sql, seed_sql, split_markdown_sections
 
 
 CONTENT = Path(__file__).resolve().parent
@@ -23,7 +23,7 @@ class ImportTests(unittest.TestCase):
 
     def test_seed_matches_source_files(self):
         seed = CONTENT.parent / "supabase" / "seed.sql"
-        self.assertEqual(seed.read_text(encoding="utf-8"), render_sql(prepare_bundle(MANIFEST)))
+        self.assertEqual(seed.read_text(encoding="utf-8"), seed_sql(published_catalog(CONTENT)))
 
     def test_study_guide(self):
         guide = self.prepare()
