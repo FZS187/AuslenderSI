@@ -1,0 +1,222 @@
+{
+  "code": "davcna_stevilka",
+  "target": "ALL",
+  "status": "published",
+  "order": 2,
+  "checklist": [
+    "tax-number-form-dr-02",
+    "passport",
+    "national-identity-card",
+    "tax-number-power-of-attorney",
+    "study-admission",
+    "foreign-tax-residency-certificate",
+    "foreign-tax-id-evidence",
+    "temporary-address-registration-certificate"
+  ],
+  "title": { "sr": "Dobijanje slovenačkog poreskog broja" },
+  "summary": {
+    "sr": "Proveri da li ti je davčna številka već dodeljena i saznaj kako da podneseš DR-02 za prvi upis u poreski registar."
+  },
+  "steps": [
+    {
+      "slug": "check-tax-registration",
+      "order": 1,
+      "required": true,
+      "title": { "sr": "Proveri da li ti treba prvi upis" },
+      "summary": { "sr": "Proveri imaš li slovenački poreski broj i da li treba da predaš DR-02." },
+      "markdown": { "sr": "check-tax-registration.sr.md" },
+      "sources": [
+        {
+          "title": "FURS – Pridobitev davčne številke za tujca",
+          "url": "https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/pridobitev_davcne_stevilke_za_tujca/"
+        },
+        {
+          "title": "FURS – Sem tuj študent in opravljam študentsko delo v Sloveniji",
+          "url": "https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/sem_tuj_student_in_opravljam_studentsko_delo_v_sloveniji/"
+        },
+        {
+          "title": "PISRS – Zakon o finančni upravi (ZFU), čl. 51",
+          "url": "https://pisrs.si/api/datoteke/integracije/416573011#page=25"
+        },
+        {
+          "title": "eDavki – Navodilo za izpolnjevanje obrazca DR-02",
+          "url": "https://edavki.durs.si/OpenPortal/Dokumenti/dr_02.n.sl.pdf"
+        }
+      ],
+      "documents": []
+    },
+    {
+      "slug": "prepare-dr-02",
+      "order": 2,
+      "required": true,
+      "title": { "sr": "Popuni DR-02 i pripremi priloge" },
+      "summary": { "sr": "Popuni prijavu i pripremi jednu identifikacionu ispravu i dokaze za podatke koje prijavljuješ." },
+      "markdown": { "sr": "prepare-dr-02.sr.md" },
+      "sources": [
+        {
+          "title": "eDavki – Obrazec DR-02",
+          "url": "https://edavki.durs.si/OpenPortal/Dokumenti/dr_02.i.sl.pdf"
+        },
+        {
+          "title": "eDavki – Navodilo za izpolnjevanje obrazca DR-02",
+          "url": "https://edavki.durs.si/OpenPortal/Dokumenti/dr_02.n.sl.pdf"
+        },
+        {
+          "title": "FURS – Pridobitev davčne številke za tujca",
+          "url": "https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/pridobitev_davcne_stevilke_za_tujca/"
+        }
+      ],
+      "documents": [
+        {
+          "slug": "tax-number-form-dr-02",
+          "title": { "sr": "Obrazac DR-02 – prijava za upis u poreski registar" },
+          "summary": { "sr": "Preuzmi zvanični obrazac DR-02, popuni ga i potpiši." },
+          "details": { "sr": "Obrazac možeš preuzeti preko eDavki ili dobiti u finansijskoj ispostavi. Pri prvom upisu polje Davčna številka popunjava FURS." },
+          "authority": { "sr": "Finančna uprava Republike Slovenije (FURS)" },
+          "type": "obrazac",
+          "roles": ["potreban", "za_preuzimanje"],
+          "requirement": "required",
+          "url": "https://edavki.durs.si/OpenPortal/Dokumenti/dr_02.i.sl.pdf"
+        },
+        {
+          "slug": "passport",
+          "title": { "sr": "Važeći pasoš" },
+          "summary": { "sr": "Pripremi važeći pasoš." },
+          "details": { "sr": "Ako ti treba novi pasoš, obrati se nadležnom organu svoje države. Način predaje i posebne uslove važenja proveri u uputstvu za korak." },
+          "authority": { "sr": "Organ tvoje države zadužen za izdavanje pasoša" },
+          "type": "licni_dokument",
+          "roles": ["potreban"],
+          "requirement": "conditional",
+          "condition": { "sr": "Ako za identifikaciju koristiš pasoš, dovoljan je pasoš. Ponesi original za ličnu predaju ili pripremi kopiju za poštu ili punomoćnika." }
+        },
+        {
+          "slug": "national-identity-card",
+          "title": { "sr": "Lična karta" },
+          "summary": { "sr": "Ličnom kartom možeš da dokažeš identitet." },
+          "details": { "sr": "Ličnu kartu izdaje nadležni organ države koja ti izdaje dokument." },
+          "authority": { "sr": "Organ tvoje države zadužen za izdavanje lične karte" },
+          "type": "licni_dokument",
+          "roles": ["potreban"],
+          "requirement": "conditional",
+          "condition": { "sr": "Ako za identifikaciju koristiš ličnu kartu, dovoljna je lična karta. Ponesi original za ličnu predaju ili pripremi kopiju za poštu ili punomoćnika." }
+        },
+        {
+          "slug": "tax-number-power-of-attorney",
+          "title": { "sr": "Punomoćje za podnošenje DR-02" },
+          "summary": { "sr": "Ovlasti osobu koja predaje prijavu u tvoje ime." },
+          "details": { "sr": "U punomoćju navedi koga ovlašćuješ i da ovlašćenje obuhvata podnošenje prijave za dodelu poreskog broja." },
+          "authority": { "sr": "Podnosilac prijave" },
+          "type": "ostalo",
+          "roles": ["potreban"],
+          "requirement": "conditional",
+          "condition": { "sr": "Priloži ako punomoćnik podnosi prijavu u tvoje ime." }
+        },
+        {
+          "slug": "study-admission",
+          "title": { "sr": "Potvrda o upisu ili odgovarajući dokaz o prijemu" },
+          "summary": { "sr": "Od ustanove traži potrdilo o vpisu ili drugi dokaz o prijemu koji odgovara tvom programu." },
+          "details": { "sr": "Za redovne studije obrati se studentskoj službi ustanove. Za razmenu ili obuku traži dokaz od ustanove ili organizacije koja vodi program. U odgovarajućim slučajevima potvrdu može izdati nadležni državni organ ili davalac stipendije." },
+          "authority": { "sr": "Obrazovna ustanova ili drugi nadležni izdavalac za tvoj program" },
+          "type": "potvrda",
+          "roles": ["potreban"],
+          "requirement": "conditional",
+          "condition": { "sr": "Ako prijavljuješ status studenta ili učenika i FURS ne može službeno da pribavi podatak, priloži potvrdu koja dokazuje taj status." }
+        },
+        {
+          "slug": "foreign-tax-residency-certificate",
+          "title": { "sr": "Potvrda o stranoj poreskoj rezidentnosti" },
+          "summary": { "sr": "Zatraži potvrdu države u kojoj si poreski rezident." },
+          "details": { "sr": "Obrati se nadležnom organu države poreske rezidentnosti za potvrdu o svom statusu." },
+          "authority": { "sr": "Nadležni organ države poreske rezidentnosti" },
+          "type": "potvrda",
+          "roles": ["potreban"],
+          "requirement": "conditional",
+          "condition": { "sr": "Priloži ako prijavljuješ stranu poresku rezidentnost koju FURS ne može službeno da utvrdi." }
+        },
+        {
+          "slug": "foreign-tax-id-evidence",
+          "title": { "sr": "Dokaz o poreskom broju u državi rezidentnosti" },
+          "summary": { "sr": "Pripremi ispravu na kojoj je vidljiv tvoj poreski identifikacioni broj." },
+          "details": { "sr": "Koristi dokument na kojem je naveden identifikacioni broj koji koristiš za poreske svrhe. Ako nemaš dokument, obrati se nadležnom organu u državi poreske rezidentnosti." },
+          "authority": { "sr": "Nadležni organ države poreske rezidentnosti" },
+          "type": "ostalo",
+          "roles": ["potreban"],
+          "requirement": "conditional",
+          "condition": { "sr": "Priloži ako prijavljuješ broj iz države poreske rezidentnosti i FURS ne može službeno da pribavi podatak." }
+        },
+        {
+          "slug": "temporary-address-registration-certificate",
+          "title": { "sr": "Potvrda o prijavi ili odjavi privremenog prebivališta" },
+          "summary": { "sr": "Pripremi potvrdu koja dokazuje prijavu ili odjavu privremene adrese." },
+          "details": { "sr": "Potvrdu zatraži od organa koji je evidentirao prijavu ili odjavu privremenog prebivališta." },
+          "authority": { "sr": "Organ nadležan za evidenciju privremenog prebivališta" },
+          "type": "potvrda",
+          "roles": ["potreban"],
+          "requirement": "conditional",
+          "condition": { "sr": "Priloži ako prijavljuješ podatak o privremenom prebivalištu koji FURS ne može da pribavi službeno." }
+        }
+      ]
+    },
+    {
+      "slug": "submit-dr-02",
+      "order": 3,
+      "required": true,
+      "title": { "sr": "Predaj prijavu FURS-u" },
+      "summary": { "sr": "Predaj DR-02 i priloge lično, poštom ili preko punomoćnika." },
+      "markdown": { "sr": "submit-dr-02.sr.md" },
+      "sources": [
+        {
+          "title": "FURS – Pridobitev davčne številke za tujca",
+          "url": "https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/pridobitev_davcne_stevilke_za_tujca/"
+        },
+        {
+          "title": "FURS – Finančni uradi",
+          "url": "https://www.fu.gov.si/kontakti/kontaktni_center_furs/#c6535"
+        },
+        {
+          "title": "eDavki – Načini predaje i taksa za DR-02",
+          "url": "https://edavki.durs.si/EdavkiPortal/OpenPortal/CommonPages/Opdynp/PageD.aspx?category=davcni_register_fo"
+        },
+        {
+          "title": "eDavki – Navodilo za izpolnjevanje obrazca DR-02",
+          "url": "https://edavki.durs.si/OpenPortal/Dokumenti/dr_02.n.sl.pdf"
+        }
+      ],
+      "documents": []
+    },
+    {
+      "slug": "receive-tax-number",
+      "order": 4,
+      "required": true,
+      "title": { "sr": "Primi potvrdu o poreskom broju" },
+      "summary": { "sr": "Prati poštu i sačuvaj potvrdu FURS-a sa dodeljenim brojem." },
+      "markdown": { "sr": "receive-tax-number.sr.md" },
+      "sources": [
+        {
+          "title": "FURS – Pridobitev davčne številke za tujca",
+          "url": "https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/pridobitev_davcne_stevilke_za_tujca/"
+        },
+        {
+          "title": "PISRS – Pravilnik o vodenju in vzdrževanju davčnega registra, čl. 12 i 13",
+          "url": "https://pisrs.si/api/datoteke/integracije/351887951#page=4"
+        },
+        {
+          "title": "eDavki – Prijava promena u poreskom registru",
+          "url": "https://edavki.durs.si/EdavkiPortal/OpenPortal/CommonPages/Opdynp/PageD.aspx?category=davcni_register_fo"
+        }
+      ],
+      "documents": [
+        {
+          "slug": "slovenian-tax-number-certificate",
+          "title": { "sr": "Potrdilo o dodeljeni davčni številki" },
+          "summary": { "sr": "Potvrda FURS-a na kojoj se nalazi dodeljeni slovenački poreski broj." },
+          "details": { "sr": "Potvrda se po pravilu dostavlja poštom. Proveri lične podatke i sačuvaj potvrdu." },
+          "authority": { "sr": "Finančna uprava Republike Slovenije (FURS)" },
+          "type": "potvrda",
+          "roles": ["dobijate"],
+          "requirement": "required"
+        }
+      ]
+    }
+  ]
+}

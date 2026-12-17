@@ -1,5 +1,5 @@
 import type { Proces } from '../types/process'
-import type { ProcesKorak } from '../types/step'
+import type { ProcesKorak, Topic } from '../types/step'
 import { db, field, localized, translated } from './common'
 
 export async function fetchProcessSteps(
@@ -21,11 +21,16 @@ export async function fetchProcessSteps(
     const documents = field(meta, 'documents')
     const sources = field(meta, 'sources')
     // Never hide part of a guide if its structured representation is incomplete.
-    const topics = Array.isArray(sections) ? sections.flatMap(section => {
+    const topics = Array.isArray(sections) ? sections.flatMap<Topic>(section => {
       const title = field(section, 'title')
+      if (typeof title !== 'string' || !title.trim()) return []
+      const items = field(section, 'items')
+      if (Array.isArray(items) && items.length &&
+          items.every((item): item is string => typeof item === 'string' && Boolean(item.trim()))) {
+        return [{ title, items }]
+      }
       const markdown = field(section, 'markdown')
-      return typeof title === 'string' && title.trim() && typeof markdown === 'string' && markdown.trim()
-        ? [{ title, markdown }] : []
+      return typeof markdown === 'string' && markdown.trim() ? [{ title, markdown }] : []
     }) : []
     return {
       korak_id: row.id,

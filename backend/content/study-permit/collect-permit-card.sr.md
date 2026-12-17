@@ -1,7 +1,8 @@
-## Šta treba da uradiš?
+## actions | Šta treba da uradiš?
 
-Ako je zahtev odobren, lično preuzmi karticu dozvole za privremeni boravak radi studiranja (izkaznica dovoljenja za začasno prebivanje). U obaveštenju proveri kod kog organa preuzimaš karticu i da li je potreban termin. Mesto preuzimanja zavisi od okolnosti podnošenja i boravka.
+- Ako je zahtev odobren, preuzmi karticu lično kod organa navedenog u obaveštenju.
+- Proveri da li ti treba termin.
 
-## Šta dobijaš završetkom ovog koraka?
+## result | Šta dobijaš?
 
-Dobijaš svoju boravišnu karticu. Na njoj proveri lične podatke i datum isteka. Kada stanuješ u Sloveniji, proveri i obavezu prijave privremene adrese iz sledećeg koraka.
+- Dobijaš boravišnu karticu. Proveri lične podatke i datum isteka.

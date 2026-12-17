@@ -1,5 +1,5 @@
-## Šta se dešava u ovom koraku?
+## actions | Šta treba da uradiš?
 
-Nadležni organ odlučuje o zahtevu na osnovu provere uslova i priloženih dokaza. Prati zvanična obaveštenja organa.
-
-Ako je zahtev odobren, organ će ti dati uputstvo za lično preuzimanje dozvole. Ako dobiješ odluku kojom zahtev nije odobren, pročitaj obrazloženje i pouku o pravnom sredstvu u dostavljenoj odluci.
+- Prati obaveštenja o odluci.
+- Ako je zahtev odobren, prati uputstvo za lično preuzimanje.
+- Ako je zahtev odbijen, pročitaj obrazloženje i pouku o pravnom sredstvu.

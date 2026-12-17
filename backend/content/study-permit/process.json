@@ -3,6 +3,17 @@
   "target": "NON_EU",
   "status": "published",
   "order": 1,
+  "checklist": [
+    "study-permit-form-11-1",
+    "identity-photo",
+    "passport",
+    "health-insurance",
+    "means-of-support",
+    "criminal-record",
+    "study-admission",
+    "additional-evidence",
+    "right-to-reside-at-address"
+  ],
   "title": {
     "sl": "Prvo dovoljenje za začasno prebivanje zaradi študija",
     "en": "First temporary residence permit for studies",
@@ -47,8 +58,8 @@
         {
           "slug": "study-permit-form-11-1",
           "title": { "sr": "Obrazac 11/1 – zahtev za boravak radi studiranja" },
-          "summary": { "sr": "Preuzmi slovenački obrazac i označi IZDAJO." },
-          "details": { "sr": "Popuni rubrike koje važe za prvu dozvolu prema objašnjenju u ovom koraku." },
+          "summary": { "sr": "Preuzmi slovenački obrazac za izdavanje ili produženje dozvole." },
+          "details": { "sr": "Na obrascu označi IZDAJO za prvi zahtev ili PODALJŠANJE za produženje, pa popuni rubrike za izabrani postupak." },
           "authority": { "sr": "Ministrstvo za notranje zadeve (Infotujci)" },
           "type": "obrazac",
           "roles": ["potreban", "za_preuzimanje"],
@@ -68,8 +79,8 @@
         {
           "slug": "passport",
           "title": { "sr": "Važeći pasoš" },
-          "summary": { "sr": "Priloži pasoš ili njegovu overenu kopiju." },
-          "details": { "sr": "Po opštem pravilu iz člana 33, pasoš mora da važi najmanje tri meseca duže od planiranog boravka. Ako ti treba novi pasoš, obrati se nadležnom organu svoje države." },
+          "summary": { "sr": "Pripremi važeći pasoš." },
+          "details": { "sr": "Ako ti treba novi pasoš, obrati se nadležnom organu svoje države. Način predaje i posebne uslove važenja proveri u uputstvu za korak." },
           "authority": { "sr": "Organ tvoje države zadužen za izdavanje pasoša" },
           "type": "licni_dokument",
           "roles": ["potreban"],
@@ -99,7 +110,7 @@
         {
           "slug": "criminal-record",
           "title": { "sr": "Potvrda iz kaznene evidencije matične države" },
-          "summary": { "sr": "Potrdilo iz kazenske evidence matične države prilažeš uz prvi zahtev." },
+          "summary": { "sr": "Priloži potvrdu za prvi zahtev ili pri produženju ako je organ zatraži." },
           "details": { "sr": "Zatraži potvrdu kod organa koji vodi kaznenu evidenciju u tvojoj matičnoj državi. Kod slovenačkog organa koji prima zahtev proveri da li za tu ispravu traži prevod ili overu." },
           "authority": { "sr": "Organ matične države nadležan za kaznenu evidenciju" },
           "type": "potvrda",

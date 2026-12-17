@@ -10,8 +10,10 @@ export function contentLanguage(lang: string) {
   return lang === 'sl' || lang === 'en' ? lang : 'sr'
 }
 
-export function field(value: Json | undefined, key: string) {
-  return value && typeof value === 'object' && !Array.isArray(value) ? value[key] : undefined
+export function field(value: Json | undefined, key: string): Json | undefined {
+  return value !== null && typeof value === 'object' && !Array.isArray(value)
+    ? value[key]
+    : undefined
 }
 
 export function localized(value: Json | undefined, lang: string) {

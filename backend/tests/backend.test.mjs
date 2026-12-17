@@ -1,20 +1,22 @@
 import assert from 'node:assert/strict'
+import { randomUUID } from 'node:crypto'
 import test from 'node:test'
 import { setTimeout as delay } from 'node:timers/promises'
 import { api, createTestUser, deleteTestUser, ok, signIn, table, testIdentity, webOrigin } from './support/local-supabase.mjs'
 import { deleteTestEmails, waitForAuthMail } from './support/local-mailpit.mjs'
 import { studyPermitChecklist } from './support/study-permit.mjs'
+import { createCitizenshipFixtures, createProgressFixtures } from './support/catalog-fixtures.mjs'
 
 async function guide(code, checklistOnly = false) {
   const query = {
     koda: `eq.${code}`,
-    select: 'id,naziv,koraki(id,vrstni_red,naziv,opis),postopek_dokumenti(polozaj_na_seznamu,dokumenti(id,naziv,kratek_opis,obrazec_url,zakljuci_korak_id))',
+    select: 'id,naziv,koraki(id,vrstni_red,naziv,opis),postopek_dokumenti(polozaj_na_seznamu,dokumenti(id,naziv,kratek_opis,podroben_opis,obrazec_url,zakljuci_korak_id))',
     'koraki.order': 'vrstni_red.asc',
     'postopek_dokumenti.order': 'polozaj_na_seznamu.asc.nullslast',
   }
   if (checklistOnly) query['postopek_dokumenti.polozaj_na_seznamu'] = 'not.is.null'
   const rows = ok(await api(table('postopki', query)), `Read ${code}`)
-  assert.equal(rows.length, 1, `Seeded process ${code} is required`)
+  assert.equal(rows.length, 1, `Process ${code} must be available`)
   const { postopek_dokumenti, ...process } = rows[0]
   return { ...process, dokumenti: postopek_dokumenti.map((link) => ({
     ...link.dokumenti, polozaj_na_seznamu: link.polozaj_na_seznamu,
@@ -47,51 +49,64 @@ async function followAuthMail(message, expectedPath) {
   return tokens.get('access_token')
 }
 
-test('public catalog exposes ordered translated steps and the seven-document checklist', async () => {
-  const { koraki: steps, dokumenti: all } = await guide('prvo_dovoljenje')
+test('the published study permit has six Serbian steps and an ordered checklist', async () => {
+  const { id, naziv, koraki: steps, dokumenti: all } = await guide('prvo_dovoljenje')
   const { dokumenti: checklist } = await guide('prvo_dovoljenje', true)
-  assert.deepEqual(steps.map((step) => step.vrstni_red), Array.from({ length: 10 }, (_, index) => index + 1))
-  assert.equal(all.length, 16)
-  assert.deepEqual(checklist.map((doc) => doc.polozaj_na_seznamu), [1, 2, 3, 4, 5, 6, 7])
-  assert.deepEqual(checklist.map((doc) => ({
-    document: doc.naziv.sr, step: steps.find((step) => step.id === doc.zakljuci_korak_id)?.vrstni_red,
-  })), studyPermitChecklist)
-  assert.match(checklist[6].obrazec_url, /^https:\/\/infotujci\.si\/.+\.pdf$/)
-  for (const language of ['sl', 'en', 'sr']) {
-    assert.ok(steps.every((step) => step.naziv[language]?.trim() && step.opis[language]?.trim()))
-    assert.ok(checklist.every((doc) => doc.naziv[language]?.trim() && doc.kratek_opis[language]?.trim()))
+  const slug = (document) => document.podroben_opis._meta.slug
+  assert.deepEqual(steps.map((step) => step.vrstni_red), [1, 2, 3, 4, 5, 6])
+  assert.equal(all.length, 10)
+  assert.deepEqual(checklist.map((doc) => doc.polozaj_na_seznamu), [1, 2, 3, 4, 5, 6, 7, 8, 9])
+  assert.deepEqual(checklist.map(slug), studyPermitChecklist)
+  assert.match(checklist[0].obrazec_url, /^https:\/\/infotujci\.si\/.+\.pdf$/)
+  assert.ok(['sl', 'en', 'sr'].every((lang) => naziv[lang]?.trim()))
+  assert.ok(steps.every((step) => step.naziv.sr?.trim() && step.opis.sr?.trim()))
+  assert.ok(checklist.every((doc) => doc.naziv.sr?.trim() && doc.kratek_opis.sr?.trim()))
+  for (const step of steps) {
+    assert.ok(step.opis._meta.sources.length > 0)
+    assert.ok(step.opis._meta.sources.every((source) => source.url.startsWith('https://')))
   }
-  assert.match(steps[5].opis.sr, /imenik-sodnih-tolmacev/)
-  assert.match(steps[5].opis.sr, /pisrs\.si\/pregledPredpisa\?id=ZAKO6701/)
-  const submission = ok(await api(table('korak_dokumenti', {
-    korak_id: `eq.${steps[8].id}`, vloga: 'eq.potreban', obvezen: 'eq.true', select: 'dokument_id',
-  })), 'Read required submission documents')
-  assert.deepEqual(submission.map((row) => row.dokument_id).sort(), checklist.map((document) => document.id).sort())
-  const download = ok(await api(table('korak_dokumenti', {
-    korak_id: `eq.${steps[7].id}`, vloga: 'eq.za_preuzimanje', select: 'dokument_id',
-  })), 'Read form download link')
-  assert.deepEqual(download, [{ dokument_id: checklist[6].id }])
-  for (const code of ['podaljsanje_dovoljenja', 'bancni_racun']) {
-    const process = await guide(code, true)
-    assert.deepEqual(process.koraki.map((step) => step.vrstni_red), [1, 2, 3])
-    assert.ok(process.dokumenti.length > 0)
-  }
-  const catalog = ok(await api(table('postopki', { select: 'koda', order: 'vrstni_red' })), 'Read active MVP catalog')
-  assert.deepEqual(catalog.map((row) => row.koda), ['prvo_dovoljenje', 'podaljsanje_dovoljenja', 'bancni_racun'])
+
+  const links = ok(await api(table('korak_dokumenti', {
+    postopek_id: `eq.${id}`, select: 'korak_id,dokument_id,vloga,obvezen',
+  })), 'Read study permit document roles')
+  const result = all.find((doc) => slug(doc) === 'study-permit-card')
+  assert.equal(result.polozaj_na_seznamu, null)
+  const documentSlugs = new Map(all.map((doc) => [doc.id, slug(doc)]))
+  const stepOrders = new Map(steps.map((step) => [step.id, step.vrstni_red]))
+  const roles = links.map((link) => [
+    stepOrders.get(link.korak_id), documentSlugs.get(link.dokument_id), link.vloga, link.obvezen,
+  ])
+  assert.deepEqual(roles.sort(), [
+    [1, 'study-permit-form-11-1', 'potreban', true],
+    [1, 'study-permit-form-11-1', 'za_preuzimanje', true],
+    [1, 'identity-photo', 'potreban', true],
+    [1, 'passport', 'potreban', true],
+    [1, 'health-insurance', 'potreban', false],
+    [1, 'means-of-support', 'potreban', true],
+    [1, 'criminal-record', 'potreban', true],
+    [1, 'study-admission', 'potreban', true],
+    [1, 'additional-evidence', 'potreban', false],
+    [5, 'study-permit-card', 'dobijate', false],
+    [6, 'right-to-reside-at-address', 'potreban', false],
+  ].sort())
+
   const countries = ok(await api(table('drzave', { select: 'koda,clanica_eu' })), 'Read public citizenship choices')
   assert.equal(countries.length, 249)
   assert.equal(countries.filter((country) => country.clanica_eu).length, 27)
 })
 
-test('the public catalog filters by country and EU group', async () => {
+test('the public catalog filters by country and EU group', async (t) => {
+  const { eu, nonEu, serbia, all } = await createCitizenshipFixtures(t)
+  const fixtureIds = new Set([eu, nonEu, serbia, all].map(({ id }) => id))
   for (const [filters, expected] of [
-    [{ drzavljanstvo: 'RS' }, ['prvo_dovoljenje', 'podaljsanje_dovoljenja', 'bancni_racun']],
-    [{ drzavljanstvo: 'BA' }, ['podaljsanje_dovoljenja', 'bancni_racun']],
-    [{ skupina: 'NON_EU' }, ['podaljsanje_dovoljenja', 'bancni_racun']],
-    [{ drzavljanstvo: 'SI', skupina: 'NON_EU' }, ['bancni_racun']],
+    [{ drzavljanstvo: 'RS' }, [nonEu, serbia, all]],
+    [{ drzavljanstvo: 'BA' }, [nonEu, all]],
+    [{ skupina: 'NON_EU' }, [nonEu, all]],
+    [{ drzavljanstvo: 'SI', skupina: 'NON_EU' }, [eu, all]],
+    [{ skupina: 'EU' }, [eu, all]],
   ]) {
     const actual = ok(await api('/rest/v1/rpc/katalog_postopkov', { method: 'POST', body: filters }), 'Filter public catalog')
-    assert.deepEqual(actual.map((process) => process.koda), expected)
+    assert.deepEqual(actual.filter(({ id }) => fixtureIds.has(id)).map(({ id }) => id), expected.map(({ id }) => id))
   }
 })
 
@@ -245,10 +260,10 @@ async function pairStatus(user, document) {
   return { step, doc }
 }
 
-test('all seven pairs check and uncheck in both directions while unlinked items stay independent', async (t) => {
+test('linked pairs check and uncheck in both directions while unlinked items stay independent', async (t) => {
   const user = await account(t, 'progress')
-  const main = await guide('prvo_dovoljenje', true)
-  for (const document of main.dokumenti) {
+  const { shared, otherPair, unlinked, unlinkedStep } = await createProgressFixtures(t)
+  for (const document of [shared, otherPair]) {
     for (const [kind, id] of [['step', document.zakljuci_korak_id], ['document', document.id]]) {
       for (const checked of [true, false]) {
         await saveProgress(user, kind, id, checked)
@@ -261,42 +276,43 @@ test('all seven pairs check and uncheck in both directions while unlinked items 
     }
   }
 
-  const [first] = main.dokumenti
+  const first = shared
   await Promise.all([true, false, true, false].map((value) => saveProgress(user, 'step', first.zakljuci_korak_id, value)))
   await pairStatus(user, first)
   await saveProgress(user, 'step', first.zakljuci_korak_id, false)
-  const unlinkedStep = main.koraki.find((step) => step.vrstni_red === 6)
   await saveProgress(user, 'step', unlinkedStep.id, true)
   const documents = ok(await api(table('uporabnik_dokumenti', { pripravljeno: 'eq.true' }), { token: user.token }), 'Read obtained docs')
   assert.deepEqual(documents, [])
 
-  const additional = await guide('bancni_racun', true)
-  await saveProgress(user, 'document', additional.dokumenti[0].id, true)
+  await saveProgress(user, 'document', unlinked.id, true)
   const steps = ok(await api(table('uporabnik_koraki', { opravljeno: 'eq.true', select: 'korak_id' }), { token: user.token }), 'Read completed steps')
   assert.deepEqual(steps, [{ korak_id: unlinkedStep.id }])
 })
 
 test('partial updates normalize both timestamps, DELETE clears the counterpart, and validity is shared', async (t) => {
   const user = await account(t, 'progress-edge-cases')
-  const [main, renewal] = await Promise.all([guide('prvo_dovoljenje', true), guide('podaljsanje_dovoljenja', true)])
-  const passport = main.dokumenti.find((document) => document.naziv.sr === 'Važeći pasoš')
-  assert.equal(renewal.dokumenti.find((document) => document.naziv.sr === 'Važeći pasoš').id, passport.id)
-  const step = table('uporabnik_koraki', { korak_id: `eq.${passport.zakljuci_korak_id}` })
-  const doc = table('uporabnik_dokumenti', { dokument_id: `eq.${passport.id}` })
+  const { primary, secondary, shared } = await createProgressFixtures(t)
+  const [primaryGuide, secondaryGuide] = await Promise.all([guide(primary.koda, true), guide(secondary.koda, true)])
+  const [firstDocument] = primaryGuide.dokumenti
+  const [secondDocument] = secondaryGuide.dokumenti
+  assert.equal(firstDocument.id, shared.id)
+  assert.equal(secondDocument.id, shared.id)
+  const step = table('uporabnik_koraki', { korak_id: `eq.${shared.zakljuci_korak_id}` })
+  const doc = table('uporabnik_dokumenti', { dokument_id: `eq.${secondDocument.id}` })
   const change = async (endpoint, method, body) => ok(await api(endpoint, { token: user.token, method, body }), `${method} progress`)
 
-  await saveProgress(user, 'document', passport.id, true)
+  await saveProgress(user, 'document', shared.id, true)
   await change(doc, 'PATCH', { vazi_do: '2032-01-01' })
   await change(step, 'PATCH', { opravljeno: false })
-  assert.equal((await pairStatus(user, passport)).step.opravljeno_ob, null)
+  assert.equal((await pairStatus(user, shared)).step.opravljeno_ob, null)
   await change(doc, 'PATCH', { pripravljeno: true })
-  const completed = await pairStatus(user, passport)
+  const completed = await pairStatus(user, shared)
   assert.ok(completed.step.opravljeno_ob)
   assert.equal(completed.step.opravljeno_ob, completed.doc.pripravljeno_ob)
   await change(doc, 'PATCH', { pripravljeno: false })
-  assert.equal((await pairStatus(user, passport)).doc.pripravljeno_ob, null)
+  assert.equal((await pairStatus(user, shared)).doc.pripravljeno_ob, null)
   await change(step, 'PATCH', { opravljeno: true })
-  assert.equal((await pairStatus(user, passport)).doc.vazi_do, '2032-01-01')
+  assert.equal((await pairStatus(user, shared)).doc.vazi_do, '2032-01-01')
   await change(step, 'DELETE')
   assert.deepEqual(ok(await api(step, { token: user.token }), 'Read deleted step'), [])
   const [remainingDoc] = ok(await api(doc, { token: user.token }), 'Read document after deleting step')
@@ -304,23 +320,27 @@ test('partial updates normalize both timestamps, DELETE clears the counterpart, 
   assert.equal(remainingDoc.pripravljeno_ob, null)
   assert.equal(remainingDoc.vazi_do, '2032-01-01')
 
-  await saveProgress(user, 'step', passport.zakljuci_korak_id, true)
+  await saveProgress(user, 'step', shared.zakljuci_korak_id, true)
   await change(doc, 'DELETE')
   assert.deepEqual(ok(await api(doc, { token: user.token }), 'Read deleted document'), [])
   const [remainingStep] = ok(await api(step, { token: user.token }), 'Read step after deleting document')
   assert.equal(remainingStep.opravljeno, false)
   assert.equal(remainingStep.opravljeno_ob, null)
 
+  const duplicateId = randomUUID()
+  t.after(async () => {
+    ok(await api(table('dokumenti', { id: `eq.${duplicateId}` }), { method: 'DELETE', admin: true }), 'Remove duplicate document fixture')
+  })
   const duplicate = await api(table('dokumenti'), { method: 'POST', admin: true, body: {
-    naziv: { en: 'Duplicate completion document' }, kratek_opis: {}, podroben_opis: {}, pristojna_ustanova: {},
-    zakljuci_korak_id: passport.zakljuci_korak_id,
+    id: duplicateId, naziv: { en: 'Duplicate completion document' }, kratek_opis: {}, podroben_opis: {}, pristojna_ustanova: {},
+    zakljuci_korak_id: shared.zakljuci_korak_id,
   } })
   assert.equal(duplicate.data?.code, '23505', 'Only one document may complete a step')
 })
 
 test('progress keys cannot be moved to another step or document', async (t) => {
   const user = await account(t, 'progress-keys')
-  const { dokumenti: [original, other] } = await guide('prvo_dovoljenje', true)
+  const { shared: original, otherPair: other } = await createProgressFixtures(t)
   await saveProgress(user, 'step', original.zakljuci_korak_id, true)
   const options = { method: 'PATCH', token: user.token }
   const [stepMove, docMove] = await Promise.all([
@@ -341,7 +361,7 @@ test('progress keys cannot be moved to another step or document', async (t) => {
 
 test('simultaneous writes from both sides of a progress pair succeed', async (t) => {
   const user = await account(t, 'progress-concurrency')
-  const { dokumenti: [document] } = await guide('prvo_dovoljenje', true)
+  const { shared: document } = await createProgressFixtures(t)
   const stepPath = table('uporabnik_koraki', { uporabnik_id: `eq.${user.id}`, korak_id: `eq.${document.zakljuci_korak_id}` })
   const docPath = table('uporabnik_dokumenti', { uporabnik_id: `eq.${user.id}`, dokument_id: `eq.${document.id}` })
 

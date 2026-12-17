@@ -13,9 +13,10 @@ API je na [127.0.0.1:54321](http://127.0.0.1:54321/), [Supabase Studio](http://1
 
 ```powershell
 npx.cmd supabase@3.2.0 migration up
-docker cp supabase/seed.sql supabase_db_backend:/tmp/auslender-si-seed.sql
-docker exec supabase_db_backend psql -U postgres -d postgres --single-transaction -v ON_ERROR_STOP=1 -f /tmp/auslender-si-seed.sql
+python -X utf8 content/import_process.py content/study-permit/process.json --apply-local
 ```
+
+The [content importer](content/README.md) generates the local seed from JSON and Markdown. The six-step study guide replaces the former demo catalog. An existing ten-step demo requires separate review before importing.
 
 ## Registracija in prijava
 
@@ -38,10 +39,14 @@ Prijavi se z e-pošto in geslom lokalnega računa, izberi postopek in vnesi šte
 
 ## Backend testi
 
+Run `python -B -m unittest discover -s content -v` from `backend/` to check the guide and generated seed. The Node tests read the published study permit through the local API. Citizenship and linked-progress tests create temporary catalog fixtures and remove them after each test. The tests do not require demo procedures in the seed.
+
 Pri zagnanem lokalnem Supabase-u iz mape `backend/` zaženi teste z Node.js.
 
 ```powershell
 node --test tests/backend.test.mjs
 ```
+
+For an isolated local Supabase stack on other loopback ports, set `AUSLENDERSI_TEST_API_PORT` and `AUSLENDERSI_TEST_MAILPIT_PORT` to the ports reported by that stack's CLI status.
 
 Testi uporabljajo lokalna Supabase API in Mailpit ter po koncu odstranijo začasne račune in njihovo pošto. Test Google OAuth preverja konfiguracijo in odziv lokalnega ponudnika. Dejanska prijava v Google zahteva konfiguriran odjemalec OAuth in ročni preizkus.

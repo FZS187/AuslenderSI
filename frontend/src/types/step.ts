@@ -1,4 +1,4 @@
-export type Topic = { title: string; markdown: string }
+export type Topic = { title: string; items: string[] } | { title: string; markdown: string }
 export type DocumentHint = { slug: string; requirement: string; condition: string }
 
 export type ProcesKorak = {

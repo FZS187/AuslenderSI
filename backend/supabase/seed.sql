@@ -1,896 +1,2749 @@
-insert into public.postopki (koda, naziv, opis, vrstni_red, ciljna_skupina, drzava_koda)
-values
-    (
-        'prvo_dovoljenje',
-        '{
-            "sl": "Prvo dovoljenje za prebivanje zaradi študija",
-            "en": "First residence permit for studies",
-            "sr": "Prva dozvola za boravak zbog studiranja"
-        }'::jsonb,
-        '{
-            "sl": "Vodič za študente iz Srbije, ki prvič zaprosijo za začasno prebivanje zaradi študija v Sloveniji. Če v Sloveniji zakonito prebivaš, lahko prošnjo oddaš v Sloveniji. Pred potovanjem preveri pogoje vstopa in oddaje. [GOV.SI](https://www.gov.si/sr/predstavnistva/ambasada-republike-slovenije-u-beogradu/informacije-o-vizi/)",
-            "en": "A guide for students from Serbia applying for their first temporary residence permit for study in Slovenia. You can apply in Slovenia if you are legally staying there. Check entry and filing requirements before travelling. [GOV.SI](https://www.gov.si/sr/predstavnistva/ambasada-republike-slovenije-u-beogradu/informacije-o-vizi/)",
-            "sr": "Vodič za studente iz Srbije koji prvi put podnose zahtev za privremeni boravak radi studiranja u Sloveniji. Ako tamo zakonito boraviš, zahtev možeš podneti u Sloveniji. Pre puta proveri uslove ulaska i predaje. [GOV.SI](https://www.gov.si/sr/predstavnistva/ambasada-republike-slovenije-u-beogradu/informacije-o-vizi/)"
-        }'::jsonb,
-        1, 'NON_EU', 'RS'
-    ),
-    (
-        'podaljsanje_dovoljenja',
-        '{"sl":"Podaljšanje dovoljenja za prebivanje","en":"Residence permit renewal","sr":"Produženje dozvole za boravak"}',
-        '{"sl":"Podaljšanje obstoječega dovoljenja za prebivanje.","en":"Renewing an existing residence permit.","sr":"Produženje postojeće dozvole za boravak."}',
-        2, 'NON_EU', null
-    ),
-    (
-        'bancni_racun',
-        '{"sl":"Odprtje bančnega računa","en":"Opening a bank account","sr":"Otvaranje bankovnog računa"}',
-        '{"sl":"Odprtje bančnega računa v Sloveniji.","en":"Opening a bank account in Slovenia.","sr":"Otvaranje bankovnog računa u Sloveniji."}',
-        3, 'ALL', null
-    )
-on conflict (koda) do update
-set naziv = excluded.naziv, opis = excluded.opis, vrstni_red = excluded.vrstni_red,
-    ciljna_skupina = excluded.ciljna_skupina, drzava_koda = excluded.drzava_koda;
+-- Guide: prvo_dovoljenje
+-- Imports one validated guide atomically. Generated seed data comes from process.json and Markdown.
+-- Used by the AuslenderSI Python importer and local Supabase initialization.
+do $import$
+declare
+    content jsonb := '{
+  "koda": "prvo_dovoljenje",
+  "ciljna_skupina": "NON_EU",
+  "drzava_koda": null,
+  "documents": {
+    "study-permit-form-11-1": {
+      "id": "dc54fb97-c36b-5c6b-b7eb-42abe8eed1e9",
+      "naziv": {
+        "sr": "Obrazac 11/1 – zahtev za boravak radi studiranja"
+      },
+      "kratek_opis": {
+        "sr": "Preuzmi slovenački obrazac za izdavanje ili produženje dozvole."
+      },
+      "podroben_opis": {
+        "sr": "Na obrascu označi IZDAJO za prvi zahtev ili PODALJŠANJE za produženje, pa popuni rubrike za izabrani postupak.",
+        "_meta": {
+          "slug": "study-permit-form-11-1",
+          "type": "obrazac"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Ministrstvo za notranje zadeve (Infotujci)"
+      },
+      "obrazec_url": "https://infotujci.si/wp-content/uploads/2026/06/11d3d-Dovoljenje-za-zacasno-prebivanje-zaradi-studija-44.-clen.pdf",
+      "polozaj_na_seznamu": 1
+    },
+    "identity-photo": {
+      "id": "1bf4bb8f-d80a-52b4-a31b-baf60483b65f",
+      "naziv": {
+        "sr": "Lična fotografija ili elektronski referentni broj"
+      },
+      "kratek_opis": {
+        "sr": "Priloži fotografiju za dokument ili navedi referentni broj iz elektronskog repozitorijuma fotografija."
+      },
+      "podroben_opis": {
+        "sr": "Kod fotografa traži fotografiju za slovenačku boravišnu karticu. Ako dobiješ referentni broj iz elektronskog repozitorijuma, koristi ga u polju Ref. št.",
+        "_meta": {
+          "slug": "identity-photo",
+          "type": "ostalo"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Fotograf"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 2
+    },
+    "passport": {
+      "id": "3a80059b-4c17-5be4-b9e4-cfdba6774d6d",
+      "naziv": {
+        "sr": "Važeći pasoš"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi važeći pasoš."
+      },
+      "podroben_opis": {
+        "sr": "Ako ti treba novi pasoš, obrati se nadležnom organu svoje države. Način predaje i posebne uslove važenja proveri u uputstvu za korak.",
+        "_meta": {
+          "slug": "passport",
+          "type": "licni_dokument"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Organ tvoje države zadužen za izdavanje pasoša"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 3
+    },
+    "health-insurance": {
+      "id": "00121247-4be7-5ea1-b301-91c8358063e0",
+      "naziv": {
+        "sr": "Dokaz o zdravstvenom osiguranju"
+      },
+      "kratek_opis": {
+        "sr": "Traži dokaz da osiguranje pokriva bar hitne zdravstvene usluge u Sloveniji."
+      },
+      "podroben_opis": {
+        "sr": "Dokaz izdaje tvoj osiguravač. Ako si obavezno osiguran u Sloveniji, navedi to u obrascu. Upravna enota podatak pribavlja službenim putem.",
+        "_meta": {
+          "slug": "health-insurance",
+          "type": "potvrda"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Tvoj osiguravač ili slovenačka evidencija obaveznog osiguranja"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 4
+    },
+    "means-of-support": {
+      "id": "455ffd4d-0af8-5a14-9ca1-90cdab8583de",
+      "naziv": {
+        "sr": "Dokaz o dovoljnim sredstvima za izdržavanje"
+      },
+      "kratek_opis": {
+        "sr": "Dokaži izvor sredstava za vreme boravka."
+      },
+      "podroben_opis": {
+        "sr": "U zavisnosti od izvora, traži izvod od banke ili potvrdu od davaoca stipendije. Zakon vezuje mesečni minimum za slovenački osnovni iznos minimalnog dohotka (osnovni znesek minimalnega dohodka). Ako su roditelji po pravu tvoje države dužni da te izdržavaju, Infotujci navodi overenu i prevedenu izjavu roditelja kao prihvatljiv dokaz.",
+        "_meta": {
+          "slug": "means-of-support",
+          "type": "potvrda"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Banka, davalac stipendije ili drugi izdavalac, prema izvoru sredstava"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 5
+    },
+    "criminal-record": {
+      "id": "068dc163-d881-5c93-82e5-48ac80a1bdd7",
+      "naziv": {
+        "sr": "Potvrda iz kaznene evidencije matične države"
+      },
+      "kratek_opis": {
+        "sr": "Priloži potvrdu za prvi zahtev ili pri produženju ako je organ zatraži."
+      },
+      "podroben_opis": {
+        "sr": "Zatraži potvrdu kod organa koji vodi kaznenu evidenciju u tvojoj matičnoj državi. Kod slovenačkog organa koji prima zahtev proveri da li za tu ispravu traži prevod ili overu.",
+        "_meta": {
+          "slug": "criminal-record",
+          "type": "potvrda"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Organ matične države nadležan za kaznenu evidenciju"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 6
+    },
+    "study-admission": {
+      "id": "00562d55-4fc6-538d-b842-54352189c8f0",
+      "naziv": {
+        "sr": "Potvrda o upisu ili odgovarajući dokaz o prijemu"
+      },
+      "kratek_opis": {
+        "sr": "Od ustanove traži potrdilo o vpisu ili drugi dokaz o prijemu koji odgovara tvom programu."
+      },
+      "podroben_opis": {
+        "sr": "Za redovne studije obrati se studentskoj službi ustanove. Za razmenu ili obuku traži dokaz od ustanove ili organizacije koja vodi program. U odgovarajućim slučajevima potvrdu može izdati nadležni državni organ ili davalac stipendije.",
+        "_meta": {
+          "slug": "study-admission",
+          "type": "potvrda"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Obrazovna ustanova ili drugi nadležni izdavalac za tvoj program"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 7
+    },
+    "additional-evidence": {
+      "id": "fb8f1bcd-5eb5-5ed1-a171-a30d998cce6a",
+      "naziv": {
+        "sr": "Dodatni dokazi po zahtevu upravne jedinice"
+      },
+      "kratek_opis": {
+        "sr": "Priloži dodatne isprave koje upravna jedinica traži za tvoj slučaj."
+      },
+      "podroben_opis": {
+        "sr": "U pozivu za dopunu proveri koji dokaz treba da dostaviš, kako da ga predaš i u kom roku.",
+        "_meta": {
+          "slug": "additional-evidence",
+          "type": "ostalo"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Izdavalac zavisi od traženog dokaza"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 8
+    },
+    "study-permit-card": {
+      "id": "337229cf-e2a3-5c38-917f-ca54b152cde5",
+      "naziv": {
+        "sr": "Kartica dozvole za privremeni boravak radi studiranja"
+      },
+      "kratek_opis": {
+        "sr": "Karticu preuzimaš lično nakon odobrenja zahteva."
+      },
+      "podroben_opis": {
+        "sr": "Na kartici je kao osnov boravka navedeno študent. Pri preuzimanju proveri lične podatke i datum isteka.",
+        "_meta": {
+          "slug": "study-permit-card",
+          "type": "licni_dokument"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Upravna enota koja izdaje dozvolu"
+      },
+      "obrazec_url": null
+    },
+    "right-to-reside-at-address": {
+      "id": "8c533c0a-1f50-5038-8599-cc9d06316000",
+      "naziv": {
+        "sr": "Dokaz o pravu stanovanja na adresi"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi dokaz da imaš pravo da boraviš na adresi koju prijavljuješ."
+      },
+      "podroben_opis": {
+        "sr": "Primeri su ugovor o zakupu ili podzakupu i saglasnost vlasnika. U zavisnosti od smeštaja, traži odgovarajući dokaz od vlasnika ili pružaoca smeštaja.",
+        "_meta": {
+          "slug": "right-to-reside-at-address",
+          "type": "ostalo"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Vlasnik ili pružalac smeštaja, prema vrsti dokaza"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 9
+    }
+  },
+  "naziv": {
+    "sl": "Prvo dovoljenje za začasno prebivanje zaradi študija",
+    "en": "First temporary residence permit for studies",
+    "sr": "Prva dozvola za privremeni boravak radi studiranja"
+  },
+  "opis": {
+    "sl": "Postopek za državljane tretjih držav, ki študirajo v Sloveniji, od oddaje prošnje do prijave začasnega prebivališča.",
+    "en": "For third-country nationals studying in Slovenia, from filing a first application to registering a temporary address.",
+    "sr": "Za državljane trećih zemalja koji studiraju u Sloveniji, od predaje prvog zahteva do prijave privremene adrese.",
+    "_meta": {
+      "target": "NON_EU",
+      "status": "published"
+    }
+  },
+  "vrstni_red": 1,
+  "steps": [
+    {
+      "id": "4856f691-721b-5bac-aaed-614ca238c36b",
+      "vrstni_red": 1,
+      "naziv": {
+        "sr": "Predaj zahtev i dokumentaciju"
+      },
+      "opis": {
+        "sr": "## Šta treba da uradiš?\n\n- Popuni obrazac 11/1, označi IZDAJO i potpiši ga.\n- Pripremi priloge iz checkliste, uključujući dokaz o studiranju.\n\n## Kome je namenjeno?\n\n- Studentima izvan EU i EGP za prvi zahtev po članu 44 ZTuj-2.\n- Ako si iz Švajcarske ili imaš studentsku dozvolu druge članice EU, proveri poseban režim.\n\n## Gde predaješ zahtev?\n\n- Ako zakonito boraviš u Sloveniji, predaj zahtev u upravnoj jedinici.\n- Iz inostranstva se obrati nadležnoj slovenačkoj ambasadi ili konzulatu.\n- Pitaj obrazovnu ustanovu da li može predati zahtev u tvoje ime.\n\n## Na koji rok da paziš?\n\n- Ako podnosiš zahtev u Sloveniji po članu 44 stav 6, predaj ga pre isteka dozvoljenog boravka.\n\n## Koliko košta?\n\n- Proveri ukupan iznos i način plaćanja kod organa koji prima zahtev.",
+        "_meta": {
+          "slug": "submit-study-permit-application",
+          "summary": {
+            "sr": "Pripremi obrazac 11/1 i priloge, pa predaj zahtev nadležnom organu."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "Infotujci – Dovoljenje za začasno prebivanje zaradi študija",
+              "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/dovoljenje-za-prebivanje/dovoljenje-za-zacasno-prebivanje-zaradi-studija/"
+            },
+            {
+              "title": "PISRS – Zakon o tujcih (ZTuj-2), čl. 33, 34 i 44",
+              "url": "https://pisrs.si/Pis.web/pregledPredpisa?id=ZAKO5761"
+            },
+            {
+              "title": "GOV.SI – Upravne enote",
+              "url": "https://www.gov.si/drzavna-uprava/upravne-enote/"
+            },
+            {
+              "title": "GOV.SI – Predstavništva Slovenije v tujini",
+              "url": "https://www.gov.si/predstavnistva/"
+            },
+            {
+              "title": "GOV.SI – Taksna tarifa, tarifne stavke 15 i 61",
+              "url": "https://www.gov.si/assets/ministrstva/MNZJU/MJU/ZUP/Taksna-tarifa-priloga-Zakona-o-upravnih-taksah-v2.pdf"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "study-permit-form-11-1",
+              "roles": [
+                "potreban",
+                "za_preuzimanje"
+              ],
+              "requirement": "required",
+              "condition": null
+            },
+            {
+              "slug": "identity-photo",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "required",
+              "condition": null
+            },
+            {
+              "slug": "passport",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "required",
+              "condition": null
+            },
+            {
+              "slug": "health-insurance",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Dokaz prilažeš ako nemaš obavezno zdravstveno osiguranje u Sloveniji. Odgovarajuće osiguranje jeste uslov za dozvolu."
+              }
+            },
+            {
+              "slug": "means-of-support",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "required",
+              "condition": null
+            },
+            {
+              "slug": "criminal-record",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "required",
+              "condition": null
+            },
+            {
+              "slug": "study-admission",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "required",
+              "condition": null
+            },
+            {
+              "slug": "additional-evidence",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Prilažeš samo ako upravna jedinica zatraži konkretan dokaz."
+              }
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Šta treba da uradiš?",
+                "markdown": "- Popuni obrazac 11/1, označi IZDAJO i potpiši ga.\n- Pripremi priloge iz checkliste, uključujući dokaz o studiranju.",
+                "type": "actions",
+                "items": [
+                  "Popuni obrazac 11/1, označi IZDAJO i potpiši ga.",
+                  "Pripremi priloge iz checkliste, uključujući dokaz o studiranju."
+                ]
+              },
+              {
+                "title": "Kome je namenjeno?",
+                "markdown": "- Studentima izvan EU i EGP za prvi zahtev po članu 44 ZTuj-2.\n- Ako si iz Švajcarske ili imaš studentsku dozvolu druge članice EU, proveri poseban režim.",
+                "type": "eligibility",
+                "items": [
+                  "Studentima izvan EU i EGP za prvi zahtev po članu 44 ZTuj-2.",
+                  "Ako si iz Švajcarske ili imaš studentsku dozvolu druge članice EU, proveri poseban režim."
+                ]
+              },
+              {
+                "title": "Gde predaješ zahtev?",
+                "markdown": "- Ako zakonito boraviš u Sloveniji, predaj zahtev u upravnoj jedinici.\n- Iz inostranstva se obrati nadležnoj slovenačkoj ambasadi ili konzulatu.\n- Pitaj obrazovnu ustanovu da li može predati zahtev u tvoje ime.",
+                "type": "location",
+                "items": [
+                  "Ako zakonito boraviš u Sloveniji, predaj zahtev u upravnoj jedinici.",
+                  "Iz inostranstva se obrati nadležnoj slovenačkoj ambasadi ili konzulatu.",
+                  "Pitaj obrazovnu ustanovu da li može predati zahtev u tvoje ime."
+                ]
+              },
+              {
+                "title": "Na koji rok da paziš?",
+                "markdown": "- Ako podnosiš zahtev u Sloveniji po članu 44 stav 6, predaj ga pre isteka dozvoljenog boravka.",
+                "type": "deadline",
+                "items": [
+                  "Ako podnosiš zahtev u Sloveniji po članu 44 stav 6, predaj ga pre isteka dozvoljenog boravka."
+                ]
+              },
+              {
+                "title": "Koliko košta?",
+                "markdown": "- Proveri ukupan iznos i način plaćanja kod organa koji prima zahtev.",
+                "type": "fees",
+                "items": [
+                  "Proveri ukupan iznos i način plaćanja kod organa koji prima zahtev."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "NON_EU"
+    },
+    {
+      "id": "495340ae-fb78-54de-89d4-678b5bdedef4",
+      "vrstni_red": 2,
+      "naziv": {
+        "sr": "Daj biometrijske podatke"
+      },
+      "opis": {
+        "sr": "## Šta treba da uradiš?\n\n- Daj otiske prstiju prema uputstvu organa, obično pri predaji zahteva.\n- Fotografiju ili njen referentni broj pripremi uz dokumentaciju iz prvog koraka.\n\n## Gde daješ otiske?\n\n- Na upravnoj jedinici ili u slovenačkoj ambasadi ili konzulatu, prema uputstvu organa.\n- Ako zahtev predaje obrazovna ustanova, proveri kada i gde dolaziš lično.",
+        "_meta": {
+          "slug": "provide-biometrics",
+          "summary": {
+            "sr": "Daj otiske prstiju i prati uputstvo organa za fotografiju."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "Infotujci – Gde se daju biometrijski podaci",
+              "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/dovoljenje-za-prebivanje/dovoljenje-za-zacasno-prebivanje-zaradi-studija/"
+            },
+            {
+              "title": "PISRS – Zakon o tujcih (ZTuj-2), čl. 34 i 58",
+              "url": "https://pisrs.si/Pis.web/pregledPredpisa?id=ZAKO5761"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Šta treba da uradiš?",
+                "markdown": "- Daj otiske prstiju prema uputstvu organa, obično pri predaji zahteva.\n- Fotografiju ili njen referentni broj pripremi uz dokumentaciju iz prvog koraka.",
+                "type": "actions",
+                "items": [
+                  "Daj otiske prstiju prema uputstvu organa, obično pri predaji zahteva.",
+                  "Fotografiju ili njen referentni broj pripremi uz dokumentaciju iz prvog koraka."
+                ]
+              },
+              {
+                "title": "Gde daješ otiske?",
+                "markdown": "- Na upravnoj jedinici ili u slovenačkoj ambasadi ili konzulatu, prema uputstvu organa.\n- Ako zahtev predaje obrazovna ustanova, proveri kada i gde dolaziš lično.",
+                "type": "location",
+                "items": [
+                  "Na upravnoj jedinici ili u slovenačkoj ambasadi ili konzulatu, prema uputstvu organa.",
+                  "Ako zahtev predaje obrazovna ustanova, proveri kada i gde dolaziš lično."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "NON_EU"
+    },
+    {
+      "id": "0b088eea-6601-55ce-ab43-1aa1b88b6dfa",
+      "vrstni_red": 3,
+      "naziv": {
+        "sr": "Obrada zahteva u upravnoj jedinici"
+      },
+      "opis": {
+        "sr": "## Šta treba da uradiš?\n\n- Prati obaveštenja dok upravna jedinica proverava zahtev.\n- Ako traže dopunu, dostavi navedeni dokaz u roku i na način iz poziva.",
+        "_meta": {
+          "slug": "application-review",
+          "summary": {
+            "sr": "Prati obaveštenja dok upravna jedinica proverava zahtev i priloge."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "PISRS – Zakon o tujcih (ZTuj-2), čl. 44 i 54",
+              "url": "https://pisrs.si/Pis.web/pregledPredpisa?id=ZAKO5761"
+            },
+            {
+              "title": "Infotujci – Obrazac 11/1, prilozi i službene evidencije",
+              "url": "https://infotujci.si/wp-content/uploads/2026/06/11d3d-Dovoljenje-za-zacasno-prebivanje-zaradi-studija-44.-clen.pdf"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Šta treba da uradiš?",
+                "markdown": "- Prati obaveštenja dok upravna jedinica proverava zahtev.\n- Ako traže dopunu, dostavi navedeni dokaz u roku i na način iz poziva.",
+                "type": "actions",
+                "items": [
+                  "Prati obaveštenja dok upravna jedinica proverava zahtev.",
+                  "Ako traže dopunu, dostavi navedeni dokaz u roku i na način iz poziva."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "NON_EU"
+    },
+    {
+      "id": "c3c98206-bf9a-5035-a845-681b7be09ebc",
+      "vrstni_red": 4,
+      "naziv": {
+        "sr": "Odluka o izdavanju dozvole"
+      },
+      "opis": {
+        "sr": "## Šta treba da uradiš?\n\n- Prati obaveštenja o odluci.\n- Ako je zahtev odobren, prati uputstvo za lično preuzimanje.\n- Ako je zahtev odbijen, pročitaj obrazloženje i pouku o pravnom sredstvu.",
+        "_meta": {
+          "slug": "permit-decision",
+          "summary": {
+            "sr": "Prati obaveštenje o ishodu zahteva."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "Infotujci – Odluka o izdavanju dozvole",
+              "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/dovoljenje-za-prebivanje/dovoljenje-za-zacasno-prebivanje-zaradi-studija/"
+            },
+            {
+              "title": "PISRS – Zakon o tujcih (ZTuj-2), čl. 34 i 44",
+              "url": "https://pisrs.si/Pis.web/pregledPredpisa?id=ZAKO5761"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Šta treba da uradiš?",
+                "markdown": "- Prati obaveštenja o odluci.\n- Ako je zahtev odobren, prati uputstvo za lično preuzimanje.\n- Ako je zahtev odbijen, pročitaj obrazloženje i pouku o pravnom sredstvu.",
+                "type": "actions",
+                "items": [
+                  "Prati obaveštenja o odluci.",
+                  "Ako je zahtev odobren, prati uputstvo za lično preuzimanje.",
+                  "Ako je zahtev odbijen, pročitaj obrazloženje i pouku o pravnom sredstvu."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "NON_EU"
+    },
+    {
+      "id": "ba2f9301-faee-5348-a226-f67cd282378f",
+      "vrstni_red": 5,
+      "naziv": {
+        "sr": "Lično preuzmi boravišnu karticu"
+      },
+      "opis": {
+        "sr": "## Šta treba da uradiš?\n\n- Ako je zahtev odobren, preuzmi karticu lično kod organa navedenog u obaveštenju.\n- Proveri da li ti treba termin.\n\n## Šta dobijaš?\n\n- Dobijaš boravišnu karticu. Proveri lične podatke i datum isteka.",
+        "_meta": {
+          "slug": "collect-permit-card",
+          "summary": {
+            "sr": "Ako je zahtev odobren, preuzmi karticu kod organa navedenog u pozivu."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "Infotujci – Lično preuzimanje kartice",
+              "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/dovoljenje-za-prebivanje/dovoljenje-za-zacasno-prebivanje-zaradi-studija/"
+            },
+            {
+              "title": "PISRS – Zakon o tujcih (ZTuj-2), čl. 34 i 44",
+              "url": "https://pisrs.si/Pis.web/pregledPredpisa?id=ZAKO5761"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "study-permit-card",
+              "roles": [
+                "dobijate"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Dobijaš je kada organ odobri zahtev."
+              }
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Šta treba da uradiš?",
+                "markdown": "- Ako je zahtev odobren, preuzmi karticu lično kod organa navedenog u obaveštenju.\n- Proveri da li ti treba termin.",
+                "type": "actions",
+                "items": [
+                  "Ako je zahtev odobren, preuzmi karticu lično kod organa navedenog u obaveštenju.",
+                  "Proveri da li ti treba termin."
+                ]
+              },
+              {
+                "title": "Šta dobijaš?",
+                "markdown": "- Dobijaš boravišnu karticu. Proveri lične podatke i datum isteka.",
+                "type": "result",
+                "items": [
+                  "Dobijaš boravišnu karticu. Proveri lične podatke i datum isteka."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "NON_EU"
+    },
+    {
+      "id": "fa6bd742-7ef8-5b15-9a9e-40e81ee1cc04",
+      "vrstni_red": 6,
+      "naziv": {
+        "sr": "Prijavi privremenu adresu u Sloveniji"
+      },
+      "opis": {
+        "sr": "## Šta treba da uradiš?\n\n- Prijavi adresu na kojoj stvarno boraviš ili proveri da li prijavu obavlja tvoj smeštaj.\n- Ako prijavljuješ samostalno, koristi upravnu jedinicu ili eUpravu uz elektronsku identifikaciju.\n- Pripremi dokaz o pravu stanovanja ako je potreban za tvoj slučaj.\n\n## Koji je rok?\n\n- Ako već stanuješ na adresi, prijava je u roku od 8 dana od uručenja dozvole.\n- Ako se useljavaš nakon dobijanja dozvole, rok je 8 dana od useljenja.\n- Ako te smeštaj vodi kao gosta, obavesti ga o uručenju dozvole u roku od 3 dana.",
+        "_meta": {
+          "slug": "register-temporary-address",
+          "summary": {
+            "sr": "Nakon preuzimanja kartice proveri da li ti je privremena adresa prijavljena i po potrebi je prijavi."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "GOV.SI – Prijava začasnega prebivališča",
+              "url": "https://www.gov.si/teme/prebivalisce/"
+            },
+            {
+              "title": "eUprava – Prijava in odjava začasnega prebivališča",
+              "url": "https://e-uprava.gov.si/si/podrocja/osebni-dokumenti-potrdila-selitev/selitev-prijava-odjava-prebivalisca/prijava-odjava-zacasnega-prebivalisca-zacasnega-naslova-v-tujini.html"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "right-to-reside-at-address",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Prilažeš kada samostalno prijavljuješ adresu i za tebe ne važi zakonski izuzetak."
+              }
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Šta treba da uradiš?",
+                "markdown": "- Prijavi adresu na kojoj stvarno boraviš ili proveri da li prijavu obavlja tvoj smeštaj.\n- Ako prijavljuješ samostalno, koristi upravnu jedinicu ili eUpravu uz elektronsku identifikaciju.\n- Pripremi dokaz o pravu stanovanja ako je potreban za tvoj slučaj.",
+                "type": "actions",
+                "items": [
+                  "Prijavi adresu na kojoj stvarno boraviš ili proveri da li prijavu obavlja tvoj smeštaj.",
+                  "Ako prijavljuješ samostalno, koristi upravnu jedinicu ili eUpravu uz elektronsku identifikaciju.",
+                  "Pripremi dokaz o pravu stanovanja ako je potreban za tvoj slučaj."
+                ]
+              },
+              {
+                "title": "Koji je rok?",
+                "markdown": "- Ako već stanuješ na adresi, prijava je u roku od 8 dana od uručenja dozvole.\n- Ako se useljavaš nakon dobijanja dozvole, rok je 8 dana od useljenja.\n- Ako te smeštaj vodi kao gosta, obavesti ga o uručenju dozvole u roku od 3 dana.",
+                "type": "deadline",
+                "items": [
+                  "Ako već stanuješ na adresi, prijava je u roku od 8 dana od uručenja dozvole.",
+                  "Ako se useljavaš nakon dobijanja dozvole, rok je 8 dana od useljenja.",
+                  "Ako te smeštaj vodi kao gosta, obavesti ga o uručenju dozvole u roku od 3 dana."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "NON_EU"
+    }
+  ]
+}'::jsonb;
+    process_id uuid;
+    step record;
+    doc record;
+    doc_id uuid;
+    link jsonb;
+    document_ids jsonb := '{}';
+begin
+    insert into public.postopki as p (koda, naziv, opis, vrstni_red, ciljna_skupina, drzava_koda, aktiven)
+    values (content->>'koda', content->'naziv', content->'opis', (content->>'vrstni_red')::integer,
+            content->>'ciljna_skupina', content->>'drzava_koda', true)
+    on conflict (koda) do update
+        set naziv = p.naziv || excluded.naziv, opis = p.opis || excluded.opis,
+            vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina,
+            drzava_koda = excluded.drzava_koda, aktiven = true
+    returning id into process_id;
 
--- Stable IDs refresh seed content while preserving saved progress.
-with seed_steps (process_code, step_code, position, title, description) as (
-    values
-        (
-            'prvo_dovoljenje',
-            'enrollment',
-            1,
-            '{
-                "sl": "Pridobi potrdilo o vpisu",
-                "en": "Obtain proof of enrolment",
-                "sr": "Pribavi potvrdu o upisu"
-            }'::jsonb,
-            '{
-                "sl": "**Potrebno:** Osebni dokument in dokumentacija za vpis.\n\nPo opravljenem vpisu v referatu zaprosi za potrdilo za tekoče študijsko leto. Če fakulteta to omogoča, ga prenesi iz študentskega informacijskega sistema. Dodatni izvodi so uporabni pri drugih postopkih.\n\n**Rezultat:** Potrdilo o vpisu.",
-                "en": "**Required:** Identification and the documents required for enrolment.\n\nAfter enrolling, request a certificate for the current academic year from student services. Download it from the student system if available. Extra copies may be useful for other procedures.\n\n**Result:** Certificate of enrolment.",
-                "sr": "**Potrebno:** Lični dokument i dokumentacija za upis.\n\nPo završetku upisa zatraži potvrdu za tekuću akademsku godinu u studentskoj službi ili je preuzmi iz studentskog sistema ako fakultet to omogućava. Dodatni primerci mogu koristiti za druge postupke.\n\n**Dobijeno:** Potvrda o upisu."
-            }'::jsonb
-        ),
-        (
-            'prvo_dovoljenje',
-            'passport',
-            2,
-            '{
-                "sl": "Preveri veljavnost potnega lista",
-                "en": "Check passport validity",
-                "sr": "Proveri važenje pasoša"
-            }'::jsonb,
-            '{
-                "sl": "**Potrebno:** Osebna izkaznica in obstoječi potni list, če ga imaš.\n\nPreveri, ali potni list velja vsaj tri mesece dlje od načrtovanega prebivanja. Po potrebi zaprosi za nov potni list pri srbskem MUP-u. Pripravi kopijo in pri upravni enoti preveri, kako jo overiti ob predložitvi izvirnika.\n\n**Rezultat:** Veljaven potni list ali overjena kopija.\n\n[Study in Slovenia](https://studyinslovenia.si/live/visa-and-residence-permit/temporary-residence-permit-for-studies/)",
-                "en": "**Required:** Identity card and your current passport, if available.\n\nCheck that the passport is valid at least three months beyond the intended stay. If needed, request a new passport from the Serbian police. Make a copy and ask the Slovenian administrative unit how to certify it when presenting the original.\n\n**Result:** Valid passport or certified copy.\n\n[Study in Slovenia](https://studyinslovenia.si/live/visa-and-residence-permit/temporary-residence-permit-for-studies/)",
-                "sr": "**Potrebno:** Lična karta i postojeći pasoš, ako ga imaš.\n\nProveri da li pasoš važi najmanje tri meseca duže od planiranog boravka. Ako je potrebno, zatraži novi pasoš u policijskoj upravi u Srbiji. Pripremi kopiju i proveri kod Upravne enote kako se overava uz original.\n\n**Dobijeno:** Važeći pasoš ili overena kopija.\n\n[Study in Slovenia](https://studyinslovenia.si/live/visa-and-residence-permit/temporary-residence-permit-for-studies/)"
-            }'::jsonb
-        ),
-        (
-            'prvo_dovoljenje',
-            'insurance',
-            3,
-            '{
-                "sl": "Uredi mednarodno zdravstveno zavarovanje",
-                "en": "Arrange international health insurance",
-                "sr": "Pribavi međunarodno zdravstveno osiguranje"
-            }'::jsonb,
-            '{
-                "sl": "**Potrebno:** Potrdilo o vpisu, srbska zdravstvena kartica in osebni dokument.\n\nV pristojni poslovalnici RFZO zaprosi za obrazec SRB/SI 03 za študij v Sloveniji. Preveri, katere obrazce in izvide (tudi zdravniške ali zobozdravstvene, če jih zahtevajo) moraš prinesti. Oddaj zahtevano dokumentacijo in se pozanimaj o dodatnem izvodu za ZZZS.\n\n**Rezultat:** Obrazec SRB/SI 03 ali drugo ustrezno dokazilo o zdravstvenem zavarovanju.\n\n[RFZO](https://www.rfzo.rs/index.php/aktuelnosti/36-ino/452-slovenija-ino)",
-                "en": "**Required:** Proof of enrolment, Serbian health insurance card and identification.\n\nAsk your local RFZO office for form SRB/SI 03 for study in Slovenia. Check which forms and reports you need, including medical or dental reports if requested. Submit the documents and ask about an extra copy for ZZZS.\n\n**Result:** Form SRB/SI 03 or other suitable evidence of health insurance.\n\n[RFZO](https://www.rfzo.rs/index.php/aktuelnosti/36-ino/452-slovenija-ino)",
-                "sr": "**Potrebno:** Potvrda o upisu, srpska zdravstvena kartica i lični dokument.\n\nU nadležnoj filijali RFZO zatraži obrazac SRB/SI 03 za studiranje u Sloveniji. Proveri koje obrasce i nalaze treba da dostaviš, uključujući lekarski i stomatološki nalaz ako ih filijala traži. Predaj dokumentaciju i raspitaj se za dodatni primerak za ZZZS.\n\n**Dobijeno:** Obrazac SRB/SI 03 ili drugi odgovarajući dokaz o zdravstvenom osiguranju.\n\n[RFZO](https://www.rfzo.rs/index.php/aktuelnosti/36-ino/452-slovenija-ino)"
-            }'::jsonb
-        ),
-        (
-            'prvo_dovoljenje',
-            'criminal-record',
-            4,
-            '{
-                "sl": "Pridobi potrdilo iz kazenske evidence",
-                "en": "Obtain a criminal record certificate",
-                "sr": "Pribavi uverenje o nekažnjavanju"
-            }'::jsonb,
-            '{
-                "sl": "**Potrebno:** Osebna izkaznica in dokazilo o plačani taksi, če je zahtevano.\n\nPri srbskem MUP-u ali prek eUprave zaprosi za potrdilo iz kazenske evidence za prebivanje v tujini. Gre za evidenco obsodb, sodno potrdilo o tekočem postopku je druga listina. Ob oddaji potrdilo ne sme biti starejše od treh mesecev. Pravočasno uredi overjen prevod v slovenščino.\n\n**Rezultat:** Potrdilo iz kazenske evidence z overjenim prevodom.\n\n[eUprava](https://euprava.gov.rs/usluge/00007?isNew=True) · [Study in Slovenia](https://studyinslovenia.si/live/visa-and-residence-permit/temporary-residence-permit-for-studies/)",
-                "en": "**Required:** Identity card and proof of fee payment if required.\n\nRequest the Serbian Ministry of Interior criminal record certificate for residence abroad at a police office or via eUprava. It covers convictions. A court certificate about pending proceedings is a different document. The certificate must be no more than three months old at submission. Arrange a certified Slovenian translation in time.\n\n**Result:** Criminal record certificate with a certified Slovenian translation.\n\n[eUprava](https://euprava.gov.rs/usluge/00007?isNew=True) · [Study in Slovenia](https://studyinslovenia.si/live/visa-and-residence-permit/temporary-residence-permit-for-studies/)",
-                "sr": "**Potrebno:** Lična karta i dokaz o uplati takse, ako se traži.\n\nU policijskoj upravi ili preko eUprave zatraži uverenje iz kaznene evidencije MUP-a za boravak u inostranstvu. Sudsko uverenje o krivičnom postupku je druga isprava. Pri predaji uverenje ne sme biti starije od tri meseca. Obezbedi overeni prevod na slovenački na vreme.\n\n**Dobijeno:** Uverenje o nekažnjavanju sa overenim prevodom.\n\n[eUprava](https://euprava.gov.rs/usluge/00007?isNew=True) · [Study in Slovenia](https://studyinslovenia.si/live/visa-and-residence-permit/temporary-residence-permit-for-studies/)"
-            }'::jsonb
-        ),
-        (
-            'prvo_dovoljenje',
-            'financial-means',
-            5,
-            '{
-                "sl": "Pripravi dokazilo o sredstvih za preživljanje",
-                "en": "Prepare proof of financial means",
-                "sr": "Pribavi dokaz o finansijskom izdržavanju"
-            }'::jsonb,
-            '{
-                "sl": "**Potrebno:** Za izjavo starša potrebuješ njegov osebni dokument in podatke o študentu. Za drug način pripravi ustrezno dokazilo.\n\nČe te mora starš po veljavnem pravu preživljati, lahko predložiš njegovo overjeno in prevedeno izjavo. Med drugimi možnostmi so štipendija, lastni prihodki ali sredstva na računu. Pri pristojni upravni enoti preveri aktualni mesečni znesek in dokazila, ki jih sprejema.\n\n**Rezultat:** Overjena izjava o preživljanju ali drugo ustrezno dokazilo.\n\n[Infotujci](https://infotujci.si/vsebina/drzavljani-izven-eu/dovoljenje-za-prebivanje/dovoljenje-za-zacasno-prebivanje-zaradi-studija/)",
-                "en": "**Required:** For a parental statement, prepare the parent''s identification and the student''s details. For another option, prepare the relevant evidence.\n\nIf your parent is legally obliged to support you, you may submit a notarised, translated parental support statement. Other options include a scholarship, your own income or funds in a bank account. Check the current monthly amount and accepted evidence with the competent administrative unit.\n\n**Result:** Notarised parental support statement or other suitable evidence.\n\n[Infotujci](https://infotujci.si/vsebina/drzavljani-izven-eu/dovoljenje-za-prebivanje/dovoljenje-za-zacasno-prebivanje-zaradi-studija/)",
-                "sr": "**Potrebno:** Za izjavu roditelja pripremi njegov lični dokument i podatke o studentu. Za drugi način dokazivanja pripremi odgovarajući dokaz.\n\nAko roditelj po važećem pravu ima obavezu da te izdržava, možeš dostaviti njegovu overenu i prevedenu izjavu. Druge opcije uključuju stipendiju, sopstvene prihode ili sredstva na računu. Proveri važeći mesečni iznos i prihvatljive dokaze kod nadležne Upravne enote.\n\n**Dobijeno:** Overena izjava o izdržavanju ili drugi odgovarajući dokaz.\n\n[Infotujci](https://infotujci.si/vsebina/drzavljani-izven-eu/dovoljenje-za-prebivanje/dovoljenje-za-zacasno-prebivanje-zaradi-studija/)"
-            }'::jsonb
-        ),
-        (
-            'prvo_dovoljenje',
-            'translations',
-            6,
-            '{
-                "sl": "Naroči overjene prevode v slovenščino",
-                "en": "Arrange certified Slovenian translations",
-                "sr": "Pribavi overene prevode na slovenački"
-            }'::jsonb,
-            '{
-                "sl": "**Potrebno:** Potrdilo iz kazenske evidence, izjava o preživljanju, če jo uporabljaš, in druge listine, za katere je prevod zahtevan.\n\nListine predloži sodnemu tolmaču za slovenščino. Overjene prevode pripravi za oddajo z izvirniki. Pri pristojnem organu preveri, ali konkretno srbsko javno listino bilateralni sporazum oprošča dodatne overitve.\n\n**Rezultat:** Overjeni prevodi.\n\n[Imenik sodnih tolmačev](https://www.gov.si/podrocja/pravna-drzava-in-pravosodje/pravosodni-sistem/imenik-sodnih-tolmacev/) · [PISRS](https://pisrs.si/pregledPredpisa?id=ZAKO6701&tab=analiticni)",
-                "en": "**Required:** Criminal record certificate, parental support statement if used, and any other documents requiring translation.\n\nGive the documents to a certified Slovenian translator. Submit the certified translations with the originals. Ask the authority whether the bilateral agreement exempts each Serbian public document from further legalisation.\n\n**Result:** Certified translations.\n\n[Imenik sodnih tolmačev](https://www.gov.si/podrocja/pravna-drzava-in-pravosodje/pravosodni-sistem/imenik-sodnih-tolmacev/) · [PISRS](https://pisrs.si/pregledPredpisa?id=ZAKO6701&tab=analiticni)",
-                "sr": "**Potrebno:** Uverenje o nekažnjavanju, izjava o izdržavanju ako je koristiš i ostale isprave za koje se traži prevod.\n\nDostavi isprave ovlašćenom sudskom tumaču za slovenački. Pripremi overene prevode uz originale. Kod nadležnog organa proveri da li konkretna javna isprava iz Srbije spada pod bilateralno oslobađanje od dodatne overe.\n\n**Dobijeno:** Overeni prevodi.\n\n[Imenik sodnih tolmačev](https://www.gov.si/podrocja/pravna-drzava-in-pravosodje/pravosodni-sistem/imenik-sodnih-tolmacev/) · [PISRS](https://pisrs.si/pregledPredpisa?id=ZAKO6701&tab=analiticni)"
-            }'::jsonb
-        ),
-        (
-            'prvo_dovoljenje',
-            'photo',
-            7,
-            '{
-                "sl": "Pripravi biometrično fotografijo",
-                "en": "Get a biometric photograph",
-                "sr": "Izradi biometrijsku fotografiju"
-            }'::jsonb,
-            '{
-                "sl": "**Potrebno:** Dokumenti niso potrebni.\n\nV fotografskem studiu naroči osebno fotografijo velikosti 35 × 45 mm, primerno za slovensko dovoljenje za prebivanje.\n\n**Rezultat:** Biometrična fotografija.",
-                "en": "**Required:** No documents are required.\n\nAsk a photography studio for a 35 × 45 mm biometric photograph suitable for a Slovenian residence permit.\n\n**Result:** Biometric photograph.",
-                "sr": "**Potrebno:** Nisu potrebni dokumenti.\n\nU fotografskom studiju zatraži biometrijsku fotografiju dimenzija 35 × 45 mm za slovenačku boravišnu dozvolu.\n\n**Dobijeno:** Biometrijska fotografija."
-            }'::jsonb
-        ),
-        (
-            'prvo_dovoljenje',
-            'application-form',
-            8,
-            '{
-                "sl": "Izpolni prošnjo za dovoljenje",
-                "en": "Complete the application form",
-                "sr": "Popuni zahtev za privremeni boravak"
-            }'::jsonb,
-            '{
-                "sl": "**Potrebno:** Potni list, potrdilo o vpisu, naslov v Sloveniji in osebni podatki.\n\nPrenesi uradni obrazec, izpolni zahtevane podatke o sebi, študiju, naslovu, zavarovanju in sredstvih za preživljanje ter obrazec podpiši.\n\n**Rezultat:** Izpolnjena in podpisana prošnja.\n\n[Infotujci](https://infotujci.si/wp-content/uploads/2026/06/11d3d-Dovoljenje-za-zacasno-prebivanje-zaradi-studija-44.-clen.pdf)",
-                "en": "**Required:** Passport, proof of enrolment, Slovenian address and personal details.\n\nDownload the official form. Enter the required personal, study, address, insurance and financial details, then sign it.\n\n**Result:** Completed and signed application.\n\n[Infotujci](https://infotujci.si/wp-content/uploads/2026/06/11d3d-Dovoljenje-za-zacasno-prebivanje-zaradi-studija-44.-clen.pdf)",
-                "sr": "**Potrebno:** Pasoš, potvrda o upisu, adresa u Sloveniji i lični podaci.\n\nPreuzmi zvanični obrazac, unesi tražene lične podatke i podatke o studiranju, adresi, osiguranju i izdržavanju, pa ga potpiši.\n\n**Dobijeno:** Popunjen i potpisan zahtev.\n\n[Infotujci](https://infotujci.si/wp-content/uploads/2026/06/11d3d-Dovoljenje-za-zacasno-prebivanje-zaradi-studija-44.-clen.pdf)"
-            }'::jsonb
-        ),
-        (
-            'prvo_dovoljenje',
-            'submission',
-            9,
-            '{
-                "sl": "Oddaj prošnjo za dovoljenje",
-                "en": "Submit the residence permit application",
-                "sr": "Predaj zahtev za privremeni boravak"
-            }'::jsonb,
-            '{
-                "sl": "**Potrebno:** Podpisana prošnja, veljaven potni list ali overjena kopija, potrdilo o vpisu, dokazilo o zavarovanju, potrdilo iz kazenske evidence z overjenim prevodom, dokazilo o sredstvih in biometrična fotografija.\n\nČe v Sloveniji zakonito prebivaš, se o oddaji pred iztekom dovoljenega bivanja dogovori z upravno enoto. Za oddajo iz Srbije preveri postopek pri Veleposlaništvu Slovenije v Beogradu. Ob oddaji predloži dokazila, uredi zajem prstnih odtisov in plačaj takso. Če organ zahteva dopolnitev, jo oddaj v določenem roku. Pri pravočasni oddaji v Sloveniji potrdilo omogoča prebivanje do odločitve. Pred potovanjem preveri pogoje ponovnega vstopa.\n\n**Rezultat:** Potrdilo o vloženi prošnji.\n\n[GOV.SI](https://www.gov.si/sr/predstavnistva/ambasada-republike-slovenije-u-beogradu/informacije-o-vizi/) · [Infotujci](https://infotujci.si/vsebina/drzavljani-izven-eu/dovoljenje-za-prebivanje/dovoljenje-za-zacasno-prebivanje-zaradi-studija/)",
-                "en": "**Required:** Signed form, valid passport or certified copy, proof of enrolment, insurance evidence, criminal record certificate with a certified translation, proof of funds and a biometric photograph.\n\nIf you are legally staying in Slovenia, arrange submission with an administrative unit before that stay expires. If applying from Serbia, check the instructions from the Slovenian Embassy in Belgrade. Submit the documents, provide fingerprints and pay the fee. Supply any further documents by the stated deadline. A receipt issued for a timely application in Slovenia allows you to stay while the application is decided. Check re-entry rules before travelling.\n\n**Result:** Application receipt.\n\n[GOV.SI](https://www.gov.si/sr/predstavnistva/ambasada-republike-slovenije-u-beogradu/informacije-o-vizi/) · [Infotujci](https://infotujci.si/vsebina/drzavljani-izven-eu/dovoljenje-za-prebivanje/dovoljenje-za-zacasno-prebivanje-zaradi-studija/)",
-                "sr": "**Potrebno:** Potpisan zahtev, važeći pasoš ili overena kopija, potvrda o upisu, dokaz o osiguranju, uverenje o nekažnjavanju sa overenim prevodom, dokaz o sredstvima i biometrijska fotografija.\n\nAko zakonito boraviš u Sloveniji, dogovori predaju u Upravnoj enoti pre isteka dozvoljenog boravka. Za predaju iz Srbije proveri postupak kod Ambasade Slovenije u Beogradu. Predaj dokumentaciju, daj otiske prstiju i plati taksu. Ako službenik zatraži dopunu, dostavi je u roku. Potvrda o blagovremeno podnetom zahtevu u Sloveniji omogućava boravak do odluke. Pre putovanja proveri uslove za ponovni ulazak.\n\n**Dobijeno:** Potvrda o podnetom zahtevu.\n\n[GOV.SI](https://www.gov.si/sr/predstavnistva/ambasada-republike-slovenije-u-beogradu/informacije-o-vizi/) · [Infotujci](https://infotujci.si/vsebina/drzavljani-izven-eu/dovoljenje-za-prebivanje/dovoljenje-za-zacasno-prebivanje-zaradi-studija/)"
-            }'::jsonb
-        ),
-        (
-            'prvo_dovoljenje',
-            'collection',
-            10,
-            '{
-                "sl": "Prevzemi dovoljenje za prebivanje",
-                "en": "Collect the residence permit",
-                "sr": "Preuzmi dozvolu za privremeni boravak"
-            }'::jsonb,
-            '{
-                "sl": "**Potrebno:** Veljaven potni list in potrdilo o oddani prošnji.\n\nPo odobritvi počakaj na obvestilo in kartico osebno prevzemi na navedenem mestu. Dovoljenje se izda za čas študija, največ za eno leto naenkrat. Za podaljšanje zaprosi pred iztekom.\n\n**Rezultat:** Biometrična kartica dovoljenja za začasno prebivanje.\n\n[Infotujci](https://infotujci.si/vsebina/drzavljani-izven-eu/dovoljenje-za-prebivanje/dovoljenje-za-zacasno-prebivanje-zaradi-studija/)",
-                "en": "**Required:** Valid passport and application receipt.\n\nOnce approved, wait for the collection notice and collect the card in person at the specified location. The permit covers the study period for up to one year at a time. Apply for renewal before it expires.\n\n**Result:** Biometric temporary residence permit card.\n\n[Infotujci](https://infotujci.si/vsebina/drzavljani-izven-eu/dovoljenje-za-prebivanje/dovoljenje-za-zacasno-prebivanje-zaradi-studija/)",
-                "sr": "**Potrebno:** Važeći pasoš i potvrda o podnetom zahtevu.\n\nPosle odobrenja sačekaj obaveštenje i lično preuzmi karticu na navedenom mestu. Dozvola se izdaje za period studiranja, do godinu dana, i može se produžiti. Podnesi zahtev za produženje pre isteka.\n\n**Dobijeno:** Biometrijska kartica dozvole za privremeni boravak.\n\n[Infotujci](https://infotujci.si/vsebina/drzavljani-izven-eu/dovoljenje-za-prebivanje/dovoljenje-za-zacasno-prebivanje-zaradi-studija/)"
-            }'::jsonb
-        ),
-        (
-            'podaljsanje_dovoljenja',
-            'check-renewal',
-            1,
-            '{
-                "sl": "Preveri rok za podaljšanje",
-                "en": "Check your renewal deadline",
-                "sr": "Proveri rok za produženje"
-            }'::jsonb,
-            '{
-                "sl": "Preveri datum izteka trenutnega dovoljenja in pridobi potrdilo o vpisu za novo študijsko leto. Vlogo oddaj pred iztekom dovoljenja.\n\n[Infotujci](https://infotujci.si/vsebina/drzavljani-izven-eu/dovoljenje-za-prebivanje/dovoljenje-za-zacasno-prebivanje-zaradi-studija/)",
-                "en": "Check your current permit''s expiration date and obtain proof of enrolment for the new academic year. Apply before the current permit expires.\n\n[Infotujci](https://infotujci.si/vsebina/drzavljani-izven-eu/dovoljenje-za-prebivanje/dovoljenje-za-zacasno-prebivanje-zaradi-studija/)",
-                "sr": "Proveri datum isteka dozvole i pribavi potvrdu o upisu za novu akademsku godinu. Podnesi zahtev pre isteka postojeće dozvole.\n\n[Infotujci](https://infotujci.si/vsebina/drzavljani-izven-eu/dovoljenje-za-prebivanje/dovoljenje-za-zacasno-prebivanje-zaradi-studija/)"
-            }'::jsonb
-        ),
-        (
-            'podaljsanje_dovoljenja',
-            'prepare-renewal',
-            2,
-            '{
-                "sl": "Pripravi vlogo in dokazila",
-                "en": "Prepare the application and supporting documents",
-                "sr": "Pripremi zahtev i prateće dokaze"
-            }'::jsonb,
-            '{
-                "sl": "Izpolni in podpiši obrazec za podaljšanje zaradi študija. Pripravi veljaven potni list, potrdilo o vpisu, dokazili o zavarovanju in sredstvih za preživljanje ter ustrezno fotografijo. Pri upravni enoti preveri, katera dodatna dokazila veljajo za tvoj primer.\n\n[Infotujci](https://infotujci.si/vsebina/drzavljani-izven-eu/dovoljenje-za-prebivanje/dovoljenje-za-zacasno-prebivanje-zaradi-studija/)",
-                "en": "Complete and sign the study permit renewal form. Prepare your valid passport, enrolment certificate, proof of insurance and financial means, and an appropriate photograph. Ask the administrative unit which additional documents apply to you.\n\n[Infotujci](https://infotujci.si/vsebina/drzavljani-izven-eu/dovoljenje-za-prebivanje/dovoljenje-za-zacasno-prebivanje-zaradi-studija/)",
-                "sr": "Popuni i potpiši zahtev za produženje studentske dozvole. Pripremi važeći pasoš, potvrdu o upisu, dokaze o osiguranju i sredstvima za izdržavanje i odgovarajuću fotografiju. Proveri u Upravnoj enoti da li traže dodatne priloge za tvoj slučaj.\n\n[Infotujci](https://infotujci.si/vsebina/drzavljani-izven-eu/dovoljenje-za-prebivanje/dovoljenje-za-zacasno-prebivanje-zaradi-studija/)"
-            }'::jsonb
-        ),
-        (
-            'podaljsanje_dovoljenja',
-            'submit-renewal',
-            3,
-            '{
-                "sl": "Oddaj prošnjo za podaljšanje",
-                "en": "Submit the renewal application",
-                "sr": "Predaj zahtev za produženje"
-            }'::jsonb,
-            '{
-                "sl": "Dogovori se z upravno enoto in oddaj podpisano vlogo z dokazili pred iztekom dovoljenja. Ob oddaji preveri takso in shrani potrdilo o vložitvi. Dopolnitev oddaj v roku, če jo organ zahteva.\n\n[Infotujci](https://infotujci.si/vsebina/drzavljani-izven-eu/dovoljenje-za-prebivanje/dovoljenje-za-zacasno-prebivanje-zaradi-studija/)",
-                "en": "Arrange submission with the administrative unit and apply with your supporting documents before expiry. Check the fee and retain the filing receipt. Respond by the stated deadline if the authority asks for more evidence.\n\n[Infotujci](https://infotujci.si/vsebina/drzavljani-izven-eu/dovoljenje-za-prebivanje/dovoljenje-za-zacasno-prebivanje-zaradi-studija/)",
-                "sr": "Dogovori predaju u Upravnoj enoti i predaj potpisani zahtev sa prilozima pre isteka dozvole. Proveri taksu i sačuvaj potvrdu o predaji. Dostavi dopunu u roku ako je organ zatraži.\n\n[Infotujci](https://infotujci.si/vsebina/drzavljani-izven-eu/dovoljenje-za-prebivanje/dovoljenje-za-zacasno-prebivanje-zaradi-studija/)"
-            }'::jsonb
-        ),
-        (
-            'bancni_racun',
-            'choose-bank',
-            1,
-            '{
-                "sl": "Izberi banko in vrsto računa",
-                "en": "Choose a bank and account type",
-                "sr": "Izaberi banku i vrstu računa"
-            }'::jsonb,
-            '{
-                "sl": "Primerjaj stroške in pogoje. Če zakonito prebivaš v EU in izpolnjuješ pogoje, lahko pri banki vprašaš tudi za osnovni plačilni račun.\n\n[Banka Slovenije](https://www.bsi.si/sl/fizicne-osebe/pravica-do-osnovnega-placilnega-racuna)",
-                "en": "Compare fees and terms. If you reside legally in the EU and meet the eligibility conditions, ask the bank about a basic payment account.\n\n[Banka Slovenije](https://www.bsi.si/sl/fizicne-osebe/pravica-do-osnovnega-placilnega-racuna)",
-                "sr": "Uporedi troškove i uslove. Ako zakonito boraviš u EU i ispunjavaš uslove, možeš se u banci raspitati i za osnovni platni račun.\n\n[Banka Slovenije](https://www.bsi.si/sl/fizicne-osebe/pravica-do-osnovnega-placilnega-racuna)"
-            }'::jsonb
-        ),
-        (
-            'bancni_racun',
-            'prepare-bank-documents',
-            2,
-            '{
-                "sl": "Pripravi listine za banko",
-                "en": "Prepare documents for the bank",
-                "sr": "Pripremi dokumente za banku"
-            }'::jsonb,
-            '{
-                "sl": "Pripravi veljaven osebni dokument in podatek o davčni številki. Pri izbrani banki preveri, katero dokazilo o zakonitem prebivanju ali drugo listino potrebuje za tvoj primer. Za slovensko davčno številko sledi navodilom FURS.\n\n[FURS](https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/pridobitev_davcne_stevilke_za_tujca/)",
-                "en": "Prepare valid identification and your tax identification number. Ask the bank what proof of lawful residence or other documents it needs in your case. Follow FURS instructions if you need a Slovenian tax number.\n\n[FURS](https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/pridobitev_davcne_stevilke_za_tujca/)",
-                "sr": "Pripremi važeći lični dokument i podatak o poreskom broju. Proveri kod izabrane banke koji dokaz o zakonitom boravku ili drugi dokument traži za tvoj slučaj. Ako ti treba slovenački poreski broj, prati uputstvo FURS-a.\n\n[FURS](https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/pridobitev_davcne_stevilke_za_tujca/)"
-            }'::jsonb
-        ),
-        (
-            'bancni_racun',
-            'submit-bank-application',
-            3,
-            '{
-                "sl": "Oddaj zahtevo za odprtje računa",
-                "en": "Apply to open the account",
-                "sr": "Podnesi zahtev za otvaranje računa"
-            }'::jsonb,
-            '{
-                "sl": "Pri banki oddaj zahtevo in pokaži zahtevane listine. Pred podpisom preveri stroške in pogoje. Če uveljavljaš pravico do osnovnega plačilnega računa, to izrecno navedi.\n\n[Banka Slovenije](https://www.bsi.si/sl/fizicne-osebe/pravica-do-osnovnega-placilnega-racuna)",
-                "en": "Apply at the bank and present the requested documents. Review fees and terms before signing. If you are applying for a basic payment account, specify that account type.\n\n[Banka Slovenije](https://www.bsi.si/sl/fizicne-osebe/pravica-do-osnovnega-placilnega-racuna)",
-                "sr": "Podnesi zahtev banci i pokaži tražene dokumente. Proveri troškove i uslove pre potpisivanja. Ako tražiš osnovni platni račun, navedi tu vrstu računa.\n\n[Banka Slovenije](https://www.bsi.si/sl/fizicne-osebe/pravica-do-osnovnega-placilnega-racuna)"
-            }'::jsonb
-        )
-),
-written_steps as (
-    insert into public.koraki (id, postopek_id, vrstni_red, naziv, opis, ciljna_skupina)
-    select md5('auslender-si:step:' || seed.process_code || ':' || seed.step_code)::uuid,
-           process.id, seed.position, seed.title, seed.description, process.ciljna_skupina
-    from seed_steps as seed
-    join public.postopki as process on process.koda = seed.process_code
-    on conflict (id) do update
-    set vrstni_red = excluded.vrstni_red, naziv = excluded.naziv, opis = excluded.opis,
-        ciljna_skupina = excluded.ciljna_skupina
-    returning id, postopek_id
-),
-completion_steps (document_code, step_code) as (
-    values
-        ('enrolment-certificate', 'enrollment'),
-        ('passport', 'passport'),
-        ('srb-si-03', 'insurance'),
-        ('criminal-record-certificate', 'criminal-record'),
-        ('means-evidence', 'financial-means'),
-        ('biometric-photo', 'photo'),
-        ('study-application-form', 'application-form')
-),
-seed_documents (id_namespace, document_code, title, summary, details, authority, form_url) as (
-    values
-        (
-            'prvo_dovoljenje',
-            'identity',
-            '{
-                "sl": "Osebni dokument",
-                "en": "Identification document",
-                "sr": "Lični dokument"
-            }'::jsonb,
-            '{
-                "sl": "Dokazilo o identiteti.",
-                "en": "Proof of identity.",
-                "sr": "Dokaz o identitetu."
-            }'::jsonb,
-            '{
-                "sl": "Pripravi veljavno osebno izkaznico ali drug sprejemljiv osebni dokument.",
-                "en": "Prepare a valid identity card or another accepted form of identification.",
-                "sr": "Pripremi važeću ličnu kartu ili drugi dokument koji ustanova prihvata."
-            }'::jsonb,
-            '{
-                "sl": "Pristojni organ za osebne dokumente",
-                "en": "Relevant identity document authority",
-                "sr": "Nadležni organ za lične dokumente"
-            }'::jsonb,
-            null
-        ),
-        (
-            'prvo_dovoljenje',
-            'enrolment-paperwork',
-            '{
-                "sl": "Dokumentacija za vpis",
-                "en": "Enrolment paperwork",
-                "sr": "Dokumentacija za upis"
-            }'::jsonb,
-            '{
-                "sl": "Listine za dokončanje vpisa.",
-                "en": "Documents needed to complete enrolment.",
-                "sr": "Dokumentacija za završetak upisa."
-            }'::jsonb,
-            '{
-                "sl": "Seznam zahtevanih listin preveri pri fakulteti.",
-                "en": "Ask the faculty for its list of required documents.",
-                "sr": "Proveri spisak potrebnih dokumenata kod fakulteta."
-            }'::jsonb,
-            '{
-                "sl": "Fakulteta",
-                "en": "Faculty",
-                "sr": "Fakultet"
-            }'::jsonb,
-            null
-        ),
-        (
-            'prvo_dovoljenje',
-            'passport',
-            '{
-                "sl": "Veljaven potni list",
-                "en": "Valid passport",
-                "sr": "Važeći pasoš"
-            }'::jsonb,
-            '{
-                "sl": "Izvirnik ali overjena kopija.",
-                "en": "Original or certified copy.",
-                "sr": "Original ili overena kopija."
-            }'::jsonb,
-            '{
-                "sl": "Pripravi izvirnik in preveri veljavnost. Po potrebi zaprosi za nov potni list.",
-                "en": "Prepare the original and check its validity. Apply for a new passport if necessary.",
-                "sr": "Pripremi original i proveri važenje. Ako je potrebno, zatraži novi pasoš."
-            }'::jsonb,
-            '{
-                "sl": "MUP Srbije",
-                "en": "Serbian Ministry of Interior",
-                "sr": "MUP Srbije"
-            }'::jsonb,
-            null
-        ),
-        (
-            'prvo_dovoljenje',
-            'enrolment-certificate',
-            '{
-                "sl": "Potrdilo o vpisu",
-                "en": "Certificate of enrolment",
-                "sr": "Potvrda o upisu na fakultet"
-            }'::jsonb,
-            '{
-                "sl": "Dokazilo o vpisu v tekoče študijsko leto.",
-                "en": "Proof of enrolment for the current academic year.",
-                "sr": "Dokaz o upisu za tekuću akademsku godinu."
-            }'::jsonb,
-            '{
-                "sl": "Pridobi ga v referatu ali v študentskem informacijskem sistemu, če je na voljo.",
-                "en": "Request it from student services or download it from the student system if available.",
-                "sr": "Zatraži je u studentskoj službi ili preuzmi iz studentskog sistema ako je dostupna."
-            }'::jsonb,
-            '{
-                "sl": "Študentski referat",
-                "en": "Student services",
-                "sr": "Studentska služba"
-            }'::jsonb,
-            null
-        ),
-        (
-            'prvo_dovoljenje',
-            'health-card',
-            '{
-                "sl": "Srbska zdravstvena kartica",
-                "en": "Serbian health insurance card",
-                "sr": "Srpska zdravstvena kartica"
-            }'::jsonb,
-            '{
-                "sl": "Dokazilo o zdravstvenem zavarovanju v Srbiji.",
-                "en": "Evidence of health insurance in Serbia.",
-                "sr": "Dokaz o zdravstvenom osiguranju u Srbiji."
-            }'::jsonb,
-            '{
-                "sl": "Za obisk RFZO pripravi veljavno kartico.",
-                "en": "Have your valid card ready when visiting RFZO.",
-                "sr": "Pripremi važeću karticu za odlazak u RFZO."
-            }'::jsonb,
-            '{
-                "sl": "RFZO",
-                "en": "RFZO",
-                "sr": "RFZO"
-            }'::jsonb,
-            null
-        ),
-        (
-            'prvo_dovoljenje',
-            'fee-proof',
-            '{
-                "sl": "Dokazilo o plačani taksi",
-                "en": "Proof of fee payment",
-                "sr": "Dokaz o uplati takse"
-            }'::jsonb,
-            '{
-                "sl": "Dokazilo, če je za izdajo potrdila zahtevano plačilo.",
-                "en": "Evidence if a fee is required for the certificate.",
-                "sr": "Dokaz ako se za izdavanje uverenja traži uplata."
-            }'::jsonb,
-            '{
-                "sl": "Plačilo uredi po navodilih MUP-a ali eUprave in shrani potrdilo.",
-                "en": "Follow the Ministry of Interior or eUprava payment instructions and keep the receipt.",
-                "sr": "Plati po instrukcijama MUP-a ili eUprave i sačuvaj potvrdu."
-            }'::jsonb,
-            '{
-                "sl": "MUP Srbije",
-                "en": "Serbian Ministry of Interior",
-                "sr": "MUP Srbije"
-            }'::jsonb,
-            null
-        ),
-        (
-            'prvo_dovoljenje',
-            'parent-id',
-            '{
-                "sl": "Osebni dokument starša",
-                "en": "Parent’s identification",
-                "sr": "Lični dokument roditelja"
-            }'::jsonb,
-            '{
-                "sl": "Potreben pri pripravi izjave starša.",
-                "en": "Used when preparing a parental support statement.",
-                "sr": "Koristi se za pripremu izjave roditelja."
-            }'::jsonb,
-            '{
-                "sl": "Za overitev izjave pri notarju pripravi veljaven osebni dokument starša.",
-                "en": "Have the parent’s valid identification ready for notarisation.",
-                "sr": "Pripremi važeći lični dokument roditelja za overu izjave kod javnog beležnika."
-            }'::jsonb,
-            '{
-                "sl": "Javni notar",
-                "en": "Public notary",
-                "sr": "Javni beležnik"
-            }'::jsonb,
-            null
-        ),
-        (
-            'prvo_dovoljenje',
-            'criminal-record-certificate',
-            '{
-                "sl": "Potrdilo iz kazenske evidence",
-                "en": "Criminal record certificate",
-                "sr": "Uverenje o nekažnjavanju"
-            }'::jsonb,
-            '{
-                "sl": "Z overjenim prevodom v slovenščino. Ob oddaji ne sme biti starejše od treh mesecev.",
-                "en": "With a certified Slovenian translation. The certificate must be no more than three months old at submission.",
-                "sr": "Sa overenim prevodom na slovenački. Pri predaji ne sme biti starije od tri meseca."
-            }'::jsonb,
-            '{
-                "sl": "Pridobi ga pri srbskem MUP-u ali prek eUprave in priloži overjen prevod sodnega tolmača.",
-                "en": "Request it from the Serbian police or via eUprava and include a certified translation.",
-                "sr": "Pribavi ga u MUP-u ili preko eUprave i priloži overeni prevod sudskog tumača."
-            }'::jsonb,
-            '{
-                "sl": "MUP Srbije",
-                "en": "Serbian Ministry of Interior",
-                "sr": "MUP Srbije"
-            }'::jsonb,
-            null
-        ),
-        (
-            'prvo_dovoljenje',
-            'means-evidence',
-            '{
-                "sl": "Dokazilo o sredstvih za preživljanje",
-                "en": "Proof of financial means",
-                "sr": "Dokaz o finansijskom izdržavanju"
-            }'::jsonb,
-            '{
-                "sl": "Overjena in prevedena izjava starša o preživljanju ali drugo ustrezno dokazilo o sredstvih.",
-                "en": "Notarised and translated parental support statement or other suitable evidence of funds.",
-                "sr": "Overena i prevedena izjava roditelja ili drugi odgovarajući dokaz o finansijskim sredstvima."
-            }'::jsonb,
-            '{
-                "sl": "Glede na podlago pripravi prevedeno in overjeno izjavo, potrdilo o štipendiji, dohodku ali sredstvih na računu.",
-                "en": "Depending on your circumstances, prepare a notarised and translated statement, scholarship evidence, income evidence or a bank statement.",
-                "sr": "U zavisnosti od osnova, pripremi overenu prevedenu izjavu, dokaz o stipendiji, prihodima ili sredstvima na računu."
-            }'::jsonb,
-            '{
-                "sl": "Izdajatelj dokazila ali notar",
-                "en": "Evidence issuer or notary",
-                "sr": "Izdavalac dokaza ili javni beležnik"
-            }'::jsonb,
-            null
-        ),
-        (
-            'prvo_dovoljenje',
-            'study-application-form',
-            '{
-                "sl": "Izpolnjena in podpisana prošnja za izdajo dovoljenja za začasno prebivanje zaradi študija",
-                "en": "Completed and signed application for a temporary residence permit for studies",
-                "sr": "Popunjen i potpisan zahtev za izdavanje dozvole za privremeni boravak na osnovu studiranja"
-            }'::jsonb,
-            '{
-                "sl": "Uradni obrazec, ki ga izpolniš in podpišeš.",
-                "en": "Official form to complete and sign.",
-                "sr": "Zvanični obrazac „Prošnja za izdajo dovoljenja za začasno prebivanje zaradi študija“."
-            }'::jsonb,
-            '{
-                "sl": "Prenesi obrazec Infotujci in ga podpisanega priloži k prošnji.",
-                "en": "Download the Infotujci form and include the signed copy in your application.",
-                "sr": "Preuzmi obrazac sa Infotujci i priloži potpisani primerak uz zahtev."
-            }'::jsonb,
-            '{
-                "sl": "Upravna enota",
-                "en": "Administrative unit",
-                "sr": "Upravna enota"
-            }'::jsonb,
-            'https://infotujci.si/wp-content/uploads/2026/06/11d3d-Dovoljenje-za-zacasno-prebivanje-zaradi-studija-44.-clen.pdf'
-        ),
-        (
-            'prvo_dovoljenje',
-            'passport-copy',
-            '{
-                "sl": "Kopija potnega lista",
-                "en": "Passport copy",
-                "sr": "Kopija pasoša"
-            }'::jsonb,
-            '{
-                "sl": "Kopija veljavnega potnega lista za vložitev prošnje.",
-                "en": "Copy of the valid passport for the application.",
-                "sr": "Kopija važećeg pasoša za predaju zahteva."
-            }'::jsonb,
-            '{
-                "sl": "Pripravi kopijo in izvirnik. Pri upravni enoti preveri možnosti overitve kopije.",
-                "en": "Prepare a copy and the original. Ask the administrative unit about copy certification.",
-                "sr": "Pripremi kopiju i original. Kod Upravne enote proveri kako se kopija overava."
-            }'::jsonb,
-            '{
-                "sl": "Upravna enota",
-                "en": "Administrative unit",
-                "sr": "Upravna enota"
-            }'::jsonb,
-            null
-        ),
-        (
-            'prvo_dovoljenje',
-            'srb-si-03',
-            '{
-                "sl": "Potrdilo o zdravstvenem zavarovanju",
-                "en": "Proof of health insurance",
-                "sr": "Potvrda o zdravstvenom osiguranju"
-            }'::jsonb,
-            '{
-                "sl": "Obrazec SRB/SI 03 ali drugo ustrezno dokazilo o zavarovanju.",
-                "en": "Form SRB/SI 03 or other suitable evidence of health insurance.",
-                "sr": "Obrazac SRB/SI 03 ili drugi odgovarajući dokaz o osiguranju."
-            }'::jsonb,
-            '{
-                "sl": "Veljaven obrazec pridobi pri pristojni poslovalnici RFZO.",
-                "en": "Obtain a valid form from your local RFZO office.",
-                "sr": "Važeći obrazac pribavi u nadležnoj filijali RFZO."
-            }'::jsonb,
-            '{
-                "sl": "RFZO",
-                "en": "RFZO",
-                "sr": "RFZO"
-            }'::jsonb,
-            null
-        ),
-        (
-            'prvo_dovoljenje',
-            'certified-translations',
-            '{
-                "sl": "Overjeni prevodi",
-                "en": "Certified translations",
-                "sr": "Overeni prevodi"
-            }'::jsonb,
-            '{
-                "sl": "Prevodi listin, za katere je prevod zahtevan.",
-                "en": "Translations of documents for which translation is required.",
-                "sr": "Prevodi isprava za koje se traži prevod."
-            }'::jsonb,
-            '{
-                "sl": "Overjene prevode sodnega tolmača priloži skupaj z izvirniki.",
-                "en": "Submit the translator-certified versions alongside the originals.",
-                "sr": "Overene prevode sudskog tumača priloži uz originale."
-            }'::jsonb,
-            '{
-                "sl": "Sodni tolmač",
-                "en": "Certified translator",
-                "sr": "Sudski tumač"
-            }'::jsonb,
-            null
-        ),
-        (
-            'prvo_dovoljenje',
-            'biometric-photo',
-            '{
-                "sl": "Biometrična fotografija",
-                "en": "Biometric photograph",
-                "sr": "Biometrijska fotografija"
-            }'::jsonb,
-            '{
-                "sl": "Velikost 35 × 45 mm.",
-                "en": "Size: 35 × 45 mm.",
-                "sr": "Dimenzije 35 × 45 mm."
-            }'::jsonb,
-            '{
-                "sl": "Pripravi fotografijo velikosti 35 × 45 mm za slovensko dovoljenje za prebivanje.",
-                "en": "Prepare a 35 × 45 mm photograph for the Slovenian residence permit.",
-                "sr": "Pripremi fotografiju dimenzija 35 × 45 mm za slovenačku boravišnu dozvolu."
-            }'::jsonb,
-            '{
-                "sl": "Fotografski studio",
-                "en": "Photography studio",
-                "sr": "Fotografski studio"
-            }'::jsonb,
-            null
-        ),
-        (
-            'prvo_dovoljenje',
-            'application-receipt',
-            '{
-                "sl": "Potrdilo o vloženi prošnji",
-                "en": "Application receipt",
-                "sr": "Potvrda o podnetom zahtevu"
-            }'::jsonb,
-            '{
-                "sl": "Dokazilo o oddani prošnji za dovoljenje.",
-                "en": "Evidence that the permit application was submitted.",
-                "sr": "Dokaz da je zahtev za dozvolu podnet."
-            }'::jsonb,
-            '{
-                "sl": "Potrdilo, ki ga prejmeš ob oddaji, shrani do prevzema dovoljenja.",
-                "en": "Keep the receipt from submission until you collect your residence permit.",
-                "sr": "Potvrdu koju dobiješ pri predaji sačuvaj do preuzimanja dozvole."
-            }'::jsonb,
-            '{
-                "sl": "Upravna enota",
-                "en": "Administrative unit",
-                "sr": "Upravna enota"
-            }'::jsonb,
-            null
-        ),
-        (
-            'dodatni_studentski_koraki',
-            'residence-permit',
-            '{
-                "sl": "Dovoljenje za začasno prebivanje",
-                "en": "Temporary residence permit",
-                "sr": "Dozvola za privremeni boravak"
-            }'::jsonb,
-            '{
-                "sl": "Dokazilo o dovoljenju za začasno prebivanje v Sloveniji.",
-                "en": "Evidence of permission to reside temporarily in Slovenia.",
-                "sr": "Dokaz o odobrenom privremenom boravku u Sloveniji."
-            }'::jsonb,
-            '{
-                "sl": "Za prijavo naslova pripravi veljavno kartico dovoljenja.",
-                "en": "Prepare your valid permit card for address registration.",
-                "sr": "Za prijavu adrese pripremi važeću karticu dozvole."
-            }'::jsonb,
-            '{
-                "sl": "Upravna enota",
-                "en": "Administrative unit",
-                "sr": "Upravna enota"
-            }'::jsonb,
-            null
-        ),
-        (
-            'podaljsanje_dovoljenja',
-            'study-renewal-form',
-            '{
-                "sl": "Podpisana prošnja za podaljšanje zaradi študija",
-                "en": "Signed study permit renewal application",
-                "sr": "Potpisan zahtev za produženje studentske dozvole"
-            }'::jsonb,
-            '{
-                "sl": "Izpolni obrazec in ga podpiši za tekočo vlogo.",
-                "en": "Complete and sign the form for this application.",
-                "sr": "Popuni i potpiši obrazac za ovu prijavu."
-            }'::jsonb,
-            '{
-                "sl": "Izpolni obrazec in ga podpiši za tekočo vlogo.",
-                "en": "Complete and sign the form for this application.",
-                "sr": "Popuni i potpiši obrazac za ovu prijavu."
-            }'::jsonb,
-            '{
-                "sl": "Upravna enota",
-                "en": "Administrative unit",
-                "sr": "Upravna enota"
-            }'::jsonb,
-            'https://infotujci.si/wp-content/uploads/2026/06/11d3d-Dovoljenje-za-zacasno-prebivanje-zaradi-studija-44.-clen.pdf'
-        ),
-        (
-            'podaljsanje_dovoljenja',
-            'health-insurance-evidence',
-            '{
-                "sl": "Dokazilo o ustreznem zdravstvenem zavarovanju",
-                "en": "Proof of adequate health insurance",
-                "sr": "Dokaz o odgovarajućem zdravstvenom osiguranju"
-            }'::jsonb,
-            '{
-                "sl": "Dokazilo mora izkazovati kritje vsaj nujnih zdravstvenih storitev v Sloveniji.",
-                "en": "Provide evidence covering at least emergency healthcare in Slovenia.",
-                "sr": "Priloži dokaz koji pokriva najmanje hitne zdravstvene usluge u Sloveniji."
-            }'::jsonb,
-            '{
-                "sl": "Dokazilo mora izkazovati kritje vsaj nujnih zdravstvenih storitev v Sloveniji.",
-                "en": "Provide evidence covering at least emergency healthcare in Slovenia.",
-                "sr": "Priloži dokaz koji pokriva najmanje hitne zdravstvene usluge u Sloveniji."
-            }'::jsonb,
-            '{
-                "sl": "Pristojni nosilec zdravstvenega zavarovanja",
-                "en": "Competent health insurance provider",
-                "sr": "Nadležni pružalac zdravstvenog osiguranja"
-            }'::jsonb,
-            null
-        ),
-        (
-            'bancni_racun',
-            'tax-number',
-            '{
-                "sl": "Davčna številka",
-                "en": "Tax identification number",
-                "sr": "Poreski identifikacioni broj"
-            }'::jsonb,
-            '{
-                "sl": "Pripravi podatek in dokazilo, če ga banka zahteva.",
-                "en": "Have your tax number and any evidence the bank requests.",
-                "sr": "Pripremi poreski broj i potvrdu ako je banka traži."
-            }'::jsonb,
-            '{
-                "sl": "Pripravi podatek in dokazilo, če ga banka zahteva.",
-                "en": "Have your tax number and any evidence the bank requests.",
-                "sr": "Pripremi poreski broj i potvrdu ako je banka traži."
-            }'::jsonb,
-            '{
-                "sl": "FURS",
-                "en": "Financial Administration of Slovenia",
-                "sr": "Finansijska uprava Slovenije (FURS)"
-            }'::jsonb,
-            null
-        )
-),
-written_documents as (
-    insert into public.dokumenti (
-        id, naziv, kratek_opis, podroben_opis, pristojna_ustanova, obrazec_url, zakljuci_korak_id
-    )
-    select md5('auslender-si:document:' || seed.id_namespace || ':' || seed.document_code)::uuid,
-           seed.title, seed.summary, seed.details, seed.authority, seed.form_url, completed_step.id
-    from seed_documents as seed
-    left join completion_steps as completion on completion.document_code = seed.document_code
-    left join written_steps as completed_step
-        on completed_step.id = md5('auslender-si:step:prvo_dovoljenje:' || completion.step_code)::uuid
-    on conflict (id) do update
-    set naziv = excluded.naziv, kratek_opis = excluded.kratek_opis, podroben_opis = excluded.podroben_opis,
-        pristojna_ustanova = excluded.pristojna_ustanova, obrazec_url = excluded.obrazec_url,
-        zakljuci_korak_id = excluded.zakljuci_korak_id
-    returning id
-),
-seed_links (process_code, step_code, document_code, role, required) as (
-    values
-        ('prvo_dovoljenje', 'enrollment', 'identity', 'potreban', true),
-        ('prvo_dovoljenje', 'enrollment', 'enrolment-paperwork', 'potreban', true),
-        ('prvo_dovoljenje', 'enrollment', 'enrolment-certificate', 'dobijate', true),
-        ('prvo_dovoljenje', 'passport', 'identity', 'potreban', true),
-        ('prvo_dovoljenje', 'passport', 'passport', 'potreban', false),
-        ('prvo_dovoljenje', 'passport', 'passport', 'dobijate', true),
-        ('prvo_dovoljenje', 'passport', 'passport-copy', 'dobijate', true),
-        ('prvo_dovoljenje', 'insurance', 'enrolment-certificate', 'potreban', true),
-        ('prvo_dovoljenje', 'insurance', 'health-card', 'potreban', true),
-        ('prvo_dovoljenje', 'insurance', 'identity', 'potreban', true),
-        ('prvo_dovoljenje', 'insurance', 'srb-si-03', 'dobijate', true),
-        ('prvo_dovoljenje', 'criminal-record', 'identity', 'potreban', true),
-        ('prvo_dovoljenje', 'criminal-record', 'fee-proof', 'potreban', false),
-        ('prvo_dovoljenje', 'criminal-record', 'criminal-record-certificate', 'dobijate', true),
-        ('prvo_dovoljenje', 'financial-means', 'parent-id', 'potreban', false),
-        ('prvo_dovoljenje', 'financial-means', 'means-evidence', 'dobijate', true),
-        ('prvo_dovoljenje', 'translations', 'criminal-record-certificate', 'potreban', true),
-        ('prvo_dovoljenje', 'translations', 'means-evidence', 'potreban', false),
-        ('prvo_dovoljenje', 'translations', 'certified-translations', 'dobijate', true),
-        ('prvo_dovoljenje', 'photo', 'biometric-photo', 'dobijate', true),
-        ('prvo_dovoljenje', 'application-form', 'passport', 'potreban', true),
-        ('prvo_dovoljenje', 'application-form', 'enrolment-certificate', 'potreban', true),
-        ('prvo_dovoljenje', 'application-form', 'study-application-form', 'za_preuzimanje', false),
-        ('prvo_dovoljenje', 'application-form', 'study-application-form', 'dobijate', true),
-        ('prvo_dovoljenje', 'submission', 'enrolment-certificate', 'potreban', true),
-        ('prvo_dovoljenje', 'submission', 'passport', 'potreban', true),
-        ('prvo_dovoljenje', 'submission', 'srb-si-03', 'potreban', true),
-        ('prvo_dovoljenje', 'submission', 'criminal-record-certificate', 'potreban', true),
-        ('prvo_dovoljenje', 'submission', 'means-evidence', 'potreban', true),
-        ('prvo_dovoljenje', 'submission', 'biometric-photo', 'potreban', true),
-        ('prvo_dovoljenje', 'submission', 'study-application-form', 'potreban', true),
-        ('prvo_dovoljenje', 'submission', 'application-receipt', 'dobijate', true),
-        ('prvo_dovoljenje', 'collection', 'passport', 'potreban', true),
-        ('prvo_dovoljenje', 'collection', 'application-receipt', 'potreban', true),
-        ('prvo_dovoljenje', 'collection', 'residence-permit', 'dobijate', true),
-        ('podaljsanje_dovoljenja', 'check-renewal', 'residence-permit', 'potreban', true),
-        ('podaljsanje_dovoljenja', 'check-renewal', 'enrolment-certificate', 'potreban', false),
-        ('podaljsanje_dovoljenja', 'prepare-renewal', 'passport', 'potreban', true),
-        ('podaljsanje_dovoljenja', 'prepare-renewal', 'enrolment-certificate', 'potreban', true),
-        ('podaljsanje_dovoljenja', 'prepare-renewal', 'health-insurance-evidence', 'potreban', true),
-        ('podaljsanje_dovoljenja', 'prepare-renewal', 'means-evidence', 'potreban', true),
-        ('podaljsanje_dovoljenja', 'prepare-renewal', 'biometric-photo', 'potreban', true),
-        ('podaljsanje_dovoljenja', 'prepare-renewal', 'study-renewal-form', 'za_preuzimanje', false),
-        ('podaljsanje_dovoljenja', 'prepare-renewal', 'study-renewal-form', 'dobijate', true),
-        ('podaljsanje_dovoljenja', 'submit-renewal', 'passport', 'potreban', true),
-        ('podaljsanje_dovoljenja', 'submit-renewal', 'enrolment-certificate', 'potreban', true),
-        ('podaljsanje_dovoljenja', 'submit-renewal', 'health-insurance-evidence', 'potreban', true),
-        ('podaljsanje_dovoljenja', 'submit-renewal', 'means-evidence', 'potreban', true),
-        ('podaljsanje_dovoljenja', 'submit-renewal', 'biometric-photo', 'potreban', true),
-        ('podaljsanje_dovoljenja', 'submit-renewal', 'study-renewal-form', 'potreban', true),
-        ('podaljsanje_dovoljenja', 'submit-renewal', 'residence-permit', 'potreban', false),
-        ('bancni_racun', 'prepare-bank-documents', 'identity', 'potreban', true),
-        ('bancni_racun', 'prepare-bank-documents', 'tax-number', 'potreban', true),
-        ('bancni_racun', 'prepare-bank-documents', 'passport', 'potreban', false),
-        ('bancni_racun', 'prepare-bank-documents', 'residence-permit', 'potreban', false),
-        ('bancni_racun', 'submit-bank-application', 'identity', 'potreban', true),
-        ('bancni_racun', 'submit-bank-application', 'tax-number', 'potreban', true),
-        ('bancni_racun', 'submit-bank-application', 'residence-permit', 'potreban', false)
-),
-checklists (process_code, document_code, position) as (
-    values
-        ('prvo_dovoljenje', 'enrolment-certificate', 1),
-        ('prvo_dovoljenje', 'passport', 2),
-        ('prvo_dovoljenje', 'srb-si-03', 3),
-        ('prvo_dovoljenje', 'criminal-record-certificate', 4),
-        ('prvo_dovoljenje', 'means-evidence', 5),
-        ('prvo_dovoljenje', 'biometric-photo', 6),
-        ('prvo_dovoljenje', 'study-application-form', 7),
-        ('podaljsanje_dovoljenja', 'study-renewal-form', 1),
-        ('podaljsanje_dovoljenja', 'passport', 2),
-        ('podaljsanje_dovoljenja', 'enrolment-certificate', 3),
-        ('podaljsanje_dovoljenja', 'health-insurance-evidence', 4),
-        ('podaljsanje_dovoljenja', 'means-evidence', 5),
-        ('podaljsanje_dovoljenja', 'biometric-photo', 6),
-        ('podaljsanje_dovoljenja', 'residence-permit', 7),
-        ('bancni_racun', 'identity', 1),
-        ('bancni_racun', 'tax-number', 2)
-),
-written_process_documents as (
-    insert into public.postopek_dokumenti (postopek_id, dokument_id, polozaj_na_seznamu)
-    select distinct process.id, document.id, checklist.position
-    from seed_links as link
-    join public.postopki as process on process.koda = link.process_code
-    join seed_documents as seed on seed.document_code = link.document_code
-    join written_documents as document
-        on document.id = md5('auslender-si:document:' || seed.id_namespace || ':' || seed.document_code)::uuid
-    left join checklists as checklist
-        on checklist.process_code = link.process_code and checklist.document_code = link.document_code
-    on conflict (postopek_id, dokument_id) do update
-    set polozaj_na_seznamu = excluded.polozaj_na_seznamu
-    returning postopek_id, dokument_id
-)
-insert into public.korak_dokumenti (postopek_id, korak_id, dokument_id, vloga, obvezen)
-select step.postopek_id, step.id, membership.dokument_id, link.role, link.required
-from seed_links as link
-join written_steps as step
-    on step.id = md5('auslender-si:step:' || link.process_code || ':' || link.step_code)::uuid
-join seed_documents as seed on seed.document_code = link.document_code
-join written_process_documents as membership
-    on membership.postopek_id = step.postopek_id
-    and membership.dokument_id = md5('auslender-si:document:' || seed.id_namespace || ':' || seed.document_code)::uuid
-on conflict (korak_id, dokument_id, vloga) do update
-set obvezen = excluded.obvezen;
+    -- Never mix an unrelated demo or a renamed step with an existing user's guide.
+    if exists (
+        select 1 from public.koraki k where k.postopek_id = process_id
+        and not exists (select 1 from jsonb_array_elements(content->'steps') s
+                        where (s->>'id')::uuid = k.id)
+    ) then
+        raise exception 'Unmanaged steps in %. Review existing data before importing.', content->>'koda';
+    end if;
+
+    -- Resolve old step-scoped UUIDs by slug. New documents have a shared, step-independent UUID.
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := coalesce(
+            (select d.id from public.dokumenti d where d.podroben_opis#>>'{_meta,slug}' = doc.key),
+            (doc.value->>'id')::uuid
+        );
+        document_ids := document_ids || jsonb_build_object(doc.key, doc_id);
+    end loop;
+    if exists (
+        select 1 from public.postopek_dokumenti pd
+        where pd.postopek_id = process_id
+          and not exists (select 1 from jsonb_each_text(document_ids) item where item.value::uuid = pd.dokument_id)
+    ) then
+        raise exception 'Unmanaged documents in %. Review existing links before importing.', content->>'koda';
+    end if;
+
+    -- Clear positions first so checklist items can swap places without a uniqueness conflict.
+    update public.postopek_dokumenti set polozaj_na_seznamu = null where postopek_id = process_id;
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := (document_ids->>doc.key)::uuid;
+        insert into public.dokumenti as d
+            (id, naziv, kratek_opis, podroben_opis, pristojna_ustanova, obrazec_url)
+        values (doc_id, doc.value->'naziv', doc.value->'kratek_opis', doc.value->'podroben_opis',
+                doc.value->'pristojna_ustanova', doc.value->>'obrazec_url')
+        on conflict (id) do update
+            set naziv = d.naziv || excluded.naziv, kratek_opis = d.kratek_opis || excluded.kratek_opis,
+                podroben_opis = d.podroben_opis || excluded.podroben_opis,
+                pristojna_ustanova = d.pristojna_ustanova || excluded.pristojna_ustanova,
+                obrazec_url = excluded.obrazec_url
+            where d.podroben_opis#>>'{_meta,slug}' = doc.key;
+        if not found then
+            raise exception 'Conflicting document ID for %', doc.key;
+        end if;
+        insert into public.postopek_dokumenti (postopek_id, dokument_id, polozaj_na_seznamu)
+        values (process_id, doc_id, (doc.value->>'polozaj_na_seznamu')::smallint)
+        on conflict (postopek_id, dokument_id) do update
+            set polozaj_na_seznamu = excluded.polozaj_na_seznamu;
+    end loop;
+
+    for step in select * from jsonb_to_recordset(content->'steps')
+        as data(id uuid, naziv jsonb, opis jsonb, vrstni_red integer, ciljna_skupina text)
+    loop
+        insert into public.koraki as k (id, postopek_id, naziv, opis, vrstni_red, ciljna_skupina)
+        values (step.id, process_id, step.naziv, step.opis, step.vrstni_red, step.ciljna_skupina)
+        on conflict (id) do update
+            set naziv = k.naziv || excluded.naziv, opis = k.opis || excluded.opis,
+                vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina
+            where k.postopek_id = process_id;
+        if not found then
+            raise exception 'Step % belongs to another process', step.id;
+        end if;
+
+        -- Replace only this step's role links, including placeholder roles from the catalog migration.
+        delete from public.korak_dokumenti where postopek_id = process_id and korak_id = step.id;
+        for link in select value from jsonb_array_elements(step.opis#>'{_meta,documents}')
+        loop
+            insert into public.korak_dokumenti (postopek_id, korak_id, dokument_id, vloga, obvezen)
+            select process_id, step.id, (document_ids->>(link->>'slug'))::uuid, role, link->>'requirement' = 'required'
+            from jsonb_array_elements_text(link->'roles') as roles(role);
+        end loop;
+    end loop;
+end
+$import$;
+
+-- Guide: podaljsanje_dovoljenja
+-- Imports one validated guide atomically. Generated seed data comes from process.json and Markdown.
+-- Used by the AuslenderSI Python importer and local Supabase initialization.
+do $import$
+declare
+    content jsonb := '{
+  "koda": "podaljsanje_dovoljenja",
+  "ciljna_skupina": "NON_EU",
+  "drzava_koda": null,
+  "documents": {
+    "study-permit-form-11-1": {
+      "id": "dc54fb97-c36b-5c6b-b7eb-42abe8eed1e9",
+      "naziv": {
+        "sr": "Obrazac 11/1 – zahtev za boravak radi studiranja"
+      },
+      "kratek_opis": {
+        "sr": "Preuzmi slovenački obrazac za izdavanje ili produženje dozvole."
+      },
+      "podroben_opis": {
+        "sr": "Na obrascu označi IZDAJO za prvi zahtev ili PODALJŠANJE za produženje, pa popuni rubrike za izabrani postupak.",
+        "_meta": {
+          "slug": "study-permit-form-11-1",
+          "type": "obrazac"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Ministrstvo za notranje zadeve (Infotujci)"
+      },
+      "obrazec_url": "https://infotujci.si/wp-content/uploads/2026/06/11d3d-Dovoljenje-za-zacasno-prebivanje-zaradi-studija-44.-clen.pdf",
+      "polozaj_na_seznamu": 1
+    },
+    "identity-photo": {
+      "id": "1bf4bb8f-d80a-52b4-a31b-baf60483b65f",
+      "naziv": {
+        "sr": "Lična fotografija ili elektronski referentni broj"
+      },
+      "kratek_opis": {
+        "sr": "Priloži fotografiju za dokument ili navedi referentni broj iz elektronskog repozitorijuma fotografija."
+      },
+      "podroben_opis": {
+        "sr": "Kod fotografa traži fotografiju za slovenačku boravišnu karticu. Ako dobiješ referentni broj iz elektronskog repozitorijuma, koristi ga u polju Ref. št.",
+        "_meta": {
+          "slug": "identity-photo",
+          "type": "ostalo"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Fotograf"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 2
+    },
+    "passport": {
+      "id": "3a80059b-4c17-5be4-b9e4-cfdba6774d6d",
+      "naziv": {
+        "sr": "Važeći pasoš"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi važeći pasoš."
+      },
+      "podroben_opis": {
+        "sr": "Ako ti treba novi pasoš, obrati se nadležnom organu svoje države. Način predaje i posebne uslove važenja proveri u uputstvu za korak.",
+        "_meta": {
+          "slug": "passport",
+          "type": "licni_dokument"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Organ tvoje države zadužen za izdavanje pasoša"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 3
+    },
+    "health-insurance": {
+      "id": "00121247-4be7-5ea1-b301-91c8358063e0",
+      "naziv": {
+        "sr": "Dokaz o zdravstvenom osiguranju"
+      },
+      "kratek_opis": {
+        "sr": "Traži dokaz da osiguranje pokriva bar hitne zdravstvene usluge u Sloveniji."
+      },
+      "podroben_opis": {
+        "sr": "Dokaz izdaje tvoj osiguravač. Ako si obavezno osiguran u Sloveniji, navedi to u obrascu. Upravna enota podatak pribavlja službenim putem.",
+        "_meta": {
+          "slug": "health-insurance",
+          "type": "potvrda"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Tvoj osiguravač ili slovenačka evidencija obaveznog osiguranja"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 4
+    },
+    "means-of-support": {
+      "id": "455ffd4d-0af8-5a14-9ca1-90cdab8583de",
+      "naziv": {
+        "sr": "Dokaz o dovoljnim sredstvima za izdržavanje"
+      },
+      "kratek_opis": {
+        "sr": "Dokaži izvor sredstava za vreme boravka."
+      },
+      "podroben_opis": {
+        "sr": "U zavisnosti od izvora, traži izvod od banke ili potvrdu od davaoca stipendije. Zakon vezuje mesečni minimum za slovenački osnovni iznos minimalnog dohotka (osnovni znesek minimalnega dohodka). Ako su roditelji po pravu tvoje države dužni da te izdržavaju, Infotujci navodi overenu i prevedenu izjavu roditelja kao prihvatljiv dokaz.",
+        "_meta": {
+          "slug": "means-of-support",
+          "type": "potvrda"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Banka, davalac stipendije ili drugi izdavalac, prema izvoru sredstava"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 5
+    },
+    "study-admission": {
+      "id": "00562d55-4fc6-538d-b842-54352189c8f0",
+      "naziv": {
+        "sr": "Potvrda o upisu ili odgovarajući dokaz o prijemu"
+      },
+      "kratek_opis": {
+        "sr": "Od ustanove traži potrdilo o vpisu ili drugi dokaz o prijemu koji odgovara tvom programu."
+      },
+      "podroben_opis": {
+        "sr": "Za redovne studije obrati se studentskoj službi ustanove. Za razmenu ili obuku traži dokaz od ustanove ili organizacije koja vodi program. U odgovarajućim slučajevima potvrdu može izdati nadležni državni organ ili davalac stipendije.",
+        "_meta": {
+          "slug": "study-admission",
+          "type": "potvrda"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Obrazovna ustanova ili drugi nadležni izdavalac za tvoj program"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 6
+    },
+    "criminal-record": {
+      "id": "068dc163-d881-5c93-82e5-48ac80a1bdd7",
+      "naziv": {
+        "sr": "Potvrda iz kaznene evidencije matične države"
+      },
+      "kratek_opis": {
+        "sr": "Priloži potvrdu za prvi zahtev ili pri produženju ako je organ zatraži."
+      },
+      "podroben_opis": {
+        "sr": "Zatraži potvrdu kod organa koji vodi kaznenu evidenciju u tvojoj matičnoj državi. Kod slovenačkog organa koji prima zahtev proveri da li za tu ispravu traži prevod ili overu.",
+        "_meta": {
+          "slug": "criminal-record",
+          "type": "potvrda"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Organ matične države nadležan za kaznenu evidenciju"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 7
+    },
+    "additional-evidence": {
+      "id": "fb8f1bcd-5eb5-5ed1-a171-a30d998cce6a",
+      "naziv": {
+        "sr": "Dodatni dokazi po zahtevu upravne jedinice"
+      },
+      "kratek_opis": {
+        "sr": "Priloži dodatne isprave koje upravna jedinica traži za tvoj slučaj."
+      },
+      "podroben_opis": {
+        "sr": "U pozivu za dopunu proveri koji dokaz treba da dostaviš, kako da ga predaš i u kom roku.",
+        "_meta": {
+          "slug": "additional-evidence",
+          "type": "ostalo"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Izdavalac zavisi od traženog dokaza"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 8
+    },
+    "study-permit-renewal-filing-certificate": {
+      "id": "4ae1bbfe-6cfc-55aa-973b-ddecacddc302",
+      "naziv": {
+        "sr": "Potvrda o blagovremeno podnetom zahtevu za produženje"
+      },
+      "kratek_opis": {
+        "sr": "Sačuvaj potvrdu koju dobijaš nakon blagovremene predaje."
+      },
+      "podroben_opis": {
+        "sr": "Po isteku prethodne dozvole potvrda omogućava boravak u Sloveniji do konačne odluke o zahtevu za produženje studentske dozvole.",
+        "_meta": {
+          "slug": "study-permit-renewal-filing-certificate",
+          "type": "potvrda"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Upravna enota koja prima zahtev"
+      },
+      "obrazec_url": null
+    },
+    "renewed-study-permit-card": {
+      "id": "5ad404dd-50fb-542e-865f-6f659cef35be",
+      "naziv": {
+        "sr": "Nova kartica studentske boravišne dozvole"
+      },
+      "kratek_opis": {
+        "sr": "Preuzmi novu karticu na način označen u polju 20."
+      },
+      "podroben_opis": {
+        "sr": "Karticu uručuje organ ili pošta, prema izboru iz zahteva za produženje. Proveri lične podatke i datum isteka.",
+        "_meta": {
+          "slug": "renewed-study-permit-card",
+          "type": "licni_dokument"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Upravna enota koja izdaje dozvolu"
+      },
+      "obrazec_url": null
+    },
+    "right-to-reside-at-address": {
+      "id": "8c533c0a-1f50-5038-8599-cc9d06316000",
+      "naziv": {
+        "sr": "Dokaz o pravu stanovanja na adresi"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi dokaz da imaš pravo da boraviš na adresi koju prijavljuješ."
+      },
+      "podroben_opis": {
+        "sr": "Primeri su ugovor o zakupu ili podzakupu i saglasnost vlasnika. U zavisnosti od smeštaja, traži odgovarajući dokaz od vlasnika ili pružaoca smeštaja.",
+        "_meta": {
+          "slug": "right-to-reside-at-address",
+          "type": "ostalo"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Vlasnik ili pružalac smeštaja, prema vrsti dokaza"
+      },
+      "obrazec_url": null
+    }
+  },
+  "naziv": {
+    "sr": "Produženje dozvole za privremeni boravak radi studiranja",
+    "sl": "Podaljšanje dovoljenja za začasno prebivanje zaradi študija",
+    "en": "Renewing a temporary residence permit for studies"
+  },
+  "opis": {
+    "sr": "Produži važeću studentsku dozvolu pre isteka i proveri prijavu adrese nakon uručenja nove kartice.",
+    "sl": "Pred iztekom podaljšaj dovoljenje zaradi študija in po vročitvi nove izkaznice preveri prijavo naslova.",
+    "en": "Renew your study permit before it expires and check your address registration after receiving the new card.",
+    "_meta": {
+      "target": "NON_EU",
+      "status": "published"
+    }
+  },
+  "vrstni_red": 4,
+  "steps": [
+    {
+      "id": "fa14f72b-0eb6-50b7-bd1d-9779047b1aef",
+      "vrstni_red": 1,
+      "naziv": {
+        "sr": "Proveri uslove i rok"
+      },
+      "opis": {
+        "sr": "## Kome je namenjeno?\n\n- Studentima iz trećih zemalja koji već imaju slovenačku dozvolu za boravak radi studiranja i nastavljaju isti osnov boravka.\n- Zatraži potvrdu o upisu za naredni period ili odgovarajući dokaz za svoj program.\n\n## Kada podnosiš zahtev?\n\n- Predaj zahtev pre isteka važeće dozvole. Proveri prijem i termine na vreme.\n- Ako je dozvola već istekla, odmah se obrati upravnoj jedinici za uputstvo.",
+        "_meta": {
+          "slug": "check-renewal-conditions",
+          "summary": {
+            "sr": "Pogledaj datum isteka na kartici i pripremi dokaz da nastavljaš studije."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "Infotujci – Dovoljenje za začasno prebivanje zaradi študija",
+              "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/dovoljenje-za-prebivanje/dovoljenje-za-zacasno-prebivanje-zaradi-studija/"
+            },
+            {
+              "title": "Uradni list RS – ZTuj-2, član 36",
+              "url": "https://pisrs.si/api/uradni-list/objava/u2025046.pdf#page=12"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Kome je namenjeno?",
+                "markdown": "- Studentima iz trećih zemalja koji već imaju slovenačku dozvolu za boravak radi studiranja i nastavljaju isti osnov boravka.\n- Zatraži potvrdu o upisu za naredni period ili odgovarajući dokaz za svoj program.",
+                "type": "eligibility",
+                "items": [
+                  "Studentima iz trećih zemalja koji već imaju slovenačku dozvolu za boravak radi studiranja i nastavljaju isti osnov boravka.",
+                  "Zatraži potvrdu o upisu za naredni period ili odgovarajući dokaz za svoj program."
+                ]
+              },
+              {
+                "title": "Kada podnosiš zahtev?",
+                "markdown": "- Predaj zahtev pre isteka važeće dozvole. Proveri prijem i termine na vreme.\n- Ako je dozvola već istekla, odmah se obrati upravnoj jedinici za uputstvo.",
+                "type": "deadline",
+                "items": [
+                  "Predaj zahtev pre isteka važeće dozvole. Proveri prijem i termine na vreme.",
+                  "Ako je dozvola već istekla, odmah se obrati upravnoj jedinici za uputstvo."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "NON_EU"
+    },
+    {
+      "id": "d24894a5-d4f4-5d83-a017-4275a5f71798",
+      "vrstni_red": 2,
+      "naziv": {
+        "sr": "Pripremi obrazac i priloge"
+      },
+      "opis": {
+        "sr": "## Kako popunjavaš obrazac 11/1?\n\n- Označi PODALJŠANJE. Preskoči polje 11 i u polje 12 upiši adresu za dostavu pismena.\n- U polju 20 izaberi lično uručenje kod organa ili lično uručenje poštom. Za poštu upiši adresu.\n- Navedi datum predaje u polju 21 i potpiši se u polju 22.\n\n## Koji prilozi zavise od slučaja?\n\n- Pripremi važeći pasoš ili overenu kopiju i fotografiju ili elektronski referentni broj.\n- Ako si obavezno osiguran u Sloveniji, navedi to u obrascu. Organ proverava podatak službeno.\n- Potvrdu iz kaznene evidencije priloži samo ako je upravna jedinica zatraži.",
+        "_meta": {
+          "slug": "prepare-renewal-documents",
+          "summary": {
+            "sr": "U obrascu 11/1 označi PODALJŠANJE i prati checklistu za produženje."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "Infotujci – Obrazac 11/1 za izdavanje ili produženje",
+              "url": "https://infotujci.si/wp-content/uploads/2026/06/11d3d-Dovoljenje-za-zacasno-prebivanje-zaradi-studija-44.-clen.pdf"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "study-permit-form-11-1",
+              "roles": [
+                "potreban",
+                "za_preuzimanje"
+              ],
+              "requirement": "required",
+              "condition": null
+            },
+            {
+              "slug": "identity-photo",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "required",
+              "condition": null
+            },
+            {
+              "slug": "passport",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "required",
+              "condition": null
+            },
+            {
+              "slug": "health-insurance",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Dokaz prilažeš ako nemaš obavezno zdravstveno osiguranje u Sloveniji. Odgovarajuće osiguranje jeste uslov za dozvolu."
+              }
+            },
+            {
+              "slug": "means-of-support",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "required",
+              "condition": null
+            },
+            {
+              "slug": "study-admission",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "required",
+              "condition": null
+            },
+            {
+              "slug": "criminal-record",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Za produženje priloži samo ako nadležni organ zatraži potvrdu."
+              }
+            },
+            {
+              "slug": "additional-evidence",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Prilažeš samo ako upravna jedinica zatraži konkretan dokaz."
+              }
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Kako popunjavaš obrazac 11/1?",
+                "markdown": "- Označi PODALJŠANJE. Preskoči polje 11 i u polje 12 upiši adresu za dostavu pismena.\n- U polju 20 izaberi lično uručenje kod organa ili lično uručenje poštom. Za poštu upiši adresu.\n- Navedi datum predaje u polju 21 i potpiši se u polju 22.",
+                "type": "actions",
+                "items": [
+                  "Označi PODALJŠANJE. Preskoči polje 11 i u polje 12 upiši adresu za dostavu pismena.",
+                  "U polju 20 izaberi lično uručenje kod organa ili lično uručenje poštom. Za poštu upiši adresu.",
+                  "Navedi datum predaje u polju 21 i potpiši se u polju 22."
+                ]
+              },
+              {
+                "title": "Koji prilozi zavise od slučaja?",
+                "markdown": "- Pripremi važeći pasoš ili overenu kopiju i fotografiju ili elektronski referentni broj.\n- Ako si obavezno osiguran u Sloveniji, navedi to u obrascu. Organ proverava podatak službeno.\n- Potvrdu iz kaznene evidencije priloži samo ako je upravna jedinica zatraži.",
+                "type": "warning",
+                "items": [
+                  "Pripremi važeći pasoš ili overenu kopiju i fotografiju ili elektronski referentni broj.",
+                  "Ako si obavezno osiguran u Sloveniji, navedi to u obrascu. Organ proverava podatak službeno.",
+                  "Potvrdu iz kaznene evidencije priloži samo ako je upravna jedinica zatraži."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "NON_EU"
+    },
+    {
+      "id": "6eae4bfb-d5e2-5485-801c-693ba96de7e1",
+      "vrstni_red": 3,
+      "naziv": {
+        "sr": "Predaj zahtev za produženje"
+      },
+      "opis": {
+        "sr": "## Gde predaješ zahtev?\n\n- Predaj zahtev nadležnoj upravnoj jedinici (upravna enota) u Sloveniji. Proveri gde se predaje i da li treba termin.\n- Obrazovna ustanova može da podnese zahtev u tvoje ime ako to organizuje.\n\n## Koliko košta?\n\n- Taksa za zahtev je 4,50 EUR, a za produženje dozvole 50,00 EUR.\n- Kartica košta 15,47 EUR za uručenje kod organa ili 26,51 EUR za lično uručenje poštom.\n\n## Šta dobijaš nakon predaje?\n\n- Sačuvaj potvrdu o blagovremeno podnetom zahtevu. Po isteku stare dozvole ona pokriva boravak u Sloveniji do konačne odluke o zahtevu.",
+        "_meta": {
+          "slug": "submit-renewal",
+          "summary": {
+            "sr": "Predaj zahtev u Sloveniji pre isteka dozvole i sačuvaj potvrdu o blagovremenoj predaji."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "Uradni list RS – ZTuj-2, član 36",
+              "url": "https://pisrs.si/api/uradni-list/objava/u2025046.pdf#page=12"
+            },
+            {
+              "title": "Uradni list RS – ZTuj-2, član 60",
+              "url": "https://pisrs.si/api/uradni-list/objava/u2025046.pdf#page=41"
+            },
+            {
+              "title": "Uradni list RS – ZTuj-2, član 44, stav 4",
+              "url": "https://pisrs.si/api/uradni-list/objava/u2025046.pdf#page=21"
+            },
+            {
+              "title": "GOV.SI – Upravne enote",
+              "url": "https://www.gov.si/drzavna-uprava/upravne-enote/"
+            },
+            {
+              "title": "Univerza v Ljubljani – Temporary residence permit for studies",
+              "url": "https://www.uni-lj.si/en/study/international-students/temporary-residence-permit/non-eu-citizens/temporary-residence-permit-for-studies"
+            },
+            {
+              "title": "GOV.SI – Taksna tarifa, stavke 1 i 15",
+              "url": "https://www.gov.si/assets/ministrstva/MNZJU/MJU/ZUP/Taksna-tarifa-priloga-Zakona-o-upravnih-taksah-v2.pdf"
+            },
+            {
+              "title": "Uradni list RS – Cena izkaznice dovoljenja za prebivanje",
+              "url": "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2023-01-4225"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "study-permit-renewal-filing-certificate",
+              "roles": [
+                "dobijate"
+              ],
+              "requirement": "required",
+              "condition": null
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Gde predaješ zahtev?",
+                "markdown": "- Predaj zahtev nadležnoj upravnoj jedinici (upravna enota) u Sloveniji. Proveri gde se predaje i da li treba termin.\n- Obrazovna ustanova može da podnese zahtev u tvoje ime ako to organizuje.",
+                "type": "location",
+                "items": [
+                  "Predaj zahtev nadležnoj upravnoj jedinici (upravna enota) u Sloveniji. Proveri gde se predaje i da li treba termin.",
+                  "Obrazovna ustanova može da podnese zahtev u tvoje ime ako to organizuje."
+                ]
+              },
+              {
+                "title": "Koliko košta?",
+                "markdown": "- Taksa za zahtev je 4,50 EUR, a za produženje dozvole 50,00 EUR.\n- Kartica košta 15,47 EUR za uručenje kod organa ili 26,51 EUR za lično uručenje poštom.",
+                "type": "fees",
+                "items": [
+                  "Taksa za zahtev je 4,50 EUR, a za produženje dozvole 50,00 EUR.",
+                  "Kartica košta 15,47 EUR za uručenje kod organa ili 26,51 EUR za lično uručenje poštom."
+                ]
+              },
+              {
+                "title": "Šta dobijaš nakon predaje?",
+                "markdown": "- Sačuvaj potvrdu o blagovremeno podnetom zahtevu. Po isteku stare dozvole ona pokriva boravak u Sloveniji do konačne odluke o zahtevu.",
+                "type": "result",
+                "items": [
+                  "Sačuvaj potvrdu o blagovremeno podnetom zahtevu. Po isteku stare dozvole ona pokriva boravak u Sloveniji do konačne odluke o zahtevu."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "NON_EU"
+    },
+    {
+      "id": "930f449f-7892-52a2-9cbf-bc1a64686aa8",
+      "vrstni_red": 4,
+      "naziv": {
+        "sr": "Daj otiske ako ih organ zatraži"
+      },
+      "opis": {
+        "sr": "## Kada daješ otiske?\n\n- Ako su otisci već u evidenciji privremenih dozvola, upravna jedinica može da ih koristi.\n- Ako se otisci ne čuvaju u evidenciji, prati uputstvo za davanje otisaka.\n- Fotografija ili njen elektronski referentni broj i dalje su deo prijave.",
+        "_meta": {
+          "slug": "provide-biometrics",
+          "summary": {
+            "sr": "Proveri da li upravna jedinica može da upotrebi ranije date otiske."
+          },
+          "required": false,
+          "sources": [
+            {
+              "title": "Uradni list RS – ZTuj-2, član 111, stav 12",
+              "url": "https://pisrs.si/api/uradni-list/objava/u2025046.pdf#page=56"
+            },
+            {
+              "title": "Infotujci – Obrazac 11/1 za izdavanje ili produženje",
+              "url": "https://infotujci.si/wp-content/uploads/2026/06/11d3d-Dovoljenje-za-zacasno-prebivanje-zaradi-studija-44.-clen.pdf"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Kada daješ otiske?",
+                "markdown": "- Ako su otisci već u evidenciji privremenih dozvola, upravna jedinica može da ih koristi.\n- Ako se otisci ne čuvaju u evidenciji, prati uputstvo za davanje otisaka.\n- Fotografija ili njen elektronski referentni broj i dalje su deo prijave.",
+                "type": "actions",
+                "items": [
+                  "Ako su otisci već u evidenciji privremenih dozvola, upravna jedinica može da ih koristi.",
+                  "Ako se otisci ne čuvaju u evidenciji, prati uputstvo za davanje otisaka.",
+                  "Fotografija ili njen elektronski referentni broj i dalje su deo prijave."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "NON_EU"
+    },
+    {
+      "id": "3da245d5-2460-5e6f-9718-ef4e8b06a012",
+      "vrstni_red": 5,
+      "naziv": {
+        "sr": "Prati obradu zahteva"
+      },
+      "opis": {
+        "sr": "## Ako organ traži dopunu\n\n- Dostavi tačno ono što piše u pozivu, u navedenom roku i na traženi način.",
+        "_meta": {
+          "slug": "application-review",
+          "summary": {
+            "sr": "Redovno proveravaj obaveštenja upravne jedinice."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "Infotujci – Obrazac 11/1 za izdavanje ili produženje",
+              "url": "https://infotujci.si/wp-content/uploads/2026/06/11d3d-Dovoljenje-za-zacasno-prebivanje-zaradi-studija-44.-clen.pdf"
+            },
+            {
+              "title": "Infotujci – Dovoljenje za začasno prebivanje zaradi študija",
+              "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/dovoljenje-za-prebivanje/dovoljenje-za-zacasno-prebivanje-zaradi-studija/"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Ako organ traži dopunu",
+                "markdown": "- Dostavi tačno ono što piše u pozivu, u navedenom roku i na traženi način.",
+                "type": "actions",
+                "items": [
+                  "Dostavi tačno ono što piše u pozivu, u navedenom roku i na traženi način."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "NON_EU"
+    },
+    {
+      "id": "f15d6818-a265-59ed-a4b1-b5bd0a6e7a35",
+      "vrstni_red": 6,
+      "naziv": {
+        "sr": "Proveri odluku o produženju"
+      },
+      "opis": {
+        "sr": "## Kako postupaš po odluci?\n\n- Ako je zahtev odobren, prati uputstvo za uručenje nove kartice.\n- Ako je zahtev odbijen, odbačen ili obustavljen, proveri pouku o pravnom sredstvu. Rok za žalbu po članu 36 je 15 dana od uručenja odluke ili rešenja.",
+        "_meta": {
+          "slug": "renewal-decision",
+          "summary": {
+            "sr": "Postupi prema obaveštenju ili odluci upravne jedinice."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "Uradni list RS – ZTuj-2, član 36",
+              "url": "https://pisrs.si/api/uradni-list/objava/u2025046.pdf#page=12"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Kako postupaš po odluci?",
+                "markdown": "- Ako je zahtev odobren, prati uputstvo za uručenje nove kartice.\n- Ako je zahtev odbijen, odbačen ili obustavljen, proveri pouku o pravnom sredstvu. Rok za žalbu po članu 36 je 15 dana od uručenja odluke ili rešenja.",
+                "type": "actions",
+                "items": [
+                  "Ako je zahtev odobren, prati uputstvo za uručenje nove kartice.",
+                  "Ako je zahtev odbijen, odbačen ili obustavljen, proveri pouku o pravnom sredstvu. Rok za žalbu po članu 36 je 15 dana od uručenja odluke ili rešenja."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "NON_EU"
+    },
+    {
+      "id": "1cfdcea7-3522-5b42-b7d1-3751548a03f9",
+      "vrstni_red": 7,
+      "naziv": {
+        "sr": "Preuzmi novu boravišnu karticu"
+      },
+      "opis": {
+        "sr": "## Kako dobijaš karticu?\n\n- Preuzmi je lično kod organa koji ju je izdao ili lično poštom, prema načinu koji si izabrao.\n- Ako je poslata poštom, preuzmi je u roku od 15 dana od prijema obaveštenja. Posle tog roka vraća se organu.\n- Na novoj kartici proveri ime i datum isteka.",
+        "_meta": {
+          "slug": "receive-renewed-permit",
+          "summary": {
+            "sr": "Kartica se uručuje na način koji si izabrao u polju 20."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "Infotujci – Obrazac 11/1 za izdavanje ili produženje",
+              "url": "https://infotujci.si/wp-content/uploads/2026/06/11d3d-Dovoljenje-za-zacasno-prebivanje-zaradi-studija-44.-clen.pdf"
+            },
+            {
+              "title": "Uradni list RS – ZTuj-2, član 36",
+              "url": "https://pisrs.si/api/uradni-list/objava/u2025046.pdf#page=12"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "renewed-study-permit-card",
+              "roles": [
+                "dobijate"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Dobijaš je ako je zahtev za produženje odobren."
+              }
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Kako dobijaš karticu?",
+                "markdown": "- Preuzmi je lično kod organa koji ju je izdao ili lično poštom, prema načinu koji si izabrao.\n- Ako je poslata poštom, preuzmi je u roku od 15 dana od prijema obaveštenja. Posle tog roka vraća se organu.\n- Na novoj kartici proveri ime i datum isteka.",
+                "type": "actions",
+                "items": [
+                  "Preuzmi je lično kod organa koji ju je izdao ili lično poštom, prema načinu koji si izabrao.",
+                  "Ako je poslata poštom, preuzmi je u roku od 15 dana od prijema obaveštenja. Posle tog roka vraća se organu.",
+                  "Na novoj kartici proveri ime i datum isteka."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "NON_EU"
+    },
+    {
+      "id": "5a7b7c84-f00f-5b5d-b787-1ba38bdbf555",
+      "vrstni_red": 8,
+      "naziv": {
+        "sr": "Proveri prijavu privremenog prebivališta"
+      },
+      "opis": {
+        "sr": "## Šta proveravaš nakon uručenja?\n\n- Ako te prijavljuje studentski dom ili drugi pružalac smeštaja, proveri s njima ko obnavlja prijavu.\n- Za samostalnu prijavu prati postupak Prijava začasnega prebivališča.\n\n## Na koji rok obrati pažnju?\n\n- Ako je prijava važila na osnovu blagovremeno podnetog zahteva za produženje, ponovo prijavi adresu u roku od 8 dana od uručenja nove dozvole.",
+        "_meta": {
+          "slug": "check-temporary-address",
+          "summary": {
+            "sr": "Posle uručenja nove kartice proveri da li treba ponovo da prijaviš adresu."
+          },
+          "required": false,
+          "sources": [
+            {
+              "title": "GOV.SI – Važenje i ponovna prijava privremenog prebivališta",
+              "url": "https://www.gov.si/teme/prebivalisce/"
+            },
+            {
+              "title": "eUprava – Vloga za prijavo začasnega prebivališča",
+              "url": "https://e-uprava.gov.si/si/podrocja/vloge/vloga.html?id=6985&lang=si"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "right-to-reside-at-address",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Prilažeš kada samostalno prijavljuješ adresu i za tebe ne važi zakonski izuzetak."
+              }
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Šta proveravaš nakon uručenja?",
+                "markdown": "- Ako te prijavljuje studentski dom ili drugi pružalac smeštaja, proveri s njima ko obnavlja prijavu.\n- Za samostalnu prijavu prati postupak Prijava začasnega prebivališča.",
+                "type": "actions",
+                "items": [
+                  "Ako te prijavljuje studentski dom ili drugi pružalac smeštaja, proveri s njima ko obnavlja prijavu.",
+                  "Za samostalnu prijavu prati postupak Prijava začasnega prebivališča."
+                ]
+              },
+              {
+                "title": "Na koji rok obrati pažnju?",
+                "markdown": "- Ako je prijava važila na osnovu blagovremeno podnetog zahteva za produženje, ponovo prijavi adresu u roku od 8 dana od uručenja nove dozvole.",
+                "type": "deadline",
+                "items": [
+                  "Ako je prijava važila na osnovu blagovremeno podnetog zahteva za produženje, ponovo prijavi adresu u roku od 8 dana od uručenja nove dozvole."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "NON_EU"
+    }
+  ]
+}'::jsonb;
+    process_id uuid;
+    step record;
+    doc record;
+    doc_id uuid;
+    link jsonb;
+    document_ids jsonb := '{}';
+begin
+    insert into public.postopki as p (koda, naziv, opis, vrstni_red, ciljna_skupina, drzava_koda, aktiven)
+    values (content->>'koda', content->'naziv', content->'opis', (content->>'vrstni_red')::integer,
+            content->>'ciljna_skupina', content->>'drzava_koda', true)
+    on conflict (koda) do update
+        set naziv = p.naziv || excluded.naziv, opis = p.opis || excluded.opis,
+            vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina,
+            drzava_koda = excluded.drzava_koda, aktiven = true
+    returning id into process_id;
+
+    -- Never mix an unrelated demo or a renamed step with an existing user's guide.
+    if exists (
+        select 1 from public.koraki k where k.postopek_id = process_id
+        and not exists (select 1 from jsonb_array_elements(content->'steps') s
+                        where (s->>'id')::uuid = k.id)
+    ) then
+        raise exception 'Unmanaged steps in %. Review existing data before importing.', content->>'koda';
+    end if;
+
+    -- Resolve old step-scoped UUIDs by slug. New documents have a shared, step-independent UUID.
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := coalesce(
+            (select d.id from public.dokumenti d where d.podroben_opis#>>'{_meta,slug}' = doc.key),
+            (doc.value->>'id')::uuid
+        );
+        document_ids := document_ids || jsonb_build_object(doc.key, doc_id);
+    end loop;
+    if exists (
+        select 1 from public.postopek_dokumenti pd
+        where pd.postopek_id = process_id
+          and not exists (select 1 from jsonb_each_text(document_ids) item where item.value::uuid = pd.dokument_id)
+    ) then
+        raise exception 'Unmanaged documents in %. Review existing links before importing.', content->>'koda';
+    end if;
+
+    -- Clear positions first so checklist items can swap places without a uniqueness conflict.
+    update public.postopek_dokumenti set polozaj_na_seznamu = null where postopek_id = process_id;
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := (document_ids->>doc.key)::uuid;
+        insert into public.dokumenti as d
+            (id, naziv, kratek_opis, podroben_opis, pristojna_ustanova, obrazec_url)
+        values (doc_id, doc.value->'naziv', doc.value->'kratek_opis', doc.value->'podroben_opis',
+                doc.value->'pristojna_ustanova', doc.value->>'obrazec_url')
+        on conflict (id) do update
+            set naziv = d.naziv || excluded.naziv, kratek_opis = d.kratek_opis || excluded.kratek_opis,
+                podroben_opis = d.podroben_opis || excluded.podroben_opis,
+                pristojna_ustanova = d.pristojna_ustanova || excluded.pristojna_ustanova,
+                obrazec_url = excluded.obrazec_url
+            where d.podroben_opis#>>'{_meta,slug}' = doc.key;
+        if not found then
+            raise exception 'Conflicting document ID for %', doc.key;
+        end if;
+        insert into public.postopek_dokumenti (postopek_id, dokument_id, polozaj_na_seznamu)
+        values (process_id, doc_id, (doc.value->>'polozaj_na_seznamu')::smallint)
+        on conflict (postopek_id, dokument_id) do update
+            set polozaj_na_seznamu = excluded.polozaj_na_seznamu;
+    end loop;
+
+    for step in select * from jsonb_to_recordset(content->'steps')
+        as data(id uuid, naziv jsonb, opis jsonb, vrstni_red integer, ciljna_skupina text)
+    loop
+        insert into public.koraki as k (id, postopek_id, naziv, opis, vrstni_red, ciljna_skupina)
+        values (step.id, process_id, step.naziv, step.opis, step.vrstni_red, step.ciljna_skupina)
+        on conflict (id) do update
+            set naziv = k.naziv || excluded.naziv, opis = k.opis || excluded.opis,
+                vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina
+            where k.postopek_id = process_id;
+        if not found then
+            raise exception 'Step % belongs to another process', step.id;
+        end if;
+
+        -- Replace only this step's role links, including placeholder roles from the catalog migration.
+        delete from public.korak_dokumenti where postopek_id = process_id and korak_id = step.id;
+        for link in select value from jsonb_array_elements(step.opis#>'{_meta,documents}')
+        loop
+            insert into public.korak_dokumenti (postopek_id, korak_id, dokument_id, vloga, obvezen)
+            select process_id, step.id, (document_ids->>(link->>'slug'))::uuid, role, link->>'requirement' = 'required'
+            from jsonb_array_elements_text(link->'roles') as roles(role);
+        end loop;
+    end loop;
+end
+$import$;
+
+-- Guide: davcna_stevilka
+-- Imports one validated guide atomically. Generated seed data comes from process.json and Markdown.
+-- Used by the AuslenderSI Python importer and local Supabase initialization.
+do $import$
+declare
+    content jsonb := '{
+  "koda": "davcna_stevilka",
+  "ciljna_skupina": "ALL",
+  "drzava_koda": null,
+  "documents": {
+    "tax-number-form-dr-02": {
+      "id": "3a32ecba-ff9b-5775-a304-a7cb3fea5722",
+      "naziv": {
+        "sr": "Obrazac DR-02 – prijava za upis u poreski registar"
+      },
+      "kratek_opis": {
+        "sr": "Preuzmi zvanični obrazac DR-02, popuni ga i potpiši."
+      },
+      "podroben_opis": {
+        "sr": "Obrazac možeš preuzeti preko eDavki ili dobiti u finansijskoj ispostavi. Pri prvom upisu polje Davčna številka popunjava FURS.",
+        "_meta": {
+          "slug": "tax-number-form-dr-02",
+          "type": "obrazac"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Finančna uprava Republike Slovenije (FURS)"
+      },
+      "obrazec_url": "https://edavki.durs.si/OpenPortal/Dokumenti/dr_02.i.sl.pdf",
+      "polozaj_na_seznamu": 1
+    },
+    "passport": {
+      "id": "3a80059b-4c17-5be4-b9e4-cfdba6774d6d",
+      "naziv": {
+        "sr": "Važeći pasoš"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi važeći pasoš."
+      },
+      "podroben_opis": {
+        "sr": "Ako ti treba novi pasoš, obrati se nadležnom organu svoje države. Način predaje i posebne uslove važenja proveri u uputstvu za korak.",
+        "_meta": {
+          "slug": "passport",
+          "type": "licni_dokument"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Organ tvoje države zadužen za izdavanje pasoša"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 2
+    },
+    "national-identity-card": {
+      "id": "4971891d-f595-50ea-b39c-5dace08e7a63",
+      "naziv": {
+        "sr": "Lična karta"
+      },
+      "kratek_opis": {
+        "sr": "Ličnom kartom možeš da dokažeš identitet."
+      },
+      "podroben_opis": {
+        "sr": "Ličnu kartu izdaje nadležni organ države koja ti izdaje dokument.",
+        "_meta": {
+          "slug": "national-identity-card",
+          "type": "licni_dokument"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Organ tvoje države zadužen za izdavanje lične karte"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 3
+    },
+    "tax-number-power-of-attorney": {
+      "id": "786fe38d-73f5-5a5a-a7af-5ca9873cec14",
+      "naziv": {
+        "sr": "Punomoćje za podnošenje DR-02"
+      },
+      "kratek_opis": {
+        "sr": "Ovlasti osobu koja predaje prijavu u tvoje ime."
+      },
+      "podroben_opis": {
+        "sr": "U punomoćju navedi koga ovlašćuješ i da ovlašćenje obuhvata podnošenje prijave za dodelu poreskog broja.",
+        "_meta": {
+          "slug": "tax-number-power-of-attorney",
+          "type": "ostalo"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Podnosilac prijave"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 4
+    },
+    "study-admission": {
+      "id": "00562d55-4fc6-538d-b842-54352189c8f0",
+      "naziv": {
+        "sr": "Potvrda o upisu ili odgovarajući dokaz o prijemu"
+      },
+      "kratek_opis": {
+        "sr": "Od ustanove traži potrdilo o vpisu ili drugi dokaz o prijemu koji odgovara tvom programu."
+      },
+      "podroben_opis": {
+        "sr": "Za redovne studije obrati se studentskoj službi ustanove. Za razmenu ili obuku traži dokaz od ustanove ili organizacije koja vodi program. U odgovarajućim slučajevima potvrdu može izdati nadležni državni organ ili davalac stipendije.",
+        "_meta": {
+          "slug": "study-admission",
+          "type": "potvrda"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Obrazovna ustanova ili drugi nadležni izdavalac za tvoj program"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 5
+    },
+    "foreign-tax-residency-certificate": {
+      "id": "49348889-493a-5b67-bc74-b518a73a67be",
+      "naziv": {
+        "sr": "Potvrda o stranoj poreskoj rezidentnosti"
+      },
+      "kratek_opis": {
+        "sr": "Zatraži potvrdu države u kojoj si poreski rezident."
+      },
+      "podroben_opis": {
+        "sr": "Obrati se nadležnom organu države poreske rezidentnosti za potvrdu o svom statusu.",
+        "_meta": {
+          "slug": "foreign-tax-residency-certificate",
+          "type": "potvrda"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Nadležni organ države poreske rezidentnosti"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 6
+    },
+    "foreign-tax-id-evidence": {
+      "id": "e0ade16c-7ed4-5662-856e-6a51d5730560",
+      "naziv": {
+        "sr": "Dokaz o poreskom broju u državi rezidentnosti"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi ispravu na kojoj je vidljiv tvoj poreski identifikacioni broj."
+      },
+      "podroben_opis": {
+        "sr": "Koristi dokument na kojem je naveden identifikacioni broj koji koristiš za poreske svrhe. Ako nemaš dokument, obrati se nadležnom organu u državi poreske rezidentnosti.",
+        "_meta": {
+          "slug": "foreign-tax-id-evidence",
+          "type": "ostalo"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Nadležni organ države poreske rezidentnosti"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 7
+    },
+    "temporary-address-registration-certificate": {
+      "id": "3cce36db-31f0-5bd6-8c5e-84aadb0f54ce",
+      "naziv": {
+        "sr": "Potvrda o prijavi ili odjavi privremenog prebivališta"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi potvrdu koja dokazuje prijavu ili odjavu privremene adrese."
+      },
+      "podroben_opis": {
+        "sr": "Potvrdu zatraži od organa koji je evidentirao prijavu ili odjavu privremenog prebivališta.",
+        "_meta": {
+          "slug": "temporary-address-registration-certificate",
+          "type": "potvrda"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Organ nadležan za evidenciju privremenog prebivališta"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 8
+    },
+    "slovenian-tax-number-certificate": {
+      "id": "be1abfd7-4194-5d40-8932-b1041d1b4f8c",
+      "naziv": {
+        "sr": "Potrdilo o dodeljeni davčni številki"
+      },
+      "kratek_opis": {
+        "sr": "Potvrda FURS-a na kojoj se nalazi dodeljeni slovenački poreski broj."
+      },
+      "podroben_opis": {
+        "sr": "Potvrda se po pravilu dostavlja poštom. Proveri lične podatke i sačuvaj potvrdu.",
+        "_meta": {
+          "slug": "slovenian-tax-number-certificate",
+          "type": "potvrda"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Finančna uprava Republike Slovenije (FURS)"
+      },
+      "obrazec_url": null
+    }
+  },
+  "naziv": {
+    "sr": "Dobijanje slovenačkog poreskog broja"
+  },
+  "opis": {
+    "sr": "Proveri da li ti je davčna številka već dodeljena i saznaj kako da podneseš DR-02 za prvi upis u poreski registar.",
+    "_meta": {
+      "target": "ALL",
+      "status": "published"
+    }
+  },
+  "vrstni_red": 2,
+  "steps": [
+    {
+      "id": "8146d9b8-760b-564b-b931-34e1a0f1492d",
+      "vrstni_red": 1,
+      "naziv": {
+        "sr": "Proveri da li ti treba prvi upis"
+      },
+      "opis": {
+        "sr": "## Šta prvo proveravaš?\n\n- Ako već imaš slovenačku davčnu številku, koristi isti broj. Ako ga ne znaš, obrati se FURS-u.\n- Ako imaš prijavljeno prebivalište u Sloveniji, FURS vrši upis po službenoj dužnosti.\n- Bez prijavljenog prebivališta, predaj DR-02 ako ti treba prvi upis. Navedi stvarni razlog.\n\n## Na koji rok da paziš?\n\n- Ako nemaš prijavljeno prebivalište, prijavi se pre prve isplate oporezivog prihoda ili pre prvog sticanja oporezive imovine.\n- Ako FURS traži dopunu za službeni upis, dostavi je u roku od 8 dana od prijema poziva.",
+        "_meta": {
+          "slug": "check-tax-registration",
+          "summary": {
+            "sr": "Proveri imaš li slovenački poreski broj i da li treba da predaš DR-02."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "FURS – Pridobitev davčne številke za tujca",
+              "url": "https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/pridobitev_davcne_stevilke_za_tujca/"
+            },
+            {
+              "title": "FURS – Sem tuj študent in opravljam študentsko delo v Sloveniji",
+              "url": "https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/sem_tuj_student_in_opravljam_studentsko_delo_v_sloveniji/"
+            },
+            {
+              "title": "PISRS – Zakon o finančni upravi (ZFU), čl. 51",
+              "url": "https://pisrs.si/api/datoteke/integracije/416573011#page=25"
+            },
+            {
+              "title": "eDavki – Navodilo za izpolnjevanje obrazca DR-02",
+              "url": "https://edavki.durs.si/OpenPortal/Dokumenti/dr_02.n.sl.pdf"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Šta prvo proveravaš?",
+                "markdown": "- Ako već imaš slovenačku davčnu številku, koristi isti broj. Ako ga ne znaš, obrati se FURS-u.\n- Ako imaš prijavljeno prebivalište u Sloveniji, FURS vrši upis po službenoj dužnosti.\n- Bez prijavljenog prebivališta, predaj DR-02 ako ti treba prvi upis. Navedi stvarni razlog.",
+                "type": "actions",
+                "items": [
+                  "Ako već imaš slovenačku davčnu številku, koristi isti broj. Ako ga ne znaš, obrati se FURS-u.",
+                  "Ako imaš prijavljeno prebivalište u Sloveniji, FURS vrši upis po službenoj dužnosti.",
+                  "Bez prijavljenog prebivališta, predaj DR-02 ako ti treba prvi upis. Navedi stvarni razlog."
+                ]
+              },
+              {
+                "title": "Na koji rok da paziš?",
+                "markdown": "- Ako nemaš prijavljeno prebivalište, prijavi se pre prve isplate oporezivog prihoda ili pre prvog sticanja oporezive imovine.\n- Ako FURS traži dopunu za službeni upis, dostavi je u roku od 8 dana od prijema poziva.",
+                "type": "deadline",
+                "items": [
+                  "Ako nemaš prijavljeno prebivalište, prijavi se pre prve isplate oporezivog prihoda ili pre prvog sticanja oporezive imovine.",
+                  "Ako FURS traži dopunu za službeni upis, dostavi je u roku od 8 dana od prijema poziva."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "a348c599-bd16-5b51-98c6-e476bf2fed8d",
+      "vrstni_red": 2,
+      "naziv": {
+        "sr": "Popuni DR-02 i pripremi priloge"
+      },
+      "opis": {
+        "sr": "## Šta treba da uradiš?\n\n- Preuzmi DR-02 iz checkliste i popuni ga čitljivo, velikim štampanim slovima.\n- Upiši lične podatke, stalnu adresu i podatke o poreskoj rezidentnosti.\n- Ako nemaš prijavljeno prebivalište u Sloveniji, navedi razlog u rubrici Razlog vpisa.\n- Potpiši obrazac i pripremi pasoš ili ličnu kartu i dokaze za podatke koje prijavljuješ.\n\n## Na šta da obratiš pažnju?\n\n- Pri prvom upisu ostavi polje Davčna številka prazno.\n- Ako zahtev predaje punomoćnik, pripremi i punomoćje.",
+        "_meta": {
+          "slug": "prepare-dr-02",
+          "summary": {
+            "sr": "Popuni prijavu i pripremi jednu identifikacionu ispravu i dokaze za podatke koje prijavljuješ."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "eDavki – Obrazec DR-02",
+              "url": "https://edavki.durs.si/OpenPortal/Dokumenti/dr_02.i.sl.pdf"
+            },
+            {
+              "title": "eDavki – Navodilo za izpolnjevanje obrazca DR-02",
+              "url": "https://edavki.durs.si/OpenPortal/Dokumenti/dr_02.n.sl.pdf"
+            },
+            {
+              "title": "FURS – Pridobitev davčne številke za tujca",
+              "url": "https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/pridobitev_davcne_stevilke_za_tujca/"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "tax-number-form-dr-02",
+              "roles": [
+                "potreban",
+                "za_preuzimanje"
+              ],
+              "requirement": "required",
+              "condition": null
+            },
+            {
+              "slug": "passport",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ako za identifikaciju koristiš pasoš, dovoljan je pasoš. Ponesi original za ličnu predaju ili pripremi kopiju za poštu ili punomoćnika."
+              }
+            },
+            {
+              "slug": "national-identity-card",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ako za identifikaciju koristiš ličnu kartu, dovoljna je lična karta. Ponesi original za ličnu predaju ili pripremi kopiju za poštu ili punomoćnika."
+              }
+            },
+            {
+              "slug": "tax-number-power-of-attorney",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Priloži ako punomoćnik podnosi prijavu u tvoje ime."
+              }
+            },
+            {
+              "slug": "study-admission",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ako prijavljuješ status studenta ili učenika i FURS ne može službeno da pribavi podatak, priloži potvrdu koja dokazuje taj status."
+              }
+            },
+            {
+              "slug": "foreign-tax-residency-certificate",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Priloži ako prijavljuješ stranu poresku rezidentnost koju FURS ne može službeno da utvrdi."
+              }
+            },
+            {
+              "slug": "foreign-tax-id-evidence",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Priloži ako prijavljuješ broj iz države poreske rezidentnosti i FURS ne može službeno da pribavi podatak."
+              }
+            },
+            {
+              "slug": "temporary-address-registration-certificate",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Priloži ako prijavljuješ podatak o privremenom prebivalištu koji FURS ne može da pribavi službeno."
+              }
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Šta treba da uradiš?",
+                "markdown": "- Preuzmi DR-02 iz checkliste i popuni ga čitljivo, velikim štampanim slovima.\n- Upiši lične podatke, stalnu adresu i podatke o poreskoj rezidentnosti.\n- Ako nemaš prijavljeno prebivalište u Sloveniji, navedi razlog u rubrici Razlog vpisa.\n- Potpiši obrazac i pripremi pasoš ili ličnu kartu i dokaze za podatke koje prijavljuješ.",
+                "type": "actions",
+                "items": [
+                  "Preuzmi DR-02 iz checkliste i popuni ga čitljivo, velikim štampanim slovima.",
+                  "Upiši lične podatke, stalnu adresu i podatke o poreskoj rezidentnosti.",
+                  "Ako nemaš prijavljeno prebivalište u Sloveniji, navedi razlog u rubrici Razlog vpisa.",
+                  "Potpiši obrazac i pripremi pasoš ili ličnu kartu i dokaze za podatke koje prijavljuješ."
+                ]
+              },
+              {
+                "title": "Na šta da obratiš pažnju?",
+                "markdown": "- Pri prvom upisu ostavi polje Davčna številka prazno.\n- Ako zahtev predaje punomoćnik, pripremi i punomoćje.",
+                "type": "warning",
+                "items": [
+                  "Pri prvom upisu ostavi polje Davčna številka prazno.",
+                  "Ako zahtev predaje punomoćnik, pripremi i punomoćje."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "bd423ee2-fd2c-5933-a300-f4438f6e42ef",
+      "vrstni_red": 3,
+      "naziv": {
+        "sr": "Predaj prijavu FURS-u"
+      },
+      "opis": {
+        "sr": "## Kako predaješ DR-02?\n\n- Lično: ponesi potpisan DR-02, original pasoša ili lične karte i priloge.\n- Poštom: pošalji potpisan DR-02, kopiju identifikacione isprave i priloge.\n- Preko punomoćnika: daj mu DR-02, punomoćje, kopiju svoje isprave i priloge.\n\n## Gde predaješ zahtev?\n\n- Izaberi finansijsku ispostavu FURS-a, osim Generalni finančni urad i Posebni finančni urad.\n\n## Koliko košta?\n\n- Za prijavu se ne plaća upravna taksa.",
+        "_meta": {
+          "slug": "submit-dr-02",
+          "summary": {
+            "sr": "Predaj DR-02 i priloge lično, poštom ili preko punomoćnika."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "FURS – Pridobitev davčne številke za tujca",
+              "url": "https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/pridobitev_davcne_stevilke_za_tujca/"
+            },
+            {
+              "title": "FURS – Finančni uradi",
+              "url": "https://www.fu.gov.si/kontakti/kontaktni_center_furs/#c6535"
+            },
+            {
+              "title": "eDavki – Načini predaje i taksa za DR-02",
+              "url": "https://edavki.durs.si/EdavkiPortal/OpenPortal/CommonPages/Opdynp/PageD.aspx?category=davcni_register_fo"
+            },
+            {
+              "title": "eDavki – Navodilo za izpolnjevanje obrazca DR-02",
+              "url": "https://edavki.durs.si/OpenPortal/Dokumenti/dr_02.n.sl.pdf"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Kako predaješ DR-02?",
+                "markdown": "- Lično: ponesi potpisan DR-02, original pasoša ili lične karte i priloge.\n- Poštom: pošalji potpisan DR-02, kopiju identifikacione isprave i priloge.\n- Preko punomoćnika: daj mu DR-02, punomoćje, kopiju svoje isprave i priloge.",
+                "type": "actions",
+                "items": [
+                  "Lično: ponesi potpisan DR-02, original pasoša ili lične karte i priloge.",
+                  "Poštom: pošalji potpisan DR-02, kopiju identifikacione isprave i priloge.",
+                  "Preko punomoćnika: daj mu DR-02, punomoćje, kopiju svoje isprave i priloge."
+                ]
+              },
+              {
+                "title": "Gde predaješ zahtev?",
+                "markdown": "- Izaberi finansijsku ispostavu FURS-a, osim Generalni finančni urad i Posebni finančni urad.",
+                "type": "location",
+                "items": [
+                  "Izaberi finansijsku ispostavu FURS-a, osim Generalni finančni urad i Posebni finančni urad."
+                ]
+              },
+              {
+                "title": "Koliko košta?",
+                "markdown": "- Za prijavu se ne plaća upravna taksa.",
+                "type": "fees",
+                "items": [
+                  "Za prijavu se ne plaća upravna taksa."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "f83211e3-bd72-5909-a3c0-6930e609f082",
+      "vrstni_red": 4,
+      "naziv": {
+        "sr": "Primi potvrdu o poreskom broju"
+      },
+      "opis": {
+        "sr": "## Šta treba da uradiš?\n\n- Prati poštu. Ako FURS zatraži dopunu, odgovori prema uputstvu iz poziva.\n- Proveri podatke na potvrdi Potrdilo o dodeljeni davčni številki i sačuvaj je.\n\n## Kada stiže potvrda?\n\n- U roku od 8 dana od prijema potpune prijave, po pravilu poštom.\n- Promene koje FURS ne pribavlja službeno prijavi u roku od 8 dana od nastanka.",
+        "_meta": {
+          "slug": "receive-tax-number",
+          "summary": {
+            "sr": "Prati poštu i sačuvaj potvrdu FURS-a sa dodeljenim brojem."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "FURS – Pridobitev davčne številke za tujca",
+              "url": "https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/pridobitev_davcne_stevilke_za_tujca/"
+            },
+            {
+              "title": "PISRS – Pravilnik o vodenju in vzdrževanju davčnega registra, čl. 12 i 13",
+              "url": "https://pisrs.si/api/datoteke/integracije/351887951#page=4"
+            },
+            {
+              "title": "eDavki – Prijava promena u poreskom registru",
+              "url": "https://edavki.durs.si/EdavkiPortal/OpenPortal/CommonPages/Opdynp/PageD.aspx?category=davcni_register_fo"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "slovenian-tax-number-certificate",
+              "roles": [
+                "dobijate"
+              ],
+              "requirement": "required",
+              "condition": null
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Šta treba da uradiš?",
+                "markdown": "- Prati poštu. Ako FURS zatraži dopunu, odgovori prema uputstvu iz poziva.\n- Proveri podatke na potvrdi Potrdilo o dodeljeni davčni številki i sačuvaj je.",
+                "type": "actions",
+                "items": [
+                  "Prati poštu. Ako FURS zatraži dopunu, odgovori prema uputstvu iz poziva.",
+                  "Proveri podatke na potvrdi Potrdilo o dodeljeni davčni številki i sačuvaj je."
+                ]
+              },
+              {
+                "title": "Kada stiže potvrda?",
+                "markdown": "- U roku od 8 dana od prijema potpune prijave, po pravilu poštom.\n- Promene koje FURS ne pribavlja službeno prijavi u roku od 8 dana od nastanka.",
+                "type": "deadline",
+                "items": [
+                  "U roku od 8 dana od prijema potpune prijave, po pravilu poštom.",
+                  "Promene koje FURS ne pribavlja službeno prijavi u roku od 8 dana od nastanka."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "ALL"
+    }
+  ]
+}'::jsonb;
+    process_id uuid;
+    step record;
+    doc record;
+    doc_id uuid;
+    link jsonb;
+    document_ids jsonb := '{}';
+begin
+    insert into public.postopki as p (koda, naziv, opis, vrstni_red, ciljna_skupina, drzava_koda, aktiven)
+    values (content->>'koda', content->'naziv', content->'opis', (content->>'vrstni_red')::integer,
+            content->>'ciljna_skupina', content->>'drzava_koda', true)
+    on conflict (koda) do update
+        set naziv = p.naziv || excluded.naziv, opis = p.opis || excluded.opis,
+            vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina,
+            drzava_koda = excluded.drzava_koda, aktiven = true
+    returning id into process_id;
+
+    -- Never mix an unrelated demo or a renamed step with an existing user's guide.
+    if exists (
+        select 1 from public.koraki k where k.postopek_id = process_id
+        and not exists (select 1 from jsonb_array_elements(content->'steps') s
+                        where (s->>'id')::uuid = k.id)
+    ) then
+        raise exception 'Unmanaged steps in %. Review existing data before importing.', content->>'koda';
+    end if;
+
+    -- Resolve old step-scoped UUIDs by slug. New documents have a shared, step-independent UUID.
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := coalesce(
+            (select d.id from public.dokumenti d where d.podroben_opis#>>'{_meta,slug}' = doc.key),
+            (doc.value->>'id')::uuid
+        );
+        document_ids := document_ids || jsonb_build_object(doc.key, doc_id);
+    end loop;
+    if exists (
+        select 1 from public.postopek_dokumenti pd
+        where pd.postopek_id = process_id
+          and not exists (select 1 from jsonb_each_text(document_ids) item where item.value::uuid = pd.dokument_id)
+    ) then
+        raise exception 'Unmanaged documents in %. Review existing links before importing.', content->>'koda';
+    end if;
+
+    -- Clear positions first so checklist items can swap places without a uniqueness conflict.
+    update public.postopek_dokumenti set polozaj_na_seznamu = null where postopek_id = process_id;
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := (document_ids->>doc.key)::uuid;
+        insert into public.dokumenti as d
+            (id, naziv, kratek_opis, podroben_opis, pristojna_ustanova, obrazec_url)
+        values (doc_id, doc.value->'naziv', doc.value->'kratek_opis', doc.value->'podroben_opis',
+                doc.value->'pristojna_ustanova', doc.value->>'obrazec_url')
+        on conflict (id) do update
+            set naziv = d.naziv || excluded.naziv, kratek_opis = d.kratek_opis || excluded.kratek_opis,
+                podroben_opis = d.podroben_opis || excluded.podroben_opis,
+                pristojna_ustanova = d.pristojna_ustanova || excluded.pristojna_ustanova,
+                obrazec_url = excluded.obrazec_url
+            where d.podroben_opis#>>'{_meta,slug}' = doc.key;
+        if not found then
+            raise exception 'Conflicting document ID for %', doc.key;
+        end if;
+        insert into public.postopek_dokumenti (postopek_id, dokument_id, polozaj_na_seznamu)
+        values (process_id, doc_id, (doc.value->>'polozaj_na_seznamu')::smallint)
+        on conflict (postopek_id, dokument_id) do update
+            set polozaj_na_seznamu = excluded.polozaj_na_seznamu;
+    end loop;
+
+    for step in select * from jsonb_to_recordset(content->'steps')
+        as data(id uuid, naziv jsonb, opis jsonb, vrstni_red integer, ciljna_skupina text)
+    loop
+        insert into public.koraki as k (id, postopek_id, naziv, opis, vrstni_red, ciljna_skupina)
+        values (step.id, process_id, step.naziv, step.opis, step.vrstni_red, step.ciljna_skupina)
+        on conflict (id) do update
+            set naziv = k.naziv || excluded.naziv, opis = k.opis || excluded.opis,
+                vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina
+            where k.postopek_id = process_id;
+        if not found then
+            raise exception 'Step % belongs to another process', step.id;
+        end if;
+
+        -- Replace only this step's role links, including placeholder roles from the catalog migration.
+        delete from public.korak_dokumenti where postopek_id = process_id and korak_id = step.id;
+        for link in select value from jsonb_array_elements(step.opis#>'{_meta,documents}')
+        loop
+            insert into public.korak_dokumenti (postopek_id, korak_id, dokument_id, vloga, obvezen)
+            select process_id, step.id, (document_ids->>(link->>'slug'))::uuid, role, link->>'requirement' = 'required'
+            from jsonb_array_elements_text(link->'roles') as roles(role);
+        end loop;
+    end loop;
+end
+$import$;
+
+-- Guide: prijava_zacasnega_prebivalisca
+-- Imports one validated guide atomically. Generated seed data comes from process.json and Markdown.
+-- Used by the AuslenderSI Python importer and local Supabase initialization.
+do $import$
+declare
+    content jsonb := '{
+  "koda": "prijava_zacasnega_prebivalisca",
+  "ciljna_skupina": "ALL",
+  "drzava_koda": null,
+  "documents": {
+    "right-to-reside-at-address": {
+      "id": "8c533c0a-1f50-5038-8599-cc9d06316000",
+      "naziv": {
+        "sr": "Dokaz o pravu stanovanja na adresi"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi dokaz da imaš pravo da boraviš na adresi koju prijavljuješ."
+      },
+      "podroben_opis": {
+        "sr": "Primeri su ugovor o zakupu ili podzakupu i saglasnost vlasnika. U zavisnosti od smeštaja, traži odgovarajući dokaz od vlasnika ili pružaoca smeštaja.",
+        "_meta": {
+          "slug": "right-to-reside-at-address",
+          "type": "ostalo"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Vlasnik ili pružalac smeštaja, prema vrsti dokaza"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 1
+    },
+    "passport": {
+      "id": "3a80059b-4c17-5be4-b9e4-cfdba6774d6d",
+      "naziv": {
+        "sr": "Važeći pasoš"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi važeći pasoš."
+      },
+      "podroben_opis": {
+        "sr": "Ako ti treba novi pasoš, obrati se nadležnom organu svoje države. Način predaje i posebne uslove važenja proveri u uputstvu za korak.",
+        "_meta": {
+          "slug": "passport",
+          "type": "licni_dokument"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Organ tvoje države zadužen za izdavanje pasoša"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 2
+    },
+    "national-identity-card": {
+      "id": "4971891d-f595-50ea-b39c-5dace08e7a63",
+      "naziv": {
+        "sr": "Lična karta"
+      },
+      "kratek_opis": {
+        "sr": "Ličnom kartom možeš da dokažeš identitet."
+      },
+      "podroben_opis": {
+        "sr": "Ličnu kartu izdaje nadležni organ države koja ti izdaje dokument.",
+        "_meta": {
+          "slug": "national-identity-card",
+          "type": "licni_dokument"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Organ tvoje države zadužen za izdavanje lične karte"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 3
+    },
+    "temporary-address-power-of-attorney": {
+      "id": "63ccb865-aad8-57db-9a94-1d545ab00013",
+      "naziv": {
+        "sr": "Pisano punomoćje za prijavu adrese"
+      },
+      "kratek_opis": {
+        "sr": "Potrebno ako ovlastiš drugu osobu da prijavi tvoju adresu."
+      },
+      "podroben_opis": {
+        "sr": "Daj potpisano punomoćje osobi koja podnosi prijavu u tvoje ime. Ona ga prilaže uz prijavu.",
+        "_meta": {
+          "slug": "temporary-address-power-of-attorney",
+          "type": "ostalo"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Osoba koja daje punomoćje"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 4
+    },
+    "temporary-address-registration-form": {
+      "id": "957d8419-76e7-5d13-ba66-9e810cbc6a24",
+      "naziv": {
+        "sr": "Vloga za prijavo začasnega prebivališča (DOCX)"
+      },
+      "kratek_opis": {
+        "sr": "Opcioni obrazac za prijavu privremene adrese."
+      },
+      "podroben_opis": {
+        "sr": "U delu NASLOV PRIJAVE upiši opštinu (Občina), naselje, ulicu, kućni broj (Hišna številka) i broj stana (Številka stanovanja) ako postoji. U Kontaktni podatki navedi kontakt za dopunu. Odeljak 1.A služi za prijavu druge osobe ili maloletnog deteta.",
+        "_meta": {
+          "slug": "temporary-address-registration-form",
+          "type": "obrazac"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "eUprava"
+      },
+      "obrazec_url": "https://e-uprava.gov.si/.download/vloge/datoteka?file=22114"
+    },
+    "temporary-address-registration-certificate": {
+      "id": "3cce36db-31f0-5bd6-8c5e-84aadb0f54ce",
+      "naziv": {
+        "sr": "Potvrda o prijavi ili odjavi privremenog prebivališta"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi potvrdu koja dokazuje prijavu ili odjavu privremene adrese."
+      },
+      "podroben_opis": {
+        "sr": "Potvrdu zatraži od organa koji je evidentirao prijavu ili odjavu privremenog prebivališta.",
+        "_meta": {
+          "slug": "temporary-address-registration-certificate",
+          "type": "potvrda"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Organ nadležan za evidenciju privremenog prebivališta"
+      },
+      "obrazec_url": null
+    }
+  },
+  "naziv": {
+    "sr": "Prijava privremenog prebivališta u Sloveniji",
+    "sl": "Prijava začasnega prebivališča",
+    "en": "Registering a temporary address in Slovenia"
+  },
+  "opis": {
+    "sr": "Proveri ko prijavljuje tvoju adresu, koje dokaze pripremaš i kada ističe rok za prijavu.",
+    "_meta": {
+      "target": "ALL",
+      "status": "published"
+    }
+  },
+  "vrstni_red": 3,
+  "steps": [
+    {
+      "id": "31c6063f-b648-5d8e-982d-b519dd1ba4ac",
+      "vrstni_red": 1,
+      "naziv": {
+        "sr": "Proveri ko prijavljuje adresu"
+      },
+      "opis": {
+        "sr": "## Ko podnosi prijavu?\n\n- Ovaj vodič je za studente sa dozvolom za privremeni boravak, potvrdom o prijavi boravka ili dugoročnom vizom.\n- Ako u studentskom domu boraviš duže od 7 dana, proveri sa upravom doma da li je podnela prijavu.\n- U privatnom stanu obično prijavljuješ adresu sam, osim ako je za to zadužen registrovani pružalac smeštaja.\n\n## Od kada teče rok?\n\n- Ako već imaš dokument o boravku, rok je 8 dana od useljenja.\n- Ako već živiš na adresi, rok je 8 dana od uručenja dokumenta.\n- Ako te smeštaj vodi kao gosta, obavesti ga o uručenju dokumenta u roku od 3 dana.",
+        "_meta": {
+          "slug": "check-registration-duty",
+          "summary": {
+            "sr": "Rok zavisi od datuma useljenja i od toga kada ti je uručen dokument o boravku."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "GOV.SI – Prebivališče",
+              "url": "https://www.gov.si/teme/prebivalisce/"
+            },
+            {
+              "title": "eUprava – Prijava, odjava začasnega prebivališča",
+              "url": "https://e-uprava.gov.si/si/podrocja/osebni-dokumenti-potrdila-selitev/selitev-prijava-odjava-prebivalisca/prijava-odjava-zacasnega-prebivalisca-zacasnega-naslova-v-tujini.html?lang=si"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Ko podnosi prijavu?",
+                "markdown": "- Ovaj vodič je za studente sa dozvolom za privremeni boravak, potvrdom o prijavi boravka ili dugoročnom vizom.\n- Ako u studentskom domu boraviš duže od 7 dana, proveri sa upravom doma da li je podnela prijavu.\n- U privatnom stanu obično prijavljuješ adresu sam, osim ako je za to zadužen registrovani pružalac smeštaja.",
+                "type": "eligibility",
+                "items": [
+                  "Ovaj vodič je za studente sa dozvolom za privremeni boravak, potvrdom o prijavi boravka ili dugoročnom vizom.",
+                  "Ako u studentskom domu boraviš duže od 7 dana, proveri sa upravom doma da li je podnela prijavu.",
+                  "U privatnom stanu obično prijavljuješ adresu sam, osim ako je za to zadužen registrovani pružalac smeštaja."
+                ]
+              },
+              {
+                "title": "Od kada teče rok?",
+                "markdown": "- Ako već imaš dokument o boravku, rok je 8 dana od useljenja.\n- Ako već živiš na adresi, rok je 8 dana od uručenja dokumenta.\n- Ako te smeštaj vodi kao gosta, obavesti ga o uručenju dokumenta u roku od 3 dana.",
+                "type": "deadline",
+                "items": [
+                  "Ako već imaš dokument o boravku, rok je 8 dana od useljenja.",
+                  "Ako već živiš na adresi, rok je 8 dana od uručenja dokumenta.",
+                  "Ako te smeštaj vodi kao gosta, obavesti ga o uručenju dokumenta u roku od 3 dana."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "83bdf46f-99ff-5c86-a512-c118c0317b9e",
+      "vrstni_red": 2,
+      "naziv": {
+        "sr": "Pripremi dokaz o pravu stanovanja"
+      },
+      "opis": {
+        "sr": "## Ako prijavljuješ adresu sam\n\n- Pripremi jedan dokaz, na primer ugovor o zakupu ili podzakupu, ili saglasnost vlasnika ili jednog suvlasnika.\n- Ako te roditelji i nakon punoletstva moraju izdržavati i prijavljuješ se na njihovoj adresi, ovaj dokaz se ne traži.\n- Ako druga osoba prijavljuje adresu u tvoje ime, daj joj pisano punomoćje.\n\n## Ako te prijavljuje dom\n\n- Pokaži jednu važeću identifikacionu ispravu.\n- Daj domu ime, prezime, državljanstvo, EMŠO i podatak o važenju dokumenta o boravku.",
+        "_meta": {
+          "slug": "prepare-address-proof",
+          "summary": {
+            "sr": "Izaberi dokumentaciju prema tome ko podnosi prijavu."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "GOV.SI – Prebivališče",
+              "url": "https://www.gov.si/teme/prebivalisce/"
+            },
+            {
+              "title": "eUprava – Prijava ali odjava začasnega prebivališča",
+              "url": "https://e-uprava.gov.si/si/podrocja/vloge/vloga.html?id=6985&lang=si"
+            },
+            {
+              "title": "Vloga za prijavo začasnega prebivališča (DOCX)",
+              "url": "https://e-uprava.gov.si/.download/vloge/datoteka?file=22114"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "right-to-reside-at-address",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Prilažeš kada samostalno prijavljuješ adresu i za tebe ne važi zakonski izuzetak."
+              }
+            },
+            {
+              "slug": "passport",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ako te prijavljuje dom i za identifikaciju koristiš pasoš, pokaži ga na uvid."
+              }
+            },
+            {
+              "slug": "national-identity-card",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ako te prijavljuje dom i identifikuješ se ličnom kartom, pokaži je umesto pasoša."
+              }
+            },
+            {
+              "slug": "temporary-address-power-of-attorney",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Kada tvoj zahtev podnosi punomoćnik."
+              }
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Ako prijavljuješ adresu sam",
+                "markdown": "- Pripremi jedan dokaz, na primer ugovor o zakupu ili podzakupu, ili saglasnost vlasnika ili jednog suvlasnika.\n- Ako te roditelji i nakon punoletstva moraju izdržavati i prijavljuješ se na njihovoj adresi, ovaj dokaz se ne traži.\n- Ako druga osoba prijavljuje adresu u tvoje ime, daj joj pisano punomoćje.",
+                "type": "actions",
+                "items": [
+                  "Pripremi jedan dokaz, na primer ugovor o zakupu ili podzakupu, ili saglasnost vlasnika ili jednog suvlasnika.",
+                  "Ako te roditelji i nakon punoletstva moraju izdržavati i prijavljuješ se na njihovoj adresi, ovaj dokaz se ne traži.",
+                  "Ako druga osoba prijavljuje adresu u tvoje ime, daj joj pisano punomoćje."
+                ]
+              },
+              {
+                "title": "Ako te prijavljuje dom",
+                "markdown": "- Pokaži jednu važeću identifikacionu ispravu.\n- Daj domu ime, prezime, državljanstvo, EMŠO i podatak o važenju dokumenta o boravku.",
+                "type": "actions",
+                "items": [
+                  "Pokaži jednu važeću identifikacionu ispravu.",
+                  "Daj domu ime, prezime, državljanstvo, EMŠO i podatak o važenju dokumenta o boravku."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "3ffde704-397f-595c-a983-a299d7274254",
+      "vrstni_red": 3,
+      "naziv": {
+        "sr": "Podnesi prijavu ili proveri predaju preko doma"
+      },
+      "opis": {
+        "sr": "## Kako popunjavaš prijavu?\n\n- Obrazac je opcionalan. Za sebe upiši Ime, Priimek i EMŠO ali dat. roj. (EMŠO ili datum rođenja). Odeljak 1.A preskoči.\n- Prepiši adresu iz ugovora ili saglasnosti, uključujući broj stana ako postoji.\n- Naslov za vročanje v RS može biti samo prijavljena stalna ili privremena adresa u Sloveniji.\n\n## Kako predaješ prijavu?\n\n- Lično u bilo kojoj upravnoj jedinici (upravna enota) ili preko eUprave uz elektronsku prijavu i potpis.\n- Za poštu upiši mesto i datum, potpiši prijavu i pošalji je s prilozima. Sken možeš poslati i mejlom izabranoj upravnoj jedinici.\n\n## Troškovi\n\n- Prijava je besplatna.",
+        "_meta": {
+          "slug": "submit-address-registration",
+          "summary": {
+            "sr": "Ako te dom već prijavljuje, proveri predaju kod uprave doma i pređi na poslednji korak."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "eUprava – Prijava ali odjava začasnega prebivališča",
+              "url": "https://e-uprava.gov.si/si/podrocja/vloge/vloga.html?id=6985&lang=si"
+            },
+            {
+              "title": "Vloga za prijavo začasnega prebivališča (DOCX)",
+              "url": "https://e-uprava.gov.si/.download/vloge/datoteka?file=22114"
+            },
+            {
+              "title": "eUprava – Prijava, odjava začasnega prebivališča",
+              "url": "https://e-uprava.gov.si/si/podrocja/osebni-dokumenti-potrdila-selitev/selitev-prijava-odjava-prebivalisca/prijava-odjava-zacasnega-prebivalisca-zacasnega-naslova-v-tujini.html?lang=si"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "temporary-address-registration-form",
+              "roles": [
+                "za_preuzimanje"
+              ],
+              "requirement": "optional",
+              "condition": null
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Kako popunjavaš prijavu?",
+                "markdown": "- Obrazac je opcionalan. Za sebe upiši Ime, Priimek i EMŠO ali dat. roj. (EMŠO ili datum rođenja). Odeljak 1.A preskoči.\n- Prepiši adresu iz ugovora ili saglasnosti, uključujući broj stana ako postoji.\n- Naslov za vročanje v RS može biti samo prijavljena stalna ili privremena adresa u Sloveniji.",
+                "type": "actions",
+                "items": [
+                  "Obrazac je opcionalan. Za sebe upiši Ime, Priimek i EMŠO ali dat. roj. (EMŠO ili datum rođenja). Odeljak 1.A preskoči.",
+                  "Prepiši adresu iz ugovora ili saglasnosti, uključujući broj stana ako postoji.",
+                  "Naslov za vročanje v RS može biti samo prijavljena stalna ili privremena adresa u Sloveniji."
+                ]
+              },
+              {
+                "title": "Kako predaješ prijavu?",
+                "markdown": "- Lično u bilo kojoj upravnoj jedinici (upravna enota) ili preko eUprave uz elektronsku prijavu i potpis.\n- Za poštu upiši mesto i datum, potpiši prijavu i pošalji je s prilozima. Sken možeš poslati i mejlom izabranoj upravnoj jedinici.",
+                "type": "location",
+                "items": [
+                  "Lično u bilo kojoj upravnoj jedinici (upravna enota) ili preko eUprave uz elektronsku prijavu i potpis.",
+                  "Za poštu upiši mesto i datum, potpiši prijavu i pošalji je s prilozima. Sken možeš poslati i mejlom izabranoj upravnoj jedinici."
+                ]
+              },
+              {
+                "title": "Troškovi",
+                "markdown": "- Prijava je besplatna.",
+                "type": "fees",
+                "items": [
+                  "Prijava je besplatna."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "92d4c24c-36a5-51a4-9a7b-3630f0da10b9",
+      "vrstni_red": 4,
+      "naziv": {
+        "sr": "Proveri prijavu i po potrebi zatraži potvrdu"
+      },
+      "opis": {
+        "sr": "## Kako proveravaš prijavu?\n\n- Ako te prijavio dom, proveri sa upravom doma da li je prijava završena.\n- Ako ti treba dokaz, zatraži Potrdilo o prebivališčih preko eUprave ili lično u upravnoj jedinici.\n\n## Koliko važi prijava?\n\n- Prijava važi do 2 godine, odnosno kraće ako ti dokument o boravku ranije ističe.",
+        "_meta": {
+          "slug": "confirm-address-registration",
+          "summary": {
+            "sr": "Proveri da li je upisana adresa na kojoj stvarno stanuješ."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "GOV.SI – Prebivališče",
+              "url": "https://www.gov.si/teme/prebivalisce/"
+            },
+            {
+              "title": "eUprava – Potrdilo o prebivališčih",
+              "url": "https://e-uprava.gov.si/si/podrocja/osebni-dokumenti-potrdila-selitev/potrdila-izpiski/potrdilo-o-prebivaliscu.html?lang=si"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "temporary-address-registration-certificate",
+              "roles": [
+                "dobijate"
+              ],
+              "requirement": "optional",
+              "condition": null
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Kako proveravaš prijavu?",
+                "markdown": "- Ako te prijavio dom, proveri sa upravom doma da li je prijava završena.\n- Ako ti treba dokaz, zatraži Potrdilo o prebivališčih preko eUprave ili lično u upravnoj jedinici.",
+                "type": "actions",
+                "items": [
+                  "Ako te prijavio dom, proveri sa upravom doma da li je prijava završena.",
+                  "Ako ti treba dokaz, zatraži Potrdilo o prebivališčih preko eUprave ili lično u upravnoj jedinici."
+                ]
+              },
+              {
+                "title": "Koliko važi prijava?",
+                "markdown": "- Prijava važi do 2 godine, odnosno kraće ako ti dokument o boravku ranije ističe.",
+                "type": "result",
+                "items": [
+                  "Prijava važi do 2 godine, odnosno kraće ako ti dokument o boravku ranije ističe."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "ALL"
+    }
+  ]
+}'::jsonb;
+    process_id uuid;
+    step record;
+    doc record;
+    doc_id uuid;
+    link jsonb;
+    document_ids jsonb := '{}';
+begin
+    insert into public.postopki as p (koda, naziv, opis, vrstni_red, ciljna_skupina, drzava_koda, aktiven)
+    values (content->>'koda', content->'naziv', content->'opis', (content->>'vrstni_red')::integer,
+            content->>'ciljna_skupina', content->>'drzava_koda', true)
+    on conflict (koda) do update
+        set naziv = p.naziv || excluded.naziv, opis = p.opis || excluded.opis,
+            vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina,
+            drzava_koda = excluded.drzava_koda, aktiven = true
+    returning id into process_id;
+
+    -- Never mix an unrelated demo or a renamed step with an existing user's guide.
+    if exists (
+        select 1 from public.koraki k where k.postopek_id = process_id
+        and not exists (select 1 from jsonb_array_elements(content->'steps') s
+                        where (s->>'id')::uuid = k.id)
+    ) then
+        raise exception 'Unmanaged steps in %. Review existing data before importing.', content->>'koda';
+    end if;
+
+    -- Resolve old step-scoped UUIDs by slug. New documents have a shared, step-independent UUID.
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := coalesce(
+            (select d.id from public.dokumenti d where d.podroben_opis#>>'{_meta,slug}' = doc.key),
+            (doc.value->>'id')::uuid
+        );
+        document_ids := document_ids || jsonb_build_object(doc.key, doc_id);
+    end loop;
+    if exists (
+        select 1 from public.postopek_dokumenti pd
+        where pd.postopek_id = process_id
+          and not exists (select 1 from jsonb_each_text(document_ids) item where item.value::uuid = pd.dokument_id)
+    ) then
+        raise exception 'Unmanaged documents in %. Review existing links before importing.', content->>'koda';
+    end if;
+
+    -- Clear positions first so checklist items can swap places without a uniqueness conflict.
+    update public.postopek_dokumenti set polozaj_na_seznamu = null where postopek_id = process_id;
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := (document_ids->>doc.key)::uuid;
+        insert into public.dokumenti as d
+            (id, naziv, kratek_opis, podroben_opis, pristojna_ustanova, obrazec_url)
+        values (doc_id, doc.value->'naziv', doc.value->'kratek_opis', doc.value->'podroben_opis',
+                doc.value->'pristojna_ustanova', doc.value->>'obrazec_url')
+        on conflict (id) do update
+            set naziv = d.naziv || excluded.naziv, kratek_opis = d.kratek_opis || excluded.kratek_opis,
+                podroben_opis = d.podroben_opis || excluded.podroben_opis,
+                pristojna_ustanova = d.pristojna_ustanova || excluded.pristojna_ustanova,
+                obrazec_url = excluded.obrazec_url
+            where d.podroben_opis#>>'{_meta,slug}' = doc.key;
+        if not found then
+            raise exception 'Conflicting document ID for %', doc.key;
+        end if;
+        insert into public.postopek_dokumenti (postopek_id, dokument_id, polozaj_na_seznamu)
+        values (process_id, doc_id, (doc.value->>'polozaj_na_seznamu')::smallint)
+        on conflict (postopek_id, dokument_id) do update
+            set polozaj_na_seznamu = excluded.polozaj_na_seznamu;
+    end loop;
+
+    for step in select * from jsonb_to_recordset(content->'steps')
+        as data(id uuid, naziv jsonb, opis jsonb, vrstni_red integer, ciljna_skupina text)
+    loop
+        insert into public.koraki as k (id, postopek_id, naziv, opis, vrstni_red, ciljna_skupina)
+        values (step.id, process_id, step.naziv, step.opis, step.vrstni_red, step.ciljna_skupina)
+        on conflict (id) do update
+            set naziv = k.naziv || excluded.naziv, opis = k.opis || excluded.opis,
+                vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina
+            where k.postopek_id = process_id;
+        if not found then
+            raise exception 'Step % belongs to another process', step.id;
+        end if;
+
+        -- Replace only this step's role links, including placeholder roles from the catalog migration.
+        delete from public.korak_dokumenti where postopek_id = process_id and korak_id = step.id;
+        for link in select value from jsonb_array_elements(step.opis#>'{_meta,documents}')
+        loop
+            insert into public.korak_dokumenti (postopek_id, korak_id, dokument_id, vloga, obvezen)
+            select process_id, step.id, (document_ids->>(link->>'slug'))::uuid, role, link->>'requirement' = 'required'
+            from jsonb_array_elements_text(link->'roles') as roles(role);
+        end loop;
+    end loop;
+end
+$import$;
