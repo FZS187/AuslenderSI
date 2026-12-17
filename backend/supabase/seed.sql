@@ -339,7 +339,47 @@ declare
                 "sr": "Prilažeš samo ako upravna jedinica zatraži konkretan dokaz."
               }
             }
-          ]
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Šta treba da uradiš?",
+                "markdown": "Popuni obrazac 11/1 za **izdavanje** prve dozvole za privremeni boravak radi studiranja (dovoljenje za začasno prebivanje zaradi študija). Pripremi priloge, predaj zahtev i prati uputstvo nadležnog organa za davanje biometrijskih podataka."
+              },
+              {
+                "title": "Kome je ovaj korak namenjen?",
+                "markdown": "Ovde je opisan prvi zahtev po članu 44 Zakona o strancima (ZTuj-2) za državljane trećih zemalja izvan EU i EGP koji su primljeni na odgovarajući program u Sloveniji. Korak obuhvata i razmenu ili osposobljavanje kada program i ustanova ispunjavaju uslove iz člana 44. Ako imaš švajcarsko državljanstvo ili dolaziš na studentsku mobilnost s dozvolom druge članice EU, proveri da li za tebe važi poseban režim.\n\nZa izdavanje dozvole moraš dokazati svrhu boravka i ispuniti opšte uslove, uključujući važeću putnu ispravu, odgovarajuće zdravstveno osiguranje i dovoljna sredstva za izdržavanje. Organ proverava i da li postoje zakonski razlozi za odbijanje."
+              },
+              {
+                "title": "Šta ti je potrebno?",
+                "markdown": "Pogledaj listu dokumenata uz ovaj korak. Pored obaveznih priloga, postoje različiti načini da dokažeš finansiranje. Organ može tražiti dodatne dokaze u pojedinačnom slučaju. Ako navedeš da si obavezno zdravstveno osiguran u Sloveniji, upravna enota proverava taj podatak službenim putem. Ona pribavlja i podatke iz odgovarajućih slovenačkih evidencija, dok potvrdu iz kaznene evidencije matične države prilažeš ti."
+              },
+              {
+                "title": "Gde možeš dobiti potrebne dokumente?",
+                "markdown": "Preuzmi zvanični obrazac iz liste dokumenata. Dokaz o prijemu ili upisu prvo zatraži od ustanove koja vodi tvoj program. Uz svaki prilog u listi je naveden izdavalac kome možeš da se obratiš."
+              },
+              {
+                "title": "Kako se popunjava obrazac?",
+                "markdown": "### 1. Označi vrstu zahteva i dodaj fotografiju\n\nOznači **IZDAJO**. U prostor za fotografiju stavi fotografiju prema uputstvu organa ili upiši elektronski referentni broj u **Ref. št.**. U zaglavlju **organ, pristojen za sprejem prošnje** navodi se organ koji prima zahtev.\n\n### 2. Upiši lične podatke i adrese\n\n- **1. EMŠO, če je določena** – tvoj slovenački matični broj, ako ti je već dodeljen.\n- **2. Priimek in ime** – prezime pa ime, onako kako pišu u pasošu.\n- **3. Priimek pred sklenitvijo zakonske zveze** – prezime pre sklapanja braka, ako se podatak odnosi na tebe.\n- **4. Spol** – pol.\n- **5. Državljanstvo** – država čije državljanstvo imaš.\n- **6. Rojstni datum (dan, mesec, leto)** – datum rođenja, redom dan, mesec i godina.\n- **7. Rojstni kraj (država, kraj)** – država i mesto rođenja.\n- **8. Zakonski stan** – bračni status.\n- **9. Poklic** – zanimanje.\n- **10. Zadnje stalno oziroma začasno prebivališče v tujini ali v Republiki Sloveniji** – poslednja stalna ili privremena adresa u inostranstvu ili Sloveniji. Navedi državu, mesto, ulicu i broj.\n- **11. Nameravani kraj prebivanja v Republiki Sloveniji oziroma sedanje začasno prebivališče v Republiki Sloveniji** – za prvi zahtev upiši mesto, ulicu i broj adrese na kojoj nameravaš da boraviš u Sloveniji.\n- **12. Naslov, na katerega naj se vlagatelju vročajo pošiljke** – prema fusnoti obrasca, ovo se popunjava kod produženja.\n\n### 3. Upiši svrhu boravka i podatke iz priloga\n\n- **13. Datum vstopa na območje Republike Slovenije** – upiši datum ulaska ako si već ušao. Ako zahtev podnosiš pre ulaska, proveri kod organa kako da postupiš s ovom rubrikom.\n- **14. Razlog ali namen prebivanja v Republiki Sloveniji** – navedi svrhu boravka, na primer študij, u skladu s priloženim dokazom.\n- **15. Imetnik vizuma za dolgoročno bivanje** i ostali statusi ispod te rubrike – prema fusnoti, popunjava se u navedenim situacijama. To obuhvata slovenačku vizu za dugoročni boravak, prethodnu plavu kartu EU, prethodnu ICT dozvolu, prethodnu dozvolu radi istraživanja ili studiranja, status člana porodice bivšeg imaoca istraživačke dozvole i prestanak međunarodne ili privremene zaštite. Označi **DA** ili **NE** prema svom statusu.\n- **16. Država članica EU, v kateri je izdano dovoljenje za prebivanje zaradi študija in veljavnost dovoljenja (do)** – ako imaš studentsku boravišnu dozvolu druge članice EU, upiši državu i datum isteka dozvole.\n- **17. Način zagotovitve (viri) sredstev za preživljanje** – navedi izvor sredstava koji možeš da potkrepiš prilogom.\n- **18. Podatek o zdravstvenem zavarovanju** – navedi podatke o osiguranju. Ako si obavezno osiguran u Sloveniji, navedi tu činjenicu.\n- **19. Vrsta in številka potnega lista oziroma druge listine, datum in kraj izdaje ter njena veljavnost** – prepiši vrstu i broj isprave, mesto i datum izdavanja i datum do kog važi.\n- **20. Način osebne vročitve dovoljenja za začasno prebivanje** – prema fusnoti, popunjava se kod produženja ili izdavanja naredne dozvole. Za prvi zahtev prati uputstvo organa o ličnom preuzimanju.\n\n### 4. Datiraj i potpiši zahtev\n\nU **21. Datum vložitve prošnje** upiši datum predaje, a u **22. Podpis vlagatelja** podnosilac se potpisuje. Rubrike pod **IZPOLNI URADNA OSEBA** ostavi službeniku. Službenik popunjava i evidenciju o uzimanju otisaka ili nemogućnosti njihovog uzimanja na trećoj strani."
+              },
+              {
+                "title": "Gde se predaje zahtev?",
+                "markdown": "- Ako zakonito boraviš u Sloveniji, Infotujci navodi da zahtev možeš predati u bilo kojoj upravnoj jedinici (upravna enota). U zvaničnom imeniku proveri kontakt, termin i mesto prijema.\n- Ako podnosiš zahtev iz inostranstva, obrati se nadležnom slovenačkom diplomatskom predstavništvu ili konzulatu. U imeniku predstavništava pronađi kontakt koji pokriva tvoju zemlju i proveri prijem zahteva.\n- Obrazovna ustanova može podneti zahtev u tvoje ime. Proveri s ustanovom da li to radi i s organom gde i kada daješ biometrijske podatke."
+              },
+              {
+                "title": "Rokovi i troškovi",
+                "markdown": "Ako predaješ zahtev u Sloveniji po članu 44 stav 6 ZTuj-2, predaj ga **pre isteka dozvoljenog boravka**. Ako podnosiš iz inostranstva, opšte pravilo je da prvu dozvolu pribaviš pre ulaska u Sloveniju, uz zakonske izuzetke.\n\nTaksna tarifa navodi **50 EUR** za izdavanje dozvole za privremeni boravak kod nadležnog organa u Sloveniji (stavka 15) i **102 EUR** kao konzularnu taksu za prvu dozvolu (stavka 61). Ukupan iznos za svoj slučaj i način plaćanja proveri kod organa koji prima zahtev."
+              },
+              {
+                "title": "Na šta treba da obratiš pažnju?",
+                "markdown": "- Proveri da si označio **IZDAJO** i da si u polje 11 uneo planiranu adresu u Sloveniji.\n- Proveri da se podaci iz pasoša, rubrike o osiguranju i navedeni izvor izdržavanja slažu sa prilozima.\n- Ako ti ističe dozvoljeni boravak, proveri kod organa da li po tvom osnovu predaje imaš pravo na potvrdu koja omogućava boravak dok se odlučuje o zahtevu."
+              },
+              {
+                "title": "Šta dobijaš završetkom ovog koraka?",
+                "markdown": "Predajom zahteva pokrećeš postupak. Zahtevi za boravak radi studiranja razmatraju se prioritetno. Ako si zahtev predao na vreme u Sloveniji i ispunjavaš uslove iz člana 44 stav 6, organ izdaje potvrdu koja omogućava boravak radi studiranja do konačne odluke o zahtevu. Ako odobri zahtev, organ će te uputiti gde da lično preuzmeš boravišnu karticu."
+              }
+            ]
+          }
         }
       },
       "ciljna_skupina": "NON_EU"
@@ -368,7 +408,19 @@ declare
               "url": "https://pisrs.si/Pis.web/pregledPredpisa?id=ZAKO5761"
             }
           ],
-          "documents": []
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Šta treba da uradiš?",
+                "markdown": "Prati uputstvo organa o davanju otisaka prstiju i fotografiji. Otisci se obično uzimaju prilikom predaje zahteva, pa biometriju i predaju možeš obaviti tokom iste posete. Ako zahtev u tvoje ime predaje obrazovna ustanova, proveri kada i gde treba da dođeš radi biometrije."
+              },
+              {
+                "title": "Gde se daju biometrijski podaci?",
+                "markdown": "Otiske daješ na upravnoj jedinici u Sloveniji ili u slovenačkom diplomatskom predstavništvu odnosno konzulatu u inostranstvu, prema mestu predaje i uputstvu organa. Ako organ već ima tvoje otiske u odgovarajućoj evidenciji ili ih ne može uzeti, službenik određuje kako se postupa u tvom slučaju.\n\nFotografija ili njen elektronski referentni broj pripadaju dokumentaciji iz prvog koraka."
+              }
+            ]
+          }
         }
       },
       "ciljna_skupina": "NON_EU"
@@ -397,7 +449,19 @@ declare
               "url": "https://infotujci.si/wp-content/uploads/2026/06/11d3d-Dovoljenje-za-zacasno-prebivanje-zaradi-studija-44.-clen.pdf"
             }
           ],
-          "documents": []
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Šta radi upravna jedinica?",
+                "markdown": "Upravna jedinica (upravna enota) proverava obrazac, priloge i uslove za dozvolu. Zahtevi za boravak radi studiranja razmatraju se prioritetno. Ako si naveo da si obavezno zdravstveno osiguran u Sloveniji, upravna jedinica proverava taj podatak službenim putem."
+              },
+              {
+                "title": "Šta ti treba da uradiš?",
+                "markdown": "Prati obaveštenja o zahtevu. Ako dobiješ poziv za dopunu, dostavi konkretan dokaz koji je naveden u pozivu, u roku i na način koji je organ odredio."
+              }
+            ]
+          }
         }
       },
       "ciljna_skupina": "NON_EU"
@@ -426,7 +490,15 @@ declare
               "url": "https://pisrs.si/Pis.web/pregledPredpisa?id=ZAKO5761"
             }
           ],
-          "documents": []
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Šta se dešava u ovom koraku?",
+                "markdown": "Nadležni organ odlučuje o zahtevu na osnovu provere uslova i priloženih dokaza. Prati zvanična obaveštenja organa.\n\nAko je zahtev odobren, organ će ti dati uputstvo za lično preuzimanje dozvole. Ako dobiješ odluku kojom zahtev nije odobren, pročitaj obrazloženje i pouku o pravnom sredstvu u dostavljenoj odluci."
+              }
+            ]
+          }
         }
       },
       "ciljna_skupina": "NON_EU"
@@ -466,7 +538,19 @@ declare
                 "sr": "Dobijaš je kada organ odobri zahtev."
               }
             }
-          ]
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Šta treba da uradiš?",
+                "markdown": "Ako je zahtev odobren, lično preuzmi karticu dozvole za privremeni boravak radi studiranja (izkaznica dovoljenja za začasno prebivanje). U obaveštenju proveri kod kog organa preuzimaš karticu i da li je potreban termin. Mesto preuzimanja zavisi od okolnosti podnošenja i boravka."
+              },
+              {
+                "title": "Šta dobijaš završetkom ovog koraka?",
+                "markdown": "Dobijaš svoju boravišnu karticu. Na njoj proveri lične podatke i datum isteka. Kada stanuješ u Sloveniji, proveri i obavezu prijave privremene adrese iz sledećeg koraka."
+              }
+            ]
+          }
         }
       },
       "ciljna_skupina": "NON_EU"
@@ -506,7 +590,19 @@ declare
                 "sr": "Prilažeš kada samostalno prijavljuješ adresu i za tebe ne važi zakonski izuzetak."
               }
             }
-          ]
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Šta treba da uradiš?",
+                "markdown": "Prijavi adresu na kojoj stvarno boraviš u Sloveniji (prijava začasnega prebivališča). Ako si u domu ili drugom smeštaju koji prijavu obavlja za stanare, proveri s pružaocem smeštaja da li je on zadužen za tvoju prijavu.\n\nAko prijavljuješ adresu samostalno, obrati se upravnoj jedinici (upravna enota) ili koristi eUpravu ako imaš odgovarajuću elektronsku identifikaciju. Pripremi dokaz o pravu stanovanja na adresi ako se traži u tvom slučaju."
+              },
+              {
+                "title": "Rok",
+                "markdown": "Ako već stanuješ na adresi kad ti je dozvola uručena, prijava se po pravilu obavlja u roku od **osam dana od uručenja**. Ako se useljavaš nakon što si dobio dozvolu, rok je po pravilu **osam dana od useljenja**. Ako si kod pružaoca smeštaja koji te prvobitno vodi kao gosta, obavesti ga o uručenju dozvole u roku od tri dana kako bi mogao da izvrši prijavu."
+              }
+            ]
+          }
         }
       },
       "ciljna_skupina": "NON_EU"
