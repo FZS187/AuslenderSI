@@ -10,6 +10,8 @@ Za izdavanje dozvole moraš dokazati svrhu boravka i ispuniti opšte uslove, ukl
 
 ## Šta ti je potrebno?
 
+Priloži važeći pasoš ili njegovu overenu kopiju. Po opštem pravilu iz člana 33 ZTuj-2, pasoš mora da važi najmanje tri meseca duže od planiranog boravka.
+
 Pogledaj listu dokumenata uz ovaj korak. Pored obaveznih priloga, postoje različiti načini da dokažeš finansiranje. Organ može tražiti dodatne dokaze u pojedinačnom slučaju. Ako navedeš da si obavezno zdravstveno osiguran u Sloveniji, upravna enota proverava taj podatak službenim putem. Ona pribavlja i podatke iz odgovarajućih slovenačkih evidencija, dok potvrdu iz kaznene evidencije matične države prilažeš ti.
 
 ## Gde možeš dobiti potrebne dokumente?

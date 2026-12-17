@@ -79,8 +79,8 @@
         {
           "slug": "passport",
           "title": { "sr": "Važeći pasoš" },
-          "summary": { "sr": "Priloži pasoš ili njegovu overenu kopiju." },
-          "details": { "sr": "Po opštem pravilu iz člana 33, pasoš mora da važi najmanje tri meseca duže od planiranog boravka. Ako ti treba novi pasoš, obrati se nadležnom organu svoje države." },
+          "summary": { "sr": "Pripremi važeći pasoš." },
+          "details": { "sr": "Ako ti treba novi pasoš, obrati se nadležnom organu svoje države. Način predaje i posebne uslove važenja proveri u uputstvu za korak." },
           "authority": { "sr": "Organ tvoje države zadužen za izdavanje pasoša" },
           "type": "licni_dokument",
           "roles": ["potreban"],
