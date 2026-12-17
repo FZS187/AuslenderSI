@@ -51,7 +51,9 @@ In Linux CI, set `RUN_LOCAL_SUPABASE_TESTS=1` for the same test command after st
 - Keep process codes, step slugs and document slugs stable. Step IDs depend on the process and slug. Document slugs identify shared documents across procedures. Use identical shared descriptions for the same slug. Repeated definitions in one guide must agree.
 - Set `target` to `ALL`, `EU` or `NON_EU`. The optional `country` is a two-letter code from `drzave`. The current guide applies to NON_EU without a country restriction.
 - Give each step a positive unique order, a title, a summary, a Markdown file per guide language and official source links. The current guide has Serbian Latin instructions and a trilingual process title and summary.
-- Start each topic with `##` at the beginning of a line. Use `###` for headings within that topic. Keep the summary in `process.json` focused on the user's next action.
+- Start each short topic with `## type | Localized title`. Use one plain-text `- ` bullet per line. Aim for a few short bullets that cover the action and any condition that changes it. Put document requirements and source links in their existing manifest fields.
+- Use `actions`, `eligibility`, `location`, `deadline`, `fees`, `warning` and `result` as needed, in reading order. Keep the summary in `process.json` focused on the user's next action.
+- Archived long guides are in each procedure's `details/` folder. Only the short files referenced by `process.json` are published. Use the archived guides as reference material when preparing a future detailed view.
 - List the document slugs users should prepare in `checklist`, in display order. Include conditional items. Results such as the permit card stay off the list.
 - Assign one or more roles per document at each step. Downloads need an HTTPS URL. Conditional requirements need a localized `condition`. Exact requirements and conditions are stored on the step because the relationship has only a boolean flag.
 
@@ -70,7 +72,14 @@ The importer reuses earlier document IDs by slug and preserves existing translat
 
 ## Step sections for the frontend
 
-Read `koraki.opis` from Supabase as usual. The ordered entries at `opis._meta.sections[language]` each provide a title and a Markdown body. This excerpt shows one topic from the submission step.
+Read `koraki.opis` from Supabase. Each ordered short section at `opis._meta.sections[language]` provides a localized title, type and ready-to-render list of plain-text items.
+
+```md
+## actions | Šta treba da uradiš?
+
+- Popuni obrazac 11/1, označi IZDAJO i potpiši ga.
+- Pripremi priloge iz checkliste, uključujući dokaz o studiranju.
+```
 
 ```json
 {
@@ -78,8 +87,13 @@ Read `koraki.opis` from Supabase as usual. The ordered entries at `opis._meta.se
     "sections": {
       "sr": [
         {
-          "title": "Kako se popunjava obrazac?",
-          "markdown": "### 1. Označi vrstu zahteva i dodaj fotografiju\n\nOznači **IZDAJO**."
+          "type": "actions",
+          "title": "Šta treba da uradiš?",
+          "items": [
+            "Popuni obrazac 11/1, označi IZDAJO i potpiši ga.",
+            "Pripremi priloge iz checkliste, uključujući dokaz o studiranju."
+          ],
+          "markdown": "- Popuni obrazac 11/1, označi IZDAJO i potpiši ga.\n- Pripremi priloge iz checkliste, uključujući dokaz o studiranju."
         }
       ]
     }
@@ -87,24 +101,20 @@ Read `koraki.opis` from Supabase as usual. The ordered entries at `opis._meta.se
 }
 ```
 
-Choose the available language for the guide and use that same key for the sections and the full text. Use each `title` as an expandable label and render its `markdown` as Markdown. An introductory block before the first heading appears first with a localized introduction title. If the sections are absent or empty, render the full `opis[language]` as Markdown. The full guide is stored for every imported language, including guides without section headings. Show a language fallback notice separately from the Markdown if the selected language is unavailable.
+Choose an available guide language and use the same key for the summary, sections and fallback. Show the summary first. Render each short section as a heading and list in the supplied order. Use `type` for optional styling, with default styling for unknown types. For a legacy section without `items`, render its `markdown` as formatted Markdown. If sections are absent or empty, render `opis[language]` as formatted Markdown. The fallback for short guides uses clean headings and bullets. Show a language fallback notice separately if the selected language is unavailable.
 
 ## Verification
 
-Run the import twice. Expect six steps with 18 Serbian sections in total, ten distinct documents, nine checklist positions and eleven step-role links. The application form has two roles. The card has only the result role. Inspect the guide in the Supabase SQL editor.
+Run the import twice. Expect six steps for the study permit and four for the tax number guide. Every short step should have ordered sections with nonempty `items`. For the study permit, expect ten distinct documents, nine checklist positions and eleven step-role links. The application form has two roles. The card has only the result role. Inspect both guides in the Supabase SQL editor.
 
 ```sql
-select k.vrstni_red, k.naziv->>'sr' as title, length(k.opis->>'sr') as characters,
+select p.koda, k.vrstni_red, k.naziv->>'sr' as title,
        jsonb_array_length(k.opis#>'{_meta,sections,sr}') as sections,
-       count(distinct kd.dokument_id) as documents, count(kd.vloga) as roles,
-       count(distinct pd.polozaj_na_seznamu) as checklist_items
+       k.opis#>'{_meta,sections,sr,0,items}' as first_section_items
 from public.postopki p
 join public.koraki k on k.postopek_id = p.id
-left join public.korak_dokumenti kd on kd.korak_id = k.id
-left join public.postopek_dokumenti pd on pd.postopek_id = p.id and pd.dokument_id = kd.dokument_id
-where p.koda = 'prvo_dovoljenje'
-group by k.id
-order by k.vrstni_red;
+where p.koda in ('prvo_dovoljenje', 'davcna_stevilka')
+order by p.koda, k.vrstni_red;
 ```
 
 ## Official source review
@@ -113,4 +123,4 @@ Reviewed on 2026-12-12. The attached PDF and the linked Infotujci form match on 
 
 - The Infotujci overview lists proof of insurance with the attachments. Page 3 of form 11/1 explains that the administrative unit checks Slovenian compulsory coverage itself when declared. The guide reflects that condition and also includes the form's photo-reference and certified-passport-copy alternatives. [Infotujci overview](https://infotujci.si/vsebina/drzavljani-izven-eu/dovoljenje-za-prebivanje/dovoljenje-za-zacasno-prebivanje-zaradi-studija/) · [Form 11/1](https://infotujci.si/wp-content/uploads/2026/06/11d3d-Dovoljenje-za-zacasno-prebivanje-zaradi-studija-44.-clen.pdf)
 - The guide uses articles 33, 34 and 44 to distinguish general permit conditions, submission and the conditional certificate issued after a timely filing. The Infotujci overview describes the usual one-year period. Article 44(9) provides a longer period for certain mobility cases. Permit duration and the specific mobility route are outside this first submission step. [ZTuj-2](https://pisrs.si/Pis.web/pregledPredpisa?id=ZAKO5761) · [Official Gazette, article 44](https://pisrs.si/api/uradni-list/objava/u2025046.pdf#page=21)
-- The fee section gives the confirmed domestic and consular tariff amounts. A universal total, payment method, appointment lead time and document translation or legalization requirements by country are unverified. The guide directs applicants to the office handling their case. [Fee schedule](https://www.gov.si/assets/ministrstva/MNZJU/MJU/ZUP/Taksna-tarifa-priloga-Zakona-o-upravnih-taksah-v2.pdf) · [Administrative units](https://www.gov.si/drzavna-uprava/upravne-enote/) · [Slovenian missions abroad](https://www.gov.si/predstavnistva/)
+- The archived guide records the confirmed domestic and consular tariff amounts. A universal total, payment method, appointment lead time and document translation or legalization requirements by country are unverified. The short guide directs applicants to the office handling their case. [Fee schedule](https://www.gov.si/assets/ministrstva/MNZJU/MJU/ZUP/Taksna-tarifa-priloga-Zakona-o-upravnih-taksah-v2.pdf) · [Administrative units](https://www.gov.si/drzavna-uprava/upravne-enote/) · [Slovenian missions abroad](https://www.gov.si/predstavnistva/)

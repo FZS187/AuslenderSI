@@ -31,9 +31,9 @@ class LocalImportTests(unittest.TestCase):
             path = Path(directory) / "process.json"
             path.write_text(json.dumps(manifest), encoding="utf-8")
             guide = path.with_name("guide.sr.md")
-            guide.write_text("## Instructions\n\nCheck your original instructions.", encoding="utf-8")
+            guide.write_text("## actions | Instructions\n\n- Check your original instructions.", encoding="utf-8")
             first = render_sql(prepare_bundle(path))
-            guide.write_text(f"## Instructions\n\n{revised}", encoding="utf-8")
+            guide.write_text(f"## actions | Instructions\n\n- {revised}", encoding="utf-8")
             updated = render_sql(prepare_bundle(path))
 
         fixture = f"""
@@ -113,9 +113,11 @@ class LocalImportTests(unittest.TestCase):
         do $content$
         begin
             if not exists (select 1 from fixture_steps
-                           where strpos(opis->>'sr', '{revised}') > 0
-                           and opis#>>'{{_meta,sections,sr,0,markdown}}' = '{revised}') then
-                raise exception 'Updated Markdown and its section were not saved';
+                           where strpos(opis->>'sr', '## Instructions') > 0
+                           and strpos(opis->>'sr', 'actions |') = 0
+                           and opis#>>'{{_meta,sections,sr,0,type}}' = 'actions'
+                           and opis#>>'{{_meta,sections,sr,0,items,0}}' = '{revised}') then
+                raise exception 'Updated Markdown fallback and structured bullet were not saved';
             end if;
         end
         $content$;

@@ -241,7 +241,7 @@ declare
         "sr": "Predaj zahtev i dokumentaciju"
       },
       "opis": {
-        "sr": "## Šta treba da uradiš?\n\nPopuni obrazac 11/1 za **izdavanje** prve dozvole za privremeni boravak radi studiranja (dovoljenje za začasno prebivanje zaradi študija). Pripremi priloge, predaj zahtev i prati uputstvo nadležnog organa za davanje biometrijskih podataka.\n\n## Kome je ovaj korak namenjen?\n\nOvde je opisan prvi zahtev po članu 44 Zakona o strancima (ZTuj-2) za državljane trećih zemalja izvan EU i EGP koji su primljeni na odgovarajući program u Sloveniji. Korak obuhvata i razmenu ili osposobljavanje kada program i ustanova ispunjavaju uslove iz člana 44. Ako imaš švajcarsko državljanstvo ili dolaziš na studentsku mobilnost s dozvolom druge članice EU, proveri da li za tebe važi poseban režim.\n\nZa izdavanje dozvole moraš dokazati svrhu boravka i ispuniti opšte uslove, uključujući važeću putnu ispravu, odgovarajuće zdravstveno osiguranje i dovoljna sredstva za izdržavanje. Organ proverava i da li postoje zakonski razlozi za odbijanje.\n\n## Šta ti je potrebno?\n\nPriloži važeći pasoš ili njegovu overenu kopiju. Po opštem pravilu iz člana 33 ZTuj-2, pasoš mora da važi najmanje tri meseca duže od planiranog boravka.\n\nPogledaj listu dokumenata uz ovaj korak. Pored obaveznih priloga, postoje različiti načini da dokažeš finansiranje. Organ može tražiti dodatne dokaze u pojedinačnom slučaju. Ako navedeš da si obavezno zdravstveno osiguran u Sloveniji, upravna enota proverava taj podatak službenim putem. Ona pribavlja i podatke iz odgovarajućih slovenačkih evidencija, dok potvrdu iz kaznene evidencije matične države prilažeš ti.\n\n## Gde možeš dobiti potrebne dokumente?\n\nPreuzmi zvanični obrazac iz liste dokumenata. Dokaz o prijemu ili upisu prvo zatraži od ustanove koja vodi tvoj program. Uz svaki prilog u listi je naveden izdavalac kome možeš da se obratiš.\n\n## Kako se popunjava obrazac?\n\n### 1. Označi vrstu zahteva i dodaj fotografiju\n\nOznači **IZDAJO**. U prostor za fotografiju stavi fotografiju prema uputstvu organa ili upiši elektronski referentni broj u **Ref. št.**. U zaglavlju **organ, pristojen za sprejem prošnje** navodi se organ koji prima zahtev.\n\n### 2. Upiši lične podatke i adrese\n\n- **1. EMŠO, če je določena** – tvoj slovenački matični broj, ako ti je već dodeljen.\n- **2. Priimek in ime** – prezime pa ime, onako kako pišu u pasošu.\n- **3. Priimek pred sklenitvijo zakonske zveze** – prezime pre sklapanja braka, ako se podatak odnosi na tebe.\n- **4. Spol** – pol.\n- **5. Državljanstvo** – država čije državljanstvo imaš.\n- **6. Rojstni datum (dan, mesec, leto)** – datum rođenja, redom dan, mesec i godina.\n- **7. Rojstni kraj (država, kraj)** – država i mesto rođenja.\n- **8. Zakonski stan** – bračni status.\n- **9. Poklic** – zanimanje.\n- **10. Zadnje stalno oziroma začasno prebivališče v tujini ali v Republiki Sloveniji** – poslednja stalna ili privremena adresa u inostranstvu ili Sloveniji. Navedi državu, mesto, ulicu i broj.\n- **11. Nameravani kraj prebivanja v Republiki Sloveniji oziroma sedanje začasno prebivališče v Republiki Sloveniji** – za prvi zahtev upiši mesto, ulicu i broj adrese na kojoj nameravaš da boraviš u Sloveniji.\n- **12. Naslov, na katerega naj se vlagatelju vročajo pošiljke** – prema fusnoti obrasca, ovo se popunjava kod produženja.\n\n### 3. Upiši svrhu boravka i podatke iz priloga\n\n- **13. Datum vstopa na območje Republike Slovenije** – upiši datum ulaska ako si već ušao. Ako zahtev podnosiš pre ulaska, proveri kod organa kako da postupiš s ovom rubrikom.\n- **14. Razlog ali namen prebivanja v Republiki Sloveniji** – navedi svrhu boravka, na primer študij, u skladu s priloženim dokazom.\n- **15. Imetnik vizuma za dolgoročno bivanje** i ostali statusi ispod te rubrike – prema fusnoti, popunjava se u navedenim situacijama. To obuhvata slovenačku vizu za dugoročni boravak, prethodnu plavu kartu EU, prethodnu ICT dozvolu, prethodnu dozvolu radi istraživanja ili studiranja, status člana porodice bivšeg imaoca istraživačke dozvole i prestanak međunarodne ili privremene zaštite. Označi **DA** ili **NE** prema svom statusu.\n- **16. Država članica EU, v kateri je izdano dovoljenje za prebivanje zaradi študija in veljavnost dovoljenja (do)** – ako imaš studentsku boravišnu dozvolu druge članice EU, upiši državu i datum isteka dozvole.\n- **17. Način zagotovitve (viri) sredstev za preživljanje** – navedi izvor sredstava koji možeš da potkrepiš prilogom.\n- **18. Podatek o zdravstvenem zavarovanju** – navedi podatke o osiguranju. Ako si obavezno osiguran u Sloveniji, navedi tu činjenicu.\n- **19. Vrsta in številka potnega lista oziroma druge listine, datum in kraj izdaje ter njena veljavnost** – prepiši vrstu i broj isprave, mesto i datum izdavanja i datum do kog važi.\n- **20. Način osebne vročitve dovoljenja za začasno prebivanje** – prema fusnoti, popunjava se kod produženja ili izdavanja naredne dozvole. Za prvi zahtev prati uputstvo organa o ličnom preuzimanju.\n\n### 4. Datiraj i potpiši zahtev\n\nU **21. Datum vložitve prošnje** upiši datum predaje, a u **22. Podpis vlagatelja** podnosilac se potpisuje. Rubrike pod **IZPOLNI URADNA OSEBA** ostavi službeniku. Službenik popunjava i evidenciju o uzimanju otisaka ili nemogućnosti njihovog uzimanja na trećoj strani.\n\n## Gde se predaje zahtev?\n\n- Ako zakonito boraviš u Sloveniji, Infotujci navodi da zahtev možeš predati u bilo kojoj upravnoj jedinici (upravna enota). U zvaničnom imeniku proveri kontakt, termin i mesto prijema.\n- Ako podnosiš zahtev iz inostranstva, obrati se nadležnom slovenačkom diplomatskom predstavništvu ili konzulatu. U imeniku predstavništava pronađi kontakt koji pokriva tvoju zemlju i proveri prijem zahteva.\n- Obrazovna ustanova može podneti zahtev u tvoje ime. Proveri s ustanovom da li to radi i s organom gde i kada daješ biometrijske podatke.\n\n## Rokovi i troškovi\n\nAko predaješ zahtev u Sloveniji po članu 44 stav 6 ZTuj-2, predaj ga **pre isteka dozvoljenog boravka**. Ako podnosiš iz inostranstva, opšte pravilo je da prvu dozvolu pribaviš pre ulaska u Sloveniju, uz zakonske izuzetke.\n\nTaksna tarifa navodi **50 EUR** za izdavanje dozvole za privremeni boravak kod nadležnog organa u Sloveniji (stavka 15) i **102 EUR** kao konzularnu taksu za prvu dozvolu (stavka 61). Ukupan iznos za svoj slučaj i način plaćanja proveri kod organa koji prima zahtev.\n\n## Na šta treba da obratiš pažnju?\n\n- Proveri da si označio **IZDAJO** i da si u polje 11 uneo planiranu adresu u Sloveniji.\n- Proveri da se podaci iz pasoša, rubrike o osiguranju i navedeni izvor izdržavanja slažu sa prilozima.\n- Ako ti ističe dozvoljeni boravak, proveri kod organa da li po tvom osnovu predaje imaš pravo na potvrdu koja omogućava boravak dok se odlučuje o zahtevu.\n\n## Šta dobijaš završetkom ovog koraka?\n\nPredajom zahteva pokrećeš postupak. Zahtevi za boravak radi studiranja razmatraju se prioritetno. Ako si zahtev predao na vreme u Sloveniji i ispunjavaš uslove iz člana 44 stav 6, organ izdaje potvrdu koja omogućava boravak radi studiranja do konačne odluke o zahtevu. Ako odobri zahtev, organ će te uputiti gde da lično preuzmeš boravišnu karticu.",
+        "sr": "## Šta treba da uradiš?\n\n- Popuni obrazac 11/1, označi IZDAJO i potpiši ga.\n- Pripremi priloge iz checkliste, uključujući dokaz o studiranju.\n\n## Kome je namenjeno?\n\n- Studentima izvan EU i EGP za prvi zahtev po članu 44 ZTuj-2.\n- Ako si iz Švajcarske ili imaš studentsku dozvolu druge članice EU, proveri poseban režim.\n\n## Gde predaješ zahtev?\n\n- Ako zakonito boraviš u Sloveniji, predaj zahtev u upravnoj jedinici.\n- Iz inostranstva se obrati nadležnoj slovenačkoj ambasadi ili konzulatu.\n- Pitaj obrazovnu ustanovu da li može predati zahtev u tvoje ime.\n\n## Na koji rok da paziš?\n\n- Ako podnosiš zahtev u Sloveniji po članu 44 stav 6, predaj ga pre isteka dozvoljenog boravka.\n\n## Koliko košta?\n\n- Proveri ukupan iznos i način plaćanja kod organa koji prima zahtev.",
         "_meta": {
           "slug": "submit-study-permit-application",
           "summary": {
@@ -345,39 +345,47 @@ declare
             "sr": [
               {
                 "title": "Šta treba da uradiš?",
-                "markdown": "Popuni obrazac 11/1 za **izdavanje** prve dozvole za privremeni boravak radi studiranja (dovoljenje za začasno prebivanje zaradi študija). Pripremi priloge, predaj zahtev i prati uputstvo nadležnog organa za davanje biometrijskih podataka."
+                "markdown": "- Popuni obrazac 11/1, označi IZDAJO i potpiši ga.\n- Pripremi priloge iz checkliste, uključujući dokaz o studiranju.",
+                "type": "actions",
+                "items": [
+                  "Popuni obrazac 11/1, označi IZDAJO i potpiši ga.",
+                  "Pripremi priloge iz checkliste, uključujući dokaz o studiranju."
+                ]
               },
               {
-                "title": "Kome je ovaj korak namenjen?",
-                "markdown": "Ovde je opisan prvi zahtev po članu 44 Zakona o strancima (ZTuj-2) za državljane trećih zemalja izvan EU i EGP koji su primljeni na odgovarajući program u Sloveniji. Korak obuhvata i razmenu ili osposobljavanje kada program i ustanova ispunjavaju uslove iz člana 44. Ako imaš švajcarsko državljanstvo ili dolaziš na studentsku mobilnost s dozvolom druge članice EU, proveri da li za tebe važi poseban režim.\n\nZa izdavanje dozvole moraš dokazati svrhu boravka i ispuniti opšte uslove, uključujući važeću putnu ispravu, odgovarajuće zdravstveno osiguranje i dovoljna sredstva za izdržavanje. Organ proverava i da li postoje zakonski razlozi za odbijanje."
+                "title": "Kome je namenjeno?",
+                "markdown": "- Studentima izvan EU i EGP za prvi zahtev po članu 44 ZTuj-2.\n- Ako si iz Švajcarske ili imaš studentsku dozvolu druge članice EU, proveri poseban režim.",
+                "type": "eligibility",
+                "items": [
+                  "Studentima izvan EU i EGP za prvi zahtev po članu 44 ZTuj-2.",
+                  "Ako si iz Švajcarske ili imaš studentsku dozvolu druge članice EU, proveri poseban režim."
+                ]
               },
               {
-                "title": "Šta ti je potrebno?",
-                "markdown": "Priloži važeći pasoš ili njegovu overenu kopiju. Po opštem pravilu iz člana 33 ZTuj-2, pasoš mora da važi najmanje tri meseca duže od planiranog boravka.\n\nPogledaj listu dokumenata uz ovaj korak. Pored obaveznih priloga, postoje različiti načini da dokažeš finansiranje. Organ može tražiti dodatne dokaze u pojedinačnom slučaju. Ako navedeš da si obavezno zdravstveno osiguran u Sloveniji, upravna enota proverava taj podatak službenim putem. Ona pribavlja i podatke iz odgovarajućih slovenačkih evidencija, dok potvrdu iz kaznene evidencije matične države prilažeš ti."
+                "title": "Gde predaješ zahtev?",
+                "markdown": "- Ako zakonito boraviš u Sloveniji, predaj zahtev u upravnoj jedinici.\n- Iz inostranstva se obrati nadležnoj slovenačkoj ambasadi ili konzulatu.\n- Pitaj obrazovnu ustanovu da li može predati zahtev u tvoje ime.",
+                "type": "location",
+                "items": [
+                  "Ako zakonito boraviš u Sloveniji, predaj zahtev u upravnoj jedinici.",
+                  "Iz inostranstva se obrati nadležnoj slovenačkoj ambasadi ili konzulatu.",
+                  "Pitaj obrazovnu ustanovu da li može predati zahtev u tvoje ime."
+                ]
               },
               {
-                "title": "Gde možeš dobiti potrebne dokumente?",
-                "markdown": "Preuzmi zvanični obrazac iz liste dokumenata. Dokaz o prijemu ili upisu prvo zatraži od ustanove koja vodi tvoj program. Uz svaki prilog u listi je naveden izdavalac kome možeš da se obratiš."
+                "title": "Na koji rok da paziš?",
+                "markdown": "- Ako podnosiš zahtev u Sloveniji po članu 44 stav 6, predaj ga pre isteka dozvoljenog boravka.",
+                "type": "deadline",
+                "items": [
+                  "Ako podnosiš zahtev u Sloveniji po članu 44 stav 6, predaj ga pre isteka dozvoljenog boravka."
+                ]
               },
               {
-                "title": "Kako se popunjava obrazac?",
-                "markdown": "### 1. Označi vrstu zahteva i dodaj fotografiju\n\nOznači **IZDAJO**. U prostor za fotografiju stavi fotografiju prema uputstvu organa ili upiši elektronski referentni broj u **Ref. št.**. U zaglavlju **organ, pristojen za sprejem prošnje** navodi se organ koji prima zahtev.\n\n### 2. Upiši lične podatke i adrese\n\n- **1. EMŠO, če je določena** – tvoj slovenački matični broj, ako ti je već dodeljen.\n- **2. Priimek in ime** – prezime pa ime, onako kako pišu u pasošu.\n- **3. Priimek pred sklenitvijo zakonske zveze** – prezime pre sklapanja braka, ako se podatak odnosi na tebe.\n- **4. Spol** – pol.\n- **5. Državljanstvo** – država čije državljanstvo imaš.\n- **6. Rojstni datum (dan, mesec, leto)** – datum rođenja, redom dan, mesec i godina.\n- **7. Rojstni kraj (država, kraj)** – država i mesto rođenja.\n- **8. Zakonski stan** – bračni status.\n- **9. Poklic** – zanimanje.\n- **10. Zadnje stalno oziroma začasno prebivališče v tujini ali v Republiki Sloveniji** – poslednja stalna ili privremena adresa u inostranstvu ili Sloveniji. Navedi državu, mesto, ulicu i broj.\n- **11. Nameravani kraj prebivanja v Republiki Sloveniji oziroma sedanje začasno prebivališče v Republiki Sloveniji** – za prvi zahtev upiši mesto, ulicu i broj adrese na kojoj nameravaš da boraviš u Sloveniji.\n- **12. Naslov, na katerega naj se vlagatelju vročajo pošiljke** – prema fusnoti obrasca, ovo se popunjava kod produženja.\n\n### 3. Upiši svrhu boravka i podatke iz priloga\n\n- **13. Datum vstopa na območje Republike Slovenije** – upiši datum ulaska ako si već ušao. Ako zahtev podnosiš pre ulaska, proveri kod organa kako da postupiš s ovom rubrikom.\n- **14. Razlog ali namen prebivanja v Republiki Sloveniji** – navedi svrhu boravka, na primer študij, u skladu s priloženim dokazom.\n- **15. Imetnik vizuma za dolgoročno bivanje** i ostali statusi ispod te rubrike – prema fusnoti, popunjava se u navedenim situacijama. To obuhvata slovenačku vizu za dugoročni boravak, prethodnu plavu kartu EU, prethodnu ICT dozvolu, prethodnu dozvolu radi istraživanja ili studiranja, status člana porodice bivšeg imaoca istraživačke dozvole i prestanak međunarodne ili privremene zaštite. Označi **DA** ili **NE** prema svom statusu.\n- **16. Država članica EU, v kateri je izdano dovoljenje za prebivanje zaradi študija in veljavnost dovoljenja (do)** – ako imaš studentsku boravišnu dozvolu druge članice EU, upiši državu i datum isteka dozvole.\n- **17. Način zagotovitve (viri) sredstev za preživljanje** – navedi izvor sredstava koji možeš da potkrepiš prilogom.\n- **18. Podatek o zdravstvenem zavarovanju** – navedi podatke o osiguranju. Ako si obavezno osiguran u Sloveniji, navedi tu činjenicu.\n- **19. Vrsta in številka potnega lista oziroma druge listine, datum in kraj izdaje ter njena veljavnost** – prepiši vrstu i broj isprave, mesto i datum izdavanja i datum do kog važi.\n- **20. Način osebne vročitve dovoljenja za začasno prebivanje** – prema fusnoti, popunjava se kod produženja ili izdavanja naredne dozvole. Za prvi zahtev prati uputstvo organa o ličnom preuzimanju.\n\n### 4. Datiraj i potpiši zahtev\n\nU **21. Datum vložitve prošnje** upiši datum predaje, a u **22. Podpis vlagatelja** podnosilac se potpisuje. Rubrike pod **IZPOLNI URADNA OSEBA** ostavi službeniku. Službenik popunjava i evidenciju o uzimanju otisaka ili nemogućnosti njihovog uzimanja na trećoj strani."
-              },
-              {
-                "title": "Gde se predaje zahtev?",
-                "markdown": "- Ako zakonito boraviš u Sloveniji, Infotujci navodi da zahtev možeš predati u bilo kojoj upravnoj jedinici (upravna enota). U zvaničnom imeniku proveri kontakt, termin i mesto prijema.\n- Ako podnosiš zahtev iz inostranstva, obrati se nadležnom slovenačkom diplomatskom predstavništvu ili konzulatu. U imeniku predstavništava pronađi kontakt koji pokriva tvoju zemlju i proveri prijem zahteva.\n- Obrazovna ustanova može podneti zahtev u tvoje ime. Proveri s ustanovom da li to radi i s organom gde i kada daješ biometrijske podatke."
-              },
-              {
-                "title": "Rokovi i troškovi",
-                "markdown": "Ako predaješ zahtev u Sloveniji po članu 44 stav 6 ZTuj-2, predaj ga **pre isteka dozvoljenog boravka**. Ako podnosiš iz inostranstva, opšte pravilo je da prvu dozvolu pribaviš pre ulaska u Sloveniju, uz zakonske izuzetke.\n\nTaksna tarifa navodi **50 EUR** za izdavanje dozvole za privremeni boravak kod nadležnog organa u Sloveniji (stavka 15) i **102 EUR** kao konzularnu taksu za prvu dozvolu (stavka 61). Ukupan iznos za svoj slučaj i način plaćanja proveri kod organa koji prima zahtev."
-              },
-              {
-                "title": "Na šta treba da obratiš pažnju?",
-                "markdown": "- Proveri da si označio **IZDAJO** i da si u polje 11 uneo planiranu adresu u Sloveniji.\n- Proveri da se podaci iz pasoša, rubrike o osiguranju i navedeni izvor izdržavanja slažu sa prilozima.\n- Ako ti ističe dozvoljeni boravak, proveri kod organa da li po tvom osnovu predaje imaš pravo na potvrdu koja omogućava boravak dok se odlučuje o zahtevu."
-              },
-              {
-                "title": "Šta dobijaš završetkom ovog koraka?",
-                "markdown": "Predajom zahteva pokrećeš postupak. Zahtevi za boravak radi studiranja razmatraju se prioritetno. Ako si zahtev predao na vreme u Sloveniji i ispunjavaš uslove iz člana 44 stav 6, organ izdaje potvrdu koja omogućava boravak radi studiranja do konačne odluke o zahtevu. Ako odobri zahtev, organ će te uputiti gde da lično preuzmeš boravišnu karticu."
+                "title": "Koliko košta?",
+                "markdown": "- Proveri ukupan iznos i način plaćanja kod organa koji prima zahtev.",
+                "type": "fees",
+                "items": [
+                  "Proveri ukupan iznos i način plaćanja kod organa koji prima zahtev."
+                ]
               }
             ]
           }
@@ -392,7 +400,7 @@ declare
         "sr": "Daj biometrijske podatke"
       },
       "opis": {
-        "sr": "## Šta treba da uradiš?\n\nPrati uputstvo organa o davanju otisaka prstiju i fotografiji. Otisci se obično uzimaju prilikom predaje zahteva, pa biometriju i predaju možeš obaviti tokom iste posete. Ako zahtev u tvoje ime predaje obrazovna ustanova, proveri kada i gde treba da dođeš radi biometrije.\n\n## Gde se daju biometrijski podaci?\n\nOtiske daješ na upravnoj jedinici u Sloveniji ili u slovenačkom diplomatskom predstavništvu odnosno konzulatu u inostranstvu, prema mestu predaje i uputstvu organa. Ako organ već ima tvoje otiske u odgovarajućoj evidenciji ili ih ne može uzeti, službenik određuje kako se postupa u tvom slučaju.\n\nFotografija ili njen elektronski referentni broj pripadaju dokumentaciji iz prvog koraka.",
+        "sr": "## Šta treba da uradiš?\n\n- Daj otiske prstiju prema uputstvu organa, obično pri predaji zahteva.\n- Fotografiju ili njen referentni broj pripremi uz dokumentaciju iz prvog koraka.\n\n## Gde daješ otiske?\n\n- Na upravnoj jedinici ili u slovenačkoj ambasadi ili konzulatu, prema uputstvu organa.\n- Ako zahtev predaje obrazovna ustanova, proveri kada i gde dolaziš lično.",
         "_meta": {
           "slug": "provide-biometrics",
           "summary": {
@@ -414,11 +422,21 @@ declare
             "sr": [
               {
                 "title": "Šta treba da uradiš?",
-                "markdown": "Prati uputstvo organa o davanju otisaka prstiju i fotografiji. Otisci se obično uzimaju prilikom predaje zahteva, pa biometriju i predaju možeš obaviti tokom iste posete. Ako zahtev u tvoje ime predaje obrazovna ustanova, proveri kada i gde treba da dođeš radi biometrije."
+                "markdown": "- Daj otiske prstiju prema uputstvu organa, obično pri predaji zahteva.\n- Fotografiju ili njen referentni broj pripremi uz dokumentaciju iz prvog koraka.",
+                "type": "actions",
+                "items": [
+                  "Daj otiske prstiju prema uputstvu organa, obično pri predaji zahteva.",
+                  "Fotografiju ili njen referentni broj pripremi uz dokumentaciju iz prvog koraka."
+                ]
               },
               {
-                "title": "Gde se daju biometrijski podaci?",
-                "markdown": "Otiske daješ na upravnoj jedinici u Sloveniji ili u slovenačkom diplomatskom predstavništvu odnosno konzulatu u inostranstvu, prema mestu predaje i uputstvu organa. Ako organ već ima tvoje otiske u odgovarajućoj evidenciji ili ih ne može uzeti, službenik određuje kako se postupa u tvom slučaju.\n\nFotografija ili njen elektronski referentni broj pripadaju dokumentaciji iz prvog koraka."
+                "title": "Gde daješ otiske?",
+                "markdown": "- Na upravnoj jedinici ili u slovenačkoj ambasadi ili konzulatu, prema uputstvu organa.\n- Ako zahtev predaje obrazovna ustanova, proveri kada i gde dolaziš lično.",
+                "type": "location",
+                "items": [
+                  "Na upravnoj jedinici ili u slovenačkoj ambasadi ili konzulatu, prema uputstvu organa.",
+                  "Ako zahtev predaje obrazovna ustanova, proveri kada i gde dolaziš lično."
+                ]
               }
             ]
           }
@@ -433,7 +451,7 @@ declare
         "sr": "Obrada zahteva u upravnoj jedinici"
       },
       "opis": {
-        "sr": "## Šta radi upravna jedinica?\n\nUpravna jedinica (upravna enota) proverava obrazac, priloge i uslove za dozvolu. Zahtevi za boravak radi studiranja razmatraju se prioritetno. Ako si naveo da si obavezno zdravstveno osiguran u Sloveniji, upravna jedinica proverava taj podatak službenim putem.\n\n## Šta ti treba da uradiš?\n\nPrati obaveštenja o zahtevu. Ako dobiješ poziv za dopunu, dostavi konkretan dokaz koji je naveden u pozivu, u roku i na način koji je organ odredio.",
+        "sr": "## Šta treba da uradiš?\n\n- Prati obaveštenja dok upravna jedinica proverava zahtev.\n- Ako traže dopunu, dostavi navedeni dokaz u roku i na način iz poziva.",
         "_meta": {
           "slug": "application-review",
           "summary": {
@@ -454,12 +472,13 @@ declare
           "sections": {
             "sr": [
               {
-                "title": "Šta radi upravna jedinica?",
-                "markdown": "Upravna jedinica (upravna enota) proverava obrazac, priloge i uslove za dozvolu. Zahtevi za boravak radi studiranja razmatraju se prioritetno. Ako si naveo da si obavezno zdravstveno osiguran u Sloveniji, upravna jedinica proverava taj podatak službenim putem."
-              },
-              {
-                "title": "Šta ti treba da uradiš?",
-                "markdown": "Prati obaveštenja o zahtevu. Ako dobiješ poziv za dopunu, dostavi konkretan dokaz koji je naveden u pozivu, u roku i na način koji je organ odredio."
+                "title": "Šta treba da uradiš?",
+                "markdown": "- Prati obaveštenja dok upravna jedinica proverava zahtev.\n- Ako traže dopunu, dostavi navedeni dokaz u roku i na način iz poziva.",
+                "type": "actions",
+                "items": [
+                  "Prati obaveštenja dok upravna jedinica proverava zahtev.",
+                  "Ako traže dopunu, dostavi navedeni dokaz u roku i na način iz poziva."
+                ]
               }
             ]
           }
@@ -474,7 +493,7 @@ declare
         "sr": "Odluka o izdavanju dozvole"
       },
       "opis": {
-        "sr": "## Šta se dešava u ovom koraku?\n\nNadležni organ odlučuje o zahtevu na osnovu provere uslova i priloženih dokaza. Prati zvanična obaveštenja organa.\n\nAko je zahtev odobren, organ će ti dati uputstvo za lično preuzimanje dozvole. Ako dobiješ odluku kojom zahtev nije odobren, pročitaj obrazloženje i pouku o pravnom sredstvu u dostavljenoj odluci.",
+        "sr": "## Šta treba da uradiš?\n\n- Prati obaveštenja o odluci.\n- Ako je zahtev odobren, prati uputstvo za lično preuzimanje.\n- Ako je zahtev odbijen, pročitaj obrazloženje i pouku o pravnom sredstvu.",
         "_meta": {
           "slug": "permit-decision",
           "summary": {
@@ -495,8 +514,14 @@ declare
           "sections": {
             "sr": [
               {
-                "title": "Šta se dešava u ovom koraku?",
-                "markdown": "Nadležni organ odlučuje o zahtevu na osnovu provere uslova i priloženih dokaza. Prati zvanična obaveštenja organa.\n\nAko je zahtev odobren, organ će ti dati uputstvo za lično preuzimanje dozvole. Ako dobiješ odluku kojom zahtev nije odobren, pročitaj obrazloženje i pouku o pravnom sredstvu u dostavljenoj odluci."
+                "title": "Šta treba da uradiš?",
+                "markdown": "- Prati obaveštenja o odluci.\n- Ako je zahtev odobren, prati uputstvo za lično preuzimanje.\n- Ako je zahtev odbijen, pročitaj obrazloženje i pouku o pravnom sredstvu.",
+                "type": "actions",
+                "items": [
+                  "Prati obaveštenja o odluci.",
+                  "Ako je zahtev odobren, prati uputstvo za lično preuzimanje.",
+                  "Ako je zahtev odbijen, pročitaj obrazloženje i pouku o pravnom sredstvu."
+                ]
               }
             ]
           }
@@ -511,7 +536,7 @@ declare
         "sr": "Lično preuzmi boravišnu karticu"
       },
       "opis": {
-        "sr": "## Šta treba da uradiš?\n\nAko je zahtev odobren, lično preuzmi karticu dozvole za privremeni boravak radi studiranja (izkaznica dovoljenja za začasno prebivanje). U obaveštenju proveri kod kog organa preuzimaš karticu i da li je potreban termin. Mesto preuzimanja zavisi od okolnosti podnošenja i boravka.\n\n## Šta dobijaš završetkom ovog koraka?\n\nDobijaš svoju boravišnu karticu. Na njoj proveri lične podatke i datum isteka. Kada stanuješ u Sloveniji, proveri i obavezu prijave privremene adrese iz sledećeg koraka.",
+        "sr": "## Šta treba da uradiš?\n\n- Ako je zahtev odobren, preuzmi karticu lično kod organa navedenog u obaveštenju.\n- Proveri da li ti treba termin.\n\n## Šta dobijaš?\n\n- Dobijaš boravišnu karticu. Proveri lične podatke i datum isteka.",
         "_meta": {
           "slug": "collect-permit-card",
           "summary": {
@@ -544,11 +569,20 @@ declare
             "sr": [
               {
                 "title": "Šta treba da uradiš?",
-                "markdown": "Ako je zahtev odobren, lično preuzmi karticu dozvole za privremeni boravak radi studiranja (izkaznica dovoljenja za začasno prebivanje). U obaveštenju proveri kod kog organa preuzimaš karticu i da li je potreban termin. Mesto preuzimanja zavisi od okolnosti podnošenja i boravka."
+                "markdown": "- Ako je zahtev odobren, preuzmi karticu lično kod organa navedenog u obaveštenju.\n- Proveri da li ti treba termin.",
+                "type": "actions",
+                "items": [
+                  "Ako je zahtev odobren, preuzmi karticu lično kod organa navedenog u obaveštenju.",
+                  "Proveri da li ti treba termin."
+                ]
               },
               {
-                "title": "Šta dobijaš završetkom ovog koraka?",
-                "markdown": "Dobijaš svoju boravišnu karticu. Na njoj proveri lične podatke i datum isteka. Kada stanuješ u Sloveniji, proveri i obavezu prijave privremene adrese iz sledećeg koraka."
+                "title": "Šta dobijaš?",
+                "markdown": "- Dobijaš boravišnu karticu. Proveri lične podatke i datum isteka.",
+                "type": "result",
+                "items": [
+                  "Dobijaš boravišnu karticu. Proveri lične podatke i datum isteka."
+                ]
               }
             ]
           }
@@ -563,7 +597,7 @@ declare
         "sr": "Prijavi privremenu adresu u Sloveniji"
       },
       "opis": {
-        "sr": "## Šta treba da uradiš?\n\nPrijavi adresu na kojoj stvarno boraviš u Sloveniji (prijava začasnega prebivališča). Ako si u domu ili drugom smeštaju koji prijavu obavlja za stanare, proveri s pružaocem smeštaja da li je on zadužen za tvoju prijavu.\n\nAko prijavljuješ adresu samostalno, obrati se upravnoj jedinici (upravna enota) ili koristi eUpravu ako imaš odgovarajuću elektronsku identifikaciju. Pripremi dokaz o pravu stanovanja na adresi ako se traži u tvom slučaju.\n\n## Rok\n\nAko već stanuješ na adresi kad ti je dozvola uručena, prijava se po pravilu obavlja u roku od **osam dana od uručenja**. Ako se useljavaš nakon što si dobio dozvolu, rok je po pravilu **osam dana od useljenja**. Ako si kod pružaoca smeštaja koji te prvobitno vodi kao gosta, obavesti ga o uručenju dozvole u roku od tri dana kako bi mogao da izvrši prijavu.",
+        "sr": "## Šta treba da uradiš?\n\n- Prijavi adresu na kojoj stvarno boraviš ili proveri da li prijavu obavlja tvoj smeštaj.\n- Ako prijavljuješ samostalno, koristi upravnu jedinicu ili eUpravu uz elektronsku identifikaciju.\n- Pripremi dokaz o pravu stanovanja ako je potreban za tvoj slučaj.\n\n## Koji je rok?\n\n- Ako već stanuješ na adresi, prijava je u roku od 8 dana od uručenja dozvole.\n- Ako se useljavaš nakon dobijanja dozvole, rok je 8 dana od useljenja.\n- Ako te smeštaj vodi kao gosta, obavesti ga o uručenju dozvole u roku od 3 dana.",
         "_meta": {
           "slug": "register-temporary-address",
           "summary": {
@@ -596,11 +630,23 @@ declare
             "sr": [
               {
                 "title": "Šta treba da uradiš?",
-                "markdown": "Prijavi adresu na kojoj stvarno boraviš u Sloveniji (prijava začasnega prebivališča). Ako si u domu ili drugom smeštaju koji prijavu obavlja za stanare, proveri s pružaocem smeštaja da li je on zadužen za tvoju prijavu.\n\nAko prijavljuješ adresu samostalno, obrati se upravnoj jedinici (upravna enota) ili koristi eUpravu ako imaš odgovarajuću elektronsku identifikaciju. Pripremi dokaz o pravu stanovanja na adresi ako se traži u tvom slučaju."
+                "markdown": "- Prijavi adresu na kojoj stvarno boraviš ili proveri da li prijavu obavlja tvoj smeštaj.\n- Ako prijavljuješ samostalno, koristi upravnu jedinicu ili eUpravu uz elektronsku identifikaciju.\n- Pripremi dokaz o pravu stanovanja ako je potreban za tvoj slučaj.",
+                "type": "actions",
+                "items": [
+                  "Prijavi adresu na kojoj stvarno boraviš ili proveri da li prijavu obavlja tvoj smeštaj.",
+                  "Ako prijavljuješ samostalno, koristi upravnu jedinicu ili eUpravu uz elektronsku identifikaciju.",
+                  "Pripremi dokaz o pravu stanovanja ako je potreban za tvoj slučaj."
+                ]
               },
               {
-                "title": "Rok",
-                "markdown": "Ako već stanuješ na adresi kad ti je dozvola uručena, prijava se po pravilu obavlja u roku od **osam dana od uručenja**. Ako se useljavaš nakon što si dobio dozvolu, rok je po pravilu **osam dana od useljenja**. Ako si kod pružaoca smeštaja koji te prvobitno vodi kao gosta, obavesti ga o uručenju dozvole u roku od tri dana kako bi mogao da izvrši prijavu."
+                "title": "Koji je rok?",
+                "markdown": "- Ako već stanuješ na adresi, prijava je u roku od 8 dana od uručenja dozvole.\n- Ako se useljavaš nakon dobijanja dozvole, rok je 8 dana od useljenja.\n- Ako te smeštaj vodi kao gosta, obavesti ga o uručenju dozvole u roku od 3 dana.",
+                "type": "deadline",
+                "items": [
+                  "Ako već stanuješ na adresi, prijava je u roku od 8 dana od uručenja dozvole.",
+                  "Ako se useljavaš nakon dobijanja dozvole, rok je 8 dana od useljenja.",
+                  "Ako te smeštaj vodi kao gosta, obavesti ga o uručenju dozvole u roku od 3 dana."
+                ]
               }
             ]
           }
@@ -919,7 +965,7 @@ declare
         "sr": "Proveri da li ti treba prvi upis"
       },
       "opis": {
-        "sr": "## Proveri da li ti je broj već dodeljen\n\nAko već imaš slovenačku davčnu številku, koristi taj broj. Ako si ranije bio upisan u poreski registar, a ne možeš da pronađeš broj ili potvrdu, obrati se FURS-u da proveriš kako da dobiješ potvrdu o postojećem upisu.\n\n## Proveri kako se obavlja prvi upis\n\n- Ako imaš prijavljeno stalno ili privremeno prebivalište u Sloveniji, finansijska ispostava (finančni urad) vrši upis po službenoj dužnosti na osnovu centralnog registra stanovništva. Ako ti FURS pošalje poziv zbog podataka koji nedostaju, dostavi ih u roku od osam dana od prijema poziva.\n- Ako nemaš prijavljeno prebivalište u Sloveniji i broj ti je potreban zbog oporezivog prihoda, predaj DR-02 pre prve isplate. To važi i za oporezivi prihod od studentskog rada. Ako je osnov sticanje oporezive pokretne ili nepokretne imovine, predaj prijavu pre prvog sticanja te imovine.\n- Ako ti broj treba iz drugog razloga, recimo zbog otvaranja bankovnog računa, navedi svoj razlog u prijavi prema uputstvu za rubriku 16.\n\nPređi na korak 2 ako ti je potreban prvi upis na osnovu prijave. Ako si dobio poziv za dopunu službenog upisa, prati uputstvo iz poziva.",
+        "sr": "## Šta prvo proveravaš?\n\n- Ako već imaš slovenačku davčnu številku, koristi isti broj. Ako ga ne znaš, obrati se FURS-u.\n- Ako imaš prijavljeno prebivalište u Sloveniji, FURS vrši upis po službenoj dužnosti.\n- Bez prijavljenog prebivališta, predaj DR-02 ako ti treba prvi upis. Navedi stvarni razlog.\n\n## Na koji rok da paziš?\n\n- Ako nemaš prijavljeno prebivalište, prijavi se pre prve isplate oporezivog prihoda ili pre prvog sticanja oporezive imovine.\n- Ako FURS traži dopunu za službeni upis, dostavi je u roku od 8 dana od prijema poziva.",
         "_meta": {
           "slug": "check-tax-registration",
           "summary": {
@@ -948,12 +994,23 @@ declare
           "sections": {
             "sr": [
               {
-                "title": "Proveri da li ti je broj već dodeljen",
-                "markdown": "Ako već imaš slovenačku davčnu številku, koristi taj broj. Ako si ranije bio upisan u poreski registar, a ne možeš da pronađeš broj ili potvrdu, obrati se FURS-u da proveriš kako da dobiješ potvrdu o postojećem upisu."
+                "title": "Šta prvo proveravaš?",
+                "markdown": "- Ako već imaš slovenačku davčnu številku, koristi isti broj. Ako ga ne znaš, obrati se FURS-u.\n- Ako imaš prijavljeno prebivalište u Sloveniji, FURS vrši upis po službenoj dužnosti.\n- Bez prijavljenog prebivališta, predaj DR-02 ako ti treba prvi upis. Navedi stvarni razlog.",
+                "type": "actions",
+                "items": [
+                  "Ako već imaš slovenačku davčnu številku, koristi isti broj. Ako ga ne znaš, obrati se FURS-u.",
+                  "Ako imaš prijavljeno prebivalište u Sloveniji, FURS vrši upis po službenoj dužnosti.",
+                  "Bez prijavljenog prebivališta, predaj DR-02 ako ti treba prvi upis. Navedi stvarni razlog."
+                ]
               },
               {
-                "title": "Proveri kako se obavlja prvi upis",
-                "markdown": "- Ako imaš prijavljeno stalno ili privremeno prebivalište u Sloveniji, finansijska ispostava (finančni urad) vrši upis po službenoj dužnosti na osnovu centralnog registra stanovništva. Ako ti FURS pošalje poziv zbog podataka koji nedostaju, dostavi ih u roku od osam dana od prijema poziva.\n- Ako nemaš prijavljeno prebivalište u Sloveniji i broj ti je potreban zbog oporezivog prihoda, predaj DR-02 pre prve isplate. To važi i za oporezivi prihod od studentskog rada. Ako je osnov sticanje oporezive pokretne ili nepokretne imovine, predaj prijavu pre prvog sticanja te imovine.\n- Ako ti broj treba iz drugog razloga, recimo zbog otvaranja bankovnog računa, navedi svoj razlog u prijavi prema uputstvu za rubriku 16.\n\nPređi na korak 2 ako ti je potreban prvi upis na osnovu prijave. Ako si dobio poziv za dopunu službenog upisa, prati uputstvo iz poziva."
+                "title": "Na koji rok da paziš?",
+                "markdown": "- Ako nemaš prijavljeno prebivalište, prijavi se pre prve isplate oporezivog prihoda ili pre prvog sticanja oporezive imovine.\n- Ako FURS traži dopunu za službeni upis, dostavi je u roku od 8 dana od prijema poziva.",
+                "type": "deadline",
+                "items": [
+                  "Ako nemaš prijavljeno prebivalište, prijavi se pre prve isplate oporezivog prihoda ili pre prvog sticanja oporezive imovine.",
+                  "Ako FURS traži dopunu za službeni upis, dostavi je u roku od 8 dana od prijema poziva."
+                ]
               }
             ]
           }
@@ -968,7 +1025,7 @@ declare
         "sr": "Popuni DR-02 i pripremi priloge"
       },
       "opis": {
-        "sr": "## Šta treba da pripremiš?\n\nPreuzmi slovenački obrazac DR-02 iz liste dokumenata ili ga uzmi u finansijskoj ispostavi. Popuni ga čitljivo, velikim štampanim slovima. Ako nema dovoljno mesta za podatke koje prijavljuješ, dodaj list sa odgovarajućim rubrikama.\n\nZa prvi upis bez stalnog ili privremenog prebivališta u Sloveniji obavezno navedi ime i prezime, datum i mesto rođenja, pol, državljanstvo, podatke o poreskoj rezidentnosti, stalnu adresu i razlog upisa. Dodaj ostale podatke koje prijavljuješ.\n\nPripremi **jednu identifikacionu ispravu**, pasoš ili ličnu kartu. Za ličnu predaju ponesi original. Za predaju poštom ili preko punomoćnika pripremi kopiju, a za predaju preko punomoćnika i punomoćje.\n\n## Lični podaci, poreska rezidentnost i adrese\n\n### 1. Davčna številka\n\nPri prvom upisu ostavi polje prazno. FURS ga popunjava. Ako na istom obrascu prijavljuješ promenu nakon upisa, upiši već dodeljeni slovenački poreski broj.\n\n### 2. Osebno ime\n\nUpiši ime u **Ime**, a prezime u **Priimek**, prema identifikacionoj ispravi.\n\n### 3. Datum rojstva i Kraj rojstva\n\nUpiši dan, mesec i godinu rođenja, pa mesto rođenja prema identifikacionoj ispravi.\n\n### 4. Spol i EMŠO\n\nUpiši oznaku **M** ili **Ž** u **Spol**. Slovenački matični broj upiši u **EMŠO** ako ti je već dodeljen.\n\n### 5. Državljanstvo\n\nUpiši svoje državljanstvo. Ako ih imaš više, navedi sva.\n\n### 6. Podatki o rezidentskem statusu\n\nU **Rezident Republike Slovenije** označi **da** ako si poreski rezident Slovenije. Ako si nerezident, označi **ne** i popuni **Država rezidentstva** i **Številka za davčne namene v državi rezidentstva**. Prepiši broj sa isprave na kojoj je naveden tvoj poreski identifikator u toj državi. Ako nisi siguran u status ili broj koji treba navesti, proveri kod FURS-a pre predaje.\n\n### 7. Naslov stalnega prebivališča\n\nUpiši stalnu adresu. **Država** je država, **Ulica in hišna številka** ulica i kućni broj, **Naselje** naselje, a **Pošta** poštanski broj i naziv pošte.\n\n### 8. Naslov začasnega prebivališča\n\nAko imaš privremenu adresu koju prijavljuješ, upiši državu, ulicu i broj, naselje, poštanski broj i naziv pošte.\n\n### 9. Naslov v Republiki Sloveniji za vročanje\n\nUpiši slovenačku adresu za dostavu poreskih pošiljaka ako ih želiš primati na adresi različitoj od stalne adrese. Uputstvo predviđa ovu rubriku i kada u Sloveniji imaš samo jedno privremeno i nemaš stalno prebivalište, a želiš dostavu na drugu adresu. Upiši ulicu i broj, naselje, poštanski broj i naziv pošte.\n\n## Dodatni podaci\n\n### 10. Računi v tujini\n\nAko prijavljuješ račune izvan Slovenije, za svaki upiši broj računa u **Številka** (IBAN ako ga banka koristi), naziv banke ili štedionice sa SWIFT/BIC oznakom u **Naziv banke ali hranilnice** i državu u **Ime države**. U delu **Datum** navedi oznaku **1** za otvaranje ili **2** za zatvaranje i odgovarajući datum. Podatke proveri na bankarskoj ispravi.\n\n### 11. Drugi podatki o fizični osebi\n\nZaokruži jednu oznaku prema svom statusu. Za studenta je predviđena **5 – študent/ka**, a za učenika **6 – dijak/inja**. Uz **1 – zaposlen/a** upiši naziv poslodavca u **Delodajalec**. Uz **2 – nezaposlen/a** naznači da li si prijavljen kod slovenačke službe za zapošljavanje (**1 – da**, **2 – ne**). Preostale oznake su **3 – upokojen/a** za penzionera i **4 – kmet/ica** za poljoprivrednika.\n\n### 12. Podatki o osebah, pooblaščenih za zastopanje\n\nAko imaš zastupnika, upiši njegovu poresku identifikaciju u **Davčna številka**, ime i prezime u **Osebno ime** i adresu u **Naslov prebivališča**. U **Vrsta zastopnika** upiši da li je zakonski zastupnik, punomoćnik ili druga vrsta zastupnika. U **Meje pooblastil** navedi za šta je ovlašćen, na primer *za pridobitev davčne številke*. U **e-potrdilo** navedi izdavaoca digitalnog sertifikata ako ga zastupnik ima. Uz datum označi **1** ako daješ ovlašćenje ili **2** ako je prestalo. Priloži punomoćje kada punomoćnik podnosi prijavu.\n\n### 13. Podatki o elektronskem naslovu in elektronskem potrdilu\n\nU **e-naslov** upiši adrese elektronske pošte koje imaš. U **e-potrdilo** upiši izdavaoce svojih digitalnih sertifikata ako ih imaš.\n\n### 14. Podatki o kapitalskih naložbah doma\n\nAko prijavljuješ ulaganje u Sloveniji, označi **1** za prijavu, **2** za promenu ili **3** za odjavu. Upiši poreski broj, poslovno ime i sedište preduzeća, iznos ulaganja i datum ulaska u ulaganje ili izlaska iz njega.\n\n### 15. Podatki o kapitalskih naložbah v tujini\n\nAko prijavljuješ ulaganje u inostranstvu, označi **1**, **2** ili **3** prema istoj podeli. Upiši poslovno ime, sedište i organizacioni oblik stranog preduzeća, iznos ulaganja i odgovarajući datum.\n\n## Razlog upisa, potpis i prilozi\n\n### 16. Razlog vpisa\n\nPopuni ovu rubriku ako nemaš stalno ni privremeno prebivalište u Sloveniji. Izaberi **1 – obdavčljivi dohodki** za oporezive prihode, na primer od studentskog rada, **2** za oporezivu pokretnu imovinu ili **3** za oporezivu nepokretnu imovinu. Ako izabereš **4 – drugo**, napiši stvarni razlog u **Opis razloga**, na primer *odprtje bančnega računa*.\n\n### 17. Podatki o postopkih zaradi insolventnosti ter drugih postopkih prenehanja\n\nOvo polje se odnosi na postupke koje prijavljuješ. Označi **1** za lični stečaj, **2** za stečaj zaostavštine ili **3** za drugi postupak prestanka. U odgovarajuće rubrike prepiši datume pravosnažnih odluka o početku i završetku, navedi način završetka i, uz oznaku **3**, vrstu drugog postupka.\n\n### 18. Drugo\n\nPo potrebi navedi druge podatke relevantne za poreski registar za koje obrazac nema posebnu rubriku i koje FURS ne može da pribavi iz službenih evidencija.\n\n### Mesto, datum, potpis i spisak priloga\n\nU **V/Na** navedi mesto, u **dne** datum, a potpiši se u **Podpis zavezanca**. Na kraju obrasca navedi isprave koje zaista prilažeš.\n\n## Gde dobijaš dokaze za podatke koje prijavljuješ?\n\nZa podatke koje FURS može dobiti iz službenih evidencija, isprave pribavlja FURS. Kada je dokaz potreban za podatak koji prijavljuješ, koristi odgovarajući dokument.\n\n- Za status studenta ili učenika zatraži potvrdu o upisu ili školovanju od studentske službe, odnosno škole.\n- Za stranu poresku rezidentnost zatraži potvrdu od nadležnog organa države u kojoj si poreski rezident. Za strani poreski broj koristi ispravu na kojoj je vidljiv tvoj poreski identifikator. Ako je nemaš, obrati se organu koji vodi poresku evidenciju u toj državi.\n- Za prijavu ili odjavu privremenog prebivališta koristi potvrdu organa koji je evidentirao adresu, ako je potrebna kao dokaz za podatak koji prijavljuješ.\n- Za strani račun koristi ispravu koju izdaje banka, na primer ugovor o otvaranju računa iz kojeg se vide podaci. Uputstvo navodi i dokaz o digitalnom sertifikatu, radnu dozvolu ili dokaz o ulaganju kada se prijavljuje odgovarajući podatak.",
+        "sr": "## Šta treba da uradiš?\n\n- Preuzmi DR-02 iz checkliste i popuni ga čitljivo, velikim štampanim slovima.\n- Upiši lične podatke, stalnu adresu i podatke o poreskoj rezidentnosti.\n- Ako nemaš prijavljeno prebivalište u Sloveniji, navedi razlog u rubrici Razlog vpisa.\n- Potpiši obrazac i pripremi pasoš ili ličnu kartu i dokaze za podatke koje prijavljuješ.\n\n## Na šta da obratiš pažnju?\n\n- Pri prvom upisu ostavi polje Davčna številka prazno.\n- Ako zahtev predaje punomoćnik, pripremi i punomoćje.",
         "_meta": {
           "slug": "prepare-dr-02",
           "summary": {
@@ -1073,24 +1130,24 @@ declare
           "sections": {
             "sr": [
               {
-                "title": "Šta treba da pripremiš?",
-                "markdown": "Preuzmi slovenački obrazac DR-02 iz liste dokumenata ili ga uzmi u finansijskoj ispostavi. Popuni ga čitljivo, velikim štampanim slovima. Ako nema dovoljno mesta za podatke koje prijavljuješ, dodaj list sa odgovarajućim rubrikama.\n\nZa prvi upis bez stalnog ili privremenog prebivališta u Sloveniji obavezno navedi ime i prezime, datum i mesto rođenja, pol, državljanstvo, podatke o poreskoj rezidentnosti, stalnu adresu i razlog upisa. Dodaj ostale podatke koje prijavljuješ.\n\nPripremi **jednu identifikacionu ispravu**, pasoš ili ličnu kartu. Za ličnu predaju ponesi original. Za predaju poštom ili preko punomoćnika pripremi kopiju, a za predaju preko punomoćnika i punomoćje."
+                "title": "Šta treba da uradiš?",
+                "markdown": "- Preuzmi DR-02 iz checkliste i popuni ga čitljivo, velikim štampanim slovima.\n- Upiši lične podatke, stalnu adresu i podatke o poreskoj rezidentnosti.\n- Ako nemaš prijavljeno prebivalište u Sloveniji, navedi razlog u rubrici Razlog vpisa.\n- Potpiši obrazac i pripremi pasoš ili ličnu kartu i dokaze za podatke koje prijavljuješ.",
+                "type": "actions",
+                "items": [
+                  "Preuzmi DR-02 iz checkliste i popuni ga čitljivo, velikim štampanim slovima.",
+                  "Upiši lične podatke, stalnu adresu i podatke o poreskoj rezidentnosti.",
+                  "Ako nemaš prijavljeno prebivalište u Sloveniji, navedi razlog u rubrici Razlog vpisa.",
+                  "Potpiši obrazac i pripremi pasoš ili ličnu kartu i dokaze za podatke koje prijavljuješ."
+                ]
               },
               {
-                "title": "Lični podaci, poreska rezidentnost i adrese",
-                "markdown": "### 1. Davčna številka\n\nPri prvom upisu ostavi polje prazno. FURS ga popunjava. Ako na istom obrascu prijavljuješ promenu nakon upisa, upiši već dodeljeni slovenački poreski broj.\n\n### 2. Osebno ime\n\nUpiši ime u **Ime**, a prezime u **Priimek**, prema identifikacionoj ispravi.\n\n### 3. Datum rojstva i Kraj rojstva\n\nUpiši dan, mesec i godinu rođenja, pa mesto rođenja prema identifikacionoj ispravi.\n\n### 4. Spol i EMŠO\n\nUpiši oznaku **M** ili **Ž** u **Spol**. Slovenački matični broj upiši u **EMŠO** ako ti je već dodeljen.\n\n### 5. Državljanstvo\n\nUpiši svoje državljanstvo. Ako ih imaš više, navedi sva.\n\n### 6. Podatki o rezidentskem statusu\n\nU **Rezident Republike Slovenije** označi **da** ako si poreski rezident Slovenije. Ako si nerezident, označi **ne** i popuni **Država rezidentstva** i **Številka za davčne namene v državi rezidentstva**. Prepiši broj sa isprave na kojoj je naveden tvoj poreski identifikator u toj državi. Ako nisi siguran u status ili broj koji treba navesti, proveri kod FURS-a pre predaje.\n\n### 7. Naslov stalnega prebivališča\n\nUpiši stalnu adresu. **Država** je država, **Ulica in hišna številka** ulica i kućni broj, **Naselje** naselje, a **Pošta** poštanski broj i naziv pošte.\n\n### 8. Naslov začasnega prebivališča\n\nAko imaš privremenu adresu koju prijavljuješ, upiši državu, ulicu i broj, naselje, poštanski broj i naziv pošte.\n\n### 9. Naslov v Republiki Sloveniji za vročanje\n\nUpiši slovenačku adresu za dostavu poreskih pošiljaka ako ih želiš primati na adresi različitoj od stalne adrese. Uputstvo predviđa ovu rubriku i kada u Sloveniji imaš samo jedno privremeno i nemaš stalno prebivalište, a želiš dostavu na drugu adresu. Upiši ulicu i broj, naselje, poštanski broj i naziv pošte."
-              },
-              {
-                "title": "Dodatni podaci",
-                "markdown": "### 10. Računi v tujini\n\nAko prijavljuješ račune izvan Slovenije, za svaki upiši broj računa u **Številka** (IBAN ako ga banka koristi), naziv banke ili štedionice sa SWIFT/BIC oznakom u **Naziv banke ali hranilnice** i državu u **Ime države**. U delu **Datum** navedi oznaku **1** za otvaranje ili **2** za zatvaranje i odgovarajući datum. Podatke proveri na bankarskoj ispravi.\n\n### 11. Drugi podatki o fizični osebi\n\nZaokruži jednu oznaku prema svom statusu. Za studenta je predviđena **5 – študent/ka**, a za učenika **6 – dijak/inja**. Uz **1 – zaposlen/a** upiši naziv poslodavca u **Delodajalec**. Uz **2 – nezaposlen/a** naznači da li si prijavljen kod slovenačke službe za zapošljavanje (**1 – da**, **2 – ne**). Preostale oznake su **3 – upokojen/a** za penzionera i **4 – kmet/ica** za poljoprivrednika.\n\n### 12. Podatki o osebah, pooblaščenih za zastopanje\n\nAko imaš zastupnika, upiši njegovu poresku identifikaciju u **Davčna številka**, ime i prezime u **Osebno ime** i adresu u **Naslov prebivališča**. U **Vrsta zastopnika** upiši da li je zakonski zastupnik, punomoćnik ili druga vrsta zastupnika. U **Meje pooblastil** navedi za šta je ovlašćen, na primer *za pridobitev davčne številke*. U **e-potrdilo** navedi izdavaoca digitalnog sertifikata ako ga zastupnik ima. Uz datum označi **1** ako daješ ovlašćenje ili **2** ako je prestalo. Priloži punomoćje kada punomoćnik podnosi prijavu.\n\n### 13. Podatki o elektronskem naslovu in elektronskem potrdilu\n\nU **e-naslov** upiši adrese elektronske pošte koje imaš. U **e-potrdilo** upiši izdavaoce svojih digitalnih sertifikata ako ih imaš.\n\n### 14. Podatki o kapitalskih naložbah doma\n\nAko prijavljuješ ulaganje u Sloveniji, označi **1** za prijavu, **2** za promenu ili **3** za odjavu. Upiši poreski broj, poslovno ime i sedište preduzeća, iznos ulaganja i datum ulaska u ulaganje ili izlaska iz njega.\n\n### 15. Podatki o kapitalskih naložbah v tujini\n\nAko prijavljuješ ulaganje u inostranstvu, označi **1**, **2** ili **3** prema istoj podeli. Upiši poslovno ime, sedište i organizacioni oblik stranog preduzeća, iznos ulaganja i odgovarajući datum."
-              },
-              {
-                "title": "Razlog upisa, potpis i prilozi",
-                "markdown": "### 16. Razlog vpisa\n\nPopuni ovu rubriku ako nemaš stalno ni privremeno prebivalište u Sloveniji. Izaberi **1 – obdavčljivi dohodki** za oporezive prihode, na primer od studentskog rada, **2** za oporezivu pokretnu imovinu ili **3** za oporezivu nepokretnu imovinu. Ako izabereš **4 – drugo**, napiši stvarni razlog u **Opis razloga**, na primer *odprtje bančnega računa*.\n\n### 17. Podatki o postopkih zaradi insolventnosti ter drugih postopkih prenehanja\n\nOvo polje se odnosi na postupke koje prijavljuješ. Označi **1** za lični stečaj, **2** za stečaj zaostavštine ili **3** za drugi postupak prestanka. U odgovarajuće rubrike prepiši datume pravosnažnih odluka o početku i završetku, navedi način završetka i, uz oznaku **3**, vrstu drugog postupka.\n\n### 18. Drugo\n\nPo potrebi navedi druge podatke relevantne za poreski registar za koje obrazac nema posebnu rubriku i koje FURS ne može da pribavi iz službenih evidencija.\n\n### Mesto, datum, potpis i spisak priloga\n\nU **V/Na** navedi mesto, u **dne** datum, a potpiši se u **Podpis zavezanca**. Na kraju obrasca navedi isprave koje zaista prilažeš."
-              },
-              {
-                "title": "Gde dobijaš dokaze za podatke koje prijavljuješ?",
-                "markdown": "Za podatke koje FURS može dobiti iz službenih evidencija, isprave pribavlja FURS. Kada je dokaz potreban za podatak koji prijavljuješ, koristi odgovarajući dokument.\n\n- Za status studenta ili učenika zatraži potvrdu o upisu ili školovanju od studentske službe, odnosno škole.\n- Za stranu poresku rezidentnost zatraži potvrdu od nadležnog organa države u kojoj si poreski rezident. Za strani poreski broj koristi ispravu na kojoj je vidljiv tvoj poreski identifikator. Ako je nemaš, obrati se organu koji vodi poresku evidenciju u toj državi.\n- Za prijavu ili odjavu privremenog prebivališta koristi potvrdu organa koji je evidentirao adresu, ako je potrebna kao dokaz za podatak koji prijavljuješ.\n- Za strani račun koristi ispravu koju izdaje banka, na primer ugovor o otvaranju računa iz kojeg se vide podaci. Uputstvo navodi i dokaz o digitalnom sertifikatu, radnu dozvolu ili dokaz o ulaganju kada se prijavljuje odgovarajući podatak."
+                "title": "Na šta da obratiš pažnju?",
+                "markdown": "- Pri prvom upisu ostavi polje Davčna številka prazno.\n- Ako zahtev predaje punomoćnik, pripremi i punomoćje.",
+                "type": "warning",
+                "items": [
+                  "Pri prvom upisu ostavi polje Davčna številka prazno.",
+                  "Ako zahtev predaje punomoćnik, pripremi i punomoćje."
+                ]
               }
             ]
           }
@@ -1105,7 +1162,7 @@ declare
         "sr": "Predaj prijavu FURS-u"
       },
       "opis": {
-        "sr": "## Gde se predaje prijava?\n\nIzaberi finansijsku ispostavu FURS-a (finančni urad). Prijavu možeš predati u bilo kojoj finansijskoj ispostavi osim **Generalni finančni urad** i **Posebni finančni urad**. Adresu za posetu ili slanje poštom nađi u imeniku FURS-a među izvorima za ovaj korak.\n\n## Kako se predaje prijava?\n\nZa prvi upis stranog državljanina FURS navodi sledeće načine predaje.\n\n### Lično\n\nPonesi popunjen i potpisan DR-02, original pasoša ili lične karte i priloge koji dokazuju podatke koje prijavljuješ.\n\n### Preko punomoćnika\n\nPunomoćniku daj DR-02 popunjen tvojim podacima, punomoćje, kopiju svoje identifikacione isprave i potrebne priloge. Punomoćnik na šalteru pokazuje i svoju identifikacionu ispravu. Kada prijavu u tvoje ime podnosi pravno lice, samostalni preduzetnik ili pojedinac koji obavlja delatnost, eDavki navodi da prijavu podnosi elektronski preko portala.\n\n### Poštom\n\nPošalji potpisan DR-02, kopiju pasoša ili lične karte i potrebne priloge na poštansku adresu izabrane ispostave.\n\n## Šta važi za eDavki?\n\nPortal eDavki u opštem uputstvu navodi elektronsku predaju DR-02 kao sopstveni dokument (*lastni dokument*). Ako prvi put tražiš broj i nemaš pristup portalu, koristi jedan od načina predaje koje FURS navodi za prvi upis stranca.\n\n## Rok i troškovi\n\nAko prijavljuješ prvi oporezivi prihod bez prijavljenog prebivališta u Sloveniji, podnesi prijavu pre prve isplate. Ako je osnov oporeziva imovina, podnesi je pre prvog sticanja. Prema eDavki, upravne takse za prijavu nema.",
+        "sr": "## Kako predaješ DR-02?\n\n- Lično: ponesi potpisan DR-02, original pasoša ili lične karte i priloge.\n- Poštom: pošalji potpisan DR-02, kopiju identifikacione isprave i priloge.\n- Preko punomoćnika: daj mu DR-02, punomoćje, kopiju svoje isprave i priloge.\n\n## Gde predaješ zahtev?\n\n- Izaberi finansijsku ispostavu FURS-a, osim Generalni finančni urad i Posebni finančni urad.\n\n## Koliko košta?\n\n- Za prijavu se ne plaća upravna taksa.",
         "_meta": {
           "slug": "submit-dr-02",
           "summary": {
@@ -1134,20 +1191,30 @@ declare
           "sections": {
             "sr": [
               {
-                "title": "Gde se predaje prijava?",
-                "markdown": "Izaberi finansijsku ispostavu FURS-a (finančni urad). Prijavu možeš predati u bilo kojoj finansijskoj ispostavi osim **Generalni finančni urad** i **Posebni finančni urad**. Adresu za posetu ili slanje poštom nađi u imeniku FURS-a među izvorima za ovaj korak."
+                "title": "Kako predaješ DR-02?",
+                "markdown": "- Lično: ponesi potpisan DR-02, original pasoša ili lične karte i priloge.\n- Poštom: pošalji potpisan DR-02, kopiju identifikacione isprave i priloge.\n- Preko punomoćnika: daj mu DR-02, punomoćje, kopiju svoje isprave i priloge.",
+                "type": "actions",
+                "items": [
+                  "Lično: ponesi potpisan DR-02, original pasoša ili lične karte i priloge.",
+                  "Poštom: pošalji potpisan DR-02, kopiju identifikacione isprave i priloge.",
+                  "Preko punomoćnika: daj mu DR-02, punomoćje, kopiju svoje isprave i priloge."
+                ]
               },
               {
-                "title": "Kako se predaje prijava?",
-                "markdown": "Za prvi upis stranog državljanina FURS navodi sledeće načine predaje.\n\n### Lično\n\nPonesi popunjen i potpisan DR-02, original pasoša ili lične karte i priloge koji dokazuju podatke koje prijavljuješ.\n\n### Preko punomoćnika\n\nPunomoćniku daj DR-02 popunjen tvojim podacima, punomoćje, kopiju svoje identifikacione isprave i potrebne priloge. Punomoćnik na šalteru pokazuje i svoju identifikacionu ispravu. Kada prijavu u tvoje ime podnosi pravno lice, samostalni preduzetnik ili pojedinac koji obavlja delatnost, eDavki navodi da prijavu podnosi elektronski preko portala.\n\n### Poštom\n\nPošalji potpisan DR-02, kopiju pasoša ili lične karte i potrebne priloge na poštansku adresu izabrane ispostave."
+                "title": "Gde predaješ zahtev?",
+                "markdown": "- Izaberi finansijsku ispostavu FURS-a, osim Generalni finančni urad i Posebni finančni urad.",
+                "type": "location",
+                "items": [
+                  "Izaberi finansijsku ispostavu FURS-a, osim Generalni finančni urad i Posebni finančni urad."
+                ]
               },
               {
-                "title": "Šta važi za eDavki?",
-                "markdown": "Portal eDavki u opštem uputstvu navodi elektronsku predaju DR-02 kao sopstveni dokument (*lastni dokument*). Ako prvi put tražiš broj i nemaš pristup portalu, koristi jedan od načina predaje koje FURS navodi za prvi upis stranca."
-              },
-              {
-                "title": "Rok i troškovi",
-                "markdown": "Ako prijavljuješ prvi oporezivi prihod bez prijavljenog prebivališta u Sloveniji, podnesi prijavu pre prve isplate. Ako je osnov oporeziva imovina, podnesi je pre prvog sticanja. Prema eDavki, upravne takse za prijavu nema."
+                "title": "Koliko košta?",
+                "markdown": "- Za prijavu se ne plaća upravna taksa.",
+                "type": "fees",
+                "items": [
+                  "Za prijavu se ne plaća upravna taksa."
+                ]
               }
             ]
           }
@@ -1162,7 +1229,7 @@ declare
         "sr": "Primi potvrdu o poreskom broju"
       },
       "opis": {
-        "sr": "## Prati poštu i odgovori ako se traži dopuna\n\nFURS navodi da potvrdu dobijaš u roku od osam dana od prijema potpune prijave, po pravilu poštom. Ako dobiješ poziv za dopunu, dostavi podatke ili isprave navedene u pozivu, u roku i na način koji je FURS naveo.\n\n## Sačuvaj potvrdu\n\nDobićeš **Potrdilo o dodeljeni davčni številki** od FURS-a. Proveri svoje lične podatke i sačuvaj potvrdu sa slovenačkim poreskim brojem.\n\nPromene podataka koje FURS ne pribavlja po službenoj dužnosti prijavi u roku od osam dana od nastanka promene.",
+        "sr": "## Šta treba da uradiš?\n\n- Prati poštu. Ako FURS zatraži dopunu, odgovori prema uputstvu iz poziva.\n- Proveri podatke na potvrdi Potrdilo o dodeljeni davčni številki i sačuvaj je.\n\n## Kada stiže potvrda?\n\n- U roku od 8 dana od prijema potpune prijave, po pravilu poštom.\n- Promene koje FURS ne pribavlja službeno prijavi u roku od 8 dana od nastanka.",
         "_meta": {
           "slug": "receive-tax-number",
           "summary": {
@@ -1196,12 +1263,22 @@ declare
           "sections": {
             "sr": [
               {
-                "title": "Prati poštu i odgovori ako se traži dopuna",
-                "markdown": "FURS navodi da potvrdu dobijaš u roku od osam dana od prijema potpune prijave, po pravilu poštom. Ako dobiješ poziv za dopunu, dostavi podatke ili isprave navedene u pozivu, u roku i na način koji je FURS naveo."
+                "title": "Šta treba da uradiš?",
+                "markdown": "- Prati poštu. Ako FURS zatraži dopunu, odgovori prema uputstvu iz poziva.\n- Proveri podatke na potvrdi Potrdilo o dodeljeni davčni številki i sačuvaj je.",
+                "type": "actions",
+                "items": [
+                  "Prati poštu. Ako FURS zatraži dopunu, odgovori prema uputstvu iz poziva.",
+                  "Proveri podatke na potvrdi Potrdilo o dodeljeni davčni številki i sačuvaj je."
+                ]
               },
               {
-                "title": "Sačuvaj potvrdu",
-                "markdown": "Dobićeš **Potrdilo o dodeljeni davčni številki** od FURS-a. Proveri svoje lične podatke i sačuvaj potvrdu sa slovenačkim poreskim brojem.\n\nPromene podataka koje FURS ne pribavlja po službenoj dužnosti prijavi u roku od osam dana od nastanka promene."
+                "title": "Kada stiže potvrda?",
+                "markdown": "- U roku od 8 dana od prijema potpune prijave, po pravilu poštom.\n- Promene koje FURS ne pribavlja službeno prijavi u roku od 8 dana od nastanka.",
+                "type": "deadline",
+                "items": [
+                  "U roku od 8 dana od prijema potpune prijave, po pravilu poštom.",
+                  "Promene koje FURS ne pribavlja službeno prijavi u roku od 8 dana od nastanka."
+                ]
               }
             ]
           }

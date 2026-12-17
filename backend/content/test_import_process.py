@@ -6,7 +6,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from import_process import prepare_bundle, published_catalog, render_sql, seed_sql, split_markdown_sections
+from import_process import prepare_bundle, prepare_guide, published_catalog, render_sql, seed_sql, split_markdown_sections
 
 
 CONTENT = Path(__file__).resolve().parent
@@ -35,9 +35,6 @@ class ImportTests(unittest.TestCase):
         links = guide["steps"][0]["opis"]["_meta"]["documents"]
         self.assertEqual(links[0]["roles"], ["potreban", "za_preuzimanje"])
         self.assertTrue(next(link for link in links if link["slug"] == "health-insurance")["condition"]["sr"])
-        for step, original in zip(guide["steps"], self.manifest["steps"]):
-            path = MANIFEST.parent / original["markdown"]["sr"]
-            self.assertEqual(step["opis"]["sr"], path.read_text(encoding="utf-8").strip())
 
     def test_reuse_keeps_requirements_on_each_step(self):
         passport = self.manifest["steps"][0]["documents"][2]
@@ -64,18 +61,34 @@ class ImportTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "drafts"):
             render_sql(self.prepare())
 
-    def test_sections_for_study_guide(self):
-        steps = self.prepare()["steps"]
-        sections = [step["opis"]["_meta"]["sections"]["sr"] for step in steps]
-        self.assertEqual([len(items) for items in sections], [9, 2, 2, 1, 2, 2])
-        guide = steps[0]["opis"]["sr"]
-        self.assertEqual([item["title"] for item in sections[0]],
-                         [line.removeprefix("## ") for line in guide.splitlines() if line.startswith("## ")])
-        form = sections[0][4]
-        self.assertEqual(form["title"], "Kako se popunjava obrazac?")
-        start = guide.index("\n", guide.index("## " + form["title"]))
-        end = guide.index("\n## Gde se predaje zahtev?", start)
-        self.assertEqual(form["markdown"], guide[start:end].strip("\n"))
+    def test_published_guides_use_structured_bullets(self):
+        for manifest_path, count in ((MANIFEST, 6), (CONTENT / "tax-number" / "process.json", 4)):
+            steps = prepare_bundle(manifest_path)["steps"]
+            self.assertEqual(len(steps), count)
+            for step in steps:
+                description = step["opis"]
+                sections = description["_meta"]["sections"]["sr"]
+                self.assertTrue(sections)
+                for section in sections:
+                    self.assertTrue(section["items"])
+                    self.assertNotIn(" | ", section["title"])
+                    self.assertIn(f"## {section['title']}\n\n{section['markdown']}", description["sr"])
+
+    def test_structured_sections_preserve_order_and_clean_the_fallback(self):
+        guide = "## actions | Prepare\n\n- Sign the form.\n- Attach ID.\n\n## location | Where\n\n- Apply at FURS."
+        fallback, sections = prepare_guide(guide, "en", "test/en")
+        self.assertEqual(sections, [
+            {"type": "actions", "title": "Prepare", "markdown": "- Sign the form.\n- Attach ID.",
+             "items": ["Sign the form.", "Attach ID."]},
+            {"type": "location", "title": "Where", "markdown": "- Apply at FURS.", "items": ["Apply at FURS."]},
+        ])
+        self.assertEqual(fallback, "## Prepare\n\n- Sign the form.\n- Attach ID.\n\n## Where\n\n- Apply at FURS.")
+
+    def test_structured_sections_reject_invalid_headings_and_bullets(self):
+        for guide in ("## other | Where\n\n- Apply.", "## actions | Prepare", "## actions | Prepare\n\nSign it.",
+                      "## actions | Prepare\n\n- Sign it.\n\n## Where\n\n- Apply."):
+            with self.subTest(guide=guide), self.assertRaisesRegex(ValueError, "test/en section"):
+                prepare_guide(guide, "en", "test/en")
 
     def test_sections_preserve_intro_and_formatting(self):
         body = "### Details\n\n- **Document**\n- [Form](https://example.com/form)"

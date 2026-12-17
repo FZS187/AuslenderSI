@@ -1,9 +1,9 @@
-## Prati poštu i odgovori ako se traži dopuna
+## actions | Šta treba da uradiš?
 
-FURS navodi da potvrdu dobijaš u roku od osam dana od prijema potpune prijave, po pravilu poštom. Ako dobiješ poziv za dopunu, dostavi podatke ili isprave navedene u pozivu, u roku i na način koji je FURS naveo.
+- Prati poštu. Ako FURS zatraži dopunu, odgovori prema uputstvu iz poziva.
+- Proveri podatke na potvrdi Potrdilo o dodeljeni davčni številki i sačuvaj je.
 
-## Sačuvaj potvrdu
+## deadline | Kada stiže potvrda?
 
-Dobićeš **Potrdilo o dodeljeni davčni številki** od FURS-a. Proveri svoje lične podatke i sačuvaj potvrdu sa slovenačkim poreskim brojem.
-
-Promene podataka koje FURS ne pribavlja po službenoj dužnosti prijavi u roku od osam dana od nastanka promene.
+- U roku od 8 dana od prijema potpune prijave, po pravilu poštom.
+- Promene koje FURS ne pribavlja službeno prijavi u roku od 8 dana od nastanka.
