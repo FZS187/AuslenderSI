@@ -1,0 +1,56 @@
+name: Feature
+description: Propose a new feature or task
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Clear summary of the feature or task and why it is needed.
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance_criteria
+    attributes:
+      label: Acceptance criteria
+      description: Concrete conditions that must be satisfied for this issue to be closed.
+      value: |
+        - [ ] 
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Primary area of the repository affected by this feature.
+      options:
+        - backend
+        - frontend
+        - ai
+        - ci
+        - docs
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      description: Relative urgency for planning and triage.
+      options:
+        - "priority: high"
+        - "priority: medium"
+        - "priority: low"
+    validations:
+      required: true
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies / Related issues
+      description: Optional links to blocking issues, PRs, or external requirements (e.g., Depends on #12).
+    validations:
+      required: false
