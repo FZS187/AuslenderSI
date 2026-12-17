@@ -1,9 +1,16 @@
 import assert from 'node:assert/strict'
 import { randomUUID } from 'node:crypto'
-import { localApiOrigin as apiOrigin, readLocalSupabaseStatus } from '../../local-supabase-status.mjs'
+import { localApiOrigin, readLocalSupabaseStatus } from '../../local-supabase-status.mjs'
 
+function loopbackOrigin(defaultOrigin, port) {
+  if (port === undefined) return defaultOrigin
+  assert.match(port, /^[1-9][0-9]{0,4}$/, 'Expected a numeric local test port')
+  return new URL(`http://127.0.0.1:${port}`).origin
+}
+
+const apiOrigin = loopbackOrigin(localApiOrigin, process.env.AUSLENDERSI_TEST_API_PORT)
 export const webOrigin = 'http://127.0.0.1:5173'
-export const mailpitOrigin = 'http://127.0.0.1:54324'
+export const mailpitOrigin = loopbackOrigin('http://127.0.0.1:54324', process.env.AUSLENDERSI_TEST_MAILPIT_PORT)
 let config
 
 export function localSupabaseConfig() {
