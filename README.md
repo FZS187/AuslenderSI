@@ -165,7 +165,7 @@ npx.cmd supabase@3.2.0 start
 node --test tests/backend.test.mjs
 ```
 
-Po končanem testiranju lahko lokalni Supabase ustaviš z `npx.cmd supabase@3.2.0 stop --no-backup`.
+Po končanem testiranju lahko lokalni Supabase ustaviš z `npx.cmd supabase@3.2.0 stop`.
 
 ### Prenos in namestitev Android APK iz GitHub Actions
 
