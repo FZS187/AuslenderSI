@@ -1,12 +1,13 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from 'react'
 import { notices } from '../services/details'
 import { fetchCatalog, myProcesses } from '../services/processes'
 import type { Group, Proces } from '../types/process'
-import ProcessPage from './ProcessPage'
-import DocumentsPage from './DocumentsPage'
 import ProfilePage from './ProfilePage'
 import '../auth.css'
 import '../home.css'
+
+const ProcessPage = lazy(() => import('./ProcessPage'))
+const DocumentsPage = lazy(() => import('./DocumentsPage'))
 
 type AccessMode = 'guest' | 'authenticated'
 type Language = 'sl' | 'en' | 'sr' | 'mk' | 'bs' | 'cnr'
@@ -223,7 +224,7 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
       const iconType = typeForProcess(proces, index)
       return <button key={proces.id} type="button" className="home-process-card" onClick={() => openProcess(proces)}>
         <span className={`home-process-icon home-process-icon--${iconType}`}><Icon name={iconType} size={27} /></span>
-        <span className="home-process-name">{proces.naziv}</span><Icon name="chevron" size={21} />
+        <span className="home-process-name" dir="auto">{proces.naziv}</span><Icon name="chevron" size={21} />
       </button>
     })}</div>
   }
@@ -274,25 +275,27 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
           onProfileUpdated={retry}
         />}
 
-        {section === 'process' && current && <ProcessPage
-          process={current}
-          userId={userId}
-          language={language}
-          access={access}
-          onBack={() => setSection(processOrigin)}
-          onDocuments={() => { setDetailLoading(true); setSection('documents') }}
-          onRequireLogin={onRequireLogin}
-        />}
+        <Suspense fallback={<p role="status" className="home-state">{text.loading}</p>}>
+          {section === 'process' && current && <ProcessPage
+            process={current}
+            userId={userId}
+            language={language}
+            access={access}
+            onBack={() => setSection(processOrigin)}
+            onDocuments={() => { setDetailLoading(true); setSection('documents') }}
+            onRequireLogin={onRequireLogin}
+          />}
 
-        {section === 'documents' && current && <DocumentsPage
-          key={current.id}
-          process={current}
-          language={language}
-          userId={access === 'authenticated' ? userId : null}
-          onBack={() => setSection('process')}
-          onRequireLogin={onRequireLogin}
-          onProgressChanged={retry}
-        />}
+          {section === 'documents' && current && <DocumentsPage
+            key={current.id}
+            process={current}
+            language={language}
+            userId={access === 'authenticated' ? userId : null}
+            onBack={() => setSection('process')}
+            onRequireLogin={onRequireLogin}
+            onProgressChanged={retry}
+          />}
+        </Suspense>
       </div>
 
       <nav className="home-bottom-nav" aria-label="Glavna navigacija">

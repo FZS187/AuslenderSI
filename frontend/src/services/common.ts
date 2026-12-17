@@ -14,12 +14,16 @@ export function field(value: Json | undefined, key: string) {
   return value && typeof value === 'object' && !Array.isArray(value) ? value[key] : undefined
 }
 
-export function translated(value: Json | undefined, lang: string): string {
-  if (typeof value === 'string') return value
+export function localized(value: Json | undefined, lang: string) {
+  if (typeof value === 'string') return { text: value, code: lang }
   for (const code of [contentLanguage(lang), 'sl', 'en', 'sr']) {
     const text = field(value, code)
     if (typeof text === 'string' && text.trim())
-      return code === lang ? text : '[' + code.toUpperCase() + '] ' + text
+      return { text, code }
   }
-  return ''
+  return { text: '', code: lang }
+}
+
+export function translated(value: Json | undefined, lang: string) {
+  return localized(value, lang).text
 }
