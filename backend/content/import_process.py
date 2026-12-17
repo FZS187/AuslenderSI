@@ -246,14 +246,17 @@ def write_sql(path, sql):
     if path.exists() and path.read_text(encoding="utf-8") == sql:
         return
     # Replace the destination only after the complete file has been flushed.
-    file = tempfile.NamedTemporaryFile(dir=path.parent, delete=False, mode="w", encoding="utf-8", newline="\n")
-    temporary = Path(file.name)
+    temporary = None
     try:
-        with file:
+        with tempfile.NamedTemporaryFile(
+            dir=path.parent, delete=False, mode="w", encoding="utf-8", newline="\n"
+        ) as file:
+            temporary = Path(file.name)
             file.write(sql)
         temporary.replace(path)
     finally:
-        temporary.unlink(missing_ok=True)
+        if temporary is not None:
+            temporary.unlink(missing_ok=True)
 
 
 def apply_local(sql):
