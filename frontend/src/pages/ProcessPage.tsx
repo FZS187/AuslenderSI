@@ -1,10 +1,14 @@
-import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
-import { createPortal } from 'react-dom'
+import { lazy, Suspense, useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
+import StepDialog from '../components/StepDialog'
+import { guideLabels } from '../components/guideLabels'
+import StepDocuments from '../components/StepDocuments'
 import type { Proces } from '../types/process'
 import type { ProcesKorak } from '../types/step'
 import { fetchCompletedStepIds, fetchProcessSteps } from '../services/steps'
 import { saveStepCompletion } from '../services/processes'
 import '../process.css'
+
+const StepSections = lazy(() => import('../components/StepSections'))
 
 type Language = 'sl' | 'en' | 'sr' | 'mk' | 'bs' | 'cnr'
 type AccessMode = 'guest' | 'authenticated'
@@ -69,21 +73,6 @@ function Glyph({ name, size = 22 }: { name: string; size?: number }) {
   return <svg viewBox="0 0 24 24" width={size} height={size} fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{paths[name] ?? paths.paper}</svg>
 }
 
-// The seed uses inline emphasis and HTTPS links inside plain-text paragraphs.
-function guideText(value: string) {
-  return value.split(/(\*\*[^*\n]+\*\*|\[[^\]\n]+\]\(https:\/\/[^\s)]+\))/g).map((part, index) => {
-    if (part.startsWith('**') && part.endsWith('**')) return <strong key={index}>{part.slice(2, -2)}</strong>
-    const link = part.match(/^\[([^\]\n]+)\]\((https:\/\/[^\s)]+)\)$/)
-    return link ? <a key={index} href={link[2]} target="_blank" rel="noreferrer">{link[1]}</a> : part
-  })
-}
-
-function StepDescription({ value }: { value: string }) {
-  return <div className="process-modal-description">
-    {value.split(/\n\s*\n/).map((part, i) => <p key={i}>{guideText(part.trim())}</p>)}
-  </div>
-}
-
 function stepIcon(step: ProcesKorak, index: number): string {
   const token = `${step.korak.slug} ${step.korak.naziv}`.toLowerCase()
   if (token.includes('bank') || token.includes('racun') || token.includes('taks') || token.includes('plač')) return 'card'
@@ -125,17 +114,8 @@ export default function ProcessPage({ process, language, access, onBack, onDocum
     return () => { mounted = false }
   }, [process, language, userId, text.progressError])
 
-  useEffect(() => {
-    if (selectedId === null && !loginNoticeOpen) return
-    const onEscape = (event: KeyboardEvent) => {
-      if (event.key !== 'Escape') return
-      if (loginNoticeOpen) setLoginNoticeOpen(false)
-      else setSelectedId(null)
-    }
-    window.addEventListener('keydown', onEscape)
-    return () => window.removeEventListener('keydown', onEscape)
-  }, [selectedId, loginNoticeOpen])
-
+  const fallback = [...new Set(steps.map(row => row.korak.language).filter(code => code !== language))]
+  const names = fallback.length ? new Intl.DisplayNames([language === 'cnr' ? 'sr-Latn' : language], { type: 'language' }) : null
   const selectedStep = steps.find((row) => row.korak_id === selectedId) ?? null
   // Completed steps first, in their completion order. Unfinished retain database vrstni_red.
   // Only the visual order changes: the stored progress and process steps are untouched.
@@ -202,6 +182,7 @@ export default function ProcessPage({ process, language, access, onBack, onDocum
     </div>
 
     <div className="process-steps-scroll" role="region" aria-label={text.detail} tabIndex={0}>
+    {names && <p className="guide-notice">{guideLabels[language].notice} · {fallback.map(code => names.of(code)).join(', ')}</p>}
     {loading ? <p className="process-loading" role="status">{text.loading}</p>
       : steps.length === 0 ? <p className="process-loading">{text.empty}</p>
         : <div className="process-roadmap" aria-label={text.detail}>
@@ -216,7 +197,7 @@ export default function ProcessPage({ process, language, access, onBack, onDocum
               <div className={`process-step process-step--${status}`}>
                 <button type="button" className="process-step-open"
                   onClick={() => setSelectedId(row.korak_id)}
-                  aria-label={row.korak.naziv}>
+                  aria-haspopup="dialog" aria-label={row.korak.naziv}>
                   <span className="process-step-symbol"><Glyph name={stepIcon(row, index)} size={26} /></span>
                   <span className="process-step-text"><strong>{row.korak.naziv}</strong></span>
                 </button>
@@ -232,50 +213,41 @@ export default function ProcessPage({ process, language, access, onBack, onDocum
           })}
         </div>}
 
-    {error && <p role="alert" className="process-error">{error}</p>}
+    {!selectedStep && error && <p role="alert" className="process-error">{error}</p>}
     </div>
 
-    {(selectedStep || loginNoticeOpen) && createPortal(
-      <div className="process-modal-overlay" onClick={() => {
-        if (loginNoticeOpen) setLoginNoticeOpen(false)
-        else setSelectedId(null)
-      }}>
-        <div role="dialog" aria-labelledby="process-modal-title" className="process-modal" onClick={(event) => event.stopPropagation()}>
-          <button type="button" className="process-modal-close" aria-label={text.close}
-            onClick={() => {
-              if (loginNoticeOpen) setLoginNoticeOpen(false)
-              else setSelectedId(null)
-            }}><Glyph name="close" size={23} /></button>
-          {loginNoticeOpen ? (
-            <div className="process-login-notice">
-              <span className="process-login-notice-icon" aria-hidden="true"><Glyph name="permit" size={28} /></span>
-              <h2 id="process-modal-title">{text.guestTitle}</h2>
-              <p>{text.guest}</p>
-              <button className="process-modal-action" type="button" onClick={onRequireLogin}>{text.login}</button>
-            </div>
-          ) : selectedStep ? (
-            <>
-              <div className="process-modal-heading">
-                <h2 id="process-modal-title">{selectedStep.korak.naziv}</h2>
-                <label className="process-modal-quickcheck" title={text.checkbox}>
-                  <input type="checkbox" aria-label={`${text.checkbox}: ${selectedStep.korak.naziv}`}
-                    checked={isComplete(selectedStep.korak_id)} disabled={savingId !== null}
-                    onChange={() => { void toggleCompletion(selectedStep) }} />
-                  <span><Glyph name="check" size={17} /></span>
-                </label>
-              </div>
-              {selectedStep.obavezan === true && <span className="process-required-tag">{text.required}</span>}
-              {selectedStep.korak.kratak_opis && <p className="process-modal-short">{selectedStep.korak.kratak_opis}</p>}
-              {selectedStep.korak.detaljan_opis && selectedStep.korak.detaljan_opis !== selectedStep.korak.kratak_opis && <StepDescription value={selectedStep.korak.detaljan_opis} />}
-              {selectedStep.korak.sources.length > 0 && <div className="process-modal-sources"><h3>{language === 'sl' ? 'Uradni viri' : language === 'en' ? 'Official sources' : language === 'mk' ? 'Официјални извори' : 'Zvanični izvori'}</h3>
-                {selectedStep.korak.sources.map((source) => <a key={source.url} href={source.url} rel="noopener noreferrer" target="_blank">{source.title}</a>)}
-              </div>}
-              {savingId === selectedStep.korak_id && <p className="process-saving-note" role="status">{text.saving}</p>}
-              {error && <p role="alert" className="process-error">{error}</p>}
-            </>
-          ) : null}
-        </div>
-      </div>, document.querySelector('.home-shell') ?? document.body)
-    }
+    {selectedStep && <StepDialog title={selectedStep.korak.naziv} close={text.close}
+      onDismiss={() => setSelectedId(null)}
+      footer={<>
+        {error && <p role="alert" className="process-error">{error}</p>}
+        <button type="button" className="process-modal-action" disabled={savingId !== null}
+          aria-pressed={isComplete(selectedStep.korak_id)} onClick={() => void toggleCompletion(selectedStep)}>
+          <Glyph name="check" size={19} />
+          {savingId ? text.saving : isComplete(selectedStep.korak_id) ? text.markUndone : text.markDone}
+        </button>
+      </>}>
+      <div lang={selectedStep.korak.language}>
+        {selectedStep.korak.kratak_opis && <p className="step-summary">{selectedStep.korak.kratak_opis}</p>}
+        {selectedStep.obavezan && <span className="process-required-tag" lang={language}>{text.required}</span>}
+        <Suspense fallback={<p role="status">{text.loading}</p>}>
+          <StepSections step={selectedStep.korak} />
+        </Suspense>
+      </div>
+      <StepDocuments key={String(isComplete(selectedStep.korak_id))}
+        row={selectedStep} processId={process.id} language={language} userId={userId} text={text}
+        busy={savingId !== null} onSaving={setSavingId} onLogin={() => setLoginNoticeOpen(true)}
+        onProgress={async () => {
+          if (userId) setCompletedIds(await fetchCompletedStepIds(userId, steps))
+        }} />
+      {selectedStep.korak.sources.length > 0 && <section className="step-sources">
+        <h3>{guideLabels[language].sources}</h3>
+        {selectedStep.korak.sources.map(source =>
+          <a key={source.url} href={source.url} rel="noopener noreferrer" target="_blank">{source.title} ↗</a>)}
+      </section>}
+    </StepDialog>}
+    {loginNoticeOpen && <StepDialog title={text.guestTitle} close={text.close} onDismiss={() => setLoginNoticeOpen(false)}
+      footer={<button type="button" className="process-modal-action" onClick={onRequireLogin}>{text.login}</button>}>
+      <p>{text.guest}</p>
+    </StepDialog>}
   </section>
 }

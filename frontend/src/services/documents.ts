@@ -1,4 +1,5 @@
-import { db, translated } from './common'
+import type { DocumentHint } from '../types/step'
+import { db, field, translated } from './common'
 import { enroll } from './processes'
 
 export type DocumentItem = {
@@ -59,4 +60,44 @@ export function isDocumentReady(progress: DocumentProgress | undefined): boolean
   const today = new Date()
   const localDate = [String(today.getFullYear()), String(today.getMonth() + 1).padStart(2, '0'), String(today.getDate()).padStart(2, '0')].join('-')
   return !progress.validUntil || progress.validUntil >= localDate
+}
+
+export function safeFormUrl(url: string | null): string | null {
+  if (!url) return null
+  try {
+    const parsed = new URL(url)
+    return parsed.protocol === 'https:' || parsed.protocol === 'http:' ? parsed.href : null
+  } catch { return null }
+}
+
+export async function fetchStepDocuments(processId: string, stepId: string, language: string, hints: DocumentHint[]) {
+  const { data: links } = await db().from('korak_dokumenti')
+    .select('dokument_id,obvezen,vloga')
+    .eq('postopek_id', processId)
+    .eq('korak_id', stepId)
+    .throwOnError()
+  if (!links.length) return []
+
+  // One form may be both required and downloadable. Show one row per document.
+  const ids = [...new Set(links.map(link => link.dokument_id))]
+  const { data } = await db().from('dokumenti')
+    .select('id,naziv,podroben_opis,obrazec_url')
+    .in('id', ids)
+    .throwOnError()
+  return data.map(doc => {
+    const roles = links.filter(link => link.dokument_id === doc.id)
+    const slug = field(field(doc.podroben_opis, '_meta'), 'slug')
+    const index = hints.findIndex(item => item.slug === slug)
+    const hint = hints[index]
+    return {
+      id: doc.id,
+      title: translated(doc.naziv, language),
+      order: index < 0 ? hints.length : index,
+      required: roles.some(role => role.obvezen),
+      result: roles.some(role => role.vloga === 'dobijate'),
+      condition: hint?.condition,
+      optional: hint?.requirement === 'optional',
+      url: safeFormUrl(doc.obrazec_url),
+    }
+  }).sort((a, b) => a.order - b.order || a.title.localeCompare(b.title))
 }

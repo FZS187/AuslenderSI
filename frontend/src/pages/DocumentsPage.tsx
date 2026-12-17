@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
 import type { Proces } from '../types/process'
-import { fetchChecklist, fetchDocumentProgress, isDocumentReady, saveDocumentProgress, type DocumentItem, type DocumentProgress } from '../services/documents'
+import { safeFormUrl, fetchChecklist, fetchDocumentProgress, isDocumentReady, saveDocumentProgress, type DocumentItem, type DocumentProgress } from '../services/documents'
 import '../documents.css'
 
 type Language = 'sl' | 'en' | 'sr' | 'mk' | 'bs' | 'cnr'
@@ -32,14 +32,6 @@ function Icon({ name }: { name: 'doc' | 'back' | 'right' | 'check' | 'download' 
     download: <><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4" /></>,
   }
   return <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{paths[name]}</svg>
-}
-
-function safeFormUrl(url: string | null): string | null {
-  if (!url) return null
-  try {
-    const parsed = new URL(url)
-    return parsed.protocol === 'https:' || parsed.protocol === 'http:' ? parsed.href : null
-  } catch { return null }
 }
 
 export default function DocumentsPage({ process, language, userId, onBack, onRequireLogin, onProgressChanged }: Props) {

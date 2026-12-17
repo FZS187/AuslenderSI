@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { contentLanguage, field, translated } from './common'
+import { contentLanguage, field, localized, translated } from './common'
 
 describe('contentLanguage', () => {
   it('keeps supported languages', () => {
@@ -22,12 +22,13 @@ describe('translated', () => {
     expect(translated({ sl: 'Dovoljenje', en: 'Permit', sr: 'Dozvola' }, 'en')).toBe('Permit')
   })
 
-  it('falls back to available language with uppercase language prefix', () => {
-    expect(translated({ sl: 'Dovoljenje' }, 'en')).toBe('[SL] Dovoljenje')
+  it('falls back to available text and exposes its language for the guide notice', () => {
+    expect(translated({ sl: 'Dovoljenje' }, 'en')).toBe('Dovoljenje')
+    expect(localized({ sl: 'Dovoljenje' }, 'en')).toEqual({ text: 'Dovoljenje', code: 'sl' })
   })
 
   it('skips whitespace-only values when falling back', () => {
-    expect(translated({ sl: '  ', en: 'Permit' }, 'sr')).toBe('[EN] Permit')
+    expect(localized({ sl: '  ', en: 'Permit' }, 'sr')).toEqual({ text: 'Permit', code: 'en' })
   })
 
   it('returns empty string for undefined', () => {

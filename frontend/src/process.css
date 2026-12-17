@@ -36,7 +36,7 @@
 .process-documents-cta-icon { flex: none; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; background: #ffffff2a; }
 .process-documents-cta:hover { filter: brightness(1.08); transform: translateY(-1px); }
 .process-roadmap { margin-top: 17px; padding: 0 1px 5px; }
-.process-roadmap-row { height: 83px; position: relative; display: flex; align-items: flex-start; }
+.process-roadmap-row { min-height: 83px; position: relative; display: flex; align-items: flex-start; }
 .process-roadmap-row--right { justify-content: flex-end; }
 .process-roadmap-row--left { justify-content: flex-start; }
 .process-roadmap-connector {
@@ -72,26 +72,9 @@
 .process-saving-note { font-size: 13px; color: #55708d; text-align: center; margin: 12px 0 0; }
 .process-error { color: #b2332e; background: #fff0ee; padding: 10px; border-radius: 10px; font-size: 12px; }
 .process-loading { font-size: 14px; color: #647a95; text-align: center; padding: 45px 10px; }
-.process-modal-overlay {
-  /* Portal is mounted under .home-shell. Scrim ends above the 79px bottom navigation. */
-  position: absolute; inset: 0 0 79px; display: flex; align-items: flex-end; justify-content: center;
-  background: #102b5482; z-index: 10;
-  padding: 16px 14px 14px; box-sizing: border-box;
-}
-.process-modal {
-  width: min(100%, 430px); position: relative; padding: 25px 24px max(27px, env(safe-area-inset-bottom));
-  background: #fcfdff; border: 1px solid #d7e3f0; border-radius: 26px;
-  box-shadow: 0 28px 65px #0e294c52; color: #102b55;
-  max-height: calc(100% - 8px); overflow-y: auto; overscroll-behavior: contain;
-  box-sizing: border-box;
-}
-.process-modal-close { position: absolute; top: 14px; right: 15px; height: 32px; width: 32px; border: none; background: #edf3fa; border-radius: 50%; color: #234e77; display: grid; place-items: center; cursor: pointer; }
-.process-modal h2 { font-size: 22px; margin: 0 35px 9px 0; letter-spacing: -.5px; line-height: 1.2; }
-.process-modal-short { font-size: 14px; line-height: 1.5; margin: 14px 0 8px; }
-.process-modal-description { font-size: 13px; white-space: pre-wrap; line-height: 1.65; color: #3b526e; margin: 12px 0 22px; }
 .process-modal-action { width: 100%; border: 0; border-radius: 13px; padding: 13px 15px; background: #245b8e; color: white; font: inherit; font-weight: 750; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 9px; }
 .process-modal-action:disabled { opacity: .65; cursor: progress; }
-.process-back:focus-visible, .process-documents-cta:focus-visible, .process-step-open:focus-visible, .process-step-toggle:focus-visible, .process-modal button:focus-visible { outline: 3px solid #80b9fc; outline-offset: 3px; }
+.process-back:focus-visible, .process-documents-cta:focus-visible, .process-step-open:focus-visible, .process-step-toggle:focus-visible, .step-dialog :focus-visible { outline: 3px solid #80b9fc; outline-offset: 3px; }
 @media (max-width: 375px) {
   .process-detail { padding-inline: 14px; }
   .process-step { width: 82%; min-height: 68px; gap: 8px; }
@@ -100,7 +83,7 @@
   .process-step-toggle { flex-basis: 36px; width: 36px; margin-right: -5px; }
   .process-step-text strong { font-size: 13px; }
   .process-step-text span { font-size: 11px; }
-  .process-roadmap-row { height: 79px; }
+  .process-roadmap-row { min-height: 79px; }
   .process-detail-title-row { gap: 8px; }
   .process-title-icon { width: 44px; height: 44px; }
 }
@@ -112,51 +95,11 @@
   .home-shell--process .home-hero { flex-basis: 120px; }
 }
 
-/* Dostopno potrditveno polje, ki ga ni treba potrditi na dodatnem gumbu. */
-.process-completion-row {
-  display: flex; align-items: center; gap: 12px; cursor: pointer;
-  padding: 13px 15px; border: 1.5px solid #cbdced; border-radius: 14px;
-  background: #edf5ff; color: #173c66; font-size: 14px; font-weight: 720;
-  margin-top: 14px;
-}
-.process-completion-row input {
-  appearance: none; flex: 0 0 23px; width: 23px; height: 23px;
-  margin: 0; border: 2px solid #779bbf; border-radius: 7px;
-  background: white; display: grid; place-items: center; cursor: pointer;
-}
-.process-completion-row input:checked { background: #26865b; border-color: #26865b; }
-.process-completion-row input:checked::after {
-  content: ''; width: 10px; height: 6px; border-left: 2px solid white;
-  border-bottom: 2px solid white; transform: translateY(-1px) rotate(-45deg);
-}
-.process-completion-row input:focus-visible { outline: 3px solid #7bb6ff; outline-offset: 3px; }
-
-
-/* Obvestilo za neprijavljenega uporabnika ob označevanju koraka. */
-.process-login-notice { text-align: center; padding: 10px 0 0; }
-.process-login-notice-icon { display: inline-grid; place-items: center; width: 58px; height: 58px; margin-bottom: 13px; border-radius: 20px; background: #e6effc; color: #245b8e; }
-.process-login-notice h2 { margin: 0 24px 12px; color: #102b55; }
-.process-login-notice p { margin: 0 3px 22px; color: #425975; font-size: 14px; line-height: 1.55; }
-
-/* Detailed step sheet: check status beside title, descriptions from JSONB are readable. */
-.process-modal-heading { display: flex; gap: 12px; align-items: flex-start; margin: 0 34px 12px 0; }
-.process-modal-heading h2 { flex: 1; min-width: 0; margin: 0; }
-.process-modal-quickcheck { flex: 0 0 33px; width: 33px; height: 33px; margin-top: 1px; position: relative; cursor: pointer; }
-.process-modal-quickcheck input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
-.process-modal-quickcheck span { display: grid; place-items: center; width: 33px; height: 33px; border: 2px solid #8da7c2; background: #f5f8fc; border-radius: 9px; color: transparent; }
-.process-modal-quickcheck input:checked + span { background: #258865; border-color: #258865; color: white; }
-.process-modal-quickcheck input:focus-visible + span { outline: 3px solid #79bafa; outline-offset: 3px; }
 .process-required-tag { background: #eaf3ff; border-radius: 9px; color: #295e8b; padding: 5px 8px; font-size: 11px; font-weight: 700; }
-.process-modal-description { margin: 17px 0 12px; white-space: normal; }
-.process-modal-description p { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0 0 13px; }
-.process-modal-description a { color: #185b9e; text-decoration: underline; }
-.process-modal-sources { border-top: 1px solid #dfe8f3; padding-top: 14px; margin-top: 17px; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
-.process-modal-sources h3 { margin: 0; font-size: 13px; }
-.process-modal-sources a { font-size: 12px; color: #195d9a; overflow-wrap: anywhere; }
 
 /* One meaningful step title per card; movement is animated in the React layout effect. */
 .process-step-text strong { font-size: 13px; line-height: 1.33; overflow-wrap: anywhere; }
-.process-roadmap-row { will-change: transform; }
+.process-roadmap-row { padding-bottom: 14px; will-change: transform; }
 @media (prefers-reduced-motion: reduce) { .process-roadmap-row { will-change: auto; } }
 
 /* Back button remains accessible while the long list is scrolled. */
@@ -205,7 +148,7 @@
   backdrop-filter: none;
 }
 .process-back { background: #e9f2ff; border-radius: 12px; width: 40px; min-height: 42px; }
-.process-title { flex: 1; min-width: 0; font-size: clamp(16px, 4.7vw, 21px); }
+.process-title { overflow-wrap: anywhere; flex: 1; min-width: 0; font-size: clamp(16px, 4.7vw, 21px); }
 .process-documents-cta { margin-bottom: 0; }
 .process-steps-scroll {
   flex: 1 1 auto;
@@ -221,4 +164,73 @@
 .process-roadmap { margin-top: 6px; }
 @media (max-width: 375px) {
   .process-detail { padding-inline: 13px; }
+}
+.guide-notice {
+  color: #355a7e; background: #eaf3ff; border-radius: 12px;
+  padding: 9px 12px; font-size: 14px; margin-bottom: 12px;
+}
+.step-dialog {
+  position: fixed; inset: 0; margin: auto;
+  width: min(460px, 100% - 24px); max-width: none; max-height: none;
+  border: 0; border-radius: 24px; padding: 0; overflow: hidden;
+  color: #102b55; background: #fff; box-shadow: 0 24px 72px #0e294c55;
+  --gutter: clamp(16px, 5vw, 23px);
+}
+.step-dialog::backdrop { background: #0b274b99; }
+.step-panel {
+  display: flex; flex-direction: column; max-height: calc(100dvh - 40px);
+  font-size: 16px; line-height: 1.55; overflow-wrap: anywhere;
+}
+.step-bar {
+  display: flex; align-items: flex-start; gap: 12px; padding: 16px var(--gutter) 14px;
+  border-bottom: 1px solid #dfe8f3;
+}
+.step-bar h2 { flex: 1; min-width: 0; font-size: clamp(19px, 5.3vw, 23px); line-height: 1.26; font-weight: 750; margin-block: 5px; letter-spacing: -.35px; }
+.step-bar button {
+  flex: none; width: 44px; height: 44px; display: grid; place-items: center;
+  background: #edf3fa; border-radius: 50%; cursor: pointer;
+}
+.step-body { min-height: 0; padding: 16px var(--gutter) 22px; overflow-y: auto; overscroll-behavior: contain; }
+.step-body:focus-visible { outline-offset: -3px; }
+.step-summary { font-weight: 550; margin-bottom: 8px; }
+.step-dialog .process-required-tag { display: inline-block; font-size: 13px; }
+.guide-topics { margin-top: 18px; border: 1px solid #d7e3f0; border-radius: 16px; }
+.guide-topics details + details { border-top: 1px solid #d7e3f0; }
+.guide-topics summary {
+  list-style: none; display: flex; align-items: center; justify-content: space-between;
+  min-height: 52px; gap: 10px; padding: 13px 15px; line-height: 1.4; font-weight: 680; cursor: pointer;
+}
+.guide-topics summary::-webkit-details-marker { display: none; }
+.guide-topics summary::after {
+  content: ''; width: 9px; height: 9px; flex: none; margin: 0 3px 4px;
+  border: solid #245b8e; border-width: 0 2px 2px 0; transform: rotate(45deg);
+}
+.guide-topics details[open] summary { color: #195d9a; }
+.guide-topics details[open] summary::after { transform: rotate(225deg); margin-top: 7px; }
+.guide-topics .guide-markdown { padding: 0 15px 15px; }
+.guide-markdown { color: #304968; }
+.guide-markdown :is(p, ul, ol, blockquote, pre) { margin: .7em 0; }
+.guide-markdown :is(h1,h2,h3,h4,h5,h6), .step-body h3 { font-weight: 720; font-size: 18px; color: #102b55; line-height: 1.35; margin: 1.1em 0 .45em; }
+.guide-markdown ul { list-style: disc; }
+.guide-markdown ol { list-style: decimal; }
+.guide-markdown :is(ul,ol) { padding-inline-start: 1.25em; }
+.guide-markdown li + li { margin-top: .5em; }
+.guide-markdown blockquote { border-left: 3px solid #a8cbed; padding-left: 12px; }
+.guide-markdown pre { white-space: pre-wrap; }
+.guide-markdown a, .step-sources a { color: #155e9c; text-decoration: underline; text-underline-offset: 3px; }
+.step-docs, .step-sources { margin-top: 24px; }
+.step-doc { border-bottom: 1px solid #dfe8f3; padding-block: 6px 10px; }
+.step-doc label { display: flex; cursor: pointer; gap: 12px; align-items: flex-start; padding-top: 8px; min-height: 44px; font-weight: 620; }
+.step-doc input { flex: none; width: 21px; height: 21px; margin-top: 2px; accent-color: #207450; }
+.step-doc p, .step-doc small { margin-left: 33px; color: #425975; font-size: 15px; }
+.step-doc small { display: block; font-size: 14px; font-weight: 650; color: #875112; }
+.step-doc .step-doc-required { color: #355a7e; }
+.step-download { display: inline-flex; gap: 8px; align-items: center; margin: 6px 0 0 33px; padding: 10px 12px; min-height: 44px; background: #eaf3ff; color: #1a538b; font-size: 15px; font-weight: 680; border-radius: 12px; }
+.step-download svg { flex: none; }
+.step-sources a { display: block; min-height: 44px; padding-block: 9px; }
+.step-panel footer { padding: 12px var(--gutter) max(14px, env(safe-area-inset-bottom)); border-top: 1px solid #dfe8f3; }
+.step-dialog .process-modal-action[aria-pressed=true] { background: #217550; }
+
+@media (max-height: 680px) {
+  .home-shell--process .home-hero { flex-basis: 87px; }
 }
