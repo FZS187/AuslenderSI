@@ -1,0 +1,17 @@
+Auslender SI – poročilo o trenutnem stanju projekta
+RVIR 2026/2027, 18. 12. 2026
+Lola Novaković, Filip Sekulović in Veljko Stojanović
+
+Kaj smo že naredili?
+
+Vzpostavili smo podatkovno bazo ter zasnovali in izdelali uporabniški vmesnik. Glavni postopek uporabe aplikacije že deluje. Študent lahko izbere upravni postopek, pregleda navodila po korakih in preveri, katere dokumente potrebuje. Po prijavi lahko označi opravljene korake in pripravljene dokumente. Aplikacija shrani njegov napredek, zato lahko pozneje nadaljuje tam, kjer je končal.
+
+V GitHub Actions smo vzpostavili avtomatizirano preverjanje kode, izvajanje testov in gradnjo aplikacije. Uspešno smo izdelali tudi datoteko APK za Android.
+
+Kaj še manjka?
+
+Urediti moramo gostovanje aplikacije ter dodati koledar in opomnike. Uporabniški vmesnik za asistenta je že pripravljen, povezati pa ga moramo še s storitvijo umetne inteligence. Prevesti moramo tudi obstoječa navodila ter dodati in prevesti preostale načrtovane postopke.
+
+S katerimi težavami se srečujemo?
+
+Največ težav imamo pri organizaciji skupinskega dela na GitHubu, saj se na uporabo orodij za razporejanje nalog in spremljanje napredka še navajamo. Večino odprtih vprašanj rešimo prek sporočil na Discordu ali v živo, ko se srečamo. Zato na GitHubu ni vedno razvidno, kaj smo se dogovorili in kdo je prevzel posamezno nalogo. To želimo izboljšati tako, da bomo po dogovorih sproti posodabljali naloge na GitHubu.
