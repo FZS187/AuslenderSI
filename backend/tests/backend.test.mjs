@@ -95,6 +95,22 @@ test('the published study permit has six Serbian steps and an ordered checklist'
   assert.equal(countries.filter((country) => country.clanica_eu).length, 27)
 })
 
+test('published procedures match Serbian and Croatian profiles in catalog order', async (t) => {
+  const common = ['davcna_stevilka', 'prijava_zacasnega_prebivalisca']
+  const nonEu = ['prvo_dovoljenje', ...common, 'podaljsanje_dovoljenja']
+  for (const [country, group, expected] of [['RS', 'NON_EU', nonEu], ['HR', 'EU', common]]) {
+    const { token } = await account(t, 'catalog', { puno_ime: 'Test Student', drzavljanstvo: country })
+    const profiles = ok(await api(table('uporabniki', {
+      select: 'drzavljanstvo,drzavljanstvo_tip',
+    }), { token }), 'Read signed-in profile')
+    assert.deepEqual(profiles, [{ drzavljanstvo: country, drzavljanstvo_tip: group }])
+    const catalog = ok(await api('/rest/v1/rpc/katalog_postopkov', {
+      method: 'POST', token, body: { drzavljanstvo: profiles[0].drzavljanstvo },
+    }), 'Read published catalog')
+    assert.deepEqual(catalog.map(({ koda }) => koda).filter(code => nonEu.includes(code)), expected)
+  }
+})
+
 test('the public catalog filters by country and EU group', async (t) => {
   const { eu, nonEu, serbia, all } = await createCitizenshipFixtures(t)
   const fixtureIds = new Set([eu, nonEu, serbia, all].map(({ id }) => id))
@@ -247,6 +263,23 @@ async function saveProgress(user, kind, id, checked) {
     method: 'POST', token: user.token, body: { uporabnik_id: user.id, ...progress }, prefer: 'resolution=merge-duplicates',
   }), `Save ${kind} with status ${checked}`)
 }
+
+test('passport progress survives sign-in across the first permit and renewal checklists', async (t) => {
+  const user = await account(t, 'passport')
+  async function passport(code) {
+    const { dokumenti } = await guide(code, true)
+    const matches = dokumenti.filter(doc => doc.podroben_opis._meta.slug === 'passport')
+    assert.equal(matches.length, 1, `Expected one passport in ${code}`)
+    return matches[0].id
+  }
+  const id = await passport('prvo_dovoljenje')
+  await saveProgress(user, 'document', id, true)
+  const { access_token: token } = ok(await signIn(user), 'Sign in again to reload progress')
+  const renewalId = await passport('podaljsanje_dovoljenja')
+  assert.equal(renewalId, id)
+  const progress = table('uporabnik_dokumenti', { select: 'pripravljeno', dokument_id: `eq.${renewalId}` })
+  assert.deepEqual(ok(await api(progress, { token }), 'Reload passport status'), [{ pripravljeno: true }])
+})
 
 async function pairStatus(user, document) {
   const { token } = user
