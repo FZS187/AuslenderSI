@@ -47,6 +47,13 @@ class LocalImportTests(unittest.TestCase):
         create temporary view fixture_steps as
         select * from public.koraki where postopek_id in (select id from fixture_process);
 
+        -- A later Serbian-only import must retain existing translations.
+        update public.koraki
+        set podroben_opis = podroben_opis || '{{"en": "Keep this translation"}}'::jsonb,
+            opis = jsonb_set(jsonb_set(opis, '{{_meta,summary,en}}', '"Keep this summary"'),
+                             '{{_meta,sections,en}}', '[{{"title": "Keep this section"}}]')
+        where id in (select id from fixture_steps);
+
         create temporary view fixture_documents as
         select id from public.dokumenti where podroben_opis#>>'{{_meta,slug}}' = '{document_slug}';
 
@@ -114,6 +121,11 @@ class LocalImportTests(unittest.TestCase):
         begin
             if not exists (select 1 from fixture_steps
                            where strpos(opis->>'sr', '## Instructions') > 0
+                           and podroben_opis->>'sr' = opis->>'sr'
+                           and podroben_opis->>'en' = 'Keep this translation'
+                           and opis#>>'{{_meta,summary,en}}' = 'Keep this summary'
+                           and opis#>>'{{_meta,sections,en,0,title}}' = 'Keep this section'
+                           and not (podroben_opis ? '_meta')
                            and strpos(opis->>'sr', 'actions |') = 0
                            and opis#>>'{{_meta,sections,sr,0,type}}' = 'actions'
                            and opis#>>'{{_meta,sections,sr,0,items,0}}' = '{revised}') then

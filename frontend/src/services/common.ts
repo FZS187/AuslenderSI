@@ -16,13 +16,15 @@ export function field(value: Json | undefined, key: string): Json | undefined {
     : undefined
 }
 
-export function localized(value: Json | undefined, lang: string) {
+export function localized(value: Json | undefined, lang: string, legacy?: Json) {
   if (typeof value === 'string') return { text: value, code: lang }
   for (const code of [contentLanguage(lang), 'sl', 'en', 'sr']) {
-    const text = field(value, code)
-    if (typeof text === 'string' && text.trim())
-      return { text, code }
+    for (const source of [value, legacy]) {
+      const text = field(source, code)
+      if (typeof text === 'string' && text.trim()) return { text, code }
+    }
   }
+  if (typeof legacy === 'string') return { text: legacy, code: lang }
   return { text: '', code: lang }
 }
 

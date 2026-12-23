@@ -36,6 +36,21 @@ describe('translated', () => {
   })
 })
 
+describe('localized step instructions', () => {
+  it('prefers the dedicated translation when both fields contain it', () => {
+    expect(localized({ sr: 'Novo' }, 'sr', { sr: 'Staro' })).toEqual({ text: 'Novo', code: 'sr' })
+  })
+
+  it('reads the legacy translation before switching languages', () => {
+    expect(localized({ sl: 'Novo', en: ' ' }, 'en', { en: 'Instructions' }))
+      .toEqual({ text: 'Instructions', code: 'en' })
+  })
+
+  it('supports an older schema and reports the actual fallback language', () => {
+    expect(localized(undefined, 'sl', { sr: 'Uputstvo' })).toEqual({ text: 'Uputstvo', code: 'sr' })
+  })
+})
+
 describe('field', () => {
   it('reads keys from plain JSON objects', () => {
     expect(field({ a: 1 }, 'a')).toBe(1)
