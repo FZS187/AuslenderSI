@@ -1,6 +1,6 @@
 import type { Proces } from '../types/process'
 import type { ProcesKorak, Topic } from '../types/step'
-import { db, field, localized, translated } from './common'
+import { contentLanguage, db, field, localized, translated } from './common'
 
 export async function fetchProcessSteps(
   process: Pick<Proces, 'id' | 'group'>,
@@ -8,7 +8,8 @@ export async function fetchProcessSteps(
 ): Promise<ProcesKorak[]> {
   const { data } = await db()
     .from('koraki')
-    .select('id,naziv,opis')
+    // Selecting all step columns also works before podroben_opis is deployed.
+    .select('*')
     .eq('postopek_id', process.id)
     .in('ciljna_skupina', ['ALL', process.group])
     .order('vrstni_red')
@@ -16,8 +17,19 @@ export async function fetchProcessSteps(
   return data.map((row) => {
     const meta = field(row.opis, '_meta')
     const required = field(meta, 'required')
-    const description = localized(row.opis, lang)
-    const sections = field(field(meta, 'sections'), description.code)
+    const description = localized(row.podroben_opis, lang, row.opis)
+    const summaries = field(meta, 'summary')
+    const requestedSummary = field(summaries, contentLanguage(lang))
+    const allSections = field(meta, 'sections')
+    // Some older guides have sections only. New Markdown must override stale sections.
+    const language = description.text ? description.code
+      : [contentLanguage(lang), 'sl', 'en', 'sr'].find(code => {
+          const entries = field(allSections, code)
+          return Array.isArray(entries) && entries.length > 0
+        }) ?? description.code
+    const sections = !description.text || description.text === field(row.opis, language)
+      ? field(allSections, language)
+      : undefined
     const documents = field(meta, 'documents')
     const sources = field(meta, 'sources')
     // Never hide part of a guide if its structured representation is incomplete.
@@ -38,9 +50,10 @@ export async function fetchProcessSteps(
       korak: {
         slug: String(field(meta, 'slug') ?? ''),
         naziv: translated(row.naziv, lang),
-        kratak_opis: translated(field(meta, 'summary'), lang),
+        kratak_opis: typeof requestedSummary === 'string' && requestedSummary.trim()
+          ? requestedSummary : translated(summaries, language),
         detaljan_opis: description.text,
-        language: description.code,
+        language,
         sections: Array.isArray(sections) && sections.length === topics.length ? topics : [],
         documents: Array.isArray(documents) ? documents.flatMap(document => {
           const slug = field(document, 'slug')
