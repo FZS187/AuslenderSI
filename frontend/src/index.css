@@ -1,6 +1,9 @@
 @import "tailwindcss";
 
 :root {
+  --app-support: 0.875rem;
+  --app-body: 1rem;
+  --app-step: 1.125rem;
   color: #173d36;
   background: #f4f8f6;
 }

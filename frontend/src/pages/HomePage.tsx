@@ -130,6 +130,7 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
   const [busy, setBusy] = useState(true)
   const [language, setLanguage] = useState<Language>(getStoredLanguage)
   const [displayName, setDisplayName] = useState('')
+  const firstName = displayName.trim().split(/\s+/)[0]
   const [userId, setUserId] = useState<string | null>(null)
   const [started, setStarted] = useState<Proces[]>([])
   const [group, setGroup] = useState<Group>('NON_EU')
@@ -299,7 +300,7 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
       </div>
 
       <nav className="home-bottom-nav" aria-label="Glavna navigacija">
-        {([['home', 'home', text.home], ['my', 'my', text.my], ['assistant', 'ai', text.ai], ['notifications', 'notices', text.notices], ['profile', 'user', access === 'authenticated' && displayName.trim() ? displayName.trim().split(/\s+/)[0] : text.profile]] as const).map(([key, icon, label]) => (
+        {([['home', 'home', text.home], ['my', 'my', text.my], ['assistant', 'ai', text.ai], ['notifications', 'notices', text.notices], ['profile', 'user', access === 'authenticated' && firstName && firstName.length <= 8 ? firstName : text.profile]] as const).map(([key, icon, label]) => (
           <button key={key} type="button" className={`home-nav-item${section === key || ((section === 'process' || section === 'documents') && key === processOrigin) ? ' home-nav-item--active' : ''}`} aria-current={section === key ? 'page' : undefined} onClick={() => openSection(key)}>
             <span className="home-nav-icon"><Icon name={icon} size={24} /></span><span className="home-nav-label">{label}</span>
           </button>
