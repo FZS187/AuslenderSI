@@ -1,3 +1,4 @@
+import { reportFailure, type Operation } from '../lib/diagnostics'
 import { useEffect, useState } from 'react'
 import { fetchDocumentProgress, fetchStepDocuments, saveDocumentProgress } from '../services/documents'
 import type { ProcesKorak } from '../types/step'
@@ -25,15 +26,21 @@ export default function StepDocuments({ row, processId, userId, language, text, 
 
   useEffect(() => {
     let active = true
+    let operation: Operation = 'load documents'
     async function load() {
       const docs = await fetchStepDocuments(processId, row.korak_id, language, row.korak.documents)
+      operation = 'load document progress'
       const progress = userId ? await fetchDocumentProgress(userId, docs.map(doc => doc.id)) : null
       if (!active) return
       setItems(docs)
       setChecked(new Set(docs.filter(doc => progress?.get(doc.id)?.prepared).map(doc => doc.id)))
       setState('ready')
     }
-    void load().catch(() => { if (active) setState('error') })
+    void load().catch(error => {
+      if (!active) return
+      reportFailure('StepDocuments', operation, error)
+      setState('error')
+    })
     return () => { active = false }
   }, [processId, row, userId, language, revision])
 
@@ -45,11 +52,14 @@ export default function StepDocuments({ row, processId, userId, language, text, 
     else next.add(id)
     onSaving(id)
     setSaveError(false)
+    let operation: Operation = 'save document progress'
     try {
       await saveDocumentProgress(userId, processId, id, next.has(id))
       setChecked(next)
+      operation = 'load step progress'
       await onProgress()
-    } catch {
+    } catch (error) {
+      reportFailure('StepDocuments', operation, error)
       setSaveError(true)
     } finally {
       onSaving(null)

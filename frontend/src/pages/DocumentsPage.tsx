@@ -1,3 +1,4 @@
+import { reportFailure, type Operation } from '../lib/diagnostics'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
 import type { Proces } from '../types/process'
@@ -53,16 +54,20 @@ export default function DocumentsPage({ process, language, userId, onBack, onReq
 
   useEffect(() => {
     let active = true
+    let operation: Operation = 'load documents'
     void (async () => {
       try {
         const list = await fetchChecklist(process.id, language)
+        operation = 'load document progress'
         const statuses = userId ? await fetchDocumentProgress(userId, list.map(item => item.id)) : new Map<string, DocumentProgress>()
         if (!active) return
         setDocuments(list)
         setProgress(statuses)
         setError('')
-      } catch {
-        if (active) setError(t.error)
+      } catch (error) {
+        if (!active) return
+        reportFailure('DocumentsPage', operation, error)
+        setError(t.error)
       } finally {
         if (active) setLoading(false)
       }
@@ -79,15 +84,19 @@ export default function DocumentsPage({ process, language, userId, onBack, onReq
     if (savingId) return
     setSavingId(doc.id)
     setError('')
+    let operation: Operation = 'save document progress'
     try {
       const next = !progress.get(doc.id)?.prepared
       await saveDocumentProgress(userId, process.id, doc.id, next)
       // A linked step may be updated by a database trigger; refetch authoritative status.
+      operation = 'load document progress'
       const latest = await fetchDocumentProgress(userId, documents.map(item => item.id))
       setProgress(latest)
       onProgressChanged()
-    } catch { setError(t.saveError) }
-    finally { setSavingId(null) }
+    } catch (error) {
+      reportFailure('DocumentsPage', operation, error)
+      setError(t.saveError)
+    } finally { setSavingId(null) }
   }
 
   const documentCard = (doc: DocumentItem) => {
