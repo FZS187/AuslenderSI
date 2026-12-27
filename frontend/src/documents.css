@@ -56,6 +56,19 @@
 .documents-back:hover { background: #e7f2ff; }
 .documents-back:focus-visible { outline: 3px solid #9dc8ff; outline-offset: 2px; }
 
+.documents-labels { display: flex; flex-wrap: wrap; gap: 6px; margin-block: 4px; }
+.documents-labels > span {
+  padding: 3px 8px; border-radius: 8px; background: #e7effa; color: #1b4b73;
+  font-size: .875rem; font-weight: 650; line-height: 1.35; overflow-wrap: anywhere;
+}
+.documents-labels .documents-label--conditional { background: #fff1d8; color: #81480e; }
+.documents-labels .documents-label--optional { background: #eef0f4; color: #47566e; }
+.documents-details .documents-labels { margin-bottom: 12px; }
+.documents-details .documents-condition {
+  margin-bottom: 14px; padding: 12px; border-radius: 12px;
+  color: #683b0c; background: #fff6e5; font-size: 1rem;
+}
+
 /* Static heading + progress. Only the cards (or document details) can scroll. */
 .documents-page {
   display: flex;
