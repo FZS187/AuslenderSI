@@ -1,0 +1,263 @@
+{
+  "code": "eu_residence_registration",
+  "target": "EU",
+  "status": "published",
+  "order": 5,
+  "checklist": [
+    "eu-residence-application-form",
+    "eu-residence-signature-form",
+    "identity-photo",
+    "national-identity-card",
+    "passport",
+    "study-admission",
+    "health-insurance",
+    "eu-student-financial-declaration"
+  ],
+  "title": { "sr": "Potvrda o prijavi boravka za studente iz EU" },
+  "summary": { "sr": "Podnesi zahtev za Potrdilo o prijavi prebivanja ako studiraš u Sloveniji i planiraš da ostaneš duže od 90 dana." },
+  "steps": [
+    {
+      "slug": "prepare-eu-application",
+      "order": 1,
+      "required": true,
+      "title": { "sr": "Popuni zahtev i pripremi priloge" },
+      "summary": { "sr": "Popuni PPPEU-1, potpiši prilog PPPEU-6 i pripremi dokaze sa checkliste." },
+      "markdown": { "sr": "prepare-eu-application.sr.md" },
+      "sources": [
+        {
+          "title": "GOV.SI – Pridobitev potrdila o prijavi prebivanja za državljana EU",
+          "url": "https://www.gov.si/zbirke/storitve/pridobitev-potrdila-o-prijavi-prebivanja-za-drzavljana-eu/"
+        },
+        {
+          "title": "Infotujci – Potrdilo o prijavi prebivanja za državljana EU",
+          "url": "https://infotujci.si/vsebina/drzavljani-eu/prijava-prebivanja/potrdilo-o-prijavi-prebivanja-za-drzavljana-eu/"
+        },
+        {
+          "title": "GOV.SI – Prošnja za izdajo potrdila o prijavi prebivanja za državljana EU (PPPEU-1)",
+          "url": "https://www.gov.si/assets/ministrstva/MNZJU/Dokumenti/DM/obrazci-EU-CH-okt2023/Prosnja-za-izdajo-potrdila-o-prijavi-prebivanja-potrdila-o-prijavi-stalnega-prebivanja-za-drzavljana-EU.pdf"
+        },
+        {
+          "title": "GOV.SI – Priloga k prošnji – obrazec za zajem podpisa (PPPEU-6)",
+          "url": "https://www.gov.si/assets/ministrstva/MNZJU/Dokumenti/DM/obrazci-drzavljani-EU/Priloga-k-prosnji.pdf"
+        },
+        {
+          "title": "PISRS – Zakon o tujcih (ZTuj-2), čl. 119, 122 i 137",
+          "url": "https://pisrs.si/api/uradni-list/objava/u2025046.pdf#page=61"
+        }
+      ],
+      "documents": [
+        {
+          "slug": "eu-residence-application-form",
+          "title": { "sr": "PPPEU-1 – zahtev za potvrdu o prijavi boravka" },
+          "summary": { "sr": "Preuzmi, popuni i potpiši zahtev za Potrdilo o prijavi prebivanja." },
+          "details": { "sr": "Obrazac preuzmi sa GOV.SI. Označi Potrdilo o prijavi prebivanja i u rubriku Namen prebivanja upiši študij." },
+          "authority": { "sr": "Ministrstvo za notranje zadeve (GOV.SI)" },
+          "type": "obrazac",
+          "roles": ["potreban", "za_preuzimanje"],
+          "requirement": "required",
+          "url": "https://www.gov.si/assets/ministrstva/MNZJU/Dokumenti/DM/obrazci-EU-CH-okt2023/Prosnja-za-izdajo-potrdila-o-prijavi-prebivanja-potrdila-o-prijavi-stalnega-prebivanja-za-drzavljana-EU.pdf"
+        },
+        {
+          "slug": "eu-residence-signature-form",
+          "title": { "sr": "PPPEU-6 – prilog za potpis" },
+          "summary": { "sr": "Popuni i potpiši prilog uz glavni zahtev." },
+          "details": { "sr": "Preuzmi prilog sa GOV.SI, upiši prezime, ime, datum rođenja i državljanstvo. Potpiši se unutar označenog pravougaonika bez dodirivanja ivica." },
+          "authority": { "sr": "Ministrstvo za notranje zadeve (GOV.SI)" },
+          "type": "obrazac",
+          "roles": ["potreban", "za_preuzimanje"],
+          "requirement": "required",
+          "url": "https://www.gov.si/assets/ministrstva/MNZJU/Dokumenti/DM/obrazci-drzavljani-EU/Priloga-k-prosnji.pdf"
+        },
+        {
+          "slug": "identity-photo",
+          "title": { "sr": "Lična fotografija ili elektronski referentni broj" },
+          "summary": { "sr": "Priloži fotografiju za dokument ili navedi referentni broj iz elektronskog repozitorijuma fotografija." },
+          "details": { "sr": "Kod fotografa traži fotografiju za slovenačku boravišnu karticu. Ako dobiješ referentni broj iz elektronskog repozitorijuma, koristi ga u polju Ref. št." },
+          "authority": { "sr": "Fotograf" },
+          "type": "ostalo",
+          "roles": ["potreban"],
+          "requirement": "required"
+        },
+        {
+          "slug": "national-identity-card",
+          "title": { "sr": "Lična karta" },
+          "summary": { "sr": "Ličnom kartom možeš da dokažeš identitet." },
+          "details": { "sr": "Ličnu kartu izdaje nadležni organ države koja ti izdaje dokument." },
+          "authority": { "sr": "Organ tvoje države zadužen za izdavanje lične karte" },
+          "type": "licni_dokument",
+          "roles": ["potreban"],
+          "requirement": "conditional",
+          "condition": { "sr": "Priloži ako za ovaj zahtev koristiš ličnu kartu. Dovoljna je jedna važeća isprava, lična karta ili pasoš." }
+        },
+        {
+          "slug": "passport",
+          "title": { "sr": "Važeći pasoš" },
+          "summary": { "sr": "Pripremi važeći pasoš." },
+          "details": { "sr": "Ako ti treba novi pasoš, obrati se nadležnom organu svoje države. Način predaje i posebne uslove važenja proveri u uputstvu za korak." },
+          "authority": { "sr": "Organ tvoje države zadužen za izdavanje pasoša" },
+          "type": "licni_dokument",
+          "roles": ["potreban"],
+          "requirement": "conditional",
+          "condition": { "sr": "Priloži ako za ovaj zahtev koristiš pasoš. Dovoljna je jedna važeća isprava, pasoš ili lična karta." }
+        },
+        {
+          "slug": "study-admission",
+          "title": { "sr": "Potvrda o upisu ili odgovarajući dokaz o prijemu" },
+          "summary": { "sr": "Od ustanove traži potrdilo o vpisu ili drugi dokaz o prijemu koji odgovara tvom programu." },
+          "details": { "sr": "Za redovne studije obrati se studentskoj službi ustanove. Za razmenu ili obuku traži dokaz od ustanove ili organizacije koja vodi program. U odgovarajućim slučajevima potvrdu može izdati nadležni državni organ ili davalac stipendije." },
+          "authority": { "sr": "Obrazovna ustanova ili drugi nadležni izdavalac za tvoj program" },
+          "type": "potvrda",
+          "roles": ["potreban"],
+          "requirement": "required"
+        },
+        {
+          "slug": "health-insurance",
+          "title": { "sr": "Dokaz o zdravstvenom osiguranju" },
+          "summary": { "sr": "Traži dokaz da osiguranje pokriva bar hitne zdravstvene usluge u Sloveniji." },
+          "details": { "sr": "Dokaz izdaje tvoj osiguravač. Ako si obavezno osiguran u Sloveniji, navedi to u obrascu. Upravna enota podatak pribavlja službenim putem." },
+          "authority": { "sr": "Tvoj osiguravač ili slovenačka evidencija obaveznog osiguranja" },
+          "type": "potvrda",
+          "roles": ["potreban"],
+          "requirement": "conditional",
+          "condition": { "sr": "Priloži dokaz ako nisi obavezno osiguran u Sloveniji. Možeš koristiti važeću evropsku karticu zdravstvenog osiguranja. Slovenačko obavezno osiguranje navedi u zahtevu da ga upravna enota proveri službenim putem." }
+        },
+        {
+          "slug": "eu-student-financial-declaration",
+          "title": { "sr": "Izjava studenta o sredstvima za izdržavanje" },
+          "summary": { "sr": "Pripremi izjavu o dovoljnim sredstvima za izdržavanje." },
+          "details": { "sr": "Izjavu pripremaš sam. Član 122 ZTuj-2 predviđa da je izjava studenta dovoljna kao dokaz o sredstvima." },
+          "authority": { "sr": "Student" },
+          "type": "potvrda",
+          "roles": ["potreban"],
+          "requirement": "required"
+        }
+      ]
+    },
+    {
+      "slug": "submit-eu-application",
+      "order": 2,
+      "required": true,
+      "title": { "sr": "Predaj zahtev u upravnoj enoti" },
+      "summary": { "sr": "Predaj zahtev i priloge pre isteka 90 dana od ulaska u Sloveniju." },
+      "markdown": { "sr": "submit-eu-application.sr.md" },
+      "sources": [
+        {
+          "title": "GOV.SI – Pridobitev potrdila o prijavi prebivanja za državljana EU",
+          "url": "https://www.gov.si/zbirke/storitve/pridobitev-potrdila-o-prijavi-prebivanja-za-drzavljana-eu/"
+        },
+        {
+          "title": "Infotujci – Potrdilo o prijavi prebivanja za državljana EU",
+          "url": "https://infotujci.si/vsebina/drzavljani-eu/prijava-prebivanja/potrdilo-o-prijavi-prebivanja-za-drzavljana-eu/"
+        },
+        {
+          "title": "PISRS – Zakon o tujcih (ZTuj-2), čl. 119",
+          "url": "https://pisrs.si/api/uradni-list/objava/u2025046.pdf#page=61"
+        },
+        {
+          "title": "GOV.SI – Upravne enote",
+          "url": "https://www.gov.si/drzavna-uprava/upravne-enote/"
+        }
+      ],
+      "documents": [
+        {
+          "slug": "eu-residence-application-receipt",
+          "title": { "sr": "Potvrda o podnetom zahtevu" },
+          "summary": { "sr": "Sačuvaj potvrdu koju izdaje upravna enota." },
+          "details": { "sr": "Upravna enota izdaje potvrdu kada podneseš zahtev za Potrdilo o prijavi prebivanja." },
+          "authority": { "sr": "Upravna enota" },
+          "type": "potvrda",
+          "roles": ["dobijate"],
+          "requirement": "required"
+        }
+      ]
+    },
+    {
+      "slug": "pay-administrative-fees",
+      "order": 3,
+      "required": true,
+      "title": { "sr": "Plati administrativne takse" },
+      "summary": { "sr": "Plati taksu za zahtev, izdavanje potvrde i izradu kartice prema uputstvu upravne enote." },
+      "markdown": { "sr": "pay-administrative-fees.sr.md" },
+      "sources": [
+        {
+          "title": "Infotujci – Potrdilo o prijavi prebivanja za državljana EU",
+          "url": "https://infotujci.si/vsebina/drzavljani-eu/prijava-prebivanja/potrdilo-o-prijavi-prebivanja-za-drzavljana-eu/"
+        },
+        {
+          "title": "Uradni list RS – Pravilnik o potrdilu o prijavi prebivanja, cena izkaznice",
+          "url": "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2023-01-3890"
+        }
+      ],
+      "documents": []
+    },
+    {
+      "slug": "application-review",
+      "order": 4,
+      "required": true,
+      "title": { "sr": "Prati obradu zahteva" },
+      "summary": { "sr": "Prati obaveštenja i po potrebi dopuni zahtev u roku koji odredi upravna enota." },
+      "markdown": { "sr": "application-review.sr.md" },
+      "sources": [
+        {
+          "title": "Infotujci – Potrdilo o prijavi prebivanja za državljana EU",
+          "url": "https://infotujci.si/vsebina/drzavljani-eu/prijava-prebivanja/potrdilo-o-prijavi-prebivanja-za-drzavljana-eu/"
+        }
+      ],
+      "documents": []
+    },
+    {
+      "slug": "collect-registration-certificate",
+      "order": 5,
+      "required": true,
+      "title": { "sr": "Preuzmi potvrdu o prijavi boravka" },
+      "summary": { "sr": "Lično preuzmi karticu i proveri podatke i datum isteka." },
+      "markdown": { "sr": "collect-registration-certificate.sr.md" },
+      "sources": [
+        {
+          "title": "GOV.SI – Pridobitev potrdila o prijavi prebivanja za državljana EU",
+          "url": "https://www.gov.si/zbirke/storitve/pridobitev-potrdila-o-prijavi-prebivanja-za-drzavljana-eu/"
+        },
+        {
+          "title": "GOV.SI – Prošnja za izdajo potrdila o prijavi prebivanja za državljana EU (PPPEU-1)",
+          "url": "https://www.gov.si/assets/ministrstva/MNZJU/Dokumenti/DM/obrazci-EU-CH-okt2023/Prosnja-za-izdajo-potrdila-o-prijavi-prebivanja-potrdila-o-prijavi-stalnega-prebivanja-za-drzavljana-EU.pdf"
+        },
+        {
+          "title": "PISRS – Zakon o tujcih (ZTuj-2), čl. 137 i 138",
+          "url": "https://pisrs.si/api/uradni-list/objava/u2025046.pdf#page=66"
+        }
+      ],
+      "documents": [
+        {
+          "slug": "eu-residence-registration-card",
+          "title": { "sr": "Potrdilo o prijavi prebivanja – kartica" },
+          "summary": { "sr": "Preuzmi karticu nakon odobrenja zahteva." },
+          "details": { "sr": "Karticu preuzimaš u upravnoj enoti koja ju je izdala. Proveri lične podatke i datum isteka." },
+          "authority": { "sr": "Upravna enota koja izdaje potvrdu" },
+          "type": "licni_dokument",
+          "roles": ["dobijate"],
+          "requirement": "conditional",
+          "condition": { "sr": "Dobijaš je kada upravna enota odobri zahtev." }
+        }
+      ]
+    },
+    {
+      "slug": "register-temporary-address",
+      "order": 6,
+      "required": true,
+      "title": { "sr": "Prijavi privremenu adresu u Sloveniji" },
+      "summary": { "sr": "Proveri ko prijavljuje adresu i od kada teče rok za prijavu." },
+      "markdown": { "sr": "register-temporary-address.sr.md" },
+      "sources": [
+        {
+          "title": "GOV.SI – Prebivališče",
+          "url": "https://www.gov.si/teme/prebivalisce/"
+        },
+        {
+          "title": "eUprava – Prijava začasnega prebivališča",
+          "url": "https://e-uprava.gov.si/si/podrocja/vloge/vloga.html?id=6985&lang=si"
+        }
+      ],
+      "documents": []
+    }
+  ]
+}
