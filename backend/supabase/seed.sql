@@ -522,6 +522,655 @@ begin
 end
 $import$;
 
+-- Guide: bank_account_otp
+-- Imports one validated guide atomically. Generated seed data comes from process.json and Markdown.
+-- Used by the AuslenderSI Python importer and local Supabase initialization.
+do $import$
+declare
+    content jsonb := '{
+  "koda": "bank_account_otp",
+  "ciljna_skupina": "ALL",
+  "drzava_koda": null,
+  "documents": {
+    "passport": {
+      "id": "3a80059b-4c17-5be4-b9e4-cfdba6774d6d",
+      "naziv": {
+        "sr": "Važeći pasoš"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi važeći pasoš."
+      },
+      "podroben_opis": {
+        "sr": "Ako ti treba novi pasoš, obrati se nadležnom organu svoje države. Način predaje i posebne uslove važenja proveri u uputstvu za korak.",
+        "_meta": {
+          "slug": "passport",
+          "type": "licni_dokument"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Organ tvoje države zadužen za izdavanje pasoša"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 1
+    },
+    "national-identity-card": {
+      "id": "4971891d-f595-50ea-b39c-5dace08e7a63",
+      "naziv": {
+        "sr": "Lična karta"
+      },
+      "kratek_opis": {
+        "sr": "Ličnom kartom možeš da dokažeš identitet."
+      },
+      "podroben_opis": {
+        "sr": "Ličnu kartu izdaje nadležni organ države koja ti izdaje dokument.",
+        "_meta": {
+          "slug": "national-identity-card",
+          "type": "licni_dokument"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Organ tvoje države zadužen za izdavanje lične karte"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 2
+    },
+    "slovenian-tax-number-certificate": {
+      "id": "be1abfd7-4194-5d40-8932-b1041d1b4f8c",
+      "naziv": {
+        "sr": "Potrdilo o dodeljeni davčni številki"
+      },
+      "kratek_opis": {
+        "sr": "Potvrda FURS-a na kojoj se nalazi dodeljeni slovenački poreski broj."
+      },
+      "podroben_opis": {
+        "sr": "Potvrda se po pravilu dostavlja poštom. Proveri lične podatke i sačuvaj potvrdu.",
+        "_meta": {
+          "slug": "slovenian-tax-number-certificate",
+          "type": "potvrda"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Finančna uprava Republike Slovenije (FURS)"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 3
+    },
+    "study-admission": {
+      "id": "00562d55-4fc6-538d-b842-54352189c8f0",
+      "naziv": {
+        "sr": "Potvrda o upisu ili odgovarajući dokaz o prijemu"
+      },
+      "kratek_opis": {
+        "sr": "Od ustanove traži potrdilo o vpisu ili drugi dokaz o prijemu koji odgovara tvom programu."
+      },
+      "podroben_opis": {
+        "sr": "Za redovne studije obrati se studentskoj službi ustanove. Za razmenu ili obuku traži dokaz od ustanove ili organizacije koja vodi program. U odgovarajućim slučajevima potvrdu može izdati nadležni državni organ ili davalac stipendije.",
+        "_meta": {
+          "slug": "study-admission",
+          "type": "potvrda"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Obrazovna ustanova ili drugi nadležni izdavalac za tvoj program"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 4
+    },
+    "eu-residence-registration-card": {
+      "id": "9aae1455-c989-5371-ae40-8197545f4902",
+      "naziv": {
+        "sr": "Potrdilo o prijavi prebivanja – kartica"
+      },
+      "kratek_opis": {
+        "sr": "Preuzmi karticu nakon odobrenja zahteva."
+      },
+      "podroben_opis": {
+        "sr": "Karticu preuzimaš u upravnoj enoti koja ju je izdala. Proveri lične podatke i datum isteka.",
+        "_meta": {
+          "slug": "eu-residence-registration-card",
+          "type": "licni_dokument"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Upravna enota koja izdaje potvrdu"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 5
+    },
+    "study-permit-card": {
+      "id": "337229cf-e2a3-5c38-917f-ca54b152cde5",
+      "naziv": {
+        "sr": "Kartica dozvole za privremeni boravak radi studiranja"
+      },
+      "kratek_opis": {
+        "sr": "Karticu preuzimaš lično nakon odobrenja zahteva."
+      },
+      "podroben_opis": {
+        "sr": "Na kartici je kao osnov boravka navedeno študent. Pri preuzimanju proveri lične podatke i datum isteka.",
+        "_meta": {
+          "slug": "study-permit-card",
+          "type": "licni_dokument"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Upravna enota koja izdaje dozvolu"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 6
+    },
+    "renewed-study-permit-card": {
+      "id": "5ad404dd-50fb-542e-865f-6f659cef35be",
+      "naziv": {
+        "sr": "Nova kartica studentske boravišne dozvole"
+      },
+      "kratek_opis": {
+        "sr": "Preuzmi novu karticu na način označen u polju 20."
+      },
+      "podroben_opis": {
+        "sr": "Karticu uručuje organ ili pošta, prema izboru iz zahteva za produženje. Proveri lične podatke i datum isteka.",
+        "_meta": {
+          "slug": "renewed-study-permit-card",
+          "type": "licni_dokument"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Upravna enota koja izdaje dozvolu"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 7
+    },
+    "temporary-address-registration-certificate": {
+      "id": "3cce36db-31f0-5bd6-8c5e-84aadb0f54ce",
+      "naziv": {
+        "sr": "Potvrda o prijavi ili odjavi privremenog prebivališta"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi potvrdu koja dokazuje prijavu ili odjavu privremene adrese."
+      },
+      "podroben_opis": {
+        "sr": "Potvrdu zatraži od organa koji je evidentirao prijavu ili odjavu privremenog prebivališta.",
+        "_meta": {
+          "slug": "temporary-address-registration-certificate",
+          "type": "potvrda"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Organ nadležan za evidenciju privremenog prebivališta"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 8
+    },
+    "foreign-address-proof": {
+      "id": "1f646cd7-f5d1-5e60-96b4-bacef52d6594",
+      "naziv": {
+        "sr": "Zvanični dokaz o adresi u inostranstvu"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi kopiju zvaničnog dokumenta koji potvrđuje tvoju adresu van Slovenije."
+      },
+      "podroben_opis": {
+        "sr": "Zatraži dokaz od službe koja vodi evidenciju adresa u zemlji u kojoj živiš. U OTP poslovalnici proveri koji dokument banka prihvata za tvoju zemlju.",
+        "_meta": {
+          "slug": "foreign-address-proof",
+          "type": "potvrda"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Nadležni organ u zemlji u kojoj živiš"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 9
+    },
+    "otp-personal-account-agreement": {
+      "id": "ce7d8529-6974-538a-9253-d5169e1f2182",
+      "naziv": {
+        "sr": "Ugovor o ličnom računu u OTP banci"
+      },
+      "kratek_opis": {
+        "sr": "Sačuvaj ugovor i podatke o računu."
+      },
+      "podroben_opis": {
+        "sr": "Preuzmi primerak ugovora i proveri podatke o računu, uključujući svoj IBAN.",
+        "_meta": {
+          "slug": "otp-personal-account-agreement",
+          "type": "ostalo"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "OTP banka"
+      },
+      "obrazec_url": null
+    }
+  },
+  "naziv": {
+    "sr": "Otvori račun u OTP banci"
+  },
+  "opis": {
+    "sr": "Proveri uslove za Paket Vizija, pripremi dokumente i podnesi zahtev u OTP poslovalnici.",
+    "_meta": {
+      "target": "ALL",
+      "status": "published"
+    }
+  },
+  "vrstni_red": 7,
+  "steps": [
+    {
+      "id": "246abd65-8c40-50e4-bb68-7599db5485ca",
+      "vrstni_red": 1,
+      "naziv": {
+        "sr": "Proveri da li ti odgovara Paket Vizija"
+      },
+      "opis": {
+        "sr": "## Ko može da otvori Paket Vizija?\n\n- Možeš da otvoriš paket od navršenih 18 godina do 27. rođendana ako imaš status redovnog studenta i nisi u redovnom radnom odnosu.\n- OTP može ponovo da traži potvrdu o studentskom statusu dok koristiš paket.\n\n## Šta ako ne ispunjavaš uslove?\n\n- Pitaj u OTP poslovalnici koji drugi račun možeš da otvoriš i koliko se naplaćuje njegovo vođenje.",
+        "_meta": {
+          "slug": "check-otp-account-options",
+          "summary": {
+            "sr": "Proveri uslove za Paket Vizija i pitaj za drugi račun ako ti paket ne odgovara."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "OTP banka – Paket Vizija",
+              "url": "https://www.otpbanka.si/paket-vizija"
+            },
+            {
+              "title": "OTP banka – Splošni pogoji poslovanja s potrošniki",
+              "url": "https://www.otpbanka.si/downloadfile.ashx?fileid=318333#page=13"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Ko može da otvori Paket Vizija?",
+                "markdown": "- Možeš da otvoriš paket od navršenih 18 godina do 27. rođendana ako imaš status redovnog studenta i nisi u redovnom radnom odnosu.\n- OTP može ponovo da traži potvrdu o studentskom statusu dok koristiš paket.",
+                "type": "eligibility",
+                "items": [
+                  "Možeš da otvoriš paket od navršenih 18 godina do 27. rođendana ako imaš status redovnog studenta i nisi u redovnom radnom odnosu.",
+                  "OTP može ponovo da traži potvrdu o studentskom statusu dok koristiš paket."
+                ]
+              },
+              {
+                "title": "Šta ako ne ispunjavaš uslove?",
+                "markdown": "- Pitaj u OTP poslovalnici koji drugi račun možeš da otvoriš i koliko se naplaćuje njegovo vođenje.",
+                "type": "actions",
+                "items": [
+                  "Pitaj u OTP poslovalnici koji drugi račun možeš da otvoriš i koliko se naplaćuje njegovo vođenje."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "f55c2ef0-48a0-5394-9919-92a5f0174270",
+      "vrstni_red": 2,
+      "naziv": {
+        "sr": "Pripremi dokumente za OTP"
+      },
+      "opis": {
+        "sr": "## Šta treba da poneseš?\n\n- Ako si državljanin zemlje van EU, ponesi važeći pasoš. Ako si državljanin EU, možeš poneti važeći pasoš ili važeću ličnu kartu države članice EU.\n- Ponesi FURS-ovu potvrdu o dodeljenom slovenačkom poreskom broju. Ako ga još nemaš, prvo ga zatraži od FURS-a.\n- Od studentske službe zatraži važeću potvrdu o upisu (potrdilo o vpisu). OTP za strane studente traži original ili kopiju potvrde o školovanju, pa ponesi potvrdu i ako već imaš studentsku karticu.\n\n## Koji dokaz o boravku i adresi ti treba?\n\n- Ako živiš u Sloveniji, ponesi važeću dozvolu za boravak ako je to tvoj dokument o boravku. Ako si državljanin EU, EGP-a ili Švajcarske, ponesi odgovarajuće potrdilo o prijavi prebivanja za privremeni ili stalni boravak.\n- Ako živiš u Sloveniji, pripremi i kopiju dokaza o prijavljenoj privremenoj ili stalnoj adresi koji izdaje upravna enota. Kao dokaz adrese OTP prihvata i kopiju identifikacione kartice na kojoj se vidi adresa u Sloveniji, ako ju je izdao organ u EU, EGP-u, Švajcarskoj, Kanadi, Ujedinjenom Kraljevstvu ili SAD.\n- Ako živiš van Slovenije i studiraš u Sloveniji, ponesi kopiju zvaničnog dokaza o adresi u inostranstvu i potvrdu o upisu. U poslovalnici obavezno proveri koji dokaz adrese prihvataju za tvoju zemlju.",
+        "_meta": {
+          "slug": "prepare-otp-documents",
+          "summary": {
+            "sr": "Ako si državljanin zemlje van EU, ponesi važeći pasoš. Kao državljanin EU možeš poneti pasoš ili važeću ličnu kartu države članice EU. Pripremi i potvrde o poreskom broju i upisu, kao i dokumente prema mestu boravka."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "OTP banka – Pridružite se OTP banki",
+              "url": "https://www.otpbanka.si/pridruzite-se-otp-banki"
+            },
+            {
+              "title": "OTP banka – Paket Vizija",
+              "url": "https://www.otpbanka.si/paket-vizija"
+            },
+            {
+              "title": "FURS – Pridobitev davčne številke za tujca",
+              "url": "https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/pridobitev_davcne_stevilke_za_tujca/"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "passport",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ponesi važeći pasoš ako si državljanin zemlje van EU ili ako ga kao državljanin EU koristiš umesto lične karte."
+              }
+            },
+            {
+              "slug": "national-identity-card",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ponesi važeću ličnu kartu države članice EU ako si državljanin EU i koristiš je umesto pasoša."
+              }
+            },
+            {
+              "slug": "slovenian-tax-number-certificate",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "required",
+              "condition": null
+            },
+            {
+              "slug": "study-admission",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "required",
+              "condition": null
+            },
+            {
+              "slug": "eu-residence-registration-card",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ponesi ako si državljanin EU, EGP-a ili Švajcarske i imaš privremeni boravak u Sloveniji. Za stalni boravak ponesi odgovarajuću potvrdu o prijavi stalnog boravka."
+              }
+            },
+            {
+              "slug": "study-permit-card",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ponesi ako živiš u Sloveniji i ovo je tvoja važeća dozvola za boravak."
+              }
+            },
+            {
+              "slug": "renewed-study-permit-card",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ponesi ako živiš u Sloveniji i ova kartica ti je trenutno važeća dozvola za boravak."
+              }
+            },
+            {
+              "slug": "temporary-address-registration-certificate",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ako živiš u Sloveniji i dokazuješ privremenu adresu potvrdom upravne enote, ponesi kopiju potvrde o prijavi. Za stalnu adresu pripremi odgovarajući dokaz."
+              }
+            },
+            {
+              "slug": "foreign-address-proof",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ponesi kopiju ako živiš van Slovenije i studiraš u Sloveniji."
+              }
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Šta treba da poneseš?",
+                "markdown": "- Ako si državljanin zemlje van EU, ponesi važeći pasoš. Ako si državljanin EU, možeš poneti važeći pasoš ili važeću ličnu kartu države članice EU.\n- Ponesi FURS-ovu potvrdu o dodeljenom slovenačkom poreskom broju. Ako ga još nemaš, prvo ga zatraži od FURS-a.\n- Od studentske službe zatraži važeću potvrdu o upisu (potrdilo o vpisu). OTP za strane studente traži original ili kopiju potvrde o školovanju, pa ponesi potvrdu i ako već imaš studentsku karticu.",
+                "type": "actions",
+                "items": [
+                  "Ako si državljanin zemlje van EU, ponesi važeći pasoš. Ako si državljanin EU, možeš poneti važeći pasoš ili važeću ličnu kartu države članice EU.",
+                  "Ponesi FURS-ovu potvrdu o dodeljenom slovenačkom poreskom broju. Ako ga još nemaš, prvo ga zatraži od FURS-a.",
+                  "Od studentske službe zatraži važeću potvrdu o upisu (potrdilo o vpisu). OTP za strane studente traži original ili kopiju potvrde o školovanju, pa ponesi potvrdu i ako već imaš studentsku karticu."
+                ]
+              },
+              {
+                "title": "Koji dokaz o boravku i adresi ti treba?",
+                "markdown": "- Ako živiš u Sloveniji, ponesi važeću dozvolu za boravak ako je to tvoj dokument o boravku. Ako si državljanin EU, EGP-a ili Švajcarske, ponesi odgovarajuće potrdilo o prijavi prebivanja za privremeni ili stalni boravak.\n- Ako živiš u Sloveniji, pripremi i kopiju dokaza o prijavljenoj privremenoj ili stalnoj adresi koji izdaje upravna enota. Kao dokaz adrese OTP prihvata i kopiju identifikacione kartice na kojoj se vidi adresa u Sloveniji, ako ju je izdao organ u EU, EGP-u, Švajcarskoj, Kanadi, Ujedinjenom Kraljevstvu ili SAD.\n- Ako živiš van Slovenije i studiraš u Sloveniji, ponesi kopiju zvaničnog dokaza o adresi u inostranstvu i potvrdu o upisu. U poslovalnici obavezno proveri koji dokaz adrese prihvataju za tvoju zemlju.",
+                "type": "actions",
+                "items": [
+                  "Ako živiš u Sloveniji, ponesi važeću dozvolu za boravak ako je to tvoj dokument o boravku. Ako si državljanin EU, EGP-a ili Švajcarske, ponesi odgovarajuće potrdilo o prijavi prebivanja za privremeni ili stalni boravak.",
+                  "Ako živiš u Sloveniji, pripremi i kopiju dokaza o prijavljenoj privremenoj ili stalnoj adresi koji izdaje upravna enota. Kao dokaz adrese OTP prihvata i kopiju identifikacione kartice na kojoj se vidi adresa u Sloveniji, ako ju je izdao organ u EU, EGP-u, Švajcarskoj, Kanadi, Ujedinjenom Kraljevstvu ili SAD.",
+                  "Ako živiš van Slovenije i studiraš u Sloveniji, ponesi kopiju zvaničnog dokaza o adresi u inostranstvu i potvrdu o upisu. U poslovalnici obavezno proveri koji dokaz adrese prihvataju za tvoju zemlju."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "fd921a7e-e347-5067-b0b9-5b72b91eb83a",
+      "vrstni_red": 3,
+      "naziv": {
+        "sr": "Podnesi zahtev i proveri naknade"
+      },
+      "opis": {
+        "sr": "## Gde podnosiš zahtev?\n\n- Idi u OTP poslovalnicu i zatraži otvaranje računa sa paketom Vizija. Možeš reći „Dober dan, sem tuji študent in bi želel odpreti osebni račun s paketom Vizija.“\n- OTP za digitalno otvaranje novog računa kroz mBank@Net traži slovenačko državljanstvo i poresku rezidentnost samo u Sloveniji. Ako nemaš slovenačko državljanstvo, idi u poslovalnicu.\n\n## Šta popunjavaš u banci?\n\n- Predaj dokumente i proveri da li su podaci o adresi u zahtevu tačni.\n- OTP od novih klijenata prikuplja podatke o poreskoj rezidentnosti na obrascu koji zove samopotrdilo. U poslovalnici obavezno zatraži aktuelni obrazac i proveri šta treba da upišeš. Pripremi podatke o državama u kojima si poreski rezident i poreske brojeve koje tamo imaš.\n\n## Koje naknade da proveriš?\n\n- Prema cenovniku od 1. oktobra 2026, otvaranje prvog računa i vođenje Paketa za mlade su bez naknade. U istom cenovniku banka posebno navodi 5,10 EUR mesečno za račun za nerezidente.\n- Pre potpisa obavezno proveri koju vrstu računa će ti banka otvoriti i koje jednokratne i mesečne naknade važe za tvoj status.",
+        "_meta": {
+          "slug": "submit-otp-application",
+          "summary": {
+            "sr": "Predaj dokumente u OTP poslovalnici. Tamo proveri koju izjavu banka traži i koliko će koštati tvoj račun."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "OTP banka – Pridružite se OTP banki",
+              "url": "https://www.otpbanka.si/pridruzite-se-otp-banki"
+            },
+            {
+              "title": "OTP banka – Splošni pogoji poslovanja s potrošniki",
+              "url": "https://www.otpbanka.si/downloadfile.ashx?fileid=318333#page=9"
+            },
+            {
+              "title": "OTP banka – FATCA in CRS",
+              "url": "https://www.otpbanka.si/fatca-in-crs"
+            },
+            {
+              "title": "OTP banka – Cenik nadomestil za posle s potrošniki",
+              "url": "https://www.otpbanka.si/downloadfile.ashx?fileid=319447"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Gde podnosiš zahtev?",
+                "markdown": "- Idi u OTP poslovalnicu i zatraži otvaranje računa sa paketom Vizija. Možeš reći „Dober dan, sem tuji študent in bi želel odpreti osebni račun s paketom Vizija.“\n- OTP za digitalno otvaranje novog računa kroz mBank@Net traži slovenačko državljanstvo i poresku rezidentnost samo u Sloveniji. Ako nemaš slovenačko državljanstvo, idi u poslovalnicu.",
+                "type": "location",
+                "items": [
+                  "Idi u OTP poslovalnicu i zatraži otvaranje računa sa paketom Vizija. Možeš reći „Dober dan, sem tuji študent in bi želel odpreti osebni račun s paketom Vizija.“",
+                  "OTP za digitalno otvaranje novog računa kroz mBank@Net traži slovenačko državljanstvo i poresku rezidentnost samo u Sloveniji. Ako nemaš slovenačko državljanstvo, idi u poslovalnicu."
+                ]
+              },
+              {
+                "title": "Šta popunjavaš u banci?",
+                "markdown": "- Predaj dokumente i proveri da li su podaci o adresi u zahtevu tačni.\n- OTP od novih klijenata prikuplja podatke o poreskoj rezidentnosti na obrascu koji zove samopotrdilo. U poslovalnici obavezno zatraži aktuelni obrazac i proveri šta treba da upišeš. Pripremi podatke o državama u kojima si poreski rezident i poreske brojeve koje tamo imaš.",
+                "type": "actions",
+                "items": [
+                  "Predaj dokumente i proveri da li su podaci o adresi u zahtevu tačni.",
+                  "OTP od novih klijenata prikuplja podatke o poreskoj rezidentnosti na obrascu koji zove samopotrdilo. U poslovalnici obavezno zatraži aktuelni obrazac i proveri šta treba da upišeš. Pripremi podatke o državama u kojima si poreski rezident i poreske brojeve koje tamo imaš."
+                ]
+              },
+              {
+                "title": "Koje naknade da proveriš?",
+                "markdown": "- Prema cenovniku od 1. oktobra 2026, otvaranje prvog računa i vođenje Paketa za mlade su bez naknade. U istom cenovniku banka posebno navodi 5,10 EUR mesečno za račun za nerezidente.\n- Pre potpisa obavezno proveri koju vrstu računa će ti banka otvoriti i koje jednokratne i mesečne naknade važe za tvoj status.",
+                "type": "fees",
+                "items": [
+                  "Prema cenovniku od 1. oktobra 2026, otvaranje prvog računa i vođenje Paketa za mlade su bez naknade. U istom cenovniku banka posebno navodi 5,10 EUR mesečno za račun za nerezidente.",
+                  "Pre potpisa obavezno proveri koju vrstu računa će ti banka otvoriti i koje jednokratne i mesečne naknade važe za tvoj status."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "005d86f8-fdf4-527d-a223-37bd307f2231",
+      "vrstni_red": 4,
+      "naziv": {
+        "sr": "Potpiši ugovor i preuzmi podatke o računu"
+      },
+      "opis": {
+        "sr": "## Šta dobijaš?\n\n- Kada banka odobri zahtev, pročitaj i potpiši ugovor. Sačuvaj svoj primerak i proveri IBAN.\n- Pitaj kako ćeš dobiti debitnu Visa karticu i PIN i kako da aktiviraš karticu.\n- Ako želiš digitalno bankarstvo, traži uputstvo za aktivaciju mobilne aplikacije mBank@Net i pristup veb bankarstvu Bank@Net.",
+        "_meta": {
+          "slug": "receive-otp-account",
+          "summary": {
+            "sr": "Sačuvaj ugovor i proveri IBAN, preuzimanje kartice i pristup digitalnom bankarstvu."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "OTP banka – Paket Vizija",
+              "url": "https://www.otpbanka.si/paket-vizija"
+            },
+            {
+              "title": "OTP banka – Pridružite se OTP banki",
+              "url": "https://www.otpbanka.si/pridruzite-se-otp-banki"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "otp-personal-account-agreement",
+              "roles": [
+                "dobijate"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Dobijaš nakon odobrenja zahteva i potpisa ugovora."
+              }
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Šta dobijaš?",
+                "markdown": "- Kada banka odobri zahtev, pročitaj i potpiši ugovor. Sačuvaj svoj primerak i proveri IBAN.\n- Pitaj kako ćeš dobiti debitnu Visa karticu i PIN i kako da aktiviraš karticu.\n- Ako želiš digitalno bankarstvo, traži uputstvo za aktivaciju mobilne aplikacije mBank@Net i pristup veb bankarstvu Bank@Net.",
+                "type": "result",
+                "items": [
+                  "Kada banka odobri zahtev, pročitaj i potpiši ugovor. Sačuvaj svoj primerak i proveri IBAN.",
+                  "Pitaj kako ćeš dobiti debitnu Visa karticu i PIN i kako da aktiviraš karticu.",
+                  "Ako želiš digitalno bankarstvo, traži uputstvo za aktivaciju mobilne aplikacije mBank@Net i pristup veb bankarstvu Bank@Net."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "ALL"
+    }
+  ]
+}'::jsonb;
+    process_id uuid;
+    step record;
+    doc record;
+    doc_id uuid;
+    link jsonb;
+    document_ids jsonb := '{}';
+begin
+    insert into public.postopki as p (koda, naziv, opis, vrstni_red, ciljna_skupina, drzava_koda, aktiven)
+    values (content->>'koda', content->'naziv', content->'opis', (content->>'vrstni_red')::integer,
+            content->>'ciljna_skupina', content->>'drzava_koda', true)
+    on conflict (koda) do update
+        set naziv = p.naziv || excluded.naziv, opis = p.opis || excluded.opis,
+            vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina,
+            drzava_koda = excluded.drzava_koda, aktiven = true
+    returning id into process_id;
+
+    -- Never mix an unrelated demo or a renamed step with an existing user's guide.
+    if exists (
+        select 1 from public.koraki k where k.postopek_id = process_id
+        and not exists (select 1 from jsonb_array_elements(content->'steps') s
+                        where (s->>'id')::uuid = k.id)
+    ) then
+        raise exception 'Unmanaged steps in %. Review existing data before importing.', content->>'koda';
+    end if;
+
+    -- Resolve old step-scoped UUIDs by slug. New documents have a shared, step-independent UUID.
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := coalesce(
+            (select d.id from public.dokumenti d where d.podroben_opis#>>'{_meta,slug}' = doc.key),
+            (doc.value->>'id')::uuid
+        );
+        document_ids := document_ids || jsonb_build_object(doc.key, doc_id);
+    end loop;
+    if exists (
+        select 1 from public.postopek_dokumenti pd
+        where pd.postopek_id = process_id
+          and not exists (select 1 from jsonb_each_text(document_ids) item where item.value::uuid = pd.dokument_id)
+    ) then
+        raise exception 'Unmanaged documents in %. Review existing links before importing.', content->>'koda';
+    end if;
+
+    -- Clear positions first so checklist items can swap places without a uniqueness conflict.
+    update public.postopek_dokumenti set polozaj_na_seznamu = null where postopek_id = process_id;
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := (document_ids->>doc.key)::uuid;
+        insert into public.dokumenti as d
+            (id, naziv, kratek_opis, podroben_opis, pristojna_ustanova, obrazec_url)
+        values (doc_id, doc.value->'naziv', doc.value->'kratek_opis', doc.value->'podroben_opis',
+                doc.value->'pristojna_ustanova', doc.value->>'obrazec_url')
+        on conflict (id) do update
+            set naziv = d.naziv || excluded.naziv, kratek_opis = d.kratek_opis || excluded.kratek_opis,
+                podroben_opis = d.podroben_opis || excluded.podroben_opis,
+                pristojna_ustanova = d.pristojna_ustanova || excluded.pristojna_ustanova,
+                obrazec_url = excluded.obrazec_url
+            where d.podroben_opis#>>'{_meta,slug}' = doc.key;
+        if not found then
+            raise exception 'Conflicting document ID for %', doc.key;
+        end if;
+        insert into public.postopek_dokumenti (postopek_id, dokument_id, polozaj_na_seznamu)
+        values (process_id, doc_id, (doc.value->>'polozaj_na_seznamu')::smallint)
+        on conflict (postopek_id, dokument_id) do update
+            set polozaj_na_seznamu = excluded.polozaj_na_seznamu;
+    end loop;
+
+    for step in select * from jsonb_to_recordset(content->'steps')
+        as data(id uuid, naziv jsonb, opis jsonb, vrstni_red integer, ciljna_skupina text)
+    loop
+        -- The validated opis contains localized Markdown and one metadata object.
+        insert into public.koraki as k (id, postopek_id, naziv, opis, podroben_opis, vrstni_red, ciljna_skupina)
+        values (step.id, process_id, step.naziv, step.opis, step.opis - '_meta', step.vrstni_red, step.ciljna_skupina)
+        on conflict (id) do update
+            set naziv = k.naziv || excluded.naziv,
+                -- A shallow merge would lose summaries and sections in languages omitted by this import.
+                opis = k.opis || excluded.opis || jsonb_build_object('_meta',
+                    coalesce(k.opis->'_meta', '{}') || (excluded.opis->'_meta') || jsonb_build_object(
+                        'summary', coalesce(k.opis#>'{_meta,summary}', '{}') || (excluded.opis#>'{_meta,summary}'),
+                        'sections', coalesce(k.opis#>'{_meta,sections}', '{}') || (excluded.opis#>'{_meta,sections}')
+                    )),
+                podroben_opis = k.podroben_opis || excluded.podroben_opis,
+                vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina
+            where k.postopek_id = process_id;
+        if not found then
+            raise exception 'Step % belongs to another process', step.id;
+        end if;
+
+        -- Replace only this step's role links, including placeholder roles from the catalog migration.
+        delete from public.korak_dokumenti where postopek_id = process_id and korak_id = step.id;
+        for link in select value from jsonb_array_elements(step.opis#>'{_meta,documents}')
+        loop
+            insert into public.korak_dokumenti (postopek_id, korak_id, dokument_id, vloga, obvezen)
+            select process_id, step.id, (document_ids->>(link->>'slug'))::uuid, role, link->>'requirement' = 'required'
+            from jsonb_array_elements_text(link->'roles') as roles(role);
+        end loop;
+    end loop;
+end
+$import$;
+
 -- Guide: eu_residence_registration
 -- Imports one validated guide atomically. Generated seed data comes from process.json and Markdown.
 -- Used by the AuslenderSI Python importer and local Supabase initialization.
