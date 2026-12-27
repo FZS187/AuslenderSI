@@ -4,7 +4,7 @@ Preuzmi slovenački obrazac DR-02 iz liste dokumenata ili ga uzmi u finansijskoj
 
 Za prvi upis bez stalnog ili privremenog prebivališta u Sloveniji obavezno navedi ime i prezime, datum i mesto rođenja, pol, državljanstvo, podatke o poreskoj rezidentnosti, stalnu adresu i razlog upisa. Dodaj ostale podatke koje prijavljuješ.
 
-Pripremi **jednu identifikacionu ispravu**, pasoš ili ličnu kartu. Za ličnu predaju ponesi original. Za predaju poštom ili preko punomoćnika pripremi kopiju, a za predaju preko punomoćnika i punomoćje.
+Pripremi **jednu važeću identifikacionu ispravu**. Ako si državljanin EU, možeš da pripremiš ličnu kartu ili pasoš. Ako si iz zemlje van EU, pripremi pasoš ili prethodno proveri kod FURS-a da li prihvata ličnu kartu koju imaš. Za ličnu predaju ponesi original. Za predaju poštom ili preko punomoćnika pripremi kopiju, a za predaju preko punomoćnika i punomoćje.
 
 ## Lični podaci, poreska rezidentnost i adrese
 

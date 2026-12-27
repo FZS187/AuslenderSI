@@ -41,6 +41,8 @@ See the [reusable example](README.md#reusable-example) for the Markdown and its 
 
 ## Describe documents and translations
 
+- In every guide that asks for identification, always advise non-EU citizens to bring a valid passport. Offer a national identity card as a passport alternative only to EU citizens with a valid national identity card issued by an EU member state, where the authority or bank accepts it. State this distinction in the step summary, instructions and checklist conditions wherever those options appear.
+- Verify the accepted documents for each procedure. Keep preparation advice separate from legal requirements. Cite any documented exceptions and never claim that all non-EU identity cards are prohibited without an explicit official source.
 - Distinguish required, conditional and optional documents. Give each conditional document a specific condition in the manifest. Include documents users may need to prepare in the checklist and keep items issued as results off it.
 - Look for an existing document before adding a slug. Reuse its shared description, issuer and form link consistently. Set the roles, requirement and condition for the current step. Set checklist order for the current procedure.
 - Use `sr` for Serbian Latin, `sl` for Slovenian and `en` for English. Match each language in a step's Markdown with a title and summary in that language. Keep facts, requirements and instructions consistent across translations, including descriptions of shared documents.

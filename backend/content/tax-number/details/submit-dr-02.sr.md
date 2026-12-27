@@ -8,7 +8,7 @@ Za prvi upis stranog državljanina FURS navodi sledeće načine predaje.
 
 ### Lično
 
-Ponesi popunjen i potpisan DR-02, original pasoša ili lične karte i priloge koji dokazuju podatke koje prijavljuješ.
+Ponesi popunjen i potpisan DR-02, original identifikacione isprave koju si pripremio prema uputstvu za pripremu priloga i dokaze za podatke koje prijavljuješ.
 
 ### Preko punomoćnika
 
@@ -16,7 +16,7 @@ Punomoćniku daj DR-02 popunjen tvojim podacima, punomoćje, kopiju svoje identi
 
 ### Poštom
 
-Pošalji potpisan DR-02, kopiju pasoša ili lične karte i potrebne priloge na poštansku adresu izabrane ispostave.
+Pošalji potpisan DR-02, kopiju pripremljene identifikacione isprave i potrebne priloge na poštansku adresu izabrane ispostave.
 
 ## Šta važi za eDavki?
 

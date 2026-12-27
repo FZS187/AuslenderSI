@@ -98,7 +98,7 @@
           "type": "licni_dokument",
           "roles": ["potreban"],
           "requirement": "conditional",
-          "condition": { "sr": "Ako za identifikaciju koristiš ličnu kartu, dovoljna je lična karta. Ponesi original za ličnu predaju ili pripremi kopiju za poštu ili punomoćnika." }
+          "condition": { "sr": "Ako si državljanin EU, možeš koristiti važeću ličnu kartu. Ako si iz zemlje van EU, proveri kod FURS-a da li prihvata tvoju ličnu kartu. Ponesi original za ličnu predaju ili pripremi kopiju za poštu ili punomoćnika." }
         },
         {
           "slug": "tax-number-power-of-attorney",

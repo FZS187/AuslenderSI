@@ -94,7 +94,7 @@
             "potreban"
           ],
           "requirement": "conditional",
-          "condition": { "sr": "Ako te prijavljuje dom i identifikuješ se ličnom kartom, pokaži je umesto pasoša." }
+          "condition": { "sr": "Ako te prijavljuje dom, kao državljanin EU možeš pokazati važeću ličnu kartu. Ako si iz zemlje van EU, proveri sa domom da li prihvata tvoju ličnu kartu kao identifikacionu ispravu." }
         },
         {
           "slug": "temporary-address-power-of-attorney",

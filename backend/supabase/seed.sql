@@ -1,3 +1,527 @@
+-- Guide: bank_account_nlb
+-- Imports one validated guide atomically. Generated seed data comes from process.json and Markdown.
+-- Used by the AuslenderSI Python importer and local Supabase initialization.
+do $import$
+declare
+    content jsonb := '{
+  "koda": "bank_account_nlb",
+  "ciljna_skupina": "ALL",
+  "drzava_koda": null,
+  "documents": {
+    "national-identity-card": {
+      "id": "4971891d-f595-50ea-b39c-5dace08e7a63",
+      "naziv": {
+        "sr": "Lična karta"
+      },
+      "kratek_opis": {
+        "sr": "Ličnom kartom možeš da dokažeš identitet."
+      },
+      "podroben_opis": {
+        "sr": "Ličnu kartu izdaje nadležni organ države koja ti izdaje dokument.",
+        "_meta": {
+          "slug": "national-identity-card",
+          "type": "licni_dokument"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Organ tvoje države zadužen za izdavanje lične karte"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 1
+    },
+    "passport": {
+      "id": "3a80059b-4c17-5be4-b9e4-cfdba6774d6d",
+      "naziv": {
+        "sr": "Važeći pasoš"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi važeći pasoš."
+      },
+      "podroben_opis": {
+        "sr": "Ako ti treba novi pasoš, obrati se nadležnom organu svoje države. Način predaje i posebne uslove važenja proveri u uputstvu za korak.",
+        "_meta": {
+          "slug": "passport",
+          "type": "licni_dokument"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Organ tvoje države zadužen za izdavanje pasoša"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 2
+    },
+    "slovenian-tax-number-certificate": {
+      "id": "be1abfd7-4194-5d40-8932-b1041d1b4f8c",
+      "naziv": {
+        "sr": "Potrdilo o dodeljeni davčni številki"
+      },
+      "kratek_opis": {
+        "sr": "Potvrda FURS-a na kojoj se nalazi dodeljeni slovenački poreski broj."
+      },
+      "podroben_opis": {
+        "sr": "Potvrda se po pravilu dostavlja poštom. Proveri lične podatke i sačuvaj potvrdu.",
+        "_meta": {
+          "slug": "slovenian-tax-number-certificate",
+          "type": "potvrda"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Finančna uprava Republike Slovenije (FURS)"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 3
+    },
+    "nlb-tax-residency-self-certification": {
+      "id": "f704c762-0b41-5e7b-b196-5ec4f783c970",
+      "naziv": {
+        "sr": "Samopotrdilo o davčnem rezidentstvu posameznika"
+      },
+      "kratek_opis": {
+        "sr": "Popuni izjavu o poreskoj rezidentnosti pre zaključenja ugovora."
+      },
+      "podroben_opis": {
+        "sr": "Preuzmi obrazac sa sajta NLB-a ili ga uzmi u poslovalnici. Navedi sve države u kojima si poreski rezident i odgovarajuće poreske brojeve.",
+        "_meta": {
+          "slug": "nlb-tax-residency-self-certification",
+          "type": "obrazac"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Nova Ljubljanska banka (NLB)"
+      },
+      "obrazec_url": "https://www.nlb.si/content/dam/nlb/pdf-files/o-banki/samopotrdilo_slo.pdf",
+      "polozaj_na_seznamu": 4
+    },
+    "nlb-personal-account-agreement": {
+      "id": "a2a47285-34b8-546c-ab03-7cb4fa28222d",
+      "naziv": {
+        "sr": "Pogodba o ustanovitvi in vodenju osebnega računa"
+      },
+      "kratek_opis": {
+        "sr": "Sačuvaj primerak ugovora i podatke o računu."
+      },
+      "podroben_opis": {
+        "sr": "NLB zaključuje ugovor nakon provere zahteva i dokumentacije. Traži primerak ugovora i proveri podatke o računu.",
+        "_meta": {
+          "slug": "nlb-personal-account-agreement",
+          "type": "ostalo"
+        }
+      },
+      "pristojna_ustanova": {
+        "sr": "Nova Ljubljanska banka (NLB)"
+      },
+      "obrazec_url": null
+    }
+  },
+  "naziv": {
+    "sr": "Otvori račun u NLB-u"
+  },
+  "opis": {
+    "sr": "Proveri uslove NLB Paketa Moj svet, pripremi dokumente i podnesi zahtev u poslovalnici.",
+    "_meta": {
+      "target": "ALL",
+      "status": "published"
+    }
+  },
+  "vrstni_red": 6,
+  "steps": [
+    {
+      "id": "34db8cec-4434-518c-95f0-a140f392d342",
+      "vrstni_red": 1,
+      "naziv": {
+        "sr": "Proveri koji NLB račun možeš da otvoriš"
+      },
+      "opis": {
+        "sr": "## Za koga je Paket Moj svet?\n\n- Ako imaš najmanje 18 godina, još nisi napunio 27 i imaš punu poslovnu sposobnost, proveri uslove za NLB Paket Moj svet.\n- Opšti uslovi NLB-a predviđaju ovaj paket i za strane državljane i nerezidente. U poslovalnici proveri koje dokaze banka traži za tvoj status.\n- Ako imaš 27 ili više godina ili ne ispunjavaš uslove za Paket Moj svet, pitaj koje su ti druge vrste računa dostupne.\n\n## Kada da pitaš za osnovni platni račun?\n\n- Ako zakonito boraviš u EU i nemaš odgovarajući platni račun u Sloveniji ili se postojeći zatvara, raspitaj se za NLB Osnovni plačilni račun.\n- U poslovalnici ga zatraži izričito. Zahtev za redovni račun ne podnosi automatski i zahtev za osnovni platni račun.",
+        "_meta": {
+          "slug": "check-nlb-account-options",
+          "summary": {
+            "sr": "Proveri da li ispunjavaš uslove za Paket Moj svet ili pitaj za drugu vrstu računa."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "NLB – Paket Moj svet",
+              "url": "https://www.nlb.si/osebno/racuni-in-paketi/paket-moj-svet"
+            },
+            {
+              "title": "NLB – Splošni pogoji poslovanja z NLB Osebnimi računi",
+              "url": "https://www.nlb.si/content/dam/nlb/pdf-files/osebne-finance/racuni-paketi/splosni-pogoji-OR.pdf"
+            },
+            {
+              "title": "NLB – Osnovni plačilni račun",
+              "url": "https://www.nlb.si/osebno/racuni-in-paketi/osnovni-paketni-racun"
+            },
+            {
+              "title": "Banka Slovenije – Pravica do osnovnega plačilnega računa",
+              "url": "https://www.bsi.si/sl/fizicne-osebe/pravica-do-osnovnega-placilnega-racuna"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Za koga je Paket Moj svet?",
+                "markdown": "- Ako imaš najmanje 18 godina, još nisi napunio 27 i imaš punu poslovnu sposobnost, proveri uslove za NLB Paket Moj svet.\n- Opšti uslovi NLB-a predviđaju ovaj paket i za strane državljane i nerezidente. U poslovalnici proveri koje dokaze banka traži za tvoj status.\n- Ako imaš 27 ili više godina ili ne ispunjavaš uslove za Paket Moj svet, pitaj koje su ti druge vrste računa dostupne.",
+                "type": "eligibility",
+                "items": [
+                  "Ako imaš najmanje 18 godina, još nisi napunio 27 i imaš punu poslovnu sposobnost, proveri uslove za NLB Paket Moj svet.",
+                  "Opšti uslovi NLB-a predviđaju ovaj paket i za strane državljane i nerezidente. U poslovalnici proveri koje dokaze banka traži za tvoj status.",
+                  "Ako imaš 27 ili više godina ili ne ispunjavaš uslove za Paket Moj svet, pitaj koje su ti druge vrste računa dostupne."
+                ]
+              },
+              {
+                "title": "Kada da pitaš za osnovni platni račun?",
+                "markdown": "- Ako zakonito boraviš u EU i nemaš odgovarajući platni račun u Sloveniji ili se postojeći zatvara, raspitaj se za NLB Osnovni plačilni račun.\n- U poslovalnici ga zatraži izričito. Zahtev za redovni račun ne podnosi automatski i zahtev za osnovni platni račun.",
+                "type": "actions",
+                "items": [
+                  "Ako zakonito boraviš u EU i nemaš odgovarajući platni račun u Sloveniji ili se postojeći zatvara, raspitaj se za NLB Osnovni plačilni račun.",
+                  "U poslovalnici ga zatraži izričito. Zahtev za redovni račun ne podnosi automatski i zahtev za osnovni platni račun."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "3799f197-d083-51da-bd8b-d14c1aed5231",
+      "vrstni_red": 2,
+      "naziv": {
+        "sr": "Pripremi dokumente za NLB"
+      },
+      "opis": {
+        "sr": "## Šta da poneseš?\n\n- Ako si državljanin EU, ponesi važeću ličnu kartu ili pasoš.\n- Ako si državljanin zemlje van EU, ponesi važeći pasoš.\n- Pripremi poreski broj koji NLB traži za otvaranje. Ako ti treba slovenački poreski broj, pogledaj vodič za dobijanje davčne številke. Ako imaš potvrdu FURS-a, možeš je poneti kao dokaz o broju.\n- Kontaktiraj izabranu poslovalnicu i pitaj da li za tvoj status traži dodatne priloge, kao što su dokaz o boravku ili adresi.\n- Preuzmi Samopotrdilo o davčnem rezidentstvu posameznika ili ga popuni u poslovalnici.\n\n## Kako popunjavaš podatke o sebi?\n\n- U polja Ime i Priimek upiši ime i prezime kao na važećoj ispravi.\n- U Stalni naslov upiši stalnu adresu, poštanski broj, mesto i državu. U Začasni naslov upiši privremenu adresu ako je imaš.\n- Popuni Datum rojstva, Kraj/mesto rojstva i Država rojstva prema podacima sa isprave.\n- U E-naslov i Telefonska številka upiši adresu e-pošte i broj telefona na kojima si dostupan.\n\n## Kako popunjavaš poreske podatke i potpis?\n\n- U Država rezidentstva za davčne namene navedi svaku državu u kojoj si poreski rezident. Ako nisi siguran u svoj status, proveri ga kod FURS-a ili nadležnog poreskog organa.\n- U Davčna številka države rezidentstva upiši poreski broj koji odgovara svakoj navedenoj državi.\n- Ako nemaš strani poreski broj jer ga država ne izdaje svojim rezidentima, u polju 12 označi razlog A.\n- Ako strani poreski broj ili odgovarajuću oznaku ne možeš da dobiješ, u polju 12 označi razlog B i upiši obrazloženje.\n- Pročitaj izjavu, upiši ime i prezime štampanim slovima, mesto i datum, pa potpiši obrazac u Podpis imetnika.\n- Polje Osnova za podpis koristi samo zastupnik. Ako potpisuje po ovlašćenju, prilaže kopiju ovlašćenja. Odeljak Izpolni banka ostavljaš banci.",
+        "_meta": {
+          "slug": "prepare-nlb-documents",
+          "summary": {
+            "sr": "Pripremi važeći pasoš ili, ako si državljanin EU, ličnu kartu. Pripremi i poreski broj i izjavu o poreskoj rezidentnosti."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "NLB – Paket Moj svet",
+              "url": "https://www.nlb.si/osebno/racuni-in-paketi/paket-moj-svet"
+            },
+            {
+              "title": "NLB – Davčno rezidentstvo in samopotrdila",
+              "url": "https://www.nlb.si/osebno/pravna-obvestila/oecd"
+            },
+            {
+              "title": "NLB – Samopotrdilo o davčnem rezidentstvu posameznika",
+              "url": "https://www.nlb.si/content/dam/nlb/pdf-files/o-banki/samopotrdilo_slo.pdf"
+            },
+            {
+              "title": "FURS – Pridobitev davčne številke za tujca",
+              "url": "https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/pridobitev_davcne_stevilke_za_tujca/"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "national-identity-card",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ponesi važeću ličnu kartu ako si državljanin EU i koristiš je umesto pasoša."
+              }
+            },
+            {
+              "slug": "passport",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ponesi važeći pasoš ako si državljanin zemlje van EU ili ako ga kao državljanin EU koristiš umesto lične karte."
+              }
+            },
+            {
+              "slug": "slovenian-tax-number-certificate",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "optional",
+              "condition": null
+            },
+            {
+              "slug": "nlb-tax-residency-self-certification",
+              "roles": [
+                "potreban",
+                "za_preuzimanje"
+              ],
+              "requirement": "required",
+              "condition": null
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Šta da poneseš?",
+                "markdown": "- Ako si državljanin EU, ponesi važeću ličnu kartu ili pasoš.\n- Ako si državljanin zemlje van EU, ponesi važeći pasoš.\n- Pripremi poreski broj koji NLB traži za otvaranje. Ako ti treba slovenački poreski broj, pogledaj vodič za dobijanje davčne številke. Ako imaš potvrdu FURS-a, možeš je poneti kao dokaz o broju.\n- Kontaktiraj izabranu poslovalnicu i pitaj da li za tvoj status traži dodatne priloge, kao što su dokaz o boravku ili adresi.\n- Preuzmi Samopotrdilo o davčnem rezidentstvu posameznika ili ga popuni u poslovalnici.",
+                "type": "actions",
+                "items": [
+                  "Ako si državljanin EU, ponesi važeću ličnu kartu ili pasoš.",
+                  "Ako si državljanin zemlje van EU, ponesi važeći pasoš.",
+                  "Pripremi poreski broj koji NLB traži za otvaranje. Ako ti treba slovenački poreski broj, pogledaj vodič za dobijanje davčne številke. Ako imaš potvrdu FURS-a, možeš je poneti kao dokaz o broju.",
+                  "Kontaktiraj izabranu poslovalnicu i pitaj da li za tvoj status traži dodatne priloge, kao što su dokaz o boravku ili adresi.",
+                  "Preuzmi Samopotrdilo o davčnem rezidentstvu posameznika ili ga popuni u poslovalnici."
+                ]
+              },
+              {
+                "title": "Kako popunjavaš podatke o sebi?",
+                "markdown": "- U polja Ime i Priimek upiši ime i prezime kao na važećoj ispravi.\n- U Stalni naslov upiši stalnu adresu, poštanski broj, mesto i državu. U Začasni naslov upiši privremenu adresu ako je imaš.\n- Popuni Datum rojstva, Kraj/mesto rojstva i Država rojstva prema podacima sa isprave.\n- U E-naslov i Telefonska številka upiši adresu e-pošte i broj telefona na kojima si dostupan.",
+                "type": "actions",
+                "items": [
+                  "U polja Ime i Priimek upiši ime i prezime kao na važećoj ispravi.",
+                  "U Stalni naslov upiši stalnu adresu, poštanski broj, mesto i državu. U Začasni naslov upiši privremenu adresu ako je imaš.",
+                  "Popuni Datum rojstva, Kraj/mesto rojstva i Država rojstva prema podacima sa isprave.",
+                  "U E-naslov i Telefonska številka upiši adresu e-pošte i broj telefona na kojima si dostupan."
+                ]
+              },
+              {
+                "title": "Kako popunjavaš poreske podatke i potpis?",
+                "markdown": "- U Država rezidentstva za davčne namene navedi svaku državu u kojoj si poreski rezident. Ako nisi siguran u svoj status, proveri ga kod FURS-a ili nadležnog poreskog organa.\n- U Davčna številka države rezidentstva upiši poreski broj koji odgovara svakoj navedenoj državi.\n- Ako nemaš strani poreski broj jer ga država ne izdaje svojim rezidentima, u polju 12 označi razlog A.\n- Ako strani poreski broj ili odgovarajuću oznaku ne možeš da dobiješ, u polju 12 označi razlog B i upiši obrazloženje.\n- Pročitaj izjavu, upiši ime i prezime štampanim slovima, mesto i datum, pa potpiši obrazac u Podpis imetnika.\n- Polje Osnova za podpis koristi samo zastupnik. Ako potpisuje po ovlašćenju, prilaže kopiju ovlašćenja. Odeljak Izpolni banka ostavljaš banci.",
+                "type": "actions",
+                "items": [
+                  "U Država rezidentstva za davčne namene navedi svaku državu u kojoj si poreski rezident. Ako nisi siguran u svoj status, proveri ga kod FURS-a ili nadležnog poreskog organa.",
+                  "U Davčna številka države rezidentstva upiši poreski broj koji odgovara svakoj navedenoj državi.",
+                  "Ako nemaš strani poreski broj jer ga država ne izdaje svojim rezidentima, u polju 12 označi razlog A.",
+                  "Ako strani poreski broj ili odgovarajuću oznaku ne možeš da dobiješ, u polju 12 označi razlog B i upiši obrazloženje.",
+                  "Pročitaj izjavu, upiši ime i prezime štampanim slovima, mesto i datum, pa potpiši obrazac u Podpis imetnika.",
+                  "Polje Osnova za podpis koristi samo zastupnik. Ako potpisuje po ovlašćenju, prilaže kopiju ovlašćenja. Odeljak Izpolni banka ostavljaš banci."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "81ae65b7-1636-5b02-98b0-d7b07dbca74e",
+      "vrstni_red": 3,
+      "naziv": {
+        "sr": "Podnesi zahtev i proveri naknade"
+      },
+      "opis": {
+        "sr": "## Gde podnosiš zahtev?\n\n- Idi u izabranu NLB poslovalnicu sa važećom ispravom i pripremljenim podacima.\n- Zatraži račun ili paket koji si izabrao. Banka proverava identitet i može zatražiti dodatnu dokumentaciju za tvoj status.\n- Zatraži pregled ugovora i primenljivih naknada pre potpisa.\n\n## Koje naknade da proveriš?\n\n- NLB za Paket Moj svet navodi osnovnu mesečnu cenu paketa od 0 EUR.\n- Tarifa navodi 20 EUR za pripremu dokumentacije i identifikaciju pri otvaranju računa ili paketa stranom državljaninu ili nerezidentu.\n- Tarifa navodi i 2 EUR mesečno za upravljanje računom stranca ili nerezidenta. Proveri koje stavke banka primenjuje na tvoj račun.\n- Za NLB Osnovni plačilni račun tarifa predviđa izuzetke od te dve naknade i posebno navodi cenu vođenja računa.",
+        "_meta": {
+          "slug": "submit-nlb-application",
+          "summary": {
+            "sr": "Predaj zahtev u NLB poslovalnici i proveri cenu otvaranja i vođenja računa."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "NLB – Paket Moj svet",
+              "url": "https://www.nlb.si/osebno/racuni-in-paketi/paket-moj-svet"
+            },
+            {
+              "title": "NLB – Splošni pogoji poslovanja z NLB Osebnimi računi",
+              "url": "https://www.nlb.si/content/dam/nlb/pdf-files/osebne-finance/racuni-paketi/splosni-pogoji-OR.pdf"
+            },
+            {
+              "title": "NLB – Izvleček iz tarife za prebivalstvo",
+              "url": "https://www.nlb.si/content/dam/nlb/pdf-files/osebne-finance/racuni-paketi/Izvlecek-iz-tarife-osebni-racun-STP.pdf"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Gde podnosiš zahtev?",
+                "markdown": "- Idi u izabranu NLB poslovalnicu sa važećom ispravom i pripremljenim podacima.\n- Zatraži račun ili paket koji si izabrao. Banka proverava identitet i može zatražiti dodatnu dokumentaciju za tvoj status.\n- Zatraži pregled ugovora i primenljivih naknada pre potpisa.",
+                "type": "location",
+                "items": [
+                  "Idi u izabranu NLB poslovalnicu sa važećom ispravom i pripremljenim podacima.",
+                  "Zatraži račun ili paket koji si izabrao. Banka proverava identitet i može zatražiti dodatnu dokumentaciju za tvoj status.",
+                  "Zatraži pregled ugovora i primenljivih naknada pre potpisa."
+                ]
+              },
+              {
+                "title": "Koje naknade da proveriš?",
+                "markdown": "- NLB za Paket Moj svet navodi osnovnu mesečnu cenu paketa od 0 EUR.\n- Tarifa navodi 20 EUR za pripremu dokumentacije i identifikaciju pri otvaranju računa ili paketa stranom državljaninu ili nerezidentu.\n- Tarifa navodi i 2 EUR mesečno za upravljanje računom stranca ili nerezidenta. Proveri koje stavke banka primenjuje na tvoj račun.\n- Za NLB Osnovni plačilni račun tarifa predviđa izuzetke od te dve naknade i posebno navodi cenu vođenja računa.",
+                "type": "fees",
+                "items": [
+                  "NLB za Paket Moj svet navodi osnovnu mesečnu cenu paketa od 0 EUR.",
+                  "Tarifa navodi 20 EUR za pripremu dokumentacije i identifikaciju pri otvaranju računa ili paketa stranom državljaninu ili nerezidentu.",
+                  "Tarifa navodi i 2 EUR mesečno za upravljanje računom stranca ili nerezidenta. Proveri koje stavke banka primenjuje na tvoj račun.",
+                  "Za NLB Osnovni plačilni račun tarifa predviđa izuzetke od te dve naknade i posebno navodi cenu vođenja računa."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "d3cede27-b9d5-5484-a565-526a38b27f50",
+      "vrstni_red": 4,
+      "naziv": {
+        "sr": "Potpiši ugovor i preuzmi podatke o računu"
+      },
+      "opis": {
+        "sr": "## Šta proveravaš u ugovoru?\n\n- Proveri ime, adresu i naziv računa ili paketa pre potpisa.\n- Zatraži svoj primerak ugovora i proveri IBAN računa.\n- Pitaj kako dobijaš karticu i kako aktiviraš NLB Klik ako je dostupan za tvoj račun.\n\n## Kada možeš koristiti račun?\n\n- Prema opštim uslovima NLB-a, račun možeš da koristiš najkasnije narednog radnog dana od zaključenja ugovora.\n- Kad ti studentski servis ili davalac stipendije traži podatke za uplatu, dostavi ime i IBAN koje si dobio od banke.",
+        "_meta": {
+          "slug": "receive-nlb-account",
+          "summary": {
+            "sr": "Sačuvaj ugovor i proveri IBAN, karticu i pristup NLB Kliku."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "NLB – Splošni pogoji poslovanja z NLB Osebnimi računi",
+              "url": "https://www.nlb.si/content/dam/nlb/pdf-files/osebne-finance/racuni-paketi/splosni-pogoji-OR.pdf"
+            },
+            {
+              "title": "NLB – Paket Moj svet",
+              "url": "https://www.nlb.si/osebno/racuni-in-paketi/paket-moj-svet"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "nlb-personal-account-agreement",
+              "roles": [
+                "dobijate"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Dobijaš nakon odobrenja zahteva i potpisa ugovora."
+              }
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Šta proveravaš u ugovoru?",
+                "markdown": "- Proveri ime, adresu i naziv računa ili paketa pre potpisa.\n- Zatraži svoj primerak ugovora i proveri IBAN računa.\n- Pitaj kako dobijaš karticu i kako aktiviraš NLB Klik ako je dostupan za tvoj račun.",
+                "type": "actions",
+                "items": [
+                  "Proveri ime, adresu i naziv računa ili paketa pre potpisa.",
+                  "Zatraži svoj primerak ugovora i proveri IBAN računa.",
+                  "Pitaj kako dobijaš karticu i kako aktiviraš NLB Klik ako je dostupan za tvoj račun."
+                ]
+              },
+              {
+                "title": "Kada možeš koristiti račun?",
+                "markdown": "- Prema opštim uslovima NLB-a, račun možeš da koristiš najkasnije narednog radnog dana od zaključenja ugovora.\n- Kad ti studentski servis ili davalac stipendije traži podatke za uplatu, dostavi ime i IBAN koje si dobio od banke.",
+                "type": "result",
+                "items": [
+                  "Prema opštim uslovima NLB-a, račun možeš da koristiš najkasnije narednog radnog dana od zaključenja ugovora.",
+                  "Kad ti studentski servis ili davalac stipendije traži podatke za uplatu, dostavi ime i IBAN koje si dobio od banke."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ciljna_skupina": "ALL"
+    }
+  ]
+}'::jsonb;
+    process_id uuid;
+    step record;
+    doc record;
+    doc_id uuid;
+    link jsonb;
+    document_ids jsonb := '{}';
+begin
+    insert into public.postopki as p (koda, naziv, opis, vrstni_red, ciljna_skupina, drzava_koda, aktiven)
+    values (content->>'koda', content->'naziv', content->'opis', (content->>'vrstni_red')::integer,
+            content->>'ciljna_skupina', content->>'drzava_koda', true)
+    on conflict (koda) do update
+        set naziv = p.naziv || excluded.naziv, opis = p.opis || excluded.opis,
+            vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina,
+            drzava_koda = excluded.drzava_koda, aktiven = true
+    returning id into process_id;
+
+    -- Never mix an unrelated demo or a renamed step with an existing user's guide.
+    if exists (
+        select 1 from public.koraki k where k.postopek_id = process_id
+        and not exists (select 1 from jsonb_array_elements(content->'steps') s
+                        where (s->>'id')::uuid = k.id)
+    ) then
+        raise exception 'Unmanaged steps in %. Review existing data before importing.', content->>'koda';
+    end if;
+
+    -- Resolve old step-scoped UUIDs by slug. New documents have a shared, step-independent UUID.
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := coalesce(
+            (select d.id from public.dokumenti d where d.podroben_opis#>>'{_meta,slug}' = doc.key),
+            (doc.value->>'id')::uuid
+        );
+        document_ids := document_ids || jsonb_build_object(doc.key, doc_id);
+    end loop;
+    if exists (
+        select 1 from public.postopek_dokumenti pd
+        where pd.postopek_id = process_id
+          and not exists (select 1 from jsonb_each_text(document_ids) item where item.value::uuid = pd.dokument_id)
+    ) then
+        raise exception 'Unmanaged documents in %. Review existing links before importing.', content->>'koda';
+    end if;
+
+    -- Clear positions first so checklist items can swap places without a uniqueness conflict.
+    update public.postopek_dokumenti set polozaj_na_seznamu = null where postopek_id = process_id;
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := (document_ids->>doc.key)::uuid;
+        insert into public.dokumenti as d
+            (id, naziv, kratek_opis, podroben_opis, pristojna_ustanova, obrazec_url)
+        values (doc_id, doc.value->'naziv', doc.value->'kratek_opis', doc.value->'podroben_opis',
+                doc.value->'pristojna_ustanova', doc.value->>'obrazec_url')
+        on conflict (id) do update
+            set naziv = d.naziv || excluded.naziv, kratek_opis = d.kratek_opis || excluded.kratek_opis,
+                podroben_opis = d.podroben_opis || excluded.podroben_opis,
+                pristojna_ustanova = d.pristojna_ustanova || excluded.pristojna_ustanova,
+                obrazec_url = excluded.obrazec_url
+            where d.podroben_opis#>>'{_meta,slug}' = doc.key;
+        if not found then
+            raise exception 'Conflicting document ID for %', doc.key;
+        end if;
+        insert into public.postopek_dokumenti (postopek_id, dokument_id, polozaj_na_seznamu)
+        values (process_id, doc_id, (doc.value->>'polozaj_na_seznamu')::smallint)
+        on conflict (postopek_id, dokument_id) do update
+            set polozaj_na_seznamu = excluded.polozaj_na_seznamu;
+    end loop;
+
+    for step in select * from jsonb_to_recordset(content->'steps')
+        as data(id uuid, naziv jsonb, opis jsonb, vrstni_red integer, ciljna_skupina text)
+    loop
+        -- The validated opis contains localized Markdown and one metadata object.
+        insert into public.koraki as k (id, postopek_id, naziv, opis, podroben_opis, vrstni_red, ciljna_skupina)
+        values (step.id, process_id, step.naziv, step.opis, step.opis - '_meta', step.vrstni_red, step.ciljna_skupina)
+        on conflict (id) do update
+            set naziv = k.naziv || excluded.naziv,
+                -- A shallow merge would lose summaries and sections in languages omitted by this import.
+                opis = k.opis || excluded.opis || jsonb_build_object('_meta',
+                    coalesce(k.opis->'_meta', '{}') || (excluded.opis->'_meta') || jsonb_build_object(
+                        'summary', coalesce(k.opis#>'{_meta,summary}', '{}') || (excluded.opis#>'{_meta,summary}'),
+                        'sections', coalesce(k.opis#>'{_meta,sections}', '{}') || (excluded.opis#>'{_meta,sections}')
+                    )),
+                podroben_opis = k.podroben_opis || excluded.podroben_opis,
+                vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina
+            where k.postopek_id = process_id;
+        if not found then
+            raise exception 'Step % belongs to another process', step.id;
+        end if;
+
+        -- Replace only this step's role links, including placeholder roles from the catalog migration.
+        delete from public.korak_dokumenti where postopek_id = process_id and korak_id = step.id;
+        for link in select value from jsonb_array_elements(step.opis#>'{_meta,documents}')
+        loop
+            insert into public.korak_dokumenti (postopek_id, korak_id, dokument_id, vloga, obvezen)
+            select process_id, step.id, (document_ids->>(link->>'slug'))::uuid, role, link->>'requirement' = 'required'
+            from jsonb_array_elements_text(link->'roles') as roles(role);
+        end loop;
+    end loop;
+end
+$import$;
+
 -- Guide: eu_residence_registration
 -- Imports one validated guide atomically. Generated seed data comes from process.json and Markdown.
 -- Used by the AuslenderSI Python importer and local Supabase initialization.
@@ -2693,7 +3217,7 @@ declare
         "sr": "Popuni DR-02 i pripremi priloge"
       },
       "opis": {
-        "sr": "## Šta treba da uradiš?\n\n- Preuzmi DR-02 iz checkliste i popuni ga čitljivo, velikim štampanim slovima.\n- Upiši lične podatke, stalnu adresu i podatke o poreskoj rezidentnosti.\n- Ako nemaš prijavljeno prebivalište u Sloveniji, navedi razlog u rubrici Razlog vpisa.\n- Potpiši obrazac i pripremi pasoš ili ličnu kartu i dokaze za podatke koje prijavljuješ.\n\n## Na šta da obratiš pažnju?\n\n- Pri prvom upisu ostavi polje Davčna številka prazno.\n- Ako zahtev predaje punomoćnik, pripremi i punomoćje.",
+        "sr": "## Šta treba da uradiš?\n\n- Preuzmi DR-02 iz checkliste i popuni ga čitljivo, velikim štampanim slovima.\n- Upiši lične podatke, stalnu adresu i podatke o poreskoj rezidentnosti.\n- Ako nemaš prijavljeno prebivalište u Sloveniji, navedi razlog u rubrici Razlog vpisa.\n- Potpiši obrazac i pripremi jednu važeću identifikacionu ispravu i dokaze za podatke koje prijavljuješ.\n- Ako si državljanin EU, možeš da pripremiš ličnu kartu ili pasoš. Ako si iz zemlje van EU, pripremi pasoš ili prethodno proveri kod FURS-a da li prihvata ličnu kartu koju imaš.\n\n## Na šta da obratiš pažnju?\n\n- Pri prvom upisu ostavi polje Davčna številka prazno.\n- Ako zahtev predaje punomoćnik, pripremi i punomoćje.",
         "_meta": {
           "slug": "prepare-dr-02",
           "summary": {
@@ -2741,7 +3265,7 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Ako za identifikaciju koristiš ličnu kartu, dovoljna je lična karta. Ponesi original za ličnu predaju ili pripremi kopiju za poštu ili punomoćnika."
+                "sr": "Ako si državljanin EU, možeš koristiti važeću ličnu kartu. Ako si iz zemlje van EU, proveri kod FURS-a da li prihvata tvoju ličnu kartu. Ponesi original za ličnu predaju ili pripremi kopiju za poštu ili punomoćnika."
               }
             },
             {
@@ -2799,13 +3323,14 @@ declare
             "sr": [
               {
                 "title": "Šta treba da uradiš?",
-                "markdown": "- Preuzmi DR-02 iz checkliste i popuni ga čitljivo, velikim štampanim slovima.\n- Upiši lične podatke, stalnu adresu i podatke o poreskoj rezidentnosti.\n- Ako nemaš prijavljeno prebivalište u Sloveniji, navedi razlog u rubrici Razlog vpisa.\n- Potpiši obrazac i pripremi pasoš ili ličnu kartu i dokaze za podatke koje prijavljuješ.",
+                "markdown": "- Preuzmi DR-02 iz checkliste i popuni ga čitljivo, velikim štampanim slovima.\n- Upiši lične podatke, stalnu adresu i podatke o poreskoj rezidentnosti.\n- Ako nemaš prijavljeno prebivalište u Sloveniji, navedi razlog u rubrici Razlog vpisa.\n- Potpiši obrazac i pripremi jednu važeću identifikacionu ispravu i dokaze za podatke koje prijavljuješ.\n- Ako si državljanin EU, možeš da pripremiš ličnu kartu ili pasoš. Ako si iz zemlje van EU, pripremi pasoš ili prethodno proveri kod FURS-a da li prihvata ličnu kartu koju imaš.",
                 "type": "actions",
                 "items": [
                   "Preuzmi DR-02 iz checkliste i popuni ga čitljivo, velikim štampanim slovima.",
                   "Upiši lične podatke, stalnu adresu i podatke o poreskoj rezidentnosti.",
                   "Ako nemaš prijavljeno prebivalište u Sloveniji, navedi razlog u rubrici Razlog vpisa.",
-                  "Potpiši obrazac i pripremi pasoš ili ličnu kartu i dokaze za podatke koje prijavljuješ."
+                  "Potpiši obrazac i pripremi jednu važeću identifikacionu ispravu i dokaze za podatke koje prijavljuješ.",
+                  "Ako si državljanin EU, možeš da pripremiš ličnu kartu ili pasoš. Ako si iz zemlje van EU, pripremi pasoš ili prethodno proveri kod FURS-a da li prihvata ličnu kartu koju imaš."
                 ]
               },
               {
@@ -2830,7 +3355,7 @@ declare
         "sr": "Predaj prijavu FURS-u"
       },
       "opis": {
-        "sr": "## Kako predaješ DR-02?\n\n- Lično: ponesi potpisan DR-02, original pasoša ili lične karte i priloge.\n- Poštom: pošalji potpisan DR-02, kopiju identifikacione isprave i priloge.\n- Preko punomoćnika: daj mu DR-02, punomoćje, kopiju svoje isprave i priloge.\n\n## Gde predaješ zahtev?\n\n- Izaberi finansijsku ispostavu FURS-a, osim Generalni finančni urad i Posebni finančni urad.\n\n## Koliko košta?\n\n- Za prijavu se ne plaća upravna taksa.",
+        "sr": "## Kako predaješ DR-02?\n\n- Lično: ponesi potpisan DR-02, original identifikacione isprave koju si pripremio u prethodnom koraku i priloge.\n- Poštom: pošalji potpisan DR-02, kopiju identifikacione isprave i priloge.\n- Preko punomoćnika: daj mu DR-02, punomoćje, kopiju svoje isprave i priloge.\n\n## Gde predaješ zahtev?\n\n- Izaberi finansijsku ispostavu FURS-a, osim Generalni finančni urad i Posebni finančni urad.\n\n## Koliko košta?\n\n- Za prijavu se ne plaća upravna taksa.",
         "_meta": {
           "slug": "submit-dr-02",
           "summary": {
@@ -2860,10 +3385,10 @@ declare
             "sr": [
               {
                 "title": "Kako predaješ DR-02?",
-                "markdown": "- Lično: ponesi potpisan DR-02, original pasoša ili lične karte i priloge.\n- Poštom: pošalji potpisan DR-02, kopiju identifikacione isprave i priloge.\n- Preko punomoćnika: daj mu DR-02, punomoćje, kopiju svoje isprave i priloge.",
+                "markdown": "- Lično: ponesi potpisan DR-02, original identifikacione isprave koju si pripremio u prethodnom koraku i priloge.\n- Poštom: pošalji potpisan DR-02, kopiju identifikacione isprave i priloge.\n- Preko punomoćnika: daj mu DR-02, punomoćje, kopiju svoje isprave i priloge.",
                 "type": "actions",
                 "items": [
-                  "Lično: ponesi potpisan DR-02, original pasoša ili lične karte i priloge.",
+                  "Lično: ponesi potpisan DR-02, original identifikacione isprave koju si pripremio u prethodnom koraku i priloge.",
                   "Poštom: pošalji potpisan DR-02, kopiju identifikacione isprave i priloge.",
                   "Preko punomoćnika: daj mu DR-02, punomoćje, kopiju svoje isprave i priloge."
                 ]
@@ -3264,7 +3789,7 @@ declare
         "sr": "Pripremi dokaz o pravu stanovanja"
       },
       "opis": {
-        "sr": "## Ako prijavljuješ adresu sam\n\n- Pripremi jedan dokaz, na primer ugovor o zakupu ili podzakupu, ili saglasnost vlasnika ili jednog suvlasnika.\n- Ako te roditelji i nakon punoletstva moraju izdržavati i prijavljuješ se na njihovoj adresi, ovaj dokaz se ne traži.\n- Ako druga osoba prijavljuje adresu u tvoje ime, daj joj pisano punomoćje.\n\n## Ako te prijavljuje dom\n\n- Pokaži jednu važeću identifikacionu ispravu.\n- Daj domu ime, prezime, državljanstvo, EMŠO i podatak o važenju dokumenta o boravku.",
+        "sr": "## Ako prijavljuješ adresu sam\n\n- Pripremi jedan dokaz, na primer ugovor o zakupu ili podzakupu, ili saglasnost vlasnika ili jednog suvlasnika.\n- Ako te roditelji i nakon punoletstva moraju izdržavati i prijavljuješ se na njihovoj adresi, ovaj dokaz se ne traži.\n- Ako druga osoba prijavljuje adresu u tvoje ime, daj joj pisano punomoćje.\n\n## Ako te prijavljuje dom\n\n- Pokaži jednu važeću identifikacionu ispravu.\n- Ako si državljanin EU, možeš pokazati ličnu kartu. Ako si iz zemlje van EU, pripremi pasoš ili proveri s domom koju drugu važeću ispravu možeš da pokažeš.\n- Daj domu ime, prezime, državljanstvo, EMŠO i podatak o važenju dokumenta o boravku.",
         "_meta": {
           "slug": "prepare-address-proof",
           "summary": {
@@ -3313,7 +3838,7 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Ako te prijavljuje dom i identifikuješ se ličnom kartom, pokaži je umesto pasoša."
+                "sr": "Ako te prijavljuje dom, kao državljanin EU možeš pokazati važeću ličnu kartu. Ako si iz zemlje van EU, proveri sa domom da li prihvata tvoju ličnu kartu kao identifikacionu ispravu."
               }
             },
             {
@@ -3341,10 +3866,11 @@ declare
               },
               {
                 "title": "Ako te prijavljuje dom",
-                "markdown": "- Pokaži jednu važeću identifikacionu ispravu.\n- Daj domu ime, prezime, državljanstvo, EMŠO i podatak o važenju dokumenta o boravku.",
+                "markdown": "- Pokaži jednu važeću identifikacionu ispravu.\n- Ako si državljanin EU, možeš pokazati ličnu kartu. Ako si iz zemlje van EU, pripremi pasoš ili proveri s domom koju drugu važeću ispravu možeš da pokažeš.\n- Daj domu ime, prezime, državljanstvo, EMŠO i podatak o važenju dokumenta o boravku.",
                 "type": "actions",
                 "items": [
                   "Pokaži jednu važeću identifikacionu ispravu.",
+                  "Ako si državljanin EU, možeš pokazati ličnu kartu. Ako si iz zemlje van EU, pripremi pasoš ili proveri s domom koju drugu važeću ispravu možeš da pokažeš.",
                   "Daj domu ime, prezime, državljanstvo, EMŠO i podatak o važenju dokumenta o boravku."
                 ]
               }
