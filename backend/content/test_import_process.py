@@ -2,6 +2,7 @@
 # Guards the JSON and Markdown inputs to the Supabase catalog import.
 
 import json
+import re
 import unittest
 from pathlib import Path
 from unittest.mock import patch
@@ -24,6 +25,17 @@ class ImportTests(unittest.TestCase):
     def test_seed_matches_source_files(self):
         seed = CONTENT.parent / "supabase" / "seed.sql"
         self.assertEqual(seed.read_text(encoding="utf-8"), seed_sql(published_catalog(CONTENT)))
+
+    def test_seed_lists_each_published_guide_once(self):
+        expected_codes = []
+        for path in CONTENT.rglob("process.json"):
+            manifest = json.loads(path.read_text(encoding="utf-8"))
+            if manifest["status"] == "published":
+                expected_codes.append(manifest["code"])
+
+        seed = CONTENT.parent / "supabase" / "seed.sql"
+        seed_codes = re.findall(r"^-- Guide: (\S+)$", seed.read_text(encoding="utf-8"), re.MULTILINE)
+        self.assertCountEqual(seed_codes, expected_codes)
 
     def test_study_guide(self):
         guide = self.prepare()
