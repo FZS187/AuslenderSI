@@ -47,7 +47,7 @@ class ContentWatcher:
                 self.translation_job.result()
             except DeepLAccessError:
                 self.translation_worker = None
-            except Exception:
+            except (OSError, ValueError):
                 LOG.error("Translation worker failed. Check the translation setup.")
             self.translation_job = None
         if (self.translation_worker is not None and self.translation_job is None
