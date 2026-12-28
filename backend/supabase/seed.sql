@@ -11,20 +11,28 @@ declare
     "study-permit-form-11-1": {
       "id": "dc54fb97-c36b-5c6b-b7eb-42abe8eed1e9",
       "naziv": {
-        "sr": "Obrazac 11/1 – zahtev za boravak radi studiranja"
+        "sr": "Obrazac 11/1 – zahtev za boravak radi studiranja",
+        "en": "Form 11/1 – Application for a temporary residence permit for studies",
+        "sl": "Obrazec 11/1 – prošnja za dovoljenje za začasno prebivanje zaradi študija"
       },
       "kratek_opis": {
-        "sr": "Preuzmi slovenački obrazac za izdavanje ili produženje dozvole."
+        "sr": "Preuzmi slovenački obrazac za izdavanje ili produženje dozvole.",
+        "en": "Download the Slovenian form for issuing or extending a permit.",
+        "sl": "Prenesite si slovenski obrazec za izdajo ali podaljšanje dovoljenja."
       },
       "podroben_opis": {
         "sr": "Na obrascu označi IZDAJO za prvi zahtev ili PODALJŠANJE za produženje, pa popuni rubrike za izabrani postupak.",
         "_meta": {
           "slug": "study-permit-form-11-1",
           "type": "obrazac"
-        }
+        },
+        "en": "On the form, mark IZDAJO (first issue) or PODALJŠANJE (renewal), then complete the fields for the selected procedure.",
+        "sl": "Na obrazcu označite IZDAJO za prvo vlogo ali PODALJŠANJE za podaljšanje dovoljenja in izpolnite polja za izbrani postopek."
       },
       "pristojna_ustanova": {
-        "sr": "Ministrstvo za notranje zadeve (Infotujci)"
+        "sr": "Ministrstvo za notranje zadeve (Infotujci)",
+        "en": "Ministry of the Interior (Infotujci)",
+        "sl": "Ministrstvo za notranje zadeve (Infotujci)"
       },
       "obrazec_url": "https://infotujci.si/wp-content/uploads/2026/06/11d3d-Dovoljenje-za-zacasno-prebivanje-zaradi-studija-44.-clen.pdf",
       "polozaj_na_seznamu": 1
@@ -32,20 +40,28 @@ declare
     "identity-photo": {
       "id": "1bf4bb8f-d80a-52b4-a31b-baf60483b65f",
       "naziv": {
-        "sr": "Lična fotografija ili elektronski referentni broj"
+        "sr": "Lična fotografija ili elektronski referentni broj",
+        "en": "ID photograph or electronic reference number",
+        "sl": "Fotografija za dokument ali elektronska referenčna številka"
       },
       "kratek_opis": {
-        "sr": "Priloži fotografiju za dokument ili navedi referentni broj iz elektronskog repozitorijuma fotografija."
+        "sr": "Priloži fotografiju za dokument ili navedi referentni broj iz elektronskog repozitorijuma fotografija.",
+        "en": "Attach a photograph for the document or provide the reference number from the electronic photo repository.",
+        "sl": "Priložite fotografijo za dokument ali navedite referenčno številko iz elektronske zbirke fotografij."
       },
       "podroben_opis": {
         "sr": "Kod fotografa traži fotografiju za slovenačku boravišnu karticu. Ako dobiješ referentni broj iz elektronskog repozitorijuma, koristi ga u polju Ref. št.",
         "_meta": {
           "slug": "identity-photo",
           "type": "ostalo"
-        }
+        },
+        "en": "Ask a photographer for a photograph for your Slovenian residence permit card. If you receive a reference number from the electronic photo repository, enter it in the Ref. št. field.",
+        "sl": "Pri fotografu zahtevajte fotografijo za slovensko kartico dovoljenja za prebivanje. Če dobite referenčno številko iz elektronskega odložišča, jo vpišite v polje Ref. št."
       },
       "pristojna_ustanova": {
-        "sr": "Fotograf"
+        "sr": "Fotograf",
+        "en": "Photographer",
+        "sl": "Fotograf"
       },
       "obrazec_url": null,
       "polozaj_na_seznamu": 2
@@ -53,20 +69,28 @@ declare
     "passport": {
       "id": "3a80059b-4c17-5be4-b9e4-cfdba6774d6d",
       "naziv": {
-        "sr": "Važeći pasoš"
+        "sr": "Važeći pasoš",
+        "en": "Valid passport",
+        "sl": "Veljaven potni list"
       },
       "kratek_opis": {
-        "sr": "Pripremi važeći pasoš."
+        "sr": "Pripremi važeći pasoš.",
+        "en": "Prepare a valid passport.",
+        "sl": "Pripravi veljaven potni list."
       },
       "podroben_opis": {
         "sr": "Ako ti treba novi pasoš, obrati se nadležnom organu svoje države. Način predaje i posebne uslove važenja proveri u uputstvu za korak.",
         "_meta": {
           "slug": "passport",
           "type": "licni_dokument"
-        }
+        },
+        "en": "If you need a new passport, contact the competent authority in your country. Check the instructions for this step for submission details and any special validity requirements.",
+        "sl": "Če potrebuješ nov potni list, se obrni na pristojni organ svoje države. Način oddaje in posebne pogoje veljavnosti preveri v navodilih za korak."
       },
       "pristojna_ustanova": {
-        "sr": "Organ tvoje države zadužen za izdavanje pasoša"
+        "sr": "Organ tvoje države zadužen za izdavanje pasoša",
+        "en": "The authority in your country responsible for issuing passports",
+        "sl": "Organ tvoje države, pristojen za izdajo potnih listov"
       },
       "obrazec_url": null,
       "polozaj_na_seznamu": 3
@@ -74,20 +98,28 @@ declare
     "health-insurance": {
       "id": "00121247-4be7-5ea1-b301-91c8358063e0",
       "naziv": {
-        "sr": "Dokaz o zdravstvenom osiguranju"
+        "sr": "Dokaz o zdravstvenom osiguranju",
+        "en": "Proof of health insurance",
+        "sl": "Dokazilo o zdravstvenem zavarovanju"
       },
       "kratek_opis": {
-        "sr": "Traži dokaz da osiguranje pokriva bar hitne zdravstvene usluge u Sloveniji."
+        "sr": "Traži dokaz da osiguranje pokriva bar hitne zdravstvene usluge u Sloveniji.",
+        "en": "Get proof that your insurance covers at least emergency health services in Slovenia.",
+        "sl": "Pridobite dokazilo, da zavarovanje krije najmanj nujne zdravstvene storitve v Sloveniji."
       },
       "podroben_opis": {
         "sr": "Dokaz izdaje tvoj osiguravač. Ako si obavezno osiguran u Sloveniji, navedi to u obrascu. Upravna enota podatak pribavlja službenim putem.",
         "_meta": {
           "slug": "health-insurance",
           "type": "potvrda"
-        }
+        },
+        "en": "Your insurer issues the proof. If you have compulsory health insurance in Slovenia, state this on the form. The administrative unit obtains the information through official channels.",
+        "sl": "Dokazilo izda zavarovalnica. Če ste v Sloveniji obvezno zdravstveno zavarovani, to navedite na obrazcu. Upravna enota podatek pridobi po uradni dolžnosti."
       },
       "pristojna_ustanova": {
-        "sr": "Tvoj osiguravač ili slovenačka evidencija obaveznog osiguranja"
+        "sr": "Tvoj osiguravač ili slovenačka evidencija obaveznog osiguranja",
+        "en": "Your insurer or the Slovenian compulsory health insurance register",
+        "sl": "Vaša zavarovalnica ali slovenska evidenca obveznega zdravstvenega zavarovanja"
       },
       "obrazec_url": null,
       "polozaj_na_seznamu": 4
@@ -95,20 +127,28 @@ declare
     "means-of-support": {
       "id": "455ffd4d-0af8-5a14-9ca1-90cdab8583de",
       "naziv": {
-        "sr": "Dokaz o dovoljnim sredstvima za izdržavanje"
+        "sr": "Dokaz o dovoljnim sredstvima za izdržavanje",
+        "en": "Proof of sufficient means of subsistence",
+        "sl": "Dokazilo o zadostnih sredstvih za preživljanje"
       },
       "kratek_opis": {
-        "sr": "Dokaži izvor sredstava za vreme boravka."
+        "sr": "Dokaži izvor sredstava za vreme boravka.",
+        "en": "Provide proof of your source of funds for the duration of your stay.",
+        "sl": "Predložite dokazilo o viru sredstev za čas vašega bivanja."
       },
       "podroben_opis": {
         "sr": "U zavisnosti od izvora, traži izvod od banke ili potvrdu od davaoca stipendije. Zakon vezuje mesečni minimum za slovenački osnovni iznos minimalnog dohotka (osnovni znesek minimalnega dohodka). Ako su roditelji po pravu tvoje države dužni da te izdržavaju, Infotujci navodi overenu i prevedenu izjavu roditelja kao prihvatljiv dokaz.",
         "_meta": {
           "slug": "means-of-support",
           "type": "potvrda"
-        }
+        },
+        "en": "Depending on the source of your funds, ask for a bank statement or a certificate from the scholarship provider. The law links the monthly minimum to Slovenia’s basic minimum income amount (osnovni znesek minimalnega dohodka). If your parents must support you under the law of your country, Infotujci lists a certified, translated statement from them as acceptable evidence.",
+        "sl": "Glede na vir sredstev zahtevajte bančni izpisek ali potrdilo štipenditorja. Zakon mesečni minimum veže na slovenski osnovni znesek minimalnega dohodka. Če so vas starši po pravu vaše države dolžni preživljati, Infotujci kot sprejemljivo dokazilo navaja overjeno in prevedeno izjavo staršev."
       },
       "pristojna_ustanova": {
-        "sr": "Banka, davalac stipendije ili drugi izdavalac, prema izvoru sredstava"
+        "sr": "Banka, davalac stipendije ili drugi izdavalac, prema izvoru sredstava",
+        "en": "Bank, scholarship provider or other issuer, according to the source of funds",
+        "sl": "Banka, ponudnik štipendije ali drug izdajatelj, odvisno od vira sredstev"
       },
       "obrazec_url": null,
       "polozaj_na_seznamu": 5
@@ -116,20 +156,28 @@ declare
     "criminal-record": {
       "id": "068dc163-d881-5c93-82e5-48ac80a1bdd7",
       "naziv": {
-        "sr": "Potvrda iz kaznene evidencije matične države"
+        "sr": "Potvrda iz kaznene evidencije matične države",
+        "en": "Criminal record certificate from your home country",
+        "sl": "Potrdilo iz kazenske evidence matične države"
       },
       "kratek_opis": {
-        "sr": "Priloži potvrdu za prvi zahtev ili pri produženju ako je organ zatraži."
+        "sr": "Priloži potvrdu za prvi zahtev ili pri produženju ako je organ zatraži.",
+        "en": "Provide the certificate with your first application. For a renewal, provide it if the authority requests it.",
+        "sl": "Potrdilo priložite pri prvi vlogi. Pri podaljšanju ga priložite, če ga organ zahteva."
       },
       "podroben_opis": {
         "sr": "Zatraži potvrdu kod organa koji vodi kaznenu evidenciju u tvojoj matičnoj državi. Kod slovenačkog organa koji prima zahtev proveri da li za tu ispravu traži prevod ili overu.",
         "_meta": {
           "slug": "criminal-record",
           "type": "potvrda"
-        }
+        },
+        "en": "Request the certificate from the authority that keeps criminal records in your home country. Check with the Slovenian authority receiving your application whether it requires translation or certification.",
+        "sl": "Za potrdilo zaprosite pri organu, ki vodi kazensko evidenco v vaši matični državi. Pri slovenskem organu, ki sprejema vlogo, preverite, ali zahteva prevod ali overitev listine."
       },
       "pristojna_ustanova": {
-        "sr": "Organ matične države nadležan za kaznenu evidenciju"
+        "sr": "Organ matične države nadležan za kaznenu evidenciju",
+        "en": "The competent authority of the home state for criminal records",
+        "sl": "Pristojni organ matične države za kazenske evidence"
       },
       "obrazec_url": null,
       "polozaj_na_seznamu": 6
@@ -137,20 +185,28 @@ declare
     "study-admission": {
       "id": "00562d55-4fc6-538d-b842-54352189c8f0",
       "naziv": {
-        "sr": "Potvrda o upisu ili odgovarajući dokaz o prijemu"
+        "sr": "Potvrda o upisu ili odgovarajući dokaz o prijemu",
+        "en": "Certificate of enrolment or other suitable proof of admission",
+        "sl": "Potrdilo o vpisu ali ustrezno dokazilo o sprejemu"
       },
       "kratek_opis": {
-        "sr": "Od ustanove traži potrdilo o vpisu ili drugi dokaz o prijemu koji odgovara tvom programu."
+        "sr": "Od ustanove traži potrdilo o vpisu ili drugi dokaz o prijemu koji odgovara tvom programu.",
+        "en": "Ask the institution for a potrdilo o vpisu or other proof of admission that fits your programme.",
+        "sl": "Pri ustanovi zaprosi za potrdilo o vpisu ali drugo dokazilo o sprejemu, ki ustreza tvojemu programu."
       },
       "podroben_opis": {
         "sr": "Za redovne studije obrati se studentskoj službi ustanove. Za razmenu ili obuku traži dokaz od ustanove ili organizacije koja vodi program. U odgovarajućim slučajevima potvrdu može izdati nadležni državni organ ili davalac stipendije.",
         "_meta": {
           "slug": "study-admission",
           "type": "potvrda"
-        }
+        },
+        "en": "For regular studies, contact the institution’s student services. For an exchange or training programme, ask the institution or organisation that runs it. Where applicable, the relevant public authority or scholarship provider can issue the certificate.",
+        "sl": "Pri rednem študiju se obrni na študentski referat ustanove. Za izmenjavo ali usposabljanje zaprosi za dokazilo pri ustanovi ali organizaciji, ki izvaja program. Kjer je ustrezno, lahko potrdilo izda pristojni državni organ ali štipenditor."
       },
       "pristojna_ustanova": {
-        "sr": "Obrazovna ustanova ili drugi nadležni izdavalac za tvoj program"
+        "sr": "Obrazovna ustanova ili drugi nadležni izdavalac za tvoj program",
+        "en": "The educational institution or another competent issuer for your programme",
+        "sl": "Izobraževalna ustanova ali drug pristojni izdajatelj za tvoj program"
       },
       "obrazec_url": null,
       "polozaj_na_seznamu": 7
@@ -158,20 +214,28 @@ declare
     "additional-evidence": {
       "id": "fb8f1bcd-5eb5-5ed1-a171-a30d998cce6a",
       "naziv": {
-        "sr": "Dodatni dokazi po zahtevu upravne jedinice"
+        "sr": "Dodatni dokazi po zahtevu upravne jedinice",
+        "en": "Additional evidence upon request of the administrative unit",
+        "sl": "Dodatna dokazila na zahtevo upravne enote"
       },
       "kratek_opis": {
-        "sr": "Priloži dodatne isprave koje upravna jedinica traži za tvoj slučaj."
+        "sr": "Priloži dodatne isprave koje upravna jedinica traži za tvoj slučaj.",
+        "en": "Provide the additional documents that the administrative unit is requesting for your case.",
+        "sl": "Predložite dodatne dokumente, ki jih upravna enota zahteva v zvezi z vašo zadevo."
       },
       "podroben_opis": {
         "sr": "U pozivu za dopunu proveri koji dokaz treba da dostaviš, kako da ga predaš i u kom roku.",
         "_meta": {
           "slug": "additional-evidence",
           "type": "ostalo"
-        }
+        },
+        "en": "Check the notice requesting additional evidence for the document you need, how to submit it and the deadline.",
+        "sl": "V pozivu za dopolnitev preverite, katero dokazilo morate predložiti, kako ga predložiti in do kdaj."
       },
       "pristojna_ustanova": {
-        "sr": "Izdavalac zavisi od traženog dokaza"
+        "sr": "Izdavalac zavisi od traženog dokaza",
+        "en": "The issuer depends on the requested evidence.",
+        "sl": "Izdajatelj je odvisen od zahtevanega dokazila."
       },
       "obrazec_url": null,
       "polozaj_na_seznamu": 8
@@ -179,40 +243,56 @@ declare
     "study-permit-card": {
       "id": "337229cf-e2a3-5c38-917f-ca54b152cde5",
       "naziv": {
-        "sr": "Kartica dozvole za privremeni boravak radi studiranja"
+        "sr": "Kartica dozvole za privremeni boravak radi studiranja",
+        "en": "Temporary residence permit card for studies",
+        "sl": "Kartica dovoljenja za začasno prebivanje zaradi študija"
       },
       "kratek_opis": {
-        "sr": "Karticu preuzimaš lično nakon odobrenja zahteva."
+        "sr": "Karticu preuzimaš lično nakon odobrenja zahteva.",
+        "en": "Collect the card in person after your application is approved.",
+        "sl": "Kartico prevzamete osebno po odobritvi vloge."
       },
       "podroben_opis": {
         "sr": "Na kartici je kao osnov boravka navedeno študent. Pri preuzimanju proveri lične podatke i datum isteka.",
         "_meta": {
           "slug": "study-permit-card",
           "type": "licni_dokument"
-        }
+        },
+        "en": "The card lists študent (student) as the basis for residence. Check your personal details and the expiry date when you collect it.",
+        "sl": "Na kartici je kot podlaga za prebivanje navedeno »študent«. Ob prevzemu preverite osebne podatke in datum veljavnosti."
       },
       "pristojna_ustanova": {
-        "sr": "Upravna enota koja izdaje dozvolu"
+        "sr": "Upravna enota koja izdaje dozvolu",
+        "en": "The administrative unit that issues the permit",
+        "sl": "Upravna enota, ki izda dovoljenje"
       },
       "obrazec_url": null
     },
     "right-to-reside-at-address": {
       "id": "8c533c0a-1f50-5038-8599-cc9d06316000",
       "naziv": {
-        "sr": "Dokaz o pravu stanovanja na adresi"
+        "sr": "Dokaz o pravu stanovanja na adresi",
+        "en": "Proof of the right to live at the address",
+        "sl": "Dokazilo o pravici do prebivanja na naslovu"
       },
       "kratek_opis": {
-        "sr": "Pripremi dokaz da imaš pravo da boraviš na adresi koju prijavljuješ."
+        "sr": "Pripremi dokaz da imaš pravo da boraviš na adresi koju prijavljuješ.",
+        "en": "Prepare proof that you have the right to live at the address you are registering.",
+        "sl": "Pripravite dokazilo, da imate pravico prebivati na naslovu, ki ga prijavljate."
       },
       "podroben_opis": {
         "sr": "Primeri su ugovor o zakupu ili podzakupu i saglasnost vlasnika. U zavisnosti od smeštaja, traži odgovarajući dokaz od vlasnika ili pružaoca smeštaja.",
         "_meta": {
           "slug": "right-to-reside-at-address",
           "type": "ostalo"
-        }
+        },
+        "en": "Examples include a tenancy or subletting agreement and the owner''s consent. Ask the owner or accommodation provider for suitable evidence for your accommodation.",
+        "sl": "Primeri so najemna ali podnajemna pogodba in soglasje lastnika. Ustrezno dokazilo glede na vrsto nastanitve zahtevajte od lastnika ali ponudnika nastanitve."
       },
       "pristojna_ustanova": {
-        "sr": "Vlasnik ili pružalac smeštaja, prema vrsti dokaza"
+        "sr": "Vlasnik ili pružalac smeštaja, prema vrsti dokaza",
+        "en": "Owner or accommodation provider, depending on the type of evidence",
+        "sl": "Lastnik ali ponudnik nastanitve, odvisno od vrste dokazila"
       },
       "obrazec_url": null,
       "polozaj_na_seznamu": 9
@@ -238,14 +318,18 @@ declare
       "id": "4856f691-721b-5bac-aaed-614ca238c36b",
       "vrstni_red": 1,
       "naziv": {
-        "sr": "Predaj zahtev i dokumentaciju"
+        "sr": "Predaj zahtev i dokumentaciju",
+        "en": "Submit the application and documentation",
+        "sl": "Predložite vlogo in dokumentacijo"
       },
       "opis": {
         "sr": "## Šta treba da uradiš?\n\n- Popuni obrazac 11/1, označi IZDAJO i potpiši ga.\n- Pripremi priloge iz checkliste, uključujući dokaz o studiranju.\n\n## Kome je namenjeno?\n\n- Studentima izvan EU i EGP za prvi zahtev po članu 44 ZTuj-2.\n- Ako si iz Švajcarske ili imaš studentsku dozvolu druge članice EU, proveri poseban režim.\n\n## Gde predaješ zahtev?\n\n- Ako zakonito boraviš u Sloveniji, predaj zahtev u upravnoj jedinici.\n- Iz inostranstva se obrati nadležnoj slovenačkoj ambasadi ili konzulatu.\n- Pitaj obrazovnu ustanovu da li može predati zahtev u tvoje ime.\n\n## Na koji rok da paziš?\n\n- Ako podnosiš zahtev u Sloveniji po članu 44 stav 6, predaj ga pre isteka dozvoljenog boravka.\n\n## Koliko košta?\n\n- Proveri ukupan iznos i način plaćanja kod organa koji prima zahtev.",
         "_meta": {
           "slug": "submit-study-permit-application",
           "summary": {
-            "sr": "Pripremi obrazac 11/1 i priloge, pa predaj zahtev nadležnom organu."
+            "sr": "Pripremi obrazac 11/1 i priloge, pa predaj zahtev nadležnom organu.",
+            "en": "Prepare Form 11/1 and the supporting documents, then submit the application to the competent authority.",
+            "sl": "Pripravite obrazec 11/1 in priloge, nato pa vlogo predložite pristojnemu organu."
           },
           "required": true,
           "sources": [
@@ -303,7 +387,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Dokaz prilažeš ako nemaš obavezno zdravstveno osiguranje u Sloveniji. Odgovarajuće osiguranje jeste uslov za dozvolu."
+                "sr": "Dokaz prilažeš ako nemaš obavezno zdravstveno osiguranje u Sloveniji. Odgovarajuće osiguranje jeste uslov za dozvolu.",
+                "en": "You must provide proof if you do not have compulsory health insurance in Slovenia. Appropriate insurance is a requirement for the permit.",
+                "sl": "Če v Sloveniji nimate obveznega zdravstvenega zavarovanja, morate predložiti dokazilo o tem. Ustrezno zavarovanje je pogoj za izdajo dovoljenja."
               }
             },
             {
@@ -337,7 +423,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Prilažeš samo ako upravna jedinica zatraži konkretan dokaz."
+                "sr": "Prilažeš samo ako upravna jedinica zatraži konkretan dokaz.",
+                "en": "You only provide it if the administrative unit requests specific evidence.",
+                "sl": "To predložite le, če upravna enota zahteva konkretna dokazila."
               }
             }
           ],
@@ -387,9 +475,103 @@ declare
                   "Proveri ukupan iznos i način plaćanja kod organa koji prima zahtev."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "What do you need to do?",
+                "markdown": "- Fill in Form 11/1, mark IZDAJO (first issue) and sign it.\n- Prepare the supporting documents on the checklist, including proof of studies.",
+                "type": "actions",
+                "items": [
+                  "Fill in Form 11/1, mark IZDAJO (first issue) and sign it.",
+                  "Prepare the supporting documents on the checklist, including proof of studies."
+                ]
+              },
+              {
+                "title": "Who is this for?",
+                "markdown": "- This first application under Article 44 of the Foreigners Act (ZTuj-2) is for students from outside the EU and EEA.\n- If you are from Switzerland or hold a residence permit for studies from another EU member state, check which special rules apply.",
+                "type": "eligibility",
+                "items": [
+                  "This first application under Article 44 of the Foreigners Act (ZTuj-2) is for students from outside the EU and EEA.",
+                  "If you are from Switzerland or hold a residence permit for studies from another EU member state, check which special rules apply."
+                ]
+              },
+              {
+                "title": "Where do you submit the application?",
+                "markdown": "- If you are lawfully staying in Slovenia, submit the application at an administrative unit.\n- If you are abroad, contact the competent Slovenian embassy or consulate.\n- Ask your educational institution whether it can submit the application on your behalf.",
+                "type": "location",
+                "items": [
+                  "If you are lawfully staying in Slovenia, submit the application at an administrative unit.",
+                  "If you are abroad, contact the competent Slovenian embassy or consulate.",
+                  "Ask your educational institution whether it can submit the application on your behalf."
+                ]
+              },
+              {
+                "title": "What deadline applies?",
+                "markdown": "- If you apply in Slovenia under Article 44(6), submit your application before your permitted stay expires.",
+                "type": "deadline",
+                "items": [
+                  "If you apply in Slovenia under Article 44(6), submit your application before your permitted stay expires."
+                ]
+              },
+              {
+                "title": "How much does it cost?",
+                "markdown": "- Check the total fee and payment method with the authority receiving the application.",
+                "type": "fees",
+                "items": [
+                  "Check the total fee and payment method with the authority receiving the application."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kaj morate storiti?",
+                "markdown": "- Izpolnite obrazec 11/1, označite IZDAJO in ga podpišite.\n- Pripravite priloge s kontrolnega seznama, vključno z dokazilom o študiju.",
+                "type": "actions",
+                "items": [
+                  "Izpolnite obrazec 11/1, označite IZDAJO in ga podpišite.",
+                  "Pripravite priloge s kontrolnega seznama, vključno z dokazilom o študiju."
+                ]
+              },
+              {
+                "title": "Komu je namenjena vloga?",
+                "markdown": "- Prva vloga po 44. členu Zakona o tujcih (ZTuj-2) je namenjena študentom iz držav zunaj EU in EGP.\n- Če ste iz Švice ali imate dovoljenje za prebivanje zaradi študija iz druge države članice EU, preverite posebna pravila.",
+                "type": "eligibility",
+                "items": [
+                  "Prva vloga po 44. členu Zakona o tujcih (ZTuj-2) je namenjena študentom iz držav zunaj EU in EGP.",
+                  "Če ste iz Švice ali imate dovoljenje za prebivanje zaradi študija iz druge države članice EU, preverite posebna pravila."
+                ]
+              },
+              {
+                "title": "Kje oddate vlogo?",
+                "markdown": "- Če v Sloveniji zakonito bivate, oddajte vlogo na upravni enoti.\n- Če ste v tujini, se obrnite na pristojno slovensko veleposlaništvo ali konzulat.\n- Vprašajte izobraževalno ustanovo, ali lahko vlogo odda v vašem imenu.",
+                "type": "location",
+                "items": [
+                  "Če v Sloveniji zakonito bivate, oddajte vlogo na upravni enoti.",
+                  "Če ste v tujini, se obrnite na pristojno slovensko veleposlaništvo ali konzulat.",
+                  "Vprašajte izobraževalno ustanovo, ali lahko vlogo odda v vašem imenu."
+                ]
+              },
+              {
+                "title": "Kateri rok velja?",
+                "markdown": "- Če vlogo v Sloveniji vlagate po šestem odstavku 44. člena, jo oddajte pred iztekom dovoljenega bivanja.",
+                "type": "deadline",
+                "items": [
+                  "Če vlogo v Sloveniji vlagate po šestem odstavku 44. člena, jo oddajte pred iztekom dovoljenega bivanja."
+                ]
+              },
+              {
+                "title": "Koliko stane?",
+                "markdown": "- Pri organu, ki sprejema vlogo, preverite skupni znesek in način plačila.",
+                "type": "fees",
+                "items": [
+                  "Pri organu, ki sprejema vlogo, preverite skupni znesek in način plačila."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## What do you need to do?\n\n- Fill in Form 11/1, mark IZDAJO (first issue) and sign it.\n- Prepare the supporting documents on the checklist, including proof of studies.\n\n## Who is this for?\n\n- This first application under Article 44 of the Foreigners Act (ZTuj-2) is for students from outside the EU and EEA.\n- If you are from Switzerland or hold a residence permit for studies from another EU member state, check which special rules apply.\n\n## Where do you submit the application?\n\n- If you are lawfully staying in Slovenia, submit the application at an administrative unit.\n- If you are abroad, contact the competent Slovenian embassy or consulate.\n- Ask your educational institution whether it can submit the application on your behalf.\n\n## What deadline applies?\n\n- If you apply in Slovenia under Article 44(6), submit your application before your permitted stay expires.\n\n## How much does it cost?\n\n- Check the total fee and payment method with the authority receiving the application.",
+        "sl": "## Kaj morate storiti?\n\n- Izpolnite obrazec 11/1, označite IZDAJO in ga podpišite.\n- Pripravite priloge s kontrolnega seznama, vključno z dokazilom o študiju.\n\n## Komu je namenjena vloga?\n\n- Prva vloga po 44. členu Zakona o tujcih (ZTuj-2) je namenjena študentom iz držav zunaj EU in EGP.\n- Če ste iz Švice ali imate dovoljenje za prebivanje zaradi študija iz druge države članice EU, preverite posebna pravila.\n\n## Kje oddate vlogo?\n\n- Če v Sloveniji zakonito bivate, oddajte vlogo na upravni enoti.\n- Če ste v tujini, se obrnite na pristojno slovensko veleposlaništvo ali konzulat.\n- Vprašajte izobraževalno ustanovo, ali lahko vlogo odda v vašem imenu.\n\n## Kateri rok velja?\n\n- Če vlogo v Sloveniji vlagate po šestem odstavku 44. člena, jo oddajte pred iztekom dovoljenega bivanja.\n\n## Koliko stane?\n\n- Pri organu, ki sprejema vlogo, preverite skupni znesek in način plačila."
       },
       "ciljna_skupina": "NON_EU"
     },
@@ -397,14 +579,18 @@ declare
       "id": "495340ae-fb78-54de-89d4-678b5bdedef4",
       "vrstni_red": 2,
       "naziv": {
-        "sr": "Daj biometrijske podatke"
+        "sr": "Daj biometrijske podatke",
+        "en": "Provide biometric data",
+        "sl": "Posredujte biometrične podatke"
       },
       "opis": {
         "sr": "## Šta treba da uradiš?\n\n- Daj otiske prstiju prema uputstvu organa, obično pri predaji zahteva.\n- Fotografiju ili njen referentni broj pripremi uz dokumentaciju iz prvog koraka.\n\n## Gde daješ otiske?\n\n- Na upravnoj jedinici ili u slovenačkoj ambasadi ili konzulatu, prema uputstvu organa.\n- Ako zahtev predaje obrazovna ustanova, proveri kada i gde dolaziš lično.",
         "_meta": {
           "slug": "provide-biometrics",
           "summary": {
-            "sr": "Daj otiske prstiju i prati uputstvo organa za fotografiju."
+            "sr": "Daj otiske prstiju i prati uputstvo organa za fotografiju.",
+            "en": "Give your fingerprints and follow the authority’s instructions about the photograph.",
+            "sl": "Oddajte prstne odtise in upoštevajte navodila pristojnega organa glede fotografije."
           },
           "required": true,
           "sources": [
@@ -438,9 +624,51 @@ declare
                   "Ako zahtev predaje obrazovna ustanova, proveri kada i gde dolaziš lično."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "What do you need to do?",
+                "markdown": "- Give your fingerprints as instructed by the authority, usually when submitting the application.\n- Prepare the photograph or its reference number with the documents from the first step.",
+                "type": "actions",
+                "items": [
+                  "Give your fingerprints as instructed by the authority, usually when submitting the application.",
+                  "Prepare the photograph or its reference number with the documents from the first step."
+                ]
+              },
+              {
+                "title": "Where do you give your fingerprints?",
+                "markdown": "- At the administrative unit or at a Slovenian embassy or consulate, as instructed by the authority.\n- If your educational institution submits the application, check when and where you need to appear in person.",
+                "type": "location",
+                "items": [
+                  "At the administrative unit or at a Slovenian embassy or consulate, as instructed by the authority.",
+                  "If your educational institution submits the application, check when and where you need to appear in person."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kaj morate storiti?",
+                "markdown": "- Oddajte prstne odtise po navodilih pristojnega organa, običajno ob oddaji vloge.\n- Fotografijo ali njeno referenčno številko pripravite skupaj s prilogami iz prvega koraka.",
+                "type": "actions",
+                "items": [
+                  "Oddajte prstne odtise po navodilih pristojnega organa, običajno ob oddaji vloge.",
+                  "Fotografijo ali njeno referenčno številko pripravite skupaj s prilogami iz prvega koraka."
+                ]
+              },
+              {
+                "title": "Kje oddate prstne odtise?",
+                "markdown": "- Na upravni enoti ali na slovenskem veleposlaništvu ali konzulatu, po navodilih organa.\n- Če vlogo odda izobraževalna ustanova, preverite, kdaj in kam morate priti osebno.",
+                "type": "location",
+                "items": [
+                  "Na upravni enoti ali na slovenskem veleposlaništvu ali konzulatu, po navodilih organa.",
+                  "Če vlogo odda izobraževalna ustanova, preverite, kdaj in kam morate priti osebno."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## What do you need to do?\n\n- Give your fingerprints as instructed by the authority, usually when submitting the application.\n- Prepare the photograph or its reference number with the documents from the first step.\n\n## Where do you give your fingerprints?\n\n- At the administrative unit or at a Slovenian embassy or consulate, as instructed by the authority.\n- If your educational institution submits the application, check when and where you need to appear in person.",
+        "sl": "## Kaj morate storiti?\n\n- Oddajte prstne odtise po navodilih pristojnega organa, običajno ob oddaji vloge.\n- Fotografijo ali njeno referenčno številko pripravite skupaj s prilogami iz prvega koraka.\n\n## Kje oddate prstne odtise?\n\n- Na upravni enoti ali na slovenskem veleposlaništvu ali konzulatu, po navodilih organa.\n- Če vlogo odda izobraževalna ustanova, preverite, kdaj in kam morate priti osebno."
       },
       "ciljna_skupina": "NON_EU"
     },
@@ -448,14 +676,18 @@ declare
       "id": "0b088eea-6601-55ce-ab43-1aa1b88b6dfa",
       "vrstni_red": 3,
       "naziv": {
-        "sr": "Obrada zahteva u upravnoj jedinici"
+        "sr": "Obrada zahteva u upravnoj jedinici",
+        "en": "Application review at the administrative unit",
+        "sl": "Obravnava vloge na upravni enoti"
       },
       "opis": {
         "sr": "## Šta treba da uradiš?\n\n- Prati obaveštenja dok upravna jedinica proverava zahtev.\n- Ako traže dopunu, dostavi navedeni dokaz u roku i na način iz poziva.",
         "_meta": {
           "slug": "application-review",
           "summary": {
-            "sr": "Prati obaveštenja dok upravna jedinica proverava zahtev i priloge."
+            "sr": "Prati obaveštenja dok upravna jedinica proverava zahtev i priloge.",
+            "en": "Follow the notifications while the administrative unit verifies the request and the attachments.",
+            "sl": "Sledite obvestilom, medtem ko upravna enota preverja zahtevek in priloge."
           },
           "required": true,
           "sources": [
@@ -480,9 +712,33 @@ declare
                   "Ako traže dopunu, dostavi navedeni dokaz u roku i na način iz poziva."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "What do you need to do?",
+                "markdown": "- Check for notices while the administrative unit reviews your application.\n- If the authority asks for additional evidence, provide the specified document by the deadline and in the manner stated in the notice.",
+                "type": "actions",
+                "items": [
+                  "Check for notices while the administrative unit reviews your application.",
+                  "If the authority asks for additional evidence, provide the specified document by the deadline and in the manner stated in the notice."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kaj morate storiti?",
+                "markdown": "- Spremljajte obvestila, medtem ko upravna enota preverja vlogo.\n- Če organ zahteva dopolnitev, predložite navedeno dokazilo v roku in na način iz poziva.",
+                "type": "actions",
+                "items": [
+                  "Spremljajte obvestila, medtem ko upravna enota preverja vlogo.",
+                  "Če organ zahteva dopolnitev, predložite navedeno dokazilo v roku in na način iz poziva."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## What do you need to do?\n\n- Check for notices while the administrative unit reviews your application.\n- If the authority asks for additional evidence, provide the specified document by the deadline and in the manner stated in the notice.",
+        "sl": "## Kaj morate storiti?\n\n- Spremljajte obvestila, medtem ko upravna enota preverja vlogo.\n- Če organ zahteva dopolnitev, predložite navedeno dokazilo v roku in na način iz poziva."
       },
       "ciljna_skupina": "NON_EU"
     },
@@ -490,14 +746,18 @@ declare
       "id": "c3c98206-bf9a-5035-a845-681b7be09ebc",
       "vrstni_red": 4,
       "naziv": {
-        "sr": "Odluka o izdavanju dozvole"
+        "sr": "Odluka o izdavanju dozvole",
+        "en": "Decision on the permit application",
+        "sl": "Odločba o izdaji dovoljenja"
       },
       "opis": {
         "sr": "## Šta treba da uradiš?\n\n- Prati obaveštenja o odluci.\n- Ako je zahtev odobren, prati uputstvo za lično preuzimanje.\n- Ako je zahtev odbijen, pročitaj obrazloženje i pouku o pravnom sredstvu.",
         "_meta": {
           "slug": "permit-decision",
           "summary": {
-            "sr": "Prati obaveštenje o ishodu zahteva."
+            "sr": "Prati obaveštenje o ishodu zahteva.",
+            "en": "Follow the notification of the outcome of the request.",
+            "sl": "Spremljajte obvestilo o izidu zahtevka."
           },
           "required": true,
           "sources": [
@@ -523,9 +783,35 @@ declare
                   "Ako je zahtev odbijen, pročitaj obrazloženje i pouku o pravnom sredstvu."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "What should you do?",
+                "markdown": "- Follow updates on the decision.\n- If the request is approved, follow the instructions for in-person collection.\n- If the request has been refused, read the reasons and the guidance on the legal remedy.",
+                "type": "actions",
+                "items": [
+                  "Follow updates on the decision.",
+                  "If the request is approved, follow the instructions for in-person collection.",
+                  "If the request has been refused, read the reasons and the guidance on the legal remedy."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kaj morate storiti?",
+                "markdown": "- Spremljajte obvestila o odločitvi.\n- Če je vloga odobrena, upoštevajte navodila za osebni prevzem.\n- Če je vloga zavrnjena, preberite obrazložitev in pouk o pravnem sredstvu.",
+                "type": "actions",
+                "items": [
+                  "Spremljajte obvestila o odločitvi.",
+                  "Če je vloga odobrena, upoštevajte navodila za osebni prevzem.",
+                  "Če je vloga zavrnjena, preberite obrazložitev in pouk o pravnem sredstvu."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## What should you do?\n\n- Follow updates on the decision.\n- If the request is approved, follow the instructions for in-person collection.\n- If the request has been refused, read the reasons and the guidance on the legal remedy.",
+        "sl": "## Kaj morate storiti?\n\n- Spremljajte obvestila o odločitvi.\n- Če je vloga odobrena, upoštevajte navodila za osebni prevzem.\n- Če je vloga zavrnjena, preberite obrazložitev in pouk o pravnem sredstvu."
       },
       "ciljna_skupina": "NON_EU"
     },
@@ -533,14 +819,18 @@ declare
       "id": "ba2f9301-faee-5348-a226-f67cd282378f",
       "vrstni_red": 5,
       "naziv": {
-        "sr": "Lično preuzmi boravišnu karticu"
+        "sr": "Lično preuzmi boravišnu karticu",
+        "en": "Collect your residence card in person",
+        "sl": "Osebno prevzemite kartico dovoljenja za prebivanje"
       },
       "opis": {
         "sr": "## Šta treba da uradiš?\n\n- Ako je zahtev odobren, preuzmi karticu lično kod organa navedenog u obaveštenju.\n- Proveri da li ti treba termin.\n\n## Šta dobijaš?\n\n- Dobijaš boravišnu karticu. Proveri lične podatke i datum isteka.",
         "_meta": {
           "slug": "collect-permit-card",
           "summary": {
-            "sr": "Ako je zahtev odobren, preuzmi karticu kod organa navedenog u pozivu."
+            "sr": "Ako je zahtev odobren, preuzmi karticu kod organa navedenog u pozivu.",
+            "en": "If the request is approved, collect the card from the authority specified in the notification.",
+            "sl": "Če je vloga odobrena, kartico prevzemite pri organu, navedenem v obvestilu."
           },
           "required": true,
           "sources": [
@@ -561,7 +851,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Dobijaš je kada organ odobri zahtev."
+                "sr": "Dobijaš je kada organ odobri zahtev.",
+                "en": "You receive the card when the authority approves the application.",
+                "sl": "Kartico prejmete, ko organ odobri vlogo."
               }
             }
           ],
@@ -584,9 +876,49 @@ declare
                   "Dobijaš boravišnu karticu. Proveri lične podatke i datum isteka."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "What should you do?",
+                "markdown": "- If the request is approved, collect the card in person from the body specified in the notification.\n- Check if you need an appointment.",
+                "type": "actions",
+                "items": [
+                  "If the request is approved, collect the card in person from the body specified in the notification.",
+                  "Check if you need an appointment."
+                ]
+              },
+              {
+                "title": "What do you get?",
+                "markdown": "- You are receiving a residence permit card. Check your personal details and the expiry date.",
+                "type": "result",
+                "items": [
+                  "You are receiving a residence permit card. Check your personal details and the expiry date."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kaj morate storiti?",
+                "markdown": "- Če je vloga odobrena, kartico osebno prevzemite pri organu, navedenem v obvestilu.\n- Preverite, ali potrebujete termin.",
+                "type": "actions",
+                "items": [
+                  "Če je vloga odobrena, kartico osebno prevzemite pri organu, navedenem v obvestilu.",
+                  "Preverite, ali potrebujete termin."
+                ]
+              },
+              {
+                "title": "Kaj prejmete?",
+                "markdown": "- Prejeli boste kartico dovoljenja za prebivanje. Preverite osebne podatke in datum veljavnosti.",
+                "type": "result",
+                "items": [
+                  "Prejeli boste kartico dovoljenja za prebivanje. Preverite osebne podatke in datum veljavnosti."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## What should you do?\n\n- If the request is approved, collect the card in person from the body specified in the notification.\n- Check if you need an appointment.\n\n## What do you get?\n\n- You are receiving a residence permit card. Check your personal details and the expiry date.",
+        "sl": "## Kaj morate storiti?\n\n- Če je vloga odobrena, kartico osebno prevzemite pri organu, navedenem v obvestilu.\n- Preverite, ali potrebujete termin.\n\n## Kaj prejmete?\n\n- Prejeli boste kartico dovoljenja za prebivanje. Preverite osebne podatke in datum veljavnosti."
       },
       "ciljna_skupina": "NON_EU"
     },
@@ -594,14 +926,18 @@ declare
       "id": "fa6bd742-7ef8-5b15-9a9e-40e81ee1cc04",
       "vrstni_red": 6,
       "naziv": {
-        "sr": "Prijavi privremenu adresu u Sloveniji"
+        "sr": "Prijavi privremenu adresu u Sloveniji",
+        "en": "Register a temporary address in Slovenia",
+        "sl": "Prijavite začasno prebivališče v Sloveniji"
       },
       "opis": {
         "sr": "## Šta treba da uradiš?\n\n- Prijavi adresu na kojoj stvarno boraviš ili proveri da li prijavu obavlja tvoj smeštaj.\n- Ako prijavljuješ samostalno, koristi upravnu jedinicu ili eUpravu uz elektronsku identifikaciju.\n- Pripremi dokaz o pravu stanovanja ako je potreban za tvoj slučaj.\n\n## Koji je rok?\n\n- Ako već stanuješ na adresi, prijava je u roku od 8 dana od uručenja dozvole.\n- Ako se useljavaš nakon dobijanja dozvole, rok je 8 dana od useljenja.\n- Ako te smeštaj vodi kao gosta, obavesti ga o uručenju dozvole u roku od 3 dana.",
         "_meta": {
           "slug": "register-temporary-address",
           "summary": {
-            "sr": "Nakon preuzimanja kartice proveri da li ti je privremena adresa prijavljena i po potrebi je prijavi."
+            "sr": "Nakon preuzimanja kartice proveri da li ti je privremena adresa prijavljena i po potrebi je prijavi.",
+            "en": "After collecting the card, check if your temporary address has been registered and, if necessary, register it.",
+            "sl": "Ko prevzamete kartico, preverite, ali je vaš začasni naslov že vpisan, in ga po potrebi vpišite."
           },
           "required": true,
           "sources": [
@@ -622,7 +958,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Prilažeš kada samostalno prijavljuješ adresu i za tebe ne važi zakonski izuzetak."
+                "sr": "Prilažeš kada samostalno prijavljuješ adresu i za tebe ne važi zakonski izuzetak.",
+                "en": "Provide this if you register your address yourself and no statutory exemption applies.",
+                "sl": "Dokazilo predložite, če naslov prijavljate sami in za vas ne velja zakonska izjema."
               }
             }
           ],
@@ -648,9 +986,55 @@ declare
                   "Ako te smeštaj vodi kao gosta, obavesti ga o uručenju dozvole u roku od 3 dana."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "What do you need to do?",
+                "markdown": "- Register the address where you actually live or check whether your accommodation provider registers it for you.\n- If you register yourself, contact an administrative unit or use eUprava with electronic identification.\n- Prepare proof of your right to live at the address if it is required in your case.",
+                "type": "actions",
+                "items": [
+                  "Register the address where you actually live or check whether your accommodation provider registers it for you.",
+                  "If you register yourself, contact an administrative unit or use eUprava with electronic identification.",
+                  "Prepare proof of your right to live at the address if it is required in your case."
+                ]
+              },
+              {
+                "title": "What deadline applies?",
+                "markdown": "- If you already live at the address, register it within 8 days of the permit being served on you.\n- If you move in after receiving the permit, the deadline is 8 days from moving in.\n- If your accommodation provider lists you as a guest, tell them within 3 days of receiving the permit.",
+                "type": "deadline",
+                "items": [
+                  "If you already live at the address, register it within 8 days of the permit being served on you.",
+                  "If you move in after receiving the permit, the deadline is 8 days from moving in.",
+                  "If your accommodation provider lists you as a guest, tell them within 3 days of receiving the permit."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kaj morate storiti?",
+                "markdown": "- Prijavite naslov, na katerem dejansko prebivate, ali preverite, ali vas prijavi ponudnik nastanitve.\n- Če se prijavljate sami, se obrnite na upravno enoto ali uporabite eUpravo z elektronsko identifikacijo.\n- Pripravite dokazilo o pravici do prebivanja na naslovu, če je v vašem primeru potrebno.",
+                "type": "actions",
+                "items": [
+                  "Prijavite naslov, na katerem dejansko prebivate, ali preverite, ali vas prijavi ponudnik nastanitve.",
+                  "Če se prijavljate sami, se obrnite na upravno enoto ali uporabite eUpravo z elektronsko identifikacijo.",
+                  "Pripravite dokazilo o pravici do prebivanja na naslovu, če je v vašem primeru potrebno."
+                ]
+              },
+              {
+                "title": "Kateri rok velja?",
+                "markdown": "- Če na naslovu že stanujete, ga prijavite v 8 dneh od vročitve dovoljenja.\n- Če se vselite po prejemu dovoljenja, je rok 8 dni od vselitve.\n- Če vas ponudnik nastanitve vodi kot gosta, ga o vročitvi dovoljenja obvestite v 3 dneh.",
+                "type": "deadline",
+                "items": [
+                  "Če na naslovu že stanujete, ga prijavite v 8 dneh od vročitve dovoljenja.",
+                  "Če se vselite po prejemu dovoljenja, je rok 8 dni od vselitve.",
+                  "Če vas ponudnik nastanitve vodi kot gosta, ga o vročitvi dovoljenja obvestite v 3 dneh."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## What do you need to do?\n\n- Register the address where you actually live or check whether your accommodation provider registers it for you.\n- If you register yourself, contact an administrative unit or use eUprava with electronic identification.\n- Prepare proof of your right to live at the address if it is required in your case.\n\n## What deadline applies?\n\n- If you already live at the address, register it within 8 days of the permit being served on you.\n- If you move in after receiving the permit, the deadline is 8 days from moving in.\n- If your accommodation provider lists you as a guest, tell them within 3 days of receiving the permit.",
+        "sl": "## Kaj morate storiti?\n\n- Prijavite naslov, na katerem dejansko prebivate, ali preverite, ali vas prijavi ponudnik nastanitve.\n- Če se prijavljate sami, se obrnite na upravno enoto ali uporabite eUpravo z elektronsko identifikacijo.\n- Pripravite dokazilo o pravici do prebivanja na naslovu, če je v vašem primeru potrebno.\n\n## Kateri rok velja?\n\n- Če na naslovu že stanujete, ga prijavite v 8 dneh od vročitve dovoljenja.\n- Če se vselite po prejemu dovoljenja, je rok 8 dni od vselitve.\n- Če vas ponudnik nastanitve vodi kot gosta, ga o vročitvi dovoljenja obvestite v 3 dneh."
       },
       "ciljna_skupina": "NON_EU"
     }
@@ -768,20 +1152,28 @@ declare
     "study-permit-form-11-1": {
       "id": "dc54fb97-c36b-5c6b-b7eb-42abe8eed1e9",
       "naziv": {
-        "sr": "Obrazac 11/1 – zahtev za boravak radi studiranja"
+        "sr": "Obrazac 11/1 – zahtev za boravak radi studiranja",
+        "en": "Form 11/1 – Application for a temporary residence permit for studies",
+        "sl": "Obrazec 11/1 – prošnja za dovoljenje za začasno prebivanje zaradi študija"
       },
       "kratek_opis": {
-        "sr": "Preuzmi slovenački obrazac za izdavanje ili produženje dozvole."
+        "sr": "Preuzmi slovenački obrazac za izdavanje ili produženje dozvole.",
+        "en": "Download the Slovenian form for issuing or extending a permit.",
+        "sl": "Prenesite si slovenski obrazec za izdajo ali podaljšanje dovoljenja."
       },
       "podroben_opis": {
         "sr": "Na obrascu označi IZDAJO za prvi zahtev ili PODALJŠANJE za produženje, pa popuni rubrike za izabrani postupak.",
         "_meta": {
           "slug": "study-permit-form-11-1",
           "type": "obrazac"
-        }
+        },
+        "en": "On the form, mark IZDAJO (first issue) or PODALJŠANJE (renewal), then complete the fields for the selected procedure.",
+        "sl": "Na obrazcu označite IZDAJO za prvo vlogo ali PODALJŠANJE za podaljšanje dovoljenja in izpolnite polja za izbrani postopek."
       },
       "pristojna_ustanova": {
-        "sr": "Ministrstvo za notranje zadeve (Infotujci)"
+        "sr": "Ministrstvo za notranje zadeve (Infotujci)",
+        "en": "Ministry of the Interior (Infotujci)",
+        "sl": "Ministrstvo za notranje zadeve (Infotujci)"
       },
       "obrazec_url": "https://infotujci.si/wp-content/uploads/2026/06/11d3d-Dovoljenje-za-zacasno-prebivanje-zaradi-studija-44.-clen.pdf",
       "polozaj_na_seznamu": 1
@@ -789,20 +1181,28 @@ declare
     "identity-photo": {
       "id": "1bf4bb8f-d80a-52b4-a31b-baf60483b65f",
       "naziv": {
-        "sr": "Lična fotografija ili elektronski referentni broj"
+        "sr": "Lična fotografija ili elektronski referentni broj",
+        "en": "ID photograph or electronic reference number",
+        "sl": "Fotografija za dokument ali elektronska referenčna številka"
       },
       "kratek_opis": {
-        "sr": "Priloži fotografiju za dokument ili navedi referentni broj iz elektronskog repozitorijuma fotografija."
+        "sr": "Priloži fotografiju za dokument ili navedi referentni broj iz elektronskog repozitorijuma fotografija.",
+        "en": "Attach a photograph for the document or provide the reference number from the electronic photo repository.",
+        "sl": "Priložite fotografijo za dokument ali navedite referenčno številko iz elektronske zbirke fotografij."
       },
       "podroben_opis": {
         "sr": "Kod fotografa traži fotografiju za slovenačku boravišnu karticu. Ako dobiješ referentni broj iz elektronskog repozitorijuma, koristi ga u polju Ref. št.",
         "_meta": {
           "slug": "identity-photo",
           "type": "ostalo"
-        }
+        },
+        "en": "Ask a photographer for a photograph for your Slovenian residence permit card. If you receive a reference number from the electronic photo repository, enter it in the Ref. št. field.",
+        "sl": "Pri fotografu zahtevajte fotografijo za slovensko kartico dovoljenja za prebivanje. Če dobite referenčno številko iz elektronskega odložišča, jo vpišite v polje Ref. št."
       },
       "pristojna_ustanova": {
-        "sr": "Fotograf"
+        "sr": "Fotograf",
+        "en": "Photographer",
+        "sl": "Fotograf"
       },
       "obrazec_url": null,
       "polozaj_na_seznamu": 2
@@ -810,20 +1210,28 @@ declare
     "passport": {
       "id": "3a80059b-4c17-5be4-b9e4-cfdba6774d6d",
       "naziv": {
-        "sr": "Važeći pasoš"
+        "sr": "Važeći pasoš",
+        "en": "Valid passport",
+        "sl": "Veljaven potni list"
       },
       "kratek_opis": {
-        "sr": "Pripremi važeći pasoš."
+        "sr": "Pripremi važeći pasoš.",
+        "en": "Prepare a valid passport.",
+        "sl": "Pripravi veljaven potni list."
       },
       "podroben_opis": {
         "sr": "Ako ti treba novi pasoš, obrati se nadležnom organu svoje države. Način predaje i posebne uslove važenja proveri u uputstvu za korak.",
         "_meta": {
           "slug": "passport",
           "type": "licni_dokument"
-        }
+        },
+        "en": "If you need a new passport, contact the competent authority in your country. Check the instructions for this step for submission details and any special validity requirements.",
+        "sl": "Če potrebuješ nov potni list, se obrni na pristojni organ svoje države. Način oddaje in posebne pogoje veljavnosti preveri v navodilih za korak."
       },
       "pristojna_ustanova": {
-        "sr": "Organ tvoje države zadužen za izdavanje pasoša"
+        "sr": "Organ tvoje države zadužen za izdavanje pasoša",
+        "en": "The authority in your country responsible for issuing passports",
+        "sl": "Organ tvoje države, pristojen za izdajo potnih listov"
       },
       "obrazec_url": null,
       "polozaj_na_seznamu": 3
@@ -831,20 +1239,28 @@ declare
     "health-insurance": {
       "id": "00121247-4be7-5ea1-b301-91c8358063e0",
       "naziv": {
-        "sr": "Dokaz o zdravstvenom osiguranju"
+        "sr": "Dokaz o zdravstvenom osiguranju",
+        "en": "Proof of health insurance",
+        "sl": "Dokazilo o zdravstvenem zavarovanju"
       },
       "kratek_opis": {
-        "sr": "Traži dokaz da osiguranje pokriva bar hitne zdravstvene usluge u Sloveniji."
+        "sr": "Traži dokaz da osiguranje pokriva bar hitne zdravstvene usluge u Sloveniji.",
+        "en": "Get proof that your insurance covers at least emergency health services in Slovenia.",
+        "sl": "Pridobite dokazilo, da zavarovanje krije najmanj nujne zdravstvene storitve v Sloveniji."
       },
       "podroben_opis": {
         "sr": "Dokaz izdaje tvoj osiguravač. Ako si obavezno osiguran u Sloveniji, navedi to u obrascu. Upravna enota podatak pribavlja službenim putem.",
         "_meta": {
           "slug": "health-insurance",
           "type": "potvrda"
-        }
+        },
+        "en": "Your insurer issues the proof. If you have compulsory health insurance in Slovenia, state this on the form. The administrative unit obtains the information through official channels.",
+        "sl": "Dokazilo izda zavarovalnica. Če ste v Sloveniji obvezno zdravstveno zavarovani, to navedite na obrazcu. Upravna enota podatek pridobi po uradni dolžnosti."
       },
       "pristojna_ustanova": {
-        "sr": "Tvoj osiguravač ili slovenačka evidencija obaveznog osiguranja"
+        "sr": "Tvoj osiguravač ili slovenačka evidencija obaveznog osiguranja",
+        "en": "Your insurer or the Slovenian compulsory health insurance register",
+        "sl": "Vaša zavarovalnica ali slovenska evidenca obveznega zdravstvenega zavarovanja"
       },
       "obrazec_url": null,
       "polozaj_na_seznamu": 4
@@ -852,20 +1268,28 @@ declare
     "means-of-support": {
       "id": "455ffd4d-0af8-5a14-9ca1-90cdab8583de",
       "naziv": {
-        "sr": "Dokaz o dovoljnim sredstvima za izdržavanje"
+        "sr": "Dokaz o dovoljnim sredstvima za izdržavanje",
+        "en": "Proof of sufficient means of subsistence",
+        "sl": "Dokazilo o zadostnih sredstvih za preživljanje"
       },
       "kratek_opis": {
-        "sr": "Dokaži izvor sredstava za vreme boravka."
+        "sr": "Dokaži izvor sredstava za vreme boravka.",
+        "en": "Provide proof of your source of funds for the duration of your stay.",
+        "sl": "Predložite dokazilo o viru sredstev za čas vašega bivanja."
       },
       "podroben_opis": {
         "sr": "U zavisnosti od izvora, traži izvod od banke ili potvrdu od davaoca stipendije. Zakon vezuje mesečni minimum za slovenački osnovni iznos minimalnog dohotka (osnovni znesek minimalnega dohodka). Ako su roditelji po pravu tvoje države dužni da te izdržavaju, Infotujci navodi overenu i prevedenu izjavu roditelja kao prihvatljiv dokaz.",
         "_meta": {
           "slug": "means-of-support",
           "type": "potvrda"
-        }
+        },
+        "en": "Depending on the source of your funds, ask for a bank statement or a certificate from the scholarship provider. The law links the monthly minimum to Slovenia’s basic minimum income amount (osnovni znesek minimalnega dohodka). If your parents must support you under the law of your country, Infotujci lists a certified, translated statement from them as acceptable evidence.",
+        "sl": "Glede na vir sredstev zahtevajte bančni izpisek ali potrdilo štipenditorja. Zakon mesečni minimum veže na slovenski osnovni znesek minimalnega dohodka. Če so vas starši po pravu vaše države dolžni preživljati, Infotujci kot sprejemljivo dokazilo navaja overjeno in prevedeno izjavo staršev."
       },
       "pristojna_ustanova": {
-        "sr": "Banka, davalac stipendije ili drugi izdavalac, prema izvoru sredstava"
+        "sr": "Banka, davalac stipendije ili drugi izdavalac, prema izvoru sredstava",
+        "en": "Bank, scholarship provider or other issuer, according to the source of funds",
+        "sl": "Banka, ponudnik štipendije ali drug izdajatelj, odvisno od vira sredstev"
       },
       "obrazec_url": null,
       "polozaj_na_seznamu": 5
@@ -873,20 +1297,28 @@ declare
     "study-admission": {
       "id": "00562d55-4fc6-538d-b842-54352189c8f0",
       "naziv": {
-        "sr": "Potvrda o upisu ili odgovarajući dokaz o prijemu"
+        "sr": "Potvrda o upisu ili odgovarajući dokaz o prijemu",
+        "en": "Certificate of enrolment or other suitable proof of admission",
+        "sl": "Potrdilo o vpisu ali ustrezno dokazilo o sprejemu"
       },
       "kratek_opis": {
-        "sr": "Od ustanove traži potrdilo o vpisu ili drugi dokaz o prijemu koji odgovara tvom programu."
+        "sr": "Od ustanove traži potrdilo o vpisu ili drugi dokaz o prijemu koji odgovara tvom programu.",
+        "en": "Ask the institution for a potrdilo o vpisu or other proof of admission that fits your programme.",
+        "sl": "Pri ustanovi zaprosi za potrdilo o vpisu ali drugo dokazilo o sprejemu, ki ustreza tvojemu programu."
       },
       "podroben_opis": {
         "sr": "Za redovne studije obrati se studentskoj službi ustanove. Za razmenu ili obuku traži dokaz od ustanove ili organizacije koja vodi program. U odgovarajućim slučajevima potvrdu može izdati nadležni državni organ ili davalac stipendije.",
         "_meta": {
           "slug": "study-admission",
           "type": "potvrda"
-        }
+        },
+        "en": "For regular studies, contact the institution’s student services. For an exchange or training programme, ask the institution or organisation that runs it. Where applicable, the relevant public authority or scholarship provider can issue the certificate.",
+        "sl": "Pri rednem študiju se obrni na študentski referat ustanove. Za izmenjavo ali usposabljanje zaprosi za dokazilo pri ustanovi ali organizaciji, ki izvaja program. Kjer je ustrezno, lahko potrdilo izda pristojni državni organ ali štipenditor."
       },
       "pristojna_ustanova": {
-        "sr": "Obrazovna ustanova ili drugi nadležni izdavalac za tvoj program"
+        "sr": "Obrazovna ustanova ili drugi nadležni izdavalac za tvoj program",
+        "en": "The educational institution or another competent issuer for your programme",
+        "sl": "Izobraževalna ustanova ali drug pristojni izdajatelj za tvoj program"
       },
       "obrazec_url": null,
       "polozaj_na_seznamu": 6
@@ -894,20 +1326,28 @@ declare
     "criminal-record": {
       "id": "068dc163-d881-5c93-82e5-48ac80a1bdd7",
       "naziv": {
-        "sr": "Potvrda iz kaznene evidencije matične države"
+        "sr": "Potvrda iz kaznene evidencije matične države",
+        "en": "Criminal record certificate from your home country",
+        "sl": "Potrdilo iz kazenske evidence matične države"
       },
       "kratek_opis": {
-        "sr": "Priloži potvrdu za prvi zahtev ili pri produženju ako je organ zatraži."
+        "sr": "Priloži potvrdu za prvi zahtev ili pri produženju ako je organ zatraži.",
+        "en": "Provide the certificate with your first application. For a renewal, provide it if the authority requests it.",
+        "sl": "Potrdilo priložite pri prvi vlogi. Pri podaljšanju ga priložite, če ga organ zahteva."
       },
       "podroben_opis": {
         "sr": "Zatraži potvrdu kod organa koji vodi kaznenu evidenciju u tvojoj matičnoj državi. Kod slovenačkog organa koji prima zahtev proveri da li za tu ispravu traži prevod ili overu.",
         "_meta": {
           "slug": "criminal-record",
           "type": "potvrda"
-        }
+        },
+        "en": "Request the certificate from the authority that keeps criminal records in your home country. Check with the Slovenian authority receiving your application whether it requires translation or certification.",
+        "sl": "Za potrdilo zaprosite pri organu, ki vodi kazensko evidenco v vaši matični državi. Pri slovenskem organu, ki sprejema vlogo, preverite, ali zahteva prevod ali overitev listine."
       },
       "pristojna_ustanova": {
-        "sr": "Organ matične države nadležan za kaznenu evidenciju"
+        "sr": "Organ matične države nadležan za kaznenu evidenciju",
+        "en": "The competent authority of the home state for criminal records",
+        "sl": "Pristojni organ matične države za kazenske evidence"
       },
       "obrazec_url": null,
       "polozaj_na_seznamu": 7
@@ -915,20 +1355,28 @@ declare
     "additional-evidence": {
       "id": "fb8f1bcd-5eb5-5ed1-a171-a30d998cce6a",
       "naziv": {
-        "sr": "Dodatni dokazi po zahtevu upravne jedinice"
+        "sr": "Dodatni dokazi po zahtevu upravne jedinice",
+        "en": "Additional evidence upon request of the administrative unit",
+        "sl": "Dodatna dokazila na zahtevo upravne enote"
       },
       "kratek_opis": {
-        "sr": "Priloži dodatne isprave koje upravna jedinica traži za tvoj slučaj."
+        "sr": "Priloži dodatne isprave koje upravna jedinica traži za tvoj slučaj.",
+        "en": "Provide the additional documents that the administrative unit is requesting for your case.",
+        "sl": "Predložite dodatne dokumente, ki jih upravna enota zahteva v zvezi z vašo zadevo."
       },
       "podroben_opis": {
         "sr": "U pozivu za dopunu proveri koji dokaz treba da dostaviš, kako da ga predaš i u kom roku.",
         "_meta": {
           "slug": "additional-evidence",
           "type": "ostalo"
-        }
+        },
+        "en": "Check the notice requesting additional evidence for the document you need, how to submit it and the deadline.",
+        "sl": "V pozivu za dopolnitev preverite, katero dokazilo morate predložiti, kako ga predložiti in do kdaj."
       },
       "pristojna_ustanova": {
-        "sr": "Izdavalac zavisi od traženog dokaza"
+        "sr": "Izdavalac zavisi od traženog dokaza",
+        "en": "The issuer depends on the requested evidence.",
+        "sl": "Izdajatelj je odvisen od zahtevanega dokazila."
       },
       "obrazec_url": null,
       "polozaj_na_seznamu": 8
@@ -936,60 +1384,84 @@ declare
     "study-permit-renewal-filing-certificate": {
       "id": "4ae1bbfe-6cfc-55aa-973b-ddecacddc302",
       "naziv": {
-        "sr": "Potvrda o blagovremeno podnetom zahtevu za produženje"
+        "sr": "Potvrda o blagovremeno podnetom zahtevu za produženje",
+        "en": "Certificate of a timely renewal application",
+        "sl": "Potrdilo o pravočasno vloženi vlogi za podaljšanje"
       },
       "kratek_opis": {
-        "sr": "Sačuvaj potvrdu koju dobijaš nakon blagovremene predaje."
+        "sr": "Sačuvaj potvrdu koju dobijaš nakon blagovremene predaje.",
+        "en": "Keep the certificate you receive after submitting your application on time.",
+        "sl": "Shranite potrdilo, ki ga prejmete po pravočasni oddaji vloge."
       },
       "podroben_opis": {
         "sr": "Po isteku prethodne dozvole potvrda omogućava boravak u Sloveniji do konačne odluke o zahtevu za produženje studentske dozvole.",
         "_meta": {
           "slug": "study-permit-renewal-filing-certificate",
           "type": "potvrda"
-        }
+        },
+        "en": "Upon the expiry of the previous permit, the certificate allows you to stay in Slovenia until a final decision is made on the application for an extension of your student permit.",
+        "sl": "Po izteku prejšnjega dovoljenja vam potrdilo omogoča bivanje v Sloveniji do sprejetja končne odločbe o prošnji za podaljšanje študentskega dovoljenja."
       },
       "pristojna_ustanova": {
-        "sr": "Upravna enota koja prima zahtev"
+        "sr": "Upravna enota koja prima zahtev",
+        "en": "The administrative unit receiving the application",
+        "sl": "Upravna enota, ki sprejme vlogo"
       },
       "obrazec_url": null
     },
     "renewed-study-permit-card": {
       "id": "5ad404dd-50fb-542e-865f-6f659cef35be",
       "naziv": {
-        "sr": "Nova kartica studentske boravišne dozvole"
+        "sr": "Nova kartica studentske boravišne dozvole",
+        "en": "New student residence permit card",
+        "sl": "Nova kartica dovoljenja za prebivanje za študente"
       },
       "kratek_opis": {
-        "sr": "Preuzmi novu karticu na način označen u polju 20."
+        "sr": "Preuzmi novu karticu na način označen u polju 20.",
+        "en": "Retrieve the new card in the manner indicated in field 20.",
+        "sl": "Novo kartico prevzemite na način, ki je naveden v polju 20."
       },
       "podroben_opis": {
         "sr": "Karticu uručuje organ ili pošta, prema izboru iz zahteva za produženje. Proveri lične podatke i datum isteka.",
         "_meta": {
           "slug": "renewed-study-permit-card",
           "type": "licni_dokument"
-        }
+        },
+        "en": "The card is served at the authority or by post, according to the option selected in your renewal application. Check your personal details and the expiry date.",
+        "sl": "Kartica se vroči pri organu ali po pošti, kot ste izbrali v vlogi za podaljšanje. Preverite osebne podatke in datum veljavnosti."
       },
       "pristojna_ustanova": {
-        "sr": "Upravna enota koja izdaje dozvolu"
+        "sr": "Upravna enota koja izdaje dozvolu",
+        "en": "The administrative unit that issues the permit",
+        "sl": "Upravna enota, ki izda dovoljenje"
       },
       "obrazec_url": null
     },
     "right-to-reside-at-address": {
       "id": "8c533c0a-1f50-5038-8599-cc9d06316000",
       "naziv": {
-        "sr": "Dokaz o pravu stanovanja na adresi"
+        "sr": "Dokaz o pravu stanovanja na adresi",
+        "en": "Proof of the right to live at the address",
+        "sl": "Dokazilo o pravici do prebivanja na naslovu"
       },
       "kratek_opis": {
-        "sr": "Pripremi dokaz da imaš pravo da boraviš na adresi koju prijavljuješ."
+        "sr": "Pripremi dokaz da imaš pravo da boraviš na adresi koju prijavljuješ.",
+        "en": "Prepare proof that you have the right to live at the address you are registering.",
+        "sl": "Pripravite dokazilo, da imate pravico prebivati na naslovu, ki ga prijavljate."
       },
       "podroben_opis": {
         "sr": "Primeri su ugovor o zakupu ili podzakupu i saglasnost vlasnika. U zavisnosti od smeštaja, traži odgovarajući dokaz od vlasnika ili pružaoca smeštaja.",
         "_meta": {
           "slug": "right-to-reside-at-address",
           "type": "ostalo"
-        }
+        },
+        "en": "Examples include a tenancy or subletting agreement and the owner''s consent. Ask the owner or accommodation provider for suitable evidence for your accommodation.",
+        "sl": "Primeri so najemna ali podnajemna pogodba in soglasje lastnika. Ustrezno dokazilo glede na vrsto nastanitve zahtevajte od lastnika ali ponudnika nastanitve."
       },
       "pristojna_ustanova": {
-        "sr": "Vlasnik ili pružalac smeštaja, prema vrsti dokaza"
+        "sr": "Vlasnik ili pružalac smeštaja, prema vrsti dokaza",
+        "en": "Owner or accommodation provider, depending on the type of evidence",
+        "sl": "Lastnik ali ponudnik nastanitve, odvisno od vrste dokazila"
       },
       "obrazec_url": null
     }
@@ -1014,14 +1486,18 @@ declare
       "id": "fa14f72b-0eb6-50b7-bd1d-9779047b1aef",
       "vrstni_red": 1,
       "naziv": {
-        "sr": "Proveri uslove i rok"
+        "sr": "Proveri uslove i rok",
+        "en": "Check the conditions and deadline",
+        "sl": "Preverite pogoje in rok"
       },
       "opis": {
         "sr": "## Kome je namenjeno?\n\n- Studentima iz trećih zemalja koji već imaju slovenačku dozvolu za boravak radi studiranja i nastavljaju isti osnov boravka.\n- Zatraži potvrdu o upisu za naredni period ili odgovarajući dokaz za svoj program.\n\n## Kada podnosiš zahtev?\n\n- Predaj zahtev pre isteka važeće dozvole. Proveri prijem i termine na vreme.\n- Ako je dozvola već istekla, odmah se obrati upravnoj jedinici za uputstvo.",
         "_meta": {
           "slug": "check-renewal-conditions",
           "summary": {
-            "sr": "Pogledaj datum isteka na kartici i pripremi dokaz da nastavljaš studije."
+            "sr": "Pogledaj datum isteka na kartici i pripremi dokaz da nastavljaš studije.",
+            "en": "Check the expiry date on the card and prepare proof that you are continuing your studies.",
+            "sl": "Preverite datum veljavnosti na kartici in pripravite dokazilo, da nadaljujete študij."
           },
           "required": true,
           "sources": [
@@ -1055,9 +1531,51 @@ declare
                   "Ako je dozvola već istekla, odmah se obrati upravnoj jedinici za uputstvo."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "Who is this for?",
+                "markdown": "- Students from third countries who already hold a Slovenian residence permit for studies and are continuing their stay on the same basis.\n- Request a certificate of enrolment for the next period or suitable evidence for your programme.",
+                "type": "eligibility",
+                "items": [
+                  "Students from third countries who already hold a Slovenian residence permit for studies and are continuing their stay on the same basis.",
+                  "Request a certificate of enrolment for the next period or suitable evidence for your programme."
+                ]
+              },
+              {
+                "title": "When should you apply?",
+                "markdown": "- Submit the application before your current permit expires. Check in good time how to submit it and which appointments are available.\n- If your permit has already expired, contact the administrative unit immediately for instructions.",
+                "type": "deadline",
+                "items": [
+                  "Submit the application before your current permit expires. Check in good time how to submit it and which appointments are available.",
+                  "If your permit has already expired, contact the administrative unit immediately for instructions."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Komu je namenjena vloga?",
+                "markdown": "- Študentom iz tretjih držav, ki že imajo slovensko dovoljenje za prebivanje zaradi študija in še naprej prebivajo na isti podlagi.\n- Zahtevajte potrdilo o vpisu za naslednje obdobje ali ustrezno dokazilo za vaš program.",
+                "type": "eligibility",
+                "items": [
+                  "Študentom iz tretjih držav, ki že imajo slovensko dovoljenje za prebivanje zaradi študija in še naprej prebivajo na isti podlagi.",
+                  "Zahtevajte potrdilo o vpisu za naslednje obdobje ali ustrezno dokazilo za vaš program."
+                ]
+              },
+              {
+                "title": "Kdaj oddate vlogo?",
+                "markdown": "- Vlogo oddajte pred iztekom veljavnega dovoljenja. Pravočasno preverite način sprejema vlog in razpoložljive termine.\n- Če je dovoljenje že poteklo, se takoj obrnite na upravno enoto za navodila.",
+                "type": "deadline",
+                "items": [
+                  "Vlogo oddajte pred iztekom veljavnega dovoljenja. Pravočasno preverite način sprejema vlog in razpoložljive termine.",
+                  "Če je dovoljenje že poteklo, se takoj obrnite na upravno enoto za navodila."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## Who is this for?\n\n- Students from third countries who already hold a Slovenian residence permit for studies and are continuing their stay on the same basis.\n- Request a certificate of enrolment for the next period or suitable evidence for your programme.\n\n## When should you apply?\n\n- Submit the application before your current permit expires. Check in good time how to submit it and which appointments are available.\n- If your permit has already expired, contact the administrative unit immediately for instructions.",
+        "sl": "## Komu je namenjena vloga?\n\n- Študentom iz tretjih držav, ki že imajo slovensko dovoljenje za prebivanje zaradi študija in še naprej prebivajo na isti podlagi.\n- Zahtevajte potrdilo o vpisu za naslednje obdobje ali ustrezno dokazilo za vaš program.\n\n## Kdaj oddate vlogo?\n\n- Vlogo oddajte pred iztekom veljavnega dovoljenja. Pravočasno preverite način sprejema vlog in razpoložljive termine.\n- Če je dovoljenje že poteklo, se takoj obrnite na upravno enoto za navodila."
       },
       "ciljna_skupina": "NON_EU"
     },
@@ -1065,14 +1583,18 @@ declare
       "id": "d24894a5-d4f4-5d83-a017-4275a5f71798",
       "vrstni_red": 2,
       "naziv": {
-        "sr": "Pripremi obrazac i priloge"
+        "sr": "Pripremi obrazac i priloge",
+        "en": "Prepare the form and attachments",
+        "sl": "Pripravite obrazec in priloge"
       },
       "opis": {
         "sr": "## Kako popunjavaš obrazac 11/1?\n\n- Označi PODALJŠANJE. Preskoči polje 11 i u polje 12 upiši adresu za dostavu pismena.\n- U polju 20 izaberi lično uručenje kod organa ili lično uručenje poštom. Za poštu upiši adresu.\n- Navedi datum predaje u polju 21 i potpiši se u polju 22.\n\n## Koji prilozi zavise od slučaja?\n\n- Pripremi važeći pasoš ili overenu kopiju i fotografiju ili elektronski referentni broj.\n- Ako si obavezno osiguran u Sloveniji, navedi to u obrascu. Organ proverava podatak službeno.\n- Potvrdu iz kaznene evidencije priloži samo ako je upravna jedinica zatraži.",
         "_meta": {
           "slug": "prepare-renewal-documents",
           "summary": {
-            "sr": "U obrascu 11/1 označi PODALJŠANJE i prati checklistu za produženje."
+            "sr": "U obrascu 11/1 označi PODALJŠANJE i prati checklistu za produženje.",
+            "en": "On Form 11/1, mark PODALJŠANJE (renewal) and follow the renewal checklist.",
+            "sl": "Na obrazcu 11/1 označite PODALJŠANJE in upoštevajte kontrolni seznam za podaljšanje dovoljenja."
           },
           "required": true,
           "sources": [
@@ -1114,7 +1636,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Dokaz prilažeš ako nemaš obavezno zdravstveno osiguranje u Sloveniji. Odgovarajuće osiguranje jeste uslov za dozvolu."
+                "sr": "Dokaz prilažeš ako nemaš obavezno zdravstveno osiguranje u Sloveniji. Odgovarajuće osiguranje jeste uslov za dozvolu.",
+                "en": "You must provide proof if you do not have compulsory health insurance in Slovenia. Appropriate insurance is a requirement for the permit.",
+                "sl": "Če v Sloveniji nimate obveznega zdravstvenega zavarovanja, morate predložiti dokazilo o tem. Ustrezno zavarovanje je pogoj za izdajo dovoljenja."
               }
             },
             {
@@ -1140,7 +1664,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Za produženje priloži samo ako nadležni organ zatraži potvrdu."
+                "sr": "Za produženje priloži samo ako nadležni organ zatraži potvrdu.",
+                "en": "For renewal, provide the criminal record certificate only if the competent authority asks for it.",
+                "sl": "Pri podaljšanju potrdilo priložite le, če ga zahteva pristojni organ."
               }
             },
             {
@@ -1150,7 +1676,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Prilažeš samo ako upravna jedinica zatraži konkretan dokaz."
+                "sr": "Prilažeš samo ako upravna jedinica zatraži konkretan dokaz.",
+                "en": "You only provide it if the administrative unit requests specific evidence.",
+                "sl": "To predložite le, če upravna enota zahteva konkretna dokazila."
               }
             }
           ],
@@ -1176,9 +1704,55 @@ declare
                   "Potvrdu iz kaznene evidencije priloži samo ako je upravna jedinica zatraži."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "How do you fill in Form 11/1?",
+                "markdown": "- Mark PODALJŠANJE (renewal). Leave field 11 blank and enter the address for service in field 12.\n- In field 20, choose personal service at the issuing authority or personal service by post. If you choose post, enter the address.\n- Enter the submission date in field 21 and sign in field 22.",
+                "type": "actions",
+                "items": [
+                  "Mark PODALJŠANJE (renewal). Leave field 11 blank and enter the address for service in field 12.",
+                  "In field 20, choose personal service at the issuing authority or personal service by post. If you choose post, enter the address.",
+                  "Enter the submission date in field 21 and sign in field 22."
+                ]
+              },
+              {
+                "title": "Which documents depend on your case?",
+                "markdown": "- Prepare a valid passport or a certified copy, plus a photograph or its electronic reference number.\n- If you have compulsory health insurance in Slovenia, state this on the form. The authority checks the information through official channels.\n- Provide a criminal record certificate only if the administrative unit requests it.",
+                "type": "warning",
+                "items": [
+                  "Prepare a valid passport or a certified copy, plus a photograph or its electronic reference number.",
+                  "If you have compulsory health insurance in Slovenia, state this on the form. The authority checks the information through official channels.",
+                  "Provide a criminal record certificate only if the administrative unit requests it."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kako izpolnite obrazec 11/1?",
+                "markdown": "- Označite PODALJŠANJE. Polje 11 pustite prazno, v polje 12 pa vpišite naslov za vročanje pošiljk.\n- V polju 20 izberite osebno vročitev pri organu ali osebno vročitev po pošti. Pri izbiri pošte vpišite naslov.\n- V polje 21 vpišite datum oddaje, v polju 22 pa se podpišite.",
+                "type": "actions",
+                "items": [
+                  "Označite PODALJŠANJE. Polje 11 pustite prazno, v polje 12 pa vpišite naslov za vročanje pošiljk.",
+                  "V polju 20 izberite osebno vročitev pri organu ali osebno vročitev po pošti. Pri izbiri pošte vpišite naslov.",
+                  "V polje 21 vpišite datum oddaje, v polju 22 pa se podpišite."
+                ]
+              },
+              {
+                "title": "Katere priloge so odvisne od primera?",
+                "markdown": "- Pripravite veljaven potni list ali overjeno kopijo ter fotografijo ali elektronsko referenčno številko.\n- Če ste v Sloveniji obvezno zdravstveno zavarovani, to navedite na obrazcu. Organ podatek preveri po uradni dolžnosti.\n- Potrdilo iz kazenske evidence priložite le, če ga zahteva upravna enota.",
+                "type": "warning",
+                "items": [
+                  "Pripravite veljaven potni list ali overjeno kopijo ter fotografijo ali elektronsko referenčno številko.",
+                  "Če ste v Sloveniji obvezno zdravstveno zavarovani, to navedite na obrazcu. Organ podatek preveri po uradni dolžnosti.",
+                  "Potrdilo iz kazenske evidence priložite le, če ga zahteva upravna enota."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## How do you fill in Form 11/1?\n\n- Mark PODALJŠANJE (renewal). Leave field 11 blank and enter the address for service in field 12.\n- In field 20, choose personal service at the issuing authority or personal service by post. If you choose post, enter the address.\n- Enter the submission date in field 21 and sign in field 22.\n\n## Which documents depend on your case?\n\n- Prepare a valid passport or a certified copy, plus a photograph or its electronic reference number.\n- If you have compulsory health insurance in Slovenia, state this on the form. The authority checks the information through official channels.\n- Provide a criminal record certificate only if the administrative unit requests it.",
+        "sl": "## Kako izpolnite obrazec 11/1?\n\n- Označite PODALJŠANJE. Polje 11 pustite prazno, v polje 12 pa vpišite naslov za vročanje pošiljk.\n- V polju 20 izberite osebno vročitev pri organu ali osebno vročitev po pošti. Pri izbiri pošte vpišite naslov.\n- V polje 21 vpišite datum oddaje, v polju 22 pa se podpišite.\n\n## Katere priloge so odvisne od primera?\n\n- Pripravite veljaven potni list ali overjeno kopijo ter fotografijo ali elektronsko referenčno številko.\n- Če ste v Sloveniji obvezno zdravstveno zavarovani, to navedite na obrazcu. Organ podatek preveri po uradni dolžnosti.\n- Potrdilo iz kazenske evidence priložite le, če ga zahteva upravna enota."
       },
       "ciljna_skupina": "NON_EU"
     },
@@ -1186,14 +1760,18 @@ declare
       "id": "6eae4bfb-d5e2-5485-801c-693ba96de7e1",
       "vrstni_red": 3,
       "naziv": {
-        "sr": "Predaj zahtev za produženje"
+        "sr": "Predaj zahtev za produženje",
+        "en": "Submit the renewal application",
+        "sl": "Oddajte vlogo za podaljšanje dovoljenja"
       },
       "opis": {
         "sr": "## Gde predaješ zahtev?\n\n- Predaj zahtev nadležnoj upravnoj jedinici (upravna enota) u Sloveniji. Proveri gde se predaje i da li treba termin.\n- Obrazovna ustanova može da podnese zahtev u tvoje ime ako to organizuje.\n\n## Koliko košta?\n\n- Taksa za zahtev je 4,50 EUR, a za produženje dozvole 50,00 EUR.\n- Kartica košta 15,47 EUR za uručenje kod organa ili 26,51 EUR za lično uručenje poštom.\n\n## Šta dobijaš nakon predaje?\n\n- Sačuvaj potvrdu o blagovremeno podnetom zahtevu. Po isteku stare dozvole ona pokriva boravak u Sloveniji do konačne odluke o zahtevu.",
         "_meta": {
           "slug": "submit-renewal",
           "summary": {
-            "sr": "Predaj zahtev u Sloveniji pre isteka dozvole i sačuvaj potvrdu o blagovremenoj predaji."
+            "sr": "Predaj zahtev u Sloveniji pre isteka dozvole i sačuvaj potvrdu o blagovremenoj predaji.",
+            "en": "Submit the application in Slovenia before the permit expires and keep the proof of timely submission.",
+            "sl": "Vlogo vložite v Sloveniji pred iztekom veljavnosti dovoljenja in shranite dokazilo o pravočasni vložitvi."
           },
           "required": true,
           "sources": [
@@ -1264,9 +1842,67 @@ declare
                   "Sačuvaj potvrdu o blagovremeno podnetom zahtevu. Po isteku stare dozvole ona pokriva boravak u Sloveniji do konačne odluke o zahtevu."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "Where do you submit the application?",
+                "markdown": "- Submit the application to the competent administrative unit in Slovenia. Check where to submit it and whether you need an appointment.\n- Your educational institution can submit the application on your behalf if it arranges to do so.",
+                "type": "location",
+                "items": [
+                  "Submit the application to the competent administrative unit in Slovenia. Check where to submit it and whether you need an appointment.",
+                  "Your educational institution can submit the application on your behalf if it arranges to do so."
+                ]
+              },
+              {
+                "title": "How much does it cost?",
+                "markdown": "- The application fee is EUR 4.50 and the permit renewal fee is EUR 50.00.\n- The card costs EUR 15.47 for service at the authority or EUR 26.51 for personal service by post.",
+                "type": "fees",
+                "items": [
+                  "The application fee is EUR 4.50 and the permit renewal fee is EUR 50.00.",
+                  "The card costs EUR 15.47 for service at the authority or EUR 26.51 for personal service by post."
+                ]
+              },
+              {
+                "title": "What do you receive after applying?",
+                "markdown": "- Keep the certificate confirming that you applied on time. After your old permit expires, the certificate allows you to stay in Slovenia until a final decision on your application.",
+                "type": "result",
+                "items": [
+                  "Keep the certificate confirming that you applied on time. After your old permit expires, the certificate allows you to stay in Slovenia until a final decision on your application."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kje oddate vlogo?",
+                "markdown": "- Vlogo oddajte pri pristojni upravni enoti v Sloveniji. Preverite, kje jo oddate in ali potrebujete termin.\n- Izobraževalna ustanova lahko vlogo odda v vašem imenu, če to organizira.",
+                "type": "location",
+                "items": [
+                  "Vlogo oddajte pri pristojni upravni enoti v Sloveniji. Preverite, kje jo oddate in ali potrebujete termin.",
+                  "Izobraževalna ustanova lahko vlogo odda v vašem imenu, če to organizira."
+                ]
+              },
+              {
+                "title": "Koliko stane?",
+                "markdown": "- Taksa za vlogo je 4,50 EUR, za podaljšanje dovoljenja pa 50,00 EUR.\n- Kartica stane 15,47 EUR pri vročitvi pri organu oziroma 26,51 EUR pri osebni vročitvi po pošti.",
+                "type": "fees",
+                "items": [
+                  "Taksa za vlogo je 4,50 EUR, za podaljšanje dovoljenja pa 50,00 EUR.",
+                  "Kartica stane 15,47 EUR pri vročitvi pri organu oziroma 26,51 EUR pri osebni vročitvi po pošti."
+                ]
+              },
+              {
+                "title": "Kaj prejmete po oddaji?",
+                "markdown": "- Shranite potrdilo o pravočasno vloženi vlogi. Po izteku starega dovoljenja vam potrdilo omogoča prebivanje v Sloveniji do dokončne odločitve o vlogi.",
+                "type": "result",
+                "items": [
+                  "Shranite potrdilo o pravočasno vloženi vlogi. Po izteku starega dovoljenja vam potrdilo omogoča prebivanje v Sloveniji do dokončne odločitve o vlogi."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## Where do you submit the application?\n\n- Submit the application to the competent administrative unit in Slovenia. Check where to submit it and whether you need an appointment.\n- Your educational institution can submit the application on your behalf if it arranges to do so.\n\n## How much does it cost?\n\n- The application fee is EUR 4.50 and the permit renewal fee is EUR 50.00.\n- The card costs EUR 15.47 for service at the authority or EUR 26.51 for personal service by post.\n\n## What do you receive after applying?\n\n- Keep the certificate confirming that you applied on time. After your old permit expires, the certificate allows you to stay in Slovenia until a final decision on your application.",
+        "sl": "## Kje oddate vlogo?\n\n- Vlogo oddajte pri pristojni upravni enoti v Sloveniji. Preverite, kje jo oddate in ali potrebujete termin.\n- Izobraževalna ustanova lahko vlogo odda v vašem imenu, če to organizira.\n\n## Koliko stane?\n\n- Taksa za vlogo je 4,50 EUR, za podaljšanje dovoljenja pa 50,00 EUR.\n- Kartica stane 15,47 EUR pri vročitvi pri organu oziroma 26,51 EUR pri osebni vročitvi po pošti.\n\n## Kaj prejmete po oddaji?\n\n- Shranite potrdilo o pravočasno vloženi vlogi. Po izteku starega dovoljenja vam potrdilo omogoča prebivanje v Sloveniji do dokončne odločitve o vlogi."
       },
       "ciljna_skupina": "NON_EU"
     },
@@ -1274,14 +1910,18 @@ declare
       "id": "930f449f-7892-52a2-9cbf-bc1a64686aa8",
       "vrstni_red": 4,
       "naziv": {
-        "sr": "Daj otiske ako ih organ zatraži"
+        "sr": "Daj otiske ako ih organ zatraži",
+        "en": "Give fingerprints if requested",
+        "sl": "Oddajte prstne odtise, če jih zahteva organ"
       },
       "opis": {
         "sr": "## Kada daješ otiske?\n\n- Ako su otisci već u evidenciji privremenih dozvola, upravna jedinica može da ih koristi.\n- Ako se otisci ne čuvaju u evidenciji, prati uputstvo za davanje otisaka.\n- Fotografija ili njen elektronski referentni broj i dalje su deo prijave.",
         "_meta": {
           "slug": "provide-biometrics",
           "summary": {
-            "sr": "Proveri da li upravna jedinica može da upotrebi ranije date otiske."
+            "sr": "Proveri da li upravna jedinica može da upotrebi ranije date otiske.",
+            "en": "Check if the administrative unit can use previously provided fingerprints.",
+            "sl": "Preverite, ali lahko upravna enota uporabi že predložene prstne odtise."
           },
           "required": false,
           "sources": [
@@ -1307,9 +1947,35 @@ declare
                   "Fotografija ili njen elektronski referentni broj i dalje su deo prijave."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "When do you give your fingerprints?",
+                "markdown": "- If your fingerprints are already in the temporary permit records, the administrative unit can use them.\n- If your fingerprints are not on record, follow the instructions for providing them.\n- A photograph or its electronic reference number is still part of the application.",
+                "type": "actions",
+                "items": [
+                  "If your fingerprints are already in the temporary permit records, the administrative unit can use them.",
+                  "If your fingerprints are not on record, follow the instructions for providing them.",
+                  "A photograph or its electronic reference number is still part of the application."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kdaj oddate prstne odtise?",
+                "markdown": "- Če so prstni odtisi že v evidenci začasnih dovoljenj, jih lahko upravna enota uporabi.\n- Če prstnih odtisov ni v evidenci, upoštevajte navodila za njihov zajem.\n- Fotografija ali njena elektronska referenčna številka je še vedno del vloge.",
+                "type": "actions",
+                "items": [
+                  "Če so prstni odtisi že v evidenci začasnih dovoljenj, jih lahko upravna enota uporabi.",
+                  "Če prstnih odtisov ni v evidenci, upoštevajte navodila za njihov zajem.",
+                  "Fotografija ali njena elektronska referenčna številka je še vedno del vloge."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## When do you give your fingerprints?\n\n- If your fingerprints are already in the temporary permit records, the administrative unit can use them.\n- If your fingerprints are not on record, follow the instructions for providing them.\n- A photograph or its electronic reference number is still part of the application.",
+        "sl": "## Kdaj oddate prstne odtise?\n\n- Če so prstni odtisi že v evidenci začasnih dovoljenj, jih lahko upravna enota uporabi.\n- Če prstnih odtisov ni v evidenci, upoštevajte navodila za njihov zajem.\n- Fotografija ali njena elektronska referenčna številka je še vedno del vloge."
       },
       "ciljna_skupina": "NON_EU"
     },
@@ -1317,14 +1983,18 @@ declare
       "id": "3da245d5-2460-5e6f-9718-ef4e8b06a012",
       "vrstni_red": 5,
       "naziv": {
-        "sr": "Prati obradu zahteva"
+        "sr": "Prati obradu zahteva",
+        "en": "Track your application",
+        "sl": "Spremljajte obravnavo vloge"
       },
       "opis": {
         "sr": "## Ako organ traži dopunu\n\n- Dostavi tačno ono što piše u pozivu, u navedenom roku i na traženi način.",
         "_meta": {
           "slug": "application-review",
           "summary": {
-            "sr": "Redovno proveravaj obaveštenja upravne jedinice."
+            "sr": "Redovno proveravaj obaveštenja upravne jedinice.",
+            "en": "Regularly check the notices from the administrative unit.",
+            "sl": "Redno preverjajte obvestila upravne enote."
           },
           "required": true,
           "sources": [
@@ -1348,9 +2018,31 @@ declare
                   "Dostavi tačno ono što piše u pozivu, u navedenom roku i na traženi način."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "If the authority requests additional information",
+                "markdown": "- Provide exactly what the notice requests, by the stated deadline and in the requested manner.",
+                "type": "actions",
+                "items": [
+                  "Provide exactly what the notice requests, by the stated deadline and in the requested manner."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Če organ zahteva dopolnitev",
+                "markdown": "- Predložite točno tisto, kar zahteva poziv, v navedenem roku in na zahtevan način.",
+                "type": "actions",
+                "items": [
+                  "Predložite točno tisto, kar zahteva poziv, v navedenem roku in na zahtevan način."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## If the authority requests additional information\n\n- Provide exactly what the notice requests, by the stated deadline and in the requested manner.",
+        "sl": "## Če organ zahteva dopolnitev\n\n- Predložite točno tisto, kar zahteva poziv, v navedenem roku in na zahtevan način."
       },
       "ciljna_skupina": "NON_EU"
     },
@@ -1358,14 +2050,18 @@ declare
       "id": "f15d6818-a265-59ed-a4b1-b5bd0a6e7a35",
       "vrstni_red": 6,
       "naziv": {
-        "sr": "Proveri odluku o produženju"
+        "sr": "Proveri odluku o produženju",
+        "en": "Check the renewal decision",
+        "sl": "Preverite odločitev o podaljšanju"
       },
       "opis": {
         "sr": "## Kako postupaš po odluci?\n\n- Ako je zahtev odobren, prati uputstvo za uručenje nove kartice.\n- Ako je zahtev odbijen, odbačen ili obustavljen, proveri pouku o pravnom sredstvu. Rok za žalbu po članu 36 je 15 dana od uručenja odluke ili rešenja.",
         "_meta": {
           "slug": "renewal-decision",
           "summary": {
-            "sr": "Postupi prema obaveštenju ili odluci upravne jedinice."
+            "sr": "Postupi prema obaveštenju ili odluci upravne jedinice.",
+            "en": "Act in accordance with the notice or decision of the administrative unit.",
+            "sl": "Ravnajte v skladu z obvestilom ali odločbo upravne enote."
           },
           "required": true,
           "sources": [
@@ -1386,9 +2082,33 @@ declare
                   "Ako je zahtev odbijen, odbačen ili obustavljen, proveri pouku o pravnom sredstvu. Rok za žalbu po članu 36 je 15 dana od uručenja odluke ili rešenja."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "What should you do after the decision?",
+                "markdown": "- If the application is approved, follow the instructions for receiving the new card.\n- If the application is refused or dismissed, or proceedings are discontinued, check the notice about legal remedies. The appeal deadline under Article 36 is 15 days from service of the decision or order.",
+                "type": "actions",
+                "items": [
+                  "If the application is approved, follow the instructions for receiving the new card.",
+                  "If the application is refused or dismissed, or proceedings are discontinued, check the notice about legal remedies. The appeal deadline under Article 36 is 15 days from service of the decision or order."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kako ravnati po odločitvi?",
+                "markdown": "- Če je vloga odobrena, upoštevajte navodila za vročitev nove kartice.\n- Če je vloga zavrnjena, zavržena ali je postopek ustavljen, preverite pouk o pravnem sredstvu. Rok za pritožbo po 36. členu je 15 dni od vročitve odločbe ali sklepa.",
+                "type": "actions",
+                "items": [
+                  "Če je vloga odobrena, upoštevajte navodila za vročitev nove kartice.",
+                  "Če je vloga zavrnjena, zavržena ali je postopek ustavljen, preverite pouk o pravnem sredstvu. Rok za pritožbo po 36. členu je 15 dni od vročitve odločbe ali sklepa."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## What should you do after the decision?\n\n- If the application is approved, follow the instructions for receiving the new card.\n- If the application is refused or dismissed, or proceedings are discontinued, check the notice about legal remedies. The appeal deadline under Article 36 is 15 days from service of the decision or order.",
+        "sl": "## Kako ravnati po odločitvi?\n\n- Če je vloga odobrena, upoštevajte navodila za vročitev nove kartice.\n- Če je vloga zavrnjena, zavržena ali je postopek ustavljen, preverite pouk o pravnem sredstvu. Rok za pritožbo po 36. členu je 15 dni od vročitve odločbe ali sklepa."
       },
       "ciljna_skupina": "NON_EU"
     },
@@ -1396,14 +2116,18 @@ declare
       "id": "1cfdcea7-3522-5b42-b7d1-3751548a03f9",
       "vrstni_red": 7,
       "naziv": {
-        "sr": "Preuzmi novu boravišnu karticu"
+        "sr": "Preuzmi novu boravišnu karticu",
+        "en": "Collect your new residence card",
+        "sl": "Prevzemite svojo novo kartico za prebivanje"
       },
       "opis": {
         "sr": "## Kako dobijaš karticu?\n\n- Preuzmi je lično kod organa koji ju je izdao ili lično poštom, prema načinu koji si izabrao.\n- Ako je poslata poštom, preuzmi je u roku od 15 dana od prijema obaveštenja. Posle tog roka vraća se organu.\n- Na novoj kartici proveri ime i datum isteka.",
         "_meta": {
           "slug": "receive-renewed-permit",
           "summary": {
-            "sr": "Kartica se uručuje na način koji si izabrao u polju 20."
+            "sr": "Kartica se uručuje na način koji si izabrao u polju 20.",
+            "en": "The card is delivered in the way you have chosen in field 20.",
+            "sl": "Kartica bo dostavljena na način, ki ste ga izbrali v polju 20."
           },
           "required": true,
           "sources": [
@@ -1424,7 +2148,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Dobijaš je ako je zahtev za produženje odobren."
+                "sr": "Dobijaš je ako je zahtev za produženje odobren.",
+                "en": "You receive it if the extension request is approved.",
+                "sl": "Kartico prejmete, če je vloga za podaljšanje odobrena."
               }
             }
           ],
@@ -1440,9 +2166,35 @@ declare
                   "Na novoj kartici proveri ime i datum isteka."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "How do you receive the card?",
+                "markdown": "- Receive the card in person at the issuing authority or by personal service through the post, depending on your chosen method.\n- If the card is sent by post, collect it within 15 days of receiving the notice. After that it is returned to the authority.\n- Check the name and expiry date on the new card.",
+                "type": "actions",
+                "items": [
+                  "Receive the card in person at the issuing authority or by personal service through the post, depending on your chosen method.",
+                  "If the card is sent by post, collect it within 15 days of receiving the notice. After that it is returned to the authority.",
+                  "Check the name and expiry date on the new card."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kako prejmete kartico?",
+                "markdown": "- Kartico prevzemite osebno pri organu, ki jo je izdal, ali osebno po pošti, glede na izbrani način vročitve.\n- Če je kartica poslana po pošti, jo prevzemite v 15 dneh od prejema obvestila. Po tem roku se vrne organu.\n- Na novi kartici preverite ime in datum veljavnosti.",
+                "type": "actions",
+                "items": [
+                  "Kartico prevzemite osebno pri organu, ki jo je izdal, ali osebno po pošti, glede na izbrani način vročitve.",
+                  "Če je kartica poslana po pošti, jo prevzemite v 15 dneh od prejema obvestila. Po tem roku se vrne organu.",
+                  "Na novi kartici preverite ime in datum veljavnosti."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## How do you receive the card?\n\n- Receive the card in person at the issuing authority or by personal service through the post, depending on your chosen method.\n- If the card is sent by post, collect it within 15 days of receiving the notice. After that it is returned to the authority.\n- Check the name and expiry date on the new card.",
+        "sl": "## Kako prejmete kartico?\n\n- Kartico prevzemite osebno pri organu, ki jo je izdal, ali osebno po pošti, glede na izbrani način vročitve.\n- Če je kartica poslana po pošti, jo prevzemite v 15 dneh od prejema obvestila. Po tem roku se vrne organu.\n- Na novi kartici preverite ime in datum veljavnosti."
       },
       "ciljna_skupina": "NON_EU"
     },
@@ -1450,14 +2202,18 @@ declare
       "id": "5a7b7c84-f00f-5b5d-b787-1ba38bdbf555",
       "vrstni_red": 8,
       "naziv": {
-        "sr": "Proveri prijavu privremenog prebivališta"
+        "sr": "Proveri prijavu privremenog prebivališta",
+        "en": "Check your temporary address registration",
+        "sl": "Preverite prijavo začasnega prebivališča"
       },
       "opis": {
         "sr": "## Šta proveravaš nakon uručenja?\n\n- Ako te prijavljuje studentski dom ili drugi pružalac smeštaja, proveri s njima ko obnavlja prijavu.\n- Za samostalnu prijavu prati postupak Prijava začasnega prebivališča.\n\n## Na koji rok obrati pažnju?\n\n- Ako je prijava važila na osnovu blagovremeno podnetog zahteva za produženje, ponovo prijavi adresu u roku od 8 dana od uručenja nove dozvole.",
         "_meta": {
           "slug": "check-temporary-address",
           "summary": {
-            "sr": "Posle uručenja nove kartice proveri da li treba ponovo da prijaviš adresu."
+            "sr": "Posle uručenja nove kartice proveri da li treba ponovo da prijaviš adresu.",
+            "en": "After receiving the new card, check if you need to register your address again.",
+            "sl": "Ko prejmete novo kartico, preverite, ali morate ponovno registrirati svoj naslov."
           },
           "required": false,
           "sources": [
@@ -1478,7 +2234,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Prilažeš kada samostalno prijavljuješ adresu i za tebe ne važi zakonski izuzetak."
+                "sr": "Prilažeš kada samostalno prijavljuješ adresu i za tebe ne važi zakonski izuzetak.",
+                "en": "Provide this if you register your address yourself and no statutory exemption applies.",
+                "sl": "Dokazilo predložite, če naslov prijavljate sami in za vas ne velja zakonska izjema."
               }
             }
           ],
@@ -1501,9 +2259,49 @@ declare
                   "Ako je prijava važila na osnovu blagovremeno podnetog zahteva za produženje, ponovo prijavi adresu u roku od 8 dana od uručenja nove dozvole."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "What do you check after receiving the new permit?",
+                "markdown": "- If a student residence or other accommodation provider handles registration, check who renews it.\n- If you register the address yourself, follow the temporary address registration procedure (Prijava začasnega prebivališča).",
+                "type": "actions",
+                "items": [
+                  "If a student residence or other accommodation provider handles registration, check who renews it.",
+                  "If you register the address yourself, follow the temporary address registration procedure (Prijava začasnega prebivališča)."
+                ]
+              },
+              {
+                "title": "What deadline applies?",
+                "markdown": "- If your address registration remained valid because you applied for renewal on time, register your address again within 8 days of the new permit being served on you.",
+                "type": "deadline",
+                "items": [
+                  "If your address registration remained valid because you applied for renewal on time, register your address again within 8 days of the new permit being served on you."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kaj preverite po vročitvi?",
+                "markdown": "- Če vas prijavi študentski dom ali drug ponudnik nastanitve, pri njem preverite, kdo obnovi prijavo.\n- Če naslov prijavljate sami, sledite postopku Prijava začasnega prebivališča.",
+                "type": "actions",
+                "items": [
+                  "Če vas prijavi študentski dom ali drug ponudnik nastanitve, pri njem preverite, kdo obnovi prijavo.",
+                  "Če naslov prijavljate sami, sledite postopku Prijava začasnega prebivališča."
+                ]
+              },
+              {
+                "title": "Kateri rok velja?",
+                "markdown": "- Če je prijava veljala na podlagi pravočasno vložene vloge za podaljšanje, naslov ponovno prijavite v 8 dneh od vročitve novega dovoljenja.",
+                "type": "deadline",
+                "items": [
+                  "Če je prijava veljala na podlagi pravočasno vložene vloge za podaljšanje, naslov ponovno prijavite v 8 dneh od vročitve novega dovoljenja."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## What do you check after receiving the new permit?\n\n- If a student residence or other accommodation provider handles registration, check who renews it.\n- If you register the address yourself, follow the temporary address registration procedure (Prijava začasnega prebivališča).\n\n## What deadline applies?\n\n- If your address registration remained valid because you applied for renewal on time, register your address again within 8 days of the new permit being served on you.",
+        "sl": "## Kaj preverite po vročitvi?\n\n- Če vas prijavi študentski dom ali drug ponudnik nastanitve, pri njem preverite, kdo obnovi prijavo.\n- Če naslov prijavljate sami, sledite postopku Prijava začasnega prebivališča.\n\n## Kateri rok velja?\n\n- Če je prijava veljala na podlagi pravočasno vložene vloge za podaljšanje, naslov ponovno prijavite v 8 dneh od vročitve novega dovoljenja."
       },
       "ciljna_skupina": "NON_EU"
     }
@@ -1621,20 +2419,28 @@ declare
     "tax-number-form-dr-02": {
       "id": "3a32ecba-ff9b-5775-a304-a7cb3fea5722",
       "naziv": {
-        "sr": "Obrazac DR-02 – prijava za upis u poreski registar"
+        "sr": "Obrazac DR-02 – prijava za upis u poreski registar",
+        "en": "Form DR-02 — Application for entry in the tax register",
+        "sl": "Obrazec DR-02 – prijava za vpis v davčni register"
       },
       "kratek_opis": {
-        "sr": "Preuzmi zvanični obrazac DR-02, popuni ga i potpiši."
+        "sr": "Preuzmi zvanični obrazac DR-02, popuni ga i potpiši.",
+        "en": "Download, complete and sign the official DR-02 form.",
+        "sl": "Prenesi uradni obrazec DR-02, ga izpolni in podpiši."
       },
       "podroben_opis": {
         "sr": "Obrazac možeš preuzeti preko eDavki ili dobiti u finansijskoj ispostavi. Pri prvom upisu polje Davčna številka popunjava FURS.",
         "_meta": {
           "slug": "tax-number-form-dr-02",
           "type": "obrazac"
-        }
+        },
+        "en": "Download the form via eDavki or get it from a financial office. For first registration, FURS completes the Davčna številka field.",
+        "sl": "Obrazec lahko preneseš prek eDavkov ali ga dobiš na finančnem uradu. Pri prvem vpisu polje Davčna številka izpolni FURS."
       },
       "pristojna_ustanova": {
-        "sr": "Finančna uprava Republike Slovenije (FURS)"
+        "sr": "Finančna uprava Republike Slovenije (FURS)",
+        "en": "Finančna uprava Republike Slovenije (FURS)",
+        "sl": "Finančna uprava Republike Slovenije (FURS)"
       },
       "obrazec_url": "https://edavki.durs.si/OpenPortal/Dokumenti/dr_02.i.sl.pdf",
       "polozaj_na_seznamu": 1
@@ -1642,20 +2448,28 @@ declare
     "passport": {
       "id": "3a80059b-4c17-5be4-b9e4-cfdba6774d6d",
       "naziv": {
-        "sr": "Važeći pasoš"
+        "sr": "Važeći pasoš",
+        "en": "Valid passport",
+        "sl": "Veljaven potni list"
       },
       "kratek_opis": {
-        "sr": "Pripremi važeći pasoš."
+        "sr": "Pripremi važeći pasoš.",
+        "en": "Prepare a valid passport.",
+        "sl": "Pripravi veljaven potni list."
       },
       "podroben_opis": {
         "sr": "Ako ti treba novi pasoš, obrati se nadležnom organu svoje države. Način predaje i posebne uslove važenja proveri u uputstvu za korak.",
         "_meta": {
           "slug": "passport",
           "type": "licni_dokument"
-        }
+        },
+        "en": "If you need a new passport, contact the competent authority in your country. Check the instructions for this step for submission details and any special validity requirements.",
+        "sl": "Če potrebuješ nov potni list, se obrni na pristojni organ svoje države. Način oddaje in posebne pogoje veljavnosti preveri v navodilih za korak."
       },
       "pristojna_ustanova": {
-        "sr": "Organ tvoje države zadužen za izdavanje pasoša"
+        "sr": "Organ tvoje države zadužen za izdavanje pasoša",
+        "en": "The authority in your country responsible for issuing passports",
+        "sl": "Organ tvoje države, pristojen za izdajo potnih listov"
       },
       "obrazec_url": null,
       "polozaj_na_seznamu": 2
@@ -1663,20 +2477,28 @@ declare
     "national-identity-card": {
       "id": "4971891d-f595-50ea-b39c-5dace08e7a63",
       "naziv": {
-        "sr": "Lična karta"
+        "sr": "Lična karta",
+        "en": "Identity card",
+        "sl": "Osebna izkaznica"
       },
       "kratek_opis": {
-        "sr": "Ličnom kartom možeš da dokažeš identitet."
+        "sr": "Ličnom kartom možeš da dokažeš identitet.",
+        "en": "You can use an identity card to prove your identity.",
+        "sl": "Z osebno izkaznico lahko dokažeš istovetnost."
       },
       "podroben_opis": {
         "sr": "Ličnu kartu izdaje nadležni organ države koja ti izdaje dokument.",
         "_meta": {
           "slug": "national-identity-card",
           "type": "licni_dokument"
-        }
+        },
+        "en": "The competent authority of the country issuing your identity card is responsible for issuing it.",
+        "sl": "Osebno izkaznico izda pristojni organ države, ki ti izdaja dokument."
       },
       "pristojna_ustanova": {
-        "sr": "Organ tvoje države zadužen za izdavanje lične karte"
+        "sr": "Organ tvoje države zadužen za izdavanje lične karte",
+        "en": "The authority in your country responsible for issuing identity cards",
+        "sl": "Organ tvoje države, pristojen za izdajo osebnih izkaznic"
       },
       "obrazec_url": null,
       "polozaj_na_seznamu": 3
@@ -1684,20 +2506,28 @@ declare
     "tax-number-power-of-attorney": {
       "id": "786fe38d-73f5-5a5a-a7af-5ca9873cec14",
       "naziv": {
-        "sr": "Punomoćje za podnošenje DR-02"
+        "sr": "Punomoćje za podnošenje DR-02",
+        "en": "Power of attorney to submit form DR-02",
+        "sl": "Pooblastilo za oddajo obrazca DR-02"
       },
       "kratek_opis": {
-        "sr": "Ovlasti osobu koja predaje prijavu u tvoje ime."
+        "sr": "Ovlasti osobu koja predaje prijavu u tvoje ime.",
+        "en": "Authorise someone to submit the application on your behalf.",
+        "sl": "Pooblasti osebo, ki bo prijavo oddala v tvojem imenu."
       },
       "podroben_opis": {
         "sr": "U punomoćju navedi koga ovlašćuješ i da ovlašćenje obuhvata podnošenje prijave za dodelu poreskog broja.",
         "_meta": {
           "slug": "tax-number-power-of-attorney",
           "type": "ostalo"
-        }
+        },
+        "en": "State whom you authorise and specify that they may submit the application for your tax number.",
+        "sl": "V pooblastilu navedi, koga pooblaščaš, in da pooblastilo zajema oddajo prijave za dodelitev davčne številke."
       },
       "pristojna_ustanova": {
-        "sr": "Podnosilac prijave"
+        "sr": "Podnosilac prijave",
+        "en": "Applicant",
+        "sl": "Vlagatelj prijave"
       },
       "obrazec_url": null,
       "polozaj_na_seznamu": 4
@@ -1705,20 +2535,28 @@ declare
     "study-admission": {
       "id": "00562d55-4fc6-538d-b842-54352189c8f0",
       "naziv": {
-        "sr": "Potvrda o upisu ili odgovarajući dokaz o prijemu"
+        "sr": "Potvrda o upisu ili odgovarajući dokaz o prijemu",
+        "en": "Certificate of enrolment or other suitable proof of admission",
+        "sl": "Potrdilo o vpisu ali ustrezno dokazilo o sprejemu"
       },
       "kratek_opis": {
-        "sr": "Od ustanove traži potrdilo o vpisu ili drugi dokaz o prijemu koji odgovara tvom programu."
+        "sr": "Od ustanove traži potrdilo o vpisu ili drugi dokaz o prijemu koji odgovara tvom programu.",
+        "en": "Ask the institution for a potrdilo o vpisu or other proof of admission that fits your programme.",
+        "sl": "Pri ustanovi zaprosi za potrdilo o vpisu ali drugo dokazilo o sprejemu, ki ustreza tvojemu programu."
       },
       "podroben_opis": {
         "sr": "Za redovne studije obrati se studentskoj službi ustanove. Za razmenu ili obuku traži dokaz od ustanove ili organizacije koja vodi program. U odgovarajućim slučajevima potvrdu može izdati nadležni državni organ ili davalac stipendije.",
         "_meta": {
           "slug": "study-admission",
           "type": "potvrda"
-        }
+        },
+        "en": "For regular studies, contact the institution’s student services. For an exchange or training programme, ask the institution or organisation that runs it. Where applicable, the relevant public authority or scholarship provider can issue the certificate.",
+        "sl": "Pri rednem študiju se obrni na študentski referat ustanove. Za izmenjavo ali usposabljanje zaprosi za dokazilo pri ustanovi ali organizaciji, ki izvaja program. Kjer je ustrezno, lahko potrdilo izda pristojni državni organ ali štipenditor."
       },
       "pristojna_ustanova": {
-        "sr": "Obrazovna ustanova ili drugi nadležni izdavalac za tvoj program"
+        "sr": "Obrazovna ustanova ili drugi nadležni izdavalac za tvoj program",
+        "en": "The educational institution or another competent issuer for your programme",
+        "sl": "Izobraževalna ustanova ali drug pristojni izdajatelj za tvoj program"
       },
       "obrazec_url": null,
       "polozaj_na_seznamu": 5
@@ -1726,20 +2564,28 @@ declare
     "foreign-tax-residency-certificate": {
       "id": "49348889-493a-5b67-bc74-b518a73a67be",
       "naziv": {
-        "sr": "Potvrda o stranoj poreskoj rezidentnosti"
+        "sr": "Potvrda o stranoj poreskoj rezidentnosti",
+        "en": "Certificate of foreign tax residence",
+        "sl": "Potrdilo o davčnem rezidentstvu v tujini"
       },
       "kratek_opis": {
-        "sr": "Zatraži potvrdu države u kojoj si poreski rezident."
+        "sr": "Zatraži potvrdu države u kojoj si poreski rezident.",
+        "en": "Request a certificate from the country where you are tax resident.",
+        "sl": "Zaprosi za potrdilo države, v kateri si davčni rezident."
       },
       "podroben_opis": {
         "sr": "Obrati se nadležnom organu države poreske rezidentnosti za potvrdu o svom statusu.",
         "_meta": {
           "slug": "foreign-tax-residency-certificate",
           "type": "potvrda"
-        }
+        },
+        "en": "Contact the competent authority in your country of tax residence for proof of your status.",
+        "sl": "Za potrdilo o statusu se obrni na pristojni organ države davčnega rezidentstva."
       },
       "pristojna_ustanova": {
-        "sr": "Nadležni organ države poreske rezidentnosti"
+        "sr": "Nadležni organ države poreske rezidentnosti",
+        "en": "The competent authority in your country of tax residence",
+        "sl": "Pristojni organ države davčnega rezidentstva"
       },
       "obrazec_url": null,
       "polozaj_na_seznamu": 6
@@ -1747,20 +2593,28 @@ declare
     "foreign-tax-id-evidence": {
       "id": "e0ade16c-7ed4-5662-856e-6a51d5730560",
       "naziv": {
-        "sr": "Dokaz o poreskom broju u državi rezidentnosti"
+        "sr": "Dokaz o poreskom broju u državi rezidentnosti",
+        "en": "Proof of your tax number in your country of tax residence",
+        "sl": "Dokazilo o davčni številki v državi rezidentstva"
       },
       "kratek_opis": {
-        "sr": "Pripremi ispravu na kojoj je vidljiv tvoj poreski identifikacioni broj."
+        "sr": "Pripremi ispravu na kojoj je vidljiv tvoj poreski identifikacioni broj.",
+        "en": "Prepare a document that shows your tax identification number.",
+        "sl": "Pripravi dokument, iz katerega je razvidna tvoja davčna identifikacijska številka."
       },
       "podroben_opis": {
         "sr": "Koristi dokument na kojem je naveden identifikacioni broj koji koristiš za poreske svrhe. Ako nemaš dokument, obrati se nadležnom organu u državi poreske rezidentnosti.",
         "_meta": {
           "slug": "foreign-tax-id-evidence",
           "type": "ostalo"
-        }
+        },
+        "en": "Use a document showing the identification number you use for tax purposes. If you do not have one, contact the competent authority in your country of tax residence.",
+        "sl": "Uporabi dokument, na katerem je navedena identifikacijska številka, ki jo uporabljaš za davčne namene. Če dokumenta nimaš, se obrni na pristojni organ v državi davčnega rezidentstva."
       },
       "pristojna_ustanova": {
-        "sr": "Nadležni organ države poreske rezidentnosti"
+        "sr": "Nadležni organ države poreske rezidentnosti",
+        "en": "The competent authority in your country of tax residence",
+        "sl": "Pristojni organ države davčnega rezidentstva"
       },
       "obrazec_url": null,
       "polozaj_na_seznamu": 7
@@ -1768,20 +2622,28 @@ declare
     "temporary-address-registration-certificate": {
       "id": "3cce36db-31f0-5bd6-8c5e-84aadb0f54ce",
       "naziv": {
-        "sr": "Potvrda o prijavi ili odjavi privremenog prebivališta"
+        "sr": "Potvrda o prijavi ili odjavi privremenog prebivališta",
+        "en": "Certificate of registration or deregistration of temporary residence",
+        "sl": "Potrdilo o prijavi ali odjavi začasnega prebivališča"
       },
       "kratek_opis": {
-        "sr": "Pripremi potvrdu koja dokazuje prijavu ili odjavu privremene adrese."
+        "sr": "Pripremi potvrdu koja dokazuje prijavu ili odjavu privremene adrese.",
+        "en": "Prepare a certificate showing that your temporary address was registered or deregistered.",
+        "sl": "Pripravi potrdilo o prijavi ali odjavi začasnega naslova."
       },
       "podroben_opis": {
         "sr": "Potvrdu zatraži od organa koji je evidentirao prijavu ili odjavu privremenog prebivališta.",
         "_meta": {
           "slug": "temporary-address-registration-certificate",
           "type": "potvrda"
-        }
+        },
+        "en": "Request the certificate from the authority that recorded the registration or deregistration of your temporary residence.",
+        "sl": "Za potrdilo zaprosi pri organu, ki je evidentiral prijavo ali odjavo začasnega prebivališča."
       },
       "pristojna_ustanova": {
-        "sr": "Organ nadležan za evidenciju privremenog prebivališta"
+        "sr": "Organ nadležan za evidenciju privremenog prebivališta",
+        "en": "The authority responsible for temporary residence records",
+        "sl": "Organ, pristojen za evidenco začasnega prebivališča"
       },
       "obrazec_url": null,
       "polozaj_na_seznamu": 8
@@ -1789,33 +2651,45 @@ declare
     "slovenian-tax-number-certificate": {
       "id": "be1abfd7-4194-5d40-8932-b1041d1b4f8c",
       "naziv": {
-        "sr": "Potrdilo o dodeljeni davčni številki"
+        "sr": "Potrdilo o dodeljeni davčni številki",
+        "en": "Potrdilo o dodeljeni davčni številki — Tax number certificate",
+        "sl": "Potrdilo o dodeljeni davčni številki"
       },
       "kratek_opis": {
-        "sr": "Potvrda FURS-a na kojoj se nalazi dodeljeni slovenački poreski broj."
+        "sr": "Potvrda FURS-a na kojoj se nalazi dodeljeni slovenački poreski broj.",
+        "en": "A FURS certificate showing your assigned Slovenian tax number.",
+        "sl": "Potrdilo FURS z dodeljeno slovensko davčno številko."
       },
       "podroben_opis": {
         "sr": "Potvrda se po pravilu dostavlja poštom. Proveri lične podatke i sačuvaj potvrdu.",
         "_meta": {
           "slug": "slovenian-tax-number-certificate",
           "type": "potvrda"
-        }
+        },
+        "en": "The certificate usually arrives by post. Check your personal details and keep the certificate.",
+        "sl": "Potrdilo se praviloma pošlje po pošti. Preveri osebne podatke in ga shrani."
       },
       "pristojna_ustanova": {
-        "sr": "Finančna uprava Republike Slovenije (FURS)"
+        "sr": "Finančna uprava Republike Slovenije (FURS)",
+        "en": "Finančna uprava Republike Slovenije (FURS)",
+        "sl": "Finančna uprava Republike Slovenije (FURS)"
       },
       "obrazec_url": null
     }
   },
   "naziv": {
-    "sr": "Dobijanje slovenačkog poreskog broja"
+    "sr": "Dobijanje slovenačkog poreskog broja",
+    "en": "Get a Slovenian tax number",
+    "sl": "Pridobitev slovenske davčne številke"
   },
   "opis": {
     "sr": "Proveri da li ti je davčna številka već dodeljena i saznaj kako da podneseš DR-02 za prvi upis u poreski registar.",
     "_meta": {
       "target": "ALL",
       "status": "published"
-    }
+    },
+    "en": "Check whether you already have a Slovenian tax number and find out how to submit form DR-02 for your first entry in the tax register.",
+    "sl": "Preveri, ali ti je bila davčna številka že dodeljena, in kako oddaš obrazec DR-02 za prvi vpis v davčni register."
   },
   "vrstni_red": 2,
   "steps": [
@@ -1823,14 +2697,18 @@ declare
       "id": "8146d9b8-760b-564b-b931-34e1a0f1492d",
       "vrstni_red": 1,
       "naziv": {
-        "sr": "Proveri da li ti treba prvi upis"
+        "sr": "Proveri da li ti treba prvi upis",
+        "en": "Check whether you need to register for the first time",
+        "sl": "Preveri, ali potrebuješ prvi vpis"
       },
       "opis": {
         "sr": "## Šta prvo proveravaš?\n\n- Ako već imaš slovenačku davčnu številku, koristi isti broj. Ako ga ne znaš, obrati se FURS-u.\n- Ako imaš prijavljeno prebivalište u Sloveniji, FURS vrši upis po službenoj dužnosti.\n- Bez prijavljenog prebivališta, predaj DR-02 ako ti treba prvi upis. Navedi stvarni razlog.\n\n## Na koji rok da paziš?\n\n- Ako nemaš prijavljeno prebivalište, prijavi se pre prve isplate oporezivog prihoda ili pre prvog sticanja oporezive imovine.\n- Ako FURS traži dopunu za službeni upis, dostavi je u roku od 8 dana od prijema poziva.",
         "_meta": {
           "slug": "check-tax-registration",
           "summary": {
-            "sr": "Proveri imaš li slovenački poreski broj i da li treba da predaš DR-02."
+            "sr": "Proveri imaš li slovenački poreski broj i da li treba da predaš DR-02.",
+            "en": "Check whether you have a Slovenian tax number and whether you need to submit form DR-02.",
+            "sl": "Preveri, ali imaš slovensko davčno številko in ali moraš oddati obrazec DR-02."
           },
           "required": true,
           "sources": [
@@ -1873,9 +2751,53 @@ declare
                   "Ako FURS traži dopunu za službeni upis, dostavi je u roku od 8 dana od prijema poziva."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "What should you check first?",
+                "markdown": "- If you already have a Slovenian tax number, use the same number. If you do not know it, contact FURS.\n- If you have a registered place of residence in Slovenia, FURS registers you on its own initiative.\n- If you do not have a registered place of residence, submit form DR-02 if this is your first registration. State the actual reason.",
+                "type": "actions",
+                "items": [
+                  "If you already have a Slovenian tax number, use the same number. If you do not know it, contact FURS.",
+                  "If you have a registered place of residence in Slovenia, FURS registers you on its own initiative.",
+                  "If you do not have a registered place of residence, submit form DR-02 if this is your first registration. State the actual reason."
+                ]
+              },
+              {
+                "title": "What deadline applies?",
+                "markdown": "- If you do not have a registered place of residence, submit the application before the first payment of taxable income or before you first acquire taxable property.\n- If FURS asks for additional information for a registration it is handling on its own initiative, submit it within 8 days of receiving the notice.",
+                "type": "deadline",
+                "items": [
+                  "If you do not have a registered place of residence, submit the application before the first payment of taxable income or before you first acquire taxable property.",
+                  "If FURS asks for additional information for a registration it is handling on its own initiative, submit it within 8 days of receiving the notice."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kaj najprej preveriš?",
+                "markdown": "- Če že imaš slovensko davčno številko, uporabi isto številko. Če je ne poznaš, se obrni na FURS.\n- Če imaš v Sloveniji prijavljeno prebivališče, te FURS vpiše po uradni dolžnosti.\n- Če nimaš prijavljenega prebivališča, oddaj obrazec DR-02, če potrebuješ prvi vpis. Navedi dejanski razlog.",
+                "type": "actions",
+                "items": [
+                  "Če že imaš slovensko davčno številko, uporabi isto številko. Če je ne poznaš, se obrni na FURS.",
+                  "Če imaš v Sloveniji prijavljeno prebivališče, te FURS vpiše po uradni dolžnosti.",
+                  "Če nimaš prijavljenega prebivališča, oddaj obrazec DR-02, če potrebuješ prvi vpis. Navedi dejanski razlog."
+                ]
+              },
+              {
+                "title": "Na kateri rok paziš?",
+                "markdown": "- Če nimaš prijavljenega prebivališča, oddaj prijavo pred prvim izplačilom obdavčljivega dohodka ali pred prvo pridobitvijo obdavčljivega premoženja.\n- Če FURS zahteva dopolnitev za vpis po uradni dolžnosti, jo predloži v 8 dneh od prejema poziva.",
+                "type": "deadline",
+                "items": [
+                  "Če nimaš prijavljenega prebivališča, oddaj prijavo pred prvim izplačilom obdavčljivega dohodka ali pred prvo pridobitvijo obdavčljivega premoženja.",
+                  "Če FURS zahteva dopolnitev za vpis po uradni dolžnosti, jo predloži v 8 dneh od prejema poziva."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## What should you check first?\n\n- If you already have a Slovenian tax number, use the same number. If you do not know it, contact FURS.\n- If you have a registered place of residence in Slovenia, FURS registers you on its own initiative.\n- If you do not have a registered place of residence, submit form DR-02 if this is your first registration. State the actual reason.\n\n## What deadline applies?\n\n- If you do not have a registered place of residence, submit the application before the first payment of taxable income or before you first acquire taxable property.\n- If FURS asks for additional information for a registration it is handling on its own initiative, submit it within 8 days of receiving the notice.",
+        "sl": "## Kaj najprej preveriš?\n\n- Če že imaš slovensko davčno številko, uporabi isto številko. Če je ne poznaš, se obrni na FURS.\n- Če imaš v Sloveniji prijavljeno prebivališče, te FURS vpiše po uradni dolžnosti.\n- Če nimaš prijavljenega prebivališča, oddaj obrazec DR-02, če potrebuješ prvi vpis. Navedi dejanski razlog.\n\n## Na kateri rok paziš?\n\n- Če nimaš prijavljenega prebivališča, oddaj prijavo pred prvim izplačilom obdavčljivega dohodka ali pred prvo pridobitvijo obdavčljivega premoženja.\n- Če FURS zahteva dopolnitev za vpis po uradni dolžnosti, jo predloži v 8 dneh od prejema poziva."
       },
       "ciljna_skupina": "ALL"
     },
@@ -1883,14 +2805,18 @@ declare
       "id": "a348c599-bd16-5b51-98c6-e476bf2fed8d",
       "vrstni_red": 2,
       "naziv": {
-        "sr": "Popuni DR-02 i pripremi priloge"
+        "sr": "Popuni DR-02 i pripremi priloge",
+        "en": "Complete form DR-02 and prepare the attachments",
+        "sl": "Izpolni obrazec DR-02 in pripravi priloge"
       },
       "opis": {
         "sr": "## Šta treba da uradiš?\n\n- Preuzmi DR-02 iz checkliste i popuni ga čitljivo, velikim štampanim slovima.\n- Upiši lične podatke, stalnu adresu i podatke o poreskoj rezidentnosti.\n- Ako nemaš prijavljeno prebivalište u Sloveniji, navedi razlog u rubrici Razlog vpisa.\n- Potpiši obrazac i pripremi pasoš ili ličnu kartu i dokaze za podatke koje prijavljuješ.\n\n## Na šta da obratiš pažnju?\n\n- Pri prvom upisu ostavi polje Davčna številka prazno.\n- Ako zahtev predaje punomoćnik, pripremi i punomoćje.",
         "_meta": {
           "slug": "prepare-dr-02",
           "summary": {
-            "sr": "Popuni prijavu i pripremi jednu identifikacionu ispravu i dokaze za podatke koje prijavljuješ."
+            "sr": "Popuni prijavu i pripremi jednu identifikacionu ispravu i dokaze za podatke koje prijavljuješ.",
+            "en": "Complete the application and prepare one identity document and evidence for the information you are reporting.",
+            "sl": "Izpolni prijavo ter pripravi en osebni dokument in dokazila za podatke, ki jih prijavljaš."
           },
           "required": true,
           "sources": [
@@ -1924,7 +2850,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Ako za identifikaciju koristiš pasoš, dovoljan je pasoš. Ponesi original za ličnu predaju ili pripremi kopiju za poštu ili punomoćnika."
+                "sr": "Ako za identifikaciju koristiš pasoš, dovoljan je pasoš. Ponesi original za ličnu predaju ili pripremi kopiju za poštu ili punomoćnika.",
+                "en": "If you use a passport to identify yourself, the passport alone is sufficient. Bring the original if you apply in person, or prepare a copy if you apply by post or through an authorised representative.",
+                "sl": "Če se identificiraš s potnim listom, zadošča potni list. Za osebno oddajo prinesi izvirnik, za oddajo po pošti ali prek pooblaščenca pa pripravi kopijo."
               }
             },
             {
@@ -1934,7 +2862,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Ako za identifikaciju koristiš ličnu kartu, dovoljna je lična karta. Ponesi original za ličnu predaju ili pripremi kopiju za poštu ili punomoćnika."
+                "sr": "Ako za identifikaciju koristiš ličnu kartu, dovoljna je lična karta. Ponesi original za ličnu predaju ili pripremi kopiju za poštu ili punomoćnika.",
+                "en": "If you use an identity card to identify yourself, the identity card alone is sufficient. Bring the original if you apply in person, or prepare a copy if you apply by post or through an authorised representative.",
+                "sl": "Če se identificiraš z osebno izkaznico, zadošča osebna izkaznica. Za osebno oddajo prinesi izvirnik, za oddajo po pošti ali prek pooblaščenca pa pripravi kopijo."
               }
             },
             {
@@ -1944,7 +2874,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Priloži ako punomoćnik podnosi prijavu u tvoje ime."
+                "sr": "Priloži ako punomoćnik podnosi prijavu u tvoje ime.",
+                "en": "Attach it if an authorised representative applies on your behalf.",
+                "sl": "Priloži, če prijavo v tvojem imenu odda pooblaščenec."
               }
             },
             {
@@ -1954,7 +2886,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Ako prijavljuješ status studenta ili učenika i FURS ne može službeno da pribavi podatak, priloži potvrdu koja dokazuje taj status."
+                "sr": "Ako prijavljuješ status studenta ili učenika i FURS ne može službeno da pribavi podatak, priloži potvrdu koja dokazuje taj status.",
+                "en": "If you report student or pupil status and FURS cannot obtain that information from official records, attach evidence of your status.",
+                "sl": "Če prijavljaš status študenta ali dijaka in FURS podatka ne more pridobiti po uradni dolžnosti, priloži dokazilo o statusu."
               }
             },
             {
@@ -1964,7 +2898,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Priloži ako prijavljuješ stranu poresku rezidentnost koju FURS ne može službeno da utvrdi."
+                "sr": "Priloži ako prijavljuješ stranu poresku rezidentnost koju FURS ne može službeno da utvrdi.",
+                "en": "Attach it if you report foreign tax residence that FURS cannot verify through official channels.",
+                "sl": "Priloži, če prijavljaš davčno rezidentstvo v tujini, ki ga FURS ne more ugotoviti po uradni dolžnosti."
               }
             },
             {
@@ -1974,7 +2910,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Priloži ako prijavljuješ broj iz države poreske rezidentnosti i FURS ne može službeno da pribavi podatak."
+                "sr": "Priloži ako prijavljuješ broj iz države poreske rezidentnosti i FURS ne može službeno da pribavi podatak.",
+                "en": "Attach it if you report a tax number from your country of tax residence and FURS cannot obtain that information through official channels.",
+                "sl": "Priloži, če prijavljaš davčno številko države rezidentstva in FURS podatka ne more pridobiti po uradni dolžnosti."
               }
             },
             {
@@ -1984,7 +2922,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Priloži ako prijavljuješ podatak o privremenom prebivalištu koji FURS ne može da pribavi službeno."
+                "sr": "Priloži ako prijavljuješ podatak o privremenom prebivalištu koji FURS ne može da pribavi službeno.",
+                "en": "Attach it if you report temporary residence information that FURS cannot obtain from official records.",
+                "sl": "Priloži, če prijavljaš podatek o začasnem prebivališču, ki ga FURS ne more pridobiti po uradni dolžnosti."
               }
             }
           ],
@@ -2010,9 +2950,55 @@ declare
                   "Ako zahtev predaje punomoćnik, pripremi i punomoćje."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "What should you do?",
+                "markdown": "- Download form DR-02 from the checklist and fill it in clearly using block capitals.\n- Enter your personal details, permanent residential address and tax residence information.\n- If you have no registered place of residence in Slovenia, state the reason in the Razlog vpisa field.\n- Sign the form and prepare your passport or identity card and evidence for the information you are reporting.",
+                "type": "actions",
+                "items": [
+                  "Download form DR-02 from the checklist and fill it in clearly using block capitals.",
+                  "Enter your personal details, permanent residential address and tax residence information.",
+                  "If you have no registered place of residence in Slovenia, state the reason in the Razlog vpisa field.",
+                  "Sign the form and prepare your passport or identity card and evidence for the information you are reporting."
+                ]
+              },
+              {
+                "title": "What should you watch for?",
+                "markdown": "- For your first registration, leave the Davčna številka field blank.\n- If an authorised representative submits the application, prepare a power of attorney as well.",
+                "type": "warning",
+                "items": [
+                  "For your first registration, leave the Davčna številka field blank.",
+                  "If an authorised representative submits the application, prepare a power of attorney as well."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kaj moraš narediti?",
+                "markdown": "- Prenesi obrazec DR-02 s seznama dokumentov in ga čitljivo izpolni z velikimi tiskanimi črkami.\n- Vpiši osebne podatke, naslov stalnega prebivališča in podatke o davčnem rezidentstvu.\n- Če v Sloveniji nimaš prijavljenega prebivališča, navedi razlog v rubriki Razlog vpisa.\n- Podpiši obrazec in pripravi potni list ali osebno izkaznico ter dokazila za podatke, ki jih prijavljaš.",
+                "type": "actions",
+                "items": [
+                  "Prenesi obrazec DR-02 s seznama dokumentov in ga čitljivo izpolni z velikimi tiskanimi črkami.",
+                  "Vpiši osebne podatke, naslov stalnega prebivališča in podatke o davčnem rezidentstvu.",
+                  "Če v Sloveniji nimaš prijavljenega prebivališča, navedi razlog v rubriki Razlog vpisa.",
+                  "Podpiši obrazec in pripravi potni list ali osebno izkaznico ter dokazila za podatke, ki jih prijavljaš."
+                ]
+              },
+              {
+                "title": "Na kaj bodi pozoren?",
+                "markdown": "- Pri prvem vpisu pusti polje Davčna številka prazno.\n- Če prijavo odda pooblaščenec, pripravi tudi pooblastilo.",
+                "type": "warning",
+                "items": [
+                  "Pri prvem vpisu pusti polje Davčna številka prazno.",
+                  "Če prijavo odda pooblaščenec, pripravi tudi pooblastilo."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## What should you do?\n\n- Download form DR-02 from the checklist and fill it in clearly using block capitals.\n- Enter your personal details, permanent residential address and tax residence information.\n- If you have no registered place of residence in Slovenia, state the reason in the Razlog vpisa field.\n- Sign the form and prepare your passport or identity card and evidence for the information you are reporting.\n\n## What should you watch for?\n\n- For your first registration, leave the Davčna številka field blank.\n- If an authorised representative submits the application, prepare a power of attorney as well.",
+        "sl": "## Kaj moraš narediti?\n\n- Prenesi obrazec DR-02 s seznama dokumentov in ga čitljivo izpolni z velikimi tiskanimi črkami.\n- Vpiši osebne podatke, naslov stalnega prebivališča in podatke o davčnem rezidentstvu.\n- Če v Sloveniji nimaš prijavljenega prebivališča, navedi razlog v rubriki Razlog vpisa.\n- Podpiši obrazec in pripravi potni list ali osebno izkaznico ter dokazila za podatke, ki jih prijavljaš.\n\n## Na kaj bodi pozoren?\n\n- Pri prvem vpisu pusti polje Davčna številka prazno.\n- Če prijavo odda pooblaščenec, pripravi tudi pooblastilo."
       },
       "ciljna_skupina": "ALL"
     },
@@ -2020,14 +3006,18 @@ declare
       "id": "bd423ee2-fd2c-5933-a300-f4438f6e42ef",
       "vrstni_red": 3,
       "naziv": {
-        "sr": "Predaj prijavu FURS-u"
+        "sr": "Predaj prijavu FURS-u",
+        "en": "Submit your application to FURS",
+        "sl": "Oddaj prijavo pri FURS"
       },
       "opis": {
         "sr": "## Kako predaješ DR-02?\n\n- Lično: ponesi potpisan DR-02, original pasoša ili lične karte i priloge.\n- Poštom: pošalji potpisan DR-02, kopiju identifikacione isprave i priloge.\n- Preko punomoćnika: daj mu DR-02, punomoćje, kopiju svoje isprave i priloge.\n\n## Gde predaješ zahtev?\n\n- Izaberi finansijsku ispostavu FURS-a, osim Generalni finančni urad i Posebni finančni urad.\n\n## Koliko košta?\n\n- Za prijavu se ne plaća upravna taksa.",
         "_meta": {
           "slug": "submit-dr-02",
           "summary": {
-            "sr": "Predaj DR-02 i priloge lično, poštom ili preko punomoćnika."
+            "sr": "Predaj DR-02 i priloge lično, poštom ili preko punomoćnika.",
+            "en": "Submit form DR-02 and its attachments in person, by post or through an authorised representative.",
+            "sl": "Oddaj obrazec DR-02 in priloge osebno, po pošti ali prek pooblaščenca."
           },
           "required": true,
           "sources": [
@@ -2077,9 +3067,67 @@ declare
                   "Za prijavu se ne plaća upravna taksa."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "How do you submit form DR-02?",
+                "markdown": "- In person: bring form DR-02 signed, the original of your passport or identity card, and the supporting documents.\n- By post: send the signed form DR-02, a copy of your identity document and the attachments.\n- Through an authorised representative: give them form DR-02, the power of attorney, a copy of your identity document and the attachments.",
+                "type": "actions",
+                "items": [
+                  "In person: bring form DR-02 signed, the original of your passport or identity card, and the supporting documents.",
+                  "By post: send the signed form DR-02, a copy of your identity document and the attachments.",
+                  "Through an authorised representative: give them form DR-02, the power of attorney, a copy of your identity document and the attachments."
+                ]
+              },
+              {
+                "title": "Where do you submit the application?",
+                "markdown": "- Choose a FURS financial office, except the Generalni finančni urad and Posebni finančni urad.",
+                "type": "location",
+                "items": [
+                  "Choose a FURS financial office, except the Generalni finančni urad and Posebni finančni urad."
+                ]
+              },
+              {
+                "title": "How much does it cost?",
+                "markdown": "- There is no administrative fee for the application.",
+                "type": "fees",
+                "items": [
+                  "There is no administrative fee for the application."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kako oddaš obrazec DR-02?",
+                "markdown": "- Osebno: prinesi podpisan obrazec DR-02, izvirnik potnega lista ali osebne izkaznice in priloge.\n- Po pošti: pošlji podpisan obrazec DR-02, kopijo osebnega dokumenta in priloge.\n- Prek pooblaščenca: izroči mu obrazec DR-02, pooblastilo, kopijo svojega osebnega dokumenta in priloge.",
+                "type": "actions",
+                "items": [
+                  "Osebno: prinesi podpisan obrazec DR-02, izvirnik potnega lista ali osebne izkaznice in priloge.",
+                  "Po pošti: pošlji podpisan obrazec DR-02, kopijo osebnega dokumenta in priloge.",
+                  "Prek pooblaščenca: izroči mu obrazec DR-02, pooblastilo, kopijo svojega osebnega dokumenta in priloge."
+                ]
+              },
+              {
+                "title": "Kje oddaš prijavo?",
+                "markdown": "- Izberi finančni urad FURS, razen Generalnega finančnega urada in Posebnega finančnega urada.",
+                "type": "location",
+                "items": [
+                  "Izberi finančni urad FURS, razen Generalnega finančnega urada in Posebnega finančnega urada."
+                ]
+              },
+              {
+                "title": "Koliko stane?",
+                "markdown": "- Za prijavo se ne plača upravna taksa.",
+                "type": "fees",
+                "items": [
+                  "Za prijavo se ne plača upravna taksa."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## How do you submit form DR-02?\n\n- In person: bring form DR-02 signed, the original of your passport or identity card, and the supporting documents.\n- By post: send the signed form DR-02, a copy of your identity document and the attachments.\n- Through an authorised representative: give them form DR-02, the power of attorney, a copy of your identity document and the attachments.\n\n## Where do you submit the application?\n\n- Choose a FURS financial office, except the Generalni finančni urad and Posebni finančni urad.\n\n## How much does it cost?\n\n- There is no administrative fee for the application.",
+        "sl": "## Kako oddaš obrazec DR-02?\n\n- Osebno: prinesi podpisan obrazec DR-02, izvirnik potnega lista ali osebne izkaznice in priloge.\n- Po pošti: pošlji podpisan obrazec DR-02, kopijo osebnega dokumenta in priloge.\n- Prek pooblaščenca: izroči mu obrazec DR-02, pooblastilo, kopijo svojega osebnega dokumenta in priloge.\n\n## Kje oddaš prijavo?\n\n- Izberi finančni urad FURS, razen Generalnega finančnega urada in Posebnega finančnega urada.\n\n## Koliko stane?\n\n- Za prijavo se ne plača upravna taksa."
       },
       "ciljna_skupina": "ALL"
     },
@@ -2087,14 +3135,18 @@ declare
       "id": "f83211e3-bd72-5909-a3c0-6930e609f082",
       "vrstni_red": 4,
       "naziv": {
-        "sr": "Primi potvrdu o poreskom broju"
+        "sr": "Primi potvrdu o poreskom broju",
+        "en": "Receive your tax number certificate",
+        "sl": "Prejmi potrdilo o davčni številki"
       },
       "opis": {
         "sr": "## Šta treba da uradiš?\n\n- Prati poštu. Ako FURS zatraži dopunu, odgovori prema uputstvu iz poziva.\n- Proveri podatke na potvrdi Potrdilo o dodeljeni davčni številki i sačuvaj je.\n\n## Kada stiže potvrda?\n\n- U roku od 8 dana od prijema potpune prijave, po pravilu poštom.\n- Promene koje FURS ne pribavlja službeno prijavi u roku od 8 dana od nastanka.",
         "_meta": {
           "slug": "receive-tax-number",
           "summary": {
-            "sr": "Prati poštu i sačuvaj potvrdu FURS-a sa dodeljenim brojem."
+            "sr": "Prati poštu i sačuvaj potvrdu FURS-a sa dodeljenim brojem.",
+            "en": "Check your post and keep the FURS certificate showing your assigned tax number.",
+            "sl": "Spremljaj pošto in shrani potrdilo FURS z dodeljeno davčno številko."
           },
           "required": true,
           "sources": [
@@ -2141,9 +3193,51 @@ declare
                   "Promene koje FURS ne pribavlja službeno prijavi u roku od 8 dana od nastanka."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "What should you do?",
+                "markdown": "- Check your post. If FURS asks for additional information, follow the instructions in its notice.\n- Check the details on the Potrdilo o dodeljeni davčni številki certificate and keep it.",
+                "type": "actions",
+                "items": [
+                  "Check your post. If FURS asks for additional information, follow the instructions in its notice.",
+                  "Check the details on the Potrdilo o dodeljeni davčni številki certificate and keep it."
+                ]
+              },
+              {
+                "title": "When will the certificate arrive?",
+                "markdown": "- Within 8 days of receipt of your complete application, usually by post.\n- Report changes that FURS does not obtain from official records within 8 days of the change.",
+                "type": "deadline",
+                "items": [
+                  "Within 8 days of receipt of your complete application, usually by post.",
+                  "Report changes that FURS does not obtain from official records within 8 days of the change."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kaj moraš narediti?",
+                "markdown": "- Spremljaj pošto. Če FURS zahteva dopolnitev, odgovori v skladu z navodili iz poziva.\n- Preveri podatke na potrdilu Potrdilo o dodeljeni davčni številki in ga shrani.",
+                "type": "actions",
+                "items": [
+                  "Spremljaj pošto. Če FURS zahteva dopolnitev, odgovori v skladu z navodili iz poziva.",
+                  "Preveri podatke na potrdilu Potrdilo o dodeljeni davčni številki in ga shrani."
+                ]
+              },
+              {
+                "title": "Kdaj prejmeš potrdilo?",
+                "markdown": "- V 8 dneh od prejema popolne prijave, praviloma po pošti.\n- Spremembe, ki jih FURS ne pridobi po uradni dolžnosti, prijavi v 8 dneh od nastanka.",
+                "type": "deadline",
+                "items": [
+                  "V 8 dneh od prejema popolne prijave, praviloma po pošti.",
+                  "Spremembe, ki jih FURS ne pridobi po uradni dolžnosti, prijavi v 8 dneh od nastanka."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## What should you do?\n\n- Check your post. If FURS asks for additional information, follow the instructions in its notice.\n- Check the details on the Potrdilo o dodeljeni davčni številki certificate and keep it.\n\n## When will the certificate arrive?\n\n- Within 8 days of receipt of your complete application, usually by post.\n- Report changes that FURS does not obtain from official records within 8 days of the change.",
+        "sl": "## Kaj moraš narediti?\n\n- Spremljaj pošto. Če FURS zahteva dopolnitev, odgovori v skladu z navodili iz poziva.\n- Preveri podatke na potrdilu Potrdilo o dodeljeni davčni številki in ga shrani.\n\n## Kdaj prejmeš potrdilo?\n\n- V 8 dneh od prejema popolne prijave, praviloma po pošti.\n- Spremembe, ki jih FURS ne pridobi po uradni dolžnosti, prijavi v 8 dneh od nastanka."
       },
       "ciljna_skupina": "ALL"
     }
@@ -2261,20 +3355,28 @@ declare
     "right-to-reside-at-address": {
       "id": "8c533c0a-1f50-5038-8599-cc9d06316000",
       "naziv": {
-        "sr": "Dokaz o pravu stanovanja na adresi"
+        "sr": "Dokaz o pravu stanovanja na adresi",
+        "en": "Proof of the right to live at the address",
+        "sl": "Dokazilo o pravici do prebivanja na naslovu"
       },
       "kratek_opis": {
-        "sr": "Pripremi dokaz da imaš pravo da boraviš na adresi koju prijavljuješ."
+        "sr": "Pripremi dokaz da imaš pravo da boraviš na adresi koju prijavljuješ.",
+        "en": "Prepare proof that you have the right to live at the address you are registering.",
+        "sl": "Pripravite dokazilo, da imate pravico prebivati na naslovu, ki ga prijavljate."
       },
       "podroben_opis": {
         "sr": "Primeri su ugovor o zakupu ili podzakupu i saglasnost vlasnika. U zavisnosti od smeštaja, traži odgovarajući dokaz od vlasnika ili pružaoca smeštaja.",
         "_meta": {
           "slug": "right-to-reside-at-address",
           "type": "ostalo"
-        }
+        },
+        "en": "Examples include a tenancy or subletting agreement and the owner''s consent. Ask the owner or accommodation provider for suitable evidence for your accommodation.",
+        "sl": "Primeri so najemna ali podnajemna pogodba in soglasje lastnika. Ustrezno dokazilo glede na vrsto nastanitve zahtevajte od lastnika ali ponudnika nastanitve."
       },
       "pristojna_ustanova": {
-        "sr": "Vlasnik ili pružalac smeštaja, prema vrsti dokaza"
+        "sr": "Vlasnik ili pružalac smeštaja, prema vrsti dokaza",
+        "en": "Owner or accommodation provider, depending on the type of evidence",
+        "sl": "Lastnik ali ponudnik nastanitve, odvisno od vrste dokazila"
       },
       "obrazec_url": null,
       "polozaj_na_seznamu": 1
@@ -2282,20 +3384,28 @@ declare
     "passport": {
       "id": "3a80059b-4c17-5be4-b9e4-cfdba6774d6d",
       "naziv": {
-        "sr": "Važeći pasoš"
+        "sr": "Važeći pasoš",
+        "en": "Valid passport",
+        "sl": "Veljaven potni list"
       },
       "kratek_opis": {
-        "sr": "Pripremi važeći pasoš."
+        "sr": "Pripremi važeći pasoš.",
+        "en": "Prepare a valid passport.",
+        "sl": "Pripravi veljaven potni list."
       },
       "podroben_opis": {
         "sr": "Ako ti treba novi pasoš, obrati se nadležnom organu svoje države. Način predaje i posebne uslove važenja proveri u uputstvu za korak.",
         "_meta": {
           "slug": "passport",
           "type": "licni_dokument"
-        }
+        },
+        "en": "If you need a new passport, contact the competent authority in your country. Check the instructions for this step for submission details and any special validity requirements.",
+        "sl": "Če potrebuješ nov potni list, se obrni na pristojni organ svoje države. Način oddaje in posebne pogoje veljavnosti preveri v navodilih za korak."
       },
       "pristojna_ustanova": {
-        "sr": "Organ tvoje države zadužen za izdavanje pasoša"
+        "sr": "Organ tvoje države zadužen za izdavanje pasoša",
+        "en": "The authority in your country responsible for issuing passports",
+        "sl": "Organ tvoje države, pristojen za izdajo potnih listov"
       },
       "obrazec_url": null,
       "polozaj_na_seznamu": 2
@@ -2303,20 +3413,28 @@ declare
     "national-identity-card": {
       "id": "4971891d-f595-50ea-b39c-5dace08e7a63",
       "naziv": {
-        "sr": "Lična karta"
+        "sr": "Lična karta",
+        "en": "Identity card",
+        "sl": "Osebna izkaznica"
       },
       "kratek_opis": {
-        "sr": "Ličnom kartom možeš da dokažeš identitet."
+        "sr": "Ličnom kartom možeš da dokažeš identitet.",
+        "en": "You can use an identity card to prove your identity.",
+        "sl": "Z osebno izkaznico lahko dokažeš istovetnost."
       },
       "podroben_opis": {
         "sr": "Ličnu kartu izdaje nadležni organ države koja ti izdaje dokument.",
         "_meta": {
           "slug": "national-identity-card",
           "type": "licni_dokument"
-        }
+        },
+        "en": "The competent authority of the country issuing your identity card is responsible for issuing it.",
+        "sl": "Osebno izkaznico izda pristojni organ države, ki ti izdaja dokument."
       },
       "pristojna_ustanova": {
-        "sr": "Organ tvoje države zadužen za izdavanje lične karte"
+        "sr": "Organ tvoje države zadužen za izdavanje lične karte",
+        "en": "The authority in your country responsible for issuing identity cards",
+        "sl": "Organ tvoje države, pristojen za izdajo osebnih izkaznic"
       },
       "obrazec_url": null,
       "polozaj_na_seznamu": 3
@@ -2324,20 +3442,28 @@ declare
     "temporary-address-power-of-attorney": {
       "id": "63ccb865-aad8-57db-9a94-1d545ab00013",
       "naziv": {
-        "sr": "Pisano punomoćje za prijavu adrese"
+        "sr": "Pisano punomoćje za prijavu adrese",
+        "en": "Written authorisation for address registration",
+        "sl": "Pisno pooblastilo za prijavo naslova"
       },
       "kratek_opis": {
-        "sr": "Potrebno ako ovlastiš drugu osobu da prijavi tvoju adresu."
+        "sr": "Potrebno ako ovlastiš drugu osobu da prijavi tvoju adresu.",
+        "en": "Required if you authorise another person to register your address.",
+        "sl": "To je obvezno, če pooblastite drugo osebo, da registrira vaš naslov."
       },
       "podroben_opis": {
         "sr": "Daj potpisano punomoćje osobi koja podnosi prijavu u tvoje ime. Ona ga prilaže uz prijavu.",
         "_meta": {
           "slug": "temporary-address-power-of-attorney",
           "type": "ostalo"
-        }
+        },
+        "en": "Give a signed power of attorney to the person submitting the application on your behalf. They will attach it to the application.",
+        "sl": "Podpisano pooblastilo izročite osebi, ki v vašem imenu vlaga prijavo. Priložila ga bo k prijavi."
       },
       "pristojna_ustanova": {
-        "sr": "Osoba koja daje punomoćje"
+        "sr": "Osoba koja daje punomoćje",
+        "en": "The person giving the power of attorney",
+        "sl": "Oseba, ki podeli pooblastilo"
       },
       "obrazec_url": null,
       "polozaj_na_seznamu": 4
@@ -2345,40 +3471,56 @@ declare
     "temporary-address-registration-form": {
       "id": "957d8419-76e7-5d13-ba66-9e810cbc6a24",
       "naziv": {
-        "sr": "Vloga za prijavo začasnega prebivališča (DOCX)"
+        "sr": "Vloga za prijavo začasnega prebivališča (DOCX)",
+        "en": "Temporary address registration form (DOCX)",
+        "sl": "Vloga za prijavo začasnega prebivališča (DOCX)"
       },
       "kratek_opis": {
-        "sr": "Opcioni obrazac za prijavu privremene adrese."
+        "sr": "Opcioni obrazac za prijavu privremene adrese.",
+        "en": "Optional form for registering a temporary address.",
+        "sl": "Neobvezni obrazec za prijavo začasnega prebivališča."
       },
       "podroben_opis": {
         "sr": "U delu NASLOV PRIJAVE upiši opštinu (Občina), naselje, ulicu, kućni broj (Hišna številka) i broj stana (Številka stanovanja) ako postoji. U Kontaktni podatki navedi kontakt za dopunu. Odeljak 1.A služi za prijavu druge osobe ili maloletnog deteta.",
         "_meta": {
           "slug": "temporary-address-registration-form",
           "type": "obrazac"
-        }
+        },
+        "en": "Under NASLOV PRIJAVE (address to register), enter the municipality (Občina), settlement, street, house number (Hišna številka) and flat number (Številka stanovanja), if there is one. Under Kontaktni podatki (contact details), give your contact details in case the authority needs further information. Section 1.A is for registering another person or a minor child.",
+        "sl": "V razdelek NASLOV PRIJAVE vpišite občino (Občina), naselje, ulico, hišno številko (Hišna številka) in številko stanovanja (Številka stanovanja), če obstaja. V razdelek Kontaktni podatki vpišite podatke za primer, da vas mora organ prositi za dopolnitev. Razdelek 1.A je namenjen prijavi druge osebe ali mladoletnega otroka."
       },
       "pristojna_ustanova": {
-        "sr": "eUprava"
+        "sr": "eUprava",
+        "en": "eUprava",
+        "sl": "eUprava"
       },
       "obrazec_url": "https://e-uprava.gov.si/.download/vloge/datoteka?file=22114"
     },
     "temporary-address-registration-certificate": {
       "id": "3cce36db-31f0-5bd6-8c5e-84aadb0f54ce",
       "naziv": {
-        "sr": "Potvrda o prijavi ili odjavi privremenog prebivališta"
+        "sr": "Potvrda o prijavi ili odjavi privremenog prebivališta",
+        "en": "Certificate of registration or deregistration of temporary residence",
+        "sl": "Potrdilo o prijavi ali odjavi začasnega prebivališča"
       },
       "kratek_opis": {
-        "sr": "Pripremi potvrdu koja dokazuje prijavu ili odjavu privremene adrese."
+        "sr": "Pripremi potvrdu koja dokazuje prijavu ili odjavu privremene adrese.",
+        "en": "Prepare a certificate showing that your temporary address was registered or deregistered.",
+        "sl": "Pripravi potrdilo o prijavi ali odjavi začasnega naslova."
       },
       "podroben_opis": {
         "sr": "Potvrdu zatraži od organa koji je evidentirao prijavu ili odjavu privremenog prebivališta.",
         "_meta": {
           "slug": "temporary-address-registration-certificate",
           "type": "potvrda"
-        }
+        },
+        "en": "Request the certificate from the authority that recorded the registration or deregistration of your temporary residence.",
+        "sl": "Za potrdilo zaprosi pri organu, ki je evidentiral prijavo ali odjavo začasnega prebivališča."
       },
       "pristojna_ustanova": {
-        "sr": "Organ nadležan za evidenciju privremenog prebivališta"
+        "sr": "Organ nadležan za evidenciju privremenog prebivališta",
+        "en": "The authority responsible for temporary residence records",
+        "sl": "Organ, pristojen za evidenco začasnega prebivališča"
       },
       "obrazec_url": null
     }
@@ -2393,7 +3535,9 @@ declare
     "_meta": {
       "target": "ALL",
       "status": "published"
-    }
+    },
+    "en": "Check who is reporting your address, what evidence you are preparing, and when the reporting deadline is.",
+    "sl": "Preverite, kdo prijavlja vaš naslov, kakšna dokazila pripravljate in kdaj je rok za prijavo."
   },
   "vrstni_red": 3,
   "steps": [
@@ -2401,14 +3545,18 @@ declare
       "id": "31c6063f-b648-5d8e-982d-b519dd1ba4ac",
       "vrstni_red": 1,
       "naziv": {
-        "sr": "Proveri ko prijavljuje adresu"
+        "sr": "Proveri ko prijavljuje adresu",
+        "en": "Check who registers your address",
+        "sl": "Preverite, kdo prijavi vaš naslov"
       },
       "opis": {
         "sr": "## Ko podnosi prijavu?\n\n- Ovaj vodič je za studente sa dozvolom za privremeni boravak, potvrdom o prijavi boravka ili dugoročnom vizom.\n- Ako u studentskom domu boraviš duže od 7 dana, proveri sa upravom doma da li je podnela prijavu.\n- U privatnom stanu obično prijavljuješ adresu sam, osim ako je za to zadužen registrovani pružalac smeštaja.\n\n## Od kada teče rok?\n\n- Ako već imaš dokument o boravku, rok je 8 dana od useljenja.\n- Ako već živiš na adresi, rok je 8 dana od uručenja dokumenta.\n- Ako te smeštaj vodi kao gosta, obavesti ga o uručenju dokumenta u roku od 3 dana.",
         "_meta": {
           "slug": "check-registration-duty",
           "summary": {
-            "sr": "Rok zavisi od datuma useljenja i od toga kada ti je uručen dokument o boravku."
+            "sr": "Rok zavisi od datuma useljenja i od toga kada ti je uručen dokument o boravku.",
+            "en": "The deadline depends on the date of your move and when you were issued with your residence document.",
+            "sl": "Rok je odvisen od datuma vselitve in od tega, kdaj vam je bila vročena listina o prebivanju."
           },
           "required": true,
           "sources": [
@@ -2444,9 +3592,55 @@ declare
                   "Ako te smeštaj vodi kao gosta, obavesti ga o uručenju dokumenta u roku od 3 dana."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "Who registers your address?",
+                "markdown": "- This guide is for students with a temporary residence permit, a residence registration certificate or a long-stay visa.\n- If you stay in a student residence for more than 7 days, ask its management whether it has registered your address.\n- In a private flat, you usually register the address yourself, unless a registered accommodation provider is responsible for doing so.",
+                "type": "eligibility",
+                "items": [
+                  "This guide is for students with a temporary residence permit, a residence registration certificate or a long-stay visa.",
+                  "If you stay in a student residence for more than 7 days, ask its management whether it has registered your address.",
+                  "In a private flat, you usually register the address yourself, unless a registered accommodation provider is responsible for doing so."
+                ]
+              },
+              {
+                "title": "When does the deadline start?",
+                "markdown": "- If you already have a residence document, the deadline is 8 days from the day you move in.\n- If you already live at the address, the deadline is 8 days from the day the document is served on you.\n- If your accommodation provider lists you as a guest, tell them within 3 days of receiving the document.",
+                "type": "deadline",
+                "items": [
+                  "If you already have a residence document, the deadline is 8 days from the day you move in.",
+                  "If you already live at the address, the deadline is 8 days from the day the document is served on you.",
+                  "If your accommodation provider lists you as a guest, tell them within 3 days of receiving the document."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kdo vloži prijavo?",
+                "markdown": "- Ta vodič je namenjen študentom z dovoljenjem za začasno prebivanje, potrdilom o prijavi prebivanja ali vizumom za dolgoročno bivanje.\n- Če v študentskem domu bivate več kot 7 dni, pri upravi doma preverite, ali vas je prijavila.\n- V zasebnem stanovanju naslov praviloma prijavite sami, razen če je za to odgovoren registrirani ponudnik nastanitve.",
+                "type": "eligibility",
+                "items": [
+                  "Ta vodič je namenjen študentom z dovoljenjem za začasno prebivanje, potrdilom o prijavi prebivanja ali vizumom za dolgoročno bivanje.",
+                  "Če v študentskem domu bivate več kot 7 dni, pri upravi doma preverite, ali vas je prijavila.",
+                  "V zasebnem stanovanju naslov praviloma prijavite sami, razen če je za to odgovoren registrirani ponudnik nastanitve."
+                ]
+              },
+              {
+                "title": "Od kdaj teče rok?",
+                "markdown": "- Če že imate listino o prebivanju, je rok 8 dni od vselitve.\n- Če na naslovu že prebivate, je rok 8 dni od vročitve listine.\n- Če vas ponudnik nastanitve vodi kot gosta, ga o vročitvi listine obvestite v 3 dneh.",
+                "type": "deadline",
+                "items": [
+                  "Če že imate listino o prebivanju, je rok 8 dni od vselitve.",
+                  "Če na naslovu že prebivate, je rok 8 dni od vročitve listine.",
+                  "Če vas ponudnik nastanitve vodi kot gosta, ga o vročitvi listine obvestite v 3 dneh."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## Who registers your address?\n\n- This guide is for students with a temporary residence permit, a residence registration certificate or a long-stay visa.\n- If you stay in a student residence for more than 7 days, ask its management whether it has registered your address.\n- In a private flat, you usually register the address yourself, unless a registered accommodation provider is responsible for doing so.\n\n## When does the deadline start?\n\n- If you already have a residence document, the deadline is 8 days from the day you move in.\n- If you already live at the address, the deadline is 8 days from the day the document is served on you.\n- If your accommodation provider lists you as a guest, tell them within 3 days of receiving the document.",
+        "sl": "## Kdo vloži prijavo?\n\n- Ta vodič je namenjen študentom z dovoljenjem za začasno prebivanje, potrdilom o prijavi prebivanja ali vizumom za dolgoročno bivanje.\n- Če v študentskem domu bivate več kot 7 dni, pri upravi doma preverite, ali vas je prijavila.\n- V zasebnem stanovanju naslov praviloma prijavite sami, razen če je za to odgovoren registrirani ponudnik nastanitve.\n\n## Od kdaj teče rok?\n\n- Če že imate listino o prebivanju, je rok 8 dni od vselitve.\n- Če na naslovu že prebivate, je rok 8 dni od vročitve listine.\n- Če vas ponudnik nastanitve vodi kot gosta, ga o vročitvi listine obvestite v 3 dneh."
       },
       "ciljna_skupina": "ALL"
     },
@@ -2454,14 +3648,18 @@ declare
       "id": "83bdf46f-99ff-5c86-a512-c118c0317b9e",
       "vrstni_red": 2,
       "naziv": {
-        "sr": "Pripremi dokaz o pravu stanovanja"
+        "sr": "Pripremi dokaz o pravu stanovanja",
+        "en": "Prepare proof of your right to live at the address",
+        "sl": "Pripravite dokazilo o pravici do prebivanja na naslovu"
       },
       "opis": {
         "sr": "## Ako prijavljuješ adresu sam\n\n- Pripremi jedan dokaz, na primer ugovor o zakupu ili podzakupu, ili saglasnost vlasnika ili jednog suvlasnika.\n- Ako te roditelji i nakon punoletstva moraju izdržavati i prijavljuješ se na njihovoj adresi, ovaj dokaz se ne traži.\n- Ako druga osoba prijavljuje adresu u tvoje ime, daj joj pisano punomoćje.\n\n## Ako te prijavljuje dom\n\n- Pokaži jednu važeću identifikacionu ispravu.\n- Daj domu ime, prezime, državljanstvo, EMŠO i podatak o važenju dokumenta o boravku.",
         "_meta": {
           "slug": "prepare-address-proof",
           "summary": {
-            "sr": "Izaberi dokumentaciju prema tome ko podnosi prijavu."
+            "sr": "Izaberi dokumentaciju prema tome ko podnosi prijavu.",
+            "en": "Select the documentation according to who is submitting the application.",
+            "sl": "Izberite dokumentacijo glede na to, kdo vlaga vlogo."
           },
           "required": true,
           "sources": [
@@ -2486,7 +3684,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Prilažeš kada samostalno prijavljuješ adresu i za tebe ne važi zakonski izuzetak."
+                "sr": "Prilažeš kada samostalno prijavljuješ adresu i za tebe ne važi zakonski izuzetak.",
+                "en": "Provide this if you register your address yourself and no statutory exemption applies.",
+                "sl": "Dokazilo predložite, če naslov prijavljate sami in za vas ne velja zakonska izjema."
               }
             },
             {
@@ -2496,7 +3696,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Ako te prijavljuje dom i za identifikaciju koristiš pasoš, pokaži ga na uvid."
+                "sr": "Ako te prijavljuje dom i za identifikaciju koristiš pasoš, pokaži ga na uvid.",
+                "en": "If your student residence registers you and you use your passport as identification, show it to the residence staff.",
+                "sl": "Če vas prijavi študentski dom in se izkažete s potnim listom, ga pokažite na vpogled."
               }
             },
             {
@@ -2506,7 +3708,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Ako te prijavljuje dom i identifikuješ se ličnom kartom, pokaži je umesto pasoša."
+                "sr": "Ako te prijavljuje dom i identifikuješ se ličnom kartom, pokaži je umesto pasoša.",
+                "en": "If your student residence registers you and you use a national identity card as identification, show it in place of your passport.",
+                "sl": "Če vas prijavi študentski dom in se izkažete z osebno izkaznico, jo pokažite namesto potnega lista."
               }
             },
             {
@@ -2516,7 +3720,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Kada tvoj zahtev podnosi punomoćnik."
+                "sr": "Kada tvoj zahtev podnosi punomoćnik.",
+                "en": "When an authorised representative submits the registration on your behalf.",
+                "sl": "Kadar prijavo v vašem imenu vloži pooblaščenec."
               }
             }
           ],
@@ -2541,9 +3747,53 @@ declare
                   "Daj domu ime, prezime, državljanstvo, EMŠO i podatak o važenju dokumenta o boravku."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "If you register the address yourself",
+                "markdown": "- Prepare one piece of evidence, such as a tenancy or subletting agreement or consent from the owner or one of the co-owners.\n- If your parents are required to support you after you reach adulthood and you are registering at their address, this evidence is not required.\n- If someone registers your address on your behalf, give them written authorisation.",
+                "type": "actions",
+                "items": [
+                  "Prepare one piece of evidence, such as a tenancy or subletting agreement or consent from the owner or one of the co-owners.",
+                  "If your parents are required to support you after you reach adulthood and you are registering at their address, this evidence is not required.",
+                  "If someone registers your address on your behalf, give them written authorisation."
+                ]
+              },
+              {
+                "title": "If your student residence registers you",
+                "markdown": "- Show a valid identification document.\n- Give the residence staff your first name, surname, nationality, EMŠO and the validity details of your residence document.",
+                "type": "actions",
+                "items": [
+                  "Show a valid identification document.",
+                  "Give the residence staff your first name, surname, nationality, EMŠO and the validity details of your residence document."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Če naslov prijavljate sami",
+                "markdown": "- Pripravite eno dokazilo, na primer najemno ali podnajemno pogodbo ali soglasje lastnika ali enega od solastnikov.\n- Če so vas starši dolžni preživljati tudi po polnoletnosti in se prijavljate na njihovem naslovu, dokazila ne potrebujete.\n- Če naslov v vašem imenu prijavlja druga oseba, ji dajte pisno pooblastilo.",
+                "type": "actions",
+                "items": [
+                  "Pripravite eno dokazilo, na primer najemno ali podnajemno pogodbo ali soglasje lastnika ali enega od solastnikov.",
+                  "Če so vas starši dolžni preživljati tudi po polnoletnosti in se prijavljate na njihovem naslovu, dokazila ne potrebujete.",
+                  "Če naslov v vašem imenu prijavlja druga oseba, ji dajte pisno pooblastilo."
+                ]
+              },
+              {
+                "title": "Če vas prijavi študentski dom",
+                "markdown": "- Pokažite veljaven identifikacijski dokument.\n- Domu sporočite ime, priimek, državljanstvo, EMŠO in podatek o veljavnosti listine o prebivanju.",
+                "type": "actions",
+                "items": [
+                  "Pokažite veljaven identifikacijski dokument.",
+                  "Domu sporočite ime, priimek, državljanstvo, EMŠO in podatek o veljavnosti listine o prebivanju."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## If you register the address yourself\n\n- Prepare one piece of evidence, such as a tenancy or subletting agreement or consent from the owner or one of the co-owners.\n- If your parents are required to support you after you reach adulthood and you are registering at their address, this evidence is not required.\n- If someone registers your address on your behalf, give them written authorisation.\n\n## If your student residence registers you\n\n- Show a valid identification document.\n- Give the residence staff your first name, surname, nationality, EMŠO and the validity details of your residence document.",
+        "sl": "## Če naslov prijavljate sami\n\n- Pripravite eno dokazilo, na primer najemno ali podnajemno pogodbo ali soglasje lastnika ali enega od solastnikov.\n- Če so vas starši dolžni preživljati tudi po polnoletnosti in se prijavljate na njihovem naslovu, dokazila ne potrebujete.\n- Če naslov v vašem imenu prijavlja druga oseba, ji dajte pisno pooblastilo.\n\n## Če vas prijavi študentski dom\n\n- Pokažite veljaven identifikacijski dokument.\n- Domu sporočite ime, priimek, državljanstvo, EMŠO in podatek o veljavnosti listine o prebivanju."
       },
       "ciljna_skupina": "ALL"
     },
@@ -2551,14 +3801,18 @@ declare
       "id": "3ffde704-397f-595c-a983-a299d7274254",
       "vrstni_red": 3,
       "naziv": {
-        "sr": "Podnesi prijavu ili proveri predaju preko doma"
+        "sr": "Podnesi prijavu ili proveri predaju preko doma",
+        "en": "Submit the registration or check that your student residence has submitted it",
+        "sl": "Oddajte prijavo ali preverite, ali jo je oddal študentski dom"
       },
       "opis": {
         "sr": "## Kako popunjavaš prijavu?\n\n- Obrazac je opcionalan. Za sebe upiši Ime, Priimek i EMŠO ali dat. roj. (EMŠO ili datum rođenja). Odeljak 1.A preskoči.\n- Prepiši adresu iz ugovora ili saglasnosti, uključujući broj stana ako postoji.\n- Naslov za vročanje v RS može biti samo prijavljena stalna ili privremena adresa u Sloveniji.\n\n## Kako predaješ prijavu?\n\n- Lično u bilo kojoj upravnoj jedinici (upravna enota) ili preko eUprave uz elektronsku prijavu i potpis.\n- Za poštu upiši mesto i datum, potpiši prijavu i pošalji je s prilozima. Sken možeš poslati i mejlom izabranoj upravnoj jedinici.\n\n## Troškovi\n\n- Prijava je besplatna.",
         "_meta": {
           "slug": "submit-address-registration",
           "summary": {
-            "sr": "Ako te dom već prijavljuje, proveri predaju kod uprave doma i pređi na poslednji korak."
+            "sr": "Ako te dom već prijavljuje, proveri predaju kod uprave doma i pređi na poslednji korak.",
+            "en": "If your student residence handles registration, check with its management that it has submitted the registration, then go to the final step.",
+            "sl": "Če za prijavo skrbi študentski dom, pri upravi doma preverite, ali jo je oddala, in nadaljujte na zadnji korak."
           },
           "required": true,
           "sources": [
@@ -2614,9 +3868,69 @@ declare
                   "Prijava je besplatna."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "How do you fill in the registration?",
+                "markdown": "- The form is optional. For yourself, enter Ime (first name), Priimek (surname) and EMŠO ali dat. roj. (EMŠO or date of birth). Skip section 1.A.\n- Copy the address from the agreement or the owner''s consent, including the flat number if there is one.\n- Naslov za vročanje v RS (address for service in Slovenia) must be a registered permanent or temporary address in Slovenia.",
+                "type": "actions",
+                "items": [
+                  "The form is optional. For yourself, enter Ime (first name), Priimek (surname) and EMŠO ali dat. roj. (EMŠO or date of birth). Skip section 1.A.",
+                  "Copy the address from the agreement or the owner''s consent, including the flat number if there is one.",
+                  "Naslov za vročanje v RS (address for service in Slovenia) must be a registered permanent or temporary address in Slovenia."
+                ]
+              },
+              {
+                "title": "How do you submit the registration?",
+                "markdown": "- Submit it in person at any administrative unit (upravna enota), or through eUprava using electronic sign-in and a signature.\n- To submit by post, enter the place and date, sign the registration and send it with its attachments. You can also email a scan to the administrative unit of your choice.",
+                "type": "location",
+                "items": [
+                  "Submit it in person at any administrative unit (upravna enota), or through eUprava using electronic sign-in and a signature.",
+                  "To submit by post, enter the place and date, sign the registration and send it with its attachments. You can also email a scan to the administrative unit of your choice."
+                ]
+              },
+              {
+                "title": "Costs",
+                "markdown": "- Registration is free.",
+                "type": "fees",
+                "items": [
+                  "Registration is free."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kako izpolnite prijavo?",
+                "markdown": "- Obrazec ni obvezen. Zase vpišite Ime, Priimek in EMŠO ali dat. roj. (EMŠO ali datum rojstva). Razdelek 1.A preskočite.\n- Prepišite naslov iz pogodbe ali soglasja, vključno s številko stanovanja, če obstaja.\n- Naslov za vročanje v RS je lahko samo prijavljeni stalni ali začasni naslov v Sloveniji.",
+                "type": "actions",
+                "items": [
+                  "Obrazec ni obvezen. Zase vpišite Ime, Priimek in EMŠO ali dat. roj. (EMŠO ali datum rojstva). Razdelek 1.A preskočite.",
+                  "Prepišite naslov iz pogodbe ali soglasja, vključno s številko stanovanja, če obstaja.",
+                  "Naslov za vročanje v RS je lahko samo prijavljeni stalni ali začasni naslov v Sloveniji."
+                ]
+              },
+              {
+                "title": "Kako oddate prijavo?",
+                "markdown": "- Osebno na kateri koli upravni enoti ali prek eUprave z elektronsko prijavo in podpisom.\n- Za oddajo po pošti vpišite kraj in datum, podpišite prijavo ter jo pošljite s prilogami. Sken lahko pošljete tudi po e-pošti na izbrano upravno enoto.",
+                "type": "location",
+                "items": [
+                  "Osebno na kateri koli upravni enoti ali prek eUprave z elektronsko prijavo in podpisom.",
+                  "Za oddajo po pošti vpišite kraj in datum, podpišite prijavo ter jo pošljite s prilogami. Sken lahko pošljete tudi po e-pošti na izbrano upravno enoto."
+                ]
+              },
+              {
+                "title": "Stroški",
+                "markdown": "- Prijava je brezplačna.",
+                "type": "fees",
+                "items": [
+                  "Prijava je brezplačna."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## How do you fill in the registration?\n\n- The form is optional. For yourself, enter Ime (first name), Priimek (surname) and EMŠO ali dat. roj. (EMŠO or date of birth). Skip section 1.A.\n- Copy the address from the agreement or the owner''s consent, including the flat number if there is one.\n- Naslov za vročanje v RS (address for service in Slovenia) must be a registered permanent or temporary address in Slovenia.\n\n## How do you submit the registration?\n\n- Submit it in person at any administrative unit (upravna enota), or through eUprava using electronic sign-in and a signature.\n- To submit by post, enter the place and date, sign the registration and send it with its attachments. You can also email a scan to the administrative unit of your choice.\n\n## Costs\n\n- Registration is free.",
+        "sl": "## Kako izpolnite prijavo?\n\n- Obrazec ni obvezen. Zase vpišite Ime, Priimek in EMŠO ali dat. roj. (EMŠO ali datum rojstva). Razdelek 1.A preskočite.\n- Prepišite naslov iz pogodbe ali soglasja, vključno s številko stanovanja, če obstaja.\n- Naslov za vročanje v RS je lahko samo prijavljeni stalni ali začasni naslov v Sloveniji.\n\n## Kako oddate prijavo?\n\n- Osebno na kateri koli upravni enoti ali prek eUprave z elektronsko prijavo in podpisom.\n- Za oddajo po pošti vpišite kraj in datum, podpišite prijavo ter jo pošljite s prilogami. Sken lahko pošljete tudi po e-pošti na izbrano upravno enoto.\n\n## Stroški\n\n- Prijava je brezplačna."
       },
       "ciljna_skupina": "ALL"
     },
@@ -2624,14 +3938,18 @@ declare
       "id": "92d4c24c-36a5-51a4-9a7b-3630f0da10b9",
       "vrstni_red": 4,
       "naziv": {
-        "sr": "Proveri prijavu i po potrebi zatraži potvrdu"
+        "sr": "Proveri prijavu i po potrebi zatraži potvrdu",
+        "en": "Check the registration and request a certificate if needed",
+        "sl": "Preverite prijavo in po potrebi zahtevajte potrdilo"
       },
       "opis": {
         "sr": "## Kako proveravaš prijavu?\n\n- Ako te prijavio dom, proveri sa upravom doma da li je prijava završena.\n- Ako ti treba dokaz, zatraži Potrdilo o prebivališčih preko eUprave ili lično u upravnoj jedinici.\n\n## Koliko važi prijava?\n\n- Prijava važi do 2 godine, odnosno kraće ako ti dokument o boravku ranije ističe.",
         "_meta": {
           "slug": "confirm-address-registration",
           "summary": {
-            "sr": "Proveri da li je upisana adresa na kojoj stvarno stanuješ."
+            "sr": "Proveri da li je upisana adresa na kojoj stvarno stanuješ.",
+            "en": "Check that the address where you actually live is registered.",
+            "sl": "Preverite, ali je registriran naslov, na katerem dejansko prebivate."
           },
           "required": true,
           "sources": [
@@ -2673,9 +3991,49 @@ declare
                   "Prijava važi do 2 godine, odnosno kraće ako ti dokument o boravku ranije ističe."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "How do you check the registration?",
+                "markdown": "- If your student residence registered you, ask its management whether the registration is complete.\n- If you need proof, request a certificate of residence (Potrdilo o prebivališčih) through eUprava or in person at an administrative unit.",
+                "type": "actions",
+                "items": [
+                  "If your student residence registered you, ask its management whether the registration is complete.",
+                  "If you need proof, request a certificate of residence (Potrdilo o prebivališčih) through eUprava or in person at an administrative unit."
+                ]
+              },
+              {
+                "title": "How long is the registration valid?",
+                "markdown": "- The registration is valid for up to 2 years, or for less time if your residence document expires sooner.",
+                "type": "result",
+                "items": [
+                  "The registration is valid for up to 2 years, or for less time if your residence document expires sooner."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kako preverite prijavo?",
+                "markdown": "- Če vas je prijavil študentski dom, pri upravi doma preverite, ali je prijava zaključena.\n- Če potrebujete dokazilo, zahtevajte Potrdilo o prebivališčih prek eUprave ali osebno na upravni enoti.",
+                "type": "actions",
+                "items": [
+                  "Če vas je prijavil študentski dom, pri upravi doma preverite, ali je prijava zaključena.",
+                  "Če potrebujete dokazilo, zahtevajte Potrdilo o prebivališčih prek eUprave ali osebno na upravni enoti."
+                ]
+              },
+              {
+                "title": "Kako dolgo velja prijava?",
+                "markdown": "- Prijava velja največ 2 leti oziroma manj, če vaša listina o prebivanju poteče prej.",
+                "type": "result",
+                "items": [
+                  "Prijava velja največ 2 leti oziroma manj, če vaša listina o prebivanju poteče prej."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## How do you check the registration?\n\n- If your student residence registered you, ask its management whether the registration is complete.\n- If you need proof, request a certificate of residence (Potrdilo o prebivališčih) through eUprava or in person at an administrative unit.\n\n## How long is the registration valid?\n\n- The registration is valid for up to 2 years, or for less time if your residence document expires sooner.",
+        "sl": "## Kako preverite prijavo?\n\n- Če vas je prijavil študentski dom, pri upravi doma preverite, ali je prijava zaključena.\n- Če potrebujete dokazilo, zahtevajte Potrdilo o prebivališčih prek eUprave ali osebno na upravni enoti.\n\n## Kako dolgo velja prijava?\n\n- Prijava velja največ 2 leti oziroma manj, če vaša listina o prebivanju poteče prej."
       },
       "ciljna_skupina": "ALL"
     }

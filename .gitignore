@@ -11,6 +11,9 @@ npm-debug.log*
 .env.*
 !.env.example
 
+# Translation drafts
+/backend/content/*/drafts/
+
 # Supabase CLI state
 /backend/supabase/.temp/
 /backend/supabase/.branches/

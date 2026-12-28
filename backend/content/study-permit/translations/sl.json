@@ -1,0 +1,356 @@
+{
+  "_source": {
+    "title": [
+      "ae807f8c469c0d6fd64988e31fe0184097389a2052e785ec209636dd31209af3"
+    ],
+    "summary": [
+      "02390eba871b79527942106f3b27680d741bee2adf3eda04972f3cc11b1192af"
+    ],
+    "steps/submit-study-permit-application/title": [
+      "fa920ace432ed1ece43cc40842ed50ea9f359393c7a040e05c7c9ae3cb5c724f"
+    ],
+    "steps/submit-study-permit-application/summary": [
+      "db7796fd4312940fff466ae00f0017de0cff910c29e1f9363cad45a6a9ced7e4"
+    ],
+    "steps/submit-study-permit-application/markdown": [
+      "d730a017870832bd3910d912da426079e5b693ae5779b35facd8a323a4d7b4b0",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "d625b6a7874b0b96039f4a5a7f68c393ceaaf494175190c9f9db9660e33819dd",
+      "e8d9c2971e2a01f2747b3143e4dc2ca9fbb79363d51a532b4cd41e73cc1bcb4a",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "0bb005684d4b11898b2f236ba390d66ccbb76339f4f4f3ad0379214b02e96ac6",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "cf23235ce7556f700868cc5656f492405aa6688500626d6696d964469fedf871",
+      "c0591861e9066f3b0fd6d897b031ae497035acf585db9cc39661bbb34153cfcf",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "8ec69f5e0c3d35360824c6dedd331e04c8cac5aee9993ca32fd5c445f15f3434",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "35c6e88c0200048fb000c199c48b0d94192b83c60710424e81a583bd07cef32d",
+      "cd1b1713d665c7cac2b64d84bec2d9fb0983538d02e83642a2d36862e09dbfe4",
+      "c270230e9f85d9151ff400482b8c142ab016486ba32d298f34b89998ec6bf6e9",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "5bb47a05062756a78bfdc848d7a967b8e504d47be6bd07e2f72379b13bdf008e",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "2480727121b42878f32a2c7bce32086658f07b86e887ceae7a08adb5a5679459",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "897348c795a1ac108d6138da2a80260ec3ef4b3345913107cb303087408bc015",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "614ea46af72f28cdf28cf33ea06f223e6d83ab123da56e5662bb96b7a75763a5"
+    ],
+    "steps/submit-study-permit-application/conditions/health-insurance": [
+      "c2f849a3d8f1a10ffffff61e95b194be83cc60d0d3784b23c5349bdc1250e4f5"
+    ],
+    "steps/submit-study-permit-application/conditions/additional-evidence": [
+      "d5552cc3443bb44912dc16760a2827d1dc6b992ca4753d077268cfb652c7ad60"
+    ],
+    "steps/provide-biometrics/title": [
+      "4abc656c85b3901a06ea1fcbdb1e8c2e6d9f2889ffd7a210255477549dfc08d5"
+    ],
+    "steps/provide-biometrics/summary": [
+      "4d49778acfeb5de9b09c8bc9b8b83b28b1d01d5f5d58f5399e8f5c76b05ed247"
+    ],
+    "steps/provide-biometrics/markdown": [
+      "d730a017870832bd3910d912da426079e5b693ae5779b35facd8a323a4d7b4b0",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "3c2cce2fe7667adf840bb01bc7df1194ae2c5393043643ad0db04084744dff5b",
+      "ee3ba93bab4a7441c343da9ca855cb62e6c680e2f34ea1234c248c8c297e6d6b",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a06f910d3e9c28ed34111dd8872234cab37f2fc5e0029a737f1004aa1ffa7d30",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "47f9bd91197adebc5ae260bb73c3acce9a48b8ee7504a7b24e7f5e914bc1b2a4",
+      "e721e29be9ed6df8af3cac020acebfb1e89a84860fdcaccd04cb760c86c14665"
+    ],
+    "steps/application-review/title": [
+      "d8eb7a97152830bbbfada2b9b52f21aa04f22c8f99b17d5e7e17de38e5a9d6e6"
+    ],
+    "steps/application-review/summary": [
+      "8dbd6ffd9c66d6e890c66e724b7ae0545906c940f2e3226fc788f7e710419625"
+    ],
+    "steps/application-review/markdown": [
+      "d730a017870832bd3910d912da426079e5b693ae5779b35facd8a323a4d7b4b0",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "6d9c005e87966f2b1a33a6fd4a685dfdd3271b1c88e51d8e70ddae572ccb144a",
+      "2ef1109e0f7e8de63a1073c53c0b8008fee0a9167c92ff754ee45bddfe48a9f9"
+    ],
+    "steps/permit-decision/title": [
+      "c22754801a93e31a64e5967bac5ac208dc0075c41b7862ce9d3011e7d0e7c9a3"
+    ],
+    "steps/permit-decision/summary": [
+      "50f2689fa8dec763b9694058b824f26d321482a976a2edcc5c871e10d166f0a5"
+    ],
+    "steps/permit-decision/markdown": [
+      "d730a017870832bd3910d912da426079e5b693ae5779b35facd8a323a4d7b4b0",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "19bf483ab6a1b4c681460d950b5d66e87e2ebb1db01df8fa4a3780c8b2ae1e85",
+      "d84663f919547b007251d4cf17de5445dfd4e24b168e3c097047ac32a4890081",
+      "602266a63cd37c5928bb2892bf6e25b8dca32f103f5a401828ac0f71ac8880af"
+    ],
+    "steps/collect-permit-card/title": [
+      "cf84d6ea0f5a65d934e96565d1f5f1baafc6e118f9d7e62afba7a04f91f6b7ad"
+    ],
+    "steps/collect-permit-card/summary": [
+      "4b469a311200981273d4104461f8ab85fca9756a7d35d77c4aefce6f28e92705"
+    ],
+    "steps/collect-permit-card/markdown": [
+      "d730a017870832bd3910d912da426079e5b693ae5779b35facd8a323a4d7b4b0",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "43056127a5862ec48e25db0a5c49541f4d573dffaef5563788c436ce8127d34c",
+      "6ea77d55fd2af7f9974da6dd885fceeb4e6169d1f5504e6c8bde6f25482a48ac",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "93d46b6cf4d1891f2616576e05a7ec6a4120c93decb5ad1faabfcfe3c9d5b428",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "f38f7332ce239146566c2f5dd02409bb35f12dbbb47d8d1faa96a122539145cc"
+    ],
+    "steps/collect-permit-card/conditions/study-permit-card": [
+      "0a83d9d2ba58a9e5cb4b1c2020263d96df93cbd6692400185ca2f3348eaff02b"
+    ],
+    "steps/register-temporary-address/title": [
+      "5bcbee331763072501b58c0127cbdf6853e1d31300dadbf458f19a66340b9d27"
+    ],
+    "steps/register-temporary-address/summary": [
+      "843014eb696cef80d00e6c935e851d21124a9450f6b553b06923cc18d19f13e6"
+    ],
+    "steps/register-temporary-address/markdown": [
+      "d730a017870832bd3910d912da426079e5b693ae5779b35facd8a323a4d7b4b0",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "746744f1e6f95e85a5c437450553b2cf73902ea0a7324f1be006fd80195e8678",
+      "807d98e6c25adb0b7f0b844f68923e6fd530d133ad15d49fd01ceddb085767a7",
+      "0f59a4f84344b04e56193cc5dfe913db4504bffd2ee4d5cb8e1d390c723ddd76",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a8a18f2a1c44a11c5581ebc42df5bd1d50c78b31d4edcaa05c67be38f72d14d4",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "651693485074e5511efa786fce01e5788fa50a83b834f82b0f8afe24e92a448f",
+      "ee65b2a445335451f4b2b6db65c0f6b5b34cf7a22adadb89e430516086838b41",
+      "9facb9264f6502a8c5c9b30e6152bb4cff34fb5bab537b7c516389c1e32bc0be"
+    ],
+    "steps/register-temporary-address/conditions/right-to-reside-at-address": [
+      "6bc3cdbdce9a33ce1091a5211e363ea7aa64a2e08abadf1520d04f8f87ccbcd7"
+    ],
+    "documents/study-permit-form-11-1/title": [
+      "27d7db4e6189357b92628b6b2e5a86cb3c785329702325b88503d695a0217b61"
+    ],
+    "documents/study-permit-form-11-1/summary": [
+      "a9c826e7c27d53c859d963ae1afbbf9f67610cd64faa0c7b98761aef236322d5"
+    ],
+    "documents/study-permit-form-11-1/details": [
+      "a372075f7c152f7412f75ded98635f146b115c9500902797f6b5f49bc59a2d5c"
+    ],
+    "documents/study-permit-form-11-1/authority": [
+      "4fd37e53d9425be9f0a0ef0aced874a9c2d5e2f0d920837e8874ec53c0df3a81"
+    ],
+    "documents/identity-photo/title": [
+      "9fe0f52201433decab06f4dd9d21eddb3c2e8e3aabe4b7161a2f857324d6a6fd"
+    ],
+    "documents/identity-photo/summary": [
+      "3c4904b0855b093dcf886ade15372f1f6a0c67179ba962a529760c25a34d75c4"
+    ],
+    "documents/identity-photo/details": [
+      "1c8880a82cebae2fc5429b887604c855571e4e761ad35052adc2d36125feae84"
+    ],
+    "documents/identity-photo/authority": [
+      "3ff68f417f8edd518c7dfc46b510fb0562dba152619338fb7c679bcd2de36cb7"
+    ],
+    "documents/passport/title": [
+      "25ee6fe3181d7e9dc3a46a473eaf038d0c23e8a4f78eb213a2d73bd8e996b9a4"
+    ],
+    "documents/passport/summary": [
+      "6a8d0d22620cd612e4b3ecb1b92ff5d2d29460a0173371d0cab95bd92785d4a7"
+    ],
+    "documents/passport/details": [
+      "ebf47d0f3db3c17387145b2722440840b0750029140185051cf8c86d1e97d4d6"
+    ],
+    "documents/passport/authority": [
+      "d37f60113d90fc825164dd53c62a2b1a8d07853336fbed183774af2ca1b711a7"
+    ],
+    "documents/health-insurance/title": [
+      "182e8058b0a4de5fd557f0c4dae765dd4e4262688591fc6188340124e0ee1c91"
+    ],
+    "documents/health-insurance/summary": [
+      "5eaa96ee9a60b42e30accad838e12cea72c533fd7368cbf0291b95471777b93d"
+    ],
+    "documents/health-insurance/details": [
+      "d39c882b4758dc2109ac2952bb2b9a28e42d999d6505697e26514a2e615157e1"
+    ],
+    "documents/health-insurance/authority": [
+      "89ba8237f7a62a7c6cface2fbdd89d3663e2a38d597c180e4e36b8ffa5a2f955"
+    ],
+    "documents/means-of-support/title": [
+      "6cdbb398521f62903090e166a90bbfcd52cd3dcc2c7bb88cd5ae82204ab40895"
+    ],
+    "documents/means-of-support/summary": [
+      "675c3e4b5ed1b65731f52149225afcf4bba6041fd41e264e57d223f008c27cd6"
+    ],
+    "documents/means-of-support/details": [
+      "af1ed495db6a89f75f8f1912170c78f05457cb996c5c3443218ce096f5f54355"
+    ],
+    "documents/means-of-support/authority": [
+      "95a24fe6c1af04c2437f03f9ac3279a03d9a1bf61590ffbbb5dd812a293b2df1"
+    ],
+    "documents/criminal-record/title": [
+      "555ffb042dd4b08476704bd6527faef546ba515d9229b21fa8bce5518acef4ee"
+    ],
+    "documents/criminal-record/summary": [
+      "09006c849ab65dd2dae000baf4108b747a14626851dac7fd65daa4bbb3b0acfa"
+    ],
+    "documents/criminal-record/details": [
+      "e8cd419e149c24c2fe2764efcb0f645f3431fe5875b0f06723161906d419103c"
+    ],
+    "documents/criminal-record/authority": [
+      "d851bad208d33ec1a6336861c8db54b81b7bb388a13aed50081ad235141073ec"
+    ],
+    "documents/study-admission/title": [
+      "7d5249f6c429f7f5e2fb9652141e6dad1b80c591f172f81494810a8571fa8aec"
+    ],
+    "documents/study-admission/summary": [
+      "49eb54f4229696c5c50f5cbfa74c5fe06ede15fd8086f1ecdc9bc9560ce9aa9a"
+    ],
+    "documents/study-admission/details": [
+      "f767cd3b702b8db43cc996706a1f02a890e134f80750a68c82aadb00491f5540"
+    ],
+    "documents/study-admission/authority": [
+      "3a9edfa7dc8da3d76b1d627ff727ecaca545ab0bd21f2794fdac4ccf8431a16b"
+    ],
+    "documents/additional-evidence/title": [
+      "b1afe0a01b227bcf51e9a2bcf615f2d1305e997e77db338f028cd2e0e513ae2f"
+    ],
+    "documents/additional-evidence/summary": [
+      "e215fb74eb96583fa6d07e3c1ad66a2671cffddfecd94a2861fa0b2ed7e98245"
+    ],
+    "documents/additional-evidence/details": [
+      "09febed185d1bfc8d38fc26ddb38c253715f8f2cf0603780b2c5dd2dd7525ede"
+    ],
+    "documents/additional-evidence/authority": [
+      "c3fb4ba05a92c52e75b29ce61fc98328ba3df15170da6dba453f70a1b61f30f3"
+    ],
+    "documents/study-permit-card/title": [
+      "d96d230966cb178b9259da8ab9323f07d5f7b1d6a4651bb2965c3f76a7c35e45"
+    ],
+    "documents/study-permit-card/summary": [
+      "bba1e67026f45c8d1b417c071cc417f87844b87939cb6b1533904def63d5810d"
+    ],
+    "documents/study-permit-card/details": [
+      "518cb47fb6c2b1ae5ccbeea5bdbc73506eac95021e9c834aa8e481a053475e84"
+    ],
+    "documents/study-permit-card/authority": [
+      "bead65086dc3aa2645bf7bbcffbbcdc321f5ad01bbae1bf9b3304d8134dfc148"
+    ],
+    "documents/right-to-reside-at-address/title": [
+      "e8fe0f23c85ba22b9fc186e063415ef3e397a7c53e1fe30725fe71477a9e9b27"
+    ],
+    "documents/right-to-reside-at-address/summary": [
+      "6ee0c92a1bfbc481a575082b6e003523fdd1687e079dd078f95d32a835de4624"
+    ],
+    "documents/right-to-reside-at-address/details": [
+      "2d991974c9a77cd232b6548a82c6138820eb575f2d33edceaf5a4768c424e9b2"
+    ],
+    "documents/right-to-reside-at-address/authority": [
+      "6b4ed8c08fc59962b73935e6b5a22f1f0ce13bc1f4e6c7e4c7520aab2fa7c1a5"
+    ]
+  },
+  "title": "Prvo dovoljenje za začasno prebivanje zaradi študija",
+  "summary": "Postopek za državljane tretjih držav, ki študirajo v Sloveniji, od oddaje prošnje do prijave začasnega prebivališča.",
+  "steps": {
+    "submit-study-permit-application": {
+      "title": "Predložite vlogo in dokumentacijo",
+      "summary": "Pripravite obrazec 11/1 in priloge, nato pa vlogo predložite pristojnemu organu.",
+      "markdown": "## actions | Kaj morate storiti?\n\n- Izpolnite obrazec 11/1, označite IZDAJO in ga podpišite.\n- Pripravite priloge s kontrolnega seznama, vključno z dokazilom o študiju.\n\n## eligibility | Komu je namenjena vloga?\n\n- Prva vloga po 44. členu Zakona o tujcih (ZTuj-2) je namenjena študentom iz držav zunaj EU in EGP.\n- Če ste iz Švice ali imate dovoljenje za prebivanje zaradi študija iz druge države članice EU, preverite posebna pravila.\n\n## location | Kje oddate vlogo?\n\n- Če v Sloveniji zakonito bivate, oddajte vlogo na upravni enoti.\n- Če ste v tujini, se obrnite na pristojno slovensko veleposlaništvo ali konzulat.\n- Vprašajte izobraževalno ustanovo, ali lahko vlogo odda v vašem imenu.\n\n## deadline | Kateri rok velja?\n\n- Če vlogo v Sloveniji vlagate po šestem odstavku 44. člena, jo oddajte pred iztekom dovoljenega bivanja.\n\n## fees | Koliko stane?\n\n- Pri organu, ki sprejema vlogo, preverite skupni znesek in način plačila.",
+      "conditions": {
+        "health-insurance": "Če v Sloveniji nimate obveznega zdravstvenega zavarovanja, morate predložiti dokazilo o tem. Ustrezno zavarovanje je pogoj za izdajo dovoljenja.",
+        "additional-evidence": "To predložite le, če upravna enota zahteva konkretna dokazila."
+      }
+    },
+    "provide-biometrics": {
+      "title": "Posredujte biometrične podatke",
+      "summary": "Oddajte prstne odtise in upoštevajte navodila pristojnega organa glede fotografije.",
+      "markdown": "## actions | Kaj morate storiti?\n\n- Oddajte prstne odtise po navodilih pristojnega organa, običajno ob oddaji vloge.\n- Fotografijo ali njeno referenčno številko pripravite skupaj s prilogami iz prvega koraka.\n\n## location | Kje oddate prstne odtise?\n\n- Na upravni enoti ali na slovenskem veleposlaništvu ali konzulatu, po navodilih organa.\n- Če vlogo odda izobraževalna ustanova, preverite, kdaj in kam morate priti osebno."
+    },
+    "application-review": {
+      "title": "Obravnava vloge na upravni enoti",
+      "summary": "Sledite obvestilom, medtem ko upravna enota preverja zahtevek in priloge.",
+      "markdown": "## actions | Kaj morate storiti?\n\n- Spremljajte obvestila, medtem ko upravna enota preverja vlogo.\n- Če organ zahteva dopolnitev, predložite navedeno dokazilo v roku in na način iz poziva."
+    },
+    "permit-decision": {
+      "title": "Odločba o izdaji dovoljenja",
+      "summary": "Spremljajte obvestilo o izidu zahtevka.",
+      "markdown": "## actions | Kaj morate storiti?\n\n- Spremljajte obvestila o odločitvi.\n- Če je vloga odobrena, upoštevajte navodila za osebni prevzem.\n- Če je vloga zavrnjena, preberite obrazložitev in pouk o pravnem sredstvu."
+    },
+    "collect-permit-card": {
+      "title": "Osebno prevzemite kartico dovoljenja za prebivanje",
+      "summary": "Če je vloga odobrena, kartico prevzemite pri organu, navedenem v obvestilu.",
+      "markdown": "## actions | Kaj morate storiti?\n\n- Če je vloga odobrena, kartico osebno prevzemite pri organu, navedenem v obvestilu.\n- Preverite, ali potrebujete termin.\n\n## result | Kaj prejmete?\n\n- Prejeli boste kartico dovoljenja za prebivanje. Preverite osebne podatke in datum veljavnosti.",
+      "conditions": {
+        "study-permit-card": "Kartico prejmete, ko organ odobri vlogo."
+      }
+    },
+    "register-temporary-address": {
+      "title": "Prijavite začasno prebivališče v Sloveniji",
+      "summary": "Ko prevzamete kartico, preverite, ali je vaš začasni naslov že vpisan, in ga po potrebi vpišite.",
+      "markdown": "## actions | Kaj morate storiti?\n\n- Prijavite naslov, na katerem dejansko prebivate, ali preverite, ali vas prijavi ponudnik nastanitve.\n- Če se prijavljate sami, se obrnite na upravno enoto ali uporabite eUpravo z elektronsko identifikacijo.\n- Pripravite dokazilo o pravici do prebivanja na naslovu, če je v vašem primeru potrebno.\n\n## deadline | Kateri rok velja?\n\n- Če na naslovu že stanujete, ga prijavite v 8 dneh od vročitve dovoljenja.\n- Če se vselite po prejemu dovoljenja, je rok 8 dni od vselitve.\n- Če vas ponudnik nastanitve vodi kot gosta, ga o vročitvi dovoljenja obvestite v 3 dneh.",
+      "conditions": {
+        "right-to-reside-at-address": "Dokazilo predložite, če naslov prijavljate sami in za vas ne velja zakonska izjema."
+      }
+    }
+  },
+  "documents": {
+    "study-permit-form-11-1": {
+      "title": "Obrazec 11/1 – prošnja za dovoljenje za začasno prebivanje zaradi študija",
+      "summary": "Prenesite si slovenski obrazec za izdajo ali podaljšanje dovoljenja.",
+      "details": "Na obrazcu označite IZDAJO za prvo vlogo ali PODALJŠANJE za podaljšanje dovoljenja in izpolnite polja za izbrani postopek.",
+      "authority": "Ministrstvo za notranje zadeve (Infotujci)"
+    },
+    "identity-photo": {
+      "title": "Fotografija za dokument ali elektronska referenčna številka",
+      "summary": "Priložite fotografijo za dokument ali navedite referenčno številko iz elektronske zbirke fotografij.",
+      "details": "Pri fotografu zahtevajte fotografijo za slovensko kartico dovoljenja za prebivanje. Če dobite referenčno številko iz elektronskega odložišča, jo vpišite v polje Ref. št.",
+      "authority": "Fotograf"
+    },
+    "passport": {
+      "title": "Veljaven potni list",
+      "summary": "Pripravi veljaven potni list.",
+      "details": "Če potrebuješ nov potni list, se obrni na pristojni organ svoje države. Način oddaje in posebne pogoje veljavnosti preveri v navodilih za korak.",
+      "authority": "Organ tvoje države, pristojen za izdajo potnih listov"
+    },
+    "health-insurance": {
+      "title": "Dokazilo o zdravstvenem zavarovanju",
+      "summary": "Pridobite dokazilo, da zavarovanje krije najmanj nujne zdravstvene storitve v Sloveniji.",
+      "details": "Dokazilo izda zavarovalnica. Če ste v Sloveniji obvezno zdravstveno zavarovani, to navedite na obrazcu. Upravna enota podatek pridobi po uradni dolžnosti.",
+      "authority": "Vaša zavarovalnica ali slovenska evidenca obveznega zdravstvenega zavarovanja"
+    },
+    "means-of-support": {
+      "title": "Dokazilo o zadostnih sredstvih za preživljanje",
+      "summary": "Predložite dokazilo o viru sredstev za čas vašega bivanja.",
+      "details": "Glede na vir sredstev zahtevajte bančni izpisek ali potrdilo štipenditorja. Zakon mesečni minimum veže na slovenski osnovni znesek minimalnega dohodka. Če so vas starši po pravu vaše države dolžni preživljati, Infotujci kot sprejemljivo dokazilo navaja overjeno in prevedeno izjavo staršev.",
+      "authority": "Banka, ponudnik štipendije ali drug izdajatelj, odvisno od vira sredstev"
+    },
+    "criminal-record": {
+      "title": "Potrdilo iz kazenske evidence matične države",
+      "summary": "Potrdilo priložite pri prvi vlogi. Pri podaljšanju ga priložite, če ga organ zahteva.",
+      "details": "Za potrdilo zaprosite pri organu, ki vodi kazensko evidenco v vaši matični državi. Pri slovenskem organu, ki sprejema vlogo, preverite, ali zahteva prevod ali overitev listine.",
+      "authority": "Pristojni organ matične države za kazenske evidence"
+    },
+    "study-admission": {
+      "title": "Potrdilo o vpisu ali ustrezno dokazilo o sprejemu",
+      "summary": "Pri ustanovi zaprosi za potrdilo o vpisu ali drugo dokazilo o sprejemu, ki ustreza tvojemu programu.",
+      "details": "Pri rednem študiju se obrni na študentski referat ustanove. Za izmenjavo ali usposabljanje zaprosi za dokazilo pri ustanovi ali organizaciji, ki izvaja program. Kjer je ustrezno, lahko potrdilo izda pristojni državni organ ali štipenditor.",
+      "authority": "Izobraževalna ustanova ali drug pristojni izdajatelj za tvoj program"
+    },
+    "additional-evidence": {
+      "title": "Dodatna dokazila na zahtevo upravne enote",
+      "summary": "Predložite dodatne dokumente, ki jih upravna enota zahteva v zvezi z vašo zadevo.",
+      "details": "V pozivu za dopolnitev preverite, katero dokazilo morate predložiti, kako ga predložiti in do kdaj.",
+      "authority": "Izdajatelj je odvisen od zahtevanega dokazila."
+    },
+    "study-permit-card": {
+      "title": "Kartica dovoljenja za začasno prebivanje zaradi študija",
+      "summary": "Kartico prevzamete osebno po odobritvi vloge.",
+      "details": "Na kartici je kot podlaga za prebivanje navedeno »študent«. Ob prevzemu preverite osebne podatke in datum veljavnosti.",
+      "authority": "Upravna enota, ki izda dovoljenje"
+    },
+    "right-to-reside-at-address": {
+      "title": "Dokazilo o pravici do prebivanja na naslovu",
+      "summary": "Pripravite dokazilo, da imate pravico prebivati na naslovu, ki ga prijavljate.",
+      "details": "Primeri so najemna ali podnajemna pogodba in soglasje lastnika. Ustrezno dokazilo glede na vrsto nastanitve zahtevajte od lastnika ali ponudnika nastanitve.",
+      "authority": "Lastnik ali ponudnik nastanitve, odvisno od vrste dokazila"
+    }
+  }
+}

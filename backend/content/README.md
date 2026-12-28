@@ -2,6 +2,19 @@
 
 Edit [process.json](study-permit/process.json) and the Markdown guides it references. Python validates the content and generates [the local Supabase seed](../supabase/seed.sql) for fresh databases.
 
+## Translate a guide
+
+Run the translation script from the repository root. Set DEEPL_AUTH_KEY in the local .env.deepl file at the repo root or in the environment. The existing Git ignore rule excludes the local key file. Use a DeepL API Developer key. The script reads Serbian Latin from the manifest and its referenced Markdown files. The default targets are Slovenian and British English.
+
+```powershell
+python -B -X utf8 backend/content/translate_process.py tax-number --dry-run
+python -B -X utf8 backend/content/translate_process.py tax-number
+```
+
+The optional --lang argument accepts sl, en or both. The dry run reports new segments and source characters without calling DeepL. Drafts are written to the guide's own drafts/ directory. Review them against the Serbian source and verify conditions, deadlines, document names and official form labels. Copy the reviewed files into translations/ under the same guide directory. Keep the _source hashes so the next run can reuse reviewed segments and shared document text.
+
+Each language file contains translated process text, step text keyed by step slug, and shared document text keyed by document slug. Conditions are stored on the step that uses the document. The importer keeps the existing process structure and database IDs and combines these strings with the Serbian manifest. Guides with inline translations remain supported.
+
 ## Automatically sync saved guides
 
 Start Docker Desktop and [local Supabase](../README.md) with the current migrations. From the repository root, run the watcher once per editing session in a dedicated PowerShell terminal.
@@ -10,7 +23,15 @@ Start Docker Desktop and [local Supabase](../README.md) with the current migrati
 python -B -X utf8 backend/content/watch_content.py
 ```
 
-Wait for `Up to date`. The watcher imports all published guides on startup, including edits made while it was stopped. Save a referenced Markdown file or a `process.json` anywhere under `backend/content/`. After two matching scans one second apart, the watcher validates the catalog and imports changed guides in one transaction into `supabase_db_backend`. It then atomically replaces the seed with all published guides. Refresh the browser to see the change. Press Ctrl+C to stop.
+Wait for `Up to date`. The watcher imports all published guides on startup, including edits made while it was stopped. Save a referenced Markdown file, a `process.json`, or a reviewed JSON file in a guide’s `translations/` directory under `backend/content/`. The script’s JSON drafts and local key do not trigger an import. After two matching scans one second apart, the watcher validates the catalog and imports changed guides in one transaction into `supabase_db_backend`. It then atomically replaces the seed with all published guides. Refresh the browser to see the change. Press Ctrl+C to stop.
+
+With a DeepL key available, the watcher also scans published guides for missing or changed Slovenian and English text on startup. It waits ten seconds after content saves before scanning again. Draft generation runs in the background, and current segments from reviewed files and existing drafts use no DeepL quota. Missing keys and translation failures do not interrupt imports. If DeepL rejects the key or the quota is exhausted, restart the watcher after resolving it.
+
+To generate drafts for review in one pass, without changing Supabase or the seed, run:
+
+```powershell
+python -B -X utf8 backend/content/watch_content.py --drafts-only
+```
 
 - Each guide needs a unique code. Shared document descriptions must match across guides. Checklist positions can differ.
 - A new draft stays local to the source files. Removing a previously published guide, changing its code or reverting it to draft pauses sync for review. Restore its published manifest to resume.
