@@ -39,7 +39,16 @@ Prijavi se z e-pošto in geslom lokalnega računa, izberi postopek in vnesi šte
 
 ## Backend testi
 
-Run `python -B -m unittest discover -s content -v` from `backend/` to check the guide and generated seed. The Node tests read the published study permit through the local API. Citizenship and linked-progress tests create temporary catalog fixtures and remove them after each test. The tests do not require demo procedures in the seed.
+Iz mape `backend/` zaženi `python -B -m unittest discover -s content -v` za preverjanje vodnikov in datoteke `supabase/seed.sql`. Integracijski testi potrebujejo aktualne podatke iz te datoteke. Če ima `prvo_dovoljenje` deset korakov namesto šestih, preveri različico lokalnih podatkov. Za preizkus lahko uporabiš ločeno svežo lokalno instanco in tako ohraniš obstoječi napredek.
+
+Test prebere državljanstvo iz profila prijavljenega uporabnika in ga pošlje funkciji `katalog_postopkov`. Za štiri objavljene postopke preveri naslednji vrstni red.
+
+| Profil | Pričakovani postopki |
+| --- | --- |
+| Srbija (`RS`, `NON_EU`) | `prvo_dovoljenje`, `davcna_stevilka`, `prijava_zacasnega_prebivalisca`, `podaljsanje_dovoljenja` |
+| Hrvaška (`HR`, `EU`) | `davcna_stevilka`, `prijava_zacasnega_prebivalisca` |
+
+Pri prvi izdaji dovoljenja test označi potni list (`passport`) kot pripravljen. Po ponovni prijavi poišče isti dokument na seznamu za podaljšanje in preveri `pripravljeno = true` v `uporabnik_dokumenti`. Stanje je vezano na uporabnika in dokument, zato je skupno obema postopkoma. Dvosmerno usklajevanje korakov in dokumentov testi preverijo z začasnimi povezanimi zapisi, ki jih po preizkusu odstranijo.
 
 Pri zagnanem lokalnem Supabase-u iz mape `backend/` zaženi teste z Node.js.
 
