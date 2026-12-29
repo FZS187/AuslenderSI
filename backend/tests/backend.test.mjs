@@ -122,7 +122,7 @@ test('published procedures match Serbian and Croatian profiles in catalog order'
     const catalog = ok(await api('/rest/v1/rpc/katalog_postopkov', {
       method: 'POST', token, body: { drzavljanstvo: profiles[0].drzavljanstvo },
     }), 'Read published catalog')
-    assert.deepEqual(catalog.map(({ koda }) => koda).filter(code => nonEu.includes(code)), expected)
+    assert.deepEqual(catalog.map(({ koda }) => koda), expected)
   }
 })
 
