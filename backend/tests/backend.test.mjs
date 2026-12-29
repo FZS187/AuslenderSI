@@ -161,12 +161,14 @@ test('institutions support procedure filtering, multi-institution links, step as
   const fixtureIds = new Set([euAlpha, sharedBoth, nonEuBeta, unmapped, inactiveAlpha].map(({ id }) => id))
 
   for (const [filters, expected, token] of [
-    [{ ustanova: `  ${alpha.koda.toUpperCase()} ` }, [euAlpha, sharedBoth], undefined],
-    [{ ustanova: beta.koda }, [sharedBoth, nonEuBeta], undefined],
+    // Without citizenship or group, katalog_postopkov returns only ALL procedures.
+    [{ ustanova: `  ${alpha.koda.toUpperCase()} ` }, [sharedBoth], undefined],
+    [{ ustanova: beta.koda }, [sharedBoth], undefined],
     [{ drzavljanstvo: 'RS', ustanova: alpha.koda }, [sharedBoth], user.token],
     [{ drzavljanstvo: 'RS', ustanova: beta.koda }, [sharedBoth, nonEuBeta], user.token],
     [{ skupina: 'EU', ustanova: alpha.koda }, [euAlpha, sharedBoth], undefined],
     [{ skupina: 'EU', ustanova: beta.koda }, [sharedBoth], undefined],
+    [{ skupina: 'NON_EU', ustanova: beta.koda }, [sharedBoth, nonEuBeta], undefined],
     [{ ustanova: 'neobstojeca_ustanova' }, [], undefined],
   ]) {
     const actual = ok(await api('/rest/v1/rpc/katalog_postopkov', {
