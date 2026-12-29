@@ -20,14 +20,15 @@ export default function StepSections({ step }: { step: ProcesKorak['korak'] }) {
       ? <MarkdownContent value={step.detaljan_opis} /> : null
   }
   return <div className="guide-topics">
-    {step.sections.map((topic, index) => 'items' in topic
-      ? <section key={index} className="guide-markdown">
-          <h3>{topic.title}</h3>
-          <ul>{topic.items.map((item, itemIndex) => <li key={itemIndex}>{item}</li>)}</ul>
-        </section>
-      : <details key={index}>
-          <summary>{topic.title}</summary>
-          <MarkdownContent value={topic.markdown} />
-        </details>)}
+    {step.sections.map((topic, index) => (
+      <details key={index}>
+        <summary>{topic.title}</summary>
+        {'items' in topic
+          ? <div className="guide-markdown">
+              <ul>{topic.items.map((item, itemIndex) => <li key={itemIndex}>{item}</li>)}</ul>
+            </div>
+          : <MarkdownContent value={topic.markdown} />}
+      </details>
+    ))}
   </div>
 }

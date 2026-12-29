@@ -1,4 +1,4 @@
-// Verifies visible short guides and their Markdown fallbacks.
+// Verifies expandable short guides and their Markdown fallbacks.
 // Covers the frontend rendering of step content imported into Supabase.
 
 import { renderToStaticMarkup } from 'react-dom/server'
@@ -18,13 +18,19 @@ const step: ProcesKorak['korak'] = {
 }
 
 describe('StepSections', () => {
-  it('shows structured bullets without collapsing them', () => {
+  it('keeps structured topics collapsed by default and preserves topic and bullet order', () => {
     const html = renderToStaticMarkup(<StepSections step={{
-      ...step, sections: [{ title: 'Priprema', items: ['Popuni obrazac.', 'Pripremi priloge.'] }],
+      ...step, sections: [
+        { title: 'Priprema', items: ['Popuni obrazac.', 'Pripremi priloge.'] },
+        { title: 'Predaja', items: ['Predaj zahtev.'] },
+      ],
     }} />)
-    expect(html).toContain('<h3>Priprema</h3>')
-    expect(html).toContain('<ul><li>Popuni obrazac.</li><li>Pripremi priloge.</li></ul>')
-    expect(html).not.toContain('<details')
+    const topics = html.match(/<details>.*?<\/details>/g) ?? []
+    expect(topics).toHaveLength(2)
+    expect(topics[0]).toContain('<details><summary>Priprema</summary>')
+    expect(topics[0]).toContain('<ul><li>Popuni obrazac.</li><li>Pripremi priloge.</li></ul>')
+    expect(topics[1]).toContain('<details><summary>Predaja</summary>')
+    expect(topics[1]).toContain('<ul><li>Predaj zahtev.</li></ul>')
   })
 
   it('keeps older Markdown topics expandable', () => {
