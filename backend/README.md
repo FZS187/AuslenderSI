@@ -26,7 +26,8 @@ Za Google OAuth v odjemalcu vrste **Web application** registriraj izvor `http://
 
 ## Katalog in napredek
 
-- Za filtriran javni katalog uporabi RPC `katalog_postopkov`, na primer z `drzavljanstvo: 'RS'`. Brez kode države lahko uporabiš `skupina: 'EU'` ali `skupina: 'NON_EU'`.
+- Za filtriran javni katalog uporabi RPC `katalog_postopkov`, na primer z `drzavljanstvo: 'RS'`. Brez kode države lahko uporabiš `skupina: 'EU'` ali `skupina: 'NON_EU'`. Z izbirnim parametrom `ustanova` (npr. `'upravna_enota'` ali `'furs'`) filtriraš po `ustanove.koda`.
+- Za združevanje postopkov po ustanovah na rezultat RPC-ja dodaj relacijski izbor `postopek_ustanove(vrstni_red,ustanove(id,koda,naziv,ikona,vrstni_red))`. Pristojno ustanovo posameznega koraka prebereš prek `koraki(...,ustanove(id,koda,naziv))`. Polje `dokumenti.pristojna_ustanova` ostaja neodvisno in opisuje izdajatelja posamezne listine.
 - Korake uredi po `koraki.vrstni_red`. Za glavni seznam preberi `postopek_dokumenti(polozaj_na_seznamu,dokumenti(...))`, izberi zapise s položajem in jih uredi po njem. Dokumente posameznega koraka vrne `korak_dokumenti` z vlogo in oznako obveznosti.
 - `uporabnik_postopki` hrani prijavo na postopek in podpira odjavo lastnika. `uporabnik_koraki` in `uporabnik_dokumenti` hranita napredek. Isti dokument ima skupen status in `vazi_do` v vseh postopkih.
 - `dokumenti.zakljuci_korak_id` povezuje rezultat s korakom. Baza uskladi obe stanji pri označitvi, ponastavitvi ali brisanju. Sočasne spremembe prek obeh kontrolnikov za isti račun obdela zaporedno. Ključi obstoječega zapisa napredka so nespremenljivi.
