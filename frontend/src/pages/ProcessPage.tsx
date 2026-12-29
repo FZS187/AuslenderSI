@@ -1,3 +1,4 @@
+import { reportFailure, type Operation } from '../lib/diagnostics'
 import { lazy, Suspense, useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import StepDialog from '../components/StepDialog'
 import { guideLabels } from '../components/guideLabels'
@@ -96,17 +97,21 @@ export default function ProcessPage({ process, language, access, onBack, onDocum
 
   useEffect(() => {
     let mounted = true
+    let operation: Operation = 'load steps'
     void (async () => {
       try {
         const rows = await fetchProcessSteps(process, language)
         if (!mounted) return
         setSteps(rows)
+        operation = 'load step progress'
         const completed = userId ? await fetchCompletedStepIds(userId, rows) : []
         if (!mounted) return
         setCompletedIds(completed)
         setError('')
-      } catch {
-        if (mounted) setError(text.progressError)
+      } catch (error) {
+        if (!mounted) return
+        reportFailure('ProcessPage', operation, error)
+        setError(text.progressError)
       } finally {
         if (mounted) setLoading(false)
       }
@@ -160,7 +165,8 @@ export default function ProcessPage({ process, language, access, onBack, onDocum
       setCompletedIds((previous) => next
         ? [...previous, row.korak_id]
         : previous.filter((id) => id !== row.korak_id))
-    } catch {
+    } catch (error) {
+      reportFailure('ProcessPage', 'save step progress', error)
       setError(text.error)
     } finally {
       setSavingId(null)

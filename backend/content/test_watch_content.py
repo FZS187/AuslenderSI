@@ -101,6 +101,41 @@ class WatchTests(unittest.TestCase):
         self.assertEqual(self.seed.read_text(encoding="utf-8"), seed)
         self.apply.assert_called_once()
 
+    def test_sync_only_changed_guides_and_keep_the_complete_seed(self):
+        second = self.folder / "second"
+        shutil.copytree(self.guide, second)
+        second_data = {**self.data, "code": "second"}
+        (second / "process.json").write_text(json.dumps(second_data), encoding="utf-8")
+        second_markdown = second / second_data["steps"][0]["markdown"]["sr"]
+        second_markdown.write_text("Original second guide instructions.", encoding="utf-8")
+        self.settle()
+        self.apply.reset_mock()
+
+        self.markdown.write_text("First guide changed on its own.", encoding="utf-8")
+        self.settle()
+
+        self.apply.assert_called_once()
+        batch = self.apply.call_args.args[0]
+        seed = self.seed.read_text(encoding="utf-8")
+        self.assertIn("First guide changed on its own.", batch)
+        self.assertNotIn("Original second guide instructions.", batch)
+        self.assertIn("First guide changed on its own.", seed)
+        self.assertIn("Original second guide instructions.", seed)
+        self.apply.reset_mock()
+
+        self.markdown.write_text("First guide changed again.", encoding="utf-8")
+        second_markdown.write_text("Second guide changed too.", encoding="utf-8")
+        self.settle()
+
+        self.apply.assert_called_once()
+        batch = self.apply.call_args.args[0]
+        seed = self.seed.read_text(encoding="utf-8")
+        for revised in ("First guide changed again.", "Second guide changed too."):
+            with self.subTest(instructions=revised):
+                self.assertIn(revised, batch)
+                self.assertIn(revised, seed)
+        self.assertNotIn("Original second guide instructions.", seed)
+
     def test_only_reviewed_translation_triggers_sync(self):
         source = source_fields(self.manifest)
         plan, missing, hashes = plan_translation(source, [])

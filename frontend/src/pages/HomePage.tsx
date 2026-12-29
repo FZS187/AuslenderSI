@@ -1,3 +1,4 @@
+import { reportFailure } from '../lib/diagnostics'
 import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from 'react'
 import { notices } from '../services/details'
 import { fetchCatalog, myProcesses } from '../services/processes'
@@ -160,7 +161,11 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
       setUserId(result.profile?.id ?? null)
       setDisplayName(result.profile?.puno_ime ?? '')
     }
-    void load().catch(() => { if (mounted) setCatalogError(true) })
+    void load().catch(error => {
+      if (!mounted) return
+      reportFailure('HomePage', 'load catalog', error)
+      setCatalogError(true)
+    })
       .finally(() => { if (mounted) setBusy(false) })
     return () => { mounted = false }
   }, [access, language, revision])
@@ -175,7 +180,11 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
       const rows = await myProcesses(language, group, owner)
       if (mounted) setStarted(rows)
     }
-    void load().catch(() => { if (mounted) setMyError(true) })
+    void load().catch(error => {
+      if (!mounted) return
+      reportFailure('HomePage', 'load my procedures', error)
+      setMyError(true)
+    })
       .finally(() => { if (mounted) setMyLoading(false) })
     return () => { mounted = false }
   }, [userId, section, processOrigin, processId, language, group, revision])
@@ -191,7 +200,11 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
       if (mounted) { setDetailLoading(true); setDetailError(false) }
     })
     void request.then(rows => { if (mounted) setDetails(rows) })
-      .catch(() => { if (mounted) setDetailError(true) })
+      .catch(error => {
+        if (!mounted) return
+        reportFailure('HomePage', 'load notifications', error)
+        setDetailError(true)
+      })
       .finally(() => { if (mounted) setDetailLoading(false) })
     return () => { mounted = false }
   }, [section, processId, language, userId, revision])
