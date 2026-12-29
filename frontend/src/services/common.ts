@@ -1,8 +1,9 @@
 import { supabase } from '../lib/supabase'
+import { MissingConfiguration } from '../lib/diagnostics'
 import type { Json } from '../types/supabase'
 
 export function db() {
-  if (!supabase) throw new Error('Supabase configuration missing')
+  if (!supabase) throw new MissingConfiguration()
   return supabase
 }
 

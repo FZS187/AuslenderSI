@@ -199,7 +199,76 @@ def prepare_step(step, folder, code, target, catalog):
     }
 
 
-def prepare_bundle(path, manifest=None):
+def translation_slots(bundle):
+    """Index the localized fields a reviewed translation may update."""
+    slots = {
+        ("title",): bundle["naziv"],
+        ("summary",): bundle["opis"],
+    }
+    for step in bundle["steps"]:
+        meta = step["opis"]["_meta"]
+        prefix = ("steps", meta["slug"])
+        slots[prefix + ("title",)] = step["naziv"]
+        slots[prefix + ("summary",)] = meta["summary"]
+        slots[prefix + ("markdown",)] = step["opis"]
+        for link in meta["documents"]:
+            if link["condition"] is not None:
+                slots[prefix + ("conditions", link["slug"])] = link["condition"]
+    for slug, document in bundle["documents"].items():
+        for name, column in (("title", "naziv"), ("summary", "kratek_opis"),
+                             ("details", "podroben_opis"), ("authority", "pristojna_ustanova")):
+            slots[("documents", slug, name)] = document[column]
+    return slots
+
+
+def flatten_translation(data, prefix=()):
+    require(isinstance(data, dict), "translation object")
+    fields = {}
+    for key, value in data.items():
+        if not prefix and key == "_source":
+            require(isinstance(value, dict), "translation source hashes")
+            continue
+        path = (*prefix, key)
+        if isinstance(value, dict):
+            require(value, f"translation field {'/'.join(path)}")
+            fields.update(flatten_translation(value, path))
+        else:
+            require(text(value), f"translation field {'/'.join(path)}")
+            fields[path] = value
+    return fields
+
+
+def apply_translation(bundle, language, translation):
+    require(language in LANGUAGES - {"sr"}, f"translation language {language}")
+    slots = translation_slots(bundle)
+    fields = flatten_translation(translation)
+    for paths, label in ((fields.keys() - slots.keys(), "unknown"),
+                         (slots.keys() - fields.keys(), "missing")):
+        require(not paths, f"{language} translation: {label} fields {', '.join('/'.join(p) for p in sorted(paths))}")
+
+    for path, value in fields.items():
+        destination = slots[path]
+        if path[-1] == "markdown":
+            value, sections = prepare_guide(value, language, f"{'/'.join(path)}/{language}")
+            existing = destination["_meta"]["sections"]
+            source_sections = existing.get("sr", [])
+            if any("type" in section for section in source_sections):
+                expected = [(s["type"], len(s["items"])) for s in source_sections]
+                actual = [(s.get("type"), len(s.get("items", []))) for s in sections]
+                require(actual == expected, f"{'/'.join(path)}/{language} section structure")
+            existing[language] = sections
+        destination[language] = value
+
+
+def read_translations(bundle, folder):
+    for path in sorted((folder / "translations").glob("*.json")):
+        try:
+            apply_translation(bundle, path.stem, json.loads(path.read_text(encoding="utf-8")))
+        except (OSError, ValueError) as error:
+            raise ValueError(f"{path.name}: {error}") from error
+
+
+def prepare_bundle(path, manifest=None, *, include_translations=True):
     if manifest is None:
         manifest = json.loads(path.read_text(encoding="utf-8"))
     code = identifier(manifest["code"], "process code")
@@ -220,7 +289,7 @@ def prepare_bundle(path, manifest=None):
         catalog[key]["polozaj_na_seznamu"] = position
     unique([step["id"] for step in steps], "step slugs")
     unique([step["vrstni_red"] for step in steps], "step positions")
-    return {
+    bundle = {
         "koda": code,
         "ciljna_skupina": target,
         "drzava_koda": country,
@@ -233,6 +302,9 @@ def prepare_bundle(path, manifest=None):
         "vrstni_red": order(manifest["order"], "process order"),
         "steps": steps,
     }
+    if include_translations:
+        read_translations(bundle, path.parent)
+    return bundle
 
 
 def render_sql(bundle):
@@ -242,6 +314,18 @@ def render_sql(bundle):
     # Keep manifest strings inside the SQL literal and the surrounding DO block.
     payload = json.dumps(bundle, ensure_ascii=False, indent=2).replace("'", "''").replace("$", r"\u0024")
     return template.read_text(encoding="utf-8").replace("__PROCESS_JSON__", payload, 1)
+
+
+def merge_shared_document(canonical, incoming, slug):
+    localized_fields = {"naziv", "kratek_opis", "podroben_opis", "pristojna_ustanova"}
+    for field, value in incoming.items():
+        if field in localized_fields:
+            require(all(canonical[field][key] == value[key]
+                        for key in canonical[field].keys() & value.keys()),
+                    f"conflicting definitions for {slug}")
+            canonical[field].update(value)
+        else:
+            require(canonical[field] == value, f"conflicting definitions for {slug}")
 
 
 def published_catalog(folder):
@@ -258,11 +342,18 @@ def published_catalog(folder):
             require(code not in catalog, f"duplicate process code {code}")
             for slug, document in bundle["documents"].items():
                 shared = {k: v for k, v in document.items() if k != "polozaj_na_seznamu"}
-                require(documents.setdefault(slug, shared) == shared, f"conflicting definitions for {slug}")
-            catalog[code] = render_sql(bundle)
+                # A reviewed language can come from any guide that uses this document.
+                if slug not in documents:
+                    documents[slug] = {k: dict(v) if isinstance(v, dict) else v for k, v in shared.items()}
+                else:
+                    merge_shared_document(documents[slug], shared, slug)
+            catalog[code] = bundle
         except (OSError, ValueError, KeyError, TypeError) as error:
             raise ValueError(f"{path.relative_to(folder)}: {error}") from error
-    return catalog
+    for bundle in catalog.values():
+        for slug, document in bundle["documents"].items():
+            document.update(documents[slug])
+    return {code: render_sql(bundle) for code, bundle in catalog.items()}
 
 
 def seed_sql(catalog):

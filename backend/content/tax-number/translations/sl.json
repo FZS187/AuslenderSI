@@ -1,0 +1,304 @@
+{
+  "_source": {
+    "title": [
+      "8394d070ca3f3fb1faad5851bd4813c7539b4617c1e288541b0482810b786743"
+    ],
+    "summary": [
+      "81098ecbe3f0c1b982e0cbd9972acc1ac1cdf84fd0c6bfd5e9c1f45930842717"
+    ],
+    "steps/check-tax-registration/title": [
+      "1be43fe829c43a67d0f9c3cee88a5488bfa0e80a80a21bf4f00c6281ccd685bb"
+    ],
+    "steps/check-tax-registration/summary": [
+      "5a198f69b8666987e98da7790f98cf1ea4ac244bad39bdd7221494fc74d97279"
+    ],
+    "steps/check-tax-registration/markdown": [
+      "6709d1515cfec72e88ef25db7c315f9158607a700f48026d194de7bd583dfecf",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "53150989eef0425e75fa28f436ad128a0c5b46bd9a616f86ff25d295daebeb10",
+      "d875a0c2d09bbf4997676456c1d613279da506c8ce01b49fc839b319a369942a",
+      "fc8e6d28ec4ba5ea14f6bd18595d9001920fd02e2f4e98cff4f4f07dc4fd6ff7",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "5bb47a05062756a78bfdc848d7a967b8e504d47be6bd07e2f72379b13bdf008e",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "25ed128c4d6c3cb00f7adfbe870c8e291417c17a8911ac1d7f7e594922b585f4",
+      "b91957819bfb41d56d96f1d767f26ac6338ae57d11a17a79bf2331fe43b59f3e"
+    ],
+    "steps/prepare-dr-02/title": [
+      "678ffac2fe4f78608dd1a8e76f7dad776f805225fcf350bd838e6ff00eb0e2cf"
+    ],
+    "steps/prepare-dr-02/summary": [
+      "e9b5eeccd4d39e0819bcbb34919919d8614bc06384fd2ee069d37a41b9608360"
+    ],
+    "steps/prepare-dr-02/markdown": [
+      "d730a017870832bd3910d912da426079e5b693ae5779b35facd8a323a4d7b4b0",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "edd5bd18762945bae881a79691204cdd45fd9c7e3c1fbd46236ac418599d3e89",
+      "ec172d770e8c7c1476d5449e2ef1aa18edd6e99ce85a1331d652f205aca3dd32",
+      "3e158da26fdabc7669f438906b0b02fd51dfc912cace9516428859792e9a660e",
+      "602f033c3948d619813ebafbf96573a8049304a558d734322d76aad16b48998f",
+      "513ebb39f53315a68f9bd6ad4399fcef35dc958e50bdf9b165b2d11f486f4bc6",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "29a17ee56b00a46a306fbf2d3283c56c8ad9d61f101f1e9f2bf2ba296c744de9",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "8b20cc82f05464015fc178606739c3fc647282c5386753b79d68a81acfef3242",
+      "cef39de48344a43c29fef5df3eb9ce740231c69df9b6e5236e9db094649ce981"
+    ],
+    "steps/prepare-dr-02/conditions/passport": [
+      "c2a251acf30258143b4261f785d3bc827b4028a4bc2672dca446d74d8e66b9fd"
+    ],
+    "steps/prepare-dr-02/conditions/national-identity-card": [
+      "d1047dee665cb71fd4e60c33955824bc75a74dec4660b4f34f450633e7ed27fb"
+    ],
+    "steps/prepare-dr-02/conditions/tax-number-power-of-attorney": [
+      "79eb4579dab47f2e77efd8b86567b5f0e9da1e4ae333665247611ebfb34e1666"
+    ],
+    "steps/prepare-dr-02/conditions/study-admission": [
+      "be773eb62e29d008f2d24882d60c16375597f2159130f5d551d5cfb77dd54508"
+    ],
+    "steps/prepare-dr-02/conditions/foreign-tax-residency-certificate": [
+      "3fa7fcc16f77bcab4d48ea59ce25e5c41a7c6dbdcbed7df8b86cd7fcfd0e59d5"
+    ],
+    "steps/prepare-dr-02/conditions/foreign-tax-id-evidence": [
+      "421610b67ee56afb2b69fb8a25b6323601ef3d23c2280830136755455fa051f2"
+    ],
+    "steps/prepare-dr-02/conditions/temporary-address-registration-certificate": [
+      "b181298c2531824d0b254478b6fb2e271c3979d17ed5f6423c5a090e0b665348"
+    ],
+    "steps/submit-dr-02/title": [
+      "b174dbfbc173c6b234d0f2c699f5023585019df70791e45f62aeb35fc370ecf5"
+    ],
+    "steps/submit-dr-02/summary": [
+      "c91ddbb032cf0c1107215d9054153dc6cab738858fc8a4210c91a7ad05726a6c"
+    ],
+    "steps/submit-dr-02/markdown": [
+      "d5e6556827dc3e2511a83c64807a7801cf2ceb8e8e84bbc923c4022fa55b3653",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "625a97b151a49c72e605de580aea0ebbb97b2f8df7fcf5ae2ee6e102b37f3ca5",
+      "c9aead50d79ff7c0f29a3849858bde4bba4ac4774791a7df025427b75931e55a",
+      "67c3e03e2ef95090d5d6dbb8d5a91f054bb6f90a355958f9a72bb8b249abe4c4",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "8ec69f5e0c3d35360824c6dedd331e04c8cac5aee9993ca32fd5c445f15f3434",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "1617fc1f05707532bcfbeda2fcf9fe66dbd0dc326de41b3adbbce7f3d29e55d7",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "897348c795a1ac108d6138da2a80260ec3ef4b3345913107cb303087408bc015",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "b3eaf2968f063a2b6a5dde481ef44797bb658bf7eae79c94875b9080aff0e352"
+    ],
+    "steps/receive-tax-number/title": [
+      "4d5b42ee2098e7141de5af415a10143f12a78acc13bc07034fdd926f179f3463"
+    ],
+    "steps/receive-tax-number/summary": [
+      "ec4638fb4356b6b5a96327858f55f22736ad1ada8dee5a4f22a190449e5f6c58"
+    ],
+    "steps/receive-tax-number/markdown": [
+      "d730a017870832bd3910d912da426079e5b693ae5779b35facd8a323a4d7b4b0",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "8a18ac18866ed6690a2f5b40442d240859793972cf1d80278b1f1dae697bc7dd",
+      "a443e608e010d452decdb3371383225633fb0c79e49ee4f5c811e1849a820bb1",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "e93c8d3ff6d7f14f5352740e4007baca7f693a2ad2c9e76542649dea4cb663a8",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "70e1fafa4ec9bec293c6b013bb36b6a2dda91f445445512bd7bc3ca1c10d6021",
+      "cd810adadfcf2f7fb0ae3dd33953293ef02abcc4581d3cf3e558708c8ff8d11c"
+    ],
+    "documents/tax-number-form-dr-02/title": [
+      "da088b0340a7b8098b4bc4e702f737decd71669c3d48fb71fab10e56b1fa3fbc"
+    ],
+    "documents/tax-number-form-dr-02/summary": [
+      "4b1f2e691dcf4f2e732b5565314584bda8cace7ee58928c997c972556832c593"
+    ],
+    "documents/tax-number-form-dr-02/details": [
+      "212183a4d29e9fc84d08f7901863a699b56419456ca45d65337306d2fd478d50"
+    ],
+    "documents/tax-number-form-dr-02/authority": [
+      "0ec7b2fabc6448c666500b478eb894e2c53d8a9cb567ddd3afa10322af74ece4"
+    ],
+    "documents/passport/title": [
+      "25ee6fe3181d7e9dc3a46a473eaf038d0c23e8a4f78eb213a2d73bd8e996b9a4"
+    ],
+    "documents/passport/summary": [
+      "6a8d0d22620cd612e4b3ecb1b92ff5d2d29460a0173371d0cab95bd92785d4a7"
+    ],
+    "documents/passport/details": [
+      "ebf47d0f3db3c17387145b2722440840b0750029140185051cf8c86d1e97d4d6"
+    ],
+    "documents/passport/authority": [
+      "d37f60113d90fc825164dd53c62a2b1a8d07853336fbed183774af2ca1b711a7"
+    ],
+    "documents/national-identity-card/title": [
+      "3309410cc2d2b404234d80370ae650a5a77b31a96f69eb46f52dab745b7a47aa"
+    ],
+    "documents/national-identity-card/summary": [
+      "3fc409dcf079edeafdc677a927da4727f20d7ffc2ecb293e0bd95ed118f5b0c9"
+    ],
+    "documents/national-identity-card/details": [
+      "f72814174e815347d0bb8d642a662f25d06188a81405c876b6534146b061cc36"
+    ],
+    "documents/national-identity-card/authority": [
+      "57c0b4764ccec02f071ef6eeb7b823a69c919f032a3fb2d833a11d85f153d9b2"
+    ],
+    "documents/tax-number-power-of-attorney/title": [
+      "66dc0c0d34c2653d48a57cc26f06081ad4f74cc700589e80acfb747cd1379dde"
+    ],
+    "documents/tax-number-power-of-attorney/summary": [
+      "aeb71f517675b64d5600672027f74fc7da7662ff05fd81de8fe25d7fef9c1ba6"
+    ],
+    "documents/tax-number-power-of-attorney/details": [
+      "b367218f30025a69f14b7e707b7516c3e546ab8619dfc145cd9bc6c5759a7547"
+    ],
+    "documents/tax-number-power-of-attorney/authority": [
+      "da3a614dab09fa0b741ea5cf537ababfc69bef0b0d46a27ed8b0594e9f874434"
+    ],
+    "documents/study-admission/title": [
+      "7d5249f6c429f7f5e2fb9652141e6dad1b80c591f172f81494810a8571fa8aec"
+    ],
+    "documents/study-admission/summary": [
+      "49eb54f4229696c5c50f5cbfa74c5fe06ede15fd8086f1ecdc9bc9560ce9aa9a"
+    ],
+    "documents/study-admission/details": [
+      "f767cd3b702b8db43cc996706a1f02a890e134f80750a68c82aadb00491f5540"
+    ],
+    "documents/study-admission/authority": [
+      "3a9edfa7dc8da3d76b1d627ff727ecaca545ab0bd21f2794fdac4ccf8431a16b"
+    ],
+    "documents/foreign-tax-residency-certificate/title": [
+      "8e4c9ab947896e73977dbd9db4a3f44a4cb245eff8924938db5d01646709ff74"
+    ],
+    "documents/foreign-tax-residency-certificate/summary": [
+      "ac9c35e322ab59e8e464fedf1348bd9e66d75d2be417fbe1df5ba9f2cf77cd9f"
+    ],
+    "documents/foreign-tax-residency-certificate/details": [
+      "aeb7fcdd84ecfc26c2c4110d1887e14b99077587d3eed840f45d91c51ca7c281"
+    ],
+    "documents/foreign-tax-residency-certificate/authority": [
+      "4c570dc482dd06d699351be673e90ebf9e6ffe5300301562f97ecaa3e84d98fc"
+    ],
+    "documents/foreign-tax-id-evidence/title": [
+      "d9df4ffd368d61ff5ca3dca7dc93bae3f4f9d09bee2c86972a9e446a88a9159b"
+    ],
+    "documents/foreign-tax-id-evidence/summary": [
+      "1cfda0c763b4cf1af8468b48c2e93696220411cbce6f23d780cd318e0b39ff17"
+    ],
+    "documents/foreign-tax-id-evidence/details": [
+      "4abd71eb61305cdb885563a41a1ebc774116e3cb7e34bc246b6d80fbf393f9e5"
+    ],
+    "documents/foreign-tax-id-evidence/authority": [
+      "4c570dc482dd06d699351be673e90ebf9e6ffe5300301562f97ecaa3e84d98fc"
+    ],
+    "documents/temporary-address-registration-certificate/title": [
+      "4169815d2907c645eb4d6db75058563522f8411d3d35221ff066c5652e21cc08"
+    ],
+    "documents/temporary-address-registration-certificate/summary": [
+      "b768e6f4eb1ee315b5a18d3f45ca33905746ab2ba91385d110a5d3c9ad532de0"
+    ],
+    "documents/temporary-address-registration-certificate/details": [
+      "5871241579b65b33aa285e67dd13dd767d6da411c20c33ec68e9e7a8ae34623f"
+    ],
+    "documents/temporary-address-registration-certificate/authority": [
+      "e21a0d1597db22d7223510b306054306886ba7fa9a3baac57cf37a1190162735"
+    ],
+    "documents/slovenian-tax-number-certificate/title": [
+      "0500eed2fc7ef191f9f9b353ab714be6a683f8ac40ac4b09736a9aec55b92d35"
+    ],
+    "documents/slovenian-tax-number-certificate/summary": [
+      "1803af03fefb788cef70909b5045057187563859030cda58bbe14961e714e127"
+    ],
+    "documents/slovenian-tax-number-certificate/details": [
+      "78837566e62628317432836b306e80e7f483df4d4d90d21c020c42a1e9aaf0b1"
+    ],
+    "documents/slovenian-tax-number-certificate/authority": [
+      "0ec7b2fabc6448c666500b478eb894e2c53d8a9cb567ddd3afa10322af74ece4"
+    ]
+  },
+  "title": "Pridobitev slovenske davčne številke",
+  "summary": "Preveri, ali ti je bila davčna številka že dodeljena, in kako oddaš obrazec DR-02 za prvi vpis v davčni register.",
+  "steps": {
+    "check-tax-registration": {
+      "title": "Preveri, ali potrebuješ prvi vpis",
+      "summary": "Preveri, ali imaš slovensko davčno številko in ali moraš oddati obrazec DR-02.",
+      "markdown": "## actions | Kaj najprej preveriš?\n\n- Če že imaš slovensko davčno številko, uporabi isto številko. Če je ne poznaš, se obrni na FURS.\n- Če imaš v Sloveniji prijavljeno prebivališče, te FURS vpiše po uradni dolžnosti.\n- Če nimaš prijavljenega prebivališča, oddaj obrazec DR-02, če potrebuješ prvi vpis. Navedi dejanski razlog.\n\n## deadline | Na kateri rok paziš?\n\n- Če nimaš prijavljenega prebivališča, oddaj prijavo pred prvim izplačilom obdavčljivega dohodka ali pred prvo pridobitvijo obdavčljivega premoženja.\n- Če FURS zahteva dopolnitev za vpis po uradni dolžnosti, jo predloži v 8 dneh od prejema poziva."
+    },
+    "prepare-dr-02": {
+      "title": "Izpolni obrazec DR-02 in pripravi priloge",
+      "summary": "Izpolni prijavo ter pripravi en osebni dokument in dokazila za podatke, ki jih prijavljaš.",
+      "markdown": "## actions | Kaj moraš narediti?\n\n- Prenesi obrazec DR-02 s seznama dokumentov in ga čitljivo izpolni z velikimi tiskanimi črkami.\n- Vpiši osebne podatke, naslov stalnega prebivališča in podatke o davčnem rezidentstvu.\n- Če v Sloveniji nimaš prijavljenega prebivališča, navedi razlog v rubriki Razlog vpisa.\n- Podpiši obrazec ter pripravi en veljaven osebni dokument in dokazila za podatke, ki jih prijavljaš.\n- Če si državljan EU, lahko pripraviš osebno izkaznico ali potni list. Če prihajaš iz države zunaj EU, pripravi potni list ali pri FURS-u vnaprej preveri, ali sprejema tvojo osebno izkaznico.\n\n## warning | Na kaj bodi pozoren?\n\n- Pri prvem vpisu pusti polje Davčna številka prazno.\n- Če prijavo odda pooblaščenec, pripravi tudi pooblastilo.",
+      "conditions": {
+        "passport": "Če se identificiraš s potnim listom, zadošča potni list. Za osebno oddajo prinesi izvirnik, za oddajo po pošti ali prek pooblaščenca pa pripravi kopijo.",
+        "national-identity-card": "Če si državljan EU, lahko uporabiš veljavno osebno izkaznico. Če prihajaš iz države zunaj EU, pri FURS-u preveri, ali sprejema tvojo osebno izkaznico. Za osebno oddajo prinesi izvirnik, za oddajo po pošti ali prek pooblaščenca pa pripravi kopijo.",
+        "tax-number-power-of-attorney": "Priloži, če prijavo v tvojem imenu odda pooblaščenec.",
+        "study-admission": "Če prijavljaš status študenta ali dijaka in FURS podatka ne more pridobiti po uradni dolžnosti, priloži dokazilo o statusu.",
+        "foreign-tax-residency-certificate": "Priloži, če prijavljaš davčno rezidentstvo v tujini, ki ga FURS ne more ugotoviti po uradni dolžnosti.",
+        "foreign-tax-id-evidence": "Priloži, če prijavljaš davčno številko države rezidentstva in FURS podatka ne more pridobiti po uradni dolžnosti.",
+        "temporary-address-registration-certificate": "Priloži, če prijavljaš podatek o začasnem prebivališču, ki ga FURS ne more pridobiti po uradni dolžnosti."
+      }
+    },
+    "submit-dr-02": {
+      "title": "Oddaj prijavo pri FURS",
+      "summary": "Oddaj obrazec DR-02 in priloge osebno, po pošti ali prek pooblaščenca.",
+      "markdown": "## actions | Kako oddaš obrazec DR-02?\n\n- Osebno: prinesi podpisan obrazec DR-02, izvirnik osebnega dokumenta, ki si ga pripravil v prejšnjem koraku, in priloge.\n- Po pošti: pošlji podpisan obrazec DR-02, kopijo osebnega dokumenta in priloge.\n- Prek pooblaščenca: izroči mu obrazec DR-02, pooblastilo, kopijo svojega osebnega dokumenta in priloge.\n\n## location | Kje oddaš prijavo?\n\n- Izberi finančni urad FURS, razen Generalnega finančnega urada in Posebnega finančnega urada.\n\n## fees | Koliko stane?\n\n- Za prijavo se ne plača upravna taksa."
+    },
+    "receive-tax-number": {
+      "title": "Prejmi potrdilo o davčni številki",
+      "summary": "Spremljaj pošto in shrani potrdilo FURS z dodeljeno davčno številko.",
+      "markdown": "## actions | Kaj moraš narediti?\n\n- Spremljaj pošto. Če FURS zahteva dopolnitev, odgovori v skladu z navodili iz poziva.\n- Preveri podatke na potrdilu Potrdilo o dodeljeni davčni številki in ga shrani.\n\n## deadline | Kdaj prejmeš potrdilo?\n\n- V 8 dneh od prejema popolne prijave, praviloma po pošti.\n- Spremembe, ki jih FURS ne pridobi po uradni dolžnosti, prijavi v 8 dneh od nastanka."
+    }
+  },
+  "documents": {
+    "tax-number-form-dr-02": {
+      "title": "Obrazec DR-02 – prijava za vpis v davčni register",
+      "summary": "Prenesi uradni obrazec DR-02, ga izpolni in podpiši.",
+      "details": "Obrazec lahko preneseš prek eDavkov ali ga dobiš na finančnem uradu. Pri prvem vpisu polje Davčna številka izpolni FURS.",
+      "authority": "Finančna uprava Republike Slovenije (FURS)"
+    },
+    "passport": {
+      "title": "Veljaven potni list",
+      "summary": "Pripravi veljaven potni list.",
+      "details": "Če potrebuješ nov potni list, se obrni na pristojni organ svoje države. Način oddaje in posebne pogoje veljavnosti preveri v navodilih za korak.",
+      "authority": "Organ tvoje države, pristojen za izdajo potnih listov"
+    },
+    "national-identity-card": {
+      "title": "Osebna izkaznica",
+      "summary": "Z osebno izkaznico lahko dokažeš istovetnost.",
+      "details": "Osebno izkaznico izda pristojni organ države, ki ti izdaja dokument.",
+      "authority": "Organ tvoje države, pristojen za izdajo osebnih izkaznic"
+    },
+    "tax-number-power-of-attorney": {
+      "title": "Pooblastilo za oddajo obrazca DR-02",
+      "summary": "Pooblasti osebo, ki bo prijavo oddala v tvojem imenu.",
+      "details": "V pooblastilu navedi, koga pooblaščaš, in da pooblastilo zajema oddajo prijave za dodelitev davčne številke.",
+      "authority": "Vlagatelj prijave"
+    },
+    "study-admission": {
+      "title": "Potrdilo o vpisu ali ustrezno dokazilo o sprejemu",
+      "summary": "Pri ustanovi zaprosi za potrdilo o vpisu ali drugo dokazilo o sprejemu, ki ustreza tvojemu programu.",
+      "details": "Pri rednem študiju se obrni na študentski referat ustanove. Za izmenjavo ali usposabljanje zaprosi za dokazilo pri ustanovi ali organizaciji, ki izvaja program. Kjer je ustrezno, lahko potrdilo izda pristojni državni organ ali štipenditor.",
+      "authority": "Izobraževalna ustanova ali drug pristojni izdajatelj za tvoj program"
+    },
+    "foreign-tax-residency-certificate": {
+      "title": "Potrdilo o davčnem rezidentstvu v tujini",
+      "summary": "Zaprosi za potrdilo države, v kateri si davčni rezident.",
+      "details": "Za potrdilo o statusu se obrni na pristojni organ države davčnega rezidentstva.",
+      "authority": "Pristojni organ države davčnega rezidentstva"
+    },
+    "foreign-tax-id-evidence": {
+      "title": "Dokazilo o davčni številki v državi rezidentstva",
+      "summary": "Pripravi dokument, iz katerega je razvidna tvoja davčna identifikacijska številka.",
+      "details": "Uporabi dokument, na katerem je navedena identifikacijska številka, ki jo uporabljaš za davčne namene. Če dokumenta nimaš, se obrni na pristojni organ v državi davčnega rezidentstva.",
+      "authority": "Pristojni organ države davčnega rezidentstva"
+    },
+    "temporary-address-registration-certificate": {
+      "title": "Potrdilo o prijavi ali odjavi začasnega prebivališča",
+      "summary": "Pripravi potrdilo o prijavi ali odjavi začasnega naslova.",
+      "details": "Za potrdilo zaprosi pri organu, ki je evidentiral prijavo ali odjavo začasnega prebivališča.",
+      "authority": "Organ, pristojen za evidenco začasnega prebivališča"
+    },
+    "slovenian-tax-number-certificate": {
+      "title": "Potrdilo o dodeljeni davčni številki",
+      "summary": "Potrdilo FURS z dodeljeno slovensko davčno številko.",
+      "details": "Potrdilo se praviloma pošlje po pošti. Preveri osebne podatke in ga shrani.",
+      "authority": "Finančna uprava Republike Slovenije (FURS)"
+    }
+  }
+}

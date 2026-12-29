@@ -1,0 +1,238 @@
+{
+  "_source": {
+    "title": [
+      "484ee446a71354af3ea8bd90efa97b166524783870b9a1c01164a8925df51791"
+    ],
+    "summary": [
+      "be05db53f4b8a44ddc8887c84ca40fb549bf4e472d622efc1a48c7d20c5d2bf2"
+    ],
+    "steps/check-registration-duty/title": [
+      "9c794f0b828e38f12ffad47c1163f3a7aec8e52906a81a96ae5d89701cb641cd"
+    ],
+    "steps/check-registration-duty/summary": [
+      "a3a6aa97caf10fccab5b9110d65e490869936693bbc650e2d01eb6c76ee4aa43"
+    ],
+    "steps/check-registration-duty/markdown": [
+      "0ec0ec0923d98a98121168d67fc36fc39d7cd18489ead71395f0c0d4e4089e91",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "0ff52eed6bcb57b555dbba056ca1d855383e3276f40fe1f2dd9c5e1a6e5e8678",
+      "8e55d28802911e056a3c1fc2815ce63e48ed85fa5266d56c0951a9cba243a5d0",
+      "93f3ef3ea2f0a2b2f564846b909e7102f23ebedf860ae18800bff833acab4097",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "0bdc792ab09ad445956ae7c54d6bb0af951e804c9e961a2d93f484b768836407",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ed03b3f1d9a8e7f1965b9971db10f8478a3251ab48dd990f33900c20a3b2d017",
+      "e70767c81f662f51cbccab65734c9bd6382b25f31f94557d465221b2c9211aaa",
+      "810f60e58f5576eae19b168363c582849e57310ced1c1396a8c9d7d74d466a30"
+    ],
+    "steps/prepare-address-proof/title": [
+      "6194997a1d19e43207f17c6d1c259572955a365ed6602a5d73b06f4099183420"
+    ],
+    "steps/prepare-address-proof/summary": [
+      "1e0af1c70b45af00d1803e004b660bdd1f16236698108192118ff5f8d3fffc96"
+    ],
+    "steps/prepare-address-proof/markdown": [
+      "b2f253d1af282cad5db6eb004d50b8a85e625c27da3d4da7113fd4530e889c8c",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "5b88fe6b1dfe30c0319a033cf43525453d424d86bc6ff91d683e7a614f7fd5b8",
+      "90c7748caaab3e6526079ca661721788dc1cf6f8bad43d10e776abdef111e937",
+      "2e1000fe990ff6941aeddc5fd5898b48127fd0b524770fc841e7cb6a82d2697d",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "8b3cff7e7bc998fa31df8e9ea6d02326108f1f449fa654f0ca3aea59ba4e4c2b",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "0c28873427cbd0b92fe4bcbfdbd0699e474202d5589296c104a7b0730ba45418",
+      "d2bcd8cdb206a89e51256db813f1a1f78176e5e0cc2a954af893703fbf889fec",
+      "f45adaa14c09c31f6038acdda2441cbd23e41f40d19a10bca12d631ee8007ae9"
+    ],
+    "steps/prepare-address-proof/conditions/right-to-reside-at-address": [
+      "6bc3cdbdce9a33ce1091a5211e363ea7aa64a2e08abadf1520d04f8f87ccbcd7"
+    ],
+    "steps/prepare-address-proof/conditions/passport": [
+      "7f8dee279320f80647d74b7c7816bc7a4fd943f58b066b776e4b439122715cfc"
+    ],
+    "steps/prepare-address-proof/conditions/national-identity-card": [
+      "7bf67aa7fd01b151998396187b48a69b4306242132da0c969a55ba9a408b32ae"
+    ],
+    "steps/prepare-address-proof/conditions/temporary-address-power-of-attorney": [
+      "0d9e5ba2d9867a0d9294fc009d5de65dc5c01977dfae5337dd472d88339ee16f"
+    ],
+    "steps/submit-address-registration/title": [
+      "d0dfae7a64586b1f6e79070bb5cb2262c8ddcde6b3f6d405ccfceb8303af5c7c"
+    ],
+    "steps/submit-address-registration/summary": [
+      "96282ce0f0084ad89c4e6b0011de68e837cf20c71a252e12aa0b5f71019fec74"
+    ],
+    "steps/submit-address-registration/markdown": [
+      "bef02fa90324a66b704ea1e0e2c7a415dcc08272f2194d2f60999f9ba3617b6c",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "383d18a241de09d4598ec029d2ba423e1adccc38af037aaaeb0b4785735b170c",
+      "e9bde26e9c21f1ece617906b8517c8de1e56182b21acc05cf592330e9cd2181f",
+      "a990249f4234ae30ac715f4916f28e80c2227051c3be8aae0cf80ab980dc9ba0",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "1dac5b5c426b0a1d7d9dfbfc2cd15f7ba9a866143ba220714b0736d48da338bf",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "8f2a5da57c57fc4079567e6de3934bebd7cdaa165bfa0c63aba39394e4fa690e",
+      "1942e962536d87acc2ba1a2b5c9d025252dec1ff6a32749c265c9d24b7a144fd",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "eb557d4641c8375653c414849a81923c67be5a926ca62110961bbcf4eb3830b4",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "da7e0082752fbf83471cc67bf95eab9fabd60ce9affb81e94c857338e6c57ab9"
+    ],
+    "steps/confirm-address-registration/title": [
+      "0c4fb8e10ca05d83aff34f06548d32c5a59f3bfa551418bb54f6e9a972052c09"
+    ],
+    "steps/confirm-address-registration/summary": [
+      "9374f0f0787a18e3cb997d1a8011aeb984b912398edec962ac385d1eaae70691"
+    ],
+    "steps/confirm-address-registration/markdown": [
+      "fa6c4f39d9058e552f28862d8a9c616942080505b7441f5b171eb64d83c959f3",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "0fd8ff3954f5d3ae5f4748aaafbc90f4d1b428e7bb845ed4747351ebd66e61b7",
+      "6aeb1500febf525db1ffc44001886fbb64929eb70dabc202b1a1ed0caa428e89",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "93fe16e242552bebebe0e086f20ce6ca65171b8d937bea732e08d8f493273521",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "2bb702b428070dfd70ecc8b96eb137b8bfbd8f83dd1dd943c6fce468e1e36c90"
+    ],
+    "documents/right-to-reside-at-address/title": [
+      "e8fe0f23c85ba22b9fc186e063415ef3e397a7c53e1fe30725fe71477a9e9b27"
+    ],
+    "documents/right-to-reside-at-address/summary": [
+      "6ee0c92a1bfbc481a575082b6e003523fdd1687e079dd078f95d32a835de4624"
+    ],
+    "documents/right-to-reside-at-address/details": [
+      "2d991974c9a77cd232b6548a82c6138820eb575f2d33edceaf5a4768c424e9b2"
+    ],
+    "documents/right-to-reside-at-address/authority": [
+      "6b4ed8c08fc59962b73935e6b5a22f1f0ce13bc1f4e6c7e4c7520aab2fa7c1a5"
+    ],
+    "documents/passport/title": [
+      "25ee6fe3181d7e9dc3a46a473eaf038d0c23e8a4f78eb213a2d73bd8e996b9a4"
+    ],
+    "documents/passport/summary": [
+      "6a8d0d22620cd612e4b3ecb1b92ff5d2d29460a0173371d0cab95bd92785d4a7"
+    ],
+    "documents/passport/details": [
+      "ebf47d0f3db3c17387145b2722440840b0750029140185051cf8c86d1e97d4d6"
+    ],
+    "documents/passport/authority": [
+      "d37f60113d90fc825164dd53c62a2b1a8d07853336fbed183774af2ca1b711a7"
+    ],
+    "documents/national-identity-card/title": [
+      "3309410cc2d2b404234d80370ae650a5a77b31a96f69eb46f52dab745b7a47aa"
+    ],
+    "documents/national-identity-card/summary": [
+      "3fc409dcf079edeafdc677a927da4727f20d7ffc2ecb293e0bd95ed118f5b0c9"
+    ],
+    "documents/national-identity-card/details": [
+      "f72814174e815347d0bb8d642a662f25d06188a81405c876b6534146b061cc36"
+    ],
+    "documents/national-identity-card/authority": [
+      "57c0b4764ccec02f071ef6eeb7b823a69c919f032a3fb2d833a11d85f153d9b2"
+    ],
+    "documents/temporary-address-power-of-attorney/title": [
+      "e66623e1b724136b8cff85b856ea8fbdfffe0335243821196b755703bed92d34"
+    ],
+    "documents/temporary-address-power-of-attorney/summary": [
+      "10cbeb49d9b246f8a18c6cc375e07e66813e9242ce6000735cd2e3bd843bffb3"
+    ],
+    "documents/temporary-address-power-of-attorney/details": [
+      "1b77c83d2903acdc931b801b57846bfe2cb4c9de4c9b1e7690cc036139562e31"
+    ],
+    "documents/temporary-address-power-of-attorney/authority": [
+      "eb5b40e0073dac2c09fa5758652873e9b56532360934c08da24dea7bac1aee31"
+    ],
+    "documents/temporary-address-registration-form/title": [
+      "4fb276afb506ce60839b9192295b2e30fc3c305e5abeb0f105c469a622d579c0"
+    ],
+    "documents/temporary-address-registration-form/summary": [
+      "c6d706977a4ba8ad899152d478033606fbd66252706bd6c8dcecfe8fe9ffbd71"
+    ],
+    "documents/temporary-address-registration-form/details": [
+      "fa84df7a966275b8e9c77c250fae8f36f345b31d3f709ab63b3d258ff5435f67"
+    ],
+    "documents/temporary-address-registration-form/authority": [
+      "b5a953b6cd711a7217c748a2fb2882b720a349d346d16e83129e3e869b126d5e"
+    ],
+    "documents/temporary-address-registration-certificate/title": [
+      "4169815d2907c645eb4d6db75058563522f8411d3d35221ff066c5652e21cc08"
+    ],
+    "documents/temporary-address-registration-certificate/summary": [
+      "b768e6f4eb1ee315b5a18d3f45ca33905746ab2ba91385d110a5d3c9ad532de0"
+    ],
+    "documents/temporary-address-registration-certificate/details": [
+      "5871241579b65b33aa285e67dd13dd767d6da411c20c33ec68e9e7a8ae34623f"
+    ],
+    "documents/temporary-address-registration-certificate/authority": [
+      "e21a0d1597db22d7223510b306054306886ba7fa9a3baac57cf37a1190162735"
+    ]
+  },
+  "title": "Registering a temporary address in Slovenia",
+  "summary": "Check who is reporting your address, what evidence you are preparing, and when the reporting deadline is.",
+  "steps": {
+    "check-registration-duty": {
+      "title": "Check who registers your address",
+      "summary": "The deadline depends on the date of your move and when you were issued with your residence document.",
+      "markdown": "## eligibility | Who registers your address?\n\n- This guide is for students with a temporary residence permit, a residence registration certificate or a long-stay visa.\n- If you stay in a student residence for more than 7 days, ask its management whether it has registered your address.\n- In a private flat, you usually register the address yourself, unless a registered accommodation provider is responsible for doing so.\n\n## deadline | When does the deadline start?\n\n- If you already have a residence document, the deadline is 8 days from the day you move in.\n- If you already live at the address, the deadline is 8 days from the day the document is served on you.\n- If your accommodation provider lists you as a guest, tell them within 3 days of receiving the document."
+    },
+    "prepare-address-proof": {
+      "title": "Prepare proof of your right to live at the address",
+      "summary": "Select the documentation according to who is submitting the application.",
+      "markdown": "## actions | If you register the address yourself\n\n- Prepare one piece of evidence, such as a tenancy or subletting agreement or consent from the owner or one of the co-owners.\n- If your parents are required to support you after you reach adulthood and you are registering at their address, this evidence is not required.\n- If someone registers your address on your behalf, give them written authorisation.\n\n## actions | If your student residence registers you\n\n- Show a valid identification document.\n- If you are an EU citizen, you can show an identity card. If you are from outside the EU, prepare a passport or ask the student residence which other valid document you can show.\n- Give the residence staff your first name, surname, nationality, EMŠO and the validity details of your residence document.",
+      "conditions": {
+        "right-to-reside-at-address": "Provide this if you register your address yourself and no statutory exemption applies.",
+        "passport": "If your student residence registers you and you use your passport as identification, show it to the residence staff.",
+        "national-identity-card": "If your student residence registers you and you are an EU citizen, you can show a valid identity card. If you are from outside the EU, ask the residence whether it accepts your identity card as proof of identity.",
+        "temporary-address-power-of-attorney": "When an authorised representative submits the registration on your behalf."
+      }
+    },
+    "submit-address-registration": {
+      "title": "Submit the registration or check that your student residence has submitted it",
+      "summary": "If your student residence handles registration, check with its management that it has submitted the registration, then go to the final step.",
+      "markdown": "## actions | How do you fill in the registration?\n\n- The form is optional. For yourself, enter Ime (first name), Priimek (surname) and EMŠO ali dat. roj. (EMŠO or date of birth). Skip section 1.A.\n- Copy the address from the agreement or the owner's consent, including the flat number if there is one.\n- Naslov za vročanje v RS (address for service in Slovenia) must be a registered permanent or temporary address in Slovenia.\n\n## location | How do you submit the registration?\n\n- Submit it in person at any administrative unit (upravna enota), or through eUprava using electronic sign-in and a signature.\n- To submit by post, enter the place and date, sign the registration and send it with its attachments. You can also email a scan to the administrative unit of your choice.\n\n## fees | Costs\n\n- Registration is free."
+    },
+    "confirm-address-registration": {
+      "title": "Check the registration and request a certificate if needed",
+      "summary": "Check that the address where you actually live is registered.",
+      "markdown": "## actions | How do you check the registration?\n\n- If your student residence registered you, ask its management whether the registration is complete.\n- If you need proof, request a certificate of residence (Potrdilo o prebivališčih) through eUprava or in person at an administrative unit.\n\n## result | How long is the registration valid?\n\n- The registration is valid for up to 2 years, or for less time if your residence document expires sooner."
+    }
+  },
+  "documents": {
+    "right-to-reside-at-address": {
+      "title": "Proof of the right to live at the address",
+      "summary": "Prepare proof that you have the right to live at the address you are registering.",
+      "details": "Examples include a tenancy or subletting agreement and the owner's consent. Ask the owner or accommodation provider for suitable evidence for your accommodation.",
+      "authority": "Owner or accommodation provider, depending on the type of evidence"
+    },
+    "passport": {
+      "title": "Valid passport",
+      "summary": "Prepare a valid passport.",
+      "details": "If you need a new passport, contact the competent authority in your country. Check the instructions for this step for submission details and any special validity requirements.",
+      "authority": "The authority in your country responsible for issuing passports"
+    },
+    "national-identity-card": {
+      "title": "Identity card",
+      "summary": "You can use an identity card to prove your identity.",
+      "details": "The competent authority of the country issuing your identity card is responsible for issuing it.",
+      "authority": "The authority in your country responsible for issuing identity cards"
+    },
+    "temporary-address-power-of-attorney": {
+      "title": "Written authorisation for address registration",
+      "summary": "Required if you authorise another person to register your address.",
+      "details": "Give a signed power of attorney to the person submitting the application on your behalf. They will attach it to the application.",
+      "authority": "The person giving the power of attorney"
+    },
+    "temporary-address-registration-form": {
+      "title": "Temporary address registration form (DOCX)",
+      "summary": "Optional form for registering a temporary address.",
+      "details": "Under NASLOV PRIJAVE (address to register), enter the municipality (Občina), settlement, street, house number (Hišna številka) and flat number (Številka stanovanja), if there is one. Under Kontaktni podatki (contact details), give your contact details in case the authority needs further information. Section 1.A is for registering another person or a minor child.",
+      "authority": "eUprava"
+    },
+    "temporary-address-registration-certificate": {
+      "title": "Certificate of registration or deregistration of temporary residence",
+      "summary": "Prepare a certificate showing that your temporary address was registered or deregistered.",
+      "details": "Request the certificate from the authority that recorded the registration or deregistration of your temporary residence.",
+      "authority": "The authority responsible for temporary residence records"
+    }
+  }
+}

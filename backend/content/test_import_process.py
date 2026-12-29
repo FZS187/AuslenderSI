@@ -2,11 +2,13 @@
 # Guards the JSON and Markdown inputs to the Supabase catalog import.
 
 import json
+import re
 import unittest
 from pathlib import Path
 from unittest.mock import patch
 
 from import_process import prepare_bundle, prepare_guide, published_catalog, render_sql, seed_sql, split_markdown_sections
+from translate_process import make_draft, plan_translation
 
 
 CONTENT = Path(__file__).resolve().parent
@@ -18,12 +20,22 @@ class ImportTests(unittest.TestCase):
         self.manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
 
     def prepare(self):
-        with patch("import_process.json.loads", return_value=self.manifest):
-            return prepare_bundle(MANIFEST)
+        return prepare_bundle(MANIFEST, self.manifest, include_translations=False)
 
     def test_seed_matches_source_files(self):
         seed = CONTENT.parent / "supabase" / "seed.sql"
         self.assertEqual(seed.read_text(encoding="utf-8"), seed_sql(published_catalog(CONTENT)))
+
+    def test_seed_lists_each_published_guide_once(self):
+        expected_codes = []
+        for path in CONTENT.rglob("process.json"):
+            manifest = json.loads(path.read_text(encoding="utf-8"))
+            if manifest["status"] == "published":
+                expected_codes.append(manifest["code"])
+
+        seed = CONTENT.parent / "supabase" / "seed.sql"
+        seed_codes = re.findall(r"^-- Guide: (\S+)$", seed.read_text(encoding="utf-8"), re.MULTILINE)
+        self.assertCountEqual(seed_codes, expected_codes)
 
     def test_study_guide(self):
         guide = self.prepare()
@@ -55,6 +67,18 @@ class ImportTests(unittest.TestCase):
             self.manifest["checklist"] = invalid
             with self.assertRaisesRegex(ValueError, "checklist"):
                 self.prepare()
+
+    def test_reviewed_segments_survive_inserting_a_markdown_bullet(self):
+        path = ("steps", "prepare", "markdown")
+        source = {path: "## actions | Pripremi\n\n- Prva rečenica.\n- Druga rečenica."}
+        _, _, hashes = plan_translation(source, [])
+        reviewed = {path: "## actions | Prepare\n\n- First sentence.\n- Second sentence."}
+        source[path] = source[path].replace("- Druga", "- Nova rečenica.\n- Druga")
+        plan, missing, updated_hashes = plan_translation(source, [(reviewed, hashes)])
+        self.assertEqual(missing, ["Nova rečenica."])
+        draft = make_draft(plan, {"Nova rečenica.": "New sentence."}, updated_hashes, "en")
+        self.assertEqual(draft["steps"]["prepare"]["markdown"],
+                         "## actions | Prepare\n\n- First sentence.\n- New sentence.\n- Second sentence.")
 
     def test_drafts_cannot_be_imported(self):
         self.manifest["status"] = "draft"
