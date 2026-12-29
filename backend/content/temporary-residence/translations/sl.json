@@ -41,6 +41,7 @@
       "8b3cff7e7bc998fa31df8e9ea6d02326108f1f449fa654f0ca3aea59ba4e4c2b",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "0c28873427cbd0b92fe4bcbfdbd0699e474202d5589296c104a7b0730ba45418",
+      "d2bcd8cdb206a89e51256db813f1a1f78176e5e0cc2a954af893703fbf889fec",
       "f45adaa14c09c31f6038acdda2441cbd23e41f40d19a10bca12d631ee8007ae9"
     ],
     "steps/prepare-address-proof/conditions/right-to-reside-at-address": [
@@ -50,7 +51,7 @@
       "7f8dee279320f80647d74b7c7816bc7a4fd943f58b066b776e4b439122715cfc"
     ],
     "steps/prepare-address-proof/conditions/national-identity-card": [
-      "f19a91c28cf0f08bf3b527381369092ee6f75e3a37639b54eb31ef0afa8606af"
+      "7bf67aa7fd01b151998396187b48a69b4306242132da0c969a55ba9a408b32ae"
     ],
     "steps/prepare-address-proof/conditions/temporary-address-power-of-attorney": [
       "0d9e5ba2d9867a0d9294fc009d5de65dc5c01977dfae5337dd472d88339ee16f"
@@ -177,11 +178,11 @@
     "prepare-address-proof": {
       "title": "Pripravite dokazilo o pravici do prebivanja na naslovu",
       "summary": "Izberite dokumentacijo glede na to, kdo vlaga vlogo.",
-      "markdown": "## actions | Če naslov prijavljate sami\n\n- Pripravite eno dokazilo, na primer najemno ali podnajemno pogodbo ali soglasje lastnika ali enega od solastnikov.\n- Če so vas starši dolžni preživljati tudi po polnoletnosti in se prijavljate na njihovem naslovu, dokazila ne potrebujete.\n- Če naslov v vašem imenu prijavlja druga oseba, ji dajte pisno pooblastilo.\n\n## actions | Če vas prijavi študentski dom\n\n- Pokažite veljaven identifikacijski dokument.\n- Domu sporočite ime, priimek, državljanstvo, EMŠO in podatek o veljavnosti listine o prebivanju.",
+      "markdown": "## actions | Če naslov prijavljate sami\n\n- Pripravite eno dokazilo, na primer najemno ali podnajemno pogodbo ali soglasje lastnika ali enega od solastnikov.\n- Če so vas starši dolžni preživljati tudi po polnoletnosti in se prijavljate na njihovem naslovu, dokazila ne potrebujete.\n- Če naslov v vašem imenu prijavlja druga oseba, ji dajte pisno pooblastilo.\n\n## actions | Če vas prijavi študentski dom\n\n- Pokažite veljaven identifikacijski dokument.\n- Če ste državljan EU, lahko pokažete osebno izkaznico. Če prihajate iz države zunaj EU, pripravite potni list ali pri študentskem domu preverite, kateri drug veljaven dokument lahko predložite.\n- Domu sporočite ime, priimek, državljanstvo, EMŠO in podatek o veljavnosti listine o prebivanju.",
       "conditions": {
         "right-to-reside-at-address": "Dokazilo predložite, če naslov prijavljate sami in za vas ne velja zakonska izjema.",
         "passport": "Če vas prijavi študentski dom in se izkažete s potnim listom, ga pokažite na vpogled.",
-        "national-identity-card": "Če vas prijavi študentski dom in se izkažete z osebno izkaznico, jo pokažite namesto potnega lista.",
+        "national-identity-card": "Če vas prijavlja študentski dom, lahko kot državljan EU pokažete veljavno osebno izkaznico. Če prihajate iz države zunaj EU, pri študentskem domu preverite, ali sprejema vašo osebno izkaznico kot dokazilo o istovetnosti.",
         "temporary-address-power-of-attorney": "Kadar prijavo v vašem imenu vloži pooblaščenec."
       }
     },

@@ -41,6 +41,7 @@
       "8b3cff7e7bc998fa31df8e9ea6d02326108f1f449fa654f0ca3aea59ba4e4c2b",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "0c28873427cbd0b92fe4bcbfdbd0699e474202d5589296c104a7b0730ba45418",
+      "d2bcd8cdb206a89e51256db813f1a1f78176e5e0cc2a954af893703fbf889fec",
       "f45adaa14c09c31f6038acdda2441cbd23e41f40d19a10bca12d631ee8007ae9"
     ],
     "steps/prepare-address-proof/conditions/right-to-reside-at-address": [
@@ -50,7 +51,7 @@
       "7f8dee279320f80647d74b7c7816bc7a4fd943f58b066b776e4b439122715cfc"
     ],
     "steps/prepare-address-proof/conditions/national-identity-card": [
-      "f19a91c28cf0f08bf3b527381369092ee6f75e3a37639b54eb31ef0afa8606af"
+      "7bf67aa7fd01b151998396187b48a69b4306242132da0c969a55ba9a408b32ae"
     ],
     "steps/prepare-address-proof/conditions/temporary-address-power-of-attorney": [
       "0d9e5ba2d9867a0d9294fc009d5de65dc5c01977dfae5337dd472d88339ee16f"
@@ -177,11 +178,11 @@
     "prepare-address-proof": {
       "title": "Prepare proof of your right to live at the address",
       "summary": "Select the documentation according to who is submitting the application.",
-      "markdown": "## actions | If you register the address yourself\n\n- Prepare one piece of evidence, such as a tenancy or subletting agreement or consent from the owner or one of the co-owners.\n- If your parents are required to support you after you reach adulthood and you are registering at their address, this evidence is not required.\n- If someone registers your address on your behalf, give them written authorisation.\n\n## actions | If your student residence registers you\n\n- Show a valid identification document.\n- Give the residence staff your first name, surname, nationality, EMŠO and the validity details of your residence document.",
+      "markdown": "## actions | If you register the address yourself\n\n- Prepare one piece of evidence, such as a tenancy or subletting agreement or consent from the owner or one of the co-owners.\n- If your parents are required to support you after you reach adulthood and you are registering at their address, this evidence is not required.\n- If someone registers your address on your behalf, give them written authorisation.\n\n## actions | If your student residence registers you\n\n- Show a valid identification document.\n- If you are an EU citizen, you can show an identity card. If you are from outside the EU, prepare a passport or ask the student residence which other valid document you can show.\n- Give the residence staff your first name, surname, nationality, EMŠO and the validity details of your residence document.",
       "conditions": {
         "right-to-reside-at-address": "Provide this if you register your address yourself and no statutory exemption applies.",
         "passport": "If your student residence registers you and you use your passport as identification, show it to the residence staff.",
-        "national-identity-card": "If your student residence registers you and you use a national identity card as identification, show it in place of your passport.",
+        "national-identity-card": "If your student residence registers you and you are an EU citizen, you can show a valid identity card. If you are from outside the EU, ask the residence whether it accepts your identity card as proof of identity.",
         "temporary-address-power-of-attorney": "When an authorised representative submits the registration on your behalf."
       }
     },

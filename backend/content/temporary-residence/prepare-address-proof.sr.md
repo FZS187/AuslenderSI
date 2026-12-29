@@ -7,4 +7,5 @@
 ## actions | Ako te prijavljuje dom
 
 - Pokaži jednu važeću identifikacionu ispravu.
+- Ako si državljanin EU, možeš pokazati ličnu kartu. Ako si iz zemlje van EU, pripremi pasoš ili proveri s domom koju drugu važeću ispravu možeš da pokažeš.
 - Daj domu ime, prezime, državljanstvo, EMŠO i podatak o važenju dokumenta o boravku.

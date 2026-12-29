@@ -45,8 +45,8 @@ Test prebere državljanstvo iz profila prijavljenega uporabnika in ga pošlje fu
 
 | Profil | Pričakovani postopki |
 | --- | --- |
-| Srbija (`RS`, `NON_EU`) | `prvo_dovoljenje`, `davcna_stevilka`, `prijava_zacasnega_prebivalisca`, `podaljsanje_dovoljenja` |
-| Hrvaška (`HR`, `EU`) | `davcna_stevilka`, `prijava_zacasnega_prebivalisca` |
+| Srbija (`RS`, `NON_EU`) | `prvo_dovoljenje`, `davcna_stevilka`, `prijava_zacasnega_prebivalisca`, `podaljsanje_dovoljenja`, `bank_account_nlb`, `bank_account_otp` |
+| Hrvaška (`HR`, `EU`) | `davcna_stevilka`, `prijava_zacasnega_prebivalisca`, `eu_residence_registration`, `bank_account_nlb`, `bank_account_otp` |
 
 Pri prvi izdaji dovoljenja test označi potni list (`passport`) kot pripravljen. Po ponovni prijavi poišče isti dokument na seznamu za podaljšanje in preveri `pripravljeno = true` v `uporabnik_dokumenti`. Stanje je vezano na uporabnika in dokument, zato je skupno obema postopkoma. Dvosmerno usklajevanje korakov in dokumentov testi preverijo z začasnimi povezanimi zapisi, ki jih po preizkusu odstranijo.
 

@@ -1,6 +1,6 @@
 ## actions | Kako predaješ DR-02?
 
-- Lično: ponesi potpisan DR-02, original pasoša ili lične karte i priloge.
+- Lično: ponesi potpisan DR-02, original identifikacione isprave koju si pripremio u prethodnom koraku i priloge.
 - Poštom: pošalji potpisan DR-02, kopiju identifikacione isprave i priloge.
 - Preko punomoćnika: daj mu DR-02, punomoćje, kopiju svoje isprave i priloge.
 

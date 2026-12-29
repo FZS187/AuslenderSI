@@ -36,7 +36,8 @@
       "edd5bd18762945bae881a79691204cdd45fd9c7e3c1fbd46236ac418599d3e89",
       "ec172d770e8c7c1476d5449e2ef1aa18edd6e99ce85a1331d652f205aca3dd32",
       "3e158da26fdabc7669f438906b0b02fd51dfc912cace9516428859792e9a660e",
-      "dfa5f0c89410b9c25b09599665f3b3a11a9352d6eab88af448d27a7bd81dc8bf",
+      "602f033c3948d619813ebafbf96573a8049304a558d734322d76aad16b48998f",
+      "513ebb39f53315a68f9bd6ad4399fcef35dc958e50bdf9b165b2d11f486f4bc6",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "29a17ee56b00a46a306fbf2d3283c56c8ad9d61f101f1e9f2bf2ba296c744de9",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -47,7 +48,7 @@
       "c2a251acf30258143b4261f785d3bc827b4028a4bc2672dca446d74d8e66b9fd"
     ],
     "steps/prepare-dr-02/conditions/national-identity-card": [
-      "662b4f5088764b5723d57cc0b2c4daac024adc74cc69d43624e9d05bc1ad49a1"
+      "d1047dee665cb71fd4e60c33955824bc75a74dec4660b4f34f450633e7ed27fb"
     ],
     "steps/prepare-dr-02/conditions/tax-number-power-of-attorney": [
       "79eb4579dab47f2e77efd8b86567b5f0e9da1e4ae333665247611ebfb34e1666"
@@ -73,7 +74,7 @@
     "steps/submit-dr-02/markdown": [
       "d5e6556827dc3e2511a83c64807a7801cf2ceb8e8e84bbc923c4022fa55b3653",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "40ca85b602db630359cf69fdde027428959c43bac61dd8a7a745f9c3819012b5",
+      "625a97b151a49c72e605de580aea0ebbb97b2f8df7fcf5ae2ee6e102b37f3ca5",
       "c9aead50d79ff7c0f29a3849858bde4bba4ac4774791a7df025427b75931e55a",
       "67c3e03e2ef95090d5d6dbb8d5a91f054bb6f90a355958f9a72bb8b249abe4c4",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -222,10 +223,10 @@
     "prepare-dr-02": {
       "title": "Complete form DR-02 and prepare the attachments",
       "summary": "Complete the application and prepare one identity document and evidence for the information you are reporting.",
-      "markdown": "## actions | What should you do?\n\n- Download form DR-02 from the checklist and fill it in clearly using block capitals.\n- Enter your personal details, permanent residential address and tax residence information.\n- If you have no registered place of residence in Slovenia, state the reason in the Razlog vpisa field.\n- Sign the form and prepare your passport or identity card and evidence for the information you are reporting.\n\n## warning | What should you watch for?\n\n- For your first registration, leave the Davčna številka field blank.\n- If an authorised representative submits the application, prepare a power of attorney as well.",
+      "markdown": "## actions | What should you do?\n\n- Download form DR-02 from the checklist and fill it in clearly using block capitals.\n- Enter your personal details, permanent residential address and tax residence information.\n- If you have no registered place of residence in Slovenia, state the reason in the Razlog vpisa field.\n- Sign the form and prepare one valid identity document and evidence for the information you are reporting.\n- If you are an EU citizen, you can prepare an identity card or passport. If you are from outside the EU, prepare a passport or check with FURS in advance whether it accepts your identity card.\n\n## warning | What should you watch for?\n\n- For your first registration, leave the Davčna številka field blank.\n- If an authorised representative submits the application, prepare a power of attorney as well.",
       "conditions": {
         "passport": "If you use a passport to identify yourself, the passport alone is sufficient. Bring the original if you apply in person, or prepare a copy if you apply by post or through an authorised representative.",
-        "national-identity-card": "If you use an identity card to identify yourself, the identity card alone is sufficient. Bring the original if you apply in person, or prepare a copy if you apply by post or through an authorised representative.",
+        "national-identity-card": "If you are an EU citizen, you can use a valid identity card. If you are from outside the EU, check with FURS whether it accepts your identity card. Bring the original if you apply in person, or prepare a copy if you apply by post or through an authorised representative.",
         "tax-number-power-of-attorney": "Attach it if an authorised representative applies on your behalf.",
         "study-admission": "If you report student or pupil status and FURS cannot obtain that information from official records, attach evidence of your status.",
         "foreign-tax-residency-certificate": "Attach it if you report foreign tax residence that FURS cannot verify through official channels.",
@@ -236,7 +237,7 @@
     "submit-dr-02": {
       "title": "Submit your application to FURS",
       "summary": "Submit form DR-02 and its attachments in person, by post or through an authorised representative.",
-      "markdown": "## actions | How do you submit form DR-02?\n\n- In person: bring form DR-02 signed, the original of your passport or identity card, and the supporting documents.\n- By post: send the signed form DR-02, a copy of your identity document and the attachments.\n- Through an authorised representative: give them form DR-02, the power of attorney, a copy of your identity document and the attachments.\n\n## location | Where do you submit the application?\n\n- Choose a FURS financial office, except the Generalni finančni urad and Posebni finančni urad.\n\n## fees | How much does it cost?\n\n- There is no administrative fee for the application."
+      "markdown": "## actions | How do you submit form DR-02?\n\n- In person: bring the signed DR-02 form, the original identity document you prepared in the previous step, and the supporting documents.\n- By post: send the signed form DR-02, a copy of your identity document and the attachments.\n- Through an authorised representative: give them form DR-02, the power of attorney, a copy of your identity document and the attachments.\n\n## location | Where do you submit the application?\n\n- Choose a FURS financial office, except the Generalni finančni urad and Posebni finančni urad.\n\n## fees | How much does it cost?\n\n- There is no administrative fee for the application."
     },
     "receive-tax-number": {
       "title": "Receive your tax number certificate",
