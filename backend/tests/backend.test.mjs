@@ -95,6 +95,21 @@ test('the published study permit has six Serbian steps and an ordered checklist'
   assert.equal(countries.filter((country) => country.clanica_eu).length, 27)
 })
 
+test('guests and signed-in users can read separate step summaries and instructions', async (t) => {
+  const { koraki: [step] } = await guide('prvo_dovoljenje')
+  const endpoint = table('koraki', { id: `eq.${step.id}`, select: 'opis,podroben_opis' })
+  const user = await account(t, 'step-details')
+  for (const token of [undefined, user.token]) {
+    const rows = ok(await api(endpoint, { token }), 'Read published step descriptions')
+    assert.equal(rows.length, 1)
+    const { opis, podroben_opis: details } = rows[0]
+    assert.ok(opis._meta.summary.sr.trim())
+    assert.notEqual(details.sr, opis._meta.summary.sr)
+    assert.equal(details.sr, step.opis.sr)
+    assert.equal('_meta' in details, false)
+  }
+})
+
 test('published procedures match Serbian and Croatian profiles in catalog order', async (t) => {
   const common = ['davcna_stevilka', 'prijava_zacasnega_prebivalisca']
   const nonEu = ['prvo_dovoljenje', ...common, 'podaljsanje_dovoljenja']

@@ -1,4 +1,6 @@
 import type { DocumentHint } from '../types/step'
+import type { Group } from '../types/process'
+import type { Json } from '../types/supabase'
 import { db, field, translated } from './common'
 import { enroll } from './processes'
 
@@ -10,25 +12,57 @@ export type DocumentItem = {
   office: string
   formUrl: string | null
   completedStepId: string | null
+  requirement: 'required' | 'conditional' | 'optional' | null
+  conditions: string[]
 }
 
 export type DocumentProgress = { prepared: boolean; validUntil: string | null }
 
-export async function fetchChecklist(processId: string, language: string): Promise<DocumentItem[]> {
+type ChecklistLink = {
+  obvezen: boolean
+  vloga: string
+  koraki: { ciljna_skupina: string; hints: Json | null } | null
+}
+
+// The same document may be required for one procedure and conditional for another.
+export function checklistRules(links: ChecklistLink[], slug: Json | undefined, group: Group, language: string) {
+  const conditions = new Set<string>()
+  let requirement: DocumentItem['requirement'] = null
+  for (const { obvezen, vloga, koraki } of links) {
+    if (!koraki || (koraki.ciljna_skupina !== 'ALL' && koraki.ciljna_skupina !== group) || vloga === 'dobijate') continue
+    const hint = typeof slug === 'string' && Array.isArray(koraki.hints)
+      ? koraki.hints.find(item => field(item, 'slug') === slug) : undefined
+    const rule = field(hint, 'requirement')
+    if (obvezen || rule === 'required') return { requirement: 'required' as const, conditions: [] }
+    if (rule === 'conditional' || (!rule && vloga === 'potreban')) {
+      requirement = 'conditional'
+      const condition = translated(field(hint, 'condition'), language)
+      if (condition) conditions.add(condition)
+    } else if (rule === 'optional' && !requirement) requirement = 'optional'
+  }
+  return { requirement, conditions: [...conditions] }
+}
+
+export async function fetchChecklist(processId: string, language: string, group: Group): Promise<DocumentItem[]> {
   const { data } = await db().from('postopek_dokumenti')
-    .select('dokument_id,polozaj_na_seznamu,dokumenti(id,naziv,kratek_opis,podroben_opis,pristojna_ustanova,obrazec_url,zakljuci_korak_id)')
+    .select(`
+      polozaj_na_seznamu,
+      dokumenti(id,naziv,kratek_opis,podroben_opis,pristojna_ustanova,obrazec_url,zakljuci_korak_id),
+      korak_dokumenti(obvezen,vloga,koraki(ciljna_skupina,hints:opis->_meta->documents))
+    `)
     .eq('postopek_id', processId)
     .not('polozaj_na_seznamu', 'is', null)
     .order('polozaj_na_seznamu')
     .throwOnError()
 
-  return data.flatMap(({ dokumenti }) => dokumenti ? [{
+  return data.flatMap(({ dokumenti, korak_dokumenti }) => dokumenti ? [{
+    ...checklistRules(korak_dokumenti, field(field(dokumenti.podroben_opis, '_meta'), 'slug'), group, language),
     id: dokumenti.id,
     title: translated(dokumenti.naziv, language),
     summary: translated(dokumenti.kratek_opis, language),
     description: translated(dokumenti.podroben_opis, language),
     office: translated(dokumenti.pristojna_ustanova, language),
-    formUrl: dokumenti.obrazec_url,
+    formUrl: safeFormUrl(dokumenti.obrazec_url),
     completedStepId: dokumenti.zakljuci_korak_id,
   }] : [])
 }

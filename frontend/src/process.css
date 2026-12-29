@@ -16,19 +16,19 @@
   pointer-events: none;
   position: absolute;
   z-index: -1;
-  inset: 205px -20px 0;
+  inset: 205px 0 0;
   background: radial-gradient(ellipse at 94% 22%, #d7e8ff80 0, transparent 37%),
     radial-gradient(ellipse at 7% 76%, #ffebed88 0, transparent 40%);
 }
 .process-detail-title-row { display: flex; align-items: center; gap: 12px; margin: 0 0 14px; min-height: 60px; }
 .process-back { width: 30px; height: 41px; flex: none; display: grid; place-items: center; border: 0; background: none; color: #1c4977; cursor: pointer; }
 .process-title-icon { width: 51px; height: 51px; flex: none; border-radius: 17px; background: #fee9e3; display: grid; place-items: center; color: #d65b42; box-shadow: 0 0 0 8px #fff0ec89; }
-.process-title { margin: 0; color: #102b55; font-size: clamp(17px, 4.7vw, 23px); line-height: 1.24; letter-spacing: -.45px; font-weight: 780; }
+.process-title { margin: 0; color: #102b55; line-height: 1.24; letter-spacing: -.45px; font-weight: 780; }
 .process-documents-cta {
   width: 100%; min-height: 53px; border: 0; border-radius: 15px; padding: 10px 15px;
   display: flex; align-items: center; gap: 12px; cursor: pointer;
   background: linear-gradient(105deg, #245b8e, #1d4776);
-  color: #fff; font: inherit; font-size: 15px; font-weight: 750;
+  color: #fff; font: inherit; font-size: var(--app-body); font-weight: 750;
   box-shadow: 0 7px 17px #245b8e2d;
   transition: filter .2s, transform .2s;
 }
@@ -40,15 +40,15 @@
 .process-roadmap-row--right { justify-content: flex-end; }
 .process-roadmap-row--left { justify-content: flex-start; }
 .process-roadmap-connector {
-  position: absolute; width: 100%; height: 60px; top: 51px; left: 0;
+  position: absolute; width: 100%; height: 60px; bottom: -25px; left: 0;
   overflow: visible; pointer-events: none; z-index: 0;
 }
 .process-roadmap-connector path { fill: none; stroke: #bdc9d9; stroke-width: 1.5; stroke-dasharray: 4.5 4; stroke-linecap: round; vector-effect: non-scaling-stroke; }
 .process-roadmap-connector--done path { stroke: #2fa66a; stroke-width: 2; stroke-dasharray: none; }
 .process-step {
-  position: relative; z-index: 1; width: 79%; min-height: 67px;
+  position: relative; z-index: 1; width: 91%; min-height: 67px;
   display: flex; align-items: center; gap: 10px; padding: 9px 10px;
-  border: 1px solid #dfe4eb; border-radius: 999px; background: #f0f2f7e8;
+  border: 1px solid #dfe4eb; border-radius: 32px; background: #f0f2f7e8;
   box-shadow: 0 4px 8px #174b6d0b;
   color: #163658; text-align: left; font: inherit;
   transition: transform .18s, border-color .18s;
@@ -64,25 +64,25 @@
 .process-step-toggle:hover { background: #ffffff70; }
 .process-step-toggle:disabled { opacity: .6; cursor: progress; }
 .process-step-text { min-width: 0; flex: 1; display: flex; flex-direction: column; gap: 2px; }
-.process-step-text strong { font-size: 14px; letter-spacing: -.15px; line-height: 1.2; }
-.process-step-text span { font-size: 12px; font-weight: 470; line-height: 1.25; }
+
+.process-step-text strong { font-size: var(--app-step); font-weight: 750; line-height: 1.35; overflow-wrap: anywhere; }
+.process-step-text span { font-size: var(--app-support); font-weight: 470; line-height: 1.25; }
 .process-step-status { flex: 0 0 20px; width: 20px; height: 20px; border: 1.5px solid #aeb8c7; border-radius: 50%; background: #ffffff9b; display: grid; place-items: center; }
 .process-step--current .process-step-status { border-color: #f17e6b; }
 .process-step--done .process-step-status { border-color: #2eae65; color: white; background: #2eae65; }
-.process-saving-note { font-size: 13px; color: #55708d; text-align: center; margin: 12px 0 0; }
-.process-error { color: #b2332e; background: #fff0ee; padding: 10px; border-radius: 10px; font-size: 12px; }
-.process-loading { font-size: 14px; color: #647a95; text-align: center; padding: 45px 10px; }
+.process-saving-note { font-size: var(--app-support); color: #55708d; text-align: center; margin: 12px 0 0; }
+.process-error { color: #b2332e; background: #fff0ee; padding: 10px; border-radius: 10px; font-size: var(--app-body); }
+.process-loading { font-size: var(--app-body); color: #647a95; text-align: center; padding: 45px 10px; }
 .process-modal-action { width: 100%; border: 0; border-radius: 13px; padding: 13px 15px; background: #245b8e; color: white; font: inherit; font-weight: 750; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 9px; }
 .process-modal-action:disabled { opacity: .65; cursor: progress; }
 .process-back:focus-visible, .process-documents-cta:focus-visible, .process-step-open:focus-visible, .process-step-toggle:focus-visible, .step-dialog :focus-visible { outline: 3px solid #80b9fc; outline-offset: 3px; }
 @media (max-width: 375px) {
   .process-detail { padding-inline: 14px; }
-  .process-step { width: 82%; min-height: 68px; gap: 8px; }
+  .process-step { width: 96%; min-height: 68px; gap: 8px; }
   .process-step-symbol { width: 40px; height: 40px; }
   .process-step-open { gap: 8px; }
   .process-step-toggle { flex-basis: 36px; width: 36px; margin-right: -5px; }
-  .process-step-text strong { font-size: 13px; }
-  .process-step-text span { font-size: 11px; }
+
   .process-roadmap-row { min-height: 79px; }
   .process-detail-title-row { gap: 8px; }
   .process-title-icon { width: 44px; height: 44px; }
@@ -95,10 +95,9 @@
   .home-shell--process .home-hero { flex-basis: 120px; }
 }
 
-.process-required-tag { background: #eaf3ff; border-radius: 9px; color: #295e8b; padding: 5px 8px; font-size: 11px; font-weight: 700; }
+.process-required-tag { background: #eaf3ff; border-radius: 9px; color: #295e8b; padding: 5px 8px; font-size: var(--app-support); font-weight: 700; }
 
-/* One meaningful step title per card; movement is animated in the React layout effect. */
-.process-step-text strong { font-size: 13px; line-height: 1.33; overflow-wrap: anywhere; }
+
 .process-roadmap-row { padding-bottom: 14px; will-change: transform; }
 @media (prefers-reduced-motion: reduce) { .process-roadmap-row { will-change: auto; } }
 
@@ -121,7 +120,7 @@
 
 /* Keep the Ljubljana skyline visible while leaving the blue header compact. */
 .home-shell--process .home-hero {
-  flex: 0 0 157px;
+  flex: 0 0 115px;
   background-position: center 48%;
   -webkit-mask-image: linear-gradient(#000 0%, #000 85%, transparent 100%);
   mask-image: linear-gradient(#000 0%, #000 85%, transparent 100%);
@@ -148,7 +147,7 @@
   backdrop-filter: none;
 }
 .process-back { background: #e9f2ff; border-radius: 12px; width: 40px; min-height: 42px; }
-.process-title { overflow-wrap: anywhere; flex: 1; min-width: 0; font-size: clamp(16px, 4.7vw, 21px); }
+.process-title { overflow-wrap: anywhere; flex: 1; min-width: 0; font-size: 1.25rem; }
 .process-documents-cta { margin-bottom: 0; }
 .process-steps-scroll {
   flex: 1 1 auto;
@@ -167,7 +166,7 @@
 }
 .guide-notice {
   color: #355a7e; background: #eaf3ff; border-radius: 12px;
-  padding: 9px 12px; font-size: 14px; margin-bottom: 12px;
+  padding: 9px 12px; font-size: var(--app-body); margin-bottom: 12px;
 }
 .step-dialog {
   position: fixed; inset: 0; margin: auto;
@@ -179,13 +178,13 @@
 .step-dialog::backdrop { background: #0b274b99; }
 .step-panel {
   display: flex; flex-direction: column; max-height: calc(100dvh - 40px);
-  font-size: 16px; line-height: 1.55; overflow-wrap: anywhere;
+  font-size: var(--app-step); line-height: 1.55; overflow-wrap: anywhere;
 }
 .step-bar {
   display: flex; align-items: flex-start; gap: 12px; padding: 16px var(--gutter) 14px;
   border-bottom: 1px solid #dfe8f3;
 }
-.step-bar h2 { flex: 1; min-width: 0; font-size: clamp(19px, 5.3vw, 23px); line-height: 1.26; font-weight: 750; margin-block: 5px; letter-spacing: -.35px; }
+.step-bar h2 { flex: 1; min-width: 0; font-size: 1.4375rem; line-height: 1.26; font-weight: 750; margin-block: 5px; letter-spacing: -.35px; }
 .step-bar button {
   flex: none; width: 44px; height: 44px; display: grid; place-items: center;
   background: #edf3fa; border-radius: 50%; cursor: pointer;
@@ -193,7 +192,7 @@
 .step-body { min-height: 0; padding: 16px var(--gutter) 22px; overflow-y: auto; overscroll-behavior: contain; }
 .step-body:focus-visible { outline-offset: -3px; }
 .step-summary { font-weight: 550; margin-bottom: 8px; }
-.step-dialog .process-required-tag { display: inline-block; font-size: 13px; }
+.step-dialog .process-required-tag { display: inline-block; }
 .guide-topics { margin-top: 18px; border: 1px solid #d7e3f0; border-radius: 16px; }
 .guide-topics details + details { border-top: 1px solid #d7e3f0; }
 .guide-topics summary {
@@ -210,7 +209,7 @@
 .guide-topics .guide-markdown { padding: 0 15px 15px; }
 .guide-markdown { color: #304968; }
 .guide-markdown :is(p, ul, ol, blockquote, pre) { margin: .7em 0; }
-.guide-markdown :is(h1,h2,h3,h4,h5,h6), .step-body h3 { font-weight: 720; font-size: 18px; color: #102b55; line-height: 1.35; margin: 1.1em 0 .45em; }
+.guide-markdown :is(h1,h2,h3,h4,h5,h6), .step-body h3 { font-weight: 720; font-size: 1.25rem; color: #102b55; line-height: 1.35; margin: 1.1em 0 .45em; }
 .guide-markdown ul { list-style: disc; }
 .guide-markdown ol { list-style: decimal; }
 .guide-markdown :is(ul,ol) { padding-inline-start: 1.25em; }
@@ -222,10 +221,10 @@
 .step-doc { border-bottom: 1px solid #dfe8f3; padding-block: 6px 10px; }
 .step-doc label { display: flex; cursor: pointer; gap: 12px; align-items: flex-start; padding-top: 8px; min-height: 44px; font-weight: 620; }
 .step-doc input { flex: none; width: 21px; height: 21px; margin-top: 2px; accent-color: #207450; }
-.step-doc p, .step-doc small { margin-left: 33px; color: #425975; font-size: 15px; }
-.step-doc small { display: block; font-size: 14px; font-weight: 650; color: #875112; }
+.step-doc p, .step-doc small { margin-left: 33px; color: #425975; font-size: var(--app-body); }
+.step-doc small { display: block; font-weight: 650; color: #875112; }
 .step-doc .step-doc-required { color: #355a7e; }
-.step-download { display: inline-flex; gap: 8px; align-items: center; margin: 6px 0 0 33px; padding: 10px 12px; min-height: 44px; background: #eaf3ff; color: #1a538b; font-size: 15px; font-weight: 680; border-radius: 12px; }
+.step-download { display: inline-flex; gap: 8px; align-items: center; margin: 6px 0 0 33px; max-width: calc(100% - 33px); padding: 10px 12px; min-height: 44px; background: #eaf3ff; color: #1a538b; font-size: var(--app-body); font-weight: 680; border-radius: 12px; }
 .step-download svg { flex: none; }
 .step-sources a { display: block; min-height: 44px; padding-block: 9px; }
 .step-panel footer { padding: 12px var(--gutter) max(14px, env(safe-area-inset-bottom)); border-top: 1px solid #dfe8f3; }
@@ -233,4 +232,15 @@
 
 @media (max-height: 680px) {
   .home-shell--process .home-hero { flex-basis: 87px; }
+}
+
+/* At large text sizes the title and actions may need the entire viewport. */
+@container (max-width: 18em) {
+  .process-detail { overflow-y: auto; }
+  .process-steps-scroll { flex: none; overflow: visible; }
+  .process-step { width: 100%; border-radius: 22px; }
+  .process-step-symbol { display: none; }
+  .step-panel { display: block; overflow-y: auto; }
+  .step-bar h2 { font-size: 1.25rem; }
+  .step-body { overflow: visible; }
 }

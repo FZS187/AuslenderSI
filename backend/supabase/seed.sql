@@ -725,10 +725,18 @@ begin
     for step in select * from jsonb_to_recordset(content->'steps')
         as data(id uuid, naziv jsonb, opis jsonb, vrstni_red integer, ciljna_skupina text)
     loop
-        insert into public.koraki as k (id, postopek_id, naziv, opis, vrstni_red, ciljna_skupina)
-        values (step.id, process_id, step.naziv, step.opis, step.vrstni_red, step.ciljna_skupina)
+        -- The validated opis contains localized Markdown and one metadata object.
+        insert into public.koraki as k (id, postopek_id, naziv, opis, podroben_opis, vrstni_red, ciljna_skupina)
+        values (step.id, process_id, step.naziv, step.opis, step.opis - '_meta', step.vrstni_red, step.ciljna_skupina)
         on conflict (id) do update
-            set naziv = k.naziv || excluded.naziv, opis = k.opis || excluded.opis,
+            set naziv = k.naziv || excluded.naziv,
+                -- A shallow merge would lose summaries and sections in languages omitted by this import.
+                opis = k.opis || excluded.opis || jsonb_build_object('_meta',
+                    coalesce(k.opis->'_meta', '{}') || (excluded.opis->'_meta') || jsonb_build_object(
+                        'summary', coalesce(k.opis#>'{_meta,summary}', '{}') || (excluded.opis#>'{_meta,summary}'),
+                        'sections', coalesce(k.opis#>'{_meta,sections}', '{}') || (excluded.opis#>'{_meta,sections}')
+                    )),
+                podroben_opis = k.podroben_opis || excluded.podroben_opis,
                 vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina
             where k.postopek_id = process_id;
         if not found then
@@ -1570,10 +1578,18 @@ begin
     for step in select * from jsonb_to_recordset(content->'steps')
         as data(id uuid, naziv jsonb, opis jsonb, vrstni_red integer, ciljna_skupina text)
     loop
-        insert into public.koraki as k (id, postopek_id, naziv, opis, vrstni_red, ciljna_skupina)
-        values (step.id, process_id, step.naziv, step.opis, step.vrstni_red, step.ciljna_skupina)
+        -- The validated opis contains localized Markdown and one metadata object.
+        insert into public.koraki as k (id, postopek_id, naziv, opis, podroben_opis, vrstni_red, ciljna_skupina)
+        values (step.id, process_id, step.naziv, step.opis, step.opis - '_meta', step.vrstni_red, step.ciljna_skupina)
         on conflict (id) do update
-            set naziv = k.naziv || excluded.naziv, opis = k.opis || excluded.opis,
+            set naziv = k.naziv || excluded.naziv,
+                -- A shallow merge would lose summaries and sections in languages omitted by this import.
+                opis = k.opis || excluded.opis || jsonb_build_object('_meta',
+                    coalesce(k.opis->'_meta', '{}') || (excluded.opis->'_meta') || jsonb_build_object(
+                        'summary', coalesce(k.opis#>'{_meta,summary}', '{}') || (excluded.opis#>'{_meta,summary}'),
+                        'sections', coalesce(k.opis#>'{_meta,sections}', '{}') || (excluded.opis#>'{_meta,sections}')
+                    )),
+                podroben_opis = k.podroben_opis || excluded.podroben_opis,
                 vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina
             where k.postopek_id = process_id;
         if not found then
@@ -2202,10 +2218,18 @@ begin
     for step in select * from jsonb_to_recordset(content->'steps')
         as data(id uuid, naziv jsonb, opis jsonb, vrstni_red integer, ciljna_skupina text)
     loop
-        insert into public.koraki as k (id, postopek_id, naziv, opis, vrstni_red, ciljna_skupina)
-        values (step.id, process_id, step.naziv, step.opis, step.vrstni_red, step.ciljna_skupina)
+        -- The validated opis contains localized Markdown and one metadata object.
+        insert into public.koraki as k (id, postopek_id, naziv, opis, podroben_opis, vrstni_red, ciljna_skupina)
+        values (step.id, process_id, step.naziv, step.opis, step.opis - '_meta', step.vrstni_red, step.ciljna_skupina)
         on conflict (id) do update
-            set naziv = k.naziv || excluded.naziv, opis = k.opis || excluded.opis,
+            set naziv = k.naziv || excluded.naziv,
+                -- A shallow merge would lose summaries and sections in languages omitted by this import.
+                opis = k.opis || excluded.opis || jsonb_build_object('_meta',
+                    coalesce(k.opis->'_meta', '{}') || (excluded.opis->'_meta') || jsonb_build_object(
+                        'summary', coalesce(k.opis#>'{_meta,summary}', '{}') || (excluded.opis#>'{_meta,summary}'),
+                        'sections', coalesce(k.opis#>'{_meta,sections}', '{}') || (excluded.opis#>'{_meta,sections}')
+                    )),
+                podroben_opis = k.podroben_opis || excluded.podroben_opis,
                 vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina
             where k.postopek_id = process_id;
         if not found then
@@ -2726,10 +2750,18 @@ begin
     for step in select * from jsonb_to_recordset(content->'steps')
         as data(id uuid, naziv jsonb, opis jsonb, vrstni_red integer, ciljna_skupina text)
     loop
-        insert into public.koraki as k (id, postopek_id, naziv, opis, vrstni_red, ciljna_skupina)
-        values (step.id, process_id, step.naziv, step.opis, step.vrstni_red, step.ciljna_skupina)
+        -- The validated opis contains localized Markdown and one metadata object.
+        insert into public.koraki as k (id, postopek_id, naziv, opis, podroben_opis, vrstni_red, ciljna_skupina)
+        values (step.id, process_id, step.naziv, step.opis, step.opis - '_meta', step.vrstni_red, step.ciljna_skupina)
         on conflict (id) do update
-            set naziv = k.naziv || excluded.naziv, opis = k.opis || excluded.opis,
+            set naziv = k.naziv || excluded.naziv,
+                -- A shallow merge would lose summaries and sections in languages omitted by this import.
+                opis = k.opis || excluded.opis || jsonb_build_object('_meta',
+                    coalesce(k.opis->'_meta', '{}') || (excluded.opis->'_meta') || jsonb_build_object(
+                        'summary', coalesce(k.opis#>'{_meta,summary}', '{}') || (excluded.opis#>'{_meta,summary}'),
+                        'sections', coalesce(k.opis#>'{_meta,sections}', '{}') || (excluded.opis#>'{_meta,sections}')
+                    )),
+                podroben_opis = k.podroben_opis || excluded.podroben_opis,
                 vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina
             where k.postopek_id = process_id;
         if not found then
