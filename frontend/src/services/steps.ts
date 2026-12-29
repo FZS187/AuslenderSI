@@ -1,80 +1,85 @@
 import type { Proces } from '../types/process'
-import type { ProcesKorak, Topic } from '../types/step'
-import { contentLanguage, db, field, localized, translated } from './common'
+import type { StepDetail, StepOverview, Topic } from '../types/step'
+import type { Json } from '../types/supabase'
+import { db, field } from './common'
+import { cachedGuide } from './guideCache'
 
-export async function fetchProcessSteps(
-  process: Pick<Proces, 'id' | 'group'>,
-  lang: string,
-): Promise<ProcesKorak[]> {
-  const { data } = await db()
-    .from('koraki')
-    // Selecting all step columns also works before podroben_opis is deployed.
-    .select('*')
-    .eq('postopek_id', process.id)
-    .in('ciljna_skupina', ['ALL', process.group])
-    .order('vrstni_red')
-    .throwOnError()
-  return data.map((row) => {
-    const meta = field(row.opis, '_meta')
-    const required = field(meta, 'required')
-    const description = localized(row.podroben_opis, lang, row.opis)
-    const summaries = field(meta, 'summary')
-    const requestedSummary = field(summaries, contentLanguage(lang))
-    const allSections = field(meta, 'sections')
-    // Some older guides have sections only. New Markdown must override stale sections.
-    const language = description.text ? description.code
-      : [contentLanguage(lang), 'sl', 'en', 'sr'].find(code => {
-          const entries = field(allSections, code)
-          return Array.isArray(entries) && entries.length > 0
-        }) ?? description.code
-    const sections = !description.text || description.text === field(row.opis, language)
-      ? field(allSections, language)
-      : undefined
-    const documents = field(meta, 'documents')
-    const sources = field(meta, 'sources')
-    // Never hide part of a guide if its structured representation is incomplete.
-    const topics = Array.isArray(sections) ? sections.flatMap<Topic>(section => {
-      const title = field(section, 'title')
-      if (typeof title !== 'string' || !title.trim()) return []
-      const items = field(section, 'items')
-      if (Array.isArray(items) && items.length &&
-          items.every((item): item is string => typeof item === 'string' && Boolean(item.trim()))) {
-        return [{ title, items }]
-      }
-      const markdown = field(section, 'markdown')
-      return typeof markdown === 'string' && markdown.trim() ? [{ title, markdown }] : []
-    }) : []
-    return {
+type GuideProcess = Pick<Proces, 'id' | 'group'>
+
+export function fetchProcessStepOverview(process: GuideProcess, language: string): Promise<StepOverview[]> {
+  return cachedGuide(['overview', process.id, process.group, language], async () => {
+    const { data } = await db().rpc('get_process_step_overview', {
+      procedure_id: process.id,
+      target_group: process.group,
+      requested_language: language,
+    }).throwOnError()
+    return data.map(row => ({
       korak_id: row.id,
-      obavezan: typeof required === 'boolean' ? required : undefined,
+      obavezan: row.obvezen ?? undefined,
       korak: {
-        slug: String(field(meta, 'slug') ?? ''),
-        naziv: translated(row.naziv, lang),
-        kratak_opis: typeof requestedSummary === 'string' && requestedSummary.trim()
-          ? requestedSummary : translated(summaries, language),
-        detaljan_opis: description.text,
-        language,
-        sections: Array.isArray(sections) && sections.length === topics.length ? topics : [],
-        documents: Array.isArray(documents) ? documents.flatMap(document => {
-          const slug = field(document, 'slug')
-          const requirement = field(document, 'requirement')
-          const condition = translated(field(document, 'condition'), lang)
-          return typeof slug === 'string' && typeof requirement === 'string' ? [{ slug, requirement, condition }] : []
-        }) : [],
-        sources: Array.isArray(sources)
-          ? sources.flatMap((source) => {
-              const url = field(source, 'url')
-              return typeof url === 'string' && url.startsWith('https://')
-                ? [{ url, title: String(field(source, 'title') ?? url) }]
-                : []
-            })
-          : [],
+        slug: row.slug,
+        naziv: row.naziv,
+        kratak_opis: row.povzetek,
+        language: row.jezik,
       },
+    }))
+  })
+}
+
+function parseSections(sections: Json): Topic[] {
+  if (!Array.isArray(sections)) return []
+  const topics = sections.flatMap<Topic>(section => {
+    const title = field(section, 'title')
+    if (typeof title !== 'string' || !title.trim()) return []
+    const items = field(section, 'items')
+    if (Array.isArray(items) && items.length &&
+        items.every((item): item is string => typeof item === 'string' && Boolean(item.trim()))) {
+      return [{ title, items }]
+    }
+    const markdown = field(section, 'markdown')
+    return typeof markdown === 'string' && markdown.trim() ? [{ title, markdown }] : []
+  })
+  // Fall back to the full Markdown if structured sections would omit instructions.
+  return sections.length === topics.length ? topics : []
+}
+
+export function fetchProcessStepDetail(
+  process: GuideProcess,
+  stepId: string,
+  language: string,
+): Promise<StepDetail> {
+  return cachedGuide(['detail', process.id, process.group, language, stepId], async () => {
+    const { data } = await db().rpc('get_process_step_detail', {
+      procedure_id: process.id,
+      step_id: stepId,
+      target_group: process.group,
+      requested_language: language,
+    }).throwOnError()
+    const [row] = data
+    if (data.length !== 1 || row.id !== stepId) throw new Error('Expected details for the requested step')
+    return {
+      detaljan_opis: row.podroben_opis,
+      language: row.jezik,
+      sections: parseSections(row.sekcije),
+      documents: Array.isArray(row.dokumenti) ? row.dokumenti.flatMap(document => {
+        const slug = field(document, 'slug')
+        const requirement = field(document, 'requirement')
+        const condition = field(document, 'condition')
+        return typeof slug === 'string' && typeof requirement === 'string'
+          ? [{ slug, requirement, condition: typeof condition === 'string' ? condition : '' }]
+          : []
+      }) : [],
+      sources: Array.isArray(row.viri) ? row.viri.flatMap(source => {
+        const url = field(source, 'url')
+        return typeof url === 'string' && url.startsWith('https://')
+          ? [{ url, title: String(field(source, 'title') ?? url) }]
+          : []
+      }) : [],
     }
   })
 }
 
-export async function fetchCompletedStepIds(user: string, steps: ProcesKorak[]) {
+export async function fetchCompletedStepIds(user: string, steps: StepOverview[]) {
   if (!steps.length) return []
   const { data } = await db()
     .from('uporabnik_koraki')

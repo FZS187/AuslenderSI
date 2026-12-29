@@ -1,65 +1,59 @@
-import { reportFailure, type Operation } from '../lib/diagnostics'
+import { reportFailure } from '../lib/diagnostics'
 import { useEffect, useState } from 'react'
-import { fetchDocumentProgress, fetchStepDocuments, saveDocumentProgress } from '../services/documents'
+import { useDocumentProgress } from '../hooks/useDocumentProgress'
+import { fetchStepDocuments, saveDocumentProgress } from '../services/documents'
+import type { Group } from '../types/process'
 import type { ProcesKorak } from '../types/step'
 import { guideLabels } from './guideLabels'
 
 type Props = {
   row: ProcesKorak
   processId: string
+  group: Group
+  progressRevision: number
   userId: string | null
   language: keyof typeof guideLabels
   text: { documents: string; loading: string; error: string }
   busy: boolean
   onLogin: () => void
   onSaving: (id: string | null) => void
-  onProgress: () => Promise<void>
+  onProgressChanged: () => void
 }
 
-export default function StepDocuments({ row, processId, userId, language, text, busy, onLogin, onSaving, onProgress }: Props) {
+export default function StepDocuments({ row, processId, group, progressRevision, userId, language, text, busy, onLogin, onSaving, onProgressChanged }: Props) {
   const labels = guideLabels[language]
   const [items, setItems] = useState<Awaited<ReturnType<typeof fetchStepDocuments>>>([])
-  const [checked, setChecked] = useState(new Set<string>())
+  const { progress, pending, loading, failed, refresh, markSaved } = useDocumentProgress('StepDocuments', items, userId, progressRevision)
   const [state, setState] = useState<'loading' | 'ready' | 'error'>('loading')
   const [revision, setRevision] = useState(0)
   const [saveError, setSaveError] = useState(false)
 
   useEffect(() => {
     let active = true
-    let operation: Operation = 'load documents'
-    async function load() {
-      const docs = await fetchStepDocuments(processId, row.korak_id, language, row.korak.documents)
-      operation = 'load document progress'
-      const progress = userId ? await fetchDocumentProgress(userId, docs.map(doc => doc.id)) : null
+    void fetchStepDocuments(processId, row.korak_id, language, row.korak.documents, group).then(docs => {
       if (!active) return
       setItems(docs)
-      setChecked(new Set(docs.filter(doc => progress?.get(doc.id)?.prepared).map(doc => doc.id)))
       setState('ready')
-    }
-    void load().catch(error => {
+    }).catch(error => {
       if (!active) return
-      reportFailure('StepDocuments', operation, error)
+      reportFailure('StepDocuments', 'load documents', error)
       setState('error')
     })
     return () => { active = false }
-  }, [processId, row, userId, language, revision])
+  }, [processId, row.korak_id, row.korak.documents, group, language, revision])
 
   async function toggle(id: string) {
     if (!userId) return onLogin()
-    if (busy) return
-    const next = new Set(checked)
-    if (next.has(id)) next.delete(id)
-    else next.add(id)
+    if (busy || pending || failed) return
+    const next = !progress.get(id)?.prepared
     onSaving(id)
     setSaveError(false)
-    let operation: Operation = 'save document progress'
     try {
-      await saveDocumentProgress(userId, processId, id, next.has(id))
-      setChecked(next)
-      operation = 'load step progress'
-      await onProgress()
+      await saveDocumentProgress(userId, processId, id, next)
+      markSaved(id, next)
+      onProgressChanged()
     } catch (error) {
-      reportFailure('StepDocuments', operation, error)
+      reportFailure('StepDocuments', 'save document progress', error)
       setSaveError(true)
     } finally {
       onSaving(null)
@@ -72,9 +66,11 @@ export default function StepDocuments({ row, processId, userId, language, text, 
   if (!items.length) return null
   return <section className="step-docs">
     <h3>{text.documents}</h3>
+    {loading && <p role="status">{text.loading}</p>}
+    {failed && <p role="alert">{labels.failure} <button type="button" className="home-action" onClick={refresh}>{labels.retry}</button></p>}
     {items.map(item => <div className="step-doc" key={item.id}>
       <label>
-        <input type="checkbox" checked={checked.has(item.id)} disabled={busy} onChange={() => void toggle(item.id)} />
+        <input type="checkbox" checked={Boolean(progress.get(item.id)?.prepared)} disabled={busy || pending || failed} onChange={() => void toggle(item.id)} />
         <span>{item.title}</span>
       </label>
       {item.result && <small>{labels.result}</small>}

@@ -137,6 +137,8 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
   const [group, setGroup] = useState<Group>('NON_EU')
   const [catalogError, setCatalogError] = useState(false)
   const [revision, setRevision] = useState(0)
+  const [progressRevision, setProgressRevision] = useState(0)
+  const refreshProgress = () => setProgressRevision(n => n + 1)
   const retry = () => setRevision(n => n + 1)
   const [details, setDetails] = useState<{ id: string; title: string }[]>([])
   const [detailError, setDetailError] = useState(false)
@@ -145,6 +147,8 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
   const [myError, setMyError] = useState(false)
   const text = labels[language]
   const processId = selectedProcess?.id
+
+  const guideKey = [userId, processId, group, language].join(':')
 
   // Main area is one shared scroll container: entering another screen starts at its top.
   useEffect(() => { if (mainScrollRef.current) mainScrollRef.current.scrollTop = 0 }, [section, processId])
@@ -170,8 +174,10 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
     return () => { mounted = false }
   }, [access, language, revision])
 
+  // Saving a document can enroll its owner even when the guide was opened from Home.
+  const needsMyProcedures = section === 'my' || progressRevision > 0 || (processOrigin === 'my' && Boolean(processId))
   useEffect(() => {
-    if (!userId || (section !== 'my' && !(processOrigin === 'my' && processId))) return
+    if (!userId || !needsMyProcedures) return
     const owner = userId
     let mounted = true
     async function load() {
@@ -187,7 +193,7 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
     })
       .finally(() => { if (mounted) setMyLoading(false) })
     return () => { mounted = false }
-  }, [userId, section, processOrigin, processId, language, group, revision])
+  }, [userId, needsMyProcedures, language, group, revision, progressRevision])
 
   const current = (processOrigin === 'my' ? started : processes)
     .find(row => row.id === selectedProcess?.id) ?? selectedProcess
@@ -291,6 +297,9 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
 
         <Suspense fallback={<p role="status" className="home-state">{text.loading}</p>}>
           {section === 'process' && current && <ProcessPage
+            key={guideKey}
+            progressRevision={progressRevision}
+            onProgressChanged={refreshProgress}
             process={current}
             userId={userId}
             language={language}
@@ -301,13 +310,14 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
           />}
 
           {section === 'documents' && current && <DocumentsPage
-            key={current.id}
+            key={guideKey}
             process={current}
             language={language}
             userId={access === 'authenticated' ? userId : null}
             onBack={() => setSection('process')}
             onRequireLogin={onRequireLogin}
-            onProgressChanged={retry}
+            progressRevision={progressRevision}
+            onProgressChanged={refreshProgress}
           />}
         </Suspense>
       </div>
