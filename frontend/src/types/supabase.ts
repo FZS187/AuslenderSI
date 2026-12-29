@@ -148,6 +148,7 @@ export type Database = {
           opis: NonNullable<Json>
           podroben_opis: NonNullable<Json>
           postopek_id: string
+          ustanova_id: string | null
           vrstni_red: number
         }
         ComputedFields: never
@@ -158,6 +159,7 @@ export type Database = {
           opis: NonNullable<Json>
           podroben_opis?: NonNullable<Json>
           postopek_id: string
+          ustanova_id?: string | null
           vrstni_red: number
         }
         Update: {
@@ -167,6 +169,7 @@ export type Database = {
           opis?: NonNullable<Json>
           podroben_opis?: NonNullable<Json>
           postopek_id?: string
+          ustanova_id?: string | null
           vrstni_red?: number
         }
         Relationships: [
@@ -175,6 +178,13 @@ export type Database = {
             columns: ['postopek_id']
             isOneToOne: false
             referencedRelation: 'postopki'
+            referencedColumns: ['id']
+          },
+          {
+            foreignKeyName: 'koraki_ustanova_id_fkey'
+            columns: ['ustanova_id']
+            isOneToOne: false
+            referencedRelation: 'ustanove'
             referencedColumns: ['id']
           },
         ]
@@ -278,6 +288,40 @@ export type Database = {
             columns: ['postopek_id']
             isOneToOne: false
             referencedRelation: 'postopki'
+            referencedColumns: ['id']
+          },
+        ]
+      }
+      postopek_ustanove: {
+        Row: {
+          postopek_id: string
+          ustanova_id: string
+          vrstni_red: number
+        }
+        ComputedFields: never
+        Insert: {
+          postopek_id: string
+          ustanova_id: string
+          vrstni_red?: number
+        }
+        Update: {
+          postopek_id?: string
+          ustanova_id?: string
+          vrstni_red?: number
+        }
+        Relationships: [
+          {
+            foreignKeyName: 'postopek_ustanove_postopek_id_fkey'
+            columns: ['postopek_id']
+            isOneToOne: false
+            referencedRelation: 'postopki'
+            referencedColumns: ['id']
+          },
+          {
+            foreignKeyName: 'postopek_ustanove_ustanova_id_fkey'
+            columns: ['ustanova_id']
+            isOneToOne: false
+            referencedRelation: 'ustanove'
             referencedColumns: ['id']
           },
         ]
@@ -483,6 +527,34 @@ export type Database = {
           },
         ]
       }
+      ustanove: {
+        Row: {
+          id: string
+          ikona: string | null
+          koda: string
+          naziv: NonNullable<Json>
+          opis: NonNullable<Json>
+          vrstni_red: number
+        }
+        ComputedFields: never
+        Insert: {
+          id?: string
+          ikona?: string | null
+          koda: string
+          naziv: NonNullable<Json>
+          opis?: NonNullable<Json>
+          vrstni_red?: number
+        }
+        Update: {
+          id?: string
+          ikona?: string | null
+          koda?: string
+          naziv?: NonNullable<Json>
+          opis?: NonNullable<Json>
+          vrstni_red?: number
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
@@ -521,7 +593,7 @@ export type Database = {
         }[]
       }
       katalog_postopkov: {
-        Args: { drzavljanstvo?: string; skupina?: string }
+        Args: { drzavljanstvo?: string; skupina?: string; ustanova?: string }
         Returns: {
           aktiven: boolean
           ciljna_skupina: string

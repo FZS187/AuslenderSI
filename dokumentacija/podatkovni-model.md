@@ -8,6 +8,9 @@ erDiagram
     drzave o|--o{ uporabniki : drzavljanstvo
     drzave o|--o{ postopki : omejitev
     postopki ||--o{ koraki : vsebuje
+    postopki ||--o{ postopek_ustanove : pristojnost
+    ustanove ||--o{ postopek_ustanove : pokriva
+    ustanove o|--o{ koraki : pristojna_ustanova
     postopki ||--o{ postopek_dokumenti : kontrolni_seznam
     dokumenti ||--o{ postopek_dokumenti : uporablja
     postopek_dokumenti ||--o{ korak_dokumenti : uporablja
@@ -34,9 +37,11 @@ Javni katalog je dostopen vlogama `anon` in `authenticated`. RLS omeji profil, p
 
 ## Postopki, koraki in dokumenti
 
-- `postopki.ciljna_skupina` je `ALL`, `EU` ali `NON_EU`. `drzava_koda` po potrebi omeji vodič na določeno državo. `katalog_postopkov(drzavljanstvo, skupina)` vrne ustrezne aktivne vodiče. Za prvo študentsko dovoljenje je v katalogu vodič za državljane Srbije.
-- `koraki.postopek_id` povezuje korak s postopkom, `vrstni_red` pa določa njegov položaj. `naziv` in `opis` sta večjezični polji JSONB.
-- `dokumenti` vsebuje en zapis za isti dokument. `postopek_dokumenti` povezuje dokument s postopkom. Izpolnjen `polozaj_na_seznamu` dokument uvrsti na glavni seznam za predajo, zaporedje pa je enolično znotraj postopka.
+- `postopki.ciljna_skupina` je `ALL`, `EU` ali `NON_EU`. `drzava_koda` po potrebi omeji vodič na določeno državo. `katalog_postopkov(drzavljanstvo, skupina, ustanova)` vrne ustrezne aktivne vodiče in po potrebi filtrira po kodi ustanove (`ustanove.koda`). Za prvo študentsko dovoljenje je v katalogu vodič za državljane Srbije.
+- `ustanove` je skupni šifarnik pristojnih ustanov (npr. `upravna_enota`, `furs`, `banka`, `zzzs`, `predstavnistvo_v_tujini`) z enoličnim poljem `koda`, večjezičnima `naziv` in `opis`, izbirno ikono `ikona` ter vrstnim redom `vrstni_red`.
+- `postopek_ustanove` povezuje postopke z eno ali več ustanovami (M:N), z enoličnim primarnim ključem `(postopek_id, ustanova_id)` in poljem `vrstni_red`. Javno branje je omejeno na aktivne postopke.
+- `koraki.postopek_id` povezuje korak s postopkom, `vrstni_red` pa določa njegov položaj. Izbirni tuji ključ `koraki.ustanova_id` (1:N) označi ustanovo, pristojno za posamezen korak. `naziv` in `opis` sta večjezični polji JSONB.
+- `dokumenti` vsebuje en zapis za isti dokument. Obstoječe polje `dokumenti.pristojna_ustanova` opisuje izdajatelja posamezne listine in ostaja neodvisno od šifarnika `ustanove`. `postopek_dokumenti` povezuje dokument s postopkom. Izpolnjen `polozaj_na_seznamu` dokument uvrsti na glavni seznam za predajo, zaporedje pa je enolično znotraj postopka.
 - `korak_dokumenti` isti dokument poveže z več koraki. `vloga` označuje zahtevano listino (`potreban`), rezultat koraka (`dobijate`) ali gradivo za prenos (`za_preuzimanje`). `obvezen` loči obvezne listine od pogojnih. Korak za predajo prve prošnje ima sedem obveznih povezav v bazi.
 
 ## Napredek in veljavnost listin
