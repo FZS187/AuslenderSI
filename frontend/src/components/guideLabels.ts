@@ -3,7 +3,7 @@ const sr = {
   optional: 'Opciono', download: 'Preuzmi obrazac', retry: 'Pokušaj ponovo', failure: 'Nije moguće učitati dokumente.',
 }
 export const guideLabels = {
-  sr, bs: sr, cnr: sr,
+  sr,
   sl: {
     required: 'Obvezno', notice: 'Jezik nekaterih navodil', sources: 'Uradni viri', result: 'Prejmete', conditional: 'Pogojno',
     optional: 'Neobvezno', download: 'Prenesi obrazec', retry: 'Poskusi znova', failure: 'Dokumentov ni mogoče naložiti.',

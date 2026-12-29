@@ -7,8 +7,7 @@
 .profile-field input:focus, .profile-field select:focus { outline: 2px solid #a2c6ec; outline-offset: 1px; }
 .profile-hint { font-size: var(--app-support); line-height: 1.45; color: #6a7d95; margin: -13px 0 22px; }
 .profile-language-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; align-items: center; margin: 22px 0; font-size: var(--app-support); font-weight: 700; }
-.profile-language-row .home-lang-trigger { border: 1px solid #cfdaea; }
-.profile-language-row .home-lang-wrap { z-index: 18; }
+.profile-language-row .auth-language-trigger { border: 1px solid #cfdaea; }
 .profile-primary { display: block; width: 100%; color: white; background: #245b8e; padding: 14px 18px; border: none; border-radius: 13px; font: inherit; font-weight: 750; cursor: pointer; }
 .profile-primary:disabled { opacity: .6; cursor: progress; }
 .profile-message { background: #e8f7ef; color: #126a48; padding: 11px 12px; border-radius: 11px; font-size: var(--app-body); line-height: 1.5; }
@@ -28,12 +27,15 @@
 @media (max-width: 375px) { .profile-page { padding-inline: 15px; } .profile-card { padding: 18px 14px; } }
 /* Language options open DOWN into the scrolling profile, not behind the city illustration. */
 .profile-language-row { position: relative; z-index: 15; }
-.profile-language-row .home-lang-wrap { z-index: 16; }
-.profile-language-row .home-language-menu {
+.profile-language-row .auth-language-picker { position: static; margin-left: auto; }
+.profile-language-row .auth-language-menu {
+  width: 100%;
+  scroll-margin-block: 5px;
   top: calc(100% + 10px); bottom: auto; right: 0;
   max-height: min(320px, 42svh); overflow-y: auto; overscroll-behavior: contain;
   scrollbar-width: thin;
 }
+.profile-language-row .auth-language-option { padding: 8px 6px; gap: 6px; }
 
 /* Profile values are read-only by default; each change is confirmed independently. */
 .profile-card--details { padding-top: 12px; }
