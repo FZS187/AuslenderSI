@@ -323,6 +323,7 @@ function PasswordField({ value, onChange, placeholder, autoComplete, showText, h
   const [visible, setVisible] = useState(false)
   return (
     <div className="auth-input-wrap">
+      <span className="auth-field-label" aria-hidden="true">{placeholder}</span>
       <FieldIcon type="lock" />
       <input
         aria-label={placeholder}
@@ -470,6 +471,7 @@ export default function AuthPage({ onContinue }: Props) {
             {mode === 'login' ? (
               <>
                 <div className="auth-input-wrap">
+                  <span className="auth-field-label" aria-hidden="true">{t.email}</span>
                   <FieldIcon type="mail" />
                   <input aria-label={t.email} autoComplete="email" type="email" placeholder={t.email} value={loginEmail} onChange={(event) => setLoginEmail(event.target.value)} required />
                 </div>
@@ -478,14 +480,17 @@ export default function AuthPage({ onContinue }: Props) {
             ) : (
               <>
                 <div className="auth-input-wrap">
+                  <span className="auth-field-label" aria-hidden="true">{t.name}</span>
                   <FieldIcon type="user" />
                   <input aria-label={t.name} autoComplete="given-name" type="text" placeholder={t.name} value={name} maxLength={60} onChange={(event) => setName(event.target.value)} required />
                 </div>
                 <div className="auth-input-wrap">
+                  <span className="auth-field-label" aria-hidden="true">{t.email}</span>
                   <FieldIcon type="mail" />
                   <input aria-label={t.email} autoComplete="email" type="email" placeholder={t.email} value={email} onChange={(event) => setEmail(event.target.value)} required />
                 </div>
                 <div className="auth-input-wrap">
+                  <span className="auth-field-label" aria-hidden="true">{t.country}</span>
                   <FieldIcon type="globe" />
                   <select aria-label={t.country} value={country} required onChange={(event) => { setCountry(event.target.value as CountryCode | ''); setCountryManuallySelected(true) }}>
                     <option value="">{t.chooseCountry}</option>

@@ -62,7 +62,7 @@ In Linux CI, set `RUN_LOCAL_SUPABASE_TESTS=1` for the same test command after st
 | Input | Destination |
 | --- | --- |
 | Process metadata | `postopki.koda`, `naziv`, `opis`, `vrstni_red`, `ciljna_skupina`, `drzava_koda`, `aktiven` |
-| Step and Markdown text | `koraki.naziv`, `vrstni_red`, `ciljna_skupina`, language entries of `opis` |
+| Step and Markdown text | `koraki.naziv`, `vrstni_red`, `ciljna_skupina`, `podroben_opis` and the language entries of `opis` for older clients |
 | Step slug, summary, required flag, sources, document conditions and guide sections | `koraki.opis._meta` |
 | Shared document details and form URL | `dokumenti.naziv`, `kratek_opis`, `podroben_opis`, `pristojna_ustanova`, `obrazec_url` |
 | Document membership and checklist position | `postopek_dokumenti`, nullable `polozaj_na_seznamu` |
@@ -72,7 +72,25 @@ The importer reuses earlier document IDs by slug and preserves existing translat
 
 ## Step sections for the frontend
 
-Read `koraki.opis` from Supabase. Each ordered short section at `opis._meta.sections[language]` provides a localized title, type and ready-to-render list of plain-text items.
+Apply [the step migration](../supabase/migrations/20261223000000_step_details.sql) before running the updated importer. Keep editing the summary in `process.json` and instructions in the existing Markdown file for each language. The importer writes the same cleaned Markdown to both fields and retains translations omitted from an update.
+
+Guests and signed-in users can read both fields on published steps. A shortened example of one row from `GET /rest/v1/koraki?select=opis,podroben_opis` follows.
+
+```json
+{
+  "opis": {
+    "_meta": { "summary": { "sr": "Popuni obrazac 11/1." } },
+    "sr": "## Uputstvo\n\n- Označi IZDAJO i potpiši obrazac."
+  },
+  "podroben_opis": {
+    "sr": "## Uputstvo\n\n- Označi IZDAJO i potpiši obrazac."
+  }
+}
+```
+
+For instructions, try `podroben_opis[language]` and then `opis[language]` before trying other languages in order (`sl`, `en`, `sr`). Skip blank values. If no Markdown exists, use the available legacy sections. Display the requested translation of `opis._meta.summary` when available. Otherwise prefer a summary in the language of the instructions. On older databases select the whole step row so a missing column does not break the request.
+
+Each ordered section at `opis._meta.sections[language]` provides a localized title, type and list of plain-text items. The example below shows the source and an excerpt of `opis`.
 
 ```md
 ## actions | Šta treba da uradiš?
@@ -101,7 +119,7 @@ Read `koraki.opis` from Supabase. Each ordered short section at `opis._meta.sect
 }
 ```
 
-Choose an available guide language and use the same key for the summary, sections and fallback. Show the summary first. Render each short section as a heading and list in the supplied order. Use `type` for optional styling, with default styling for unknown types. For a legacy section without `items`, render its `markdown` as formatted Markdown. If sections are absent or empty, render `opis[language]` as formatted Markdown. The fallback for short guides uses clean headings and bullets. Show a language fallback notice separately if the selected language is unavailable.
+Use the language of the resolved instructions for sections and the language notice. Render sections in order with headings and lists. For a legacy section without `items`, render its `markdown`. If sections are incomplete or the instructions differ from `opis[language]`, render the resolved Markdown directly so older sections cannot hide newer instructions.
 
 ## Verification
 

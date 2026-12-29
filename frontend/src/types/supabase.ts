@@ -146,6 +146,7 @@ export type Database = {
           id: string
           naziv: NonNullable<Json>
           opis: NonNullable<Json>
+          podroben_opis: NonNullable<Json>
           postopek_id: string
           vrstni_red: number
         }
@@ -155,6 +156,7 @@ export type Database = {
           id?: string
           naziv: NonNullable<Json>
           opis: NonNullable<Json>
+          podroben_opis?: NonNullable<Json>
           postopek_id: string
           vrstni_red: number
         }
@@ -163,6 +165,7 @@ export type Database = {
           id?: string
           naziv?: NonNullable<Json>
           opis?: NonNullable<Json>
+          podroben_opis?: NonNullable<Json>
           postopek_id?: string
           vrstni_red?: number
         }
