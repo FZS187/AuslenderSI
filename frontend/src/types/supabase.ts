@@ -200,6 +200,7 @@ export type Database = {
           poslano: boolean
           postopek_id: string
           rok_ob: string
+          rok_oddaje_ob: string | null
           uporabnik_id: string
         }
         ComputedFields: never
@@ -213,6 +214,7 @@ export type Database = {
           poslano?: boolean
           postopek_id: string
           rok_ob: string
+          rok_oddaje_ob?: string | null
           uporabnik_id?: string
         }
         Update: {
@@ -225,6 +227,7 @@ export type Database = {
           poslano?: boolean
           postopek_id?: string
           rok_ob?: string
+          rok_oddaje_ob?: string | null
           uporabnik_id?: string
         }
         Relationships: [

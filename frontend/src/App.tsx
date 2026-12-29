@@ -13,6 +13,7 @@ function shouldShowIntro(): boolean {
 
 export default function App() {
   const [access, setAccess] = useState<AccessMode | null>(null)
+  const [accountId, setAccountId] = useState<string | null>(null)
   const [introVisible, setIntroVisible] = useState(shouldShowIntro)
 
   const completeIntro = useCallback(() => setIntroVisible(false), [])
@@ -21,13 +22,9 @@ export default function App() {
     if (!supabase) return
     let active = true
 
-    void supabase.auth.getSession().then(({ data }) => {
-      if (active && data.session) setAccess('authenticated')
-    }).catch(() => {
-      // Ob nedosegljivem strežniku je prijava še vedno na voljo.
-    })
-
     const { data: { subscription } } = supabase.auth.onAuthStateChange((_event, session) => {
+      if (!active) return
+      setAccountId(session?.user.id ?? null)
       if (session) setAccess('authenticated')
       else setAccess((previous) => previous === 'authenticated' ? null : previous)
     })
@@ -45,6 +42,7 @@ export default function App() {
           <AuthPage onContinue={setAccess} />
         ) : (
           <HomePage
+            key={accountId ?? access}
             access={access}
             onRequireLogin={() => setAccess(null)}
             onSignOut={() => {

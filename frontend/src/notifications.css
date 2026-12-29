@@ -1,0 +1,69 @@
+.home-shell--notices .home-header { flex-basis: 78px; height: 78px; padding-top: max(18px, env(safe-area-inset-top)); }
+.home-shell--notices .home-header-shape { height: 108px; }
+.home-shell--notices .home-hero { flex-basis: clamp(68px, 12svh, 110px); background-position: center 58%; }
+.home-view.notices-view { padding: 5px clamp(12px, 4cqw, 18px) 24px; }
+.notices-view h1 { margin-bottom: 16px; }
+.deadline-calendar, .notice-list li {
+  background: white;
+  border: 1px solid #d6e3f2;
+  box-shadow: 0 5px 15px #143e6e0c;
+}
+.deadline-calendar { padding: 12px 10px 0; border-radius: 22px; }
+.deadline-calendar header, .deadline-dialog header {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+}
+.deadline-calendar header { padding: 0 3px; }
+.deadline-calendar h2, .notice-list h2, .deadline-dialog h2 {
+  font-size: 1.22rem; font-weight: 750; line-height: 1.25; letter-spacing: -.02em;
+}
+.deadline-calendar h2::first-letter, .deadline-dialog h2::first-letter { text-transform: uppercase; }
+.deadline-calendar button, .deadline-dialog button { cursor: pointer; }
+.deadline-calendar header button, .deadline-dialog header button {
+  flex: none; width: 40px; height: 40px; border-radius: 50%;
+  color: #1b578d; background: #edf4fc; display: grid; place-items: center;
+}
+.deadline-calendar svg, .deadline-dialog svg {
+  stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+}
+.deadline-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); row-gap: 3px; margin-block: 10px; }
+.deadline-weekday { color: #536b88; font-size: .875rem; font-weight: 600; padding-bottom: 5px; }
+.deadline-day {
+  display: grid; place-items: center; position: relative;
+  min-height: clamp(37px, 11cqw, 44px); width: 100%; border-radius: 14px;
+  font-size: 1.025rem; font-weight: 550; font-variant-numeric: tabular-nums;
+}
+button.deadline-day { background: #e2f6ef; color: #086453; font-weight: 750; padding-bottom: 6px; }
+.deadline-day[aria-current] { background: #205d97; color: white; }
+button.deadline-day::after, .deadline-calendar footer span::before {
+  content: ''; width: 7px; height: 7px; background: #07836c; border-radius: 50%;
+}
+button.deadline-day::after { position: absolute; bottom: 4px; }
+button.deadline-day[aria-current]::after { background: #86f4d6; }
+.deadline-calendar footer {
+  border-top: 1px solid #e1eaf4;
+  display: flex; align-items: center; justify-content: center; gap: 5px 18px; flex-wrap: wrap;
+  font-size: .875rem; color: #405b79; padding: 12px 0;
+}
+.deadline-calendar footer span { display: inline-flex; align-items: center; gap: 7px; }
+.deadline-calendar footer span:first-child::before { background: #205d97; width: 10px; height: 10px; }
+.notice-list { text-align: left; margin-top: 22px; }
+.notice-list h2 { margin: 0 4px 12px; }
+.notice-list li { border-radius: 16px; padding: 14px 16px; margin-bottom: 10px; }
+.notice-list time, .notice-list p, .deadline-dialog li p { display: block; margin-top: 4px; color: #48627f; line-height: 1.45; }
+.notice-list time { font-size: .9375rem; }
+.deadline-dialog {
+  margin: auto; width: min(398px, calc(100% - 24px)); max-width: none; max-height: none;
+  border-radius: 24px; background: white; color: #102b55; text-align: left; overflow-wrap: anywhere;
+  box-shadow: 0 22px 55px #0d284648;
+}
+.deadline-dialog::backdrop { background: #0e284aa6; }
+.deadline-dialog > div { display: flex; flex-direction: column; max-height: 85dvh; }
+.deadline-dialog header { padding: 20px 18px; border-bottom: 1px solid #dce7f1; }
+.deadline-dialog header p { font-size: .9rem; font-weight: 650; color: #16715e; margin-bottom: 4px; }
+.deadline-dialog ul { overflow-y: auto; overscroll-behavior: contain; padding-inline: 18px; }
+.deadline-dialog li { display: flex; gap: 12px; align-items: start; padding-block: 18px; line-height: 1.35; }
+.deadline-dialog li + li { border-top: 1px solid #e0e8f1; }
+.deadline-dialog time { flex: none; font-weight: 700; font-size: .9375rem; padding: 5px 8px; color: #086453; background: #e2f6ef; border-radius: 9px; }
+.deadline-dialog li p { font-size: .9375rem; }
+.deadline-calendar button:focus-visible, .deadline-dialog :focus-visible { outline: 3px solid #1267ab; outline-offset: 1px; }
+.deadline-dialog ul:focus-visible { outline-offset: -3px; }
