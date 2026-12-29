@@ -5,7 +5,7 @@ import { setTimeout as delay } from 'node:timers/promises'
 import { api, createTestUser, deleteTestUser, ok, signIn, table, testIdentity, webOrigin } from './support/local-supabase.mjs'
 import { deleteTestEmails, waitForAuthMail } from './support/local-mailpit.mjs'
 import { studyPermitChecklist } from './support/study-permit.mjs'
-import { createCitizenshipFixtures, createProgressFixtures } from './support/catalog-fixtures.mjs'
+import { createCitizenshipFixtures, createInstitutionFixtures, createProgressFixtures } from './support/catalog-fixtures.mjs'
 
 async function guide(code, checklistOnly = false) {
   const query = {
@@ -139,6 +139,96 @@ test('the public catalog filters by country and EU group', async (t) => {
     const actual = ok(await api('/rest/v1/rpc/katalog_postopkov', { method: 'POST', body: filters }), 'Filter public catalog')
     assert.deepEqual(actual.filter(({ id }) => fixtureIds.has(id)).map(({ id }) => id), expected.map(({ id }) => id))
   }
+})
+
+test('institutions support procedure filtering, multi-institution links, step assignment and RLS', async (t) => {
+  const user = await account(t, 'institutions', { puno_ime: 'Test Student', drzavljanstvo: 'RS' })
+  const baseCodes = ['upravna_enota', 'furs', 'banka', 'zzzs', 'predstavnistvo_v_tujini']
+  for (const token of [undefined, user.token]) {
+    const base = ok(await api(table('ustanove', {
+      koda: `in.(${baseCodes.join(',')})`,
+      select: 'koda,naziv,opis,ikona,vrstni_red',
+      order: 'vrstni_red.asc',
+    }), { token }), 'Read base institutions')
+    assert.deepEqual(base.map(({ koda }) => koda), baseCodes)
+    assert.ok(base.every((row) => ['sl', 'en', 'sr'].every((lang) => row.naziv[lang]?.trim())))
+  }
+
+  const {
+    alpha, beta, euAlpha, sharedBoth, nonEuBeta, unmapped, inactiveAlpha,
+    stepWithInstitution, stepWithoutInstitution,
+  } = await createInstitutionFixtures(t)
+  const fixtureIds = new Set([euAlpha, sharedBoth, nonEuBeta, unmapped, inactiveAlpha].map(({ id }) => id))
+
+  for (const [filters, expected, token] of [
+    [{ ustanova: `  ${alpha.koda.toUpperCase()} ` }, [euAlpha, sharedBoth], undefined],
+    [{ ustanova: beta.koda }, [sharedBoth, nonEuBeta], undefined],
+    [{ drzavljanstvo: 'RS', ustanova: alpha.koda }, [sharedBoth], user.token],
+    [{ drzavljanstvo: 'RS', ustanova: beta.koda }, [sharedBoth, nonEuBeta], user.token],
+    [{ skupina: 'EU', ustanova: alpha.koda }, [euAlpha, sharedBoth], undefined],
+    [{ skupina: 'EU', ustanova: beta.koda }, [sharedBoth], undefined],
+    [{ ustanova: 'neobstojeca_ustanova' }, [], undefined],
+  ]) {
+    const actual = ok(await api('/rest/v1/rpc/katalog_postopkov', {
+      method: 'POST', token, body: filters,
+    }), 'Filter catalog by institution')
+    const ids = actual.filter(({ id }) => fixtureIds.has(id)).map(({ id }) => id)
+    assert.deepEqual(ids, expected.map(({ id }) => id))
+    assert.equal(new Set(ids).size, ids.length, 'Procedure must appear once per institution filter')
+  }
+
+  const embedded = ok(await api(
+    `/rest/v1/rpc/katalog_postopkov?${new URLSearchParams({
+      select: 'id,koda,postopek_ustanove(vrstni_red,ustanove(id,koda,naziv,ikona,vrstni_red))',
+      'postopek_ustanove.order': 'vrstni_red.asc',
+      id: `in.(${[sharedBoth.id, unmapped.id, inactiveAlpha.id].join(',')})`,
+    })}`,
+    { method: 'POST', body: { skupina: 'NON_EU' } },
+  ), 'Read catalog with embedded institutions')
+  assert.deepEqual(
+    embedded.find(({ id }) => id === sharedBoth.id)?.postopek_ustanove.map((link) => link.ustanove.koda),
+    [alpha.koda, beta.koda],
+  )
+  assert.deepEqual(embedded.find(({ id }) => id === unmapped.id)?.postopek_ustanove, [])
+  assert.equal(embedded.some(({ id }) => id === inactiveAlpha.id), false)
+
+  for (const token of [undefined, user.token]) {
+    const hiddenLinks = ok(await api(table('postopek_ustanove', {
+      postopek_id: `eq.${inactiveAlpha.id}`,
+      select: 'postopek_id,ustanova_id',
+    }), { token }), 'Read inactive procedure institution links')
+    assert.deepEqual(hiddenLinks, [])
+
+    const writeInstitution = await api(table('ustanove'), {
+      method: 'POST', token, body: { koda: 'qa_forbidden_inst', naziv: { en: 'Forbidden' } },
+    })
+    assert.ok([401, 403].includes(writeInstitution.response.status), 'Public writes to ustanove must be denied')
+
+    const writeLink = await api(table('postopek_ustanove'), {
+      method: 'POST', token, body: { postopek_id: unmapped.id, ustanova_id: alpha.id },
+    })
+    assert.ok([401, 403].includes(writeLink.response.status), 'Public writes to postopek_ustanove must be denied')
+  }
+
+  const steps = ok(await api(table('koraki', {
+    postopek_id: `eq.${sharedBoth.id}`,
+    select: 'id,vrstni_red,ustanova_id,ustanove(id,koda,naziv)',
+    order: 'vrstni_red.asc',
+  }), { token: user.token }), 'Read steps with responsible institutions')
+  assert.deepEqual(steps.map((step) => ({
+    id: step.id,
+    ustanova_id: step.ustanova_id,
+    koda: step.ustanove?.koda ?? null,
+  })), [
+    { id: stepWithInstitution.id, ustanova_id: alpha.id, koda: alpha.koda },
+    { id: stepWithoutInstitution.id, ustanova_id: null, koda: null },
+  ])
+
+  const docAuthorities = ok(await api(table('postopek_dokumenti', {
+    select: 'dokumenti(pristojna_ustanova)',
+    limit: '5',
+  })), 'Verify existing document-level authority metadata')
+  assert.ok(docAuthorities.every((row) => row.dokumenti?.pristojna_ustanova && typeof row.dokumenti.pristojna_ustanova === 'object'))
 })
 
 test('signup validates the password, confirms email, supports resend and resets credentials', { timeout: 45_000 }, async (t) => {

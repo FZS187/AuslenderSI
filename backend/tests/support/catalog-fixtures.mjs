@@ -6,10 +6,22 @@ import { api, ok, table } from './local-supabase.mjs'
 
 const label = { en: 'Backend integration test fixture' }
 
-function procedure(code, order, target, country = null) {
+function procedure(code, order, target, country = null, active = true) {
   return {
     id: randomUUID(), koda: `qa-catalog-${code}-${randomUUID()}`, naziv: label,
-    opis: label, vrstni_red: order, ciljna_skupina: target, drzava_koda: country, aktiven: true,
+    opis: label, vrstni_red: order, ciljna_skupina: target, drzava_koda: country, aktiven: active,
+  }
+}
+
+function institution(code, order) {
+  const suffix = randomUUID().replaceAll('-', '_')
+  return {
+    id: randomUUID(),
+    koda: `qa_inst_${code}_${suffix}`,
+    naziv: { sl: `Ustanova ${code}`, en: `Institution ${code}`, sr: `Ustanova ${code}` },
+    opis: { sl: `Testna ustanova ${code}`, en: `Test institution ${code}`, sr: `Testna ustanova ${code}` },
+    ikona: 'building',
+    vrstni_red: order,
   }
 }
 
@@ -69,4 +81,48 @@ export async function createProgressFixtures(t) {
   await insertRows('dokumenti', documents)
   await insertRows('postopek_dokumenti', memberships)
   return { primary, secondary, shared, otherPair, unlinked, unlinkedStep: steps[2] }
+}
+
+export async function createInstitutionFixtures(t) {
+  const alpha = institution('alpha', 901)
+  const beta = institution('beta', 902)
+  const institutions = [alpha, beta]
+  const euAlpha = procedure('inst-eu-alpha', 201, 'EU')
+  const sharedBoth = procedure('inst-shared-both', 202, 'ALL')
+  const nonEuBeta = procedure('inst-non-eu-beta', 203, 'NON_EU')
+  const unmapped = procedure('inst-unmapped', 204, 'ALL')
+  const inactiveAlpha = procedure('inst-inactive-alpha', 205, 'ALL', null, false)
+  const procedures = [euAlpha, sharedBoth, nonEuBeta, unmapped, inactiveAlpha]
+  const links = [
+    { postopek_id: euAlpha.id, ustanova_id: alpha.id, vrstni_red: 1 },
+    { postopek_id: sharedBoth.id, ustanova_id: alpha.id, vrstni_red: 1 },
+    { postopek_id: sharedBoth.id, ustanova_id: beta.id, vrstni_red: 2 },
+    { postopek_id: nonEuBeta.id, ustanova_id: beta.id, vrstni_red: 1 },
+    { postopek_id: inactiveAlpha.id, ustanova_id: alpha.id, vrstni_red: 1 },
+  ]
+  const stepWithInstitution = {
+    id: randomUUID(), postopek_id: sharedBoth.id, vrstni_red: 1,
+    naziv: label, opis: label, ustanova_id: alpha.id,
+  }
+  const stepWithoutInstitution = {
+    id: randomUUID(), postopek_id: sharedBoth.id, vrstni_red: 2,
+    naziv: label, opis: label, ustanova_id: null,
+  }
+
+  // Register cleanup before inserting so a partial setup leaves no fixture behind.
+  t.after(async () => {
+    try {
+      await deleteRows('postopki', procedures.map(({ id }) => id))
+    } finally {
+      await deleteRows('ustanove', institutions.map(({ id }) => id))
+    }
+  })
+  await insertRows('ustanove', institutions)
+  await insertRows('postopki', procedures)
+  await insertRows('postopek_ustanove', links)
+  await insertRows('koraki', [stepWithInstitution, stepWithoutInstitution])
+  return {
+    alpha, beta, euAlpha, sharedBoth, nonEuBeta, unmapped, inactiveAlpha,
+    stepWithInstitution, stepWithoutInstitution,
+  }
 }
