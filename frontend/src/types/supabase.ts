@@ -560,6 +560,38 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
+      get_process_step_detail: {
+        Args: {
+          procedure_id: string
+          requested_language?: string
+          step_id: string
+          target_group?: string
+        }
+        Returns: {
+          dokumenti: Json
+          id: string
+          jezik: string
+          podroben_opis: string
+          sekcije: Json
+          viri: Json
+        }[]
+      }
+      get_process_step_overview: {
+        Args: {
+          procedure_id: string
+          requested_language?: string
+          target_group?: string
+        }
+        Returns: {
+          id: string
+          jezik: string
+          naziv: string
+          obvezen: boolean | null
+          povzetek: string
+          slug: string
+          vrstni_red: number
+        }[]
+      }
       katalog_postopkov: {
         Args: { drzavljanstvo?: string; skupina?: string; ustanova?: string }
         Returns: {

@@ -126,3 +126,118 @@ export async function createInstitutionFixtures(t) {
     stepWithInstitution, stepWithoutInstitution,
   }
 }
+
+export async function createStepEndpointFixtures(t) {
+  const primary = procedure('step-rpc-primary', 301, 'ALL')
+  const other = procedure('step-rpc-other', 302, 'ALL')
+  const inactive = procedure('step-rpc-inactive', 303, 'ALL', null, false)
+  const procedures = [primary, other, inactive]
+
+  const translatedStep = {
+    id: randomUUID(),
+    postopek_id: primary.id,
+    vrstni_red: 1,
+    ciljna_skupina: 'ALL',
+    naziv: { sl: 'Slovenski korak', en: 'English step', sr: 'Srpski korak' },
+    opis: {
+      sl: 'Staro slovensko besedilo',
+      en: 'Old English text',
+      sr: 'Stari srpski tekst',
+      _meta: {
+        slug: 'translated-step',
+        required: true,
+        summary: { sl: 'Slovenski povzetek', en: 'English summary', sr: 'Srpski sažetak' },
+        sections: {
+          sl: [{ title: 'Zastarela sekcija', items: ['Ne sme se prikazati'] }],
+          sr: [{ title: 'Zastarela sekcija', items: ['Ne sme se prikazati'] }],
+        },
+        sources: [
+          { title: 'Official source', url: 'https://example.gov.si/guide' },
+          { title: 'Insecure ignored', url: 'http://example.invalid/insecure' },
+        ],
+        documents: [
+          {
+            slug: 'passport',
+            requirement: 'conditional',
+            condition: { sl: 'Slovenski pogoj', en: 'English condition', sr: 'Srpski uslov' },
+          },
+        ],
+      },
+    },
+    podroben_opis: {
+      sl: '**Novo** slovensko navodilo',
+      en: '**New** English instruction',
+      sr: '**Novo** srpsko uputstvo',
+    },
+  }
+  const euOnlyStep = {
+    id: randomUUID(),
+    postopek_id: primary.id,
+    vrstni_red: 2,
+    ciljna_skupina: 'EU',
+    naziv: { sl: 'Samo za EU', en: 'EU only', sr: 'Samo za EU' },
+    opis: {
+      _meta: { slug: 'eu-only-step', required: false, summary: { en: 'EU step summary' } },
+    },
+    podroben_opis: { en: 'EU detailed guide' },
+  }
+  const legacySectionsStep = {
+    id: randomUUID(),
+    postopek_id: primary.id,
+    vrstni_red: 3,
+    ciljna_skupina: 'NON_EU',
+    naziv: { sr: 'Stari korak sa sekcijama' },
+    opis: {
+      _meta: {
+        slug: 'legacy-sections-step',
+        required: true,
+        summary: { sr: 'Kratko' },
+        sections: { sr: [{ title: 'Naslov', items: ['Stavka'] }] },
+      },
+    },
+    podroben_opis: {},
+  }
+  const legacyMarkdownStep = {
+    id: randomUUID(),
+    postopek_id: primary.id,
+    vrstni_red: 4,
+    ciljna_skupina: 'ALL',
+    naziv: { sr: 'Stari markdown korak' },
+    opis: {
+      sr: 'Detaljno',
+      _meta: {
+        slug: 'legacy-markdown-step',
+        summary: { sl: 'Povzetek', sr: 'Kratko' },
+      },
+    },
+    podroben_opis: {},
+  }
+  const otherStep = {
+    id: randomUUID(),
+    postopek_id: other.id,
+    vrstni_red: 1,
+    ciljna_skupina: 'ALL',
+    naziv: { en: 'Other procedure step' },
+    opis: { _meta: { slug: 'other-step' } },
+    podroben_opis: { en: 'Should not leak' },
+  }
+  const inactiveStep = {
+    id: randomUUID(),
+    postopek_id: inactive.id,
+    vrstni_red: 1,
+    ciljna_skupina: 'ALL',
+    naziv: { en: 'Inactive step' },
+    opis: { _meta: { slug: 'inactive-step' } },
+    podroben_opis: { en: 'Hidden by RLS' },
+  }
+
+  t.after(() => deleteRows('postopki', procedures.map(({ id }) => id)))
+  await insertRows('postopki', procedures)
+  await insertRows('koraki', [
+    translatedStep, euOnlyStep, legacySectionsStep, legacyMarkdownStep, otherStep, inactiveStep,
+  ])
+  return {
+    primary, other, inactive,
+    translatedStep, euOnlyStep, legacySectionsStep, legacyMarkdownStep, otherStep, inactiveStep,
+  }
+}

@@ -5,7 +5,7 @@ import { setTimeout as delay } from 'node:timers/promises'
 import { api, createTestUser, deleteTestUser, ok, signIn, table, testIdentity, webOrigin } from './support/local-supabase.mjs'
 import { deleteTestEmails, waitForAuthMail } from './support/local-mailpit.mjs'
 import { studyPermitChecklist } from './support/study-permit.mjs'
-import { createCitizenshipFixtures, createInstitutionFixtures, createProgressFixtures } from './support/catalog-fixtures.mjs'
+import { createCitizenshipFixtures, createInstitutionFixtures, createProgressFixtures, createStepEndpointFixtures } from './support/catalog-fixtures.mjs'
 
 async function guide(code, checklistOnly = false) {
   const query = {
@@ -277,6 +277,110 @@ test('institutions support procedure filtering, multi-institution links, step as
     limit: '5',
   })), 'Verify existing document-level authority metadata')
   assert.ok(docAuthorities.every((row) => row.dokumenti?.pristojna_ustanova && typeof row.dokumenti.pristojna_ustanova === 'object'))
+})
+
+test('localized step overview and detail RPCs handle fallback, legacy steps, groups and RLS', async (t) => {
+  const user = await account(t, 'step-rpcs', { puno_ime: 'Test Student', drzavljanstvo: 'RS' })
+  const {
+    primary, inactive,
+    translatedStep, euOnlyStep, legacySectionsStep, legacyMarkdownStep, otherStep, inactiveStep,
+  } = await createStepEndpointFixtures(t)
+
+  const callOverview = (procedureId, group, language, token) =>
+    api('/rest/v1/rpc/get_process_step_overview', {
+      method: 'POST',
+      token,
+      body: { procedure_id: procedureId, target_group: group, requested_language: language },
+    })
+  const callDetail = (procedureId, stepId, group, language, token) =>
+    api('/rest/v1/rpc/get_process_step_detail', {
+      method: 'POST',
+      token,
+      body: { procedure_id: procedureId, step_id: stepId, target_group: group, requested_language: language },
+    })
+
+  // Guests and signed-in users receive the lightweight overview with only the agreed columns.
+  for (const token of [undefined, user.token]) {
+    const euRows = ok(await callOverview(primary.id, 'EU', 'sl', token), 'Read EU overview')
+    assert.deepEqual(euRows.map((row) => row.id), [translatedStep.id, euOnlyStep.id, legacyMarkdownStep.id])
+    for (const row of euRows) {
+      assert.deepEqual(Object.keys(row).sort(), ['id', 'jezik', 'naziv', 'obvezen', 'povzetek', 'slug', 'vrstni_red'])
+    }
+    assert.deepEqual(euRows[0], {
+      id: translatedStep.id,
+      slug: 'translated-step',
+      vrstni_red: 1,
+      obvezen: true,
+      naziv: 'Slovenski korak',
+      povzetek: 'Slovenski povzetek',
+      jezik: 'sl',
+    })
+
+    const nonEuRows = ok(await callOverview(primary.id, 'NON_EU', 'en', token), 'Read NON_EU overview')
+    assert.deepEqual(nonEuRows.map((row) => row.id), [translatedStep.id, legacySectionsStep.id, legacyMarkdownStep.id])
+    assert.equal(nonEuRows[1].jezik, 'sr')
+    assert.equal(nonEuRows[1].povzetek, 'Kratko')
+    // When requested summary is missing, summary falls back to the resolved instruction language (sr), not sl.
+    assert.equal(nonEuRows[2].jezik, 'sr')
+    assert.equal(nonEuRows[2].povzetek, 'Kratko')
+  }
+
+  // Translated step returns localized Markdown, translated document conditions, HTTPS-only sources and ignores stale sections.
+  const [slDetail] = ok(await callDetail(primary.id, translatedStep.id, 'NON_EU', 'sl'), 'Read translated step detail')
+  assert.deepEqual(slDetail, {
+    id: translatedStep.id,
+    podroben_opis: '**Novo** slovensko navodilo',
+    sekcije: [],
+    viri: [{ title: 'Official source', url: 'https://example.gov.si/guide' }],
+    dokumenti: [{ slug: 'passport', requirement: 'conditional', condition: 'Slovenski pogoj' }],
+    jezik: 'sl',
+  })
+
+  // Shared regional language codes normalize to Serbian Latin ('sr').
+  for (const code of ['bs', 'hr', 'cnr', 'mk']) {
+    const [detail] = ok(await callDetail(primary.id, translatedStep.id, 'NON_EU', code), `Normalize ${code} to sr`)
+    assert.equal(detail.jezik, 'sr')
+    assert.equal(detail.podroben_opis, '**Novo** srpsko uputstvo')
+    assert.equal(detail.dokumenti[0].condition, 'Srpski uslov')
+  }
+
+  // Legacy sections-only step keeps sections and resolves fallback language.
+  const [sectionsDetail] = ok(await callDetail(primary.id, legacySectionsStep.id, 'NON_EU', 'en', user.token), 'Read legacy sections detail')
+  assert.deepEqual(sectionsDetail, {
+    id: legacySectionsStep.id,
+    podroben_opis: '',
+    sekcije: [{ title: 'Naslov', items: ['Stavka'] }],
+    viri: [],
+    dokumenti: [],
+    jezik: 'sr',
+  })
+
+  // Legacy Markdown-only step returns fallback Markdown and language.
+  const [legacyMdDetail] = ok(await callDetail(primary.id, legacyMarkdownStep.id, 'EU', 'en'), 'Read legacy markdown detail')
+  assert.deepEqual(legacyMdDetail, {
+    id: legacyMarkdownStep.id,
+    podroben_opis: 'Detaljno',
+    sekcije: [],
+    viri: [],
+    dokumenti: [],
+    jezik: 'sr',
+  })
+
+  // Published study permit works in overview and detail RPCs.
+  const { id: permitId } = await guide('prvo_dovoljenje')
+  const permitOverview = ok(await callOverview(permitId, 'NON_EU', 'sl'), 'Read published permit overview')
+  assert.equal(permitOverview.length, 6)
+  assert.deepEqual(permitOverview.map((row) => row.vrstni_red), [1, 2, 3, 4, 5, 6])
+  const [firstDetail] = ok(await callDetail(permitId, permitOverview[0].id, 'NON_EU', 'sl'), 'Read published permit step detail')
+  assert.equal(firstDetail.id, permitOverview[0].id)
+  assert.ok(firstDetail.podroben_opis.length > 0)
+  assert.ok(firstDetail.viri.length > 0)
+
+  // Step/procedure mismatch, group mismatch, and inactive procedures return no rows.
+  assert.deepEqual(ok(await callDetail(primary.id, otherStep.id, 'NON_EU', 'en'), 'Mismatch procedure/step'), [])
+  assert.deepEqual(ok(await callDetail(primary.id, euOnlyStep.id, 'NON_EU', 'en'), 'Mismatch group'), [])
+  assert.deepEqual(ok(await callOverview(inactive.id, 'EU', 'en'), 'Inactive overview'), [])
+  assert.deepEqual(ok(await callDetail(inactive.id, inactiveStep.id, 'EU', 'en', user.token), 'Inactive detail'), [])
 })
 
 test('signup validates the password, confirms email, supports resend and resets credentials', { timeout: 45_000 }, async (t) => {
