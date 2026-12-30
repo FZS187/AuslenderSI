@@ -1,4 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { locale, type Language } from '../language'
 import { reportFailure } from '../lib/diagnostics'
 import { groupDeadlines, localDateKey, monthDays, shiftMonth } from '../services/calendar'
 import { notices, type Deadline } from '../services/details'
@@ -9,12 +10,8 @@ const sr = {
   none: 'Nema rokova za predaju ovog meseca.', reminders: 'Podsetnici', close: 'Zatvori',
   loading: 'Učitavanje obaveštenja…', error: 'Nije moguće učitati obaveštenja.',
 }
-const bs = {
-  ...sr, previous: 'Prethodni mjesec', next: 'Sljedeći mjesec', none: 'Nema rokova za predaju ovog mjeseca.',
-  reminders: 'Podsjetnici', loading: 'Učitavanje obavještenja…', error: 'Nije moguće učitati obavještenja.',
-}
 const copy = {
-  sr, bs, cnr: bs,
+  sr,
   sl: {
     previous: 'Prejšnji mesec', next: 'Naslednji mesec', today: 'Danes', deadlines: 'Roki za oddajo',
     none: 'Ta mesec ni rokov za oddajo.', reminders: 'Opomniki', close: 'Zapri',
@@ -34,11 +31,6 @@ const copy = {
 
 // Some Android WebViews lack these locales or return placeholder month names.
 const calendarNames = {
-  bs: {
-    months: 'januar februar mart april maj juni juli august septembar oktobar novembar decembar'.split(' '),
-    days: 'nedjelja ponedjeljak utorak srijeda četvrtak petak subota'.split(' '),
-    short: 'ned pon uto sri čet pet sub'.split(' '),
-  },
   mk: {
     months: 'јануари февруари март април мај јуни јули август септември октомври ноември декември'.split(' '),
     days: 'недела понеделник вторник среда четврток петок сабота'.split(' '),
@@ -46,18 +38,17 @@ const calendarNames = {
   },
 }
 
-function dateLabels(language: keyof typeof copy) {
-  const names = language === 'mk' || language === 'bs' ? calendarNames[language] : undefined
-  const locale = names || language === 'cnr' || language === 'sr' ? 'sr-Latn' : language
-  const full = new Intl.DateTimeFormat(locale, { dateStyle: 'full' })
-  const weekday = new Intl.DateTimeFormat(locale, { weekday: 'short' })
-  const time = new Intl.DateTimeFormat(locale, { timeStyle: 'short' })
-  const reminder = new Intl.DateTimeFormat(locale, { dateStyle: 'medium', timeStyle: 'short' })
-  const period = language === 'mk' ? '' : '.'
+function dateLabels(language: Language) {
+  const names = language === 'mk' ? calendarNames.mk : undefined
+  const dateLocale = locale(language)
+  const full = new Intl.DateTimeFormat(dateLocale, { dateStyle: 'full' })
+  const weekday = new Intl.DateTimeFormat(dateLocale, { weekday: 'short' })
+  const time = new Intl.DateTimeFormat(dateLocale, { timeStyle: 'short', hour12: language === 'mk' ? false : undefined })
+  const reminder = new Intl.DateTimeFormat(dateLocale, { dateStyle: 'medium', timeStyle: 'short' })
   const month = (date: Date) => names
-    ? names.months[date.getMonth()] + ' ' + date.getFullYear() + period
-    : date.toLocaleDateString(locale, { month: 'long', year: 'numeric' })
-  const day = (date: Date) => date.getDate() + period + ' ' + month(date)
+    ? names.months[date.getMonth()] + ' ' + date.getFullYear()
+    : date.toLocaleDateString(dateLocale, { month: 'long', year: 'numeric' })
+  const day = (date: Date) => date.getDate() + ' ' + month(date)
   return {
     month, time,
     full: (date: Date) => names ? names.days[date.getDay()] + ', ' + day(date) : full.format(date),
@@ -68,7 +59,7 @@ function dateLabels(language: keyof typeof copy) {
 
 type Props = {
   userId: string | null
-  language: keyof typeof copy
+  language: Language
   failed: boolean
   onRetry: () => void
   empty: string
