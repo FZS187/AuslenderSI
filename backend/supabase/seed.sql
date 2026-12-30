@@ -1805,6 +1805,1561 @@ begin
 end
 $import$;
 
+-- Guide: zamenjava_tujega_vozniskega_dovoljenja
+-- Imports one validated guide atomically. Generated seed data comes from process.json and Markdown.
+-- Used by the AuslenderSI Python importer and local Supabase initialization.
+do $import$
+declare
+    content jsonb := '{
+  "koda": "zamenjava_tujega_vozniskega_dovoljenja",
+  "ciljna_skupina": "ALL",
+  "drzava_koda": null,
+  "documents": {
+    "foreign-driving-licence": {
+      "id": "b71554a1-53e4-53cb-95cd-b021a3530200",
+      "naziv": {
+        "sr": "Važeća strana vozačka dozvola",
+        "en": "Valid foreign driving licence",
+        "sl": "Veljavno tuje vozniško dovoljenje"
+      },
+      "kratek_opis": {
+        "sr": "Ponesi original dozvole koju menjaš.",
+        "en": "Bring the original licence you are exchanging.",
+        "sl": "Prinesi izvirnik dovoljenja, ki ga želiš zamenjati."
+      },
+      "podroben_opis": {
+        "sr": "Pripremi karticu čije kategorije želiš da preneseš. Sa upravnom enotom dogovori kada predaješ original.",
+        "_meta": {
+          "slug": "foreign-driving-licence",
+          "type": "licni_dokument"
+        },
+        "en": "Prepare the card showing the categories you want to transfer. Agree with the administrative unit when to surrender the original.",
+        "sl": "Pripravi kartico s kategorijami, ki jih želiš prenesti. Z upravno enoto se dogovori, kdaj oddaš izvirnik."
+      },
+      "pristojna_ustanova": {
+        "sr": "Organ koji je izdao stranu vozačku dozvolu",
+        "en": "Authority that issued the foreign licence",
+        "sl": "Organ, ki je izdal tuje vozniško dovoljenje"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 1
+    },
+    "passport": {
+      "id": "3a80059b-4c17-5be4-b9e4-cfdba6774d6d",
+      "naziv": {
+        "sr": "Važeći pasoš",
+        "en": "Valid passport",
+        "sl": "Veljaven potni list"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi važeći pasoš.",
+        "en": "Prepare a valid passport.",
+        "sl": "Pripravi veljaven potni list."
+      },
+      "podroben_opis": {
+        "sr": "Ako ti treba novi pasoš, obrati se nadležnom organu svoje države. Način predaje i posebne uslove važenja proveri u uputstvu za korak.",
+        "_meta": {
+          "slug": "passport",
+          "type": "licni_dokument"
+        },
+        "en": "If you need a new passport, contact the competent authority in your country. Check the instructions for this step for submission details and any special validity requirements.",
+        "sl": "Če potrebuješ nov potni list, se obrni na pristojni organ svoje države. Način oddaje in posebne pogoje veljavnosti preveri v navodilih za korak."
+      },
+      "pristojna_ustanova": {
+        "sr": "Organ tvoje države zadužen za izdavanje pasoša",
+        "en": "The authority in your country responsible for issuing passports",
+        "sl": "Organ tvoje države, pristojen za izdajo potnih listov"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 2
+    },
+    "national-identity-card": {
+      "id": "4971891d-f595-50ea-b39c-5dace08e7a63",
+      "naziv": {
+        "sr": "Lična karta",
+        "en": "Identity card",
+        "sl": "Osebna izkaznica"
+      },
+      "kratek_opis": {
+        "sr": "Ličnom kartom možeš da dokažeš identitet.",
+        "en": "You can use an identity card to prove your identity.",
+        "sl": "Z osebno izkaznico lahko dokažeš istovetnost."
+      },
+      "podroben_opis": {
+        "sr": "Ličnu kartu izdaje nadležni organ države koja ti izdaje dokument.",
+        "_meta": {
+          "slug": "national-identity-card",
+          "type": "licni_dokument"
+        },
+        "en": "The competent authority of the country issuing your identity card is responsible for issuing it.",
+        "sl": "Osebno izkaznico izda pristojni organ države, ki ti izdaja dokument."
+      },
+      "pristojna_ustanova": {
+        "sr": "Organ tvoje države zadužen za izdavanje lične karte",
+        "en": "The authority in your country responsible for issuing identity cards",
+        "sl": "Organ tvoje države, pristojen za izdajo osebnih izkaznic"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 3
+    },
+    "driving-licence-photo": {
+      "id": "d3a021c2-12ad-591f-bdfe-704ef65e13d5",
+      "naziv": {
+        "sr": "Fotografija ili broj e-fotografije za vozačku dozvolu",
+        "en": "Driving licence photo or electronic photo reference",
+        "sl": "Fotografija ali referenca e-fotografije za vozniško dovoljenje"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi fotografiju 35 × 45 mm ili broj e-fotografije ovlašćenog fotografa.",
+        "en": "Prepare a 35 × 45 mm photo or an electronic photo reference from an authorised photographer.",
+        "sl": "Pripravi fotografijo 35 × 45 mm ali referenčno številko e-fotografije pooblaščenega fotografa."
+      },
+      "podroben_opis": {
+        "sr": "Fotografu reci da ti treba fotografija za slovenačku vozačku dozvolu.",
+        "_meta": {
+          "slug": "driving-licence-photo",
+          "type": "ostalo"
+        },
+        "en": "Tell the photographer the photo is for a Slovenian driving licence.",
+        "sl": "Fotografu povej, da potrebuješ fotografijo za slovensko vozniško dovoljenje."
+      },
+      "pristojna_ustanova": {
+        "sr": "Fotograf",
+        "en": "Photographer",
+        "sl": "Fotograf"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 4
+    },
+    "issuing-country-residence-proof": {
+      "id": "4e904496-188d-5101-aaf9-8b412266e578",
+      "naziv": {
+        "sr": "Dokaz o boravku u državi izdavanja",
+        "en": "Proof of residence in the issuing country",
+        "sl": "Dokazilo o prebivanju v državi izdaje"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi dokaz za najmanje šest meseci boravka pri sticanju dozvole.",
+        "en": "Prepare evidence that you met the minimum six-month residence requirement when you obtained the licence.",
+        "sl": "Pripravi dokazilo o najmanj šestmesečnem prebivanju ob pridobitvi dovoljenja."
+      },
+      "podroben_opis": {
+        "sr": "Dokaz treba da obuhvati relevantni period. Pitaj enotu da li možeš koristiti potvrdu o prebivalištu, školske isprave ili druge dokaze koje imaš.",
+        "_meta": {
+          "slug": "issuing-country-residence-proof",
+          "type": "ostalo"
+        },
+        "en": "The evidence should cover the relevant period. Ask whether the unit will accept a residence certificate, school records or other evidence you have.",
+        "sl": "Dokazilo naj zajema ustrezno obdobje. Upravni enoti povej, če imaš potrdilo o prebivališču, šolske listine ali druga dokazila, in preveri, ali jih sprejme."
+      },
+      "pristojna_ustanova": {
+        "sr": "Nadležni organ ili drugi izdavalac dokaza",
+        "en": "Competent authority or other issuer of the evidence",
+        "sl": "Pristojni organ ali drugi izdajatelj dokazila"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 5
+    },
+    "foreign-licence-verification": {
+      "id": "f69bf668-2eeb-5b1c-8589-8cf30197b519",
+      "naziv": {
+        "sr": "Potvrda o verifikaciji vozačke dozvole",
+        "en": "Foreign licence verification certificate",
+        "sl": "Potrdilo za preverjanje vozniškega dovoljenja"
+      },
+      "kratek_opis": {
+        "sr": "Pitaj upravnu enotu koju potvrdu treba da tražiš od izdavaoca dozvole.",
+        "en": "Ask the administrative unit what confirmation it needs from the issuing authority.",
+        "sl": "Vprašaj upravno enoto, katero potrdilo potrebuješ od izdajatelja dovoljenja."
+      },
+      "podroben_opis": {
+        "sr": "Ako potvrdu moraš sam da pribaviš, pošalji izdavaocu tačan zahtev upravne enote kako bi potvrdio tražene podatke.",
+        "_meta": {
+          "slug": "foreign-licence-verification",
+          "type": "potvrda"
+        },
+        "en": "If you need to obtain the certificate, give the issuing authority the administrative unit’s exact request so it can confirm the requested details.",
+        "sl": "Če moraš potrdilo pridobiti sam, izdajatelju posreduj natančno zahtevo upravne enote, da lahko potrdi zahtevane podatke."
+      },
+      "pristojna_ustanova": {
+        "sr": "Organ koji je izdao stranu vozačku dozvolu",
+        "en": "Authority that issued the foreign licence",
+        "sl": "Organ, ki je izdal tuje vozniško dovoljenje"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 6
+    },
+    "foreign-licence-category-proof": {
+      "id": "3ec3651e-f785-568f-9adc-f3f22aeaa9ca",
+      "naziv": {
+        "sr": "Overeni prevod ili drugi dokaz o kategorijama i važenju",
+        "en": "Certified translation or other evidence of categories and validity",
+        "sl": "Overjen prevod ali drugo dokazilo o kategorijah in veljavnosti"
+      },
+      "kratek_opis": {
+        "sr": "Pitaj koji dokaz upravna enota prihvata pre plaćanja prevoda.",
+        "en": "Check which evidence the administrative unit accepts before paying for a translation.",
+        "sl": "Pred plačilom prevoda vprašaj, katero dokazilo sprejme upravna enota."
+      },
+      "podroben_opis": {
+        "sr": "Ovaj dokaz razjašnjava koje kategorije smeš da voziš ili da li ti dozvola još važi.",
+        "_meta": {
+          "slug": "foreign-licence-category-proof",
+          "type": "ostalo"
+        },
+        "en": "This evidence clarifies which categories you can drive or whether your licence is still valid.",
+        "sl": "To dokazilo pojasni, katere kategorije lahko voziš oziroma ali dovoljenje še velja."
+      },
+      "pristojna_ustanova": {
+        "sr": "Sudski prevodilac ili nadležni izdavalac potvrde",
+        "en": "Certified translator or competent certificate issuer",
+        "sl": "Sodni tolmač ali pristojni izdajatelj potrdila"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 7
+    },
+    "driving-medical-certificate": {
+      "id": "a41a7c61-5368-5020-af00-a8d9fa9241ef",
+      "naziv": {
+        "sr": "Lekarsko uverenje za vozače",
+        "en": "Medical fitness certificate for driving",
+        "sl": "Zdravniško spričevalo za voznike"
+      },
+      "kratek_opis": {
+        "sr": "Zakaži pregled kod ovlašćenog pružaoca za kategorije koje menjaš.",
+        "en": "Book an examination with an authorised provider for the categories you are exchanging.",
+        "sl": "Pri pooblaščenem izvajalcu se naroči na pregled za kategorije, ki jih menjaš."
+      },
+      "podroben_opis": {
+        "sr": "Pri zakazivanju reci da menjaš stranu dozvolu. Proveri da uverenje obuhvata odgovarajuće kategorije.",
+        "_meta": {
+          "slug": "driving-medical-certificate",
+          "type": "potvrda"
+        },
+        "en": "When booking, explain that you are exchanging a foreign licence. Check that the certificate covers the relevant categories.",
+        "sl": "Ob naročanju povej, da menjaš tuje dovoljenje. Preveri, ali spričevalo obsega ustrezne kategorije."
+      },
+      "pristojna_ustanova": {
+        "sr": "Ovlašćeni pružalac medicine rada, saobraćaja i sporta",
+        "en": "Authorised occupational, traffic and sports medicine provider",
+        "sl": "Pooblaščeni izvajalec medicine dela, prometa in športa"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 8
+    },
+    "driving-licence-application-form": {
+      "id": "6a09f487-13b4-5e18-bcd9-7c693bde84f6",
+      "naziv": {
+        "sr": "Zahtev za izdavanje vozačke dozvole (Priloga 1)",
+        "en": "Driving licence application form (Priloga 1)",
+        "sl": "Vloga za izdajo vozniškega dovoljenja (Priloga 1)"
+      },
+      "kratek_opis": {
+        "sr": "Pregledaj zvanični obrazac unapred. Na šalteru proveri podatke i potpiši zahtev.",
+        "en": "Review the official form in advance. Check the details and sign the application at the counter.",
+        "sl": "Vnaprej si oglej uradni obrazec. Na okencu preveri podatke in podpiši vlogo."
+      },
+      "podroben_opis": {
+        "sr": "PDF je primer obrasca za pripremu. Podatke proveravaš i potpisuješ u prisustvu službenog lica.",
+        "_meta": {
+          "slug": "driving-licence-application-form",
+          "type": "obrazac"
+        },
+        "en": "Use the PDF as a reference. Check your details and sign in front of the official.",
+        "sl": "PDF je vzorec obrazca za pripravo. Podatke preveriš in vlogo podpišeš pred uradno osebo."
+      },
+      "pristojna_ustanova": {
+        "sr": "Upravna enota",
+        "en": "Administrative unit",
+        "sl": "Upravna enota"
+      },
+      "obrazec_url": "https://pisrs.si/api/datoteke/integracije/351512597"
+    },
+    "driving-licence-payment-proof": {
+      "id": "3e47f9e0-b6b4-54fb-a8c9-986c72a07566",
+      "naziv": {
+        "sr": "Dokaz o plaćanju zamene vozačke dozvole",
+        "en": "Proof of payment for the licence exchange",
+        "sl": "Dokazilo o plačilu zamenjave vozniškega dovoljenja"
+      },
+      "kratek_opis": {
+        "sr": "Sačuvaj dokaz o plaćanju upravne takse i kartice.",
+        "en": "Keep proof of payment for the administrative fee and licence card.",
+        "sl": "Shrani dokazilo o plačilu upravne takse in obrazca dovoljenja."
+      },
+      "podroben_opis": {
+        "sr": "Ako plaćaš unapred po uputstvu enote, ponesi potvrdu banke ili drugog pružaoca platnih usluga.",
+        "_meta": {
+          "slug": "driving-licence-payment-proof",
+          "type": "potvrda"
+        },
+        "en": "If the unit tells you to pay in advance, bring the receipt from your bank or payment service provider.",
+        "sl": "Če po navodilih upravne enote plačaš vnaprej, prinesi potrdilo banke ali drugega ponudnika plačilnih storitev."
+      },
+      "pristojna_ustanova": {
+        "sr": "Upravna enota ili pružalac platnih usluga",
+        "en": "Administrative unit or payment service provider",
+        "sl": "Upravna enota ali ponudnik plačilnih storitev"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 9
+    },
+    "driving-practical-test-proof": {
+      "id": "a7eacf09-8022-57b9-8882-7af3678aa45c",
+      "naziv": {
+        "sr": "Dokaz o položenom praktičnom ispitu",
+        "en": "Proof of passing the practical driving test",
+        "sl": "Potrdilo o opravljenem praktičnem izpitu"
+      },
+      "kratek_opis": {
+        "sr": "Ako enota nema podatak u evidenciji, predaj dokaz u roku iz poziva.",
+        "en": "If the unit cannot access the result in official records, submit proof by the deadline in your notice.",
+        "sl": "Če upravna enota podatka ne more pridobiti iz evidence, predloži dokazilo v roku iz poziva."
+      },
+      "podroben_opis": {
+        "sr": "Pitaj da li je rezultat praktičnog ispita već evidentiran. Sačuvaj dokaz i poziv za dopunu.",
+        "_meta": {
+          "slug": "driving-practical-test-proof",
+          "type": "potvrda"
+        },
+        "en": "Check whether the practical test result is already on record. Keep your proof and the notice requesting further evidence.",
+        "sl": "Vprašaj, ali je rezultat praktičnega izpita že evidentiran. Shrani dokazilo in poziv za dopolnitev."
+      },
+      "pristojna_ustanova": {
+        "sr": "Javna agencija Republike Slovenije za varnost prometa (AVP)",
+        "en": "Slovenian Traffic Safety Agency (AVP)",
+        "sl": "Javna agencija Republike Slovenije za varnost prometa (AVP)"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 10
+    },
+    "slovenian-driving-licence": {
+      "id": "1f035957-964d-5278-8bca-abfb94678ab4",
+      "naziv": {
+        "sr": "Slovenačka vozačka dozvola",
+        "en": "Slovenian driving licence",
+        "sl": "Slovensko vozniško dovoljenje"
+      },
+      "kratek_opis": {
+        "sr": "Po prijemu proveri podatke, kategorije i ograničenja.",
+        "en": "Check the details, categories and restrictions when you receive it.",
+        "sl": "Ob prejemu preveri podatke, kategorije in omejitve."
+      },
+      "podroben_opis": {
+        "sr": "Ako primetiš grešku, pokaži karticu upravnoj enoti.",
+        "_meta": {
+          "slug": "slovenian-driving-licence",
+          "type": "licni_dokument"
+        },
+        "en": "If you spot an error, show the card to the administrative unit.",
+        "sl": "Če opaziš napako, pokaži kartico upravni enoti."
+      },
+      "pristojna_ustanova": {
+        "sr": "Upravna enota",
+        "en": "Administrative unit",
+        "sl": "Upravna enota"
+      },
+      "obrazec_url": null
+    }
+  },
+  "naziv": {
+    "sr": "Zamena strane vozačke dozvole za slovenačku",
+    "en": "Exchange a foreign driving licence for a Slovenian licence",
+    "sl": "Zamenjava tujega vozniškega dovoljenja za slovensko"
+  },
+  "opis": {
+    "sr": "Proveri uslove, rok i potrebu za ispitom prema državi koja je izdala tvoju dozvolu. Zahtev predaj lično u upravnoj enoti.",
+    "_meta": {
+      "target": "ALL",
+      "status": "published"
+    },
+    "en": "Check the conditions, deadline and test requirement for the country that issued your licence. Apply in person at an administrative unit.",
+    "sl": "Glede na državo izdaje preveri pogoje, rok in potrebo po izpitu. Vlogo oddaj osebno na upravni enoti."
+  },
+  "vrstni_red": 11,
+  "steps": [
+    {
+      "id": "0247067c-724e-5188-80b5-cf44dd3411ee",
+      "vrstni_red": 1,
+      "naziv": {
+        "sr": "Proveri da li možeš da zameniš dozvolu",
+        "en": "Check whether you can exchange your licence",
+        "sl": "Preveri, ali lahko zamenjaš dovoljenje"
+      },
+      "opis": {
+        "sr": "## Šta prvo proveravaš?\n\n- Za zamenu ti treba važeća strana vozačka dozvola. Ako je istekla, oduzeta ili privremeno oduzeta, ili imaš zabranu vožnje ili izdavanja dozvole, proveri svoj slučaj s upravnom enotom.\n- Uobičajeno prebivalište (običajno prebivališče) je mesto gde zbog ličnih ili poslovnih veza živiš najmanje 185 dana u kalendarskoj godini. Proveri taj uslov odvojeno od datuma prijave adrese.\n- Ako si tek prijavio privremeno prebivalište, Infotujci kao polaznu tačku navodi šest meseci od prve prijave. Proveri s upravnom enotom kada ispunjavaš uslov uobičajenog prebivališta.\n\n## Ako si u Sloveniji zbog studija\n\n- Pohađanje škole ili fakulteta samo po sebi ne prenosi uobičajeno prebivalište. Ako si ovde samo zbog studija, Infotujci navodi da po tom osnovu ne ispunjavaš uslov za zamenu.\n- Ako imaš i druge lične ili poslovne veze sa Slovenijom, pitaj upravnu enotu kako će utvrditi tvoje uobičajeno prebivalište.",
+        "_meta": {
+          "slug": "check-exchange-eligibility",
+          "summary": {
+            "sr": "Proveri važenje strane dozvole i uslov uobičajenog prebivališta u Sloveniji.",
+            "en": "Check that your foreign licence is valid and that your normal residence is in Slovenia.",
+            "sl": "Preveri veljavnost tujega dovoljenja in pogoj običajnega prebivališča v Sloveniji."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "PISRS – Zakon o voznikih (ZVoz-1)",
+              "url": "https://pisrs.si/pregledPredpisa?id=ZAKO7164"
+            },
+            {
+              "title": "Infotujci – Zamenjava vozniškega dovoljenja, izdanega v tujini",
+              "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/voznisko-dovoljenje-in-vozila/voznisko-dovoljenje/"
+            },
+            {
+              "title": "Ministrstvo za infrastrukturo – Novosti glede zamenjave vozniških dovoljenj",
+              "url": "https://www.gov.si/novice/2025-12-18-novosti-glede-zamenjave-vozniskih-dovoljenj-nekaterih-drzav/"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Šta prvo proveravaš?",
+                "markdown": "- Za zamenu ti treba važeća strana vozačka dozvola. Ako je istekla, oduzeta ili privremeno oduzeta, ili imaš zabranu vožnje ili izdavanja dozvole, proveri svoj slučaj s upravnom enotom.\n- Uobičajeno prebivalište (običajno prebivališče) je mesto gde zbog ličnih ili poslovnih veza živiš najmanje 185 dana u kalendarskoj godini. Proveri taj uslov odvojeno od datuma prijave adrese.\n- Ako si tek prijavio privremeno prebivalište, Infotujci kao polaznu tačku navodi šest meseci od prve prijave. Proveri s upravnom enotom kada ispunjavaš uslov uobičajenog prebivališta.",
+                "type": "eligibility",
+                "items": [
+                  "Za zamenu ti treba važeća strana vozačka dozvola. Ako je istekla, oduzeta ili privremeno oduzeta, ili imaš zabranu vožnje ili izdavanja dozvole, proveri svoj slučaj s upravnom enotom.",
+                  "Uobičajeno prebivalište (običajno prebivališče) je mesto gde zbog ličnih ili poslovnih veza živiš najmanje 185 dana u kalendarskoj godini. Proveri taj uslov odvojeno od datuma prijave adrese.",
+                  "Ako si tek prijavio privremeno prebivalište, Infotujci kao polaznu tačku navodi šest meseci od prve prijave. Proveri s upravnom enotom kada ispunjavaš uslov uobičajenog prebivališta."
+                ]
+              },
+              {
+                "title": "Ako si u Sloveniji zbog studija",
+                "markdown": "- Pohađanje škole ili fakulteta samo po sebi ne prenosi uobičajeno prebivalište. Ako si ovde samo zbog studija, Infotujci navodi da po tom osnovu ne ispunjavaš uslov za zamenu.\n- Ako imaš i druge lične ili poslovne veze sa Slovenijom, pitaj upravnu enotu kako će utvrditi tvoje uobičajeno prebivalište.",
+                "type": "warning",
+                "items": [
+                  "Pohađanje škole ili fakulteta samo po sebi ne prenosi uobičajeno prebivalište. Ako si ovde samo zbog studija, Infotujci navodi da po tom osnovu ne ispunjavaš uslov za zamenu.",
+                  "Ako imaš i druge lične ili poslovne veze sa Slovenijom, pitaj upravnu enotu kako će utvrditi tvoje uobičajeno prebivalište."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "What should you check first?",
+                "markdown": "- You need a valid foreign driving licence. If it has expired, been withdrawn or temporarily suspended, or you are banned from driving or from obtaining a licence, check your case with an administrative unit.\n- Normal residence (običajno prebivališče) is where you live for at least 185 days in a calendar year because of personal or occupational ties. Check this requirement separately from the date you registered your address.\n- If you recently registered a temporary address, Infotujci gives six months from first registration as a starting point. Ask an administrative unit when you meet the normal residence requirement.",
+                "type": "eligibility",
+                "items": [
+                  "You need a valid foreign driving licence. If it has expired, been withdrawn or temporarily suspended, or you are banned from driving or from obtaining a licence, check your case with an administrative unit.",
+                  "Normal residence (običajno prebivališče) is where you live for at least 185 days in a calendar year because of personal or occupational ties. Check this requirement separately from the date you registered your address.",
+                  "If you recently registered a temporary address, Infotujci gives six months from first registration as a starting point. Ask an administrative unit when you meet the normal residence requirement."
+                ]
+              },
+              {
+                "title": "If you are in Slovenia to study",
+                "markdown": "- Attending school or university by itself does not transfer your normal residence. If you are here solely to study, Infotujci says this basis does not meet the residence requirement for exchange.\n- If you also have other personal or occupational ties to Slovenia, ask the administrative unit how it will determine your normal residence.",
+                "type": "warning",
+                "items": [
+                  "Attending school or university by itself does not transfer your normal residence. If you are here solely to study, Infotujci says this basis does not meet the residence requirement for exchange.",
+                  "If you also have other personal or occupational ties to Slovenia, ask the administrative unit how it will determine your normal residence."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kaj najprej preveriš?",
+                "markdown": "- Za zamenjavo potrebuješ veljavno tuje vozniško dovoljenje. Če je poteklo, je odvzeto ali začasno odvzeto oziroma imaš prepoved vožnje ali izdaje dovoljenja, svoj primer preveri pri upravni enoti.\n- Običajno prebivališče je kraj, kjer zaradi osebnih ali poklicnih vezi živiš najmanj 185 dni v koledarskem letu. Ta pogoj preveri ločeno od datuma prijave naslova.\n- Če si začasno prebivališče prijavil pred kratkim, Infotujci kot izhodišče navaja šest mesecev od prve prijave. Pri upravni enoti preveri, kdaj izpolnjuješ pogoj običajnega prebivališča.",
+                "type": "eligibility",
+                "items": [
+                  "Za zamenjavo potrebuješ veljavno tuje vozniško dovoljenje. Če je poteklo, je odvzeto ali začasno odvzeto oziroma imaš prepoved vožnje ali izdaje dovoljenja, svoj primer preveri pri upravni enoti.",
+                  "Običajno prebivališče je kraj, kjer zaradi osebnih ali poklicnih vezi živiš najmanj 185 dni v koledarskem letu. Ta pogoj preveri ločeno od datuma prijave naslova.",
+                  "Če si začasno prebivališče prijavil pred kratkim, Infotujci kot izhodišče navaja šest mesecev od prve prijave. Pri upravni enoti preveri, kdaj izpolnjuješ pogoj običajnega prebivališča."
+                ]
+              },
+              {
+                "title": "Če si v Sloveniji zaradi študija",
+                "markdown": "- Obiskovanje šole ali fakultete samo po sebi ne pomeni prenosa običajnega prebivališča. Če si tukaj samo zaradi študija, Infotujci navaja, da na tej podlagi ne izpolnjuješ pogoja za zamenjavo.\n- Če imaš s Slovenijo tudi druge osebne ali poklicne vezi, vprašaj upravno enoto, kako bo ugotovila tvoje običajno prebivališče.",
+                "type": "warning",
+                "items": [
+                  "Obiskovanje šole ali fakultete samo po sebi ne pomeni prenosa običajnega prebivališča. Če si tukaj samo zaradi študija, Infotujci navaja, da na tej podlagi ne izpolnjuješ pogoja za zamenjavo.",
+                  "Če imaš s Slovenijo tudi druge osebne ali poklicne vezi, vprašaj upravno enoto, kako bo ugotovila tvoje običajno prebivališče."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## What should you check first?\n\n- You need a valid foreign driving licence. If it has expired, been withdrawn or temporarily suspended, or you are banned from driving or from obtaining a licence, check your case with an administrative unit.\n- Normal residence (običajno prebivališče) is where you live for at least 185 days in a calendar year because of personal or occupational ties. Check this requirement separately from the date you registered your address.\n- If you recently registered a temporary address, Infotujci gives six months from first registration as a starting point. Ask an administrative unit when you meet the normal residence requirement.\n\n## If you are in Slovenia to study\n\n- Attending school or university by itself does not transfer your normal residence. If you are here solely to study, Infotujci says this basis does not meet the residence requirement for exchange.\n- If you also have other personal or occupational ties to Slovenia, ask the administrative unit how it will determine your normal residence.",
+        "sl": "## Kaj najprej preveriš?\n\n- Za zamenjavo potrebuješ veljavno tuje vozniško dovoljenje. Če je poteklo, je odvzeto ali začasno odvzeto oziroma imaš prepoved vožnje ali izdaje dovoljenja, svoj primer preveri pri upravni enoti.\n- Običajno prebivališče je kraj, kjer zaradi osebnih ali poklicnih vezi živiš najmanj 185 dni v koledarskem letu. Ta pogoj preveri ločeno od datuma prijave naslova.\n- Če si začasno prebivališče prijavil pred kratkim, Infotujci kot izhodišče navaja šest mesecev od prve prijave. Pri upravni enoti preveri, kdaj izpolnjuješ pogoj običajnega prebivališča.\n\n## Če si v Sloveniji zaradi študija\n\n- Obiskovanje šole ali fakultete samo po sebi ne pomeni prenosa običajnega prebivališča. Če si tukaj samo zaradi študija, Infotujci navaja, da na tej podlagi ne izpolnjuješ pogoja za zamenjavo.\n- Če imaš s Slovenijo tudi druge osebne ali poklicne vezi, vprašaj upravno enoto, kako bo ugotovila tvoje običajno prebivališče."
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "876addc6-1f0f-5c2b-93da-1ed2f5b0b5dd",
+      "vrstni_red": 2,
+      "naziv": {
+        "sr": "Proveri da li moraš na praktični ispit",
+        "en": "Check whether a practical test is required",
+        "sl": "Preveri, ali moraš opraviti praktični izpit"
+      },
+      "opis": {
+        "sr": "## Srbija, BiH, Crna Gora, Severna Makedonija i Kosovo\n\n- Za važeću dozvolu iz ovih pet zemalja možeš koristiti zamenu bez praktičnog ispita najkasnije godinu dana od dana prijave prebivališta u Sloveniji, ako ispunjavaš ostale uslove.\n- Ako je prošlo više od godinu dana, primenjuje se redovna zamena po članu 67 i potreban je praktični ispit. Rok se računa od prijave prebivališta, a pravilo važi od 20. decembra 2025.\n- Ako je postupak započet pre 20. decembra 2025, završava se po ranijim pravilima uz praktični ispit.\n- Primer za srpsku dozvolu: ako si prijavio prebivalište 15. februara 2026, jednogodišnji rok ističe 15. februara 2027. Proveri uslove i predaj zahtev dovoljno rano da upravna enota obradi zamenu u roku.\n\n## Kako je za druge zemlje?\n\n- EU, Island, Lihtenštajn i Norveška – zamena važeće dozvole je dobrovoljna i praktični ispit nije potreban.\n- Švajcarska, San Marino, Ujedinjeno Kraljevstvo, Ostrvo Man, Gernzi, Džerzi i Gibraltar – nema praktičnog ispita pri zameni.\n- Japan – izuzetak od praktičnog ispita važi za AM, A1, A2, A, B1 i B. Južna Koreja, UAE i Australija – važi za B1 i B.\n- Za ostale zemlje i kategorije praktični ispit je pravilo. Ako si EU/EEP dozvolu dobio prethodnom zamenom dozvole iz treće države, pitaj upravnu enotu kako će tretirati tvoju dozvolu.\n\n## Ako imaš probnu dozvolu iz Srbije\n\n- Zvanični izvori koje navodimo ne potvrđuju da se srpska probna vozačka dozvola prihvata za zamenu. Pitaj upravnu enotu za svoju vrstu dozvole pre zakazivanja pregleda ili ispita. Posebno proveri da li s njom smeš da voziš u Sloveniji.",
+        "_meta": {
+          "slug": "check-practical-test",
+          "summary": {
+            "sr": "Pogledaj državu izdavanja, kategorije i datum prijave prebivališta u Sloveniji.",
+            "en": "Check the issuing country, licence categories and date of residence registration in Slovenia.",
+            "sl": "Preveri državo izdaje, kategorije in datum prijave prebivališča v Sloveniji."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "Ministrstvo za infrastrukturo – Novosti glede zamenjave vozniških dovoljenj",
+              "url": "https://www.gov.si/novice/2025-12-18-novosti-glede-zamenjave-vozniskih-dovoljenj-nekaterih-drzav/"
+            },
+            {
+              "title": "PISRS – ZVoz-1F (68.a člen in prehodna določba)",
+              "url": "https://pisrs.si/api/datoteke/integracije/415141920"
+            },
+            {
+              "title": "PISRS – Pravilnik o vozniških dovoljenjih",
+              "url": "https://pisrs.si/api/datoteke/integracije/351512624"
+            },
+            {
+              "title": "Infotujci – Zamenjava vozniškega dovoljenja, izdanega v tujini",
+              "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/voznisko-dovoljenje-in-vozila/voznisko-dovoljenje/"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Srbija, BiH, Crna Gora, Severna Makedonija i Kosovo",
+                "markdown": "- Za važeću dozvolu iz ovih pet zemalja možeš koristiti zamenu bez praktičnog ispita najkasnije godinu dana od dana prijave prebivališta u Sloveniji, ako ispunjavaš ostale uslove.\n- Ako je prošlo više od godinu dana, primenjuje se redovna zamena po članu 67 i potreban je praktični ispit. Rok se računa od prijave prebivališta, a pravilo važi od 20. decembra 2025.\n- Ako je postupak započet pre 20. decembra 2025, završava se po ranijim pravilima uz praktični ispit.\n- Primer za srpsku dozvolu: ako si prijavio prebivalište 15. februara 2026, jednogodišnji rok ističe 15. februara 2027. Proveri uslove i predaj zahtev dovoljno rano da upravna enota obradi zamenu u roku.",
+                "type": "deadline",
+                "items": [
+                  "Za važeću dozvolu iz ovih pet zemalja možeš koristiti zamenu bez praktičnog ispita najkasnije godinu dana od dana prijave prebivališta u Sloveniji, ako ispunjavaš ostale uslove.",
+                  "Ako je prošlo više od godinu dana, primenjuje se redovna zamena po članu 67 i potreban je praktični ispit. Rok se računa od prijave prebivališta, a pravilo važi od 20. decembra 2025.",
+                  "Ako je postupak započet pre 20. decembra 2025, završava se po ranijim pravilima uz praktični ispit.",
+                  "Primer za srpsku dozvolu: ako si prijavio prebivalište 15. februara 2026, jednogodišnji rok ističe 15. februara 2027. Proveri uslove i predaj zahtev dovoljno rano da upravna enota obradi zamenu u roku."
+                ]
+              },
+              {
+                "title": "Kako je za druge zemlje?",
+                "markdown": "- EU, Island, Lihtenštajn i Norveška – zamena važeće dozvole je dobrovoljna i praktični ispit nije potreban.\n- Švajcarska, San Marino, Ujedinjeno Kraljevstvo, Ostrvo Man, Gernzi, Džerzi i Gibraltar – nema praktičnog ispita pri zameni.\n- Japan – izuzetak od praktičnog ispita važi za AM, A1, A2, A, B1 i B. Južna Koreja, UAE i Australija – važi za B1 i B.\n- Za ostale zemlje i kategorije praktični ispit je pravilo. Ako si EU/EEP dozvolu dobio prethodnom zamenom dozvole iz treće države, pitaj upravnu enotu kako će tretirati tvoju dozvolu.",
+                "type": "eligibility",
+                "items": [
+                  "EU, Island, Lihtenštajn i Norveška – zamena važeće dozvole je dobrovoljna i praktični ispit nije potreban.",
+                  "Švajcarska, San Marino, Ujedinjeno Kraljevstvo, Ostrvo Man, Gernzi, Džerzi i Gibraltar – nema praktičnog ispita pri zameni.",
+                  "Japan – izuzetak od praktičnog ispita važi za AM, A1, A2, A, B1 i B. Južna Koreja, UAE i Australija – važi za B1 i B.",
+                  "Za ostale zemlje i kategorije praktični ispit je pravilo. Ako si EU/EEP dozvolu dobio prethodnom zamenom dozvole iz treće države, pitaj upravnu enotu kako će tretirati tvoju dozvolu."
+                ]
+              },
+              {
+                "title": "Ako imaš probnu dozvolu iz Srbije",
+                "markdown": "- Zvanični izvori koje navodimo ne potvrđuju da se srpska probna vozačka dozvola prihvata za zamenu. Pitaj upravnu enotu za svoju vrstu dozvole pre zakazivanja pregleda ili ispita. Posebno proveri da li s njom smeš da voziš u Sloveniji.",
+                "type": "warning",
+                "items": [
+                  "Zvanični izvori koje navodimo ne potvrđuju da se srpska probna vozačka dozvola prihvata za zamenu. Pitaj upravnu enotu za svoju vrstu dozvole pre zakazivanja pregleda ili ispita. Posebno proveri da li s njom smeš da voziš u Sloveniji."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia and Kosovo",
+                "markdown": "- If you meet the other conditions, you can exchange a valid licence from any of these five countries without taking a practical test no later than one year from the date you registered your residence in Slovenia.\n- After more than one year, the standard exchange under Article 67 applies and requires a practical test. The year runs from residence registration, and the rule took effect on 20 December 2025.\n- Applications started before 20 December 2025 follow the previous rules and require a practical test.\n- For example, if you hold a Serbian licence and registered your residence on 15 February 2026, the one-year period ends on 15 February 2027. Check the conditions and apply early enough for the administrative unit to process the exchange in time.",
+                "type": "deadline",
+                "items": [
+                  "If you meet the other conditions, you can exchange a valid licence from any of these five countries without taking a practical test no later than one year from the date you registered your residence in Slovenia.",
+                  "After more than one year, the standard exchange under Article 67 applies and requires a practical test. The year runs from residence registration, and the rule took effect on 20 December 2025.",
+                  "Applications started before 20 December 2025 follow the previous rules and require a practical test.",
+                  "For example, if you hold a Serbian licence and registered your residence on 15 February 2026, the one-year period ends on 15 February 2027. Check the conditions and apply early enough for the administrative unit to process the exchange in time."
+                ]
+              },
+              {
+                "title": "What about other issuing countries?",
+                "markdown": "- EU, Iceland, Liechtenstein and Norway – exchanging a valid licence is voluntary and requires no practical test.\n- Switzerland, San Marino, United Kingdom, Isle of Man, Guernsey, Jersey and Gibraltar – no practical test is required for exchange.\n- Japan – the practical test exemption applies to AM, A1, A2, A, B1 and B. South Korea, UAE and Australia – it applies to B1 and B.\n- Other countries and categories generally require a practical test. If your EU/EEA licence was obtained by exchanging a licence from a non-EU/EEA country, ask the administrative unit how it will treat your licence.",
+                "type": "eligibility",
+                "items": [
+                  "EU, Iceland, Liechtenstein and Norway – exchanging a valid licence is voluntary and requires no practical test.",
+                  "Switzerland, San Marino, United Kingdom, Isle of Man, Guernsey, Jersey and Gibraltar – no practical test is required for exchange.",
+                  "Japan – the practical test exemption applies to AM, A1, A2, A, B1 and B. South Korea, UAE and Australia – it applies to B1 and B.",
+                  "Other countries and categories generally require a practical test. If your EU/EEA licence was obtained by exchanging a licence from a non-EU/EEA country, ask the administrative unit how it will treat your licence."
+                ]
+              },
+              {
+                "title": "If you hold a Serbian probationary licence",
+                "markdown": "- The official sources linked here do not confirm whether a Serbian probationary licence (probna vozačka dozvola) can be exchanged. Ask the administrative unit about your licence type before booking an examination or test. Check separately whether you can drive in Slovenia with that licence.",
+                "type": "warning",
+                "items": [
+                  "The official sources linked here do not confirm whether a Serbian probationary licence (probna vozačka dozvola) can be exchanged. Ask the administrative unit about your licence type before booking an examination or test. Check separately whether you can drive in Slovenia with that licence."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Srbija, BiH, Črna gora, Severna Makedonija in Kosovo",
+                "markdown": "- Veljavno dovoljenje iz teh petih držav lahko zamenjaš brez praktičnega izpita najpozneje eno leto od dneva prijave prebivališča v Sloveniji, če izpolnjuješ tudi druge pogoje.\n- Po več kot enem letu velja redna zamenjava po 67. členu in potrebuješ praktični izpit. Rok teče od prijave prebivališča, pravilo pa velja od 20. decembra 2025.\n- Postopek, začet pred 20. decembrom 2025, se konča po prejšnjih pravilih s praktičnim izpitom.\n- Primer za srbsko dovoljenje: če si prebivališče prijavil 15. februarja 2026, se enoletni rok izteče 15. februarja 2027. Preveri pogoje in pravočasno oddaj vlogo, da lahko upravna enota zamenjavo opravi v roku.",
+                "type": "deadline",
+                "items": [
+                  "Veljavno dovoljenje iz teh petih držav lahko zamenjaš brez praktičnega izpita najpozneje eno leto od dneva prijave prebivališča v Sloveniji, če izpolnjuješ tudi druge pogoje.",
+                  "Po več kot enem letu velja redna zamenjava po 67. členu in potrebuješ praktični izpit. Rok teče od prijave prebivališča, pravilo pa velja od 20. decembra 2025.",
+                  "Postopek, začet pred 20. decembrom 2025, se konča po prejšnjih pravilih s praktičnim izpitom.",
+                  "Primer za srbsko dovoljenje: če si prebivališče prijavil 15. februarja 2026, se enoletni rok izteče 15. februarja 2027. Preveri pogoje in pravočasno oddaj vlogo, da lahko upravna enota zamenjavo opravi v roku."
+                ]
+              },
+              {
+                "title": "Kako je z drugimi državami?",
+                "markdown": "- EU, Islandija, Lihtenštajn in Norveška – zamenjava veljavnega dovoljenja je prostovoljna in praktični izpit ni potreben.\n- Švica, San Marino, Združeno kraljestvo, otok Man, Guernsey, Jersey in Gibraltar – pri zamenjavi praktični izpit ni potreben.\n- Japonska – izjema pri praktičnem izpitu velja za AM, A1, A2, A, B1 in B. Južna Koreja, ZAE in Avstralija – izjema velja za B1 in B.\n- Za druge države in kategorije je praktični izpit praviloma potreben. Če si dovoljenje EU/EGP pridobil z zamenjavo dovoljenja tretje države, vprašaj upravno enoto, kako bo obravnavala tvoje dovoljenje.",
+                "type": "eligibility",
+                "items": [
+                  "EU, Islandija, Lihtenštajn in Norveška – zamenjava veljavnega dovoljenja je prostovoljna in praktični izpit ni potreben.",
+                  "Švica, San Marino, Združeno kraljestvo, otok Man, Guernsey, Jersey in Gibraltar – pri zamenjavi praktični izpit ni potreben.",
+                  "Japonska – izjema pri praktičnem izpitu velja za AM, A1, A2, A, B1 in B. Južna Koreja, ZAE in Avstralija – izjema velja za B1 in B.",
+                  "Za druge države in kategorije je praktični izpit praviloma potreben. Če si dovoljenje EU/EGP pridobil z zamenjavo dovoljenja tretje države, vprašaj upravno enoto, kako bo obravnavala tvoje dovoljenje."
+                ]
+              },
+              {
+                "title": "Če imaš srbsko dovoljenje vrste probna vozačka dozvola",
+                "markdown": "- Navedeni uradni viri ne potrjujejo, da lahko srbsko dovoljenje vrste probna vozačka dozvola zamenjaš. Pred naročanjem na pregled ali izpit pri upravni enoti preveri svojo vrsto dovoljenja. Posebej preveri, ali smeš s tem dovoljenjem voziti v Sloveniji.",
+                "type": "warning",
+                "items": [
+                  "Navedeni uradni viri ne potrjujejo, da lahko srbsko dovoljenje vrste probna vozačka dozvola zamenjaš. Pred naročanjem na pregled ali izpit pri upravni enoti preveri svojo vrsto dovoljenja. Posebej preveri, ali smeš s tem dovoljenjem voziti v Sloveniji."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia and Kosovo\n\n- If you meet the other conditions, you can exchange a valid licence from any of these five countries without taking a practical test no later than one year from the date you registered your residence in Slovenia.\n- After more than one year, the standard exchange under Article 67 applies and requires a practical test. The year runs from residence registration, and the rule took effect on 20 December 2025.\n- Applications started before 20 December 2025 follow the previous rules and require a practical test.\n- For example, if you hold a Serbian licence and registered your residence on 15 February 2026, the one-year period ends on 15 February 2027. Check the conditions and apply early enough for the administrative unit to process the exchange in time.\n\n## What about other issuing countries?\n\n- EU, Iceland, Liechtenstein and Norway – exchanging a valid licence is voluntary and requires no practical test.\n- Switzerland, San Marino, United Kingdom, Isle of Man, Guernsey, Jersey and Gibraltar – no practical test is required for exchange.\n- Japan – the practical test exemption applies to AM, A1, A2, A, B1 and B. South Korea, UAE and Australia – it applies to B1 and B.\n- Other countries and categories generally require a practical test. If your EU/EEA licence was obtained by exchanging a licence from a non-EU/EEA country, ask the administrative unit how it will treat your licence.\n\n## If you hold a Serbian probationary licence\n\n- The official sources linked here do not confirm whether a Serbian probationary licence (probna vozačka dozvola) can be exchanged. Ask the administrative unit about your licence type before booking an examination or test. Check separately whether you can drive in Slovenia with that licence.",
+        "sl": "## Srbija, BiH, Črna gora, Severna Makedonija in Kosovo\n\n- Veljavno dovoljenje iz teh petih držav lahko zamenjaš brez praktičnega izpita najpozneje eno leto od dneva prijave prebivališča v Sloveniji, če izpolnjuješ tudi druge pogoje.\n- Po več kot enem letu velja redna zamenjava po 67. členu in potrebuješ praktični izpit. Rok teče od prijave prebivališča, pravilo pa velja od 20. decembra 2025.\n- Postopek, začet pred 20. decembrom 2025, se konča po prejšnjih pravilih s praktičnim izpitom.\n- Primer za srbsko dovoljenje: če si prebivališče prijavil 15. februarja 2026, se enoletni rok izteče 15. februarja 2027. Preveri pogoje in pravočasno oddaj vlogo, da lahko upravna enota zamenjavo opravi v roku.\n\n## Kako je z drugimi državami?\n\n- EU, Islandija, Lihtenštajn in Norveška – zamenjava veljavnega dovoljenja je prostovoljna in praktični izpit ni potreben.\n- Švica, San Marino, Združeno kraljestvo, otok Man, Guernsey, Jersey in Gibraltar – pri zamenjavi praktični izpit ni potreben.\n- Japonska – izjema pri praktičnem izpitu velja za AM, A1, A2, A, B1 in B. Južna Koreja, ZAE in Avstralija – izjema velja za B1 in B.\n- Za druge države in kategorije je praktični izpit praviloma potreben. Če si dovoljenje EU/EGP pridobil z zamenjavo dovoljenja tretje države, vprašaj upravno enoto, kako bo obravnavala tvoje dovoljenje.\n\n## Če imaš srbsko dovoljenje vrste probna vozačka dozvola\n\n- Navedeni uradni viri ne potrjujejo, da lahko srbsko dovoljenje vrste probna vozačka dozvola zamenjaš. Pred naročanjem na pregled ali izpit pri upravni enoti preveri svojo vrsto dovoljenja. Posebej preveri, ali smeš s tem dovoljenjem voziti v Sloveniji."
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "f6a85a1d-24db-5e4b-8147-dfee86338e1f",
+      "vrstni_red": 3,
+      "naziv": {
+        "sr": "Pripremi dokumenta",
+        "en": "Gather your documents",
+        "sl": "Pripravi dokumente"
+      },
+      "opis": {
+        "sr": "## Šta poneti\n\n- Ponesi original važeće strane vozačke dozvole i fotografiju 35 × 45 mm ili referentni broj e-fotografije ovlašćenog fotografa.\n- Ako nisi državljanin EU, pripremi važeći pasoš. Ako si državljanin EU, pripremi važeću ličnu kartu države EU ili pasoš.\n\n## Kako da dokažeš boravak u državi izdavanja?\n\n- Za dozvole iz Srbije, BiH, Crne Gore, Severne Makedonije i Kosova pripremi dokaz da si pri sticanju dozvole ispunjavao uslov najmanje šest meseci boravka u državi izdavanja. Pravilnik predviđa izuzetak za dozvole iz EU, Islanda, Norveške i Lihtenštajna.\n- Za Srbiju pripremi, na primer, potvrdu o prebivalištu za relevantan period. Školska dokumentacija, ugovor o radu ili zakupu mogu potkrepiti stvarni boravak. Pitaj upravnu enotu koje dokaze prihvata za tvoj slučaj.\n\n## Verifikacija, prevod i dopunska dokumenta\n\n- Upravna enota može neke podatke pribaviti službenim putem. Proveri da li moraš sam da pribaviš potvrdu o autentičnosti, kategorijama ili zabrani vožnje.\n- Za srpsku dozvolu, ako traže potvrdu od izdavaoca, obrati se nadležnoj jedinici MUP-a Srbije koja je izdala dozvolu i prenesi joj šta upravna enota traži. Proveri s konzulatom Srbije u Ljubljani da li može pomoći na daljinu.\n- Ako kategorije ili važenje nisu jasni sa dozvole, upravna enota može tražiti overeni prevod ili drugi prihvatljiv dokaz. Proveri koji dokaz prihvata pre nego što ga platiš.",
+        "_meta": {
+          "slug": "prepare-licence-documents",
+          "summary": {
+            "sr": "Pripremi stranu dozvolu i fotografiju. Ako si van EU, ponesi važeći pasoš. Kao državljanin EU možeš koristiti važeću ličnu kartu države EU ili pasoš.",
+            "en": "Gather your foreign licence and photo. If you are a non-EU citizen, bring a valid passport. EU citizens can use a valid EU national identity card or passport.",
+            "sl": "Pripravi tuje dovoljenje in fotografijo. Če nisi državljan EU, prinesi veljaven potni list. Državljani EU lahko uporabijo veljavno osebno izkaznico države EU ali potni list."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "Ministrstvo za infrastrukturo – Novosti glede zamenjave vozniških dovoljenj",
+              "url": "https://www.gov.si/novice/2025-12-18-novosti-glede-zamenjave-vozniskih-dovoljenj-nekaterih-drzav/"
+            },
+            {
+              "title": "PISRS – Pravilnik o vozniških dovoljenjih",
+              "url": "https://pisrs.si/api/datoteke/integracije/351512624"
+            },
+            {
+              "title": "Infotujci – Zamenjava vozniškega dovoljenja, izdanega v tujini",
+              "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/voznisko-dovoljenje-in-vozila/voznisko-dovoljenje/"
+            },
+            {
+              "title": "Ambasada Republike Srbije u Ljubljani – Kontakt",
+              "url": "https://ljubljana.mfa.gov.rs/gradjani/kontakt"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "foreign-driving-licence",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "required",
+              "condition": null
+            },
+            {
+              "slug": "passport",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ponesi važeći pasoš ako nisi državljanin EU. Ako jesi, pasoš možeš poneti umesto važeće lične karte države EU.",
+                "en": "Bring a valid passport if you are a non-EU citizen. EU citizens may bring one in place of a valid EU national identity card.",
+                "sl": "Če nisi državljan EU, prinesi veljaven potni list. Če si državljan EU, lahko uporabiš potni list namesto veljavne osebne izkaznice države EU."
+              }
+            },
+            {
+              "slug": "national-identity-card",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ponesi kao alternativu pasošu samo ako si državljanin EU i imaš važeću ličnu kartu države EU.",
+                "en": "Bring this as an alternative to a passport only if you are an EU citizen with a valid EU national identity card.",
+                "sl": "Prinesi kot alternativo potnemu listu le, če si državljan EU in imaš veljavno osebno izkaznico države EU."
+              }
+            },
+            {
+              "slug": "driving-licence-photo",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "required",
+              "condition": null
+            },
+            {
+              "slug": "issuing-country-residence-proof",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Pripremi za dozvolu izdatu van EU, Islanda, Norveške i Lihtenštajna. Proveri da li enota već može da pribavi dokaz.",
+                "en": "Prepare this for a licence issued outside the EU, Iceland, Norway and Liechtenstein. Check whether the administrative unit can obtain the evidence.",
+                "sl": "Pripravi za dovoljenje iz države zunaj EU, Islandije, Norveške in Lihtenštajna. Preveri, ali dokazilo lahko pridobi upravna enota."
+              }
+            },
+            {
+              "slug": "foreign-licence-verification",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Pribavi potvrdu samo ako upravna enota traži da je sam dostaviš.",
+                "en": "Obtain confirmation if the administrative unit asks you to provide it yourself.",
+                "sl": "Potrdilo pridobi, če upravna enota zahteva, da ga predložiš sam."
+              }
+            },
+            {
+              "slug": "foreign-licence-category-proof",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Priloži ako iz strane dozvole nisu jasne kategorije ili važenje i enota traži dokaz.",
+                "en": "Provide this if your foreign licence does not clearly show the categories or validity and the unit requests evidence.",
+                "sl": "Predloži, če iz tujega dovoljenja niso razvidne kategorije ali veljavnost in upravna enota zahteva dokazilo."
+              }
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Šta poneti",
+                "markdown": "- Ponesi original važeće strane vozačke dozvole i fotografiju 35 × 45 mm ili referentni broj e-fotografije ovlašćenog fotografa.\n- Ako nisi državljanin EU, pripremi važeći pasoš. Ako si državljanin EU, pripremi važeću ličnu kartu države EU ili pasoš.",
+                "type": "actions",
+                "items": [
+                  "Ponesi original važeće strane vozačke dozvole i fotografiju 35 × 45 mm ili referentni broj e-fotografije ovlašćenog fotografa.",
+                  "Ako nisi državljanin EU, pripremi važeći pasoš. Ako si državljanin EU, pripremi važeću ličnu kartu države EU ili pasoš."
+                ]
+              },
+              {
+                "title": "Kako da dokažeš boravak u državi izdavanja?",
+                "markdown": "- Za dozvole iz Srbije, BiH, Crne Gore, Severne Makedonije i Kosova pripremi dokaz da si pri sticanju dozvole ispunjavao uslov najmanje šest meseci boravka u državi izdavanja. Pravilnik predviđa izuzetak za dozvole iz EU, Islanda, Norveške i Lihtenštajna.\n- Za Srbiju pripremi, na primer, potvrdu o prebivalištu za relevantan period. Školska dokumentacija, ugovor o radu ili zakupu mogu potkrepiti stvarni boravak. Pitaj upravnu enotu koje dokaze prihvata za tvoj slučaj.",
+                "type": "actions",
+                "items": [
+                  "Za dozvole iz Srbije, BiH, Crne Gore, Severne Makedonije i Kosova pripremi dokaz da si pri sticanju dozvole ispunjavao uslov najmanje šest meseci boravka u državi izdavanja. Pravilnik predviđa izuzetak za dozvole iz EU, Islanda, Norveške i Lihtenštajna.",
+                  "Za Srbiju pripremi, na primer, potvrdu o prebivalištu za relevantan period. Školska dokumentacija, ugovor o radu ili zakupu mogu potkrepiti stvarni boravak. Pitaj upravnu enotu koje dokaze prihvata za tvoj slučaj."
+                ]
+              },
+              {
+                "title": "Verifikacija, prevod i dopunska dokumenta",
+                "markdown": "- Upravna enota može neke podatke pribaviti službenim putem. Proveri da li moraš sam da pribaviš potvrdu o autentičnosti, kategorijama ili zabrani vožnje.\n- Za srpsku dozvolu, ako traže potvrdu od izdavaoca, obrati se nadležnoj jedinici MUP-a Srbije koja je izdala dozvolu i prenesi joj šta upravna enota traži. Proveri s konzulatom Srbije u Ljubljani da li može pomoći na daljinu.\n- Ako kategorije ili važenje nisu jasni sa dozvole, upravna enota može tražiti overeni prevod ili drugi prihvatljiv dokaz. Proveri koji dokaz prihvata pre nego što ga platiš.",
+                "type": "warning",
+                "items": [
+                  "Upravna enota može neke podatke pribaviti službenim putem. Proveri da li moraš sam da pribaviš potvrdu o autentičnosti, kategorijama ili zabrani vožnje.",
+                  "Za srpsku dozvolu, ako traže potvrdu od izdavaoca, obrati se nadležnoj jedinici MUP-a Srbije koja je izdala dozvolu i prenesi joj šta upravna enota traži. Proveri s konzulatom Srbije u Ljubljani da li može pomoći na daljinu.",
+                  "Ako kategorije ili važenje nisu jasni sa dozvole, upravna enota može tražiti overeni prevod ili drugi prihvatljiv dokaz. Proveri koji dokaz prihvata pre nego što ga platiš."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "What should you bring?",
+                "markdown": "- Bring the original valid foreign driving licence and a 35 × 45 mm photo or an electronic photo reference from an authorised photographer.\n- If you are a non-EU citizen, bring a valid passport. If you are an EU citizen, bring a valid EU national identity card or passport.",
+                "type": "actions",
+                "items": [
+                  "Bring the original valid foreign driving licence and a 35 × 45 mm photo or an electronic photo reference from an authorised photographer.",
+                  "If you are a non-EU citizen, bring a valid passport. If you are an EU citizen, bring a valid EU national identity card or passport."
+                ]
+              },
+              {
+                "title": "How do you prove residence in the issuing country?",
+                "markdown": "- For licences from Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia or Kosovo, prepare proof that you met the minimum six-month residence requirement in the issuing country when you obtained your licence. The regulation exempts licences from the EU, Iceland, Norway and Liechtenstein from this evidence requirement.\n- For Serbia, for example, prepare a residence certificate covering the relevant period. School records, an employment contract or a tenancy agreement can support proof of actual residence. Ask the administrative unit what it accepts for your case.",
+                "type": "actions",
+                "items": [
+                  "For licences from Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia or Kosovo, prepare proof that you met the minimum six-month residence requirement in the issuing country when you obtained your licence. The regulation exempts licences from the EU, Iceland, Norway and Liechtenstein from this evidence requirement.",
+                  "For Serbia, for example, prepare a residence certificate covering the relevant period. School records, an employment contract or a tenancy agreement can support proof of actual residence. Ask the administrative unit what it accepts for your case."
+                ]
+              },
+              {
+                "title": "Verification, translation and further evidence",
+                "markdown": "- The administrative unit can obtain some information through official channels. Check whether you need to obtain confirmation of authenticity, categories or any driving ban yourself.\n- For a Serbian licence, if the unit asks for confirmation from the issuing authority, contact the Serbian Ministry of Interior office that issued your licence and explain the request. Ask the Serbian consulate in Ljubljana whether it can help remotely.\n- If the categories or validity are unclear from the licence, the administrative unit may ask for a certified translation or other acceptable evidence. Check which evidence it accepts before paying for it.",
+                "type": "warning",
+                "items": [
+                  "The administrative unit can obtain some information through official channels. Check whether you need to obtain confirmation of authenticity, categories or any driving ban yourself.",
+                  "For a Serbian licence, if the unit asks for confirmation from the issuing authority, contact the Serbian Ministry of Interior office that issued your licence and explain the request. Ask the Serbian consulate in Ljubljana whether it can help remotely.",
+                  "If the categories or validity are unclear from the licence, the administrative unit may ask for a certified translation or other acceptable evidence. Check which evidence it accepts before paying for it."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kaj prineseš",
+                "markdown": "- Prinesi izvirnik veljavnega tujega vozniškega dovoljenja in fotografijo 35 × 45 mm ali referenčno številko e-fotografije pooblaščenega fotografa.\n- Če nisi državljan EU, pripravi veljaven potni list. Če si državljan EU, pripravi veljavno osebno izkaznico države EU ali potni list.",
+                "type": "actions",
+                "items": [
+                  "Prinesi izvirnik veljavnega tujega vozniškega dovoljenja in fotografijo 35 × 45 mm ali referenčno številko e-fotografije pooblaščenega fotografa.",
+                  "Če nisi državljan EU, pripravi veljaven potni list. Če si državljan EU, pripravi veljavno osebno izkaznico države EU ali potni list."
+                ]
+              },
+              {
+                "title": "Kako dokažeš prebivanje v državi izdaje?",
+                "markdown": "- Za dovoljenje iz Srbije, BiH, Črne gore, Severne Makedonije ali Kosova pripravi dokaz, da si ob pridobitvi dovoljenja izpolnjeval pogoj najmanj šestmesečnega prebivanja v državi izdaje. Pravilnik določa izjemo za dovoljenja iz EU, Islandije, Norveške in Lihtenštajna.\n- Za Srbijo pripravi na primer potrdilo o prebivališču za ustrezno obdobje. Šolske listine, pogodba o zaposlitvi ali najemna pogodba lahko podprejo dokaz o dejanskem prebivanju. Vprašaj upravno enoto, katera dokazila sprejme v tvojem primeru.",
+                "type": "actions",
+                "items": [
+                  "Za dovoljenje iz Srbije, BiH, Črne gore, Severne Makedonije ali Kosova pripravi dokaz, da si ob pridobitvi dovoljenja izpolnjeval pogoj najmanj šestmesečnega prebivanja v državi izdaje. Pravilnik določa izjemo za dovoljenja iz EU, Islandije, Norveške in Lihtenštajna.",
+                  "Za Srbijo pripravi na primer potrdilo o prebivališču za ustrezno obdobje. Šolske listine, pogodba o zaposlitvi ali najemna pogodba lahko podprejo dokaz o dejanskem prebivanju. Vprašaj upravno enoto, katera dokazila sprejme v tvojem primeru."
+                ]
+              },
+              {
+                "title": "Preverjanje dovoljenja, prevod in dodatna dokazila",
+                "markdown": "- Upravna enota lahko nekatere podatke pridobi po uradni dolžnosti. Preveri, ali moraš sam pridobiti potrdilo o pristnosti, kategorijah ali prepovedi vožnje.\n- Če za srbsko dovoljenje zahtevajo potrdilo izdajatelja, se obrni na pristojno enoto srbskega MUP, ki je dovoljenje izdala, in pojasni zahtevo upravne enote. Pri srbskem konzulatu v Ljubljani preveri, ali ti lahko pomaga na daljavo.\n- Če kategorije ali veljavnost iz dovoljenja niso razvidne, lahko upravna enota zahteva overjen prevod ali drugo sprejemljivo dokazilo. Pred plačilom preveri, katero dokazilo sprejme.",
+                "type": "warning",
+                "items": [
+                  "Upravna enota lahko nekatere podatke pridobi po uradni dolžnosti. Preveri, ali moraš sam pridobiti potrdilo o pristnosti, kategorijah ali prepovedi vožnje.",
+                  "Če za srbsko dovoljenje zahtevajo potrdilo izdajatelja, se obrni na pristojno enoto srbskega MUP, ki je dovoljenje izdala, in pojasni zahtevo upravne enote. Pri srbskem konzulatu v Ljubljani preveri, ali ti lahko pomaga na daljavo.",
+                  "Če kategorije ali veljavnost iz dovoljenja niso razvidne, lahko upravna enota zahteva overjen prevod ali drugo sprejemljivo dokazilo. Pred plačilom preveri, katero dokazilo sprejme."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## What should you bring?\n\n- Bring the original valid foreign driving licence and a 35 × 45 mm photo or an electronic photo reference from an authorised photographer.\n- If you are a non-EU citizen, bring a valid passport. If you are an EU citizen, bring a valid EU national identity card or passport.\n\n## How do you prove residence in the issuing country?\n\n- For licences from Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia or Kosovo, prepare proof that you met the minimum six-month residence requirement in the issuing country when you obtained your licence. The regulation exempts licences from the EU, Iceland, Norway and Liechtenstein from this evidence requirement.\n- For Serbia, for example, prepare a residence certificate covering the relevant period. School records, an employment contract or a tenancy agreement can support proof of actual residence. Ask the administrative unit what it accepts for your case.\n\n## Verification, translation and further evidence\n\n- The administrative unit can obtain some information through official channels. Check whether you need to obtain confirmation of authenticity, categories or any driving ban yourself.\n- For a Serbian licence, if the unit asks for confirmation from the issuing authority, contact the Serbian Ministry of Interior office that issued your licence and explain the request. Ask the Serbian consulate in Ljubljana whether it can help remotely.\n- If the categories or validity are unclear from the licence, the administrative unit may ask for a certified translation or other acceptable evidence. Check which evidence it accepts before paying for it.",
+        "sl": "## Kaj prineseš\n\n- Prinesi izvirnik veljavnega tujega vozniškega dovoljenja in fotografijo 35 × 45 mm ali referenčno številko e-fotografije pooblaščenega fotografa.\n- Če nisi državljan EU, pripravi veljaven potni list. Če si državljan EU, pripravi veljavno osebno izkaznico države EU ali potni list.\n\n## Kako dokažeš prebivanje v državi izdaje?\n\n- Za dovoljenje iz Srbije, BiH, Črne gore, Severne Makedonije ali Kosova pripravi dokaz, da si ob pridobitvi dovoljenja izpolnjeval pogoj najmanj šestmesečnega prebivanja v državi izdaje. Pravilnik določa izjemo za dovoljenja iz EU, Islandije, Norveške in Lihtenštajna.\n- Za Srbijo pripravi na primer potrdilo o prebivališču za ustrezno obdobje. Šolske listine, pogodba o zaposlitvi ali najemna pogodba lahko podprejo dokaz o dejanskem prebivanju. Vprašaj upravno enoto, katera dokazila sprejme v tvojem primeru.\n\n## Preverjanje dovoljenja, prevod in dodatna dokazila\n\n- Upravna enota lahko nekatere podatke pridobi po uradni dolžnosti. Preveri, ali moraš sam pridobiti potrdilo o pristnosti, kategorijah ali prepovedi vožnje.\n- Če za srbsko dovoljenje zahtevajo potrdilo izdajatelja, se obrni na pristojno enoto srbskega MUP, ki je dovoljenje izdala, in pojasni zahtevo upravne enote. Pri srbskem konzulatu v Ljubljani preveri, ali ti lahko pomaga na daljavo.\n- Če kategorije ali veljavnost iz dovoljenja niso razvidne, lahko upravna enota zahteva overjen prevod ali drugo sprejemljivo dokazilo. Pred plačilom preveri, katero dokazilo sprejme."
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "86e1752f-bfb6-5d21-b5fe-688ad641da0a",
+      "vrstni_red": 4,
+      "naziv": {
+        "sr": "Obavi lekarski pregled ako je potreban",
+        "en": "Get a medical examination if required",
+        "sl": "Opravi zdravniški pregled, če je potreben"
+      },
+      "opis": {
+        "sr": "## Kako zakazuješ pregled?\n\n- Za dozvole iz Srbije, BiH, Crne Gore, Severne Makedonije i Kosova pripremi lekarsko uverenje i kad si oslobođen praktičnog ispita.\n- Obrati se ovlašćenom pružaocu medicine rada, saobraćaja i sporta (medicina dela, prometa in športa). Reci da menjaš stranu dozvolu, navedi kategorije i pitaj šta da poneseš.\n- Dobijaš zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo za odgovarajuće kategorije. Infotujci navodi da uverenje važi tri godine. Proveri šta piše na tvom uverenju.\n\n## Kada se preskače?\n\n- Izuzetak pri zameni važi za dozvole iz EU, Islanda, Norveške, Lihtenštajna, Švajcarske, San Marina, Ujedinjenog Kraljevstva, Ostrva Man, Gernzija, Džerzija i Gibraltara.\n\n## Primer cene\n\n- ZD Logatec navodi 60,75 € za pregled kandidata prve grupe, koja uključuje kategoriju B. To je primer iz cenovnika. Traži cenu baš za zamenu strane dozvole i pitaj da li se dodatni pregledi doplaćuju.",
+        "_meta": {
+          "slug": "get-driving-medical-certificate",
+          "summary": {
+            "sr": "Zakaži pregled za kategorije koje želiš da zameniš i pripremi uverenje za upravnu enotu.",
+            "en": "Book an examination covering the categories you want to exchange and prepare the certificate for the administrative unit.",
+            "sl": "Naroči se na pregled za kategorije, ki jih želiš zamenjati, in pripravi spričevalo za upravno enoto."
+          },
+          "required": false,
+          "sources": [
+            {
+              "title": "Ministrstvo za infrastrukturo – Novosti glede zamenjave vozniških dovoljenj",
+              "url": "https://www.gov.si/novice/2025-12-18-novosti-glede-zamenjave-vozniskih-dovoljenj-nekaterih-drzav/"
+            },
+            {
+              "title": "PISRS – Pravilnik o vozniških dovoljenjih",
+              "url": "https://pisrs.si/api/datoteke/integracije/351512624"
+            },
+            {
+              "title": "Infotujci – Zamenjava vozniškega dovoljenja, izdanega v tujini",
+              "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/voznisko-dovoljenje-in-vozila/voznisko-dovoljenje/"
+            },
+            {
+              "title": "ZD Logatec – Cenik pregledov voznikov",
+              "url": "https://zd-logatec.si/samoplacnistvo/medicina-dela-prometa-in-sporta/"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "driving-medical-certificate",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Obavezno za dozvole iz pet zemalja regiona. Za ostale dozvole proveri izuzetke u koraku za pregled.",
+                "en": "Required for licences from the five regional countries. For others, check the exemptions in the medical examination step.",
+                "sl": "Obvezno za dovoljenja iz petih držav v regiji. Za druga dovoljenja preveri izjeme v koraku za pregled."
+              }
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Kako zakazuješ pregled?",
+                "markdown": "- Za dozvole iz Srbije, BiH, Crne Gore, Severne Makedonije i Kosova pripremi lekarsko uverenje i kad si oslobođen praktičnog ispita.\n- Obrati se ovlašćenom pružaocu medicine rada, saobraćaja i sporta (medicina dela, prometa in športa). Reci da menjaš stranu dozvolu, navedi kategorije i pitaj šta da poneseš.\n- Dobijaš zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo za odgovarajuće kategorije. Infotujci navodi da uverenje važi tri godine. Proveri šta piše na tvom uverenju.",
+                "type": "actions",
+                "items": [
+                  "Za dozvole iz Srbije, BiH, Crne Gore, Severne Makedonije i Kosova pripremi lekarsko uverenje i kad si oslobođen praktičnog ispita.",
+                  "Obrati se ovlašćenom pružaocu medicine rada, saobraćaja i sporta (medicina dela, prometa in športa). Reci da menjaš stranu dozvolu, navedi kategorije i pitaj šta da poneseš.",
+                  "Dobijaš zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo za odgovarajuće kategorije. Infotujci navodi da uverenje važi tri godine. Proveri šta piše na tvom uverenju."
+                ]
+              },
+              {
+                "title": "Kada se preskače?",
+                "markdown": "- Izuzetak pri zameni važi za dozvole iz EU, Islanda, Norveške, Lihtenštajna, Švajcarske, San Marina, Ujedinjenog Kraljevstva, Ostrva Man, Gernzija, Džerzija i Gibraltara.",
+                "type": "eligibility",
+                "items": [
+                  "Izuzetak pri zameni važi za dozvole iz EU, Islanda, Norveške, Lihtenštajna, Švajcarske, San Marina, Ujedinjenog Kraljevstva, Ostrva Man, Gernzija, Džerzija i Gibraltara."
+                ]
+              },
+              {
+                "title": "Primer cene",
+                "markdown": "- ZD Logatec navodi 60,75 € za pregled kandidata prve grupe, koja uključuje kategoriju B. To je primer iz cenovnika. Traži cenu baš za zamenu strane dozvole i pitaj da li se dodatni pregledi doplaćuju.",
+                "type": "fees",
+                "items": [
+                  "ZD Logatec navodi 60,75 € za pregled kandidata prve grupe, koja uključuje kategoriju B. To je primer iz cenovnika. Traži cenu baš za zamenu strane dozvole i pitaj da li se dodatni pregledi doplaćuju."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "How do you book an examination?",
+                "markdown": "- For licences from Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia and Kosovo, prepare a medical certificate even if you are exempt from the practical test.\n- Contact an authorised occupational, traffic and sports medicine provider (medicina dela, prometa in športa). Explain that you are exchanging a foreign licence, name your categories and ask what to bring.\n- You receive a medical fitness certificate (zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo) for the relevant categories. Infotujci gives a validity period of three years. Check what your certificate says.",
+                "type": "actions",
+                "items": [
+                  "For licences from Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia and Kosovo, prepare a medical certificate even if you are exempt from the practical test.",
+                  "Contact an authorised occupational, traffic and sports medicine provider (medicina dela, prometa in športa). Explain that you are exchanging a foreign licence, name your categories and ask what to bring.",
+                  "You receive a medical fitness certificate (zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo) for the relevant categories. Infotujci gives a validity period of three years. Check what your certificate says."
+                ]
+              },
+              {
+                "title": "When can you skip it?",
+                "markdown": "- The exchange exemption applies to licences from the EU, Iceland, Norway, Liechtenstein, Switzerland, San Marino, the United Kingdom, Isle of Man, Guernsey, Jersey and Gibraltar.",
+                "type": "eligibility",
+                "items": [
+                  "The exchange exemption applies to licences from the EU, Iceland, Norway, Liechtenstein, Switzerland, San Marino, the United Kingdom, Isle of Man, Guernsey, Jersey and Gibraltar."
+                ]
+              },
+              {
+                "title": "Example price",
+                "markdown": "- ZD Logatec lists €60.75 for a group-one candidate examination, which includes category B. This is an example from its price list. Ask for a quote for a foreign licence exchange and whether extra tests cost more.",
+                "type": "fees",
+                "items": [
+                  "ZD Logatec lists €60.75 for a group-one candidate examination, which includes category B. This is an example from its price list. Ask for a quote for a foreign licence exchange and whether extra tests cost more."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kako se naročiš na pregled?",
+                "markdown": "- Za dovoljenja iz Srbije, BiH, Črne gore, Severne Makedonije in Kosova pripravi zdravniško spričevalo tudi ob oprostitvi praktičnega izpita.\n- Obrni se na pooblaščenega izvajalca medicine dela, prometa in športa. Povej, da menjaš tuje dovoljenje, navedi kategorije in vprašaj, kaj moraš prinesti.\n- Za ustrezne kategorije dobiš zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo. Infotujci navaja triletno veljavnost. Preveri, kaj piše na tvojem spričevalu.",
+                "type": "actions",
+                "items": [
+                  "Za dovoljenja iz Srbije, BiH, Črne gore, Severne Makedonije in Kosova pripravi zdravniško spričevalo tudi ob oprostitvi praktičnega izpita.",
+                  "Obrni se na pooblaščenega izvajalca medicine dela, prometa in športa. Povej, da menjaš tuje dovoljenje, navedi kategorije in vprašaj, kaj moraš prinesti.",
+                  "Za ustrezne kategorije dobiš zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo. Infotujci navaja triletno veljavnost. Preveri, kaj piše na tvojem spričevalu."
+                ]
+              },
+              {
+                "title": "Kdaj ga lahko izpustiš?",
+                "markdown": "- Izjema pri zamenjavi velja za dovoljenja iz EU, Islandije, Norveške, Lihtenštajna, Švice, San Marina, Združenega kraljestva, otoka Man, Guernseyja, Jerseyja in Gibraltarja.",
+                "type": "eligibility",
+                "items": [
+                  "Izjema pri zamenjavi velja za dovoljenja iz EU, Islandije, Norveške, Lihtenštajna, Švice, San Marina, Združenega kraljestva, otoka Man, Guernseyja, Jerseyja in Gibraltarja."
+                ]
+              },
+              {
+                "title": "Primer cene",
+                "markdown": "- ZD Logatec navaja 60,75 € za pregled kandidata prve skupine, kamor spada kategorija B. To je primer iz cenika. Vprašaj po ceni za zamenjavo tujega dovoljenja in doplačilih za morebitne dodatne preglede.",
+                "type": "fees",
+                "items": [
+                  "ZD Logatec navaja 60,75 € za pregled kandidata prve skupine, kamor spada kategorija B. To je primer iz cenika. Vprašaj po ceni za zamenjavo tujega dovoljenja in doplačilih za morebitne dodatne preglede."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## How do you book an examination?\n\n- For licences from Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia and Kosovo, prepare a medical certificate even if you are exempt from the practical test.\n- Contact an authorised occupational, traffic and sports medicine provider (medicina dela, prometa in športa). Explain that you are exchanging a foreign licence, name your categories and ask what to bring.\n- You receive a medical fitness certificate (zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo) for the relevant categories. Infotujci gives a validity period of three years. Check what your certificate says.\n\n## When can you skip it?\n\n- The exchange exemption applies to licences from the EU, Iceland, Norway, Liechtenstein, Switzerland, San Marino, the United Kingdom, Isle of Man, Guernsey, Jersey and Gibraltar.\n\n## Example price\n\n- ZD Logatec lists €60.75 for a group-one candidate examination, which includes category B. This is an example from its price list. Ask for a quote for a foreign licence exchange and whether extra tests cost more.",
+        "sl": "## Kako se naročiš na pregled?\n\n- Za dovoljenja iz Srbije, BiH, Črne gore, Severne Makedonije in Kosova pripravi zdravniško spričevalo tudi ob oprostitvi praktičnega izpita.\n- Obrni se na pooblaščenega izvajalca medicine dela, prometa in športa. Povej, da menjaš tuje dovoljenje, navedi kategorije in vprašaj, kaj moraš prinesti.\n- Za ustrezne kategorije dobiš zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo. Infotujci navaja triletno veljavnost. Preveri, kaj piše na tvojem spričevalu.\n\n## Kdaj ga lahko izpustiš?\n\n- Izjema pri zamenjavi velja za dovoljenja iz EU, Islandije, Norveške, Lihtenštajna, Švice, San Marina, Združenega kraljestva, otoka Man, Guernseyja, Jerseyja in Gibraltarja.\n\n## Primer cene\n\n- ZD Logatec navaja 60,75 € za pregled kandidata prve skupine, kamor spada kategorija B. To je primer iz cenika. Vprašaj po ceni za zamenjavo tujega dovoljenja in doplačilih za morebitne dodatne preglede."
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "30f97e53-4ff5-5033-bc85-12633aee602d",
+      "vrstni_red": 5,
+      "naziv": {
+        "sr": "Predaj zahtev lično u upravnoj enoti",
+        "en": "Apply in person at an administrative unit",
+        "sl": "Vlogo oddaj osebno na upravni enoti"
+      },
+      "opis": {
+        "sr": "## Gde i kako predaješ zahtev?\n\n- Izaberi upravnu enotu u Sloveniji i proveri termin za zamenu dozvole. Idi lično, kako propisuju pravilnik i eUprava.\n- Na šalteru reci da tražiš „zamenjavo tujega vozniškega dovoljenja“. Proveri podatke i potpiši zahtev pred službenim licem. Zvanični PDF Priloga 1 služi da unapred vidiš obrazac.\n\n## Šta proveravaš na obrascu?\n\n- EMŠO – proveri slovenački matični broj. Priimek in ime – proveri prezime i ime prema identifikacionom dokumentu.\n- Naslov prebivališča – proveri svoju adresu. Prosim za – proveri da je označena zamena strane dozvole. Datum vloge – proveri datum predaje.\n- Obrazec vozniškega dovoljenja velja do – proveri rok važenja kartice. Kategorija, Datum izdaje, Velja do i Omejitve (12.) – proveri priznate kategorije, datume i kodove ograničenja, na primer za naočare.\n- Priimek in ime ter podpis zakonitega zastopnika i naredno polje Naslov prebivališča odnose se na zakonskog zastupnika, ako učestvuje u postupku.\n- Podpis prosilca – potpiši se pred službenim licem. Upravna enota i Številka registra su službeni podaci. Način in datum vročitve (PO / UE) beleži način i datum uručenja, a Podpis prejemnika se odnosi na uručenje.\n- Poleđina ima prostor za barkod i fotografiju. Odvojivi deo Potrdilo o prejemu vloge popunjava upravna enota. Pitaj da li ga dobijaš i gde važi ako ti je potreban dok čekaš dozvolu.\n\n## Šta plaćaš?\n\n- Portal SPOT navodi 25,85 € za zamenu dozvole. U upravnoj enoti proveri iznos i način plaćanja i sačuvaj dokaz o uplati.\n- Lekarski pregled, fotografija, eventualni prevod, ispit i usluge auto-škole plaćaju se zasebno kada su potrebni.\n\n## Mejl ako treba da proveriš svoj slučaj\n\n- Prilagodi podatke u uglastim zagradama i pošalji poruku izabranoj upravnoj enoti ako imaš probnu dozvolu ili ti nisu jasni ispit i dodatni dokazi.\n- Zadeva: Zamenjava tujega vozniškega dovoljenja\n- Pozdravljeni, imam vozniško dovoljenje, izdano v [država izdaje], vrste [redno ali probna vozačka dozvola], za kategorijo [kategorija]. Prebivališče v Sloveniji sem prijavil/-a [datum]. Ali lahko to dovoljenje zamenjam za slovensko in ali potrebujem praktični izpit? Prosim, sporočite tudi, ali podatke preverite sami oziroma katero potrdilo izdajatelja ali prevod moram predložiti. Hvala in lep pozdrav, [ime in priimek]",
+        "_meta": {
+          "slug": "submit-licence-exchange",
+          "summary": {
+            "sr": "Na šalteru proveri podatke na obrascu, potpiši zahtev i plati troškove izdavanja.",
+            "en": "Check the form at the counter, sign the application and pay the issuance charges.",
+            "sl": "Na okencu preveri podatke na obrazcu, podpiši vlogo in plačaj stroške izdaje."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "eUprava – Vloga za vozniško dovoljenje",
+              "url": "https://e-uprava.gov.si/si/podrocja/vloge/vloga.html?id=2483"
+            },
+            {
+              "title": "PISRS – Pravilnik o vozniških dovoljenjih",
+              "url": "https://pisrs.si/api/datoteke/integracije/351512624"
+            },
+            {
+              "title": "PISRS – Priloga 1 (vzorec vloge)",
+              "url": "https://pisrs.si/api/datoteke/integracije/351512597"
+            },
+            {
+              "title": "GOV.SI – Upravne enote",
+              "url": "https://www.gov.si/drzavni-organi/upravne-enote/"
+            },
+            {
+              "title": "eUprava – eSamonaročanje",
+              "url": "https://esamonarocanje.gov.si/"
+            },
+            {
+              "title": "SPOT – Vozniško dovoljenje in stroški postopka",
+              "url": "https://spot.gov.si/sl/dejavnosti-in-poklici/dovoljenja/dodaj-dovoljenje-230512155246"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "driving-licence-application-form",
+              "roles": [
+                "za_preuzimanje"
+              ],
+              "requirement": "optional",
+              "condition": null
+            },
+            {
+              "slug": "driving-licence-payment-proof",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "required",
+              "condition": null
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Gde i kako predaješ zahtev?",
+                "markdown": "- Izaberi upravnu enotu u Sloveniji i proveri termin za zamenu dozvole. Idi lično, kako propisuju pravilnik i eUprava.\n- Na šalteru reci da tražiš „zamenjavo tujega vozniškega dovoljenja“. Proveri podatke i potpiši zahtev pred službenim licem. Zvanični PDF Priloga 1 služi da unapred vidiš obrazac.",
+                "type": "location",
+                "items": [
+                  "Izaberi upravnu enotu u Sloveniji i proveri termin za zamenu dozvole. Idi lično, kako propisuju pravilnik i eUprava.",
+                  "Na šalteru reci da tražiš „zamenjavo tujega vozniškega dovoljenja“. Proveri podatke i potpiši zahtev pred službenim licem. Zvanični PDF Priloga 1 služi da unapred vidiš obrazac."
+                ]
+              },
+              {
+                "title": "Šta proveravaš na obrascu?",
+                "markdown": "- EMŠO – proveri slovenački matični broj. Priimek in ime – proveri prezime i ime prema identifikacionom dokumentu.\n- Naslov prebivališča – proveri svoju adresu. Prosim za – proveri da je označena zamena strane dozvole. Datum vloge – proveri datum predaje.\n- Obrazec vozniškega dovoljenja velja do – proveri rok važenja kartice. Kategorija, Datum izdaje, Velja do i Omejitve (12.) – proveri priznate kategorije, datume i kodove ograničenja, na primer za naočare.\n- Priimek in ime ter podpis zakonitega zastopnika i naredno polje Naslov prebivališča odnose se na zakonskog zastupnika, ako učestvuje u postupku.\n- Podpis prosilca – potpiši se pred službenim licem. Upravna enota i Številka registra su službeni podaci. Način in datum vročitve (PO / UE) beleži način i datum uručenja, a Podpis prejemnika se odnosi na uručenje.\n- Poleđina ima prostor za barkod i fotografiju. Odvojivi deo Potrdilo o prejemu vloge popunjava upravna enota. Pitaj da li ga dobijaš i gde važi ako ti je potreban dok čekaš dozvolu.",
+                "type": "actions",
+                "items": [
+                  "EMŠO – proveri slovenački matični broj. Priimek in ime – proveri prezime i ime prema identifikacionom dokumentu.",
+                  "Naslov prebivališča – proveri svoju adresu. Prosim za – proveri da je označena zamena strane dozvole. Datum vloge – proveri datum predaje.",
+                  "Obrazec vozniškega dovoljenja velja do – proveri rok važenja kartice. Kategorija, Datum izdaje, Velja do i Omejitve (12.) – proveri priznate kategorije, datume i kodove ograničenja, na primer za naočare.",
+                  "Priimek in ime ter podpis zakonitega zastopnika i naredno polje Naslov prebivališča odnose se na zakonskog zastupnika, ako učestvuje u postupku.",
+                  "Podpis prosilca – potpiši se pred službenim licem. Upravna enota i Številka registra su službeni podaci. Način in datum vročitve (PO / UE) beleži način i datum uručenja, a Podpis prejemnika se odnosi na uručenje.",
+                  "Poleđina ima prostor za barkod i fotografiju. Odvojivi deo Potrdilo o prejemu vloge popunjava upravna enota. Pitaj da li ga dobijaš i gde važi ako ti je potreban dok čekaš dozvolu."
+                ]
+              },
+              {
+                "title": "Šta plaćaš?",
+                "markdown": "- Portal SPOT navodi 25,85 € za zamenu dozvole. U upravnoj enoti proveri iznos i način plaćanja i sačuvaj dokaz o uplati.\n- Lekarski pregled, fotografija, eventualni prevod, ispit i usluge auto-škole plaćaju se zasebno kada su potrebni.",
+                "type": "fees",
+                "items": [
+                  "Portal SPOT navodi 25,85 € za zamenu dozvole. U upravnoj enoti proveri iznos i način plaćanja i sačuvaj dokaz o uplati.",
+                  "Lekarski pregled, fotografija, eventualni prevod, ispit i usluge auto-škole plaćaju se zasebno kada su potrebni."
+                ]
+              },
+              {
+                "title": "Mejl ako treba da proveriš svoj slučaj",
+                "markdown": "- Prilagodi podatke u uglastim zagradama i pošalji poruku izabranoj upravnoj enoti ako imaš probnu dozvolu ili ti nisu jasni ispit i dodatni dokazi.\n- Zadeva: Zamenjava tujega vozniškega dovoljenja\n- Pozdravljeni, imam vozniško dovoljenje, izdano v [država izdaje], vrste [redno ali probna vozačka dozvola], za kategorijo [kategorija]. Prebivališče v Sloveniji sem prijavil/-a [datum]. Ali lahko to dovoljenje zamenjam za slovensko in ali potrebujem praktični izpit? Prosim, sporočite tudi, ali podatke preverite sami oziroma katero potrdilo izdajatelja ali prevod moram predložiti. Hvala in lep pozdrav, [ime in priimek]",
+                "type": "actions",
+                "items": [
+                  "Prilagodi podatke u uglastim zagradama i pošalji poruku izabranoj upravnoj enoti ako imaš probnu dozvolu ili ti nisu jasni ispit i dodatni dokazi.",
+                  "Zadeva: Zamenjava tujega vozniškega dovoljenja",
+                  "Pozdravljeni, imam vozniško dovoljenje, izdano v [država izdaje], vrste [redno ali probna vozačka dozvola], za kategorijo [kategorija]. Prebivališče v Sloveniji sem prijavil/-a [datum]. Ali lahko to dovoljenje zamenjam za slovensko in ali potrebujem praktični izpit? Prosim, sporočite tudi, ali podatke preverite sami oziroma katero potrdilo izdajatelja ali prevod moram predložiti. Hvala in lep pozdrav, [ime in priimek]"
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "Where and how do you apply?",
+                "markdown": "- Choose an administrative unit in Slovenia and check appointment availability for licence exchanges. Apply in person as specified by the regulation and eUprava.\n- At the counter, say you are applying for a foreign driving licence exchange (zamenjavo tujega vozniškega dovoljenja). Check the details and sign before the official. You can review the official Priloga 1 form in advance.",
+                "type": "location",
+                "items": [
+                  "Choose an administrative unit in Slovenia and check appointment availability for licence exchanges. Apply in person as specified by the regulation and eUprava.",
+                  "At the counter, say you are applying for a foreign driving licence exchange (zamenjavo tujega vozniškega dovoljenja). Check the details and sign before the official. You can review the official Priloga 1 form in advance."
+                ]
+              },
+              {
+                "title": "What do you check on the form?",
+                "markdown": "- EMŠO – check your Slovenian personal identification number. Priimek in ime – check your surname and given name against your ID.\n- Naslov prebivališča – check your residential address. Prosim za – check that the application is for a foreign licence exchange. Datum vloge – check the application date.\n- Obrazec vozniškega dovoljenja velja do – check the card expiry date. Kategorija, Datum izdaje, Velja do and Omejitve (12.) – check the recognised categories, dates and restriction codes, such as a requirement to wear glasses.\n- Priimek in ime ter podpis zakonitega zastopnika and the next Naslov prebivališča field refer to a legal representative if one is involved.\n- Podpis prosilca – sign in front of the official. Upravna enota and Številka registra are official details. Način in datum vročitve (PO / UE) records the delivery method and date, and Podpis prejemnika refers to delivery.\n- The back has spaces for a barcode and photograph. The administrative unit completes the detachable Potrdilo o prejemu vloge section. Ask whether you will receive this receipt and where it is valid if you need it while waiting for the licence.",
+                "type": "actions",
+                "items": [
+                  "EMŠO – check your Slovenian personal identification number. Priimek in ime – check your surname and given name against your ID.",
+                  "Naslov prebivališča – check your residential address. Prosim za – check that the application is for a foreign licence exchange. Datum vloge – check the application date.",
+                  "Obrazec vozniškega dovoljenja velja do – check the card expiry date. Kategorija, Datum izdaje, Velja do and Omejitve (12.) – check the recognised categories, dates and restriction codes, such as a requirement to wear glasses.",
+                  "Priimek in ime ter podpis zakonitega zastopnika and the next Naslov prebivališča field refer to a legal representative if one is involved.",
+                  "Podpis prosilca – sign in front of the official. Upravna enota and Številka registra are official details. Način in datum vročitve (PO / UE) records the delivery method and date, and Podpis prejemnika refers to delivery.",
+                  "The back has spaces for a barcode and photograph. The administrative unit completes the detachable Potrdilo o prejemu vloge section. Ask whether you will receive this receipt and where it is valid if you need it while waiting for the licence."
+                ]
+              },
+              {
+                "title": "What do you pay?",
+                "markdown": "- The SPOT portal lists €25.85 for a licence exchange. Confirm the amount and payment method with the administrative unit and keep proof of payment.\n- Pay separately for the medical examination, photos, any translation, the test and driving school services when needed.",
+                "type": "fees",
+                "items": [
+                  "The SPOT portal lists €25.85 for a licence exchange. Confirm the amount and payment method with the administrative unit and keep proof of payment.",
+                  "Pay separately for the medical examination, photos, any translation, the test and driving school services when needed."
+                ]
+              },
+              {
+                "title": "Email to check your case",
+                "markdown": "- Adapt the details in square brackets and send the message to your chosen administrative unit if you hold a Serbian probationary licence or need to confirm the test or additional evidence.\n- Zadeva: Zamenjava tujega vozniškega dovoljenja\n- Pozdravljeni, imam vozniško dovoljenje, izdano v [država izdaje], vrste [redno ali probna vozačka dozvola], za kategorijo [kategorija]. Prebivališče v Sloveniji sem prijavil/-a [datum]. Ali lahko to dovoljenje zamenjam za slovensko in ali potrebujem praktični izpit? Prosim, sporočite tudi, ali podatke preverite sami oziroma katero potrdilo izdajatelja ali prevod moram predložiti. Hvala in lep pozdrav, [ime in priimek]",
+                "type": "actions",
+                "items": [
+                  "Adapt the details in square brackets and send the message to your chosen administrative unit if you hold a Serbian probationary licence or need to confirm the test or additional evidence.",
+                  "Zadeva: Zamenjava tujega vozniškega dovoljenja",
+                  "Pozdravljeni, imam vozniško dovoljenje, izdano v [država izdaje], vrste [redno ali probna vozačka dozvola], za kategorijo [kategorija]. Prebivališče v Sloveniji sem prijavil/-a [datum]. Ali lahko to dovoljenje zamenjam za slovensko in ali potrebujem praktični izpit? Prosim, sporočite tudi, ali podatke preverite sami oziroma katero potrdilo izdajatelja ali prevod moram predložiti. Hvala in lep pozdrav, [ime in priimek]"
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kje in kako oddaš vlogo?",
+                "markdown": "- Izberi upravno enoto v Sloveniji in preveri termin za zamenjavo dovoljenja. Vlogo oddaj osebno, kot določata pravilnik in eUprava.\n- Na okencu povej, da želiš zamenjavo tujega vozniškega dovoljenja. Preveri podatke in podpiši vlogo pred uradno osebo. V uradnem PDF obrazcu Priloga 1 si lahko obrazec ogledaš vnaprej.",
+                "type": "location",
+                "items": [
+                  "Izberi upravno enoto v Sloveniji in preveri termin za zamenjavo dovoljenja. Vlogo oddaj osebno, kot določata pravilnik in eUprava.",
+                  "Na okencu povej, da želiš zamenjavo tujega vozniškega dovoljenja. Preveri podatke in podpiši vlogo pred uradno osebo. V uradnem PDF obrazcu Priloga 1 si lahko obrazec ogledaš vnaprej."
+                ]
+              },
+              {
+                "title": "Kaj preveriš na obrazcu?",
+                "markdown": "- EMŠO – preveri enotno matično številko občana. Priimek in ime – preveri priimek in ime po osebnem dokumentu.\n- Naslov prebivališča – preveri svoj naslov. Prosim za – preveri, ali je navedena zamenjava tujega dovoljenja. Datum vloge – preveri dan oddaje.\n- Obrazec vozniškega dovoljenja velja do – preveri veljavnost kartice. Kategorija, Datum izdaje, Velja do in Omejitve (12.) – preveri priznane kategorije, datume in kode omejitev, na primer za očala.\n- Priimek in ime ter podpis zakonitega zastopnika in naslednje polje Naslov prebivališča se nanašata na zakonitega zastopnika, če sodeluje v postopku.\n- Podpis prosilca – podpiši se pred uradno osebo. Upravna enota in Številka registra sta uradna podatka. Način in datum vročitve (PO / UE) beleži način in datum vročitve, Podpis prejemnika pa se nanaša na vročitev.\n- Na hrbtni strani je prostor za črtno kodo in fotografijo. Odstranljivi del Potrdilo o prejemu vloge izpolni upravna enota. Če ga potrebuješ med čakanjem na dovoljenje, vprašaj, ali ga prejmeš in kje velja.",
+                "type": "actions",
+                "items": [
+                  "EMŠO – preveri enotno matično številko občana. Priimek in ime – preveri priimek in ime po osebnem dokumentu.",
+                  "Naslov prebivališča – preveri svoj naslov. Prosim za – preveri, ali je navedena zamenjava tujega dovoljenja. Datum vloge – preveri dan oddaje.",
+                  "Obrazec vozniškega dovoljenja velja do – preveri veljavnost kartice. Kategorija, Datum izdaje, Velja do in Omejitve (12.) – preveri priznane kategorije, datume in kode omejitev, na primer za očala.",
+                  "Priimek in ime ter podpis zakonitega zastopnika in naslednje polje Naslov prebivališča se nanašata na zakonitega zastopnika, če sodeluje v postopku.",
+                  "Podpis prosilca – podpiši se pred uradno osebo. Upravna enota in Številka registra sta uradna podatka. Način in datum vročitve (PO / UE) beleži način in datum vročitve, Podpis prejemnika pa se nanaša na vročitev.",
+                  "Na hrbtni strani je prostor za črtno kodo in fotografijo. Odstranljivi del Potrdilo o prejemu vloge izpolni upravna enota. Če ga potrebuješ med čakanjem na dovoljenje, vprašaj, ali ga prejmeš in kje velja."
+                ]
+              },
+              {
+                "title": "Kaj plačaš?",
+                "markdown": "- Portal SPOT za zamenjavo dovoljenja navaja 25,85 €. Pri upravni enoti preveri znesek in način plačila ter shrani dokazilo o plačilu.\n- Zdravniški pregled, fotografijo, morebitni prevod, izpit in storitve šole vožnje plačaš posebej, kadar so potrebni.",
+                "type": "fees",
+                "items": [
+                  "Portal SPOT za zamenjavo dovoljenja navaja 25,85 €. Pri upravni enoti preveri znesek in način plačila ter shrani dokazilo o plačilu.",
+                  "Zdravniški pregled, fotografijo, morebitni prevod, izpit in storitve šole vožnje plačaš posebej, kadar so potrebni."
+                ]
+              },
+              {
+                "title": "E-pošta za preverjanje konkretnega primera",
+                "markdown": "- Prilagodi podatke v oglatih oklepajih in pošlji sporočilo izbrani upravni enoti, če imaš srbsko dovoljenje vrste probna vozačka dozvola ali želiš preveriti izpit in dodatna dokazila.\n- Zadeva: Zamenjava tujega vozniškega dovoljenja\n- Pozdravljeni, imam vozniško dovoljenje, izdano v [država izdaje], vrste [redno ali probna vozačka dozvola], za kategorijo [kategorija]. Prebivališče v Sloveniji sem prijavil/-a [datum]. Ali lahko to dovoljenje zamenjam za slovensko in ali potrebujem praktični izpit? Prosim, sporočite tudi, ali podatke preverite sami oziroma katero potrdilo izdajatelja ali prevod moram predložiti. Hvala in lep pozdrav, [ime in priimek]",
+                "type": "actions",
+                "items": [
+                  "Prilagodi podatke v oglatih oklepajih in pošlji sporočilo izbrani upravni enoti, če imaš srbsko dovoljenje vrste probna vozačka dozvola ali želiš preveriti izpit in dodatna dokazila.",
+                  "Zadeva: Zamenjava tujega vozniškega dovoljenja",
+                  "Pozdravljeni, imam vozniško dovoljenje, izdano v [država izdaje], vrste [redno ali probna vozačka dozvola], za kategorijo [kategorija]. Prebivališče v Sloveniji sem prijavil/-a [datum]. Ali lahko to dovoljenje zamenjam za slovensko in ali potrebujem praktični izpit? Prosim, sporočite tudi, ali podatke preverite sami oziroma katero potrdilo izdajatelja ali prevod moram predložiti. Hvala in lep pozdrav, [ime in priimek]"
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## Where and how do you apply?\n\n- Choose an administrative unit in Slovenia and check appointment availability for licence exchanges. Apply in person as specified by the regulation and eUprava.\n- At the counter, say you are applying for a foreign driving licence exchange (zamenjavo tujega vozniškega dovoljenja). Check the details and sign before the official. You can review the official Priloga 1 form in advance.\n\n## What do you check on the form?\n\n- EMŠO – check your Slovenian personal identification number. Priimek in ime – check your surname and given name against your ID.\n- Naslov prebivališča – check your residential address. Prosim za – check that the application is for a foreign licence exchange. Datum vloge – check the application date.\n- Obrazec vozniškega dovoljenja velja do – check the card expiry date. Kategorija, Datum izdaje, Velja do and Omejitve (12.) – check the recognised categories, dates and restriction codes, such as a requirement to wear glasses.\n- Priimek in ime ter podpis zakonitega zastopnika and the next Naslov prebivališča field refer to a legal representative if one is involved.\n- Podpis prosilca – sign in front of the official. Upravna enota and Številka registra are official details. Način in datum vročitve (PO / UE) records the delivery method and date, and Podpis prejemnika refers to delivery.\n- The back has spaces for a barcode and photograph. The administrative unit completes the detachable Potrdilo o prejemu vloge section. Ask whether you will receive this receipt and where it is valid if you need it while waiting for the licence.\n\n## What do you pay?\n\n- The SPOT portal lists €25.85 for a licence exchange. Confirm the amount and payment method with the administrative unit and keep proof of payment.\n- Pay separately for the medical examination, photos, any translation, the test and driving school services when needed.\n\n## Email to check your case\n\n- Adapt the details in square brackets and send the message to your chosen administrative unit if you hold a Serbian probationary licence or need to confirm the test or additional evidence.\n- Zadeva: Zamenjava tujega vozniškega dovoljenja\n- Pozdravljeni, imam vozniško dovoljenje, izdano v [država izdaje], vrste [redno ali probna vozačka dozvola], za kategorijo [kategorija]. Prebivališče v Sloveniji sem prijavil/-a [datum]. Ali lahko to dovoljenje zamenjam za slovensko in ali potrebujem praktični izpit? Prosim, sporočite tudi, ali podatke preverite sami oziroma katero potrdilo izdajatelja ali prevod moram predložiti. Hvala in lep pozdrav, [ime in priimek]",
+        "sl": "## Kje in kako oddaš vlogo?\n\n- Izberi upravno enoto v Sloveniji in preveri termin za zamenjavo dovoljenja. Vlogo oddaj osebno, kot določata pravilnik in eUprava.\n- Na okencu povej, da želiš zamenjavo tujega vozniškega dovoljenja. Preveri podatke in podpiši vlogo pred uradno osebo. V uradnem PDF obrazcu Priloga 1 si lahko obrazec ogledaš vnaprej.\n\n## Kaj preveriš na obrazcu?\n\n- EMŠO – preveri enotno matično številko občana. Priimek in ime – preveri priimek in ime po osebnem dokumentu.\n- Naslov prebivališča – preveri svoj naslov. Prosim za – preveri, ali je navedena zamenjava tujega dovoljenja. Datum vloge – preveri dan oddaje.\n- Obrazec vozniškega dovoljenja velja do – preveri veljavnost kartice. Kategorija, Datum izdaje, Velja do in Omejitve (12.) – preveri priznane kategorije, datume in kode omejitev, na primer za očala.\n- Priimek in ime ter podpis zakonitega zastopnika in naslednje polje Naslov prebivališča se nanašata na zakonitega zastopnika, če sodeluje v postopku.\n- Podpis prosilca – podpiši se pred uradno osebo. Upravna enota in Številka registra sta uradna podatka. Način in datum vročitve (PO / UE) beleži način in datum vročitve, Podpis prejemnika pa se nanaša na vročitev.\n- Na hrbtni strani je prostor za črtno kodo in fotografijo. Odstranljivi del Potrdilo o prejemu vloge izpolni upravna enota. Če ga potrebuješ med čakanjem na dovoljenje, vprašaj, ali ga prejmeš in kje velja.\n\n## Kaj plačaš?\n\n- Portal SPOT za zamenjavo dovoljenja navaja 25,85 €. Pri upravni enoti preveri znesek in način plačila ter shrani dokazilo o plačilu.\n- Zdravniški pregled, fotografijo, morebitni prevod, izpit in storitve šole vožnje plačaš posebej, kadar so potrebni.\n\n## E-pošta za preverjanje konkretnega primera\n\n- Prilagodi podatke v oglatih oklepajih in pošlji sporočilo izbrani upravni enoti, če imaš srbsko dovoljenje vrste probna vozačka dozvola ali želiš preveriti izpit in dodatna dokazila.\n- Zadeva: Zamenjava tujega vozniškega dovoljenja\n- Pozdravljeni, imam vozniško dovoljenje, izdano v [država izdaje], vrste [redno ali probna vozačka dozvola], za kategorijo [kategorija]. Prebivališče v Sloveniji sem prijavil/-a [datum]. Ali lahko to dovoljenje zamenjam za slovensko in ali potrebujem praktični izpit? Prosim, sporočite tudi, ali podatke preverite sami oziroma katero potrdilo izdajatelja ali prevod moram predložiti. Hvala in lep pozdrav, [ime in priimek]"
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "87a03ff2-f856-53d3-b0a2-d6a12d2cc40d",
+      "vrstni_red": 6,
+      "naziv": {
+        "sr": "Položi praktični ispit ako je potreban",
+        "en": "Take the practical test if required",
+        "sl": "Opravi praktični izpit, če je potreben"
+      },
+      "opis": {
+        "sr": "## Kako da zakažeš i polažeš?\n\n- Ako upravna enota utvrdi da treba da polažeš, prati njen poziv za dopunu. Sa auto-školom dogovori vozilo, pripremu i kategoriju koja ti je potrebna.\n- Prijavi praktični ispit kod upravne enote i proveri slobodne termine. Kad položiš, dostavi dokaz ako ga enota ne može pribaviti iz službene evidencije.\n\n## Rok za dopunu\n\n- Infotujci navodi rok od 180 dana za dokaz o položenom ispitu. Prati tačan rok iz svog poziva. Ako iz opravdanog razloga ne možeš da ga ispuniš, traži produženje od upravne enote pre isteka.\n\n## Primer za kategoriju B\n\n- AVP navodi 37,50 € za praktični ispit kategorije B prema objavljenoj tarifi. Auto-škola posebno naplaćuje vozilo i dogovorene usluge. Proveri iznos prilikom prijave.",
+        "_meta": {
+          "slug": "take-licence-practical-test",
+          "summary": {
+            "sr": "Prati poziv za dopunu, dogovori vozilo sa auto-školom i prijavi se kod upravne enote.",
+            "en": "Follow the request for further evidence, arrange a vehicle with a driving school and register at an administrative unit.",
+            "sl": "Upoštevaj poziv za dopolnitev, dogovori se za vozilo s šolo vožnje in se prijavi na upravni enoti."
+          },
+          "required": false,
+          "sources": [
+            {
+              "title": "Infotujci – Zamenjava vozniškega dovoljenja, izdanega v tujini",
+              "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/voznisko-dovoljenje-in-vozila/voznisko-dovoljenje/"
+            },
+            {
+              "title": "AVP – Prijava na vozniški izpit",
+              "url": "https://www.avp-rs.si/vozniski-izpiti/o-vozniskem-izpitu/"
+            },
+            {
+              "title": "AVP – Tarifa vozniških izpitov",
+              "url": "https://www.avp-rs.si/tarifa-o-dolocitvi-cene-vozniskega-izpita-javne-agencije-republike-slovenije-za-varnost-prometa/"
+            },
+            {
+              "title": "AVP – Register šol vožnje",
+              "url": "https://rpo.avp-rs.si/Register.aspx"
+            },
+            {
+              "title": "eUprava – Prosti termini za opravljanje vozniškega izpita",
+              "url": "https://e-uprava.gov.si/si/javne-evidence/prosti-termini-zemljevid.html?lang=si"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "driving-practical-test-proof",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Potreban ako za zamenu moraš da položiš praktični deo ispita.",
+                "en": "Required if you must take a practical test for the exchange.",
+                "sl": "Potrebuješ ga, če je za zamenjavo zahtevan praktični del izpita."
+              }
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Kako da zakažeš i polažeš?",
+                "markdown": "- Ako upravna enota utvrdi da treba da polažeš, prati njen poziv za dopunu. Sa auto-školom dogovori vozilo, pripremu i kategoriju koja ti je potrebna.\n- Prijavi praktični ispit kod upravne enote i proveri slobodne termine. Kad položiš, dostavi dokaz ako ga enota ne može pribaviti iz službene evidencije.",
+                "type": "actions",
+                "items": [
+                  "Ako upravna enota utvrdi da treba da polažeš, prati njen poziv za dopunu. Sa auto-školom dogovori vozilo, pripremu i kategoriju koja ti je potrebna.",
+                  "Prijavi praktični ispit kod upravne enote i proveri slobodne termine. Kad položiš, dostavi dokaz ako ga enota ne može pribaviti iz službene evidencije."
+                ]
+              },
+              {
+                "title": "Rok za dopunu",
+                "markdown": "- Infotujci navodi rok od 180 dana za dokaz o položenom ispitu. Prati tačan rok iz svog poziva. Ako iz opravdanog razloga ne možeš da ga ispuniš, traži produženje od upravne enote pre isteka.",
+                "type": "deadline",
+                "items": [
+                  "Infotujci navodi rok od 180 dana za dokaz o položenom ispitu. Prati tačan rok iz svog poziva. Ako iz opravdanog razloga ne možeš da ga ispuniš, traži produženje od upravne enote pre isteka."
+                ]
+              },
+              {
+                "title": "Primer za kategoriju B",
+                "markdown": "- AVP navodi 37,50 € za praktični ispit kategorije B prema objavljenoj tarifi. Auto-škola posebno naplaćuje vozilo i dogovorene usluge. Proveri iznos prilikom prijave.",
+                "type": "fees",
+                "items": [
+                  "AVP navodi 37,50 € za praktični ispit kategorije B prema objavljenoj tarifi. Auto-škola posebno naplaćuje vozilo i dogovorene usluge. Proveri iznos prilikom prijave."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "How do you book and take the test?",
+                "markdown": "- If the administrative unit decides you need a test, follow its request for further evidence. Arrange the vehicle, preparation and appropriate category with a driving school.\n- Register for the practical test with an administrative unit and check available dates. After passing, submit proof if the administrative unit cannot obtain it from official records.",
+                "type": "actions",
+                "items": [
+                  "If the administrative unit decides you need a test, follow its request for further evidence. Arrange the vehicle, preparation and appropriate category with a driving school.",
+                  "Register for the practical test with an administrative unit and check available dates. After passing, submit proof if the administrative unit cannot obtain it from official records."
+                ]
+              },
+              {
+                "title": "Time limit for further evidence",
+                "markdown": "- Infotujci gives 180 days to submit proof that you passed. Follow the exact deadline in your notice. If you have a valid reason for needing more time, ask the administrative unit for an extension before the deadline.",
+                "type": "deadline",
+                "items": [
+                  "Infotujci gives 180 days to submit proof that you passed. Follow the exact deadline in your notice. If you have a valid reason for needing more time, ask the administrative unit for an extension before the deadline."
+                ]
+              },
+              {
+                "title": "Category B example",
+                "markdown": "- The AVP published tariff lists €37.50 for the category B practical test. The driving school charges separately for the vehicle and agreed services. Confirm the amount when booking.",
+                "type": "fees",
+                "items": [
+                  "The AVP published tariff lists €37.50 for the category B practical test. The driving school charges separately for the vehicle and agreed services. Confirm the amount when booking."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kako se prijaviš in opravljaš izpit?",
+                "markdown": "- Če upravna enota ugotovi, da potrebuješ izpit, upoštevaj njen poziv za dopolnitev. S šolo vožnje se dogovori za vozilo, pripravo in kategorijo, ki jo potrebuješ.\n- Na praktični izpit se prijavi pri upravni enoti in preveri proste termine. Ko izpit opraviš, predloži dokazilo, če ga enota ne more pridobiti iz uradne evidence.",
+                "type": "actions",
+                "items": [
+                  "Če upravna enota ugotovi, da potrebuješ izpit, upoštevaj njen poziv za dopolnitev. S šolo vožnje se dogovori za vozilo, pripravo in kategorijo, ki jo potrebuješ.",
+                  "Na praktični izpit se prijavi pri upravni enoti in preveri proste termine. Ko izpit opraviš, predloži dokazilo, če ga enota ne more pridobiti iz uradne evidence."
+                ]
+              },
+              {
+                "title": "Rok za dopolnitev",
+                "markdown": "- Infotujci navaja 180 dni za predložitev dokazila o opravljenem izpitu. Upoštevaj rok iz svojega poziva. Če ga iz upravičenega razloga ne moreš spoštovati, pred iztekom zaprosi upravno enoto za podaljšanje.",
+                "type": "deadline",
+                "items": [
+                  "Infotujci navaja 180 dni za predložitev dokazila o opravljenem izpitu. Upoštevaj rok iz svojega poziva. Če ga iz upravičenega razloga ne moreš spoštovati, pred iztekom zaprosi upravno enoto za podaljšanje."
+                ]
+              },
+              {
+                "title": "Primer za kategorijo B",
+                "markdown": "- AVP po objavljeni tarifi navaja 37,50 € za praktični izpit kategorije B. Šola vožnje posebej zaračuna vozilo in dogovorjene storitve. Ob prijavi preveri znesek.",
+                "type": "fees",
+                "items": [
+                  "AVP po objavljeni tarifi navaja 37,50 € za praktični izpit kategorije B. Šola vožnje posebej zaračuna vozilo in dogovorjene storitve. Ob prijavi preveri znesek."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## How do you book and take the test?\n\n- If the administrative unit decides you need a test, follow its request for further evidence. Arrange the vehicle, preparation and appropriate category with a driving school.\n- Register for the practical test with an administrative unit and check available dates. After passing, submit proof if the administrative unit cannot obtain it from official records.\n\n## Time limit for further evidence\n\n- Infotujci gives 180 days to submit proof that you passed. Follow the exact deadline in your notice. If you have a valid reason for needing more time, ask the administrative unit for an extension before the deadline.\n\n## Category B example\n\n- The AVP published tariff lists €37.50 for the category B practical test. The driving school charges separately for the vehicle and agreed services. Confirm the amount when booking.",
+        "sl": "## Kako se prijaviš in opravljaš izpit?\n\n- Če upravna enota ugotovi, da potrebuješ izpit, upoštevaj njen poziv za dopolnitev. S šolo vožnje se dogovori za vozilo, pripravo in kategorijo, ki jo potrebuješ.\n- Na praktični izpit se prijavi pri upravni enoti in preveri proste termine. Ko izpit opraviš, predloži dokazilo, če ga enota ne more pridobiti iz uradne evidence.\n\n## Rok za dopolnitev\n\n- Infotujci navaja 180 dni za predložitev dokazila o opravljenem izpitu. Upoštevaj rok iz svojega poziva. Če ga iz upravičenega razloga ne moreš spoštovati, pred iztekom zaprosi upravno enoto za podaljšanje.\n\n## Primer za kategorijo B\n\n- AVP po objavljeni tarifi navaja 37,50 € za praktični izpit kategorije B. Šola vožnje posebej zaračuna vozilo in dogovorjene storitve. Ob prijavi preveri znesek."
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "4c5b29cf-5c28-5789-aed3-ed6b5655b889",
+      "vrstni_red": 7,
+      "naziv": {
+        "sr": "Preuzmi i proveri slovenačku dozvolu",
+        "en": "Receive and check your Slovenian licence",
+        "sl": "Prevzemi in preveri slovensko dovoljenje"
+      },
+      "opis": {
+        "sr": "## Kako dobijaš novu dozvolu?\n\n- Pri predaji zahteva dogovori način uručenja i kada ostavljaš original strane dozvole. Ako je još kod tebe, postupi po uputstvu upravne enote za predaju originala i lično preuzimanje.\n- Po preuzimanju proveri ime i prezime, datum važenja kartice, priznate kategorije, datume važenja kategorija i ograničenja.\n\n## Šta se dešava sa starom dozvolom?\n\n- Upravna enota vraća zamenjenu dozvolu nadležnom organu koji ju je izdao. Nacionalne kategorije za koje ne postoji slovenačka kategorija mogu biti izostavljene.",
+        "_meta": {
+          "slug": "receive-slovenian-driving-licence",
+          "summary": {
+            "sr": "Dogovori uručenje i predaju strane dozvole, pa proveri podatke na novoj kartici.",
+            "en": "Arrange delivery and handover of the foreign licence, then check the details on your new card.",
+            "sl": "Dogovori se za vročitev in oddajo tujega dovoljenja, nato preveri podatke na novi kartici."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "Infotujci – Zamenjava vozniškega dovoljenja, izdanega v tujini",
+              "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/voznisko-dovoljenje-in-vozila/voznisko-dovoljenje/"
+            },
+            {
+              "title": "PISRS – Pravilnik o vozniških dovoljenjih",
+              "url": "https://pisrs.si/api/datoteke/integracije/351512624"
+            },
+            {
+              "title": "PISRS – ZVoz-1F (68.a člen in prehodna določba)",
+              "url": "https://pisrs.si/api/datoteke/integracije/415141920"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "slovenian-driving-licence",
+              "roles": [
+                "dobijate"
+              ],
+              "requirement": "required",
+              "condition": null
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Kako dobijaš novu dozvolu?",
+                "markdown": "- Pri predaji zahteva dogovori način uručenja i kada ostavljaš original strane dozvole. Ako je još kod tebe, postupi po uputstvu upravne enote za predaju originala i lično preuzimanje.\n- Po preuzimanju proveri ime i prezime, datum važenja kartice, priznate kategorije, datume važenja kategorija i ograničenja.",
+                "type": "actions",
+                "items": [
+                  "Pri predaji zahteva dogovori način uručenja i kada ostavljaš original strane dozvole. Ako je još kod tebe, postupi po uputstvu upravne enote za predaju originala i lično preuzimanje.",
+                  "Po preuzimanju proveri ime i prezime, datum važenja kartice, priznate kategorije, datume važenja kategorija i ograničenja."
+                ]
+              },
+              {
+                "title": "Šta se dešava sa starom dozvolom?",
+                "markdown": "- Upravna enota vraća zamenjenu dozvolu nadležnom organu koji ju je izdao. Nacionalne kategorije za koje ne postoji slovenačka kategorija mogu biti izostavljene.",
+                "type": "result",
+                "items": [
+                  "Upravna enota vraća zamenjenu dozvolu nadležnom organu koji ju je izdao. Nacionalne kategorije za koje ne postoji slovenačka kategorija mogu biti izostavljene."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "How do you receive the new licence?",
+                "markdown": "- When applying, confirm how it will be delivered and when you must surrender your original foreign licence. If you still have it, follow the administrative unit''s instructions for handing it over and collecting the new licence in person.\n- When you receive it, check your name, the card expiry date, recognised categories, category expiry dates and restrictions.",
+                "type": "actions",
+                "items": [
+                  "When applying, confirm how it will be delivered and when you must surrender your original foreign licence. If you still have it, follow the administrative unit''s instructions for handing it over and collecting the new licence in person.",
+                  "When you receive it, check your name, the card expiry date, recognised categories, category expiry dates and restrictions."
+                ]
+              },
+              {
+                "title": "What happens to the foreign licence?",
+                "markdown": "- The administrative unit returns the exchanged licence to the authority that issued it. National categories with no Slovenian equivalent can be omitted.",
+                "type": "result",
+                "items": [
+                  "The administrative unit returns the exchanged licence to the authority that issued it. National categories with no Slovenian equivalent can be omitted."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kako dobiš novo dovoljenje?",
+                "markdown": "- Ob oddaji vloge se dogovori o načinu vročitve in kdaj oddaš izvirnik tujega dovoljenja. Če ga še imaš, glede oddaje izvirnika in osebnega prevzema upoštevaj navodila upravne enote.\n- Po prevzemu preveri ime in priimek, veljavnost kartice, priznane kategorije, njihovo veljavnost in omejitve.",
+                "type": "actions",
+                "items": [
+                  "Ob oddaji vloge se dogovori o načinu vročitve in kdaj oddaš izvirnik tujega dovoljenja. Če ga še imaš, glede oddaje izvirnika in osebnega prevzema upoštevaj navodila upravne enote.",
+                  "Po prevzemu preveri ime in priimek, veljavnost kartice, priznane kategorije, njihovo veljavnost in omejitve."
+                ]
+              },
+              {
+                "title": "Kaj se zgodi s starim dovoljenjem?",
+                "markdown": "- Upravna enota zamenjano dovoljenje vrne pristojnemu organu, ki ga je izdal. Nacionalne kategorije brez slovenske ustreznice se lahko opustijo.",
+                "type": "result",
+                "items": [
+                  "Upravna enota zamenjano dovoljenje vrne pristojnemu organu, ki ga je izdal. Nacionalne kategorije brez slovenske ustreznice se lahko opustijo."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## How do you receive the new licence?\n\n- When applying, confirm how it will be delivered and when you must surrender your original foreign licence. If you still have it, follow the administrative unit''s instructions for handing it over and collecting the new licence in person.\n- When you receive it, check your name, the card expiry date, recognised categories, category expiry dates and restrictions.\n\n## What happens to the foreign licence?\n\n- The administrative unit returns the exchanged licence to the authority that issued it. National categories with no Slovenian equivalent can be omitted.",
+        "sl": "## Kako dobiš novo dovoljenje?\n\n- Ob oddaji vloge se dogovori o načinu vročitve in kdaj oddaš izvirnik tujega dovoljenja. Če ga še imaš, glede oddaje izvirnika in osebnega prevzema upoštevaj navodila upravne enote.\n- Po prevzemu preveri ime in priimek, veljavnost kartice, priznane kategorije, njihovo veljavnost in omejitve.\n\n## Kaj se zgodi s starim dovoljenjem?\n\n- Upravna enota zamenjano dovoljenje vrne pristojnemu organu, ki ga je izdal. Nacionalne kategorije brez slovenske ustreznice se lahko opustijo."
+      },
+      "ciljna_skupina": "ALL"
+    }
+  ],
+  "institutions": [
+    "upravna_enota"
+  ]
+}'::jsonb;
+    process_id uuid;
+    step record;
+    doc record;
+    doc_id uuid;
+    link jsonb;
+    document_ids jsonb := '{}';
+    institution_ids jsonb;
+    missing_institution text;
+begin
+    insert into public.postopki as p (koda, naziv, opis, vrstni_red, ciljna_skupina, drzava_koda, aktiven)
+    values (content->>'koda', content->'naziv', content->'opis', (content->>'vrstni_red')::integer,
+            content->>'ciljna_skupina', content->>'drzava_koda', true)
+    on conflict (koda) do update
+        set naziv = p.naziv || excluded.naziv, opis = p.opis || excluded.opis,
+            vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina,
+            drzava_koda = excluded.drzava_koda, aktiven = true
+    returning id into process_id;
+
+    -- Never mix an unrelated demo or a renamed step with an existing user's guide.
+    if exists (
+        select 1 from public.koraki k where k.postopek_id = process_id
+        and not exists (select 1 from jsonb_array_elements(content->'steps') s
+                        where (s->>'id')::uuid = k.id)
+    ) then
+        raise exception 'Unmanaged steps in %. Review existing data before importing.', content->>'koda';
+    end if;
+
+    -- An explicit list manages links only for this guide. Legacy manifests leave them as they are.
+    if content ? 'institutions' then
+        select coalesce(jsonb_object_agg(i.koda, i.id), '{}'::jsonb)
+        into institution_ids
+        from public.ustanove i
+        where (content->'institutions') ? i.koda;
+
+        select code into missing_institution
+        from jsonb_array_elements_text(content->'institutions') as institutions(code)
+        where not (institution_ids ? code)
+        limit 1;
+        if found then
+            raise exception 'Unknown institution % in %. Use a code from public.ustanove.',
+                missing_institution, content->>'koda';
+        end if;
+
+        delete from public.postopek_ustanove
+        where postopek_id = process_id
+          and not exists (
+              select 1 from jsonb_each_text(institution_ids) as i(code, id)
+              where i.id::uuid = ustanova_id
+          );
+        insert into public.postopek_ustanove (postopek_id, ustanova_id, vrstni_red)
+        select process_id, (institution_ids->>code)::uuid, position::smallint
+        from jsonb_array_elements_text(content->'institutions') with ordinality as institutions(code, position)
+        on conflict (postopek_id, ustanova_id) do update set vrstni_red = excluded.vrstni_red;
+    end if;
+
+    -- Resolve old step-scoped UUIDs by slug. New documents have a shared, step-independent UUID.
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := coalesce(
+            (select d.id from public.dokumenti d where d.podroben_opis#>>'{_meta,slug}' = doc.key),
+            (doc.value->>'id')::uuid
+        );
+        document_ids := document_ids || jsonb_build_object(doc.key, doc_id);
+    end loop;
+    if exists (
+        select 1 from public.postopek_dokumenti pd
+        where pd.postopek_id = process_id
+          and not exists (select 1 from jsonb_each_text(document_ids) item where item.value::uuid = pd.dokument_id)
+    ) then
+        raise exception 'Unmanaged documents in %. Review existing links before importing.', content->>'koda';
+    end if;
+
+    -- Clear positions first so checklist items can swap places without a uniqueness conflict.
+    update public.postopek_dokumenti set polozaj_na_seznamu = null where postopek_id = process_id;
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := (document_ids->>doc.key)::uuid;
+        insert into public.dokumenti as d
+            (id, naziv, kratek_opis, podroben_opis, pristojna_ustanova, obrazec_url)
+        values (doc_id, doc.value->'naziv', doc.value->'kratek_opis', doc.value->'podroben_opis',
+                doc.value->'pristojna_ustanova', doc.value->>'obrazec_url')
+        on conflict (id) do update
+            set naziv = d.naziv || excluded.naziv, kratek_opis = d.kratek_opis || excluded.kratek_opis,
+                podroben_opis = d.podroben_opis || excluded.podroben_opis,
+                pristojna_ustanova = d.pristojna_ustanova || excluded.pristojna_ustanova,
+                obrazec_url = excluded.obrazec_url
+            where d.podroben_opis#>>'{_meta,slug}' = doc.key;
+        if not found then
+            raise exception 'Conflicting document ID for %', doc.key;
+        end if;
+        insert into public.postopek_dokumenti (postopek_id, dokument_id, polozaj_na_seznamu)
+        values (process_id, doc_id, (doc.value->>'polozaj_na_seznamu')::smallint)
+        on conflict (postopek_id, dokument_id) do update
+            set polozaj_na_seznamu = excluded.polozaj_na_seznamu;
+    end loop;
+
+    for step in select * from jsonb_to_recordset(content->'steps')
+        as data(id uuid, naziv jsonb, opis jsonb, vrstni_red integer, ciljna_skupina text)
+    loop
+        -- The validated opis contains localized Markdown and one metadata object.
+        insert into public.koraki as k (id, postopek_id, naziv, opis, podroben_opis, vrstni_red, ciljna_skupina)
+        values (step.id, process_id, step.naziv, step.opis, step.opis - '_meta', step.vrstni_red, step.ciljna_skupina)
+        on conflict (id) do update
+            set naziv = k.naziv || excluded.naziv,
+                -- A shallow merge would lose summaries and sections in languages omitted by this import.
+                opis = k.opis || excluded.opis || jsonb_build_object('_meta',
+                    coalesce(k.opis->'_meta', '{}') || (excluded.opis->'_meta') || jsonb_build_object(
+                        'summary', coalesce(k.opis#>'{_meta,summary}', '{}') || (excluded.opis#>'{_meta,summary}'),
+                        'sections', coalesce(k.opis#>'{_meta,sections}', '{}') || (excluded.opis#>'{_meta,sections}')
+                    )),
+                podroben_opis = k.podroben_opis || excluded.podroben_opis,
+                vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina
+            where k.postopek_id = process_id;
+        if not found then
+            raise exception 'Step % belongs to another process', step.id;
+        end if;
+
+        -- Replace only this step's role links, including placeholder roles from the catalog migration.
+        delete from public.korak_dokumenti where postopek_id = process_id and korak_id = step.id;
+        for link in select value from jsonb_array_elements(step.opis#>'{_meta,documents}')
+        loop
+            insert into public.korak_dokumenti (postopek_id, korak_id, dokument_id, vloga, obvezen)
+            select process_id, step.id, (document_ids->>(link->>'slug'))::uuid, role, link->>'requirement' = 'required'
+            from jsonb_array_elements_text(link->'roles') as roles(role);
+        end loop;
+    end loop;
+end
+$import$;
+
 -- Guide: eu_residence_registration
 -- Imports one validated guide atomically. Generated seed data comes from process.json and Markdown.
 -- Used by the AuslenderSI Python importer and local Supabase initialization.

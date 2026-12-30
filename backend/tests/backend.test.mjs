@@ -114,8 +114,9 @@ test('published procedures match Serbian and Croatian profiles in catalog order'
   const common = ['davcna_stevilka', 'prijava_zacasnega_prebivalisca']
   const bankAccounts = ['bank_account_nlb', 'bank_account_otp']
   const taxGuides = ['vracilo_davka_nerezidenti', 'ugotovitev_rezidentstva_prihod']
-  const nonEu = ['prvo_dovoljenje', ...common, 'podaljsanje_dovoljenja', ...bankAccounts, ...taxGuides, 'tecaj_slovenscine_zip']
-  const eu = [...common, 'eu_residence_registration', ...bankAccounts, ...taxGuides]
+  const licenceExchange = 'zamenjava_tujega_vozniskega_dovoljenja'
+  const nonEu = ['prvo_dovoljenje', ...common, 'podaljsanje_dovoljenja', ...bankAccounts, ...taxGuides, 'tecaj_slovenscine_zip', licenceExchange]
+  const eu = [...common, 'eu_residence_registration', ...bankAccounts, ...taxGuides, licenceExchange]
   for (const [country, group, expected] of [['RS', 'NON_EU', nonEu], ['HR', 'EU', eu]]) {
     const { token } = await account(t, 'catalog', { puno_ime: 'Test Student', drzavljanstvo: country })
     const profiles = ok(await api(table('uporabniki', {
