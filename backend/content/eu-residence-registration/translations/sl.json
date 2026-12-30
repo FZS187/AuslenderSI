@@ -1,0 +1,388 @@
+{
+  "_source": {
+    "title": [
+      "fb148c8878bcae139d7001e215c09fc9a98a55781f9181b359f24778a5b56678"
+    ],
+    "summary": [
+      "64673803eafe80f7f0acd35f5a574c91c5a1e3f4302a1834228cd0e663e1d118"
+    ],
+    "steps/prepare-eu-application/title": [
+      "f9670a07b7b0c1eab09e7b68b9b33fcfd54b0a0fa0a9a73db3c28a6e32340f88"
+    ],
+    "steps/prepare-eu-application/summary": [
+      "80699eededb986799a2bb66842e3e1d4a26cca1cb6678c4252665519c222062c"
+    ],
+    "steps/prepare-eu-application/markdown": [
+      "6ee9634d41208fa647c2c241c2a4871213c15adffa4f61fa99a12c65639b6768",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "9312a7ca9ad24c8b2935f4e04749defc375a012dbae7c341fddbed39310f0b1d",
+      "a27a0c42c0855dc471c4e14bea5a752e79101b5c270567ea02d9931ce4f9ae31",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "14c71aff52bafbfb5f5d1aa731de72c1845cc73fbc8fe435f3ae9146ccac123e",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "4ed4497e30c1b619a7c9cfc1c4421513007912c76c2ad45145f2b10ac2dd4f84",
+      "5c992a694708481cb813143f9db2c9ada6489ee263524fbe5723eeba6d95f458",
+      "3bd6144450b63e694d3d81ea0510c1599ac07eeaaa2c3c4521da63825a8a1060",
+      "88f1ad16a9b78e374ec4cea38c199ba12342a3f5ccbecc20c5fbf3bbff065afa",
+      "84f6225db9a551e938ec7e68f013da01bc8c3f48cdf60fdae5cde8a000e1f68b",
+      "3ce8a7052169ddb51290302bbc44077a5bbd1b3da36c12d853aae1db9b8fe8a7",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a3adb8e839c945fb274949688bb5ec1b4acc7cb6e0b52b83a7f004a37d7f99ff",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "53665580b296c66fa995b9b0f491dedcc275afedb8f8685ab12d68eaccd28af2",
+      "ecfc7b113b3092bdd4d353465a9765f3ae1b8fbc7b5163bd10bcd467d62307dd",
+      "85c4b5230951e71ddfdeff5883a0c6c2a717070e5f5909d31e2b4115d3fe6d73",
+      "801234d270b4cbdb08e98d3f440132ea462fda1d3c182633faf2019c2b8537e7",
+      "26a699d67bc09c01ee6f6b4913532f648acf7d52d837bb888f3194d762a5d6f3",
+      "85e434a0e85e10400ae0cc33b7bf09f14497f83264b6658179285716dea23b95",
+      "686757678e457bf3762f64431058b7635759f5886d00c2ac94be2a5f123325b3",
+      "93c6f5e8f9ec6dc9d8241957a38f07bc6050196ac8049f89b18f1aca26e7e92d",
+      "46301f026ea4d13620652f25d014a8b46e38d7843a1bb284f4f7d92714ca53d5",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bf0cdc8f6268ca41a619c22c8f2700db98436de6f0d32517158157f32140d74f",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "5df305c07bc351c0895d31e75c9d1c0eca80113829c1b3e6ade3122c8bded56e",
+      "1e0c59cd7840ee330c8404db637b692f0f6b5ef84c48e04cb70aa4d7c57e2255",
+      "6ddb5c85b801c9225ae711fec0eb1d79929e1e9086ca5ec63ed2fa0e1346abf5",
+      "461149d19f596321927d9003f4ace9b5f96d8c6e7e2f4a4c8de828f8a9d40d5c",
+      "f4d3e30d0163887a65bc289f332825d6f64efdb9abeba8133a9d50c642cee9e0",
+      "03a40c5d2e909b11f1de4164f485b11cace71522a736cd3f4f2f2bd46577b6d9",
+      "c9557cfa2c0013294332eb1a88598b46bc21a1bea6cae8f2908abc883f3929a2",
+      "7f610f579c44b7e70cc61dd71ffc9826fa4096f295ed7d76aa4b57b53f51b0c7",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "3f92fa0c00e38d8fca70b23333126d34ec6012d4b5a8384b84684855480c94c3",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "b3d5c911a0fb2d9a3c5d79b4b57612d52621293ee7cdd015c50d4cd9314ec3cf",
+      "59ea28f89c38d5d4ce92f42bf9c173739dd43eff9b3de8067d62624201d5f8d9",
+      "f70d22f5c0f4a96ace1c3a9839bd21a50732e64f2470466f3284a824537d2f5c",
+      "9a4eb217567e4210e4c30bbf445ddda9fd98bd98f7c2e5693bf93a23f1bfd3ab",
+      "f732e3c4053d353b1069eaa4cd36d7e62263265864e203966568f20f731dc9d2",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ca55901a87952f7c850c76b3db2b564502981ebe5fbc893c5ed68f1051edabf3",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "0d8e2578a7bbd7f9529e7985d002f2977120d2e78d3403589344a59ea6aa34c9",
+      "9708b32b0c589e7d6160936913eda0cb638126ff65c716af05cce836bbba4e64",
+      "4533868ab90aa8ea2f3e04e7476eb3c2816f86f4f63ca0fd4a22014282eda805",
+      "3e38505128719138783b1acaf21ee2fa65d09a4cd71db51787345a66cdb1068d"
+    ],
+    "steps/prepare-eu-application/conditions/national-identity-card": [
+      "515561e8f013d0b230395bb972f7ba6b5d6b34171001a3a59e26285e74fd99df"
+    ],
+    "steps/prepare-eu-application/conditions/passport": [
+      "8df28f6a92e9a3ea6e94c0963ad884f626d235795a3b12802cb1ba777bca67a1"
+    ],
+    "steps/prepare-eu-application/conditions/health-insurance": [
+      "1219774a3bbee4685276668b6e13361f3bb00a5ce6c36c164c582160258682eb"
+    ],
+    "steps/submit-eu-application/title": [
+      "402bf23490268ab7ef01d676bb942db62f928e27ab117d3b56c08ec2472ffa6b"
+    ],
+    "steps/submit-eu-application/summary": [
+      "b47d52fcc03c87d84156d6c2e2ccd4b1844980c748448ee2b90c0541286289b1"
+    ],
+    "steps/submit-eu-application/markdown": [
+      "00ac3ba4e1060b41dfdfde891ba7bf1f117ad690d159e16f6bc795f944b62f9a",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "3c3bb02ca6eedee3a0ffc70c451f372fc55ad92c443a02b0086cad2dbed2919c",
+      "d07a52a77c0089ca5addeb7e004a2e66f71482208bc847f3fa621fb322b21f96",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "4e5a8f4b7d4cd92ab883824dd5e7f0bddb2b0b3bb6f2160a3e3276aca7b6ea64",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "116b6f251201f57e1c9fe6b09bf37d925633fcfc7215f750d0f737699e19c56f",
+      "ef2bf790914cf44ba853ac246993656197253c177e87430d7f6a065c3418503e",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "31074804e9cc3f8757122d49eded1dd82129f339585af80534bc045bf475b0d0",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ee4f288829b5741c1fdf996c4bd1c8be9ab7abae83b1644552467db7a850b9cb"
+    ],
+    "steps/pay-administrative-fees/title": [
+      "84f873a64c7268b159b99bd048c4a031be782291b470eb89552408474d4bb418"
+    ],
+    "steps/pay-administrative-fees/summary": [
+      "fd4047175b3f7813a15edde8443e8252a9dc3914c7880b023990c273aa018142"
+    ],
+    "steps/pay-administrative-fees/markdown": [
+      "e4cb15afedc830d7745d7a01c3042a59efe9fcece4e5731d75e594472b8f6e00",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "9269e0708c50ac2fe8ab94bb6cd66e8ccad54c6eb80d151d0ed0a9dcfca81de4",
+      "b1de9108358936b6c40cd34e556f0e4ac0f2955721cc4cd63fd91c4cf59c5199",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ee05409e3b01c61e78bbcdf9807e2920cb7081de8e893147c2f107186447ed3e",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "1a0343749ff65c2bba33cfc39baaaf24c0318d8f83a3aa7ae24f30a2ef95cb59"
+    ],
+    "steps/application-review/title": [
+      "e60e3b49ddd816ba6b164a7cd4005ea9f9b18ab7f7306d1ea9ddb53d0eb40cd0"
+    ],
+    "steps/application-review/summary": [
+      "7a6c683ccaebd3387410d79a1e6e44883d469a402da23e957b9a18d5c10f575a"
+    ],
+    "steps/application-review/markdown": [
+      "d730a017870832bd3910d912da426079e5b693ae5779b35facd8a323a4d7b4b0",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "74a217125d5b940d7c64f6fc4734f93f22205ccf67d8583181b7dc02eb5ef884",
+      "2ef1109e0f7e8de63a1073c53c0b8008fee0a9167c92ff754ee45bddfe48a9f9"
+    ],
+    "steps/collect-registration-certificate/title": [
+      "e4f1a9e7101257fe2364a647bc98b8109a21d584215098b050444d5aaa9f46bd"
+    ],
+    "steps/collect-registration-certificate/summary": [
+      "f85317fee8de8719dfab38616463d0ec7c272cb9cc52e759b23186f5d1a5d13e"
+    ],
+    "steps/collect-registration-certificate/markdown": [
+      "2f99b00995aa53f4cd63a7c81d932bc21484b7b6cd9fe9ee1b9ef9bc11b0f2a3",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "89392eaeb0a8ac1c5f3bbb4a702568552cfa4a14c057202c3dff2babaac6e09e",
+      "50b051b05cafb9e95dfe64d666fe991a9ca3f878872176ab303700265f710666",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "d972076dac3c975aad2f6584595fb9dce5337e9fb245d284a2c916542cca973f",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "00da1f7587dd9536923bcdabf5e19b2a8924dc7a23e78aafd67c0a6652f61900"
+    ],
+    "steps/collect-registration-certificate/conditions/eu-residence-registration-card": [
+      "d4712b7c9d689e4bc67160c559d771f2ac9937ea4f31177305703b111b71dd9d"
+    ],
+    "steps/register-temporary-address/title": [
+      "5bcbee331763072501b58c0127cbdf6853e1d31300dadbf458f19a66340b9d27"
+    ],
+    "steps/register-temporary-address/summary": [
+      "4b3df796bae7036b906fdda8e0b9f2b4f8a8b69d7062f6c31d439553ecb2e857"
+    ],
+    "steps/register-temporary-address/markdown": [
+      "c8718c305559e5c6e41133406525f34797796f730770b49abbc25a27f4740eba",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "8979f71ee886df6577d29ae5442ad3edb4d68c6cc7a2e3132126c8c0a9ba3b24",
+      "d0a1cec26456beda61b23a288fef958002192aefa314cb9a65845297c22c2aee",
+      "0f59a4f84344b04e56193cc5dfe913db4504bffd2ee4d5cb8e1d390c723ddd76",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "0bdc792ab09ad445956ae7c54d6bb0af951e804c9e961a2d93f484b768836407",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "802d2c2f31c9d53ffbe4bc99bc684d99fac7afcf684f47137f142db5a084ccfd",
+      "dc95063ce1bc92ca58c40a7c0435ac1920fffb778dd8cb1b0005f1775950d3de"
+    ],
+    "documents/eu-residence-application-form/title": [
+      "975f7d0fb21e01dc22ae9c9147a2f90118eb2d01f63d265ad827b77755df0e2b"
+    ],
+    "documents/eu-residence-application-form/summary": [
+      "727fc633700b0b975a8e50bbe9b1c0160b01899ddee8f5274a501fbf19f7ca55"
+    ],
+    "documents/eu-residence-application-form/details": [
+      "de8b0ba60eb61b4a145823e3a36d12ebf173a4ff20b7f81f202e5d5a3fc49a57"
+    ],
+    "documents/eu-residence-application-form/authority": [
+      "5b345d3e1ddda53527e1164a4f33ad48dab154d88217c0b8c8d0cb195ee7c51d"
+    ],
+    "documents/eu-residence-signature-form/title": [
+      "4d9f75591b23786ac184e8cf2576cc74390e1099f135f5fbdde1e8becd62dff6"
+    ],
+    "documents/eu-residence-signature-form/summary": [
+      "7568937715e44329249b191524902f040ee01d80caceec4d2bd970be603c4fec"
+    ],
+    "documents/eu-residence-signature-form/details": [
+      "75625c39cb3e00a0c6f78b0259513315eb7e73e83a56a905eba71b4c01351f02"
+    ],
+    "documents/eu-residence-signature-form/authority": [
+      "5b345d3e1ddda53527e1164a4f33ad48dab154d88217c0b8c8d0cb195ee7c51d"
+    ],
+    "documents/identity-photo/title": [
+      "9fe0f52201433decab06f4dd9d21eddb3c2e8e3aabe4b7161a2f857324d6a6fd"
+    ],
+    "documents/identity-photo/summary": [
+      "3c4904b0855b093dcf886ade15372f1f6a0c67179ba962a529760c25a34d75c4"
+    ],
+    "documents/identity-photo/details": [
+      "1c8880a82cebae2fc5429b887604c855571e4e761ad35052adc2d36125feae84"
+    ],
+    "documents/identity-photo/authority": [
+      "3ff68f417f8edd518c7dfc46b510fb0562dba152619338fb7c679bcd2de36cb7"
+    ],
+    "documents/national-identity-card/title": [
+      "3309410cc2d2b404234d80370ae650a5a77b31a96f69eb46f52dab745b7a47aa"
+    ],
+    "documents/national-identity-card/summary": [
+      "3fc409dcf079edeafdc677a927da4727f20d7ffc2ecb293e0bd95ed118f5b0c9"
+    ],
+    "documents/national-identity-card/details": [
+      "f72814174e815347d0bb8d642a662f25d06188a81405c876b6534146b061cc36"
+    ],
+    "documents/national-identity-card/authority": [
+      "57c0b4764ccec02f071ef6eeb7b823a69c919f032a3fb2d833a11d85f153d9b2"
+    ],
+    "documents/passport/title": [
+      "25ee6fe3181d7e9dc3a46a473eaf038d0c23e8a4f78eb213a2d73bd8e996b9a4"
+    ],
+    "documents/passport/summary": [
+      "6a8d0d22620cd612e4b3ecb1b92ff5d2d29460a0173371d0cab95bd92785d4a7"
+    ],
+    "documents/passport/details": [
+      "ebf47d0f3db3c17387145b2722440840b0750029140185051cf8c86d1e97d4d6"
+    ],
+    "documents/passport/authority": [
+      "d37f60113d90fc825164dd53c62a2b1a8d07853336fbed183774af2ca1b711a7"
+    ],
+    "documents/study-admission/title": [
+      "7d5249f6c429f7f5e2fb9652141e6dad1b80c591f172f81494810a8571fa8aec"
+    ],
+    "documents/study-admission/summary": [
+      "49eb54f4229696c5c50f5cbfa74c5fe06ede15fd8086f1ecdc9bc9560ce9aa9a"
+    ],
+    "documents/study-admission/details": [
+      "f767cd3b702b8db43cc996706a1f02a890e134f80750a68c82aadb00491f5540"
+    ],
+    "documents/study-admission/authority": [
+      "3a9edfa7dc8da3d76b1d627ff727ecaca545ab0bd21f2794fdac4ccf8431a16b"
+    ],
+    "documents/health-insurance/title": [
+      "182e8058b0a4de5fd557f0c4dae765dd4e4262688591fc6188340124e0ee1c91"
+    ],
+    "documents/health-insurance/summary": [
+      "5eaa96ee9a60b42e30accad838e12cea72c533fd7368cbf0291b95471777b93d"
+    ],
+    "documents/health-insurance/details": [
+      "d39c882b4758dc2109ac2952bb2b9a28e42d999d6505697e26514a2e615157e1"
+    ],
+    "documents/health-insurance/authority": [
+      "89ba8237f7a62a7c6cface2fbdd89d3663e2a38d597c180e4e36b8ffa5a2f955"
+    ],
+    "documents/eu-student-financial-declaration/title": [
+      "100e13eb5f80583d2e880ab3179c7f3757ebf7a0d37c4a9eeb9815be430dcd3d"
+    ],
+    "documents/eu-student-financial-declaration/summary": [
+      "729addbea7f4009c00c2b956177ca3ad7fe079d1ac7595e2321ab1d1339fe210"
+    ],
+    "documents/eu-student-financial-declaration/details": [
+      "c404e0c409383096969e6f91f1b2a74804f554ed99390f2a7aec38bd965a2e98"
+    ],
+    "documents/eu-student-financial-declaration/authority": [
+      "2a164d5415787b6e0e8d8d937c708a6f4c856e293022d24bde016e8549fb86b5"
+    ],
+    "documents/eu-residence-application-receipt/title": [
+      "607bcc6a19bef8f92c67cfe0389a6e5a78090dcd50e30f23ec6a41534e04b286"
+    ],
+    "documents/eu-residence-application-receipt/summary": [
+      "e8a4e9e229f4a45f2037a26231fb8c348bac301da794535e5df5a97b1d5fadc1"
+    ],
+    "documents/eu-residence-application-receipt/details": [
+      "412927cea04be9039509817dc86cdb03f627a690137baee44027fff0b6012632"
+    ],
+    "documents/eu-residence-application-receipt/authority": [
+      "3db4e1181cdd6f046265128c23dff665c61c8e2be215c02e2d9d14eeed99b83d"
+    ],
+    "documents/eu-residence-registration-card/title": [
+      "ea179f9da5897cd1eaa1f7fdd687535127282d8c69b7e7f0971d9a2a944bbd9f"
+    ],
+    "documents/eu-residence-registration-card/summary": [
+      "6190641191152581029acd74a798a46607711aa2fc3cdfaf1c46aa2a96dc836a"
+    ],
+    "documents/eu-residence-registration-card/details": [
+      "eba5d437df353002cf07ae8a649b50b7be7b86c2489724078dfe1f1fd5a5734b"
+    ],
+    "documents/eu-residence-registration-card/authority": [
+      "b604400a3cf98e0fcb5def168f614813cd7b0ec0c648fceb0e205095da7c9693"
+    ]
+  },
+  "title": "Potrdilo o prijavi prebivanja za študente iz EU",
+  "summary": "Če študirate v Sloveniji in nameravate ostati dlje kot 90 dni, vložite prošnjo za izdajo potrdila o prijavi prebivanja.",
+  "steps": {
+    "prepare-eu-application": {
+      "title": "Izpolnite prošnjo in pripravite priloge",
+      "summary": "Izpolnite obrazec PPPEU-1, podpišite prilogo PPPEU-6 in pripravite dokazila s kontrolnega seznama.",
+      "markdown": "## eligibility | Komu je namenjena prošnja?\n\n- Če ste državljan EU in nameravate študirati v Sloveniji dlje kot 90 dni, vložite prošnjo za potrdilo o prijavi prebivanja.\n- Na obrazcu PPPEU-1 označite »POTRDILA O PRIJAVI PREBIVANJA«. Isti obrazec se uporablja tudi za stalno prebivanje, za katero veljajo posebni pogoji.\n\n## actions | Pripravite priloge\n\n- Pripravite eno veljavno listino, osebno izkaznico ali potni list.\n- Od izobraževalne ustanove zahtevajte potrdilo o sprejemu ali vpisu. V primeru posebnega programa se sprejme tudi potrdilo pristojnega državnega organa ali pooblaščene organizacije, ki izvaja program.\n- Predložite dokazilo o zavarovanju, ki krije vsaj nujno zdravstveno oskrbo v Sloveniji. Uporabite lahko veljavno evropsko kartico zdravstvenega zavarovanja.\n- Če ste v Sloveniji obvezno zdravstveno zavarovani, to navedite v prošnji. Upravna enota podatek pridobi po uradni dolžnosti.\n- Pripravite izjavo o zadostnih sredstvih za preživljanje. V skladu s členom 122 Zakona o tujcih (ZTuj-2) kot dokaz zadostuje izjava študenta.\n- Pripravite fotografijo ali njeno referenčno številko iz elektronske zbirke fotografij. V obrazcu je prostor za fotografijo ali njeno referenčno številko.\n\n## actions | Vpišite osebne podatke v obrazec PPPEU-1\n\n- 1. EMŠO, če je določena — vpišite slovensko osebno identifikacijsko številko, če vam je že dodeljena.\n- 2. Priimek in ime — vnesite priimek in ime tako, kot sta navedena v veljavnem dokumentu.\n- 3. Priimek pred sklenitvijo zakonske zveze — vpišite priimek pred poroko, če se polje nanaša na vas.\n- 4. Spol — vpišite spol v skladu s podatki v dokumentu.\n- 5. Državljanstvo — navedite državljanstvo, ki ga dokazujete s priloženo listino.\n- 6. Rojstni datum — vpišite dan, mesec in leto rojstva.\n- 7. Rojstni kraj — vpišite kraj in državo rojstva.\n- 8. Zakonski stan — navedite svoj zakonski stan.\n- 9. Datum vstopa v Republiko Slovenijo — vpišite datum vstopa v Slovenijo.\n\n## actions | Vpišite naslove, namen prebivanja in podatke o listini\n\n- 10. Zadnje stalno oziroma začasno prebivališče — vpišite prejšnji naslov, vključno z državo, krajem, ulico in hišno številko.\n- 11. Naslov prebivanja oziroma sedanje začasno prebivališče v Republiki Sloveniji — vpišite naslov, na katerem trenutno prebivate v Sloveniji.\n- 12. Naslov, na katerega naj se vlagatelju vročajo pošiljke — vpišite naslov, na katerem lahko prejemate uradno pošto.\n- 13. Namen prebivanja v Republiki Sloveniji — vpišite »študij«.\n- 14. Poklic — navedite svoj poklic.\n- 15. Način zagotovitve sredstev za preživljanje — opišite, kako zagotavljate sredstva za preživljanje. Podatek uskladite s priloženo izjavo.\n- 16. Podatek o zdravstvenem zavarovanju — navedite zavarovanje s priloženega dokazila ali vpišite, da ste obvezno zdravstveno zavarovani v Sloveniji.\n- 17. Vrsta in številka potnega lista ali druge listine, datum in kraj izdaje ter njena veljavnost — z listine prepišite vrsto, številko, datum in kraj izdaje ter datum izteka veljavnosti.\n\n## actions | Dokončajte in podpišite prošnjo\n\n- Polja 18–21 so namenjena združitvi družine. Pri vlogi za študij jih pustite prazna.\n- 22. Način osebne vročitve potrdila o prijavi prebivanja — pri tej vrsti prošnje polje v skladu z opombo 2 pustite prazno.\n- 23. Datum vložitve prošnje — vpišite datum vložitve prošnje.\n- 24. Podpis vlagatelja — podpišite glavno prošnjo.\n- Razdelek »IZPOLNI URADNA OSEBA« pustite uradni osebi.\n\n## actions | Izpolnite prilogo za podpis PPPEU-6\n\n- V polje »priimek in ime« vpišite priimek in ime.\n- V polje »rojen/a« vpišite dan, mesec in leto rojstva.\n- V polje »državljan/ka« vpišite državljanstvo.\n- Podpišite se znotraj pravokotnika tako, da se podpis ne dotika njegovih robov.",
+      "conditions": {
+        "national-identity-card": "Osebno izkaznico priložite, če jo uporabljate za to prošnjo. Zadostuje ena veljavna listina, osebna izkaznica ali potni list.",
+        "passport": "Potni list priložite, če ga uporabljate za to prošnjo. Zadostuje ena veljavna listina, potni list ali osebna izkaznica.",
+        "health-insurance": "Priložite dokazilo o zavarovanju, če v Sloveniji niste obvezno zdravstveno zavarovani. Uporabite lahko veljavno evropsko kartico zdravstvenega zavarovanja. Če ste obvezno zdravstveno zavarovani v Sloveniji, to navedite v prošnji, da upravna enota podatek preveri po uradni dolžnosti."
+      }
+    },
+    "submit-eu-application": {
+      "title": "Oddajte prošnjo pri upravni enoti",
+      "summary": "Prošnjo in priloge oddajte pred iztekom 90 dni od vstopa v Slovenijo.",
+      "markdown": "## location | Kje in kako se vloži vloga?\n\n- Podpisani obrazec PPPEU-1, prilogo za podpis in dokumente s kontrolnega seznama oddajte pri kateri koli upravni enoti v Sloveniji.\n- Prošnjo lahko oddate osebno, po priporočeni pošti ali po e-pošti. Za oddajo na daljavo preverite navodila in naslov izbrane upravne enote.\n\n## deadline | Kdaj oddate vlogo?\n\n- Če nameravate ostati dlje kot 90 dni, lahko vlogo vložite takoj ob vstopu v Slovenijo.\n- Prošnjo oddajte pred iztekom 90 dni od dneva vstopa v Slovenijo.\n\n## result | Kaj prejmete po oddaji prošnje?\n\n- Shranite potrdilo o vloženi prošnji, ki ga izda upravna enota."
+    },
+    "pay-administrative-fees": {
+      "title": "Plačajte upravne takse",
+      "summary": "Po navodilih upravne enote plačajte taksi za prošnjo in izdajo potrdila ter strošek izdelave kartice.",
+      "markdown": "## fees | Koliko stane postopek?\n\n- Po podatkih portala Infotujci je taksa za prošnjo 0,50 EUR, taksa za izdajo potrdila pa 9,10 EUR.\n- Izdelava kartice za osebno vročitev stane 12,32 EUR. Z obema taksama znaša skupni znesek 21,92 EUR.\n\n## actions | Kako boste plačali?\n\n- Ob oddaji prošnje preverite navodila upravne enote za plačilo, zlasti če jo pošiljate po pošti ali e-pošti."
+    },
+    "application-review": {
+      "title": "Spremljajte obravnavo prošnje",
+      "summary": "Spremljajte obvestila in po potrebi dopolnite prošnjo v roku, ki ga določi upravna enota.",
+      "markdown": "## actions | Kaj morate storiti?\n\n- Spremljajte obvestila, medtem ko upravna enota obravnava prošnjo.\n- Če upravna enota zahteva dopolnitev, predložite navedeno dokazilo v roku in na način iz poziva."
+    },
+    "collect-registration-certificate": {
+      "title": "Prevzemite potrdilo o prijavi prebivanja",
+      "summary": "Kartico prevzemite osebno in preverite podatke ter datum veljavnosti.",
+      "markdown": "## actions | Kako prevzamete kartico?\n\n- Ko prejmete obvestilo, da je potrdilo pripravljeno, ga osebno prevzemite pri upravni enoti, ki ga je izdala.\n- Preverite osebne podatke in datum veljavnosti na kartici. Če opazite napako, to sporočite uradniku.\n\n## result | Kako dolgo velja potrdilo?\n\n- Potrdilo o prijavi prebivanja se izda za pet let ali za krajši čas, če je načrtovano prebivanje krajše.",
+      "conditions": {
+        "eu-residence-registration-card": "Kartico prejmete, ko upravna enota odobri prošnjo."
+      }
+    },
+    "register-temporary-address": {
+      "title": "Prijavite začasno prebivališče v Sloveniji",
+      "summary": "Preverite, kdo prijavi naslov in od kdaj teče rok za prijavo.",
+      "markdown": "## actions | Kako prijavite naslov?\n\n- Preverite, kdo prijavi naslov, na katerem dejansko prebivate. Če ste v študentskem domu, pri upravi doma preverite, ali vas prijavi ona.\n- Če naslov prijavljate sami, sledite vodiču »Prijava začasnega prebivališča«. Prijavo lahko oddate pri upravni enoti ali prek eUprave z elektronsko identifikacijo.\n- Pripravite dokazilo o pravici do prebivanja na naslovu, če ga v vašem primeru potrebujete.\n\n## deadline | Od kdaj teče rok?\n\n- Če na naslovu že prebivate, ga prijavite najpozneje v osmih dneh od vročitve potrdila o prijavi prebivanja.\n- Če se vselite po prejemu potrdila, je rok osem dni od vselitve."
+    }
+  },
+  "documents": {
+    "eu-residence-application-form": {
+      "title": "PPPEU-1 – prošnja za izdajo potrdila o prijavi prebivanja",
+      "summary": "Prenesite, izpolnite in podpišite prošnjo za izdajo potrdila o prijavi prebivanja.",
+      "details": "Prenesite obrazec z GOV.SI. Označite »POTRDILA O PRIJAVI PREBIVANJA« in v polje »Namen prebivanja v Republiki Sloveniji« vpišite »študij«.",
+      "authority": "Ministrstvo za notranje zadeve (GOV.SI)"
+    },
+    "eu-residence-signature-form": {
+      "title": "PPPEU-6 – priloga za podpis",
+      "summary": "Izpolnite in podpišite prilogo k glavni vlogi.",
+      "details": "Prenesite obrazec s spletne strani GOV.SI, vpišite svoj priimek, ime, datum rojstva in državljanstvo. Podpišite se znotraj označenega pravokotnika, ne da bi se dotaknili robov.",
+      "authority": "Ministrstvo za notranje zadeve (GOV.SI)"
+    },
+    "identity-photo": {
+      "title": "Fotografija za dokument ali elektronska referenčna številka",
+      "summary": "Priložite fotografijo za dokument ali navedite referenčno številko iz elektronske zbirke fotografij.",
+      "details": "Pri fotografu zahtevajte fotografijo za slovensko kartico dovoljenja za prebivanje. Če dobite referenčno številko iz elektronskega odložišča, jo vpišite v polje Ref. št.",
+      "authority": "Fotograf"
+    },
+    "national-identity-card": {
+      "title": "Osebna izkaznica",
+      "summary": "Z osebno izkaznico lahko dokažeš istovetnost.",
+      "details": "Osebno izkaznico izda pristojni organ države, ki ti izdaja dokument.",
+      "authority": "Organ tvoje države, pristojen za izdajo osebnih izkaznic"
+    },
+    "passport": {
+      "title": "Veljaven potni list",
+      "summary": "Pripravi veljaven potni list.",
+      "details": "Če potrebuješ nov potni list, se obrni na pristojni organ svoje države. Način oddaje in posebne pogoje veljavnosti preveri v navodilih za korak.",
+      "authority": "Organ tvoje države, pristojen za izdajo potnih listov"
+    },
+    "study-admission": {
+      "title": "Potrdilo o vpisu ali ustrezno dokazilo o sprejemu",
+      "summary": "Pri ustanovi zaprosi za potrdilo o vpisu ali drugo dokazilo o sprejemu, ki ustreza tvojemu programu.",
+      "details": "Pri rednem študiju se obrni na študentski referat ustanove. Za izmenjavo ali usposabljanje zaprosi za dokazilo pri ustanovi ali organizaciji, ki izvaja program. Kjer je ustrezno, lahko potrdilo izda pristojni državni organ ali štipenditor.",
+      "authority": "Izobraževalna ustanova ali drug pristojni izdajatelj za tvoj program"
+    },
+    "health-insurance": {
+      "title": "Dokazilo o zdravstvenem zavarovanju",
+      "summary": "Pridobite dokazilo, da zavarovanje krije najmanj nujne zdravstvene storitve v Sloveniji.",
+      "details": "Dokazilo izda zavarovalnica. Če ste v Sloveniji obvezno zdravstveno zavarovani, to navedite na obrazcu. Upravna enota podatek pridobi po uradni dolžnosti.",
+      "authority": "Vaša zavarovalnica ali slovenska evidenca obveznega zdravstvenega zavarovanja"
+    },
+    "eu-student-financial-declaration": {
+      "title": "Izjava študenta o sredstvih za preživljanje",
+      "summary": "Pripravite izjavo o zadostnih sredstvih za lastno preživljanje.",
+      "details": "Izjavo pripravite sami. Člen 122 Zakona o tujcih (ZTuj-2) določa, da študentova izjava zadostuje kot dokaz o finančnih sredstvih.",
+      "authority": "Študent"
+    },
+    "eu-residence-application-receipt": {
+      "title": "Potrdilo o vloženi prošnji",
+      "summary": "Shranite potrdilo, ki ga je izdala upravna enota.",
+      "details": "Upravna enota izda potrdilo, ko vložite prošnjo za potrdilo o prijavi prebivanja.",
+      "authority": "Upravna enota"
+    },
+    "eu-residence-registration-card": {
+      "title": "Potrdilo o prijavi prebivanja – kartica",
+      "summary": "Kartico prevzemite po odobritvi vloge.",
+      "details": "Kartico prevzamete v upravni enoti, ki jo je izdala. Preverite svoje osebne podatke in datum veljavnosti.",
+      "authority": "Upravna enota, ki izda potrdilo"
+    }
+  }
+}

@@ -1,0 +1,322 @@
+{
+  "_source": {
+    "title": [
+      "588c21f67d666d870926ace5d41dd4bfa3d8325844101d0b1b3ee9d59f5de823"
+    ],
+    "summary": [
+      "88c8585d8daf9ead07fb889a1204638dd22f7355040b3dab04309b5b3aaa8bea"
+    ],
+    "steps/check-otp-account-options/title": [
+      "f4358444a16d49052e89a6fdd2c0c8bbb7f6930d97b06007bcfca681b361a4d4"
+    ],
+    "steps/check-otp-account-options/summary": [
+      "7889a2105a7a82c555e00bc54957dcfb252571fb7de84db46271938dcfc02e26"
+    ],
+    "steps/check-otp-account-options/markdown": [
+      "e0fe0ff2e7b3a2be0c419a24c9cdedcf196e5e47aea938a8ded0621bfe2b1ac6",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dbe1b1c3c9c191d5dead9d12b5af37e398d55a0779578a31c88a46f3c59832fe",
+      "6d97809d2675a04c1b27b37425d6c33b37cccd18ab25a28e01ce01a8c344c95d",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a4ac72c6ca1ec45573f5407fe1912f42a4de54b465b2aa6cf4fb376b4c1616a3",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "1146ec7366e348b43e10fa901d8b88356152eb14e43ba9f36c778481b439f138"
+    ],
+    "steps/prepare-otp-documents/title": [
+      "ed3ea2799af8c7ef55f6b5d794c952aca866c524249c6b9b263641344a6027cc"
+    ],
+    "steps/prepare-otp-documents/summary": [
+      "4879f497085a3c5143d0679b8c9171ad9d4159337be91ba7d36e16d61801c579"
+    ],
+    "steps/prepare-otp-documents/markdown": [
+      "e33f1e52e7532453268a12ee42221f17614775ad91776e105726c9eb9a248fad",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "22e2f40880b8ad84897314dda9b2b49ca5858471e13d098a8563f23dd606d4f7",
+      "3c8a868440d82a515510cd25620db8c6c58d1018c5c152fc6286fa76e042906b",
+      "850f37c45bffd3a5c84abef96d0d2e5cffa473dbae10e0d7aefdf737b920d0b2",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "30b0d697e114f94179072f973621a91f71991a6d67c93a2682014431db8ede4a",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "f4df2ca88f997f4fac1d132cbf5e59af434f293f30f4908d7d54acdbeb445460",
+      "b455f0c1739c166f22f66cf138b5c0d9a848f0dbe3c52647aeae1f8d93a495ed",
+      "52931348b3a3c99e0936aa1f572e8fd31c3401ec7ecd74a9c5947d245cef291a"
+    ],
+    "steps/prepare-otp-documents/conditions/passport": [
+      "6b0a46920eaf4a592addf025c5d1871e33f600a224f16eef592e5ffb556d2419"
+    ],
+    "steps/prepare-otp-documents/conditions/national-identity-card": [
+      "889193bd0a69aaaeefb0b9692335d457bb3e9aa245969f5dead6552470fdc25f"
+    ],
+    "steps/prepare-otp-documents/conditions/eu-residence-registration-card": [
+      "cb9b0fac8e3796f34f2e58f854ac5d36a919f6d1d2b1701a09b72737adbc4eb2"
+    ],
+    "steps/prepare-otp-documents/conditions/study-permit-card": [
+      "6d537f8a000e60d638c06a88da3ade9f8419319415c884cca1d643c3785fb122"
+    ],
+    "steps/prepare-otp-documents/conditions/renewed-study-permit-card": [
+      "81ced7ddae5605e0fb371255572dd3ec97fe5d7901a13bb6d377f79bf226a03f"
+    ],
+    "steps/prepare-otp-documents/conditions/temporary-address-registration-certificate": [
+      "cabf53bc879231aaeb2daebcbb3c6607eb878c2d2dc0c022ec4f142d69f74b58"
+    ],
+    "steps/prepare-otp-documents/conditions/foreign-address-proof": [
+      "624dc8fb9f7ef39ca57f31d77e0783949947dab3642cb611fa8856ecc0f58c14"
+    ],
+    "steps/submit-otp-application/title": [
+      "9d883f83528c35e16f4ae30c268eb6a9c3416ccefaa06d8ce7dcc3de6f2d29ad"
+    ],
+    "steps/submit-otp-application/summary": [
+      "45e8f05a771a9b52df4a3381351c0067be274f52c676d1dce1991f7bc43cb380"
+    ],
+    "steps/submit-otp-application/markdown": [
+      "b126f7f139f3e350d76b62d91a6b14ea832d29c84f4ab588dc9d9287297ec60e",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "c131e21806b2e7724064af4913ed2c8e16773b6d878515ae89976418c2d5f87c",
+      "5a076efa96d2c991338600e8755236fdc30c8dd03335b9e29d406836f8ecdada",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "c31ae9bf0e2e542e6443610b6e878516c24d4cf22a9a52a045b887e4f5798fff",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "b85a26f17695e9b217a780bedcca07efe929728575ef76989b18c37e8082fd26",
+      "0e734a77360037eec442b4404730dd2f611a445d145141db875af67e8da46cdc",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "6b35e63c2ecea302ba6230c96b137efb7071414fd48f64cb721551fc9df66a36",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "abc7ba7222b8f2508f0346e43832ddca6ea49eb2305395af25738fe191e318fe",
+      "d59a693331941652dfc653262da53517560c3375071cc89e7b218d206128e48b"
+    ],
+    "steps/receive-otp-account/title": [
+      "e98b7b5758fa56991f047a037d9623a0c59b25dc2c59fb85be382821f0f0566f"
+    ],
+    "steps/receive-otp-account/summary": [
+      "78419fdae0339bcd33e244cfc94e132c667d270a3af735b818dfd806ce01bce0"
+    ],
+    "steps/receive-otp-account/markdown": [
+      "93d46b6cf4d1891f2616576e05a7ec6a4120c93decb5ad1faabfcfe3c9d5b428",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "6e65daab34cf2109e870b27c96280b6822cb20386d13973a5f94c19a4d1cb2b5",
+      "2ef5537f688c8c3852c256bdf79079d9018cbd3c8236a798fb0aff8aed627cb2",
+      "2b6787b2366c3fe49fe0b2529c231ba94195b4df8db2a91713a6f53332da0227"
+    ],
+    "steps/receive-otp-account/conditions/otp-personal-account-agreement": [
+      "3185d9b70cd38bab105ae81f7310a9c4ea2e34ebff3031540817756325427bd8"
+    ],
+    "documents/passport/title": [
+      "25ee6fe3181d7e9dc3a46a473eaf038d0c23e8a4f78eb213a2d73bd8e996b9a4"
+    ],
+    "documents/passport/summary": [
+      "6a8d0d22620cd612e4b3ecb1b92ff5d2d29460a0173371d0cab95bd92785d4a7"
+    ],
+    "documents/passport/details": [
+      "ebf47d0f3db3c17387145b2722440840b0750029140185051cf8c86d1e97d4d6"
+    ],
+    "documents/passport/authority": [
+      "d37f60113d90fc825164dd53c62a2b1a8d07853336fbed183774af2ca1b711a7"
+    ],
+    "documents/national-identity-card/title": [
+      "3309410cc2d2b404234d80370ae650a5a77b31a96f69eb46f52dab745b7a47aa"
+    ],
+    "documents/national-identity-card/summary": [
+      "3fc409dcf079edeafdc677a927da4727f20d7ffc2ecb293e0bd95ed118f5b0c9"
+    ],
+    "documents/national-identity-card/details": [
+      "f72814174e815347d0bb8d642a662f25d06188a81405c876b6534146b061cc36"
+    ],
+    "documents/national-identity-card/authority": [
+      "57c0b4764ccec02f071ef6eeb7b823a69c919f032a3fb2d833a11d85f153d9b2"
+    ],
+    "documents/slovenian-tax-number-certificate/title": [
+      "0500eed2fc7ef191f9f9b353ab714be6a683f8ac40ac4b09736a9aec55b92d35"
+    ],
+    "documents/slovenian-tax-number-certificate/summary": [
+      "1803af03fefb788cef70909b5045057187563859030cda58bbe14961e714e127"
+    ],
+    "documents/slovenian-tax-number-certificate/details": [
+      "78837566e62628317432836b306e80e7f483df4d4d90d21c020c42a1e9aaf0b1"
+    ],
+    "documents/slovenian-tax-number-certificate/authority": [
+      "0ec7b2fabc6448c666500b478eb894e2c53d8a9cb567ddd3afa10322af74ece4"
+    ],
+    "documents/study-admission/title": [
+      "7d5249f6c429f7f5e2fb9652141e6dad1b80c591f172f81494810a8571fa8aec"
+    ],
+    "documents/study-admission/summary": [
+      "49eb54f4229696c5c50f5cbfa74c5fe06ede15fd8086f1ecdc9bc9560ce9aa9a"
+    ],
+    "documents/study-admission/details": [
+      "f767cd3b702b8db43cc996706a1f02a890e134f80750a68c82aadb00491f5540"
+    ],
+    "documents/study-admission/authority": [
+      "3a9edfa7dc8da3d76b1d627ff727ecaca545ab0bd21f2794fdac4ccf8431a16b"
+    ],
+    "documents/eu-residence-registration-card/title": [
+      "ea179f9da5897cd1eaa1f7fdd687535127282d8c69b7e7f0971d9a2a944bbd9f"
+    ],
+    "documents/eu-residence-registration-card/summary": [
+      "6190641191152581029acd74a798a46607711aa2fc3cdfaf1c46aa2a96dc836a"
+    ],
+    "documents/eu-residence-registration-card/details": [
+      "eba5d437df353002cf07ae8a649b50b7be7b86c2489724078dfe1f1fd5a5734b"
+    ],
+    "documents/eu-residence-registration-card/authority": [
+      "b604400a3cf98e0fcb5def168f614813cd7b0ec0c648fceb0e205095da7c9693"
+    ],
+    "documents/study-permit-card/title": [
+      "d96d230966cb178b9259da8ab9323f07d5f7b1d6a4651bb2965c3f76a7c35e45"
+    ],
+    "documents/study-permit-card/summary": [
+      "bba1e67026f45c8d1b417c071cc417f87844b87939cb6b1533904def63d5810d"
+    ],
+    "documents/study-permit-card/details": [
+      "518cb47fb6c2b1ae5ccbeea5bdbc73506eac95021e9c834aa8e481a053475e84"
+    ],
+    "documents/study-permit-card/authority": [
+      "bead65086dc3aa2645bf7bbcffbbcdc321f5ad01bbae1bf9b3304d8134dfc148"
+    ],
+    "documents/renewed-study-permit-card/title": [
+      "64b7bf8d61003e0b72768c1b681fec78bb565f01afcb944cdf190c826393ea85"
+    ],
+    "documents/renewed-study-permit-card/summary": [
+      "c7f7b2f883e7944940985c7fb0613adf6b0380b11a1a182a4e18aaa2b986f4d9"
+    ],
+    "documents/renewed-study-permit-card/details": [
+      "9ea6890fcabbb3467d94b5edde375d7f915c5bb6efdd72f3cc4d3914608515f7"
+    ],
+    "documents/renewed-study-permit-card/authority": [
+      "bead65086dc3aa2645bf7bbcffbbcdc321f5ad01bbae1bf9b3304d8134dfc148"
+    ],
+    "documents/temporary-address-registration-certificate/title": [
+      "4169815d2907c645eb4d6db75058563522f8411d3d35221ff066c5652e21cc08"
+    ],
+    "documents/temporary-address-registration-certificate/summary": [
+      "b768e6f4eb1ee315b5a18d3f45ca33905746ab2ba91385d110a5d3c9ad532de0"
+    ],
+    "documents/temporary-address-registration-certificate/details": [
+      "5871241579b65b33aa285e67dd13dd767d6da411c20c33ec68e9e7a8ae34623f"
+    ],
+    "documents/temporary-address-registration-certificate/authority": [
+      "e21a0d1597db22d7223510b306054306886ba7fa9a3baac57cf37a1190162735"
+    ],
+    "documents/foreign-address-proof/title": [
+      "60dafbd5457ad640d3062e864f56eb76260ce26cfbf5463189628a9c235306f8"
+    ],
+    "documents/foreign-address-proof/summary": [
+      "accb6f1aa87bf54cf18a4b035e29d522ee83c1e3e59c7edfd367e924a9cd7aa4"
+    ],
+    "documents/foreign-address-proof/details": [
+      "cd022fb8bf1a96845fd9f588ec94cbc4cb55a3276da8fc63acb1bb6f5d74b317"
+    ],
+    "documents/foreign-address-proof/authority": [
+      "6cf9985b7eb8bcd901cbbdbb2ae2aebad203014d9ae4d205e94de9ac17516b52"
+    ],
+    "documents/otp-personal-account-agreement/title": [
+      "25b8d055babe2cf46410857b40451b731039b872b328c8cefa7b34dd93b72203"
+    ],
+    "documents/otp-personal-account-agreement/summary": [
+      "dea5d496d3e24998981f859341fbf5b18e72d9aa9e4c525f5a432950a956a807"
+    ],
+    "documents/otp-personal-account-agreement/details": [
+      "3eeb6ef2bdea4166e6b3e6abefe77c27d3038f4150feba2dd5319dcefb0bdb81"
+    ],
+    "documents/otp-personal-account-agreement/authority": [
+      "e742a90c3699c3a32a0863962289bb93b2d8d8b7e956e5df41f0ac262e4691e5"
+    ]
+  },
+  "title": "Odprite račun pri OTP Banki",
+  "summary": "Preverite pogoje za Paket Vizija, pripravite dokumente in oddajte vlogo v poslovalnici OTP banke.",
+  "steps": {
+    "check-otp-account-options": {
+      "title": "Preverite, ali je paket Vizija pravi za vas.",
+      "summary": "Preverite pogoje za Paket Vizija in se pozanimajte o drugem računu, če vam paket ne ustreza.",
+      "markdown": "## eligibility | Kdo lahko odpre Paket Vizija?\n\n- Paket lahko odprete, če ste dopolnili 18 let, še niste dopolnili 27 let, ste redni študent in niste v rednem delovnem razmerju.\n- OTP lahko med uporabo paketa ponovno zahteva dokazilo o statusu študenta.\n\n## actions | Kaj pa, če ne izpolnjujete pogojev?\n\n- V poslovalnici OTP banke vprašajte, kateri drug račun lahko odprete in koliko stane njegovo vodenje."
+    },
+    "prepare-otp-documents": {
+      "title": "Pripravite dokumente za OTP",
+      "summary": "Če ste državljan države zunaj EU, prinesite veljaven potni list. Če ste državljan EU, lahko prinesete potni list ali veljavno osebno izkaznico države članice EU. Pripravite tudi potrdili o davčni številki in vpisu ter dokumente glede na kraj prebivanja.",
+      "markdown": "## actions | Kaj morate prinesti?\n\n- Če ste državljan države zunaj EU, s seboj prinesite veljaven potni list. Če ste državljan EU, lahko s seboj prinesete veljaven potni list ali veljavno osebno izkaznico države članice EU.\n- Prinesite potrdilo FURS o dodeljeni slovenski davčni številki. Če ga še nimate, ga najprej zahtevajte pri FURS.\n- Pri študentskem referatu zaprosite za veljavno potrdilo o vpisu. OTP banka od tujih študentov zahteva izvirnik ali kopijo potrdila o šolanju. Prinesite ga, tudi če že imate študentsko izkaznico.\n\n## actions | Katero dokazilo o prebivanju in naslovu potrebujete?\n\n- Če živite v Sloveniji, prinesite veljavno dovoljenje za prebivanje, če je to vaša listina o prebivanju. Če ste državljan EU, EGP ali Švice, prinesite ustrezno potrdilo o prijavi prebivanja oziroma potrdilo o prijavi stalnega prebivanja.\n- Če živite v Sloveniji, pripravite tudi kopijo dokazila o prijavljenem začasnem ali stalnem naslovu, ki ga izda upravna enota. Kot dokazilo o naslovu OTP banka sprejme tudi kopijo identifikacijske kartice s slovenskim naslovom, če jo je izdal organ v EU, EGP, Švici, Kanadi, Združenem kraljestvu ali ZDA.\n- Če živite zunaj Slovenije in študirate v Sloveniji, prinesite kopijo uradnega dokazila o naslovu v tujini in potrdilo o vpisu. V poslovalnici preverite, katero dokazilo o naslovu sprejemajo za vašo državo.",
+      "conditions": {
+        "passport": "S seboj prinesite veljaven potni list, če ste državljan države zunaj EU ali če ste državljan EU in ga uporabljate namesto nacionalne osebne izkaznice.",
+        "national-identity-card": "Prinesite veljavno osebno izkaznico države članice EU, če ste državljan EU in jo uporabljate namesto potnega lista.",
+        "eu-residence-registration-card": "Dokazilo prinesite, če ste državljan EU, EGP ali Švice in imate v Sloveniji začasno prebivanje. Za stalno prebivanje prinesite ustrezno potrdilo o prijavi stalnega prebivanja.",
+        "study-permit-card": "To imejte pri sebi, če živite v Sloveniji in je to vaše veljavno dovoljenje za prebivanje.",
+        "renewed-study-permit-card": "To imejte pri sebi, če živite v Sloveniji in je ta kartica vaše trenutno veljavno dovoljenje za prebivanje.",
+        "temporary-address-registration-certificate": "Če živite v Sloveniji in začasni naslov dokazujete s potrdilom upravne enote, prinesite kopijo potrdila o prijavi. Za stalni naslov pripravite ustrezno dokazilo.",
+        "foreign-address-proof": "Če živite zunaj Slovenije in študirate v Sloveniji, prinesite kopijo."
+      }
+    },
+    "submit-otp-application": {
+      "title": "Oddajte vlogo in preverite nadomestila",
+      "summary": "Dokumente oddajte v poslovalnici OTP banke. Tam preverite, katero izjavo banka zahteva in koliko bo stalo vodenje vašega računa.",
+      "markdown": "## location | Kje se vloži vloga?\n\n- Obiščite poslovalnico OTP banke in zaprosite za odprtje računa s paketom Vizija. Lahko rečete: »Dober dan, sem tuji študent in bi želel odpreti osebni račun s paketom Vizija.«\n- Za digitalno odprtje novega računa prek mBank@Net OTP banka zahteva slovensko državljanstvo in davčno rezidentstvo izključno v Sloveniji. Če nimate slovenskega državljanstva, obiščite poslovalnico.\n\n## actions | Kaj izpolnite v banki?\n\n- Predložite dokumente in preverite, ali so podatki o naslovu v vlogi pravilni.\n- OTP banka od novih strank zbira podatke o davčnem rezidentstvu z obrazcem, ki ga imenuje samopotrdilo. V poslovalnici obvezno zahtevajte veljavni obrazec in preverite, kaj morate vpisati. Pripravite podatke o državah, v katerih ste davčni rezident, in davčne številke, ki jih imate v teh državah.\n\n## fees | Katera nadomestila preverite?\n\n- Po ceniku z dne 1. oktobra 2026 sta odprtje prvega računa in vodenje Paketa za mlade brez nadomestila. V istem ceniku banka posebej navaja 5,10 EUR mesečno za račun nerezidenta.\n- Pred podpisom se prepričajte, kakšno vrsto računa vam bo banka odprla in katere enkratne ter mesečne provizije veljajo za vaš status."
+    },
+    "receive-otp-account": {
+      "title": "Podpišite pogodbo in prevzemite podatke o računu",
+      "summary": "Shranite pogodbo ter preverite IBAN, način prevzema kartice in dostop do digitalnega bančništva.",
+      "markdown": "## result | Kaj prejmete?\n\n- Ko banka odobri zahtevek, preberite in podpišite pogodbo. Shranite svoj izvod in preverite IBAN.\n- Vprašajte, kako pridobiti debetno kartico Visa in PIN ter kako kartico aktivirati.\n- Če želite uporabljati digitalno bančništvo, prosite za navodila za aktivacijo mobilne aplikacije mBank@Net in dostop do spletne banke Bank@Net.",
+      "conditions": {
+        "otp-personal-account-agreement": "Pogodbo prejmete po odobritvi vloge in podpisu pogodbe."
+      }
+    }
+  },
+  "documents": {
+    "passport": {
+      "title": "Veljaven potni list",
+      "summary": "Pripravi veljaven potni list.",
+      "details": "Če potrebuješ nov potni list, se obrni na pristojni organ svoje države. Način oddaje in posebne pogoje veljavnosti preveri v navodilih za korak.",
+      "authority": "Organ tvoje države, pristojen za izdajo potnih listov"
+    },
+    "national-identity-card": {
+      "title": "Osebna izkaznica",
+      "summary": "Z osebno izkaznico lahko dokažeš istovetnost.",
+      "details": "Osebno izkaznico izda pristojni organ države, ki ti izdaja dokument.",
+      "authority": "Organ tvoje države, pristojen za izdajo osebnih izkaznic"
+    },
+    "slovenian-tax-number-certificate": {
+      "title": "Potrdilo o dodeljeni davčni številki",
+      "summary": "Potrdilo FURS z dodeljeno slovensko davčno številko.",
+      "details": "Potrdilo se praviloma pošlje po pošti. Preveri osebne podatke in ga shrani.",
+      "authority": "Finančna uprava Republike Slovenije (FURS)"
+    },
+    "study-admission": {
+      "title": "Potrdilo o vpisu ali ustrezno dokazilo o sprejemu",
+      "summary": "Pri ustanovi zaprosi za potrdilo o vpisu ali drugo dokazilo o sprejemu, ki ustreza tvojemu programu.",
+      "details": "Pri rednem študiju se obrni na študentski referat ustanove. Za izmenjavo ali usposabljanje zaprosi za dokazilo pri ustanovi ali organizaciji, ki izvaja program. Kjer je ustrezno, lahko potrdilo izda pristojni državni organ ali štipenditor.",
+      "authority": "Izobraževalna ustanova ali drug pristojni izdajatelj za tvoj program"
+    },
+    "eu-residence-registration-card": {
+      "title": "Potrdilo o prijavi prebivanja – kartica",
+      "summary": "Kartico prevzemite po odobritvi vloge.",
+      "details": "Kartico prevzamete v upravni enoti, ki jo je izdala. Preverite svoje osebne podatke in datum veljavnosti.",
+      "authority": "Upravna enota, ki izda potrdilo"
+    },
+    "study-permit-card": {
+      "title": "Kartica dovoljenja za začasno prebivanje zaradi študija",
+      "summary": "Kartico prevzamete osebno po odobritvi vloge.",
+      "details": "Na kartici je kot podlaga za prebivanje navedeno »študent«. Ob prevzemu preverite osebne podatke in datum veljavnosti.",
+      "authority": "Upravna enota, ki izda dovoljenje"
+    },
+    "renewed-study-permit-card": {
+      "title": "Nova kartica dovoljenja za prebivanje za študente",
+      "summary": "Novo kartico prevzemite na način, ki je naveden v polju 20.",
+      "details": "Kartica se vroči pri organu ali po pošti, kot ste izbrali v vlogi za podaljšanje. Preverite osebne podatke in datum veljavnosti.",
+      "authority": "Upravna enota, ki izda dovoljenje"
+    },
+    "temporary-address-registration-certificate": {
+      "title": "Potrdilo o prijavi ali odjavi začasnega prebivališča",
+      "summary": "Pripravi potrdilo o prijavi ali odjavi začasnega naslova.",
+      "details": "Za potrdilo zaprosi pri organu, ki je evidentiral prijavo ali odjavo začasnega prebivališča.",
+      "authority": "Organ, pristojen za evidenco začasnega prebivališča"
+    },
+    "foreign-address-proof": {
+      "title": "Uradno potrdilo o naslovu v tujini",
+      "summary": "Pripravite kopijo uradnega dokumenta, ki potrjuje vaš naslov zunaj Slovenije.",
+      "details": "Zahtevajte potrdilo pri uradu za registracijo naslovov v državi, v kateri živite. V poslovalnici OTP preverite, kateri dokument banka sprejema za vašo državo.",
+      "authority": "Pristojni organ v državi, v kateri živite"
+    },
+    "otp-personal-account-agreement": {
+      "title": "Pogodba o osebnem računu pri OTP Banki",
+      "summary": "Shranite pogodbo in podatke o računu.",
+      "details": "Prevzemite svoj izvod pogodbe in preverite podatke o računu, vključno z IBAN-om.",
+      "authority": "OTP banka"
+    }
+  }
+}
