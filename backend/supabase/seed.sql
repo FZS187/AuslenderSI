@@ -98,20 +98,28 @@ declare
     "nlb-tax-residency-self-certification": {
       "id": "f704c762-0b41-5e7b-b196-5ec4f783c970",
       "naziv": {
-        "sr": "Samopotrdilo o davčnem rezidentstvu posameznika"
+        "sr": "Samopotrdilo o davčnem rezidentstvu posameznika",
+        "en": "Samopotrdilo o davčnem rezidentstvu posameznika",
+        "sl": "Samopotrdilo o davčnem rezidentstvu posameznika"
       },
       "kratek_opis": {
-        "sr": "Popuni izjavu o poreskoj rezidentnosti pre zaključenja ugovora."
+        "sr": "Popuni izjavu o poreskoj rezidentnosti pre zaključenja ugovora.",
+        "en": "Complete the tax residency declaration before signing the contract.",
+        "sl": "Pred sklenitvijo pogodbe izpolnite izjavo o davčnem rezidentstvu."
       },
       "podroben_opis": {
         "sr": "Preuzmi obrazac sa sajta NLB-a ili ga uzmi u poslovalnici. Navedi sve države u kojima si poreski rezident i odgovarajuće poreske brojeve.",
         "_meta": {
           "slug": "nlb-tax-residency-self-certification",
           "type": "obrazac"
-        }
+        },
+        "en": "Download the form from the NLB website or collect it from a branch. Specify all the countries in which you are a tax resident and the corresponding tax identification numbers.",
+        "sl": "Obrazec si prenesite s spletne strani NLB ali ga prevzemite v poslovalnici. Navedite vse države, v katerih ste davčni rezident, ter ustrezne davčne številke."
       },
       "pristojna_ustanova": {
-        "sr": "Nova Ljubljanska banka (NLB)"
+        "sr": "Nova Ljubljanska banka (NLB)",
+        "en": "Nova Ljubljanska banka (NLB)",
+        "sl": "Nova Ljubljanska banka (NLB)"
       },
       "obrazec_url": "https://www.nlb.si/content/dam/nlb/pdf-files/o-banki/samopotrdilo_slo.pdf",
       "polozaj_na_seznamu": 4
@@ -119,33 +127,45 @@ declare
     "nlb-personal-account-agreement": {
       "id": "a2a47285-34b8-546c-ab03-7cb4fa28222d",
       "naziv": {
-        "sr": "Pogodba o ustanovitvi in vodenju osebnega računa"
+        "sr": "Pogodba o ustanovitvi in vodenju osebnega računa",
+        "en": "Personal account agreement",
+        "sl": "Pogodba o ustanovitvi in vodenju osebnega računa"
       },
       "kratek_opis": {
-        "sr": "Sačuvaj primerak ugovora i podatke o računu."
+        "sr": "Sačuvaj primerak ugovora i podatke o računu.",
+        "en": "Keep a copy of the contract and the account details.",
+        "sl": "Shranite kopijo pogodbe in podatke o računu."
       },
       "podroben_opis": {
         "sr": "NLB zaključuje ugovor nakon provere zahteva i dokumentacije. Traži primerak ugovora i proveri podatke o računu.",
         "_meta": {
           "slug": "nlb-personal-account-agreement",
           "type": "ostalo"
-        }
+        },
+        "en": "NLB concludes the agreement after checking your application and documents. Ask for your own copy and check your account details.",
+        "sl": "NLB sklene pogodbo po pregledu vloge in dokumentacije. Zahtevajte svoj izvod pogodbe in preverite podatke o računu."
       },
       "pristojna_ustanova": {
-        "sr": "Nova Ljubljanska banka (NLB)"
+        "sr": "Nova Ljubljanska banka (NLB)",
+        "en": "Nova Ljubljanska banka (NLB)",
+        "sl": "Nova Ljubljanska banka (NLB)"
       },
       "obrazec_url": null
     }
   },
   "naziv": {
-    "sr": "Otvori račun u NLB-u"
+    "sr": "Otvori račun u NLB-u",
+    "en": "Open an account at NLB",
+    "sl": "Odprite račun pri NLB"
   },
   "opis": {
     "sr": "Proveri uslove NLB Paketa Moj svet, pripremi dokumente i podnesi zahtev u poslovalnici.",
     "_meta": {
       "target": "ALL",
       "status": "published"
-    }
+    },
+    "en": "Check the terms for NLB Paket Moj svet, prepare your documents and apply at a branch.",
+    "sl": "Preverite pogoje za NLB Paket Moj svet, pripravite dokumente in oddajte vlogo v poslovalnici."
   },
   "vrstni_red": 6,
   "steps": [
@@ -153,14 +173,18 @@ declare
       "id": "34db8cec-4434-518c-95f0-a140f392d342",
       "vrstni_red": 1,
       "naziv": {
-        "sr": "Proveri koji NLB račun možeš da otvoriš"
+        "sr": "Proveri koji NLB račun možeš da otvoriš",
+        "en": "Check which NLB account you can open",
+        "sl": "Preverite, kateri račun pri NLB lahko odprete"
       },
       "opis": {
         "sr": "## Za koga je Paket Moj svet?\n\n- Ako imaš najmanje 18 godina, još nisi napunio 27 i imaš punu poslovnu sposobnost, proveri uslove za NLB Paket Moj svet.\n- Opšti uslovi NLB-a predviđaju ovaj paket i za strane državljane i nerezidente. U poslovalnici proveri koje dokaze banka traži za tvoj status.\n- Ako imaš 27 ili više godina ili ne ispunjavaš uslove za Paket Moj svet, pitaj koje su ti druge vrste računa dostupne.\n\n## Kada da pitaš za osnovni platni račun?\n\n- Ako zakonito boraviš u EU i nemaš odgovarajući platni račun u Sloveniji ili se postojeći zatvara, raspitaj se za NLB Osnovni plačilni račun.\n- U poslovalnici ga zatraži izričito. Zahtev za redovni račun ne podnosi automatski i zahtev za osnovni platni račun.",
         "_meta": {
           "slug": "check-nlb-account-options",
           "summary": {
-            "sr": "Proveri da li ispunjavaš uslove za Paket Moj svet ili pitaj za drugu vrstu računa."
+            "sr": "Proveri da li ispunjavaš uslove za Paket Moj svet ili pitaj za drugu vrstu računa.",
+            "en": "Check whether you qualify for Paket Moj svet or ask about another type of account.",
+            "sl": "Preverite, ali izpolnjujete pogoje za Paket Moj svet, ali se pozanimajte o drugi vrsti računa."
           },
           "required": true,
           "sources": [
@@ -203,9 +227,53 @@ declare
                   "U poslovalnici ga zatraži izričito. Zahtev za redovni račun ne podnosi automatski i zahtev za osnovni platni račun."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "Who is Paket Moj svet for?",
+                "markdown": "- If you are at least 18, have not yet turned 27 and have full legal capacity, check the terms for NLB Paket Moj svet.\n- NLB’s general terms also cover foreign nationals and non-residents for this package. Ask the branch which documents the bank requires for your status.\n- If you are 27 or older or do not qualify for Paket Moj svet, ask which other accounts are available to you.",
+                "type": "eligibility",
+                "items": [
+                  "If you are at least 18, have not yet turned 27 and have full legal capacity, check the terms for NLB Paket Moj svet.",
+                  "NLB’s general terms also cover foreign nationals and non-residents for this package. Ask the branch which documents the bank requires for your status.",
+                  "If you are 27 or older or do not qualify for Paket Moj svet, ask which other accounts are available to you."
+                ]
+              },
+              {
+                "title": "When should you ask for a basic payment account?",
+                "markdown": "- If you are lawfully resident in the EU and do not have a suitable payment account in Slovenia, or your existing account is being closed, ask about the NLB Osnovni plačilni račun (basic payment account).\n- Ask explicitly for a basic payment account at the branch. Applying for a regular account does not automatically include an application for a basic payment account.",
+                "type": "actions",
+                "items": [
+                  "If you are lawfully resident in the EU and do not have a suitable payment account in Slovenia, or your existing account is being closed, ask about the NLB Osnovni plačilni račun (basic payment account).",
+                  "Ask explicitly for a basic payment account at the branch. Applying for a regular account does not automatically include an application for a basic payment account."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Komu je namenjen Paket Moj svet?",
+                "markdown": "- Če ste stari najmanj 18 let, še niste dopolnili 27 let in ste popolnoma poslovno sposobni, preverite pogoje za NLB Paket Moj svet.\n- Splošni pogoji NLB predvidevajo ta paket tudi za tuje državljane in nerezidente. V poslovalnici preverite, katera dokazila banka zahteva za vaš status.\n- Če ste stari 27 let ali več ali ne izpolnjujete pogojev za Paket Moj svet, vprašajte, katere druge vrste računov so vam na voljo.",
+                "type": "eligibility",
+                "items": [
+                  "Če ste stari najmanj 18 let, še niste dopolnili 27 let in ste popolnoma poslovno sposobni, preverite pogoje za NLB Paket Moj svet.",
+                  "Splošni pogoji NLB predvidevajo ta paket tudi za tuje državljane in nerezidente. V poslovalnici preverite, katera dokazila banka zahteva za vaš status.",
+                  "Če ste stari 27 let ali več ali ne izpolnjujete pogojev za Paket Moj svet, vprašajte, katere druge vrste računov so vam na voljo."
+                ]
+              },
+              {
+                "title": "Kdaj vprašati za osnovni plačilni račun?",
+                "markdown": "- Če zakonito prebivate v EU in v Sloveniji nimate ustreznega plačilnega računa ali pa se vaš obstoječi račun zapira, se pozanimajte o NLB Osnovnem plačilnem računu.\n- V poslovalnici izrecno zaprosite za osnovni plačilni račun. Vloga za običajni račun ne vključuje samodejno tudi vloge za osnovni plačilni račun.",
+                "type": "actions",
+                "items": [
+                  "Če zakonito prebivate v EU in v Sloveniji nimate ustreznega plačilnega računa ali pa se vaš obstoječi račun zapira, se pozanimajte o NLB Osnovnem plačilnem računu.",
+                  "V poslovalnici izrecno zaprosite za osnovni plačilni račun. Vloga za običajni račun ne vključuje samodejno tudi vloge za osnovni plačilni račun."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## Who is Paket Moj svet for?\n\n- If you are at least 18, have not yet turned 27 and have full legal capacity, check the terms for NLB Paket Moj svet.\n- NLB’s general terms also cover foreign nationals and non-residents for this package. Ask the branch which documents the bank requires for your status.\n- If you are 27 or older or do not qualify for Paket Moj svet, ask which other accounts are available to you.\n\n## When should you ask for a basic payment account?\n\n- If you are lawfully resident in the EU and do not have a suitable payment account in Slovenia, or your existing account is being closed, ask about the NLB Osnovni plačilni račun (basic payment account).\n- Ask explicitly for a basic payment account at the branch. Applying for a regular account does not automatically include an application for a basic payment account.",
+        "sl": "## Komu je namenjen Paket Moj svet?\n\n- Če ste stari najmanj 18 let, še niste dopolnili 27 let in ste popolnoma poslovno sposobni, preverite pogoje za NLB Paket Moj svet.\n- Splošni pogoji NLB predvidevajo ta paket tudi za tuje državljane in nerezidente. V poslovalnici preverite, katera dokazila banka zahteva za vaš status.\n- Če ste stari 27 let ali več ali ne izpolnjujete pogojev za Paket Moj svet, vprašajte, katere druge vrste računov so vam na voljo.\n\n## Kdaj vprašati za osnovni plačilni račun?\n\n- Če zakonito prebivate v EU in v Sloveniji nimate ustreznega plačilnega računa ali pa se vaš obstoječi račun zapira, se pozanimajte o NLB Osnovnem plačilnem računu.\n- V poslovalnici izrecno zaprosite za osnovni plačilni račun. Vloga za običajni račun ne vključuje samodejno tudi vloge za osnovni plačilni račun."
       },
       "ciljna_skupina": "ALL"
     },
@@ -213,14 +281,18 @@ declare
       "id": "3799f197-d083-51da-bd8b-d14c1aed5231",
       "vrstni_red": 2,
       "naziv": {
-        "sr": "Pripremi dokumente za NLB"
+        "sr": "Pripremi dokumente za NLB",
+        "en": "Prepare your documents for NLB",
+        "sl": "Pripravite dokumente za NLB"
       },
       "opis": {
         "sr": "## Šta da poneseš?\n\n- Ako si državljanin EU, ponesi važeću ličnu kartu ili pasoš.\n- Ako si državljanin zemlje van EU, ponesi važeći pasoš.\n- Pripremi poreski broj koji NLB traži za otvaranje. Ako ti treba slovenački poreski broj, pogledaj vodič za dobijanje davčne številke. Ako imaš potvrdu FURS-a, možeš je poneti kao dokaz o broju.\n- Kontaktiraj izabranu poslovalnicu i pitaj da li za tvoj status traži dodatne priloge, kao što su dokaz o boravku ili adresi.\n- Preuzmi Samopotrdilo o davčnem rezidentstvu posameznika ili ga popuni u poslovalnici.\n\n## Kako popunjavaš podatke o sebi?\n\n- U polja Ime i Priimek upiši ime i prezime kao na važećoj ispravi.\n- U Stalni naslov upiši stalnu adresu, poštanski broj, mesto i državu. U Začasni naslov upiši privremenu adresu ako je imaš.\n- Popuni Datum rojstva, Kraj/mesto rojstva i Država rojstva prema podacima sa isprave.\n- U E-naslov i Telefonska številka upiši adresu e-pošte i broj telefona na kojima si dostupan.\n\n## Kako popunjavaš poreske podatke i potpis?\n\n- U Država rezidentstva za davčne namene navedi svaku državu u kojoj si poreski rezident. Ako nisi siguran u svoj status, proveri ga kod FURS-a ili nadležnog poreskog organa.\n- U Davčna številka države rezidentstva upiši poreski broj koji odgovara svakoj navedenoj državi.\n- Ako nemaš strani poreski broj jer ga država ne izdaje svojim rezidentima, u polju 12 označi razlog A.\n- Ako strani poreski broj ili odgovarajuću oznaku ne možeš da dobiješ, u polju 12 označi razlog B i upiši obrazloženje.\n- Pročitaj izjavu, upiši ime i prezime štampanim slovima, mesto i datum, pa potpiši obrazac u Podpis imetnika.\n- Polje Osnova za podpis koristi samo zastupnik. Ako potpisuje po ovlašćenju, prilaže kopiju ovlašćenja. Odeljak Izpolni banka ostavljaš banci.",
         "_meta": {
           "slug": "prepare-nlb-documents",
           "summary": {
-            "sr": "Pripremi važeći pasoš ili, ako si državljanin EU, ličnu kartu. Pripremi i poreski broj i izjavu o poreskoj rezidentnosti."
+            "sr": "Pripremi važeći pasoš ili, ako si državljanin EU, ličnu kartu. Pripremi i poreski broj i izjavu o poreskoj rezidentnosti.",
+            "en": "Prepare a valid passport or, if you are an EU citizen, a national identity card. Also prepare your tax number and a declaration of tax residency.",
+            "sl": "Pripravite veljaven potni list ali, če ste državljan EU, veljavno osebno izkaznico. Pripravite tudi davčno številko in izjavo o davčnem rezidentstvu."
           },
           "required": true,
           "sources": [
@@ -249,7 +321,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Ponesi važeću ličnu kartu ako si državljanin EU i koristiš je umesto pasoša."
+                "sr": "Ponesi važeću ličnu kartu ako si državljanin EU i koristiš je umesto pasoša.",
+                "en": "Bring a valid identity card if you are an EU citizen and use it instead of a passport.",
+                "sl": "Prinesite veljavno osebno izkaznico, če ste državljan EU in jo uporabljate namesto potnega lista."
               }
             },
             {
@@ -259,7 +333,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Ponesi važeći pasoš ako si državljanin zemlje van EU ili ako ga kao državljanin EU koristiš umesto lične karte."
+                "sr": "Ponesi važeći pasoš ako si državljanin zemlje van EU ili ako ga kao državljanin EU koristiš umesto lične karte.",
+                "en": "Bring a valid passport if you are a citizen of a country outside the EU, or if you are an EU citizen and use it instead of a national identity card.",
+                "sl": "S seboj prinesite veljaven potni list, če ste državljan države zunaj EU ali če ste državljan EU in ga uporabljate namesto nacionalne osebne izkaznice."
               }
             },
             {
@@ -318,9 +394,87 @@ declare
                   "Polje Osnova za podpis koristi samo zastupnik. Ako potpisuje po ovlašćenju, prilaže kopiju ovlašćenja. Odeljak Izpolni banka ostavljaš banci."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "What should you bring?",
+                "markdown": "- If you are an EU citizen, bring a valid identity card or passport.\n- If you are a citizen of a country outside the EU, bring a valid passport.\n- Prepare the tax number NLB requires to open the account. If you need a Slovenian tax number, see the guide to getting a davčna številka. If you have the FURS certificate, you can bring it as proof of the number.\n- Contact your chosen branch and ask if they require any additional documents for your status, such as proof of residence or address.\n- Download the form “Samopotrdilo o davčnem rezidentstvu posameznika” or fill it in at a branch.",
+                "type": "actions",
+                "items": [
+                  "If you are an EU citizen, bring a valid identity card or passport.",
+                  "If you are a citizen of a country outside the EU, bring a valid passport.",
+                  "Prepare the tax number NLB requires to open the account. If you need a Slovenian tax number, see the guide to getting a davčna številka. If you have the FURS certificate, you can bring it as proof of the number.",
+                  "Contact your chosen branch and ask if they require any additional documents for your status, such as proof of residence or address.",
+                  "Download the form “Samopotrdilo o davčnem rezidentstvu posameznika” or fill it in at a branch."
+                ]
+              },
+              {
+                "title": "How do you fill in your details?",
+                "markdown": "- In “Ime” and “Priimek”, enter your first name and surname as shown on your valid identity document.\n- In “Stalni naslov”, enter your permanent address, postcode, town and country. In “Začasni naslov”, enter your temporary address if you have one.\n- Fill in “Datum rojstva”, “Kraj/mesto rojstva” and “Država rojstva” using the details on your identity document.\n- In “E-naslov” and “Telefonska številka”, enter an email address and phone number where you can be reached.",
+                "type": "actions",
+                "items": [
+                  "In “Ime” and “Priimek”, enter your first name and surname as shown on your valid identity document.",
+                  "In “Stalni naslov”, enter your permanent address, postcode, town and country. In “Začasni naslov”, enter your temporary address if you have one.",
+                  "Fill in “Datum rojstva”, “Kraj/mesto rojstva” and “Država rojstva” using the details on your identity document.",
+                  "In “E-naslov” and “Telefonska številka”, enter an email address and phone number where you can be reached."
+                ]
+              },
+              {
+                "title": "How do you fill in the tax details and sign?",
+                "markdown": "- In “Država rezidentstva za davčne namene”, list every country where you are tax resident. If you are unsure of your status, check with FURS or the relevant tax authority.\n- In “Davčna številka države rezidentstva”, enter the tax number for each country you listed.\n- If you do not have a foreign tax number because the country does not issue one to its residents, mark reason A in field 12.\n- If you cannot obtain the foreign tax number or the appropriate identifier, tick reason B in box 12 and enter an explanation.\n- Read the declaration. Enter your name in block capitals in “Tiskano ime in priimek”, enter the place and date in “Kraj in datum”, and sign in “Podpis imetnika”.\n- Only a representative fills in “Osnova za podpis”. If signing under a power of attorney, attach a copy. Leave “Izpolni banka” for the bank.",
+                "type": "actions",
+                "items": [
+                  "In “Država rezidentstva za davčne namene”, list every country where you are tax resident. If you are unsure of your status, check with FURS or the relevant tax authority.",
+                  "In “Davčna številka države rezidentstva”, enter the tax number for each country you listed.",
+                  "If you do not have a foreign tax number because the country does not issue one to its residents, mark reason A in field 12.",
+                  "If you cannot obtain the foreign tax number or the appropriate identifier, tick reason B in box 12 and enter an explanation.",
+                  "Read the declaration. Enter your name in block capitals in “Tiskano ime in priimek”, enter the place and date in “Kraj in datum”, and sign in “Podpis imetnika”.",
+                  "Only a representative fills in “Osnova za podpis”. If signing under a power of attorney, attach a copy. Leave “Izpolni banka” for the bank."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kaj morate prinesti?",
+                "markdown": "- Če ste državljan EU, s seboj prinesite veljavno osebno izkaznico ali potni list.\n- Če ste državljan države zunaj EU, s seboj prinesite veljaven potni list.\n- Pripravite davčno številko, ki jo banka NLB zahteva za odprtje računa. Če potrebujete slovensko davčno številko, si oglejte navodila o tem, kako pridobiti davčno številko. Če imate potrdilo FURS, ga lahko prinesete kot dokazilo o svoji davčni številki.\n- Obrnite se na izbrano poslovalnico in preverite, ali za vaš status potrebujejo dodatna dokazila, na primer dokazilo o prebivanju ali naslovu.\n- Prenesite obrazec »Samopotrdilo o davčnem rezidentstvu posameznika« ali ga izpolnite v poslovalnici.",
+                "type": "actions",
+                "items": [
+                  "Če ste državljan EU, s seboj prinesite veljavno osebno izkaznico ali potni list.",
+                  "Če ste državljan države zunaj EU, s seboj prinesite veljaven potni list.",
+                  "Pripravite davčno številko, ki jo banka NLB zahteva za odprtje računa. Če potrebujete slovensko davčno številko, si oglejte navodila o tem, kako pridobiti davčno številko. Če imate potrdilo FURS, ga lahko prinesete kot dokazilo o svoji davčni številki.",
+                  "Obrnite se na izbrano poslovalnico in preverite, ali za vaš status potrebujejo dodatna dokazila, na primer dokazilo o prebivanju ali naslovu.",
+                  "Prenesite obrazec »Samopotrdilo o davčnem rezidentstvu posameznika« ali ga izpolnite v poslovalnici."
+                ]
+              },
+              {
+                "title": "Kako vnesete svoje podatke?",
+                "markdown": "- V polji »Ime« in »Priimek« vpišite ime in priimek, kot sta navedena na veljavni listini.\n- V polje »Stalni naslov« vnesite svoj stalni naslov, poštno številko, kraj in državo. V polje »Začasni naslov« vnesite svoj začasni naslov, če ga imate.\n- Polja »Datum rojstva«, »Kraj/mesto rojstva« in »Država rojstva« izpolnite v skladu s podatki na listini.\n- V polji »E-naslov« in »Telefonska številka« vpišite e-poštni naslov in telefonsko številko, na katerih ste dosegljivi.",
+                "type": "actions",
+                "items": [
+                  "V polji »Ime« in »Priimek« vpišite ime in priimek, kot sta navedena na veljavni listini.",
+                  "V polje »Stalni naslov« vnesite svoj stalni naslov, poštno številko, kraj in državo. V polje »Začasni naslov« vnesite svoj začasni naslov, če ga imate.",
+                  "Polja »Datum rojstva«, »Kraj/mesto rojstva« in »Država rojstva« izpolnite v skladu s podatki na listini.",
+                  "V polji »E-naslov« in »Telefonska številka« vpišite e-poštni naslov in telefonsko številko, na katerih ste dosegljivi."
+                ]
+              },
+              {
+                "title": "Kako vpišete davčne podatke in podpišete obrazec?",
+                "markdown": "- V polju »Država rezidentstva za davčne namene« navedite vsako državo, v kateri ste davčni rezident. Če niste prepričani o svojem statusu, ga preverite pri FURS-u ali pristojnem davčnem organu.\n- V polje »Davčna številka države rezidentstva« vpišite davčno številko za vsako navedeno državo.\n- Če nimate tuje davčne številke, ker je država svojim rezidentom ne izdaja, v polju 12 označite razlog A.\n- Če ne morete pridobiti tuje davčne številke ali ustreznega identifikatorja, v polju 12 označite razlog B in vpišite obrazložitev.\n- Preberite izjavo. Ime in priimek z velikimi tiskanimi črkami vpišite v »Tiskano ime in priimek«, kraj in datum v »Kraj in datum« ter se podpišite v »Podpis imetnika«.\n- Polje »Osnova za podpis« izpolni samo zastopnik. Če podpisuje na podlagi pooblastila, priloži njegovo kopijo. Razdelek »Izpolni banka« prepustite banki.",
+                "type": "actions",
+                "items": [
+                  "V polju »Država rezidentstva za davčne namene« navedite vsako državo, v kateri ste davčni rezident. Če niste prepričani o svojem statusu, ga preverite pri FURS-u ali pristojnem davčnem organu.",
+                  "V polje »Davčna številka države rezidentstva« vpišite davčno številko za vsako navedeno državo.",
+                  "Če nimate tuje davčne številke, ker je država svojim rezidentom ne izdaja, v polju 12 označite razlog A.",
+                  "Če ne morete pridobiti tuje davčne številke ali ustreznega identifikatorja, v polju 12 označite razlog B in vpišite obrazložitev.",
+                  "Preberite izjavo. Ime in priimek z velikimi tiskanimi črkami vpišite v »Tiskano ime in priimek«, kraj in datum v »Kraj in datum« ter se podpišite v »Podpis imetnika«.",
+                  "Polje »Osnova za podpis« izpolni samo zastopnik. Če podpisuje na podlagi pooblastila, priloži njegovo kopijo. Razdelek »Izpolni banka« prepustite banki."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## What should you bring?\n\n- If you are an EU citizen, bring a valid identity card or passport.\n- If you are a citizen of a country outside the EU, bring a valid passport.\n- Prepare the tax number NLB requires to open the account. If you need a Slovenian tax number, see the guide to getting a davčna številka. If you have the FURS certificate, you can bring it as proof of the number.\n- Contact your chosen branch and ask if they require any additional documents for your status, such as proof of residence or address.\n- Download the form “Samopotrdilo o davčnem rezidentstvu posameznika” or fill it in at a branch.\n\n## How do you fill in your details?\n\n- In “Ime” and “Priimek”, enter your first name and surname as shown on your valid identity document.\n- In “Stalni naslov”, enter your permanent address, postcode, town and country. In “Začasni naslov”, enter your temporary address if you have one.\n- Fill in “Datum rojstva”, “Kraj/mesto rojstva” and “Država rojstva” using the details on your identity document.\n- In “E-naslov” and “Telefonska številka”, enter an email address and phone number where you can be reached.\n\n## How do you fill in the tax details and sign?\n\n- In “Država rezidentstva za davčne namene”, list every country where you are tax resident. If you are unsure of your status, check with FURS or the relevant tax authority.\n- In “Davčna številka države rezidentstva”, enter the tax number for each country you listed.\n- If you do not have a foreign tax number because the country does not issue one to its residents, mark reason A in field 12.\n- If you cannot obtain the foreign tax number or the appropriate identifier, tick reason B in box 12 and enter an explanation.\n- Read the declaration. Enter your name in block capitals in “Tiskano ime in priimek”, enter the place and date in “Kraj in datum”, and sign in “Podpis imetnika”.\n- Only a representative fills in “Osnova za podpis”. If signing under a power of attorney, attach a copy. Leave “Izpolni banka” for the bank.",
+        "sl": "## Kaj morate prinesti?\n\n- Če ste državljan EU, s seboj prinesite veljavno osebno izkaznico ali potni list.\n- Če ste državljan države zunaj EU, s seboj prinesite veljaven potni list.\n- Pripravite davčno številko, ki jo banka NLB zahteva za odprtje računa. Če potrebujete slovensko davčno številko, si oglejte navodila o tem, kako pridobiti davčno številko. Če imate potrdilo FURS, ga lahko prinesete kot dokazilo o svoji davčni številki.\n- Obrnite se na izbrano poslovalnico in preverite, ali za vaš status potrebujejo dodatna dokazila, na primer dokazilo o prebivanju ali naslovu.\n- Prenesite obrazec »Samopotrdilo o davčnem rezidentstvu posameznika« ali ga izpolnite v poslovalnici.\n\n## Kako vnesete svoje podatke?\n\n- V polji »Ime« in »Priimek« vpišite ime in priimek, kot sta navedena na veljavni listini.\n- V polje »Stalni naslov« vnesite svoj stalni naslov, poštno številko, kraj in državo. V polje »Začasni naslov« vnesite svoj začasni naslov, če ga imate.\n- Polja »Datum rojstva«, »Kraj/mesto rojstva« in »Država rojstva« izpolnite v skladu s podatki na listini.\n- V polji »E-naslov« in »Telefonska številka« vpišite e-poštni naslov in telefonsko številko, na katerih ste dosegljivi.\n\n## Kako vpišete davčne podatke in podpišete obrazec?\n\n- V polju »Država rezidentstva za davčne namene« navedite vsako državo, v kateri ste davčni rezident. Če niste prepričani o svojem statusu, ga preverite pri FURS-u ali pristojnem davčnem organu.\n- V polje »Davčna številka države rezidentstva« vpišite davčno številko za vsako navedeno državo.\n- Če nimate tuje davčne številke, ker je država svojim rezidentom ne izdaja, v polju 12 označite razlog A.\n- Če ne morete pridobiti tuje davčne številke ali ustreznega identifikatorja, v polju 12 označite razlog B in vpišite obrazložitev.\n- Preberite izjavo. Ime in priimek z velikimi tiskanimi črkami vpišite v »Tiskano ime in priimek«, kraj in datum v »Kraj in datum« ter se podpišite v »Podpis imetnika«.\n- Polje »Osnova za podpis« izpolni samo zastopnik. Če podpisuje na podlagi pooblastila, priloži njegovo kopijo. Razdelek »Izpolni banka« prepustite banki."
       },
       "ciljna_skupina": "ALL"
     },
@@ -328,14 +482,18 @@ declare
       "id": "81ae65b7-1636-5b02-98b0-d7b07dbca74e",
       "vrstni_red": 3,
       "naziv": {
-        "sr": "Podnesi zahtev i proveri naknade"
+        "sr": "Podnesi zahtev i proveri naknade",
+        "en": "Submit your application and check fees",
+        "sl": "Oddajte vlogo in preverite nadomestila"
       },
       "opis": {
         "sr": "## Gde podnosiš zahtev?\n\n- Idi u izabranu NLB poslovalnicu sa važećom ispravom i pripremljenim podacima.\n- Zatraži račun ili paket koji si izabrao. Banka proverava identitet i može zatražiti dodatnu dokumentaciju za tvoj status.\n- Zatraži pregled ugovora i primenljivih naknada pre potpisa.\n\n## Koje naknade da proveriš?\n\n- NLB za Paket Moj svet navodi osnovnu mesečnu cenu paketa od 0 EUR.\n- Tarifa navodi 20 EUR za pripremu dokumentacije i identifikaciju pri otvaranju računa ili paketa stranom državljaninu ili nerezidentu.\n- Tarifa navodi i 2 EUR mesečno za upravljanje računom stranca ili nerezidenta. Proveri koje stavke banka primenjuje na tvoj račun.\n- Za NLB Osnovni plačilni račun tarifa predviđa izuzetke od te dve naknade i posebno navodi cenu vođenja računa.",
         "_meta": {
           "slug": "submit-nlb-application",
           "summary": {
-            "sr": "Predaj zahtev u NLB poslovalnici i proveri cenu otvaranja i vođenja računa."
+            "sr": "Predaj zahtev u NLB poslovalnici i proveri cenu otvaranja i vođenja računa.",
+            "en": "Submit your application at an NLB branch and check the cost of opening and maintaining an account.",
+            "sl": "Vlogo oddajte v poslovalnici NLB in preverite stroške odprtja in vodenja računa."
           },
           "required": true,
           "sources": [
@@ -376,9 +534,57 @@ declare
                   "Za NLB Osnovni plačilni račun tarifa predviđa izuzetke od te dve naknade i posebno navodi cenu vođenja računa."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "Where do you submit the application?",
+                "markdown": "- Go to the chosen NLB branch with a valid ID and the required information prepared.\n- Request the account or package you have selected. The bank will verify your identity and may request additional documentation for your status.\n- Ask to review the contract and applicable fees before signing.",
+                "type": "location",
+                "items": [
+                  "Go to the chosen NLB branch with a valid ID and the required information prepared.",
+                  "Request the account or package you have selected. The bank will verify your identity and may request additional documentation for your status.",
+                  "Ask to review the contract and applicable fees before signing."
+                ]
+              },
+              {
+                "title": "Which fees should you check?",
+                "markdown": "- NLB lists a standard monthly fee of EUR 0 for Paket Moj svet.\n- The tariff lists a fee of EUR 20 for preparing documents and verifying identity when opening an account or package for a foreign national or non-resident.\n- The tariff also lists EUR 2 per month for maintaining a foreign national’s or non-resident’s account. Check which charges apply to your account.\n- For the NLB Osnovni plačilni račun, the tariff lists exceptions to those two fees and gives a separate account maintenance fee.",
+                "type": "fees",
+                "items": [
+                  "NLB lists a standard monthly fee of EUR 0 for Paket Moj svet.",
+                  "The tariff lists a fee of EUR 20 for preparing documents and verifying identity when opening an account or package for a foreign national or non-resident.",
+                  "The tariff also lists EUR 2 per month for maintaining a foreign national’s or non-resident’s account. Check which charges apply to your account.",
+                  "For the NLB Osnovni plačilni račun, the tariff lists exceptions to those two fees and gives a separate account maintenance fee."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kje se vloži vloga?",
+                "markdown": "- Obiščite izbrano poslovalnico NLB z veljavnim osebnim dokumentom in pripravljenimi potrebnimi podatki.\n- Zahtevajte izbrani račun ali paket. Banka bo preverila vašo identiteto in lahko zahteva dodatno dokumentacijo v zvezi z vašim statusom.\n- Pred podpisom prosite za pregled pogodbe in veljavnih nadomestil.",
+                "type": "location",
+                "items": [
+                  "Obiščite izbrano poslovalnico NLB z veljavnim osebnim dokumentom in pripravljenimi potrebnimi podatki.",
+                  "Zahtevajte izbrani račun ali paket. Banka bo preverila vašo identiteto in lahko zahteva dodatno dokumentacijo v zvezi z vašim statusom.",
+                  "Pred podpisom prosite za pregled pogodbe in veljavnih nadomestil."
+                ]
+              },
+              {
+                "title": "Katera nadomestila preverite?",
+                "markdown": "- NLB za Paket Moj svet navaja osnovno mesečno ceno paketa 0 EUR.\n- Cenik določa 20 EUR za pripravo dokumentacije in identifikacijo ob odprtju računa ali paketa za tujega državljana ali nerezidenta.\n- Cenik določa tudi 2 EUR na mesec za vodenje računa tujega državljana ali nerezidenta. Preverite, katere postavke veljajo za vaš račun.\n- Za NLB Osnovni plačilni račun cenik določa izjeme od teh dveh nadomestil in posebej navaja ceno vodenja računa.",
+                "type": "fees",
+                "items": [
+                  "NLB za Paket Moj svet navaja osnovno mesečno ceno paketa 0 EUR.",
+                  "Cenik določa 20 EUR za pripravo dokumentacije in identifikacijo ob odprtju računa ali paketa za tujega državljana ali nerezidenta.",
+                  "Cenik določa tudi 2 EUR na mesec za vodenje računa tujega državljana ali nerezidenta. Preverite, katere postavke veljajo za vaš račun.",
+                  "Za NLB Osnovni plačilni račun cenik določa izjeme od teh dveh nadomestil in posebej navaja ceno vodenja računa."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## Where do you submit the application?\n\n- Go to the chosen NLB branch with a valid ID and the required information prepared.\n- Request the account or package you have selected. The bank will verify your identity and may request additional documentation for your status.\n- Ask to review the contract and applicable fees before signing.\n\n## Which fees should you check?\n\n- NLB lists a standard monthly fee of EUR 0 for Paket Moj svet.\n- The tariff lists a fee of EUR 20 for preparing documents and verifying identity when opening an account or package for a foreign national or non-resident.\n- The tariff also lists EUR 2 per month for maintaining a foreign national’s or non-resident’s account. Check which charges apply to your account.\n- For the NLB Osnovni plačilni račun, the tariff lists exceptions to those two fees and gives a separate account maintenance fee.",
+        "sl": "## Kje se vloži vloga?\n\n- Obiščite izbrano poslovalnico NLB z veljavnim osebnim dokumentom in pripravljenimi potrebnimi podatki.\n- Zahtevajte izbrani račun ali paket. Banka bo preverila vašo identiteto in lahko zahteva dodatno dokumentacijo v zvezi z vašim statusom.\n- Pred podpisom prosite za pregled pogodbe in veljavnih nadomestil.\n\n## Katera nadomestila preverite?\n\n- NLB za Paket Moj svet navaja osnovno mesečno ceno paketa 0 EUR.\n- Cenik določa 20 EUR za pripravo dokumentacije in identifikacijo ob odprtju računa ali paketa za tujega državljana ali nerezidenta.\n- Cenik določa tudi 2 EUR na mesec za vodenje računa tujega državljana ali nerezidenta. Preverite, katere postavke veljajo za vaš račun.\n- Za NLB Osnovni plačilni račun cenik določa izjeme od teh dveh nadomestil in posebej navaja ceno vodenja računa."
       },
       "ciljna_skupina": "ALL"
     },
@@ -386,14 +592,18 @@ declare
       "id": "d3cede27-b9d5-5484-a565-526a38b27f50",
       "vrstni_red": 4,
       "naziv": {
-        "sr": "Potpiši ugovor i preuzmi podatke o računu"
+        "sr": "Potpiši ugovor i preuzmi podatke o računu",
+        "en": "Sign the contract and get your account details",
+        "sl": "Podpišite pogodbo in prevzemite podatke o računu"
       },
       "opis": {
         "sr": "## Šta proveravaš u ugovoru?\n\n- Proveri ime, adresu i naziv računa ili paketa pre potpisa.\n- Zatraži svoj primerak ugovora i proveri IBAN računa.\n- Pitaj kako dobijaš karticu i kako aktiviraš NLB Klik ako je dostupan za tvoj račun.\n\n## Kada možeš koristiti račun?\n\n- Prema opštim uslovima NLB-a, račun možeš da koristiš najkasnije narednog radnog dana od zaključenja ugovora.\n- Kad ti studentski servis ili davalac stipendije traži podatke za uplatu, dostavi ime i IBAN koje si dobio od banke.",
         "_meta": {
           "slug": "receive-nlb-account",
           "summary": {
-            "sr": "Sačuvaj ugovor i proveri IBAN, karticu i pristup NLB Kliku."
+            "sr": "Sačuvaj ugovor i proveri IBAN, karticu i pristup NLB Kliku.",
+            "en": "Keep the contract and check the IBAN, card and access to NLB Klik.",
+            "sl": "Pogodbo shranite in preverite IBAN, kartico ter dostop do storitve NLB Klik."
           },
           "required": true,
           "sources": [
@@ -414,7 +624,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Dobijaš nakon odobrenja zahteva i potpisa ugovora."
+                "sr": "Dobijaš nakon odobrenja zahteva i potpisa ugovora.",
+                "en": "You receive the agreement after the application is approved and the contract is signed.",
+                "sl": "Pogodbo prejmete po odobritvi vloge in podpisu pogodbe."
               }
             }
           ],
@@ -439,9 +651,53 @@ declare
                   "Kad ti studentski servis ili davalac stipendije traži podatke za uplatu, dostavi ime i IBAN koje si dobio od banke."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "What do you check in the contract?",
+                "markdown": "- Check the name, address and the name of the account or package before signing.\n- Request your copy of the contract and check the IBAN.\n- Ask how to get a card and how to activate NLB Klik if it is available for your account.",
+                "type": "actions",
+                "items": [
+                  "Check the name, address and the name of the account or package before signing.",
+                  "Request your copy of the contract and check the IBAN.",
+                  "Ask how to get a card and how to activate NLB Klik if it is available for your account."
+                ]
+              },
+              {
+                "title": "When can you use the account?",
+                "markdown": "- According to the general terms and conditions of NLB, you can use the account no later than the next working day after the contract is concluded.\n- When your student employment agency or scholarship provider asks for payment details, give them the name and IBAN you received from the bank.",
+                "type": "result",
+                "items": [
+                  "According to the general terms and conditions of NLB, you can use the account no later than the next working day after the contract is concluded.",
+                  "When your student employment agency or scholarship provider asks for payment details, give them the name and IBAN you received from the bank."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kaj preverite v pogodbi?",
+                "markdown": "- Preden podpišete, preverite ime, naslov ter ime računa ali paketa.\n- Zahtevajte svoj izvod pogodbe in preverite IBAN računa.\n- Vprašajte, kako boste prejeli kartico in kako aktivirate NLB Klik, če je na voljo za vaš račun.",
+                "type": "actions",
+                "items": [
+                  "Preden podpišete, preverite ime, naslov ter ime računa ali paketa.",
+                  "Zahtevajte svoj izvod pogodbe in preverite IBAN računa.",
+                  "Vprašajte, kako boste prejeli kartico in kako aktivirate NLB Klik, če je na voljo za vaš račun."
+                ]
+              },
+              {
+                "title": "Kdaj lahko uporabljate račun?",
+                "markdown": "- V skladu s splošnimi pogoji poslovanja banke NLB lahko račun začnete uporabljati najpozneje naslednji delovni dan po sklenitvi pogodbe.\n- Ko vas študentski servis ali štipenditor prosi za podatke za nakazilo, navedite ime in IBAN, ki ste ju prejeli od banke.",
+                "type": "result",
+                "items": [
+                  "V skladu s splošnimi pogoji poslovanja banke NLB lahko račun začnete uporabljati najpozneje naslednji delovni dan po sklenitvi pogodbe.",
+                  "Ko vas študentski servis ali štipenditor prosi za podatke za nakazilo, navedite ime in IBAN, ki ste ju prejeli od banke."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## What do you check in the contract?\n\n- Check the name, address and the name of the account or package before signing.\n- Request your copy of the contract and check the IBAN.\n- Ask how to get a card and how to activate NLB Klik if it is available for your account.\n\n## When can you use the account?\n\n- According to the general terms and conditions of NLB, you can use the account no later than the next working day after the contract is concluded.\n- When your student employment agency or scholarship provider asks for payment details, give them the name and IBAN you received from the bank.",
+        "sl": "## Kaj preverite v pogodbi?\n\n- Preden podpišete, preverite ime, naslov ter ime računa ali paketa.\n- Zahtevajte svoj izvod pogodbe in preverite IBAN računa.\n- Vprašajte, kako boste prejeli kartico in kako aktivirate NLB Klik, če je na voljo za vaš račun.\n\n## Kdaj lahko uporabljate račun?\n\n- V skladu s splošnimi pogoji poslovanja banke NLB lahko račun začnete uporabljati najpozneje naslednji delovni dan po sklenitvi pogodbe.\n- Ko vas študentski servis ali štipenditor prosi za podatke za nakazilo, navedite ime in IBAN, ki ste ju prejeli od banke."
       },
       "ciljna_skupina": "ALL"
     }
@@ -675,20 +931,28 @@ declare
     "eu-residence-registration-card": {
       "id": "9aae1455-c989-5371-ae40-8197545f4902",
       "naziv": {
-        "sr": "Potrdilo o prijavi prebivanja – kartica"
+        "sr": "Potrdilo o prijavi prebivanja – kartica",
+        "en": "Residence registration certificate (card)",
+        "sl": "Potrdilo o prijavi prebivanja – kartica"
       },
       "kratek_opis": {
-        "sr": "Preuzmi karticu nakon odobrenja zahteva."
+        "sr": "Preuzmi karticu nakon odobrenja zahteva.",
+        "en": "Collect the card after the application is approved.",
+        "sl": "Kartico prevzemite po odobritvi vloge."
       },
       "podroben_opis": {
         "sr": "Karticu preuzimaš u upravnoj enoti koja ju je izdala. Proveri lične podatke i datum isteka.",
         "_meta": {
           "slug": "eu-residence-registration-card",
           "type": "licni_dokument"
-        }
+        },
+        "en": "You collect the card from the administrative unit that issued it. Check your personal details and the expiry date.",
+        "sl": "Kartico prevzamete v upravni enoti, ki jo je izdala. Preverite svoje osebne podatke in datum veljavnosti."
       },
       "pristojna_ustanova": {
-        "sr": "Upravna enota koja izdaje potvrdu"
+        "sr": "Upravna enota koja izdaje potvrdu",
+        "en": "The administrative unit that issues the certificate",
+        "sl": "Upravna enota, ki izda potrdilo"
       },
       "obrazec_url": null,
       "polozaj_na_seznamu": 5
@@ -783,20 +1047,28 @@ declare
     "foreign-address-proof": {
       "id": "1f646cd7-f5d1-5e60-96b4-bacef52d6594",
       "naziv": {
-        "sr": "Zvanični dokaz o adresi u inostranstvu"
+        "sr": "Zvanični dokaz o adresi u inostranstvu",
+        "en": "Official proof of overseas address",
+        "sl": "Uradno potrdilo o naslovu v tujini"
       },
       "kratek_opis": {
-        "sr": "Pripremi kopiju zvaničnog dokumenta koji potvrđuje tvoju adresu van Slovenije."
+        "sr": "Pripremi kopiju zvaničnog dokumenta koji potvrđuje tvoju adresu van Slovenije.",
+        "en": "Prepare a copy of an official document that confirms your address outside Slovenia.",
+        "sl": "Pripravite kopijo uradnega dokumenta, ki potrjuje vaš naslov zunaj Slovenije."
       },
       "podroben_opis": {
         "sr": "Zatraži dokaz od službe koja vodi evidenciju adresa u zemlji u kojoj živiš. U OTP poslovalnici proveri koji dokument banka prihvata za tvoju zemlju.",
         "_meta": {
           "slug": "foreign-address-proof",
           "type": "potvrda"
-        }
+        },
+        "en": "Request proof from the address registration office in the country where you live. At an OTP branch, check which document the bank accepts for your country.",
+        "sl": "Zahtevajte potrdilo pri uradu za registracijo naslovov v državi, v kateri živite. V poslovalnici OTP preverite, kateri dokument banka sprejema za vašo državo."
       },
       "pristojna_ustanova": {
-        "sr": "Nadležni organ u zemlji u kojoj živiš"
+        "sr": "Nadležni organ u zemlji u kojoj živiš",
+        "en": "The competent authority in the country where you live",
+        "sl": "Pristojni organ v državi, v kateri živite"
       },
       "obrazec_url": null,
       "polozaj_na_seznamu": 9
@@ -804,33 +1076,45 @@ declare
     "otp-personal-account-agreement": {
       "id": "ce7d8529-6974-538a-9253-d5169e1f2182",
       "naziv": {
-        "sr": "Ugovor o ličnom računu u OTP banci"
+        "sr": "Ugovor o ličnom računu u OTP banci",
+        "en": "Personal account agreement at OTP Bank",
+        "sl": "Pogodba o osebnem računu pri OTP Banki"
       },
       "kratek_opis": {
-        "sr": "Sačuvaj ugovor i podatke o računu."
+        "sr": "Sačuvaj ugovor i podatke o računu.",
+        "en": "Save the contract and account details.",
+        "sl": "Shranite pogodbo in podatke o računu."
       },
       "podroben_opis": {
         "sr": "Preuzmi primerak ugovora i proveri podatke o računu, uključujući svoj IBAN.",
         "_meta": {
           "slug": "otp-personal-account-agreement",
           "type": "ostalo"
-        }
+        },
+        "en": "Get a copy of the agreement and check your account details, including your IBAN.",
+        "sl": "Prevzemite svoj izvod pogodbe in preverite podatke o računu, vključno z IBAN-om."
       },
       "pristojna_ustanova": {
-        "sr": "OTP banka"
+        "sr": "OTP banka",
+        "en": "OTP Bank",
+        "sl": "OTP banka"
       },
       "obrazec_url": null
     }
   },
   "naziv": {
-    "sr": "Otvori račun u OTP banci"
+    "sr": "Otvori račun u OTP banci",
+    "en": "Open an account at OTP Bank",
+    "sl": "Odprite račun pri OTP Banki"
   },
   "opis": {
     "sr": "Proveri uslove za Paket Vizija, pripremi dokumente i podnesi zahtev u OTP poslovalnici.",
     "_meta": {
       "target": "ALL",
       "status": "published"
-    }
+    },
+    "en": "Check the terms for Paket Vizija, prepare your documents and apply at an OTP Bank branch.",
+    "sl": "Preverite pogoje za Paket Vizija, pripravite dokumente in oddajte vlogo v poslovalnici OTP banke."
   },
   "vrstni_red": 7,
   "steps": [
@@ -838,14 +1122,18 @@ declare
       "id": "246abd65-8c40-50e4-bb68-7599db5485ca",
       "vrstni_red": 1,
       "naziv": {
-        "sr": "Proveri da li ti odgovara Paket Vizija"
+        "sr": "Proveri da li ti odgovara Paket Vizija",
+        "en": "Check if the Vizija Package is right for you",
+        "sl": "Preverite, ali je paket Vizija pravi za vas."
       },
       "opis": {
         "sr": "## Ko može da otvori Paket Vizija?\n\n- Možeš da otvoriš paket od navršenih 18 godina do 27. rođendana ako imaš status redovnog studenta i nisi u redovnom radnom odnosu.\n- OTP može ponovo da traži potvrdu o studentskom statusu dok koristiš paket.\n\n## Šta ako ne ispunjavaš uslove?\n\n- Pitaj u OTP poslovalnici koji drugi račun možeš da otvoriš i koliko se naplaćuje njegovo vođenje.",
         "_meta": {
           "slug": "check-otp-account-options",
           "summary": {
-            "sr": "Proveri uslove za Paket Vizija i pitaj za drugi račun ako ti paket ne odgovara."
+            "sr": "Proveri uslove za Paket Vizija i pitaj za drugi račun ako ti paket ne odgovara.",
+            "en": "Check whether you qualify for Paket Vizija and ask about another type of account if it is unsuitable.",
+            "sl": "Preverite pogoje za Paket Vizija in se pozanimajte o drugem računu, če vam paket ne ustreza."
           },
           "required": true,
           "sources": [
@@ -878,9 +1166,49 @@ declare
                   "Pitaj u OTP poslovalnici koji drugi račun možeš da otvoriš i koliko se naplaćuje njegovo vođenje."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "Who can open an account with Paket Vizija?",
+                "markdown": "- You can open an account with the package if you are at least 18 and under 27, have full-time student status and are not in regular employment.\n- OTP may request proof of student status again while you are using the package.",
+                "type": "eligibility",
+                "items": [
+                  "You can open an account with the package if you are at least 18 and under 27, have full-time student status and are not in regular employment.",
+                  "OTP may request proof of student status again while you are using the package."
+                ]
+              },
+              {
+                "title": "What if you don''t meet the requirements?",
+                "markdown": "- Ask at the OTP branch which other account you can open and how much it costs to maintain.",
+                "type": "actions",
+                "items": [
+                  "Ask at the OTP branch which other account you can open and how much it costs to maintain."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kdo lahko odpre Paket Vizija?",
+                "markdown": "- Paket lahko odprete, če ste dopolnili 18 let, še niste dopolnili 27 let, ste redni študent in niste v rednem delovnem razmerju.\n- OTP lahko med uporabo paketa ponovno zahteva dokazilo o statusu študenta.",
+                "type": "eligibility",
+                "items": [
+                  "Paket lahko odprete, če ste dopolnili 18 let, še niste dopolnili 27 let, ste redni študent in niste v rednem delovnem razmerju.",
+                  "OTP lahko med uporabo paketa ponovno zahteva dokazilo o statusu študenta."
+                ]
+              },
+              {
+                "title": "Kaj pa, če ne izpolnjujete pogojev?",
+                "markdown": "- V poslovalnici OTP banke vprašajte, kateri drug račun lahko odprete in koliko stane njegovo vodenje.",
+                "type": "actions",
+                "items": [
+                  "V poslovalnici OTP banke vprašajte, kateri drug račun lahko odprete in koliko stane njegovo vodenje."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## Who can open an account with Paket Vizija?\n\n- You can open an account with the package if you are at least 18 and under 27, have full-time student status and are not in regular employment.\n- OTP may request proof of student status again while you are using the package.\n\n## What if you don''t meet the requirements?\n\n- Ask at the OTP branch which other account you can open and how much it costs to maintain.",
+        "sl": "## Kdo lahko odpre Paket Vizija?\n\n- Paket lahko odprete, če ste dopolnili 18 let, še niste dopolnili 27 let, ste redni študent in niste v rednem delovnem razmerju.\n- OTP lahko med uporabo paketa ponovno zahteva dokazilo o statusu študenta.\n\n## Kaj pa, če ne izpolnjujete pogojev?\n\n- V poslovalnici OTP banke vprašajte, kateri drug račun lahko odprete in koliko stane njegovo vodenje."
       },
       "ciljna_skupina": "ALL"
     },
@@ -888,14 +1216,18 @@ declare
       "id": "f55c2ef0-48a0-5394-9919-92a5f0174270",
       "vrstni_red": 2,
       "naziv": {
-        "sr": "Pripremi dokumente za OTP"
+        "sr": "Pripremi dokumente za OTP",
+        "en": "Prepare your documents for OTP Bank",
+        "sl": "Pripravite dokumente za OTP"
       },
       "opis": {
         "sr": "## Šta treba da poneseš?\n\n- Ako si državljanin zemlje van EU, ponesi važeći pasoš. Ako si državljanin EU, možeš poneti važeći pasoš ili važeću ličnu kartu države članice EU.\n- Ponesi FURS-ovu potvrdu o dodeljenom slovenačkom poreskom broju. Ako ga još nemaš, prvo ga zatraži od FURS-a.\n- Od studentske službe zatraži važeću potvrdu o upisu (potrdilo o vpisu). OTP za strane studente traži original ili kopiju potvrde o školovanju, pa ponesi potvrdu i ako već imaš studentsku karticu.\n\n## Koji dokaz o boravku i adresi ti treba?\n\n- Ako živiš u Sloveniji, ponesi važeću dozvolu za boravak ako je to tvoj dokument o boravku. Ako si državljanin EU, EGP-a ili Švajcarske, ponesi odgovarajuće potrdilo o prijavi prebivanja za privremeni ili stalni boravak.\n- Ako živiš u Sloveniji, pripremi i kopiju dokaza o prijavljenoj privremenoj ili stalnoj adresi koji izdaje upravna enota. Kao dokaz adrese OTP prihvata i kopiju identifikacione kartice na kojoj se vidi adresa u Sloveniji, ako ju je izdao organ u EU, EGP-u, Švajcarskoj, Kanadi, Ujedinjenom Kraljevstvu ili SAD.\n- Ako živiš van Slovenije i studiraš u Sloveniji, ponesi kopiju zvaničnog dokaza o adresi u inostranstvu i potvrdu o upisu. U poslovalnici obavezno proveri koji dokaz adrese prihvataju za tvoju zemlju.",
         "_meta": {
           "slug": "prepare-otp-documents",
           "summary": {
-            "sr": "Ako si državljanin zemlje van EU, ponesi važeći pasoš. Kao državljanin EU možeš poneti pasoš ili važeću ličnu kartu države članice EU. Pripremi i potvrde o poreskom broju i upisu, kao i dokumente prema mestu boravka."
+            "sr": "Ako si državljanin zemlje van EU, ponesi važeći pasoš. Kao državljanin EU možeš poneti pasoš ili važeću ličnu kartu države članice EU. Pripremi i potvrde o poreskom broju i upisu, kao i dokumente prema mestu boravka.",
+            "en": "If you are a citizen of a country outside the EU, bring a valid passport. If you are an EU citizen, you can bring a passport or a valid identity card issued by an EU member state. Also prepare proof of your tax number and enrolment, and the documents that apply to where you live.",
+            "sl": "Če ste državljan države zunaj EU, prinesite veljaven potni list. Če ste državljan EU, lahko prinesete potni list ali veljavno osebno izkaznico države članice EU. Pripravite tudi potrdili o davčni številki in vpisu ter dokumente glede na kraj prebivanja."
           },
           "required": true,
           "sources": [
@@ -920,7 +1252,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Ponesi važeći pasoš ako si državljanin zemlje van EU ili ako ga kao državljanin EU koristiš umesto lične karte."
+                "sr": "Ponesi važeći pasoš ako si državljanin zemlje van EU ili ako ga kao državljanin EU koristiš umesto lične karte.",
+                "en": "Bring a valid passport if you are a citizen of a country outside the EU, or if you are an EU citizen and use it instead of a national identity card.",
+                "sl": "S seboj prinesite veljaven potni list, če ste državljan države zunaj EU ali če ste državljan EU in ga uporabljate namesto nacionalne osebne izkaznice."
               }
             },
             {
@@ -930,7 +1264,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Ponesi važeću ličnu kartu države članice EU ako si državljanin EU i koristiš je umesto pasoša."
+                "sr": "Ponesi važeću ličnu kartu države članice EU ako si državljanin EU i koristiš je umesto pasoša.",
+                "en": "Bring a valid identity card from an EU member state if you are an EU citizen and use it instead of a passport.",
+                "sl": "Prinesite veljavno osebno izkaznico države članice EU, če ste državljan EU in jo uporabljate namesto potnega lista."
               }
             },
             {
@@ -956,7 +1292,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Ponesi ako si državljanin EU, EGP-a ili Švajcarske i imaš privremeni boravak u Sloveniji. Za stalni boravak ponesi odgovarajuću potvrdu o prijavi stalnog boravka."
+                "sr": "Ponesi ako si državljanin EU, EGP-a ili Švajcarske i imaš privremeni boravak u Sloveniji. Za stalni boravak ponesi odgovarajuću potvrdu o prijavi stalnog boravka.",
+                "en": "Bring this if you are a citizen of the EU, the EEA or Switzerland and have temporary residence in Slovenia. For permanent residence, bring the relevant certificate of permanent residence registration.",
+                "sl": "Dokazilo prinesite, če ste državljan EU, EGP ali Švice in imate v Sloveniji začasno prebivanje. Za stalno prebivanje prinesite ustrezno potrdilo o prijavi stalnega prebivanja."
               }
             },
             {
@@ -966,7 +1304,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Ponesi ako živiš u Sloveniji i ovo je tvoja važeća dozvola za boravak."
+                "sr": "Ponesi ako živiš u Sloveniji i ovo je tvoja važeća dozvola za boravak.",
+                "en": "Carry this if you live in Slovenia and this is your valid residence permit.",
+                "sl": "To imejte pri sebi, če živite v Sloveniji in je to vaše veljavno dovoljenje za prebivanje."
               }
             },
             {
@@ -976,7 +1316,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Ponesi ako živiš u Sloveniji i ova kartica ti je trenutno važeća dozvola za boravak."
+                "sr": "Ponesi ako živiš u Sloveniji i ova kartica ti je trenutno važeća dozvola za boravak.",
+                "en": "Carry this if you live in Slovenia and this card is your currently valid residence permit.",
+                "sl": "To imejte pri sebi, če živite v Sloveniji in je ta kartica vaše trenutno veljavno dovoljenje za prebivanje."
               }
             },
             {
@@ -986,7 +1328,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Ako živiš u Sloveniji i dokazuješ privremenu adresu potvrdom upravne enote, ponesi kopiju potvrde o prijavi. Za stalnu adresu pripremi odgovarajući dokaz."
+                "sr": "Ako živiš u Sloveniji i dokazuješ privremenu adresu potvrdom upravne enote, ponesi kopiju potvrde o prijavi. Za stalnu adresu pripremi odgovarajući dokaz.",
+                "en": "If you live in Slovenia and use a certificate from the administrative unit to prove your temporary address, bring a copy of the address registration certificate. Prepare the appropriate proof for a permanent address.",
+                "sl": "Če živite v Sloveniji in začasni naslov dokazujete s potrdilom upravne enote, prinesite kopijo potrdila o prijavi. Za stalni naslov pripravite ustrezno dokazilo."
               }
             },
             {
@@ -996,7 +1340,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Ponesi kopiju ako živiš van Slovenije i studiraš u Sloveniji."
+                "sr": "Ponesi kopiju ako živiš van Slovenije i studiraš u Sloveniji.",
+                "en": "Bring a copy if you live outside Slovenia and study in Slovenia.",
+                "sl": "Če živite zunaj Slovenije in študirate v Sloveniji, prinesite kopijo."
               }
             }
           ],
@@ -1022,9 +1368,55 @@ declare
                   "Ako živiš van Slovenije i studiraš u Sloveniji, ponesi kopiju zvaničnog dokaza o adresi u inostranstvu i potvrdu o upisu. U poslovalnici obavezno proveri koji dokaz adrese prihvataju za tvoju zemlju."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "What should you bring?",
+                "markdown": "- If you are a national of a country outside the EU, bring a valid passport. If you are an EU national, you may bring a valid passport or a valid national identity card of an EU member state.\n- Bring the FURS certificate of your assigned Slovenian tax number. If you do not have it yet, request it from FURS first.\n- Ask your student services office for a valid certificate of enrolment (potrdilo o vpisu). OTP Bank requires an original or a copy of proof of studies from international students. Bring the certificate even if you already have a student card.",
+                "type": "actions",
+                "items": [
+                  "If you are a national of a country outside the EU, bring a valid passport. If you are an EU national, you may bring a valid passport or a valid national identity card of an EU member state.",
+                  "Bring the FURS certificate of your assigned Slovenian tax number. If you do not have it yet, request it from FURS first.",
+                  "Ask your student services office for a valid certificate of enrolment (potrdilo o vpisu). OTP Bank requires an original or a copy of proof of studies from international students. Bring the certificate even if you already have a student card."
+                ]
+              },
+              {
+                "title": "What proof of residence and address do you need?",
+                "markdown": "- If you live in Slovenia, bring a valid residence permit if that is your residence document. If you are an EU, EEA or Swiss citizen, bring the relevant residence registration certificate (potrdilo o prijavi prebivanja) or permanent residence registration certificate (potrdilo o prijavi stalnega prebivanja).\n- If you live in Slovenia, also prepare a copy of the proof of your registered temporary or permanent address issued by the administrative unit. For proof of address, OTP Bank also accepts a copy of an identification card showing an address in Slovenia if it was issued by an authority in the EU, EEA, Switzerland, Canada, the United Kingdom or the United States.\n- If you live outside Slovenia and study in Slovenia, bring a copy of your official proof of address abroad and your enrolment certificate. At the branch office, be sure to check which proof of address they accept for your country.",
+                "type": "actions",
+                "items": [
+                  "If you live in Slovenia, bring a valid residence permit if that is your residence document. If you are an EU, EEA or Swiss citizen, bring the relevant residence registration certificate (potrdilo o prijavi prebivanja) or permanent residence registration certificate (potrdilo o prijavi stalnega prebivanja).",
+                  "If you live in Slovenia, also prepare a copy of the proof of your registered temporary or permanent address issued by the administrative unit. For proof of address, OTP Bank also accepts a copy of an identification card showing an address in Slovenia if it was issued by an authority in the EU, EEA, Switzerland, Canada, the United Kingdom or the United States.",
+                  "If you live outside Slovenia and study in Slovenia, bring a copy of your official proof of address abroad and your enrolment certificate. At the branch office, be sure to check which proof of address they accept for your country."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kaj morate prinesti?",
+                "markdown": "- Če ste državljan države zunaj EU, s seboj prinesite veljaven potni list. Če ste državljan EU, lahko s seboj prinesete veljaven potni list ali veljavno osebno izkaznico države članice EU.\n- Prinesite potrdilo FURS o dodeljeni slovenski davčni številki. Če ga še nimate, ga najprej zahtevajte pri FURS.\n- Pri študentskem referatu zaprosite za veljavno potrdilo o vpisu. OTP banka od tujih študentov zahteva izvirnik ali kopijo potrdila o šolanju. Prinesite ga, tudi če že imate študentsko izkaznico.",
+                "type": "actions",
+                "items": [
+                  "Če ste državljan države zunaj EU, s seboj prinesite veljaven potni list. Če ste državljan EU, lahko s seboj prinesete veljaven potni list ali veljavno osebno izkaznico države članice EU.",
+                  "Prinesite potrdilo FURS o dodeljeni slovenski davčni številki. Če ga še nimate, ga najprej zahtevajte pri FURS.",
+                  "Pri študentskem referatu zaprosite za veljavno potrdilo o vpisu. OTP banka od tujih študentov zahteva izvirnik ali kopijo potrdila o šolanju. Prinesite ga, tudi če že imate študentsko izkaznico."
+                ]
+              },
+              {
+                "title": "Katero dokazilo o prebivanju in naslovu potrebujete?",
+                "markdown": "- Če živite v Sloveniji, prinesite veljavno dovoljenje za prebivanje, če je to vaša listina o prebivanju. Če ste državljan EU, EGP ali Švice, prinesite ustrezno potrdilo o prijavi prebivanja oziroma potrdilo o prijavi stalnega prebivanja.\n- Če živite v Sloveniji, pripravite tudi kopijo dokazila o prijavljenem začasnem ali stalnem naslovu, ki ga izda upravna enota. Kot dokazilo o naslovu OTP banka sprejme tudi kopijo identifikacijske kartice s slovenskim naslovom, če jo je izdal organ v EU, EGP, Švici, Kanadi, Združenem kraljestvu ali ZDA.\n- Če živite zunaj Slovenije in študirate v Sloveniji, prinesite kopijo uradnega dokazila o naslovu v tujini in potrdilo o vpisu. V poslovalnici preverite, katero dokazilo o naslovu sprejemajo za vašo državo.",
+                "type": "actions",
+                "items": [
+                  "Če živite v Sloveniji, prinesite veljavno dovoljenje za prebivanje, če je to vaša listina o prebivanju. Če ste državljan EU, EGP ali Švice, prinesite ustrezno potrdilo o prijavi prebivanja oziroma potrdilo o prijavi stalnega prebivanja.",
+                  "Če živite v Sloveniji, pripravite tudi kopijo dokazila o prijavljenem začasnem ali stalnem naslovu, ki ga izda upravna enota. Kot dokazilo o naslovu OTP banka sprejme tudi kopijo identifikacijske kartice s slovenskim naslovom, če jo je izdal organ v EU, EGP, Švici, Kanadi, Združenem kraljestvu ali ZDA.",
+                  "Če živite zunaj Slovenije in študirate v Sloveniji, prinesite kopijo uradnega dokazila o naslovu v tujini in potrdilo o vpisu. V poslovalnici preverite, katero dokazilo o naslovu sprejemajo za vašo državo."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## What should you bring?\n\n- If you are a national of a country outside the EU, bring a valid passport. If you are an EU national, you may bring a valid passport or a valid national identity card of an EU member state.\n- Bring the FURS certificate of your assigned Slovenian tax number. If you do not have it yet, request it from FURS first.\n- Ask your student services office for a valid certificate of enrolment (potrdilo o vpisu). OTP Bank requires an original or a copy of proof of studies from international students. Bring the certificate even if you already have a student card.\n\n## What proof of residence and address do you need?\n\n- If you live in Slovenia, bring a valid residence permit if that is your residence document. If you are an EU, EEA or Swiss citizen, bring the relevant residence registration certificate (potrdilo o prijavi prebivanja) or permanent residence registration certificate (potrdilo o prijavi stalnega prebivanja).\n- If you live in Slovenia, also prepare a copy of the proof of your registered temporary or permanent address issued by the administrative unit. For proof of address, OTP Bank also accepts a copy of an identification card showing an address in Slovenia if it was issued by an authority in the EU, EEA, Switzerland, Canada, the United Kingdom or the United States.\n- If you live outside Slovenia and study in Slovenia, bring a copy of your official proof of address abroad and your enrolment certificate. At the branch office, be sure to check which proof of address they accept for your country.",
+        "sl": "## Kaj morate prinesti?\n\n- Če ste državljan države zunaj EU, s seboj prinesite veljaven potni list. Če ste državljan EU, lahko s seboj prinesete veljaven potni list ali veljavno osebno izkaznico države članice EU.\n- Prinesite potrdilo FURS o dodeljeni slovenski davčni številki. Če ga še nimate, ga najprej zahtevajte pri FURS.\n- Pri študentskem referatu zaprosite za veljavno potrdilo o vpisu. OTP banka od tujih študentov zahteva izvirnik ali kopijo potrdila o šolanju. Prinesite ga, tudi če že imate študentsko izkaznico.\n\n## Katero dokazilo o prebivanju in naslovu potrebujete?\n\n- Če živite v Sloveniji, prinesite veljavno dovoljenje za prebivanje, če je to vaša listina o prebivanju. Če ste državljan EU, EGP ali Švice, prinesite ustrezno potrdilo o prijavi prebivanja oziroma potrdilo o prijavi stalnega prebivanja.\n- Če živite v Sloveniji, pripravite tudi kopijo dokazila o prijavljenem začasnem ali stalnem naslovu, ki ga izda upravna enota. Kot dokazilo o naslovu OTP banka sprejme tudi kopijo identifikacijske kartice s slovenskim naslovom, če jo je izdal organ v EU, EGP, Švici, Kanadi, Združenem kraljestvu ali ZDA.\n- Če živite zunaj Slovenije in študirate v Sloveniji, prinesite kopijo uradnega dokazila o naslovu v tujini in potrdilo o vpisu. V poslovalnici preverite, katero dokazilo o naslovu sprejemajo za vašo državo."
       },
       "ciljna_skupina": "ALL"
     },
@@ -1032,14 +1424,18 @@ declare
       "id": "fd921a7e-e347-5067-b0b9-5b72b91eb83a",
       "vrstni_red": 3,
       "naziv": {
-        "sr": "Podnesi zahtev i proveri naknade"
+        "sr": "Podnesi zahtev i proveri naknade",
+        "en": "Submit your application and check fees",
+        "sl": "Oddajte vlogo in preverite nadomestila"
       },
       "opis": {
         "sr": "## Gde podnosiš zahtev?\n\n- Idi u OTP poslovalnicu i zatraži otvaranje računa sa paketom Vizija. Možeš reći „Dober dan, sem tuji študent in bi želel odpreti osebni račun s paketom Vizija.“\n- OTP za digitalno otvaranje novog računa kroz mBank@Net traži slovenačko državljanstvo i poresku rezidentnost samo u Sloveniji. Ako nemaš slovenačko državljanstvo, idi u poslovalnicu.\n\n## Šta popunjavaš u banci?\n\n- Predaj dokumente i proveri da li su podaci o adresi u zahtevu tačni.\n- OTP od novih klijenata prikuplja podatke o poreskoj rezidentnosti na obrascu koji zove samopotrdilo. U poslovalnici obavezno zatraži aktuelni obrazac i proveri šta treba da upišeš. Pripremi podatke o državama u kojima si poreski rezident i poreske brojeve koje tamo imaš.\n\n## Koje naknade da proveriš?\n\n- Prema cenovniku od 1. oktobra 2026, otvaranje prvog računa i vođenje Paketa za mlade su bez naknade. U istom cenovniku banka posebno navodi 5,10 EUR mesečno za račun za nerezidente.\n- Pre potpisa obavezno proveri koju vrstu računa će ti banka otvoriti i koje jednokratne i mesečne naknade važe za tvoj status.",
         "_meta": {
           "slug": "submit-otp-application",
           "summary": {
-            "sr": "Predaj dokumente u OTP poslovalnici. Tamo proveri koju izjavu banka traži i koliko će koštati tvoj račun."
+            "sr": "Predaj dokumente u OTP poslovalnici. Tamo proveri koju izjavu banka traži i koliko će koštati tvoj račun.",
+            "en": "Submit your documents at an OTP Bank branch. Check which declaration the bank requires and what your account will cost.",
+            "sl": "Dokumente oddajte v poslovalnici OTP banke. Tam preverite, katero izjavo banka zahteva in koliko bo stalo vodenje vašega računa."
           },
           "required": true,
           "sources": [
@@ -1090,9 +1486,69 @@ declare
                   "Pre potpisa obavezno proveri koju vrstu računa će ti banka otvoriti i koje jednokratne i mesečne naknade važe za tvoj status."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "Where do you submit the application?",
+                "markdown": "- Go to an OTP Bank branch and ask to open an account with Paket Vizija. You can say: “Dober dan, sem tuji študent in bi želel odpreti osebni račun s paketom Vizija.”\n- To open a new account digitally through mBank@Net, OTP Bank requires Slovenian citizenship and tax residency in Slovenia only. If you do not have Slovenian citizenship, visit a branch.",
+                "type": "location",
+                "items": [
+                  "Go to an OTP Bank branch and ask to open an account with Paket Vizija. You can say: “Dober dan, sem tuji študent in bi želel odpreti osebni račun s paketom Vizija.”",
+                  "To open a new account digitally through mBank@Net, OTP Bank requires Slovenian citizenship and tax residency in Slovenia only. If you do not have Slovenian citizenship, visit a branch."
+                ]
+              },
+              {
+                "title": "What do you fill in at the bank?",
+                "markdown": "- Submit the documents and check that the address details in the application are correct.\n- OTP Bank collects tax residency information from new customers using a form called samopotrdilo (self-certification). Ask the branch for the current form and check what you need to enter. Prepare the countries where you are tax resident and the tax numbers you hold there.",
+                "type": "actions",
+                "items": [
+                  "Submit the documents and check that the address details in the application are correct.",
+                  "OTP Bank collects tax residency information from new customers using a form called samopotrdilo (self-certification). Ask the branch for the current form and check what you need to enter. Prepare the countries where you are tax resident and the tax numbers you hold there."
+                ]
+              },
+              {
+                "title": "Which fees should you check?",
+                "markdown": "- The tariff dated 1 October 2026 lists no fee for opening a first account or maintaining Paket za mlade. It separately lists EUR 5.10 per month for a non-resident account.\n- Before signing, be sure to check what type of account the bank will open for you and which one-off and monthly fees apply to your status.",
+                "type": "fees",
+                "items": [
+                  "The tariff dated 1 October 2026 lists no fee for opening a first account or maintaining Paket za mlade. It separately lists EUR 5.10 per month for a non-resident account.",
+                  "Before signing, be sure to check what type of account the bank will open for you and which one-off and monthly fees apply to your status."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kje se vloži vloga?",
+                "markdown": "- Obiščite poslovalnico OTP banke in zaprosite za odprtje računa s paketom Vizija. Lahko rečete: »Dober dan, sem tuji študent in bi želel odpreti osebni račun s paketom Vizija.«\n- Za digitalno odprtje novega računa prek mBank@Net OTP banka zahteva slovensko državljanstvo in davčno rezidentstvo izključno v Sloveniji. Če nimate slovenskega državljanstva, obiščite poslovalnico.",
+                "type": "location",
+                "items": [
+                  "Obiščite poslovalnico OTP banke in zaprosite za odprtje računa s paketom Vizija. Lahko rečete: »Dober dan, sem tuji študent in bi želel odpreti osebni račun s paketom Vizija.«",
+                  "Za digitalno odprtje novega računa prek mBank@Net OTP banka zahteva slovensko državljanstvo in davčno rezidentstvo izključno v Sloveniji. Če nimate slovenskega državljanstva, obiščite poslovalnico."
+                ]
+              },
+              {
+                "title": "Kaj izpolnite v banki?",
+                "markdown": "- Predložite dokumente in preverite, ali so podatki o naslovu v vlogi pravilni.\n- OTP banka od novih strank zbira podatke o davčnem rezidentstvu z obrazcem, ki ga imenuje samopotrdilo. V poslovalnici obvezno zahtevajte veljavni obrazec in preverite, kaj morate vpisati. Pripravite podatke o državah, v katerih ste davčni rezident, in davčne številke, ki jih imate v teh državah.",
+                "type": "actions",
+                "items": [
+                  "Predložite dokumente in preverite, ali so podatki o naslovu v vlogi pravilni.",
+                  "OTP banka od novih strank zbira podatke o davčnem rezidentstvu z obrazcem, ki ga imenuje samopotrdilo. V poslovalnici obvezno zahtevajte veljavni obrazec in preverite, kaj morate vpisati. Pripravite podatke o državah, v katerih ste davčni rezident, in davčne številke, ki jih imate v teh državah."
+                ]
+              },
+              {
+                "title": "Katera nadomestila preverite?",
+                "markdown": "- Po ceniku z dne 1. oktobra 2026 sta odprtje prvega računa in vodenje Paketa za mlade brez nadomestila. V istem ceniku banka posebej navaja 5,10 EUR mesečno za račun nerezidenta.\n- Pred podpisom se prepričajte, kakšno vrsto računa vam bo banka odprla in katere enkratne ter mesečne provizije veljajo za vaš status.",
+                "type": "fees",
+                "items": [
+                  "Po ceniku z dne 1. oktobra 2026 sta odprtje prvega računa in vodenje Paketa za mlade brez nadomestila. V istem ceniku banka posebej navaja 5,10 EUR mesečno za račun nerezidenta.",
+                  "Pred podpisom se prepričajte, kakšno vrsto računa vam bo banka odprla in katere enkratne ter mesečne provizije veljajo za vaš status."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## Where do you submit the application?\n\n- Go to an OTP Bank branch and ask to open an account with Paket Vizija. You can say: “Dober dan, sem tuji študent in bi želel odpreti osebni račun s paketom Vizija.”\n- To open a new account digitally through mBank@Net, OTP Bank requires Slovenian citizenship and tax residency in Slovenia only. If you do not have Slovenian citizenship, visit a branch.\n\n## What do you fill in at the bank?\n\n- Submit the documents and check that the address details in the application are correct.\n- OTP Bank collects tax residency information from new customers using a form called samopotrdilo (self-certification). Ask the branch for the current form and check what you need to enter. Prepare the countries where you are tax resident and the tax numbers you hold there.\n\n## Which fees should you check?\n\n- The tariff dated 1 October 2026 lists no fee for opening a first account or maintaining Paket za mlade. It separately lists EUR 5.10 per month for a non-resident account.\n- Before signing, be sure to check what type of account the bank will open for you and which one-off and monthly fees apply to your status.",
+        "sl": "## Kje se vloži vloga?\n\n- Obiščite poslovalnico OTP banke in zaprosite za odprtje računa s paketom Vizija. Lahko rečete: »Dober dan, sem tuji študent in bi želel odpreti osebni račun s paketom Vizija.«\n- Za digitalno odprtje novega računa prek mBank@Net OTP banka zahteva slovensko državljanstvo in davčno rezidentstvo izključno v Sloveniji. Če nimate slovenskega državljanstva, obiščite poslovalnico.\n\n## Kaj izpolnite v banki?\n\n- Predložite dokumente in preverite, ali so podatki o naslovu v vlogi pravilni.\n- OTP banka od novih strank zbira podatke o davčnem rezidentstvu z obrazcem, ki ga imenuje samopotrdilo. V poslovalnici obvezno zahtevajte veljavni obrazec in preverite, kaj morate vpisati. Pripravite podatke o državah, v katerih ste davčni rezident, in davčne številke, ki jih imate v teh državah.\n\n## Katera nadomestila preverite?\n\n- Po ceniku z dne 1. oktobra 2026 sta odprtje prvega računa in vodenje Paketa za mlade brez nadomestila. V istem ceniku banka posebej navaja 5,10 EUR mesečno za račun nerezidenta.\n- Pred podpisom se prepričajte, kakšno vrsto računa vam bo banka odprla in katere enkratne ter mesečne provizije veljajo za vaš status."
       },
       "ciljna_skupina": "ALL"
     },
@@ -1100,14 +1556,18 @@ declare
       "id": "005d86f8-fdf4-527d-a223-37bd307f2231",
       "vrstni_red": 4,
       "naziv": {
-        "sr": "Potpiši ugovor i preuzmi podatke o računu"
+        "sr": "Potpiši ugovor i preuzmi podatke o računu",
+        "en": "Sign the contract and get your account details",
+        "sl": "Podpišite pogodbo in prevzemite podatke o računu"
       },
       "opis": {
         "sr": "## Šta dobijaš?\n\n- Kada banka odobri zahtev, pročitaj i potpiši ugovor. Sačuvaj svoj primerak i proveri IBAN.\n- Pitaj kako ćeš dobiti debitnu Visa karticu i PIN i kako da aktiviraš karticu.\n- Ako želiš digitalno bankarstvo, traži uputstvo za aktivaciju mobilne aplikacije mBank@Net i pristup veb bankarstvu Bank@Net.",
         "_meta": {
           "slug": "receive-otp-account",
           "summary": {
-            "sr": "Sačuvaj ugovor i proveri IBAN, preuzimanje kartice i pristup digitalnom bankarstvu."
+            "sr": "Sačuvaj ugovor i proveri IBAN, preuzimanje kartice i pristup digitalnom bankarstvu.",
+            "en": "Save the contract and verify the IBAN, card collection and access to digital banking.",
+            "sl": "Shranite pogodbo ter preverite IBAN, način prevzema kartice in dostop do digitalnega bančništva."
           },
           "required": true,
           "sources": [
@@ -1128,7 +1588,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Dobijaš nakon odobrenja zahteva i potpisa ugovora."
+                "sr": "Dobijaš nakon odobrenja zahteva i potpisa ugovora.",
+                "en": "You receive the agreement after the application is approved and the contract is signed.",
+                "sl": "Pogodbo prejmete po odobritvi vloge in podpisu pogodbe."
               }
             }
           ],
@@ -1144,9 +1606,35 @@ declare
                   "Ako želiš digitalno bankarstvo, traži uputstvo za aktivaciju mobilne aplikacije mBank@Net i pristup veb bankarstvu Bank@Net."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "What do you get?",
+                "markdown": "- When the bank approves the request, read and sign the contract. Keep your copy and check the IBAN.\n- Ask how to get a Visa debit card and a PIN, and how to activate the card.\n- If you want to use digital banking, ask how to activate the mBank@Net mobile app and access Bank@Net online banking.",
+                "type": "result",
+                "items": [
+                  "When the bank approves the request, read and sign the contract. Keep your copy and check the IBAN.",
+                  "Ask how to get a Visa debit card and a PIN, and how to activate the card.",
+                  "If you want to use digital banking, ask how to activate the mBank@Net mobile app and access Bank@Net online banking."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kaj prejmete?",
+                "markdown": "- Ko banka odobri zahtevek, preberite in podpišite pogodbo. Shranite svoj izvod in preverite IBAN.\n- Vprašajte, kako pridobiti debetno kartico Visa in PIN ter kako kartico aktivirati.\n- Če želite uporabljati digitalno bančništvo, prosite za navodila za aktivacijo mobilne aplikacije mBank@Net in dostop do spletne banke Bank@Net.",
+                "type": "result",
+                "items": [
+                  "Ko banka odobri zahtevek, preberite in podpišite pogodbo. Shranite svoj izvod in preverite IBAN.",
+                  "Vprašajte, kako pridobiti debetno kartico Visa in PIN ter kako kartico aktivirati.",
+                  "Če želite uporabljati digitalno bančništvo, prosite za navodila za aktivacijo mobilne aplikacije mBank@Net in dostop do spletne banke Bank@Net."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## What do you get?\n\n- When the bank approves the request, read and sign the contract. Keep your copy and check the IBAN.\n- Ask how to get a Visa debit card and a PIN, and how to activate the card.\n- If you want to use digital banking, ask how to activate the mBank@Net mobile app and access Bank@Net online banking.",
+        "sl": "## Kaj prejmete?\n\n- Ko banka odobri zahtevek, preberite in podpišite pogodbo. Shranite svoj izvod in preverite IBAN.\n- Vprašajte, kako pridobiti debetno kartico Visa in PIN ter kako kartico aktivirati.\n- Če želite uporabljati digitalno bančništvo, prosite za navodila za aktivacijo mobilne aplikacije mBank@Net in dostop do spletne banke Bank@Net."
       },
       "ciljna_skupina": "ALL"
     }
@@ -1264,20 +1752,28 @@ declare
     "eu-residence-application-form": {
       "id": "4be8ee07-5603-5aaa-b7a6-9635770fef22",
       "naziv": {
-        "sr": "PPPEU-1 – zahtev za potvrdu o prijavi boravka"
+        "sr": "PPPEU-1 – zahtev za potvrdu o prijavi boravka",
+        "en": "PPPEU-1 – application for a residence registration certificate",
+        "sl": "PPPEU-1 – prošnja za izdajo potrdila o prijavi prebivanja"
       },
       "kratek_opis": {
-        "sr": "Preuzmi, popuni i potpiši zahtev za Potrdilo o prijavi prebivanja."
+        "sr": "Preuzmi, popuni i potpiši zahtev za Potrdilo o prijavi prebivanja.",
+        "en": "Download, complete and sign the application for a residence registration certificate.",
+        "sl": "Prenesite, izpolnite in podpišite prošnjo za izdajo potrdila o prijavi prebivanja."
       },
       "podroben_opis": {
         "sr": "Obrazac preuzmi sa GOV.SI. Označi Potrdilo o prijavi prebivanja i u rubriku Namen prebivanja upiši študij.",
         "_meta": {
           "slug": "eu-residence-application-form",
           "type": "obrazac"
-        }
+        },
+        "en": "Download the form from GOV.SI. Mark “POTRDILA O PRIJAVI PREBIVANJA” and enter “študij” in “Namen prebivanja v Republiki Sloveniji”.",
+        "sl": "Prenesite obrazec z GOV.SI. Označite »POTRDILA O PRIJAVI PREBIVANJA« in v polje »Namen prebivanja v Republiki Sloveniji« vpišite »študij«."
       },
       "pristojna_ustanova": {
-        "sr": "Ministrstvo za notranje zadeve (GOV.SI)"
+        "sr": "Ministrstvo za notranje zadeve (GOV.SI)",
+        "en": "Ministry of the Interior (GOV.SI)",
+        "sl": "Ministrstvo za notranje zadeve (GOV.SI)"
       },
       "obrazec_url": "https://www.gov.si/assets/ministrstva/MNZJU/Dokumenti/DM/obrazci-EU-CH-okt2023/Prosnja-za-izdajo-potrdila-o-prijavi-prebivanja-potrdila-o-prijavi-stalnega-prebivanja-za-drzavljana-EU.pdf",
       "polozaj_na_seznamu": 1
@@ -1285,20 +1781,28 @@ declare
     "eu-residence-signature-form": {
       "id": "5cfcf494-fae5-5e5e-8f8c-88d81afb5720",
       "naziv": {
-        "sr": "PPPEU-6 – prilog za potpis"
+        "sr": "PPPEU-6 – prilog za potpis",
+        "en": "PPPEU-6 – signature attachment",
+        "sl": "PPPEU-6 – priloga za podpis"
       },
       "kratek_opis": {
-        "sr": "Popuni i potpiši prilog uz glavni zahtev."
+        "sr": "Popuni i potpiši prilog uz glavni zahtev.",
+        "en": "Fill in and sign the appendix to the main application.",
+        "sl": "Izpolnite in podpišite prilogo k glavni vlogi."
       },
       "podroben_opis": {
         "sr": "Preuzmi prilog sa GOV.SI, upiši prezime, ime, datum rođenja i državljanstvo. Potpiši se unutar označenog pravougaonika bez dodirivanja ivica.",
         "_meta": {
           "slug": "eu-residence-signature-form",
           "type": "obrazac"
-        }
+        },
+        "en": "Download the form from GOV.SI, fill in your surname, first name, date of birth and nationality. Sign inside the marked rectangle without touching the edges.",
+        "sl": "Prenesite obrazec s spletne strani GOV.SI, vpišite svoj priimek, ime, datum rojstva in državljanstvo. Podpišite se znotraj označenega pravokotnika, ne da bi se dotaknili robov."
       },
       "pristojna_ustanova": {
-        "sr": "Ministrstvo za notranje zadeve (GOV.SI)"
+        "sr": "Ministrstvo za notranje zadeve (GOV.SI)",
+        "en": "Ministry of the Interior (GOV.SI)",
+        "sl": "Ministrstvo za notranje zadeve (GOV.SI)"
       },
       "obrazec_url": "https://www.gov.si/assets/ministrstva/MNZJU/Dokumenti/DM/obrazci-drzavljani-EU/Priloga-k-prosnji.pdf",
       "polozaj_na_seznamu": 2
@@ -1451,20 +1955,28 @@ declare
     "eu-student-financial-declaration": {
       "id": "4faee336-2ed9-540c-90d8-132f2912d16b",
       "naziv": {
-        "sr": "Izjava studenta o sredstvima za izdržavanje"
+        "sr": "Izjava studenta o sredstvima za izdržavanje",
+        "en": "Student''s statement on means of support",
+        "sl": "Izjava študenta o sredstvih za preživljanje"
       },
       "kratek_opis": {
-        "sr": "Pripremi izjavu o dovoljnim sredstvima za izdržavanje."
+        "sr": "Pripremi izjavu o dovoljnim sredstvima za izdržavanje.",
+        "en": "Prepare a statement of sufficient means of support.",
+        "sl": "Pripravite izjavo o zadostnih sredstvih za lastno preživljanje."
       },
       "podroben_opis": {
         "sr": "Izjavu pripremaš sam. Član 122 ZTuj-2 predviđa da je izjava studenta dovoljna kao dokaz o sredstvima.",
         "_meta": {
           "slug": "eu-student-financial-declaration",
           "type": "potvrda"
-        }
+        },
+        "en": "You prepare the statement yourself. Article 122 of the ZTuj-2 provides that the student''s statement is sufficient as proof of funds.",
+        "sl": "Izjavo pripravite sami. Člen 122 Zakona o tujcih (ZTuj-2) določa, da študentova izjava zadostuje kot dokaz o finančnih sredstvih."
       },
       "pristojna_ustanova": {
-        "sr": "Student"
+        "sr": "Student",
+        "en": "Student",
+        "sl": "Študent"
       },
       "obrazec_url": null,
       "polozaj_na_seznamu": 8
@@ -1472,53 +1984,73 @@ declare
     "eu-residence-application-receipt": {
       "id": "f2733e6b-098a-5dd8-9cda-90bec57d0ae0",
       "naziv": {
-        "sr": "Potvrda o podnetom zahtevu"
+        "sr": "Potvrda o podnetom zahtevu",
+        "en": "Application receipt",
+        "sl": "Potrdilo o vloženi prošnji"
       },
       "kratek_opis": {
-        "sr": "Sačuvaj potvrdu koju izdaje upravna enota."
+        "sr": "Sačuvaj potvrdu koju izdaje upravna enota.",
+        "en": "Keep the confirmation issued by the administrative unit.",
+        "sl": "Shranite potrdilo, ki ga je izdala upravna enota."
       },
       "podroben_opis": {
         "sr": "Upravna enota izdaje potvrdu kada podneseš zahtev za Potrdilo o prijavi prebivanja.",
         "_meta": {
           "slug": "eu-residence-application-receipt",
           "type": "potvrda"
-        }
+        },
+        "en": "The administrative unit issues this receipt when you submit an application for a residence registration certificate.",
+        "sl": "Upravna enota izda potrdilo, ko vložite prošnjo za potrdilo o prijavi prebivanja."
       },
       "pristojna_ustanova": {
-        "sr": "Upravna enota"
+        "sr": "Upravna enota",
+        "en": "Administrative unit",
+        "sl": "Upravna enota"
       },
       "obrazec_url": null
     },
     "eu-residence-registration-card": {
       "id": "9aae1455-c989-5371-ae40-8197545f4902",
       "naziv": {
-        "sr": "Potrdilo o prijavi prebivanja – kartica"
+        "sr": "Potrdilo o prijavi prebivanja – kartica",
+        "en": "Residence registration certificate (card)",
+        "sl": "Potrdilo o prijavi prebivanja – kartica"
       },
       "kratek_opis": {
-        "sr": "Preuzmi karticu nakon odobrenja zahteva."
+        "sr": "Preuzmi karticu nakon odobrenja zahteva.",
+        "en": "Collect the card after the application is approved.",
+        "sl": "Kartico prevzemite po odobritvi vloge."
       },
       "podroben_opis": {
         "sr": "Karticu preuzimaš u upravnoj enoti koja ju je izdala. Proveri lične podatke i datum isteka.",
         "_meta": {
           "slug": "eu-residence-registration-card",
           "type": "licni_dokument"
-        }
+        },
+        "en": "You collect the card from the administrative unit that issued it. Check your personal details and the expiry date.",
+        "sl": "Kartico prevzamete v upravni enoti, ki jo je izdala. Preverite svoje osebne podatke in datum veljavnosti."
       },
       "pristojna_ustanova": {
-        "sr": "Upravna enota koja izdaje potvrdu"
+        "sr": "Upravna enota koja izdaje potvrdu",
+        "en": "The administrative unit that issues the certificate",
+        "sl": "Upravna enota, ki izda potrdilo"
       },
       "obrazec_url": null
     }
   },
   "naziv": {
-    "sr": "Potvrda o prijavi boravka za studente iz EU"
+    "sr": "Potvrda o prijavi boravka za studente iz EU",
+    "en": "Residence registration certificate for EU students",
+    "sl": "Potrdilo o prijavi prebivanja za študente iz EU"
   },
   "opis": {
     "sr": "Podnesi zahtev za Potrdilo o prijavi prebivanja ako studiraš u Sloveniji i planiraš da ostaneš duže od 90 dana.",
     "_meta": {
       "target": "EU",
       "status": "published"
-    }
+    },
+    "en": "Apply for a residence registration certificate if you study in Slovenia and plan to stay for more than 90 days.",
+    "sl": "Če študirate v Sloveniji in nameravate ostati dlje kot 90 dni, vložite prošnjo za izdajo potrdila o prijavi prebivanja."
   },
   "vrstni_red": 5,
   "steps": [
@@ -1526,14 +2058,18 @@ declare
       "id": "eae47d28-cfb8-52b3-87e9-dcbd0a0a969c",
       "vrstni_red": 1,
       "naziv": {
-        "sr": "Popuni zahtev i pripremi priloge"
+        "sr": "Popuni zahtev i pripremi priloge",
+        "en": "Fill in the application and prepare the supporting documents",
+        "sl": "Izpolnite prošnjo in pripravite priloge"
       },
       "opis": {
         "sr": "## Kome je namenjen zahtev?\n\n- Ako si državljanin EU i planiraš da studiraš u Sloveniji duže od 90 dana, podnesi zahtev za Potrdilo o prijavi prebivanja.\n- U obrascu PPPEU-1 označi Potrdilo o prijavi prebivanja. Isti obrazac služi i za stalni boravak, koji ima posebne uslove.\n\n## Pripremi priloge\n\n- Pripremi jednu važeću ispravu, ličnu kartu ili pasoš.\n- Zatraži dokaz o prijemu ili upisu od obrazovne ustanove. Za poseban program prihvata se i potvrda nadležnog državnog organa ili ovlašćene organizacije koja vodi program.\n- Priloži dokaz o osiguranju koje pokriva bar hitne zdravstvene usluge u Sloveniji. Možeš koristiti važeću evropsku karticu zdravstvenog osiguranja.\n- Ako si obavezno osiguran u Sloveniji, navedi to u zahtevu. Upravna enota podatak pribavlja službenim putem.\n- Pripremi izjavu o dovoljnim sredstvima za izdržavanje. Prema članu 122 ZTuj-2, izjava studenta dovoljna je kao dokaz.\n- Pripremi fotografiju ili referentni broj iz elektronskog repozitorijuma fotografija. Obrazac ima prostor za fotografiju ili njen referentni broj.\n\n## Popuni lične podatke u obrascu PPPEU-1\n\n- 1. EMŠO, če je določena — upiši slovenački matični broj ako ti je već dodeljen.\n- 2. Priimek in ime — upiši prezime i ime kao na važećoj ispravi.\n- 3. Priimek pred sklenitvijo zakonske zveze — upiši prezime pre braka ako se rubrika odnosi na tebe.\n- 4. Spol — upiši pol prema podacima na ispravi.\n- 5. Državljanstvo — navedi državljanstvo koje dokazuješ priloženom ispravom.\n- 6. Rojstni datum — upiši dan, mesec i godinu rođenja.\n- 7. Rojstni kraj — upiši mesto i državu rođenja.\n- 8. Zakonski stan — navedi bračno stanje.\n- 9. Datum vstopa v Republiko Slovenijo — upiši datum ulaska u Sloveniju.\n\n## Upiši adrese, osnov boravka i podatke o ispravi\n\n- 10. Zadnje stalno oziroma začasno prebivališče — upiši prethodnu adresu, uključujući državu, mesto, ulicu i kućni broj.\n- 11. Naslov prebivanja oziroma sedanje začasno prebivališče — upiši adresu na kojoj sada boraviš u Sloveniji.\n- 12. Naslov, na katerega naj se vlagatelju vročajo pošiljke — upiši adresu na kojoj možeš da primiš službenu poštu.\n- 13. Namen prebivanja v Republiki Sloveniji — upiši študij.\n- 14. Poklic — navedi svoje zanimanje.\n- 15. Način zagotovitve sredstev za preživljanje — opiši kako obezbeđuješ sredstva. Podatak uskladi sa izjavom koju prilažeš.\n- 16. Podatek o zdravstvenem zavarovanju — navedi osiguranje na osnovu priloženog dokaza ili upiši da si obavezno osiguran u Sloveniji.\n- 17. Vrsta in številka potnega lista ali druge listine — sa isprave prepiši vrstu, broj, datum i mesto izdavanja i datum isteka.\n\n## Završi i potpiši zahtev\n\n- Polja 18–21 namenjena su spajanju porodice. Ostavi ih prazna za zahtev po osnovu studiranja.\n- 22. Način osebne vročitve potrdila o prijavi prebivanja — ostavi prazno prema fusnoti 2 za ovu vrstu zahteva.\n- 23. Datum vložitve prošnje — upiši datum podnošenja zahteva.\n- 24. Podpis vlagatelja — potpiši glavni zahtev.\n- Deo IZPOLNI URADNA OSEBA ostavi službenom licu.\n\n## Popuni prilog za potpis PPPEU-6\n\n- Upiši prezime i ime u polje priimek in ime.\n- Upiši dan, mesec i godinu rođenja u polje rojen/a.\n- Upiši državljanstvo u polje državljan/ka.\n- Potpiši se unutar pravougaonika tako da potpis ne dodiruje njegove ivice.",
         "_meta": {
           "slug": "prepare-eu-application",
           "summary": {
-            "sr": "Popuni PPPEU-1, potpiši prilog PPPEU-6 i pripremi dokaze sa checkliste."
+            "sr": "Popuni PPPEU-1, potpiši prilog PPPEU-6 i pripremi dokaze sa checkliste.",
+            "en": "Fill in form PPPEU-1, sign the PPPEU-6 attachment and prepare the documents on the checklist.",
+            "sl": "Izpolnite obrazec PPPEU-1, podpišite prilogo PPPEU-6 in pripravite dokazila s kontrolnega seznama."
           },
           "required": true,
           "sources": [
@@ -1592,7 +2128,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Priloži ako za ovaj zahtev koristiš ličnu kartu. Dovoljna je jedna važeća isprava, lična karta ili pasoš."
+                "sr": "Priloži ako za ovaj zahtev koristiš ličnu kartu. Dovoljna je jedna važeća isprava, lična karta ili pasoš.",
+                "en": "Provide your national identity card if you use it for this application. One valid identity document is sufficient, either a national identity card or a passport.",
+                "sl": "Osebno izkaznico priložite, če jo uporabljate za to prošnjo. Zadostuje ena veljavna listina, osebna izkaznica ali potni list."
               }
             },
             {
@@ -1602,7 +2140,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Priloži ako za ovaj zahtev koristiš pasoš. Dovoljna je jedna važeća isprava, pasoš ili lična karta."
+                "sr": "Priloži ako za ovaj zahtev koristiš pasoš. Dovoljna je jedna važeća isprava, pasoš ili lična karta.",
+                "en": "Provide your passport if you use it for this application. One valid identity document is sufficient, either a passport or a national identity card.",
+                "sl": "Potni list priložite, če ga uporabljate za to prošnjo. Zadostuje ena veljavna listina, potni list ali osebna izkaznica."
               }
             },
             {
@@ -1620,7 +2160,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Priloži dokaz ako nisi obavezno osiguran u Sloveniji. Možeš koristiti važeću evropsku karticu zdravstvenog osiguranja. Slovenačko obavezno osiguranje navedi u zahtevu da ga upravna enota proveri službenim putem."
+                "sr": "Priloži dokaz ako nisi obavezno osiguran u Sloveniji. Možeš koristiti važeću evropsku karticu zdravstvenog osiguranja. Slovenačko obavezno osiguranje navedi u zahtevu da ga upravna enota proveri službenim putem.",
+                "en": "Provide proof of insurance if you do not have compulsory health insurance in Slovenia. You can use a valid European Health Insurance Card. If you have compulsory health insurance in Slovenia, indicate this in the application so the administrative unit can verify it.",
+                "sl": "Priložite dokazilo o zavarovanju, če v Sloveniji niste obvezno zdravstveno zavarovani. Uporabite lahko veljavno evropsko kartico zdravstvenega zavarovanja. Če ste obvezno zdravstveno zavarovani v Sloveniji, to navedite v prošnji, da upravna enota podatek preveri po uradni dolžnosti."
               }
             },
             {
@@ -1710,9 +2252,167 @@ declare
                   "Potpiši se unutar pravougaonika tako da potpis ne dodiruje njegove ivice."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "Who can apply?",
+                "markdown": "- If you are an EU citizen and plan to study in Slovenia for more than 90 days, apply for a residence registration certificate.\n- On form PPPEU-1, mark “POTRDILA O PRIJAVI PREBIVANJA” in the heading. The same form is also used for permanent residence, which has separate requirements.",
+                "type": "eligibility",
+                "items": [
+                  "If you are an EU citizen and plan to study in Slovenia for more than 90 days, apply for a residence registration certificate.",
+                  "On form PPPEU-1, mark “POTRDILA O PRIJAVI PREBIVANJA” in the heading. The same form is also used for permanent residence, which has separate requirements."
+                ]
+              },
+              {
+                "title": "Prepare the supporting documents",
+                "markdown": "- Prepare one valid identity document, either a national identity card or a passport.\n- Request proof of admission or enrolment from the educational institution. For a special programme, a certificate from the competent state authority or the authorised organisation running the programme is also accepted.\n- Provide proof of insurance that covers at least emergency healthcare services in Slovenia. You can use a valid European Health Insurance Card.\n- If you have compulsory health insurance in Slovenia, indicate this in the application. The administrative unit obtains the information through official channels.\n- Prepare a statement of sufficient means of support. Under Article 122 of the ZTuj-2, the student''s statement is sufficient as evidence.\n- Prepare a photograph or its reference number from the electronic photo repository. The form has a space for the photograph or its reference number.",
+                "type": "actions",
+                "items": [
+                  "Prepare one valid identity document, either a national identity card or a passport.",
+                  "Request proof of admission or enrolment from the educational institution. For a special programme, a certificate from the competent state authority or the authorised organisation running the programme is also accepted.",
+                  "Provide proof of insurance that covers at least emergency healthcare services in Slovenia. You can use a valid European Health Insurance Card.",
+                  "If you have compulsory health insurance in Slovenia, indicate this in the application. The administrative unit obtains the information through official channels.",
+                  "Prepare a statement of sufficient means of support. Under Article 122 of the ZTuj-2, the student''s statement is sufficient as evidence.",
+                  "Prepare a photograph or its reference number from the electronic photo repository. The form has a space for the photograph or its reference number."
+                ]
+              },
+              {
+                "title": "Enter your personal details on form PPPEU-1",
+                "markdown": "- 1. EMŠO, če je določena — enter your Slovenian personal identification number if you already have one.\n- 2. Priimek in ime — enter your surname and first name exactly as they appear on your valid identity document.\n- 3. Priimek pred sklenitvijo zakonske zveze — enter your surname before marriage if the field applies to you.\n- 4. Spol — enter the sex shown on your document.\n- 5. Državljanstvo — state the citizenship shown by the identity document you are providing.\n- 6. Rojstni datum — enter your day, month and year of birth.\n- 7. Rojstni kraj — enter your place and country of birth.\n- 8. Zakonski stan — state your marital status.\n- 9. Datum vstopa v Republiko Slovenijo — enter the date you entered Slovenia.",
+                "type": "actions",
+                "items": [
+                  "1. EMŠO, če je določena — enter your Slovenian personal identification number if you already have one.",
+                  "2. Priimek in ime — enter your surname and first name exactly as they appear on your valid identity document.",
+                  "3. Priimek pred sklenitvijo zakonske zveze — enter your surname before marriage if the field applies to you.",
+                  "4. Spol — enter the sex shown on your document.",
+                  "5. Državljanstvo — state the citizenship shown by the identity document you are providing.",
+                  "6. Rojstni datum — enter your day, month and year of birth.",
+                  "7. Rojstni kraj — enter your place and country of birth.",
+                  "8. Zakonski stan — state your marital status.",
+                  "9. Datum vstopa v Republiko Slovenijo — enter the date you entered Slovenia."
+                ]
+              },
+              {
+                "title": "Enter your addresses, purpose of stay and identity document details",
+                "markdown": "- 10. Zadnje stalno oziroma začasno prebivališče — enter your previous address, including the country, town, street and house number.\n- 11. Naslov prebivanja oziroma sedanje začasno prebivališče v Republiki Sloveniji — enter the address where you currently live in Slovenia.\n- 12. Naslov, na katerega naj se vlagatelju vročajo pošiljke — enter the address where you can receive official correspondence.\n- 13. Namen prebivanja v Republiki Sloveniji — enter “študij” (study).\n- 14. Poklic — state your occupation.\n- 15. Način zagotovitve sredstev za preživljanje — explain how you cover your living costs. Use the same information as in the statement you are submitting.\n- 16. Podatek o zdravstvenem zavarovanju — state the cover shown in your supporting document or indicate that you have compulsory health insurance in Slovenia.\n- 17. Vrsta in številka potnega lista ali druge listine, datum in kraj izdaje ter njena veljavnost — copy the type, number, date and place of issue, and expiry date from your identity document.",
+                "type": "actions",
+                "items": [
+                  "10. Zadnje stalno oziroma začasno prebivališče — enter your previous address, including the country, town, street and house number.",
+                  "11. Naslov prebivanja oziroma sedanje začasno prebivališče v Republiki Sloveniji — enter the address where you currently live in Slovenia.",
+                  "12. Naslov, na katerega naj se vlagatelju vročajo pošiljke — enter the address where you can receive official correspondence.",
+                  "13. Namen prebivanja v Republiki Sloveniji — enter “študij” (study).",
+                  "14. Poklic — state your occupation.",
+                  "15. Način zagotovitve sredstev za preživljanje — explain how you cover your living costs. Use the same information as in the statement you are submitting.",
+                  "16. Podatek o zdravstvenem zavarovanju — state the cover shown in your supporting document or indicate that you have compulsory health insurance in Slovenia.",
+                  "17. Vrsta in številka potnega lista ali druge listine, datum in kraj izdaje ter njena veljavnost — copy the type, number, date and place of issue, and expiry date from your identity document."
+                ]
+              },
+              {
+                "title": "Complete and sign the application",
+                "markdown": "- Fields 18–21 are for family reunification. Leave them blank for a study-based application.\n- 22. Način osebne vročitve potrdila o prijavi prebivanja — leave this field blank for this application, as stated in footnote 2.\n- 23. Datum vložitve prošnje — enter the date you submit the application.\n- 24. Podpis vlagatelja — sign the main application.\n- Leave the “IZPOLNI URADNA OSEBA” section for the official to fill in.",
+                "type": "actions",
+                "items": [
+                  "Fields 18–21 are for family reunification. Leave them blank for a study-based application.",
+                  "22. Način osebne vročitve potrdila o prijavi prebivanja — leave this field blank for this application, as stated in footnote 2.",
+                  "23. Datum vložitve prošnje — enter the date you submit the application.",
+                  "24. Podpis vlagatelja — sign the main application.",
+                  "Leave the “IZPOLNI URADNA OSEBA” section for the official to fill in."
+                ]
+              },
+              {
+                "title": "Fill in the PPPEU-6 signature attachment",
+                "markdown": "- Enter your surname and first name in “priimek in ime”.\n- In “rojen/a”, enter the day, month and year of your birth.\n- Enter your citizenship in “državljan/ka”.\n- Sign inside the rectangle so that the signature does not touch its edges.",
+                "type": "actions",
+                "items": [
+                  "Enter your surname and first name in “priimek in ime”.",
+                  "In “rojen/a”, enter the day, month and year of your birth.",
+                  "Enter your citizenship in “državljan/ka”.",
+                  "Sign inside the rectangle so that the signature does not touch its edges."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Komu je namenjena prošnja?",
+                "markdown": "- Če ste državljan EU in nameravate študirati v Sloveniji dlje kot 90 dni, vložite prošnjo za potrdilo o prijavi prebivanja.\n- Na obrazcu PPPEU-1 označite »POTRDILA O PRIJAVI PREBIVANJA«. Isti obrazec se uporablja tudi za stalno prebivanje, za katero veljajo posebni pogoji.",
+                "type": "eligibility",
+                "items": [
+                  "Če ste državljan EU in nameravate študirati v Sloveniji dlje kot 90 dni, vložite prošnjo za potrdilo o prijavi prebivanja.",
+                  "Na obrazcu PPPEU-1 označite »POTRDILA O PRIJAVI PREBIVANJA«. Isti obrazec se uporablja tudi za stalno prebivanje, za katero veljajo posebni pogoji."
+                ]
+              },
+              {
+                "title": "Pripravite priloge",
+                "markdown": "- Pripravite eno veljavno listino, osebno izkaznico ali potni list.\n- Od izobraževalne ustanove zahtevajte potrdilo o sprejemu ali vpisu. V primeru posebnega programa se sprejme tudi potrdilo pristojnega državnega organa ali pooblaščene organizacije, ki izvaja program.\n- Predložite dokazilo o zavarovanju, ki krije vsaj nujno zdravstveno oskrbo v Sloveniji. Uporabite lahko veljavno evropsko kartico zdravstvenega zavarovanja.\n- Če ste v Sloveniji obvezno zdravstveno zavarovani, to navedite v prošnji. Upravna enota podatek pridobi po uradni dolžnosti.\n- Pripravite izjavo o zadostnih sredstvih za preživljanje. V skladu s členom 122 Zakona o tujcih (ZTuj-2) kot dokaz zadostuje izjava študenta.\n- Pripravite fotografijo ali njeno referenčno številko iz elektronske zbirke fotografij. V obrazcu je prostor za fotografijo ali njeno referenčno številko.",
+                "type": "actions",
+                "items": [
+                  "Pripravite eno veljavno listino, osebno izkaznico ali potni list.",
+                  "Od izobraževalne ustanove zahtevajte potrdilo o sprejemu ali vpisu. V primeru posebnega programa se sprejme tudi potrdilo pristojnega državnega organa ali pooblaščene organizacije, ki izvaja program.",
+                  "Predložite dokazilo o zavarovanju, ki krije vsaj nujno zdravstveno oskrbo v Sloveniji. Uporabite lahko veljavno evropsko kartico zdravstvenega zavarovanja.",
+                  "Če ste v Sloveniji obvezno zdravstveno zavarovani, to navedite v prošnji. Upravna enota podatek pridobi po uradni dolžnosti.",
+                  "Pripravite izjavo o zadostnih sredstvih za preživljanje. V skladu s členom 122 Zakona o tujcih (ZTuj-2) kot dokaz zadostuje izjava študenta.",
+                  "Pripravite fotografijo ali njeno referenčno številko iz elektronske zbirke fotografij. V obrazcu je prostor za fotografijo ali njeno referenčno številko."
+                ]
+              },
+              {
+                "title": "Vpišite osebne podatke v obrazec PPPEU-1",
+                "markdown": "- 1. EMŠO, če je določena — vpišite slovensko osebno identifikacijsko številko, če vam je že dodeljena.\n- 2. Priimek in ime — vnesite priimek in ime tako, kot sta navedena v veljavnem dokumentu.\n- 3. Priimek pred sklenitvijo zakonske zveze — vpišite priimek pred poroko, če se polje nanaša na vas.\n- 4. Spol — vpišite spol v skladu s podatki v dokumentu.\n- 5. Državljanstvo — navedite državljanstvo, ki ga dokazujete s priloženo listino.\n- 6. Rojstni datum — vpišite dan, mesec in leto rojstva.\n- 7. Rojstni kraj — vpišite kraj in državo rojstva.\n- 8. Zakonski stan — navedite svoj zakonski stan.\n- 9. Datum vstopa v Republiko Slovenijo — vpišite datum vstopa v Slovenijo.",
+                "type": "actions",
+                "items": [
+                  "1. EMŠO, če je določena — vpišite slovensko osebno identifikacijsko številko, če vam je že dodeljena.",
+                  "2. Priimek in ime — vnesite priimek in ime tako, kot sta navedena v veljavnem dokumentu.",
+                  "3. Priimek pred sklenitvijo zakonske zveze — vpišite priimek pred poroko, če se polje nanaša na vas.",
+                  "4. Spol — vpišite spol v skladu s podatki v dokumentu.",
+                  "5. Državljanstvo — navedite državljanstvo, ki ga dokazujete s priloženo listino.",
+                  "6. Rojstni datum — vpišite dan, mesec in leto rojstva.",
+                  "7. Rojstni kraj — vpišite kraj in državo rojstva.",
+                  "8. Zakonski stan — navedite svoj zakonski stan.",
+                  "9. Datum vstopa v Republiko Slovenijo — vpišite datum vstopa v Slovenijo."
+                ]
+              },
+              {
+                "title": "Vpišite naslove, namen prebivanja in podatke o listini",
+                "markdown": "- 10. Zadnje stalno oziroma začasno prebivališče — vpišite prejšnji naslov, vključno z državo, krajem, ulico in hišno številko.\n- 11. Naslov prebivanja oziroma sedanje začasno prebivališče v Republiki Sloveniji — vpišite naslov, na katerem trenutno prebivate v Sloveniji.\n- 12. Naslov, na katerega naj se vlagatelju vročajo pošiljke — vpišite naslov, na katerem lahko prejemate uradno pošto.\n- 13. Namen prebivanja v Republiki Sloveniji — vpišite »študij«.\n- 14. Poklic — navedite svoj poklic.\n- 15. Način zagotovitve sredstev za preživljanje — opišite, kako zagotavljate sredstva za preživljanje. Podatek uskladite s priloženo izjavo.\n- 16. Podatek o zdravstvenem zavarovanju — navedite zavarovanje s priloženega dokazila ali vpišite, da ste obvezno zdravstveno zavarovani v Sloveniji.\n- 17. Vrsta in številka potnega lista ali druge listine, datum in kraj izdaje ter njena veljavnost — z listine prepišite vrsto, številko, datum in kraj izdaje ter datum izteka veljavnosti.",
+                "type": "actions",
+                "items": [
+                  "10. Zadnje stalno oziroma začasno prebivališče — vpišite prejšnji naslov, vključno z državo, krajem, ulico in hišno številko.",
+                  "11. Naslov prebivanja oziroma sedanje začasno prebivališče v Republiki Sloveniji — vpišite naslov, na katerem trenutno prebivate v Sloveniji.",
+                  "12. Naslov, na katerega naj se vlagatelju vročajo pošiljke — vpišite naslov, na katerem lahko prejemate uradno pošto.",
+                  "13. Namen prebivanja v Republiki Sloveniji — vpišite »študij«.",
+                  "14. Poklic — navedite svoj poklic.",
+                  "15. Način zagotovitve sredstev za preživljanje — opišite, kako zagotavljate sredstva za preživljanje. Podatek uskladite s priloženo izjavo.",
+                  "16. Podatek o zdravstvenem zavarovanju — navedite zavarovanje s priloženega dokazila ali vpišite, da ste obvezno zdravstveno zavarovani v Sloveniji.",
+                  "17. Vrsta in številka potnega lista ali druge listine, datum in kraj izdaje ter njena veljavnost — z listine prepišite vrsto, številko, datum in kraj izdaje ter datum izteka veljavnosti."
+                ]
+              },
+              {
+                "title": "Dokončajte in podpišite prošnjo",
+                "markdown": "- Polja 18–21 so namenjena združitvi družine. Pri vlogi za študij jih pustite prazna.\n- 22. Način osebne vročitve potrdila o prijavi prebivanja — pri tej vrsti prošnje polje v skladu z opombo 2 pustite prazno.\n- 23. Datum vložitve prošnje — vpišite datum vložitve prošnje.\n- 24. Podpis vlagatelja — podpišite glavno prošnjo.\n- Razdelek »IZPOLNI URADNA OSEBA« pustite uradni osebi.",
+                "type": "actions",
+                "items": [
+                  "Polja 18–21 so namenjena združitvi družine. Pri vlogi za študij jih pustite prazna.",
+                  "22. Način osebne vročitve potrdila o prijavi prebivanja — pri tej vrsti prošnje polje v skladu z opombo 2 pustite prazno.",
+                  "23. Datum vložitve prošnje — vpišite datum vložitve prošnje.",
+                  "24. Podpis vlagatelja — podpišite glavno prošnjo.",
+                  "Razdelek »IZPOLNI URADNA OSEBA« pustite uradni osebi."
+                ]
+              },
+              {
+                "title": "Izpolnite prilogo za podpis PPPEU-6",
+                "markdown": "- V polje »priimek in ime« vpišite priimek in ime.\n- V polje »rojen/a« vpišite dan, mesec in leto rojstva.\n- V polje »državljan/ka« vpišite državljanstvo.\n- Podpišite se znotraj pravokotnika tako, da se podpis ne dotika njegovih robov.",
+                "type": "actions",
+                "items": [
+                  "V polje »priimek in ime« vpišite priimek in ime.",
+                  "V polje »rojen/a« vpišite dan, mesec in leto rojstva.",
+                  "V polje »državljan/ka« vpišite državljanstvo.",
+                  "Podpišite se znotraj pravokotnika tako, da se podpis ne dotika njegovih robov."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## Who can apply?\n\n- If you are an EU citizen and plan to study in Slovenia for more than 90 days, apply for a residence registration certificate.\n- On form PPPEU-1, mark “POTRDILA O PRIJAVI PREBIVANJA” in the heading. The same form is also used for permanent residence, which has separate requirements.\n\n## Prepare the supporting documents\n\n- Prepare one valid identity document, either a national identity card or a passport.\n- Request proof of admission or enrolment from the educational institution. For a special programme, a certificate from the competent state authority or the authorised organisation running the programme is also accepted.\n- Provide proof of insurance that covers at least emergency healthcare services in Slovenia. You can use a valid European Health Insurance Card.\n- If you have compulsory health insurance in Slovenia, indicate this in the application. The administrative unit obtains the information through official channels.\n- Prepare a statement of sufficient means of support. Under Article 122 of the ZTuj-2, the student''s statement is sufficient as evidence.\n- Prepare a photograph or its reference number from the electronic photo repository. The form has a space for the photograph or its reference number.\n\n## Enter your personal details on form PPPEU-1\n\n- 1. EMŠO, če je določena — enter your Slovenian personal identification number if you already have one.\n- 2. Priimek in ime — enter your surname and first name exactly as they appear on your valid identity document.\n- 3. Priimek pred sklenitvijo zakonske zveze — enter your surname before marriage if the field applies to you.\n- 4. Spol — enter the sex shown on your document.\n- 5. Državljanstvo — state the citizenship shown by the identity document you are providing.\n- 6. Rojstni datum — enter your day, month and year of birth.\n- 7. Rojstni kraj — enter your place and country of birth.\n- 8. Zakonski stan — state your marital status.\n- 9. Datum vstopa v Republiko Slovenijo — enter the date you entered Slovenia.\n\n## Enter your addresses, purpose of stay and identity document details\n\n- 10. Zadnje stalno oziroma začasno prebivališče — enter your previous address, including the country, town, street and house number.\n- 11. Naslov prebivanja oziroma sedanje začasno prebivališče v Republiki Sloveniji — enter the address where you currently live in Slovenia.\n- 12. Naslov, na katerega naj se vlagatelju vročajo pošiljke — enter the address where you can receive official correspondence.\n- 13. Namen prebivanja v Republiki Sloveniji — enter “študij” (study).\n- 14. Poklic — state your occupation.\n- 15. Način zagotovitve sredstev za preživljanje — explain how you cover your living costs. Use the same information as in the statement you are submitting.\n- 16. Podatek o zdravstvenem zavarovanju — state the cover shown in your supporting document or indicate that you have compulsory health insurance in Slovenia.\n- 17. Vrsta in številka potnega lista ali druge listine, datum in kraj izdaje ter njena veljavnost — copy the type, number, date and place of issue, and expiry date from your identity document.\n\n## Complete and sign the application\n\n- Fields 18–21 are for family reunification. Leave them blank for a study-based application.\n- 22. Način osebne vročitve potrdila o prijavi prebivanja — leave this field blank for this application, as stated in footnote 2.\n- 23. Datum vložitve prošnje — enter the date you submit the application.\n- 24. Podpis vlagatelja — sign the main application.\n- Leave the “IZPOLNI URADNA OSEBA” section for the official to fill in.\n\n## Fill in the PPPEU-6 signature attachment\n\n- Enter your surname and first name in “priimek in ime”.\n- In “rojen/a”, enter the day, month and year of your birth.\n- Enter your citizenship in “državljan/ka”.\n- Sign inside the rectangle so that the signature does not touch its edges.",
+        "sl": "## Komu je namenjena prošnja?\n\n- Če ste državljan EU in nameravate študirati v Sloveniji dlje kot 90 dni, vložite prošnjo za potrdilo o prijavi prebivanja.\n- Na obrazcu PPPEU-1 označite »POTRDILA O PRIJAVI PREBIVANJA«. Isti obrazec se uporablja tudi za stalno prebivanje, za katero veljajo posebni pogoji.\n\n## Pripravite priloge\n\n- Pripravite eno veljavno listino, osebno izkaznico ali potni list.\n- Od izobraževalne ustanove zahtevajte potrdilo o sprejemu ali vpisu. V primeru posebnega programa se sprejme tudi potrdilo pristojnega državnega organa ali pooblaščene organizacije, ki izvaja program.\n- Predložite dokazilo o zavarovanju, ki krije vsaj nujno zdravstveno oskrbo v Sloveniji. Uporabite lahko veljavno evropsko kartico zdravstvenega zavarovanja.\n- Če ste v Sloveniji obvezno zdravstveno zavarovani, to navedite v prošnji. Upravna enota podatek pridobi po uradni dolžnosti.\n- Pripravite izjavo o zadostnih sredstvih za preživljanje. V skladu s členom 122 Zakona o tujcih (ZTuj-2) kot dokaz zadostuje izjava študenta.\n- Pripravite fotografijo ali njeno referenčno številko iz elektronske zbirke fotografij. V obrazcu je prostor za fotografijo ali njeno referenčno številko.\n\n## Vpišite osebne podatke v obrazec PPPEU-1\n\n- 1. EMŠO, če je določena — vpišite slovensko osebno identifikacijsko številko, če vam je že dodeljena.\n- 2. Priimek in ime — vnesite priimek in ime tako, kot sta navedena v veljavnem dokumentu.\n- 3. Priimek pred sklenitvijo zakonske zveze — vpišite priimek pred poroko, če se polje nanaša na vas.\n- 4. Spol — vpišite spol v skladu s podatki v dokumentu.\n- 5. Državljanstvo — navedite državljanstvo, ki ga dokazujete s priloženo listino.\n- 6. Rojstni datum — vpišite dan, mesec in leto rojstva.\n- 7. Rojstni kraj — vpišite kraj in državo rojstva.\n- 8. Zakonski stan — navedite svoj zakonski stan.\n- 9. Datum vstopa v Republiko Slovenijo — vpišite datum vstopa v Slovenijo.\n\n## Vpišite naslove, namen prebivanja in podatke o listini\n\n- 10. Zadnje stalno oziroma začasno prebivališče — vpišite prejšnji naslov, vključno z državo, krajem, ulico in hišno številko.\n- 11. Naslov prebivanja oziroma sedanje začasno prebivališče v Republiki Sloveniji — vpišite naslov, na katerem trenutno prebivate v Sloveniji.\n- 12. Naslov, na katerega naj se vlagatelju vročajo pošiljke — vpišite naslov, na katerem lahko prejemate uradno pošto.\n- 13. Namen prebivanja v Republiki Sloveniji — vpišite »študij«.\n- 14. Poklic — navedite svoj poklic.\n- 15. Način zagotovitve sredstev za preživljanje — opišite, kako zagotavljate sredstva za preživljanje. Podatek uskladite s priloženo izjavo.\n- 16. Podatek o zdravstvenem zavarovanju — navedite zavarovanje s priloženega dokazila ali vpišite, da ste obvezno zdravstveno zavarovani v Sloveniji.\n- 17. Vrsta in številka potnega lista ali druge listine, datum in kraj izdaje ter njena veljavnost — z listine prepišite vrsto, številko, datum in kraj izdaje ter datum izteka veljavnosti.\n\n## Dokončajte in podpišite prošnjo\n\n- Polja 18–21 so namenjena združitvi družine. Pri vlogi za študij jih pustite prazna.\n- 22. Način osebne vročitve potrdila o prijavi prebivanja — pri tej vrsti prošnje polje v skladu z opombo 2 pustite prazno.\n- 23. Datum vložitve prošnje — vpišite datum vložitve prošnje.\n- 24. Podpis vlagatelja — podpišite glavno prošnjo.\n- Razdelek »IZPOLNI URADNA OSEBA« pustite uradni osebi.\n\n## Izpolnite prilogo za podpis PPPEU-6\n\n- V polje »priimek in ime« vpišite priimek in ime.\n- V polje »rojen/a« vpišite dan, mesec in leto rojstva.\n- V polje »državljan/ka« vpišite državljanstvo.\n- Podpišite se znotraj pravokotnika tako, da se podpis ne dotika njegovih robov."
       },
       "ciljna_skupina": "EU"
     },
@@ -1720,14 +2420,18 @@ declare
       "id": "603de984-1928-5663-a5cb-e6aed8f90f11",
       "vrstni_red": 2,
       "naziv": {
-        "sr": "Predaj zahtev u upravnoj enoti"
+        "sr": "Predaj zahtev u upravnoj enoti",
+        "en": "Submit your application to an administrative unit",
+        "sl": "Oddajte prošnjo pri upravni enoti"
       },
       "opis": {
         "sr": "## Gde i kako predaješ zahtev?\n\n- Predaj potpisan PPPEU-1, prilog za potpis i dokumente sa checkliste u bilo kojoj upravnoj enoti u Sloveniji.\n- Zahtev možeš predati lično, preporučenom poštom ili e-poštom. Za predaju na daljinu proveri uputstva i adresu izabrane upravne enote.\n\n## Kada podnosiš zahtev?\n\n- Ako planiraš boravak duži od 90 dana, zahtev možeš predati odmah po ulasku u Sloveniju.\n- Predaj ga pre isteka 90 dana od dana ulaska u Sloveniju.\n\n## Šta dobijaš posle predaje?\n\n- Sačuvaj potvrdu o podnetom zahtevu koju izdaje upravna enota.",
         "_meta": {
           "slug": "submit-eu-application",
           "summary": {
-            "sr": "Predaj zahtev i priloge pre isteka 90 dana od ulaska u Sloveniju."
+            "sr": "Predaj zahtev i priloge pre isteka 90 dana od ulaska u Sloveniju.",
+            "en": "Submit the application and supporting documents before 90 days have passed since entering Slovenia.",
+            "sl": "Prošnjo in priloge oddajte pred iztekom 90 dni od vstopa v Slovenijo."
           },
           "required": true,
           "sources": [
@@ -1786,9 +2490,67 @@ declare
                   "Sačuvaj potvrdu o podnetom zahtevu koju izdaje upravna enota."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "Where and how do you submit the application?",
+                "markdown": "- Submit the signed PPPEU-1 form, the signature attachment and the documents on the checklist to any administrative unit in Slovenia.\n- You can submit the application in person, by registered post or by email. For remote submission, check the instructions and address of your chosen administrative unit.",
+                "type": "location",
+                "items": [
+                  "Submit the signed PPPEU-1 form, the signature attachment and the documents on the checklist to any administrative unit in Slovenia.",
+                  "You can submit the application in person, by registered post or by email. For remote submission, check the instructions and address of your chosen administrative unit."
+                ]
+              },
+              {
+                "title": "When do you submit the application?",
+                "markdown": "- If you plan to stay for longer than 90 days, you can submit the application immediately upon entering Slovenia.\n- Submit the application before 90 days have passed from the day you entered Slovenia.",
+                "type": "deadline",
+                "items": [
+                  "If you plan to stay for longer than 90 days, you can submit the application immediately upon entering Slovenia.",
+                  "Submit the application before 90 days have passed from the day you entered Slovenia."
+                ]
+              },
+              {
+                "title": "What do you receive after applying?",
+                "markdown": "- Keep the receipt for your application issued by the administrative unit.",
+                "type": "result",
+                "items": [
+                  "Keep the receipt for your application issued by the administrative unit."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kje in kako se vloži vloga?",
+                "markdown": "- Podpisani obrazec PPPEU-1, prilogo za podpis in dokumente s kontrolnega seznama oddajte pri kateri koli upravni enoti v Sloveniji.\n- Prošnjo lahko oddate osebno, po priporočeni pošti ali po e-pošti. Za oddajo na daljavo preverite navodila in naslov izbrane upravne enote.",
+                "type": "location",
+                "items": [
+                  "Podpisani obrazec PPPEU-1, prilogo za podpis in dokumente s kontrolnega seznama oddajte pri kateri koli upravni enoti v Sloveniji.",
+                  "Prošnjo lahko oddate osebno, po priporočeni pošti ali po e-pošti. Za oddajo na daljavo preverite navodila in naslov izbrane upravne enote."
+                ]
+              },
+              {
+                "title": "Kdaj oddate vlogo?",
+                "markdown": "- Če nameravate ostati dlje kot 90 dni, lahko vlogo vložite takoj ob vstopu v Slovenijo.\n- Prošnjo oddajte pred iztekom 90 dni od dneva vstopa v Slovenijo.",
+                "type": "deadline",
+                "items": [
+                  "Če nameravate ostati dlje kot 90 dni, lahko vlogo vložite takoj ob vstopu v Slovenijo.",
+                  "Prošnjo oddajte pred iztekom 90 dni od dneva vstopa v Slovenijo."
+                ]
+              },
+              {
+                "title": "Kaj prejmete po oddaji prošnje?",
+                "markdown": "- Shranite potrdilo o vloženi prošnji, ki ga izda upravna enota.",
+                "type": "result",
+                "items": [
+                  "Shranite potrdilo o vloženi prošnji, ki ga izda upravna enota."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## Where and how do you submit the application?\n\n- Submit the signed PPPEU-1 form, the signature attachment and the documents on the checklist to any administrative unit in Slovenia.\n- You can submit the application in person, by registered post or by email. For remote submission, check the instructions and address of your chosen administrative unit.\n\n## When do you submit the application?\n\n- If you plan to stay for longer than 90 days, you can submit the application immediately upon entering Slovenia.\n- Submit the application before 90 days have passed from the day you entered Slovenia.\n\n## What do you receive after applying?\n\n- Keep the receipt for your application issued by the administrative unit.",
+        "sl": "## Kje in kako se vloži vloga?\n\n- Podpisani obrazec PPPEU-1, prilogo za podpis in dokumente s kontrolnega seznama oddajte pri kateri koli upravni enoti v Sloveniji.\n- Prošnjo lahko oddate osebno, po priporočeni pošti ali po e-pošti. Za oddajo na daljavo preverite navodila in naslov izbrane upravne enote.\n\n## Kdaj oddate vlogo?\n\n- Če nameravate ostati dlje kot 90 dni, lahko vlogo vložite takoj ob vstopu v Slovenijo.\n- Prošnjo oddajte pred iztekom 90 dni od dneva vstopa v Slovenijo.\n\n## Kaj prejmete po oddaji prošnje?\n\n- Shranite potrdilo o vloženi prošnji, ki ga izda upravna enota."
       },
       "ciljna_skupina": "EU"
     },
@@ -1796,14 +2558,18 @@ declare
       "id": "4d5c172c-5d04-54ae-8052-0682317f6c1e",
       "vrstni_red": 3,
       "naziv": {
-        "sr": "Plati administrativne takse"
+        "sr": "Plati administrativne takse",
+        "en": "Pay the administrative fees",
+        "sl": "Plačajte upravne takse"
       },
       "opis": {
         "sr": "## Koliko košta postupak?\n\n- Prema Infotujci, taksa za zahtev iznosi 0,50 EUR, a taksa za izdavanje potvrde 9,10 EUR.\n- Izrada kartice za lično uručenje iznosi 12,32 EUR. Sa obe takse ukupno je 21,92 EUR.\n\n## Kako plaćaš?\n\n- Prilikom predaje proveri uputstvo upravne enote za plaćanje, naročito ako zahtev šalješ poštom ili e-poštom.",
         "_meta": {
           "slug": "pay-administrative-fees",
           "summary": {
-            "sr": "Plati taksu za zahtev, izdavanje potvrde i izradu kartice prema uputstvu upravne enote."
+            "sr": "Plati taksu za zahtev, izdavanje potvrde i izradu kartice prema uputstvu upravne enote.",
+            "en": "Pay the application fee, the certificate issuance fee and the card production charge as instructed by the administrative unit.",
+            "sl": "Po navodilih upravne enote plačajte taksi za prošnjo in izdajo potrdila ter strošek izdelave kartice."
           },
           "required": true,
           "sources": [
@@ -1836,9 +2602,49 @@ declare
                   "Prilikom predaje proveri uputstvo upravne enote za plaćanje, naročito ako zahtev šalješ poštom ili e-poštom."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "How much does the procedure cost?",
+                "markdown": "- Infotujci lists an application fee of EUR 0.50 and a certificate issuance fee of EUR 9.10.\n- Producing the card for personal service costs EUR 12.32. The total including both fees is EUR 21.92.",
+                "type": "fees",
+                "items": [
+                  "Infotujci lists an application fee of EUR 0.50 and a certificate issuance fee of EUR 9.10.",
+                  "Producing the card for personal service costs EUR 12.32. The total including both fees is EUR 21.92."
+                ]
+              },
+              {
+                "title": "How do you pay?",
+                "markdown": "- When submitting, check the administrative unit''s payment instructions, especially if you are sending the request by post or email.",
+                "type": "actions",
+                "items": [
+                  "When submitting, check the administrative unit''s payment instructions, especially if you are sending the request by post or email."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Koliko stane postopek?",
+                "markdown": "- Po podatkih portala Infotujci je taksa za prošnjo 0,50 EUR, taksa za izdajo potrdila pa 9,10 EUR.\n- Izdelava kartice za osebno vročitev stane 12,32 EUR. Z obema taksama znaša skupni znesek 21,92 EUR.",
+                "type": "fees",
+                "items": [
+                  "Po podatkih portala Infotujci je taksa za prošnjo 0,50 EUR, taksa za izdajo potrdila pa 9,10 EUR.",
+                  "Izdelava kartice za osebno vročitev stane 12,32 EUR. Z obema taksama znaša skupni znesek 21,92 EUR."
+                ]
+              },
+              {
+                "title": "Kako boste plačali?",
+                "markdown": "- Ob oddaji prošnje preverite navodila upravne enote za plačilo, zlasti če jo pošiljate po pošti ali e-pošti.",
+                "type": "actions",
+                "items": [
+                  "Ob oddaji prošnje preverite navodila upravne enote za plačilo, zlasti če jo pošiljate po pošti ali e-pošti."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## How much does the procedure cost?\n\n- Infotujci lists an application fee of EUR 0.50 and a certificate issuance fee of EUR 9.10.\n- Producing the card for personal service costs EUR 12.32. The total including both fees is EUR 21.92.\n\n## How do you pay?\n\n- When submitting, check the administrative unit''s payment instructions, especially if you are sending the request by post or email.",
+        "sl": "## Koliko stane postopek?\n\n- Po podatkih portala Infotujci je taksa za prošnjo 0,50 EUR, taksa za izdajo potrdila pa 9,10 EUR.\n- Izdelava kartice za osebno vročitev stane 12,32 EUR. Z obema taksama znaša skupni znesek 21,92 EUR.\n\n## Kako boste plačali?\n\n- Ob oddaji prošnje preverite navodila upravne enote za plačilo, zlasti če jo pošiljate po pošti ali e-pošti."
       },
       "ciljna_skupina": "EU"
     },
@@ -1846,14 +2652,18 @@ declare
       "id": "a3191d76-e64e-5f21-95bc-ed6da8fb28f2",
       "vrstni_red": 4,
       "naziv": {
-        "sr": "Prati obradu zahteva"
+        "sr": "Prati obradu zahteva",
+        "en": "Track your application",
+        "sl": "Spremljajte obravnavo prošnje"
       },
       "opis": {
         "sr": "## Šta treba da uradiš?\n\n- Prati obaveštenja dok upravna enota proverava zahtev.\n- Ako traže dopunu, dostavi navedeni dokaz u roku i na način iz poziva.",
         "_meta": {
           "slug": "application-review",
           "summary": {
-            "sr": "Prati obaveštenja i po potrebi dopuni zahtev u roku koji odredi upravna enota."
+            "sr": "Prati obaveštenja i po potrebi dopuni zahtev u roku koji odredi upravna enota.",
+            "en": "Check for notices and, if asked, provide additional information by the deadline set by the administrative unit.",
+            "sl": "Spremljajte obvestila in po potrebi dopolnite prošnjo v roku, ki ga določi upravna enota."
           },
           "required": true,
           "sources": [
@@ -1874,9 +2684,33 @@ declare
                   "Ako traže dopunu, dostavi navedeni dokaz u roku i na način iz poziva."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "What should you do?",
+                "markdown": "- Check for notices while the administrative unit reviews your application.\n- If the administrative unit requests more information, submit the specified evidence by the deadline and in the manner stated in the notice.",
+                "type": "actions",
+                "items": [
+                  "Check for notices while the administrative unit reviews your application.",
+                  "If the administrative unit requests more information, submit the specified evidence by the deadline and in the manner stated in the notice."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kaj morate storiti?",
+                "markdown": "- Spremljajte obvestila, medtem ko upravna enota obravnava prošnjo.\n- Če upravna enota zahteva dopolnitev, predložite navedeno dokazilo v roku in na način iz poziva.",
+                "type": "actions",
+                "items": [
+                  "Spremljajte obvestila, medtem ko upravna enota obravnava prošnjo.",
+                  "Če upravna enota zahteva dopolnitev, predložite navedeno dokazilo v roku in na način iz poziva."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## What should you do?\n\n- Check for notices while the administrative unit reviews your application.\n- If the administrative unit requests more information, submit the specified evidence by the deadline and in the manner stated in the notice.",
+        "sl": "## Kaj morate storiti?\n\n- Spremljajte obvestila, medtem ko upravna enota obravnava prošnjo.\n- Če upravna enota zahteva dopolnitev, predložite navedeno dokazilo v roku in na način iz poziva."
       },
       "ciljna_skupina": "EU"
     },
@@ -1884,14 +2718,18 @@ declare
       "id": "30b77762-9266-587e-9c1d-2e8df135f91e",
       "vrstni_red": 5,
       "naziv": {
-        "sr": "Preuzmi potvrdu o prijavi boravka"
+        "sr": "Preuzmi potvrdu o prijavi boravka",
+        "en": "Collect your residence registration certificate",
+        "sl": "Prevzemite potrdilo o prijavi prebivanja"
       },
       "opis": {
         "sr": "## Kako preuzimaš karticu?\n\n- Kada dobiješ obaveštenje da je potvrda spremna, preuzmi je lično u upravnoj enoti koja ju je izdala.\n- Proveri lične podatke i datum isteka na kartici. Ako uočiš grešku, prijavi je službeniku.\n\n## Koliko važi potvrda?\n\n- Potrdilo o prijavi prebivanja izdaje se na pet godina ili na kraće vreme ako je planirani boravak kraći.",
         "_meta": {
           "slug": "collect-registration-certificate",
           "summary": {
-            "sr": "Lično preuzmi karticu i proveri podatke i datum isteka."
+            "sr": "Lično preuzmi karticu i proveri podatke i datum isteka.",
+            "en": "Collect the card in person and check the details and the expiry date.",
+            "sl": "Kartico prevzemite osebno in preverite podatke ter datum veljavnosti."
           },
           "required": true,
           "sources": [
@@ -1916,7 +2754,9 @@ declare
               ],
               "requirement": "conditional",
               "condition": {
-                "sr": "Dobijaš je kada upravna enota odobri zahtev."
+                "sr": "Dobijaš je kada upravna enota odobri zahtev.",
+                "en": "You receive the card when the administrative unit approves your application.",
+                "sl": "Kartico prejmete, ko upravna enota odobri prošnjo."
               }
             }
           ],
@@ -1939,9 +2779,49 @@ declare
                   "Potrdilo o prijavi prebivanja izdaje se na pet godina ili na kraće vreme ako je planirani boravak kraći."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "How do you collect the card?",
+                "markdown": "- When you are notified that the certificate is ready, collect it in person at the administrative unit that issued it.\n- Check the personal details and expiry date on the card. If you notice an error, report it to the officer.",
+                "type": "actions",
+                "items": [
+                  "When you are notified that the certificate is ready, collect it in person at the administrative unit that issued it.",
+                  "Check the personal details and expiry date on the card. If you notice an error, report it to the officer."
+                ]
+              },
+              {
+                "title": "How long is the certificate valid for?",
+                "markdown": "- The residence registration certificate is issued for five years or for a shorter period if you plan to stay for less time.",
+                "type": "result",
+                "items": [
+                  "The residence registration certificate is issued for five years or for a shorter period if you plan to stay for less time."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kako prevzamete kartico?",
+                "markdown": "- Ko prejmete obvestilo, da je potrdilo pripravljeno, ga osebno prevzemite pri upravni enoti, ki ga je izdala.\n- Preverite osebne podatke in datum veljavnosti na kartici. Če opazite napako, to sporočite uradniku.",
+                "type": "actions",
+                "items": [
+                  "Ko prejmete obvestilo, da je potrdilo pripravljeno, ga osebno prevzemite pri upravni enoti, ki ga je izdala.",
+                  "Preverite osebne podatke in datum veljavnosti na kartici. Če opazite napako, to sporočite uradniku."
+                ]
+              },
+              {
+                "title": "Kako dolgo velja potrdilo?",
+                "markdown": "- Potrdilo o prijavi prebivanja se izda za pet let ali za krajši čas, če je načrtovano prebivanje krajše.",
+                "type": "result",
+                "items": [
+                  "Potrdilo o prijavi prebivanja se izda za pet let ali za krajši čas, če je načrtovano prebivanje krajše."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## How do you collect the card?\n\n- When you are notified that the certificate is ready, collect it in person at the administrative unit that issued it.\n- Check the personal details and expiry date on the card. If you notice an error, report it to the officer.\n\n## How long is the certificate valid for?\n\n- The residence registration certificate is issued for five years or for a shorter period if you plan to stay for less time.",
+        "sl": "## Kako prevzamete kartico?\n\n- Ko prejmete obvestilo, da je potrdilo pripravljeno, ga osebno prevzemite pri upravni enoti, ki ga je izdala.\n- Preverite osebne podatke in datum veljavnosti na kartici. Če opazite napako, to sporočite uradniku.\n\n## Kako dolgo velja potrdilo?\n\n- Potrdilo o prijavi prebivanja se izda za pet let ali za krajši čas, če je načrtovano prebivanje krajše."
       },
       "ciljna_skupina": "EU"
     },
@@ -1949,14 +2829,18 @@ declare
       "id": "de1085b5-2ff5-589e-a499-850cdeca2528",
       "vrstni_red": 6,
       "naziv": {
-        "sr": "Prijavi privremenu adresu u Sloveniji"
+        "sr": "Prijavi privremenu adresu u Sloveniji",
+        "en": "Register a temporary address in Slovenia",
+        "sl": "Prijavite začasno prebivališče v Sloveniji"
       },
       "opis": {
         "sr": "## Kako prijavljuješ adresu?\n\n- Proveri ko prijavljuje adresu na kojoj stvarno boraviš. Ako si u studentskom domu, pitaj upravu doma da li podnosi prijavu za tebe.\n- Ako prijavljuješ samostalno, prati vodič Prijava začasnega prebivališča. Prijavu možeš podneti u upravnoj enoti ili preko eUprave uz elektronsku identifikaciju.\n- Pripremi dokaz o pravu stanovanja ako je potreban za tvoj slučaj.\n\n## Od kada teče rok?\n\n- Ako već stanuješ na adresi, prijavi je najkasnije osam dana od uručenja potvrde o boravku.\n- Ako se useljavaš nakon što dobiješ potvrdu, rok je osam dana od useljenja.",
         "_meta": {
           "slug": "register-temporary-address",
           "summary": {
-            "sr": "Proveri ko prijavljuje adresu i od kada teče rok za prijavu."
+            "sr": "Proveri ko prijavljuje adresu i od kada teče rok za prijavu.",
+            "en": "Check who registers your address and when the deadline starts.",
+            "sl": "Preverite, kdo prijavi naslov in od kdaj teče rok za prijavo."
           },
           "required": true,
           "sources": [
@@ -1991,9 +2875,53 @@ declare
                   "Ako se useljavaš nakon što dobiješ potvrdu, rok je osam dana od useljenja."
                 ]
               }
+            ],
+            "en": [
+              {
+                "title": "How do you register an address?",
+                "markdown": "- Check who registers the address where you actually live. If you live in a student residence, ask its management whether they register it for you.\n- If you register the address yourself, follow the guide “Prijava začasnega prebivališča” (temporary address registration). You can register at an administrative unit or through eUprava using electronic identification.\n- Prepare proof of your right to live at the address if it is required in your case.",
+                "type": "actions",
+                "items": [
+                  "Check who registers the address where you actually live. If you live in a student residence, ask its management whether they register it for you.",
+                  "If you register the address yourself, follow the guide “Prijava začasnega prebivališča” (temporary address registration). You can register at an administrative unit or through eUprava using electronic identification.",
+                  "Prepare proof of your right to live at the address if it is required in your case."
+                ]
+              },
+              {
+                "title": "When does the deadline start?",
+                "markdown": "- If you already live at the address, register it within eight days of being served with your residence registration certificate.\n- If you move in after receiving the certificate, the deadline is eight days from the day you move in.",
+                "type": "deadline",
+                "items": [
+                  "If you already live at the address, register it within eight days of being served with your residence registration certificate.",
+                  "If you move in after receiving the certificate, the deadline is eight days from the day you move in."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kako prijavite naslov?",
+                "markdown": "- Preverite, kdo prijavi naslov, na katerem dejansko prebivate. Če ste v študentskem domu, pri upravi doma preverite, ali vas prijavi ona.\n- Če naslov prijavljate sami, sledite vodiču »Prijava začasnega prebivališča«. Prijavo lahko oddate pri upravni enoti ali prek eUprave z elektronsko identifikacijo.\n- Pripravite dokazilo o pravici do prebivanja na naslovu, če ga v vašem primeru potrebujete.",
+                "type": "actions",
+                "items": [
+                  "Preverite, kdo prijavi naslov, na katerem dejansko prebivate. Če ste v študentskem domu, pri upravi doma preverite, ali vas prijavi ona.",
+                  "Če naslov prijavljate sami, sledite vodiču »Prijava začasnega prebivališča«. Prijavo lahko oddate pri upravni enoti ali prek eUprave z elektronsko identifikacijo.",
+                  "Pripravite dokazilo o pravici do prebivanja na naslovu, če ga v vašem primeru potrebujete."
+                ]
+              },
+              {
+                "title": "Od kdaj teče rok?",
+                "markdown": "- Če na naslovu že prebivate, ga prijavite najpozneje v osmih dneh od vročitve potrdila o prijavi prebivanja.\n- Če se vselite po prejemu potrdila, je rok osem dni od vselitve.",
+                "type": "deadline",
+                "items": [
+                  "Če na naslovu že prebivate, ga prijavite najpozneje v osmih dneh od vročitve potrdila o prijavi prebivanja.",
+                  "Če se vselite po prejemu potrdila, je rok osem dni od vselitve."
+                ]
+              }
             ]
           }
-        }
+        },
+        "en": "## How do you register an address?\n\n- Check who registers the address where you actually live. If you live in a student residence, ask its management whether they register it for you.\n- If you register the address yourself, follow the guide “Prijava začasnega prebivališča” (temporary address registration). You can register at an administrative unit or through eUprava using electronic identification.\n- Prepare proof of your right to live at the address if it is required in your case.\n\n## When does the deadline start?\n\n- If you already live at the address, register it within eight days of being served with your residence registration certificate.\n- If you move in after receiving the certificate, the deadline is eight days from the day you move in.",
+        "sl": "## Kako prijavite naslov?\n\n- Preverite, kdo prijavi naslov, na katerem dejansko prebivate. Če ste v študentskem domu, pri upravi doma preverite, ali vas prijavi ona.\n- Če naslov prijavljate sami, sledite vodiču »Prijava začasnega prebivališča«. Prijavo lahko oddate pri upravni enoti ali prek eUprave z elektronsko identifikacijo.\n- Pripravite dokazilo o pravici do prebivanja na naslovu, če ga v vašem primeru potrebujete.\n\n## Od kdaj teče rok?\n\n- Če na naslovu že prebivate, ga prijavite najpozneje v osmih dneh od vročitve potrdila o prijavi prebivanja.\n- Če se vselite po prejemu potrdila, je rok osem dni od vselitve."
       },
       "ciljna_skupina": "EU"
     }

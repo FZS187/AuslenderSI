@@ -1,0 +1,229 @@
+{
+  "_source": {
+    "title": [
+      "4723b1231aa5a781520056cf96eaa69bd92e3469a15c5ec80af8f5ee1edaf01c"
+    ],
+    "summary": [
+      "d4fe42ec514e87245500aaaa2f47456f3932bcbc9c4777b84b34d9c36349d643"
+    ],
+    "steps/check-nlb-account-options/title": [
+      "fdf3d5bff0ea85ad277b56b5753859c15d4b8e852e3409765b2d505698af0ae0"
+    ],
+    "steps/check-nlb-account-options/summary": [
+      "59544180a2ad398a88d608d6fa48e6f4b293265f118282b5d6cf372bb4494bde"
+    ],
+    "steps/check-nlb-account-options/markdown": [
+      "9b29ba6950ee67c69d7598439c023037f4f9420e18e64ed65190070f6589f51b",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "e4ebe058eeb50064ce951b4a8c9f81745e78bd251de410cedea3d911815aaf44",
+      "8cc303a7bb2a77a0b5e31c0d5ec1566e365a6cf73e21dcbcfd78e35be751e302",
+      "0b2095beba94d475dacd13e87b75b7312a8338c3c15d881a3c0311d117d7902f",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "5bdbeb73e2bade91e545a13f6be2516648dc43661765fe6bb7d58d0efcc0c58f",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a03ca1f38fa0aae87950873a752b96e8d0a65da7eb189ae75a8176866d4d536c",
+      "87e482bdeae08842b6e7e438f139e185d4b094adc6e7c1ca6441b78cbfdb25ee"
+    ],
+    "steps/prepare-nlb-documents/title": [
+      "806243740dd7d143e07cbfe8e5487144bf89c49551d04e2c9bed30c55d3d99a2"
+    ],
+    "steps/prepare-nlb-documents/summary": [
+      "44cad1e58fc8350e3fb62ec81d95e82fc89971ab4209b064d67e33b8656ab91c"
+    ],
+    "steps/prepare-nlb-documents/markdown": [
+      "bc857eca8002e571436440688f5f3112b74e182a7a4bf1779217f1dfd0f02937",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "0aed9da66eccbdb2ac1248644c9a3f618c917ce6c79f8555caaf968fa25dbec8",
+      "750aa6a2fc531ccc276e13488fbd4abbcd6193bae42a9797ef4d8d56a6b4859c",
+      "74902ff05fb18ead4e7aabe9d885a882c790f4ac73e859bacc37d7ab53279529",
+      "7bb57f17e5f88bf961a2688038d56ac2723084087c332c46e3d97c9a147bc0f1",
+      "5ea98ee054bf40752b5f2b69ca533475417ee86d54da4079298f9e5c2066da12",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "d0cee064e87e7ffb405d3edec4c147baf0328b1349dc6f7afbaae25727d616f8",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "3af09062786fb054b857f2538d00b1296e49475a3edaf931572cc2c60246114b",
+      "8aa49ec38ab4183a028dc1268a668ea581fa3755470e48de86e73233ebf6c426",
+      "7948980f7461ceb2e4e23c594f143d97b26547f1c02716f0d043662a9995d1dd",
+      "01f2c91a40191ce6ea81031ed2be667b299229a036a4f981b521b7d1c6495daf",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "8a811121f7b7b89eeb9cb69f479188aa08534457f868b56097a18885d2fbd747",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "2e159dd0ada6a2a89d806f4511f71f4040a19810b8a98a48eb303de91c5acdf6",
+      "a91c373eeaa301a3ac61ef6c5abaea088ae3c621fc18a5fffaae9c648c6e5b0e",
+      "3f217e2b0587fddb3f1b48f838e36f5b60f139566133ae7c5475242dcc9caa4d",
+      "6df391ebfb0702e911d874bfd4cff363c74cc5fac333ca6714cfca032273b5ea",
+      "5205f57adedfa2597d16c6841ca3fdf18dd5f28fb3a591fc9f0bf4eb24d05bc7",
+      "c7c901da271c5aaaf5c3c81669258e4b72b7384cf5a68d90cb60852531dea3a3"
+    ],
+    "steps/prepare-nlb-documents/conditions/national-identity-card": [
+      "e94531781e9ff6be12254ab694439ba5e662316f2ea18d15593d3c375413a1e0"
+    ],
+    "steps/prepare-nlb-documents/conditions/passport": [
+      "6b0a46920eaf4a592addf025c5d1871e33f600a224f16eef592e5ffb556d2419"
+    ],
+    "steps/submit-nlb-application/title": [
+      "9d883f83528c35e16f4ae30c268eb6a9c3416ccefaa06d8ce7dcc3de6f2d29ad"
+    ],
+    "steps/submit-nlb-application/summary": [
+      "95e0e3a013d4d0ef48ec729bd7eb27d792475df759c75425cc66d97cd9c337f8"
+    ],
+    "steps/submit-nlb-application/markdown": [
+      "b126f7f139f3e350d76b62d91a6b14ea832d29c84f4ab588dc9d9287297ec60e",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "04b44172b8fc0ebb0c0c4bfef1627b9cc06ce849e714d6575f68ee910a716833",
+      "de09dfea735c60ee641a7586e73f74841fc11fbf5a91ef305e8b769e60821a75",
+      "1877ca7af1b40cebf5c9e863cc6641bfa47fdcea5dcfcbc216b94999efa16ca4",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "6b35e63c2ecea302ba6230c96b137efb7071414fd48f64cb721551fc9df66a36",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "69a55e7542b0211ef7effebaa7f7484eb69b915f2ca37c8fd1b0782c50a0783b",
+      "05f6c59f4b0eb44bb549c905226c960a379d956455de892ccc16384233c25a42",
+      "f4816646577fb282114a9badafadc3f444eb6b8e147a9372c5405d9ca8b16723",
+      "049cee1ecc3582f954e48a75f543bfb91917d4c13a2ec46e1f8e4f6844d9b283"
+    ],
+    "steps/receive-nlb-account/title": [
+      "e98b7b5758fa56991f047a037d9623a0c59b25dc2c59fb85be382821f0f0566f"
+    ],
+    "steps/receive-nlb-account/summary": [
+      "02f41df1052b78bf6c6bd76b49cc2ded7cc24a945a9c684983860d1026029032"
+    ],
+    "steps/receive-nlb-account/markdown": [
+      "dfa327041f8f39f3ad1a8a9bbf893ad95e773d398f0809c019b511048d30ed46",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "77e5e64a23aabdaefb30d664c5bd7a3a8f3f3f435e62a629339f5e4ab6c654da",
+      "e9d2695dc69029f93e574123143c2bca977c602570b31b7665b66448f3a45fb4",
+      "260a3dba748f93cad9fc1502a8d8082d2a3429fb1dc68fd61195ddc3dbae615a",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "8cebe743dfd336e040d7f34bdbb6ec3da8867a55b44fe1a770a092fead1a4647",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "c51d5bb33938dbe11d8d187792eb04c28913b29eac0b455c12d40284f5875210",
+      "74ee67572eefcb49f86ac4d558acd9d6297444f7119fa10a1d4d61857d4ecedf"
+    ],
+    "steps/receive-nlb-account/conditions/nlb-personal-account-agreement": [
+      "3185d9b70cd38bab105ae81f7310a9c4ea2e34ebff3031540817756325427bd8"
+    ],
+    "documents/national-identity-card/title": [
+      "3309410cc2d2b404234d80370ae650a5a77b31a96f69eb46f52dab745b7a47aa"
+    ],
+    "documents/national-identity-card/summary": [
+      "3fc409dcf079edeafdc677a927da4727f20d7ffc2ecb293e0bd95ed118f5b0c9"
+    ],
+    "documents/national-identity-card/details": [
+      "f72814174e815347d0bb8d642a662f25d06188a81405c876b6534146b061cc36"
+    ],
+    "documents/national-identity-card/authority": [
+      "57c0b4764ccec02f071ef6eeb7b823a69c919f032a3fb2d833a11d85f153d9b2"
+    ],
+    "documents/passport/title": [
+      "25ee6fe3181d7e9dc3a46a473eaf038d0c23e8a4f78eb213a2d73bd8e996b9a4"
+    ],
+    "documents/passport/summary": [
+      "6a8d0d22620cd612e4b3ecb1b92ff5d2d29460a0173371d0cab95bd92785d4a7"
+    ],
+    "documents/passport/details": [
+      "ebf47d0f3db3c17387145b2722440840b0750029140185051cf8c86d1e97d4d6"
+    ],
+    "documents/passport/authority": [
+      "d37f60113d90fc825164dd53c62a2b1a8d07853336fbed183774af2ca1b711a7"
+    ],
+    "documents/slovenian-tax-number-certificate/title": [
+      "0500eed2fc7ef191f9f9b353ab714be6a683f8ac40ac4b09736a9aec55b92d35"
+    ],
+    "documents/slovenian-tax-number-certificate/summary": [
+      "1803af03fefb788cef70909b5045057187563859030cda58bbe14961e714e127"
+    ],
+    "documents/slovenian-tax-number-certificate/details": [
+      "78837566e62628317432836b306e80e7f483df4d4d90d21c020c42a1e9aaf0b1"
+    ],
+    "documents/slovenian-tax-number-certificate/authority": [
+      "0ec7b2fabc6448c666500b478eb894e2c53d8a9cb567ddd3afa10322af74ece4"
+    ],
+    "documents/nlb-tax-residency-self-certification/title": [
+      "c5c1476a545949b6f914e3f6ef495cbbfb47ae921ebe13d52a460626f826d959"
+    ],
+    "documents/nlb-tax-residency-self-certification/summary": [
+      "29a4c730aeaf82127018f847d3dd218b2924fbb13c8ceabbaf9d686cb7fe72c9"
+    ],
+    "documents/nlb-tax-residency-self-certification/details": [
+      "a5b595ea88ee3425faa6184548c80fbc456119ad2a872e2847624d612aa094e9"
+    ],
+    "documents/nlb-tax-residency-self-certification/authority": [
+      "dd976a7c858b14e97a7a7b7e9d5988da4a4f9926c359521345d42dc2bf92dff5"
+    ],
+    "documents/nlb-personal-account-agreement/title": [
+      "1a4dae8e8ac4492655a87acd9a3f83e7ccd37277cb770900cff5e84ce1f9cd6b"
+    ],
+    "documents/nlb-personal-account-agreement/summary": [
+      "36c19c243bd83d1de8549339ff843419d5e79aaa08b3033f9796721c2a13d73e"
+    ],
+    "documents/nlb-personal-account-agreement/details": [
+      "5df0dfd47de3e1962512e89f7cfa1d195b0cc5296c098329d2f7d06a2c78ce22"
+    ],
+    "documents/nlb-personal-account-agreement/authority": [
+      "dd976a7c858b14e97a7a7b7e9d5988da4a4f9926c359521345d42dc2bf92dff5"
+    ]
+  },
+  "title": "Odprite račun pri NLB",
+  "summary": "Preverite pogoje za NLB Paket Moj svet, pripravite dokumente in oddajte vlogo v poslovalnici.",
+  "steps": {
+    "check-nlb-account-options": {
+      "title": "Preverite, kateri račun pri NLB lahko odprete",
+      "summary": "Preverite, ali izpolnjujete pogoje za Paket Moj svet, ali se pozanimajte o drugi vrsti računa.",
+      "markdown": "## eligibility | Komu je namenjen Paket Moj svet?\n\n- Če ste stari najmanj 18 let, še niste dopolnili 27 let in ste popolnoma poslovno sposobni, preverite pogoje za NLB Paket Moj svet.\n- Splošni pogoji NLB predvidevajo ta paket tudi za tuje državljane in nerezidente. V poslovalnici preverite, katera dokazila banka zahteva za vaš status.\n- Če ste stari 27 let ali več ali ne izpolnjujete pogojev za Paket Moj svet, vprašajte, katere druge vrste računov so vam na voljo.\n\n## actions | Kdaj vprašati za osnovni plačilni račun?\n\n- Če zakonito prebivate v EU in v Sloveniji nimate ustreznega plačilnega računa ali pa se vaš obstoječi račun zapira, se pozanimajte o NLB Osnovnem plačilnem računu.\n- V poslovalnici izrecno zaprosite za osnovni plačilni račun. Vloga za običajni račun ne vključuje samodejno tudi vloge za osnovni plačilni račun."
+    },
+    "prepare-nlb-documents": {
+      "title": "Pripravite dokumente za NLB",
+      "summary": "Pripravite veljaven potni list ali, če ste državljan EU, veljavno osebno izkaznico. Pripravite tudi davčno številko in izjavo o davčnem rezidentstvu.",
+      "markdown": "## actions | Kaj morate prinesti?\n\n- Če ste državljan EU, s seboj prinesite veljavno osebno izkaznico ali potni list.\n- Če ste državljan države zunaj EU, s seboj prinesite veljaven potni list.\n- Pripravite davčno številko, ki jo banka NLB zahteva za odprtje računa. Če potrebujete slovensko davčno številko, si oglejte navodila o tem, kako pridobiti davčno številko. Če imate potrdilo FURS, ga lahko prinesete kot dokazilo o svoji davčni številki.\n- Obrnite se na izbrano poslovalnico in preverite, ali za vaš status potrebujejo dodatna dokazila, na primer dokazilo o prebivanju ali naslovu.\n- Prenesite obrazec »Samopotrdilo o davčnem rezidentstvu posameznika« ali ga izpolnite v poslovalnici.\n\n## actions | Kako vnesete svoje podatke?\n\n- V polji »Ime« in »Priimek« vpišite ime in priimek, kot sta navedena na veljavni listini.\n- V polje »Stalni naslov« vnesite svoj stalni naslov, poštno številko, kraj in državo. V polje »Začasni naslov« vnesite svoj začasni naslov, če ga imate.\n- Polja »Datum rojstva«, »Kraj/mesto rojstva« in »Država rojstva« izpolnite v skladu s podatki na listini.\n- V polji »E-naslov« in »Telefonska številka« vpišite e-poštni naslov in telefonsko številko, na katerih ste dosegljivi.\n\n## actions | Kako vpišete davčne podatke in podpišete obrazec?\n\n- V polju »Država rezidentstva za davčne namene« navedite vsako državo, v kateri ste davčni rezident. Če niste prepričani o svojem statusu, ga preverite pri FURS-u ali pristojnem davčnem organu.\n- V polje »Davčna številka države rezidentstva« vpišite davčno številko za vsako navedeno državo.\n- Če nimate tuje davčne številke, ker je država svojim rezidentom ne izdaja, v polju 12 označite razlog A.\n- Če ne morete pridobiti tuje davčne številke ali ustreznega identifikatorja, v polju 12 označite razlog B in vpišite obrazložitev.\n- Preberite izjavo. Ime in priimek z velikimi tiskanimi črkami vpišite v »Tiskano ime in priimek«, kraj in datum v »Kraj in datum« ter se podpišite v »Podpis imetnika«.\n- Polje »Osnova za podpis« izpolni samo zastopnik. Če podpisuje na podlagi pooblastila, priloži njegovo kopijo. Razdelek »Izpolni banka« prepustite banki.",
+      "conditions": {
+        "national-identity-card": "Prinesite veljavno osebno izkaznico, če ste državljan EU in jo uporabljate namesto potnega lista.",
+        "passport": "S seboj prinesite veljaven potni list, če ste državljan države zunaj EU ali če ste državljan EU in ga uporabljate namesto nacionalne osebne izkaznice."
+      }
+    },
+    "submit-nlb-application": {
+      "title": "Oddajte vlogo in preverite nadomestila",
+      "summary": "Vlogo oddajte v poslovalnici NLB in preverite stroške odprtja in vodenja računa.",
+      "markdown": "## location | Kje se vloži vloga?\n\n- Obiščite izbrano poslovalnico NLB z veljavnim osebnim dokumentom in pripravljenimi potrebnimi podatki.\n- Zahtevajte izbrani račun ali paket. Banka bo preverila vašo identiteto in lahko zahteva dodatno dokumentacijo v zvezi z vašim statusom.\n- Pred podpisom prosite za pregled pogodbe in veljavnih nadomestil.\n\n## fees | Katera nadomestila preverite?\n\n- NLB za Paket Moj svet navaja osnovno mesečno ceno paketa 0 EUR.\n- Cenik določa 20 EUR za pripravo dokumentacije in identifikacijo ob odprtju računa ali paketa za tujega državljana ali nerezidenta.\n- Cenik določa tudi 2 EUR na mesec za vodenje računa tujega državljana ali nerezidenta. Preverite, katere postavke veljajo za vaš račun.\n- Za NLB Osnovni plačilni račun cenik določa izjeme od teh dveh nadomestil in posebej navaja ceno vodenja računa."
+    },
+    "receive-nlb-account": {
+      "title": "Podpišite pogodbo in prevzemite podatke o računu",
+      "summary": "Pogodbo shranite in preverite IBAN, kartico ter dostop do storitve NLB Klik.",
+      "markdown": "## actions | Kaj preverite v pogodbi?\n\n- Preden podpišete, preverite ime, naslov ter ime računa ali paketa.\n- Zahtevajte svoj izvod pogodbe in preverite IBAN računa.\n- Vprašajte, kako boste prejeli kartico in kako aktivirate NLB Klik, če je na voljo za vaš račun.\n\n## result | Kdaj lahko uporabljate račun?\n\n- V skladu s splošnimi pogoji poslovanja banke NLB lahko račun začnete uporabljati najpozneje naslednji delovni dan po sklenitvi pogodbe.\n- Ko vas študentski servis ali štipenditor prosi za podatke za nakazilo, navedite ime in IBAN, ki ste ju prejeli od banke.",
+      "conditions": {
+        "nlb-personal-account-agreement": "Pogodbo prejmete po odobritvi vloge in podpisu pogodbe."
+      }
+    }
+  },
+  "documents": {
+    "national-identity-card": {
+      "title": "Osebna izkaznica",
+      "summary": "Z osebno izkaznico lahko dokažeš istovetnost.",
+      "details": "Osebno izkaznico izda pristojni organ države, ki ti izdaja dokument.",
+      "authority": "Organ tvoje države, pristojen za izdajo osebnih izkaznic"
+    },
+    "passport": {
+      "title": "Veljaven potni list",
+      "summary": "Pripravi veljaven potni list.",
+      "details": "Če potrebuješ nov potni list, se obrni na pristojni organ svoje države. Način oddaje in posebne pogoje veljavnosti preveri v navodilih za korak.",
+      "authority": "Organ tvoje države, pristojen za izdajo potnih listov"
+    },
+    "slovenian-tax-number-certificate": {
+      "title": "Potrdilo o dodeljeni davčni številki",
+      "summary": "Potrdilo FURS z dodeljeno slovensko davčno številko.",
+      "details": "Potrdilo se praviloma pošlje po pošti. Preveri osebne podatke in ga shrani.",
+      "authority": "Finančna uprava Republike Slovenije (FURS)"
+    },
+    "nlb-tax-residency-self-certification": {
+      "title": "Samopotrdilo o davčnem rezidentstvu posameznika",
+      "summary": "Pred sklenitvijo pogodbe izpolnite izjavo o davčnem rezidentstvu.",
+      "details": "Obrazec si prenesite s spletne strani NLB ali ga prevzemite v poslovalnici. Navedite vse države, v katerih ste davčni rezident, ter ustrezne davčne številke.",
+      "authority": "Nova Ljubljanska banka (NLB)"
+    },
+    "nlb-personal-account-agreement": {
+      "title": "Pogodba o ustanovitvi in vodenju osebnega računa",
+      "summary": "Shranite kopijo pogodbe in podatke o računu.",
+      "details": "NLB sklene pogodbo po pregledu vloge in dokumentacije. Zahtevajte svoj izvod pogodbe in preverite podatke o računu.",
+      "authority": "Nova Ljubljanska banka (NLB)"
+    }
+  }
+}
