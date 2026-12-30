@@ -1,10 +1,11 @@
 import { type Language } from '../language'
-import { reportFailure, type Operation } from '../lib/diagnostics'
+import { reportFailure } from '../lib/diagnostics'
+import { useDocumentProgress } from '../hooks/useDocumentProgress'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
 import type { Proces } from '../types/process'
 import { guideLabels } from '../components/guideLabels'
-import { fetchChecklist, fetchDocumentProgress, isDocumentReady, saveDocumentProgress, type DocumentItem, type DocumentProgress } from '../services/documents'
+import { fetchChecklist, isDocumentReady, saveDocumentProgress, type DocumentItem } from '../services/documents'
 import '../documents.css'
 
 type Props = {
@@ -13,6 +14,7 @@ type Props = {
   userId: string | null
   onBack: () => void
   onRequireLogin: () => void
+  progressRevision: number
   onProgressChanged: () => void
 }
 
@@ -43,14 +45,15 @@ function DocumentLabels({ doc, language }: { doc: DocumentItem; language: Langua
   </span>
 }
 
-export default function DocumentsPage({ process, language, userId, onBack, onRequireLogin, onProgressChanged }: Props) {
+export default function DocumentsPage({ process, language, userId, onBack, onRequireLogin, progressRevision, onProgressChanged }: Props) {
   const t = copy[language]
   const [documents, setDocuments] = useState<DocumentItem[]>([])
-  const [progress, setProgress] = useState<Map<string, DocumentProgress>>(new Map())
+  const { progress, pending, loading: loadingProgress, failed, refresh, markSaved } = useDocumentProgress('DocumentsPage', documents, userId, progressRevision)
   const [selectedId, setSelectedId] = useState<string | null>(null)
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
   const [savingId, setSavingId] = useState<string | null>(null)
+  const disabled = Boolean(savingId) || pending || failed
   const [loginPrompt, setLoginPrompt] = useState(false)
   const [revision, setRevision] = useState(0)
   const listScrollRef = useRef<HTMLDivElement>(null)
@@ -62,26 +65,19 @@ export default function DocumentsPage({ process, language, userId, onBack, onReq
 
   useEffect(() => {
     let active = true
-    let operation: Operation = 'load documents'
-    void (async () => {
-      try {
-        const list = await fetchChecklist(process.id, language, process.group)
-        operation = 'load document progress'
-        const statuses = userId ? await fetchDocumentProgress(userId, list.map(item => item.id)) : new Map<string, DocumentProgress>()
-        if (!active) return
-        setDocuments(list)
-        setProgress(statuses)
-        setError('')
-      } catch (error) {
-        if (!active) return
-        reportFailure('DocumentsPage', operation, error)
-        setError(t.error)
-      } finally {
-        if (active) setLoading(false)
-      }
-    })()
+    void fetchChecklist(process.id, language, process.group).then(list => {
+      if (!active) return
+      setDocuments(list)
+      setError('')
+    }).catch(error => {
+      if (!active) return
+      reportFailure('DocumentsPage', 'load documents', error)
+      setError(t.error)
+    }).finally(() => {
+      if (active) setLoading(false)
+    })
     return () => { active = false }
-  }, [process.id, process.group, language, userId, revision, t.error])
+  }, [process.id, process.group, language, revision, t.error])
 
   const selected = documents.find(doc => doc.id === selectedId) ?? null
   const prepared = documents.filter(doc => isDocumentReady(progress.get(doc.id))).length
@@ -89,20 +85,16 @@ export default function DocumentsPage({ process, language, userId, onBack, onReq
 
   async function toggle(doc: DocumentItem) {
     if (!userId) { setLoginPrompt(true); return }
-    if (savingId) return
+    if (disabled) return
     setSavingId(doc.id)
     setError('')
-    let operation: Operation = 'save document progress'
     try {
       const next = !progress.get(doc.id)?.prepared
       await saveDocumentProgress(userId, process.id, doc.id, next)
-      // A linked step may be updated by a database trigger; refetch authoritative status.
-      operation = 'load document progress'
-      const latest = await fetchDocumentProgress(userId, documents.map(item => item.id))
-      setProgress(latest)
+      markSaved(doc.id, next)
       onProgressChanged()
     } catch (error) {
-      reportFailure('DocumentsPage', operation, error)
+      reportFailure('DocumentsPage', 'save document progress', error)
       setError(t.saveError)
     } finally { setSavingId(null) }
   }
@@ -122,7 +114,7 @@ export default function DocumentsPage({ process, language, userId, onBack, onReq
         <Icon name="right" />
       </button>
       <label className="documents-card-check" title={t.mark}>
-        <input type="checkbox" checked={checked} disabled={Boolean(savingId)} onChange={() => { void toggle(doc) }} aria-label={`${t.mark}: ${doc.title}`} />
+        <input type="checkbox" checked={checked} disabled={disabled} onChange={() => { void toggle(doc) }} aria-label={`${t.mark}: ${doc.title}`} />
         <span aria-hidden="true"><Icon name="check" /></span>
       </label>
     </div>
@@ -134,16 +126,18 @@ export default function DocumentsPage({ process, language, userId, onBack, onReq
         <button className="documents-back" type="button" onClick={() => { if (selected) setSelectedId(null); else onBack() }}><Icon name="back" /> <span>{t.back}</span></button>
         <h1>{selected ? selected.title : t.heading}</h1>
       </div>
-      {!selected && !loading && documents.length > 0 && <div className="documents-progress-group">
+      {!selected && !loading && !failed && !loadingProgress && documents.length > 0 && <div className="documents-progress-group">
         <div className="documents-progress-row"><span>{prepared} / {documents.length} {t.prepared}</span><strong>{ratio}%</strong></div>
         <div className="documents-progress-track" role="progressbar" aria-valuenow={prepared} aria-valuemax={documents.length} aria-valuemin={0}><span style={{ width: `${ratio}%` }} /></div>
       </div>}
     </div>
 
     <div className="documents-scroll" role="region" aria-label={selected ? selected.title : t.heading} tabIndex={0} ref={listScrollRef}>
+      {loadingProgress && <p className="documents-state" role="status">{t.loading}</p>}
+      {failed && <p className="documents-error" role="alert">{t.error} <button className="home-action" type="button" onClick={refresh}>{t.retry}</button></p>}
       {selected ? <div className="documents-details">
         <div className="documents-details-icon"><Icon name="doc" /></div>
-        <label className="documents-detail-check"><input type="checkbox" checked={Boolean(progress.get(selected.id)?.prepared)} disabled={Boolean(savingId)} onChange={() => { void toggle(selected) }} /> <span>{t.ready}</span></label>
+        <label className="documents-detail-check"><input type="checkbox" checked={Boolean(progress.get(selected.id)?.prepared)} disabled={disabled} onChange={() => { void toggle(selected) }} /> <span>{t.ready}</span></label>
         <DocumentLabels doc={selected} language={language} />
         {selected.conditions.map(condition => <p key={condition} className="documents-condition">{condition}</p>)}
         {selected.summary && <p className="documents-details-summary">{selected.summary}</p>}

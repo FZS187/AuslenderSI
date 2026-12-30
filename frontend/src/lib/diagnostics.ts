@@ -4,7 +4,7 @@ export class MissingConfiguration extends Error {}
 
 type Screen = 'HomePage' | 'ProcessPage' | 'DocumentsPage' | 'StepDocuments'
 export type Operation = 'load catalog' | 'load my procedures' | 'load notifications'
-  | 'load steps' | 'load step progress' | 'save step progress'
+  | 'load steps' | 'load step detail' | 'load step progress' | 'save step progress'
   | 'load documents' | 'load document progress' | 'save document progress'
 
 export function reportFailure(screen: Screen, operation: Operation, error: unknown) {

@@ -1,5 +1,45 @@
-import { describe, expect, it } from 'vitest'
-import { checklistRules, safeFormUrl } from './documents'
+import { describe, expect, it, vi } from 'vitest'
+import { checklistRules, fetchChecklist, fetchDocumentProgress, fetchStepDocuments, safeFormUrl } from './documents'
+
+const query = vi.hoisted(() => ({
+  from: vi.fn().mockReturnThis(),
+  select: vi.fn().mockReturnThis(),
+  eq: vi.fn().mockReturnThis(),
+  in: vi.fn().mockReturnThis(),
+  not: vi.fn().mockReturnThis(),
+  order: vi.fn().mockReturnThis(),
+  throwOnError: vi.fn(),
+}))
+vi.mock('../lib/supabase', () => ({ supabase: query }))
+
+it('reuses checklist content by procedure, group and language while reading fresh account progress', async () => {
+  query.throwOnError.mockResolvedValue({ data: [] })
+  await fetchChecklist('a', 'en', 'EU')
+  await fetchChecklist('a', 'en', 'EU')
+  await fetchChecklist('a', 'en', 'NON_EU')
+  await fetchChecklist('a', 'sl', 'EU')
+  await fetchChecklist('b', 'en', 'EU')
+  expect(query.throwOnError).toHaveBeenCalledTimes(4)
+
+  query.throwOnError.mockResolvedValueOnce({ data: [{ dokument_id: 'd', pripravljeno: true, vazi_do: null }] })
+  expect((await fetchDocumentProgress('one', ['d'])).get('d')?.prepared).toBe(true)
+  expect((await fetchDocumentProgress('one', ['d'])).size).toBe(0)
+  expect((await fetchDocumentProgress('two', ['d'])).size).toBe(0)
+  expect(query.eq).toHaveBeenCalledWith('uporabnik_id', 'two')
+})
+
+it('shares step document loads only for the same guide and step', async () => {
+  query.throwOnError.mockClear().mockResolvedValue({ data: [] })
+  await Promise.all([
+    fetchStepDocuments('a', '1', 'en', [], 'EU'),
+    fetchStepDocuments('a', '1', 'en', [], 'EU'),
+  ])
+  await fetchStepDocuments('a', '2', 'en', [], 'EU')
+  await fetchStepDocuments('a', '1', 'sl', [], 'EU')
+  await fetchStepDocuments('a', '1', 'en', [], 'NON_EU')
+  await fetchStepDocuments('b', '1', 'en', [], 'EU')
+  expect(query.throwOnError).toHaveBeenCalledTimes(5)
+})
 
 const hint = {
   slug: 'proof',

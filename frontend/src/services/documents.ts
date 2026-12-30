@@ -2,6 +2,7 @@ import type { DocumentHint } from '../types/step'
 import type { Group } from '../types/process'
 import type { Json } from '../types/supabase'
 import { db, field, translated } from './common'
+import { cachedGuide } from './guideCache'
 import { enroll } from './processes'
 
 export type DocumentItem = {
@@ -43,7 +44,11 @@ export function checklistRules(links: ChecklistLink[], slug: Json | undefined, g
   return { requirement, conditions: [...conditions] }
 }
 
-export async function fetchChecklist(processId: string, language: string, group: Group): Promise<DocumentItem[]> {
+export function fetchChecklist(processId: string, language: string, group: Group) {
+  return cachedGuide(['checklist', processId, group, language], () => loadChecklist(processId, language, group))
+}
+
+async function loadChecklist(processId: string, language: string, group: Group): Promise<DocumentItem[]> {
   const { data } = await db().from('postopek_dokumenti')
     .select(`
       polozaj_na_seznamu,
@@ -104,7 +109,11 @@ export function safeFormUrl(url: string | null): string | null {
   } catch { return null }
 }
 
-export async function fetchStepDocuments(processId: string, stepId: string, language: string, hints: DocumentHint[]) {
+export function fetchStepDocuments(processId: string, stepId: string, language: string, hints: DocumentHint[], group: Group) {
+  return cachedGuide(['step-docs', processId, group, language, stepId], () => loadStepDocuments(processId, stepId, language, hints))
+}
+
+async function loadStepDocuments(processId: string, stepId: string, language: string, hints: DocumentHint[]) {
   const { data: links } = await db().from('korak_dokumenti')
     .select('dokument_id,obvezen,vloga')
     .eq('postopek_id', processId)

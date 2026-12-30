@@ -1,12 +1,12 @@
 import { locale, type Language } from '../language'
-import { reportFailure, type Operation } from '../lib/diagnostics'
+import { reportFailure } from '../lib/diagnostics'
 import { lazy, Suspense, useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import StepDialog from '../components/StepDialog'
 import { guideLabels } from '../components/guideLabels'
 import StepDocuments from '../components/StepDocuments'
 import type { Proces } from '../types/process'
-import type { ProcesKorak } from '../types/step'
-import { fetchCompletedStepIds, fetchProcessSteps } from '../services/steps'
+import type { ProcesKorak, StepOverview, StepDetail } from '../types/step'
+import { fetchCompletedStepIds, fetchProcessStepDetail, fetchProcessStepOverview } from '../services/steps'
 import { saveStepCompletion } from '../services/processes'
 import '../process.css'
 
@@ -20,8 +20,17 @@ type Props = {
   language: Language
   access: AccessMode
   onBack: () => void
+  progressRevision: number
+  onProgressChanged: () => void
   onDocuments: () => void
   onRequireLogin: () => void
+}
+
+const loadErrors: Record<Language, string> = {
+  sl: 'Korakov ni bilo mogoče naložiti.',
+  en: 'Unable to load step information.',
+  sr: 'Nije moguće učitati podatke o koraku.',
+  mk: 'Не може да се вчитаат податоците за чекорот.',
 }
 
 const translations = {
@@ -64,7 +73,7 @@ function Glyph({ name, size = 22 }: { name: string; size?: number }) {
   return <svg viewBox="0 0 24 24" width={size} height={size} fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{paths[name] ?? paths.paper}</svg>
 }
 
-function stepIcon(step: ProcesKorak, index: number): string {
+function stepIcon(step: StepOverview, index: number): string {
   const token = `${step.korak.slug} ${step.korak.naziv}`.toLowerCase()
   if (token.includes('bank') || token.includes('racun') || token.includes('taks') || token.includes('plač')) return 'card'
   if (token.includes('vlog') || token.includes('oddaj') || token.includes('termin')) return 'calendar'
@@ -73,42 +82,61 @@ function stepIcon(step: ProcesKorak, index: number): string {
   return index % 2 === 0 ? 'paper' : 'doc'
 }
 
-export default function ProcessPage({ process, language, access, onBack, onDocuments, onRequireLogin, userId }: Props) {
+export default function ProcessPage({ process, language, access, onBack, onDocuments, onRequireLogin, userId, progressRevision, onProgressChanged }: Props) {
   const text = translations[language]
-  const [steps, setSteps] = useState<ProcesKorak[]>([])
+  const [steps, setSteps] = useState<StepOverview[]>([])
   const [completedIds, setCompletedIds] = useState<string[]>([])
-  const [loading, setLoading] = useState(true)
+  const [overviewState, setOverviewState] = useState<'loading' | 'error' | 'ready'>('loading')
+  const [overviewAttempt, setOverviewAttempt] = useState(0)
+  const [progressAttempt, setProgressAttempt] = useState(0)
+  const [progress, setProgress] = useState<{ revision: number; attempt: number; failed: boolean }>()
+  const progressPending = steps.length > 0 && Boolean(userId) && (progress?.revision !== progressRevision || progress.attempt !== progressAttempt)
+  const progressFailed = !progressPending && progress?.failed
+
   const [selectedId, setSelectedId] = useState<string | null>(null)
   const [loginNoticeOpen, setLoginNoticeOpen] = useState(false)
   const [savingId, setSavingId] = useState<string | null>(null)
+  const disabled = savingId !== null || Boolean(progressPending || progressFailed)
   const [error, setError] = useState('')
+  const { id, group } = process
   const rowNodes = useRef(new Map<string, HTMLDivElement>())
   const beforeMove = useRef(new Map<string, DOMRect>())
 
   useEffect(() => {
-    let mounted = true
-    let operation: Operation = 'load steps'
-    void (async () => {
-      try {
-        const rows = await fetchProcessSteps(process, language)
-        if (!mounted) return
-        setSteps(rows)
-        operation = 'load step progress'
-        const completed = userId ? await fetchCompletedStepIds(userId, rows) : []
-        if (!mounted) return
-        setCompletedIds(completed)
-        setError('')
-      } catch (error) {
-        if (!mounted) return
-        reportFailure('ProcessPage', operation, error)
-        setError(text.progressError)
-      } finally {
-        if (mounted) setLoading(false)
-      }
-    })()
-    return () => { mounted = false }
-  }, [process, language, userId, text.progressError])
+    let active = true
+    void fetchProcessStepOverview({ id, group }, language).then(rows => {
+      if (!active) return
+      setSteps(rows)
+      setOverviewState('ready')
+    }).catch(error => {
+      if (!active) return
+      reportFailure('ProcessPage', 'load steps', error)
+      setOverviewState('error')
+    })
+    return () => { active = false }
+  }, [id, group, language, overviewAttempt])
 
+  useEffect(() => {
+    if (!userId || !steps.length) return
+    let active = true
+    const request = { revision: progressRevision, attempt: progressAttempt }
+    void fetchCompletedStepIds(userId, steps).then(ids => {
+      if (!active) return
+      setCompletedIds(ids)
+      setProgress({ ...request, failed: false })
+    }).catch(error => {
+      if (!active) return
+      reportFailure('ProcessPage', 'load step progress', error)
+      setProgress({ ...request, failed: true })
+    })
+    return () => { active = false }
+  }, [userId, steps, progressRevision, progressAttempt])
+
+  const progressAlert = progressFailed && <p role="alert" className="process-error">{text.progressError}{' '}
+    <button type="button" className="home-action" onClick={() => setProgressAttempt(n => n + 1)}>
+      {guideLabels[language].retry}
+    </button>
+  </p>
   const fallback = [...new Set(steps.map(row => row.korak.language).filter(code => code !== language))]
   const names = fallback.length ? new Intl.DisplayNames([locale(language)], { type: 'language' }) : null
   const selectedStep = steps.find((row) => row.korak_id === selectedId) ?? null
@@ -142,15 +170,16 @@ export default function ProcessPage({ process, language, access, onBack, onDocum
   }, [completedIds])
   const isComplete = (id: string) => completedIds.includes(id)
 
-  async function toggleCompletion(row: ProcesKorak) {
+  async function toggleCompletion(row: StepOverview) {
     if (access === 'guest') { setLoginNoticeOpen(true); return }
-    if (savingId !== null) return
+    if (disabled) return
     if (!userId) { setError(text.error); return }
     const next = !isComplete(row.korak_id)
     setError('')
     setSavingId(row.korak_id)
     try {
       await saveStepCompletion(userId, process.id, row.korak_id, next)
+      onProgressChanged()
       beforeMove.current = new Map(Array.from(rowNodes.current, ([id, element]) => [id, element.getBoundingClientRect()]))
       setCompletedIds((previous) => next
         ? [...previous, row.korak_id]
@@ -179,7 +208,13 @@ export default function ProcessPage({ process, language, access, onBack, onDocum
 
     <div className="process-steps-scroll" role="region" aria-label={text.detail} tabIndex={0}>
     {names && <p className="guide-notice">{guideLabels[language].notice} · {fallback.map(code => names.of(code)).join(', ')}</p>}
-    {loading ? <p className="process-loading" role="status">{text.loading}</p>
+    {!selectedStep && progressAlert}
+    {overviewState === 'error' ? <p className="process-error" role="alert">{loadErrors[language]}{' '}
+      <button type="button" className="home-action" onClick={() => {
+        setOverviewState('loading')
+        setOverviewAttempt(n => n + 1)
+      }}>{guideLabels[language].retry}</button>
+    </p> : overviewState === 'loading' || (progressPending && !progress) ? <p className="process-loading" role="status">{text.loading}</p>
       : steps.length === 0 ? <p className="process-loading">{text.empty}</p>
         : <div className="process-roadmap" aria-label={text.detail}>
           {orderedSteps.map((row, index) => {
@@ -200,7 +235,7 @@ export default function ProcessPage({ process, language, access, onBack, onDocum
                 <button type="button" className="process-step-toggle"
                   aria-pressed={done}
                   aria-label={`${done ? text.markUndone : text.markDone}: ${row.korak.naziv}`}
-                  disabled={savingId !== null}
+                  disabled={disabled}
                   onClick={() => { void toggleCompletion(row) }}>
                   <span className="process-step-status">{done ? <Glyph name="check" size={16} /> : null}</span>
                 </button>
@@ -215,8 +250,9 @@ export default function ProcessPage({ process, language, access, onBack, onDocum
     {selectedStep && <StepDialog title={selectedStep.korak.naziv} close={text.close}
       onDismiss={() => setSelectedId(null)}
       footer={<>
+        {progressAlert}
         {error && <p role="alert" className="process-error">{error}</p>}
-        <button type="button" className="process-modal-action" disabled={savingId !== null}
+        <button type="button" className="process-modal-action" disabled={disabled}
           aria-pressed={isComplete(selectedStep.korak_id)} onClick={() => void toggleCompletion(selectedStep)}>
           <Glyph name="check" size={19} />
           {savingId ? text.saving : isComplete(selectedStep.korak_id) ? text.markUndone : text.markDone}
@@ -225,25 +261,62 @@ export default function ProcessPage({ process, language, access, onBack, onDocum
       <div lang={locale(selectedStep.korak.language)}>
         {selectedStep.korak.kratak_opis && <p className="step-summary">{selectedStep.korak.kratak_opis}</p>}
         {selectedStep.obavezan && <span className="process-required-tag" lang={locale(language)}>{text.required}</span>}
-        <Suspense fallback={<p role="status">{text.loading}</p>}>
-          <StepSections step={selectedStep.korak} />
-        </Suspense>
       </div>
-      <StepDocuments key={String(isComplete(selectedStep.korak_id))}
-        row={selectedStep} processId={process.id} language={language} userId={userId} text={text}
-        busy={savingId !== null} onSaving={setSavingId} onLogin={() => setLoginNoticeOpen(true)}
-        onProgress={async () => {
-          if (userId) setCompletedIds(await fetchCompletedStepIds(userId, steps))
-        }} />
-      {selectedStep.korak.sources.length > 0 && <section className="step-sources">
-        <h3>{guideLabels[language].sources}</h3>
-        {selectedStep.korak.sources.map(source =>
-          <a key={source.url} href={source.url} rel="noopener noreferrer" target="_blank">{source.title} ↗</a>)}
-      </section>}
+      <StepContent key={selectedStep.korak_id} overview={selectedStep} process={process} language={language}>
+        {row => <>
+          <Suspense fallback={<p role="status">{text.loading}</p>}>
+            <div lang={locale(row.korak.language)}><StepSections step={row.korak} /></div>
+          </Suspense>
+          <StepDocuments progressRevision={progressRevision} group={group} onProgressChanged={onProgressChanged}
+            row={row} processId={process.id} language={language} userId={userId} text={text}
+            busy={savingId !== null} onSaving={setSavingId} onLogin={() => setLoginNoticeOpen(true)} />
+          {row.korak.sources.length > 0 && <section className="step-sources">
+            <h3>{guideLabels[language].sources}</h3>
+            {row.korak.sources.map(source =>
+              <a key={source.url} href={source.url} rel="noopener noreferrer" target="_blank">{source.title} ↗</a>)}
+          </section>}
+        </>}
+      </StepContent>
     </StepDialog>}
     {loginNoticeOpen && <StepDialog title={text.guestTitle} close={text.close} onDismiss={() => setLoginNoticeOpen(false)}
       footer={<button type="button" className="process-modal-action" onClick={onRequireLogin}>{text.login}</button>}>
       <p>{text.guest}</p>
     </StepDialog>}
   </section>
+}
+
+type StepContentProps = {
+  overview: StepOverview
+  process: Proces
+  language: Language
+  children: (row: ProcesKorak) => ReactNode
+}
+
+function StepContent({ overview, process: { id, group }, language, children }: StepContentProps) {
+  const [detail, setDetail] = useState<StepDetail | null>(null)
+  const [failed, setFailed] = useState(false)
+  const [attempt, setAttempt] = useState(0)
+  const stepId = overview.korak_id
+  const text = translations[language]
+
+  useEffect(() => {
+    let active = true
+    void fetchProcessStepDetail({ id, group }, stepId, language).then(result => {
+      if (active) setDetail(result)
+    }).catch(error => {
+      if (!active) return
+      reportFailure('ProcessPage', 'load step detail', error)
+      setFailed(true)
+    })
+    return () => { active = false }
+  }, [id, group, stepId, language, attempt])
+
+  if (failed) return <p role="alert" className="process-error">{loadErrors[language]}{' '}
+    <button type="button" className="home-action" onClick={() => {
+      setFailed(false)
+      setAttempt(n => n + 1)
+    }}>{guideLabels[language].retry}</button>
+  </p>
+  if (!detail) return <p role="status">{text.loading}</p>
+  return children({ ...overview, korak: { ...overview.korak, ...detail } })
 }
