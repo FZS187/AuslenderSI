@@ -1,10 +1,10 @@
+import { locale, offeredCountries, type Language } from '../language'
 import { useEffect, useState, type ReactNode } from 'react'
 import { db } from '../services/common'
 import { supabase } from '../lib/supabase'
 import type { Tables } from '../types/supabase'
 import '../profile.css'
 
-type Language = 'sl' | 'en' | 'sr' | 'mk' | 'bs' | 'cnr'
 type Props = {
   language: Language
   languageControl: ReactNode
@@ -19,11 +19,8 @@ const messages = {
   en: { title: 'My profile', intro: 'Manage your account and settings.', name: 'First name', email: 'Email address', citizenship: 'Citizenship', language: 'App language', save: 'Save changes', saving: 'Saving ...', saved: 'Changes saved.', updateError: 'Could not save your changes.', loading: 'Loading profile ...', login: 'Log in', guest: 'Log in to view and edit your profile.', logout: 'Log out', emailNote: 'Changing email may require confirmation of the new address.', pendingEmail: 'Email change requested. Check your email addresses.', invalidEmail: 'Enter a valid email address.', retry: 'Try again', choose: 'Choose citizenship' },
   sr: { title: 'Moj profil', intro: 'Upravljajte nalogom i podešavanjima.', name: 'Ime', email: 'E-mail adresa', citizenship: 'Državljanstvo', language: 'Jezik aplikacije', save: 'Sačuvaj izmene', saving: 'Čuvanje ...', saved: 'Podaci su sačuvani.', updateError: 'Nije moguće sačuvati izmene.', loading: 'Učitavanje profila ...', login: 'Prijava', guest: 'Prijavite se da vidite i uredite svoj profil.', logout: 'Odjava', emailNote: 'Promena e-mail adrese može zahtevati potvrdu nove adrese.', pendingEmail: 'Zahtev za promenu e-mail adrese je poslat. Proverite poštu.', invalidEmail: 'Unesite ispravnu e-mail adresu.', retry: 'Pokušaj ponovo', choose: 'Izaberite državljanstvo' },
   mk: { title: 'Мој профил', intro: 'Уредете ја сметката и поставките.', name: 'Име', email: 'Е-пошта', citizenship: 'Државјанство', language: 'Јазик на апликацијата', save: 'Зачувај', saving: 'Се зачувува ...', saved: 'Промените се зачувани.', updateError: 'Не може да се зачуваат промените.', loading: 'Се вчитува профилот ...', login: 'Најава', guest: 'Најавете се за да го уредите профилот.', logout: 'Одјава', emailNote: 'Можеби ќе треба да ја потврдите новата е-пошта.', pendingEmail: 'Проверете ја вашата е-пошта.', invalidEmail: 'Внесете валидна е-пошта.', retry: 'Обиди се повторно', choose: 'Изберете државјанство' },
-  bs: { title: 'Moj profil', intro: 'Upravljajte svojim računom i postavkama.', name: 'Ime', email: 'E-mail adresa', citizenship: 'Državljanstvo', language: 'Jezik aplikacije', save: 'Sačuvaj promjene', saving: 'Čuvanje ...', saved: 'Podaci su sačuvani.', updateError: 'Nije moguće sačuvati promjene.', loading: 'Učitavanje profila ...', login: 'Prijava', guest: 'Prijavite se da uredite profil.', logout: 'Odjava', emailNote: 'Promjena e-mail adrese može zahtijevati potvrdu.', pendingEmail: 'Provjerite svoju e-poštu.', invalidEmail: 'Unesite ispravnu e-mail adresu.', retry: 'Pokušaj ponovo', choose: 'Odaberite državljanstvo' },
-  cnr: { title: 'Moj profil', intro: 'Upravljajte svojim nalogom i postavkama.', name: 'Ime', email: 'E-mail adresa', citizenship: 'Državljanstvo', language: 'Jezik aplikacije', save: 'Sačuvaj promjene', saving: 'Čuvanje ...', saved: 'Podaci su sačuvani.', updateError: 'Nije moguće sačuvati promjene.', loading: 'Učitavanje profila ...', login: 'Prijava', guest: 'Prijavite se da uredite profil.', logout: 'Odjava', emailNote: 'Promjena e-mail adrese može zahtijevati potvrdu.', pendingEmail: 'Provjerite svoju e-poštu.', invalidEmail: 'Unesite ispravnu e-mail adresu.', retry: 'Pokušaj ponovo', choose: 'Izaberite državljanstvo' },
 } as const
 
-const offeredCountries = ['RS', 'MK', 'BA', 'ME'] as const
 
 export default function ProfilePage({ language, languageControl, userId, onRequireLogin, onSignOut, onProfileUpdated }: Props) {
   const t = messages[language]
@@ -51,11 +48,11 @@ export default function ProfilePage({ language, languageControl, userId, onRequi
         setEmail(data.email ?? user.email ?? '')
         setCitizenship(data.drzavljanstvo ?? '')
         setError('')
-      } catch { if (active) setError(t.updateError) }
+      } catch { if (active) setProfile(null) }
       finally { if (active) setLoading(false) }
     })()
     return () => { active = false }
-  }, [userId, revision, t.updateError])
+  }, [userId, revision])
 
   type EditableField = 'name' | 'email' | 'citizenship'
   const [menuField, setMenuField] = useState<EditableField | null>(null)
@@ -66,8 +63,6 @@ export default function ProfilePage({ language, languageControl, userId, onRequi
     en: { edit: 'Edit', cancel: 'Cancel', confirm: 'Save change', emptyName: 'Enter your name.' },
     sr: { edit: 'Izmeni', cancel: 'Otkaži', confirm: 'Sačuvaj izmenu', emptyName: 'Unesite ime.' },
     mk: { edit: 'Измени', cancel: 'Откажи', confirm: 'Зачувај', emptyName: 'Внесете име.' },
-    bs: { edit: 'Izmijeni', cancel: 'Otkaži', confirm: 'Sačuvaj izmjenu', emptyName: 'Unesite ime.' },
-    cnr: { edit: 'Izmijeni', cancel: 'Otkaži', confirm: 'Sačuvaj izmjenu', emptyName: 'Unesite ime.' },
   }[language]
 
   function cancelEdit() {
@@ -133,15 +128,17 @@ export default function ProfilePage({ language, languageControl, userId, onRequi
   }
 
   const countryNames = (code: string) => {
-    try { return code === 'MK' ? ({ sl: 'Makedonija', en: 'Macedonia', sr: 'Makedonija', mk: 'Македонија', bs: 'Makedonija', cnr: 'Makedonija' }[language]) : (new Intl.DisplayNames([language === 'cnr' ? 'sr-Latn' : language], { type: 'region' }).of(code) ?? code) }
+    try { return code === 'MK' ? ({ sl: 'Makedonija', en: 'Macedonia', sr: 'Makedonija', mk: 'Македонија' }[language]) : (new Intl.DisplayNames([locale(language)], { type: 'region' }).of(code) ?? code) }
     catch { return code }
   }
 
   return <section className="profile-page">
     <h1>{t.title}</h1>
-    {!userId ? <div className="profile-card profile-guest"><p>{t.guest}</p><button className="profile-primary" type="button" onClick={onRequireLogin}>{t.login}</button></div>
+    {!userId ? <div className="profile-card profile-guest">
+      <div className="profile-language-row"><span>{t.language}</span>{languageControl}</div>
+      <p>{t.guest}</p><button className="profile-primary" type="button" onClick={onRequireLogin}>{t.login}</button></div>
       : loading ? <p role="status">{t.loading}</p>
-        : !profile ? <div className="profile-card"><p role="alert">{error || t.updateError}</p><button className="profile-primary" type="button" onClick={() => { setLoading(true); setRevision(value => value + 1) }}>{t.retry}</button></div>
+        : !profile ? <div className="profile-card"><p role="alert">{t.updateError}</p><button className="profile-primary" type="button" onClick={() => { setLoading(true); setRevision(value => value + 1) }}>{t.retry}</button></div>
           : <div className="profile-card profile-card--details">
             <div className="profile-language-row"><span>{t.language}</span>{languageControl}</div>
             {detailRow('name', t.name, profile.puno_ime ?? '')}

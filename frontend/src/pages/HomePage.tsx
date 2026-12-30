@@ -1,3 +1,5 @@
+import LanguagePicker from '../components/LanguagePicker'
+import type { Language } from '../language'
 import { reportFailure } from '../lib/diagnostics'
 import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from 'react'
 import { notices } from '../services/details'
@@ -11,40 +13,22 @@ const ProcessPage = lazy(() => import('./ProcessPage'))
 const DocumentsPage = lazy(() => import('./DocumentsPage'))
 
 type AccessMode = 'guest' | 'authenticated'
-type Language = 'sl' | 'en' | 'sr' | 'mk' | 'bs' | 'cnr'
 type Section = 'home' | 'my' | 'assistant' | 'notifications' | 'process' | 'documents' | 'profile'
 type ProcessIconType = 'permit' | 'renewal' | 'bank'
 type Props = {
+  language: Language
+  onLanguageChange: (language: Language) => void
   access: AccessMode
   onRequireLogin: () => void
   onSignOut: () => void
 }
-
-const languages: { code: Language; label: string; short: string; emoji: string }[] = [
-  { code: 'sl', label: 'Slovenščina', short: 'SL', emoji: '🇸🇮' },
-  { code: 'en', label: 'English', short: 'EN', emoji: '🌐' },
-  { code: 'sr', label: 'Srpski', short: 'SR', emoji: '🇷🇸' },
-  { code: 'mk', label: 'Македонски', short: 'MK', emoji: '🇲🇰' },
-  { code: 'bs', label: 'Bosanski', short: 'BS', emoji: '🇧🇦' },
-  { code: 'cnr', label: 'Crnogorski', short: 'CG', emoji: '🇲🇪' },
-]
 
 const labels = {
   sl: {choose: 'Izberite postopek', subtitle: 'Izberite, pri katerem postopku potrebujete pomoč.', home: 'Domov', my: 'Moji postopki', ai: 'AI asistent', notices: 'Obvestila', profile: 'Profil', guest: 'Gost', login: 'Prijava', logout: 'Odjava', chooseLanguage: 'Izberite jezik', noStarted: 'Trenutno nimate začetih postopkov.', mustLogin: 'Za ogled svojih postopkov se morate prijaviti.', mustLoginNotices: 'Za ogled obvestil se morate prijaviti.', demo: 'Demo podatki', introProcess: 'Koraki izbranega postopka bodo prikazani tukaj, ko jih povežemo z bazo.', noNotices: 'Trenutno nimate novih obvestil.', aiSoon: 'Pogovor z AI asistentom bomo povezali s storitvijo ekipe.', back: 'Nazaj', loading: 'Nalaganje postopkov ...', retry: 'Poskusi znova', processError: 'Seznama trenutno ni mogoče naložiti.', soon: 'V pripravi', mySubtitle: 'Pregled vaših začetih postopkov', noticesTitle: 'Vaša obvestila', aiTitle: 'AI asistent', profileLabel: 'Uporabniški profil', app: 'Auslender SI' },
   en: {choose: 'Choose a procedure', subtitle: 'Choose the procedure you need help with.', home: 'Home', my: 'My procedures', ai: 'AI assistant', notices: 'Notifications', profile: 'Profile', guest: 'Guest', login: 'Log in', logout: 'Log out', chooseLanguage: 'Choose language', noStarted: 'You have not started any procedures yet.', mustLogin: 'Log in to see your procedures.', mustLoginNotices: 'Log in to see your notifications.', demo: 'Demo data', introProcess: 'The steps of this procedure will appear here when the database is connected.', noNotices: 'No new notifications.', aiSoon: 'We will connect this screen to the team AI service.', back: 'Back', loading: 'Loading procedures ...', retry: 'Try again', processError: 'Unable to load procedures.', soon: 'Coming soon', mySubtitle: 'Your started procedures', noticesTitle: 'Your notifications', aiTitle: 'AI assistant', profileLabel: 'User profile', app: 'Auslender SI' },
   sr: {choose: 'Izaberite postupak', subtitle: 'Izaberite postupak za koji vam je potrebna pomoć.', home: 'Početna', my: 'Moji postupci', ai: 'AI asistent', notices: 'Obaveštenja', profile: 'Profil', guest: 'Gost', login: 'Prijava', logout: 'Odjava', chooseLanguage: 'Izaberite jezik', noStarted: 'Još nemate započetih postupaka.', mustLogin: 'Prijavite se da vidite svoje postupke.', mustLoginNotices: 'Prijavite se da vidite obaveštenja.', demo: 'Test podaci', introProcess: 'Koraci ovog postupka biće prikazani kada povežemo bazu.', noNotices: 'Trenutno nemate novih obaveštenja.', aiSoon: 'Povezaćemo ovaj ekran sa AI servisom tima.', back: 'Nazad', loading: 'Učitavanje postupaka ...', retry: 'Pokušaj ponovo', processError: 'Nije moguće učitati postupke.', soon: 'U pripremi', mySubtitle: 'Pregled započetih postupaka', noticesTitle: 'Vaša obaveštenja', aiTitle: 'AI asistent', profileLabel: 'Korisnički profil', app: 'Auslender SI' },
   mk: {choose: 'Изберете постапка', subtitle: 'Изберете постапка за која ви треба помош.', home: 'Почетна', my: 'Мои постапки', ai: 'AI асистент', notices: 'Известувања', profile: 'Профил', guest: 'Гостин', login: 'Најава', logout: 'Одјава', chooseLanguage: 'Изберете јазик', noStarted: 'Сè уште немате започнати постапки.', mustLogin: 'Најавете се за да ги видите постапките.', mustLoginNotices: 'Најавете се за известувањата.', demo: 'Тест податоци', introProcess: 'Чекорите ќе се прикажат по поврзување со базата.', noNotices: 'Нема нови известувања.', aiSoon: 'Овој екран ќе го поврземе со AI сервисот.', back: 'Назад', loading: 'Се вчитуваат постапките ...', retry: 'Обиди се повторно', processError: 'Не може да се вчитаат постапките.', soon: 'Во подготовка', mySubtitle: 'Вашите започнати постапки', noticesTitle: 'Ваши известувања', aiTitle: 'AI асистент', profileLabel: 'Профил на корисник', app: 'Auslender SI' },
-  bs: {choose: 'Odaberite postupak', subtitle: 'Odaberite postupak za koji trebate pomoć.', home: 'Početna', my: 'Moji postupci', ai: 'AI asistent', notices: 'Obavijesti', profile: 'Profil', guest: 'Gost', login: 'Prijava', logout: 'Odjava', chooseLanguage: 'Odaberite jezik', noStarted: 'Još nemate započetih postupaka.', mustLogin: 'Prijavite se da vidite svoje postupke.', mustLoginNotices: 'Prijavite se da vidite obavijesti.', demo: 'Testni podaci', introProcess: 'Koraci će biti prikazani nakon povezivanja s bazom.', noNotices: 'Trenutno nemate novih obavijesti.', aiSoon: 'Povezat ćemo ovaj ekran s AI servisom.', back: 'Nazad', loading: 'Učitavanje postupaka ...', retry: 'Pokušaj ponovo', processError: 'Nije moguće učitati postupke.', soon: 'U pripremi', mySubtitle: 'Pregled započetih postupaka', noticesTitle: 'Vaše obavijesti', aiTitle: 'AI asistent', profileLabel: 'Korisnički profil', app: 'Auslender SI' },
-  cnr: {choose: 'Izaberite postupak', subtitle: 'Izaberite postupak za koji vam je potrebna pomoć.', home: 'Početna', my: 'Moji postupci', ai: 'AI asistent', notices: 'Obavještenja', profile: 'Profil', guest: 'Gost', login: 'Prijava', logout: 'Odjava', chooseLanguage: 'Izaberite jezik', noStarted: 'Još nemate započetih postupaka.', mustLogin: 'Prijavite se da vidite svoje postupke.', mustLoginNotices: 'Prijavite se da vidite obavještenja.', demo: 'Test podaci', introProcess: 'Koraci će se prikazati nakon povezivanja s bazom.', noNotices: 'Trenutno nemate novih obavještenja.', aiSoon: 'Povezaćemo ovaj ekran s AI servisom.', back: 'Nazad', loading: 'Učitavanje postupaka ...', retry: 'Pokušaj ponovo', processError: 'Nije moguće učitati postupke.', soon: 'U pripremi', mySubtitle: 'Pregled započetih postupaka', noticesTitle: 'Vaša obavještenja', aiTitle: 'AI asistent', profileLabel: 'Korisnički profil', app: 'Auslender SI' },
 } as const
-
-function getStoredLanguage(): Language {
-  try {
-    const value = localStorage.getItem('auslender.language')
-    if (languages.some((item) => item.code === value)) return value as Language
-  } catch { /* localStorage ni vedno na voljo */ }
-  return 'sl'
-}
 
 function Icon({ name, size = 23 }: { name: string; size?: number }) {
   const shapes: Record<string, ReactNode> = {
@@ -72,48 +56,6 @@ function MountainLogo() {
   )
 }
 
-function LanguageFlag({ language }: { language: Language }) {
-  // SVG znaki se enako prikažejo tudi na Windows (brez manjkajočih emoji zastavic).
-  const stripes = language === 'sl' ? ['#fff', '#1354a6', '#e73549'] : ['#e42335', '#164f9c', '#fff']
-  if (language === 'sl' || language === 'sr') {
-    return <svg className="home-flag" viewBox="0 0 30 30" aria-hidden="true">
-      {stripes.map((color, i) => <rect x="0" y={i * 10} width="30" height="10" fill={color} key={i} />)}
-      <path d="M9 9h12v10l-6 4-6-4z" fill={language === 'sl' ? '#fff' : '#f7cb59'} stroke="#bfc6ce" strokeWidth=".6" />
-      <path d="m11 14 3-3 2 2 2-2 2 3M11 17h8" stroke="#21549a" strokeWidth="1.2" fill="none" />
-    </svg>
-  }
-  if (language === 'mk') return <svg className="home-flag" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" fill="#d22630" />{Array.from({ length: 8 }, (_, i) => <path key={i} d="M14 0h2l.8 12h-3.6z" fill="#f8d246" transform={`rotate(${i * 45} 15 15)`} />)}<circle cx="15" cy="15" r="5" fill="#f8d246" /></svg>
-  if (language === 'bs') return <svg className="home-flag" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" fill="#173a83" /><path d="M7 0H25V27Z" fill="#f9d229" />{Array.from({ length: 5 }, (_, i) => <circle key={i} cx={5.5 + i * 3.4} cy={5 + i * 4} r="1.1" fill="white" />)}</svg>
-  if (language === 'cnr') return <svg className="home-flag" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" fill="#c72136" /><rect x="2" y="2" width="26" height="26" fill="none" stroke="#ebc45b" strokeWidth="2.6" /><path d="m15 8 2 3 4-1-2 4 2 4-5-1-1 4-1-4-5 1 2-4-2-4 4 1Z" fill="#edc45a" /></svg>
-  return <svg className="home-flag" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="15" fill="#235c94" /><g stroke="white" strokeWidth="1.5" fill="none"><circle cx="15" cy="15" r="10" /><path d="M5 15h20M15 5v20M8 9h14M8 21h14" /></g></svg>
-}
-
-function LanguagePicker({ language, onSelect, label }: { language: Language; onSelect: (lang: Language) => void; label: string }) {
-  const [open, setOpen] = useState(false)
-  const wrapper = useRef<HTMLDivElement>(null)
-  const selected = languages.find((item) => item.code === language) ?? languages[0]
-
-  useEffect(() => {
-    if (!open) return
-    const onOutside = (event: PointerEvent) => { if (!wrapper.current?.contains(event.target as Node)) setOpen(false) }
-    const onKey = (event: KeyboardEvent) => { if (event.key === 'Escape') setOpen(false) }
-    document.addEventListener('pointerdown', onOutside)
-    document.addEventListener('keydown', onKey)
-    return () => { document.removeEventListener('pointerdown', onOutside); document.removeEventListener('keydown', onKey) }
-  }, [open])
-
-  return <div className="home-lang-wrap" ref={wrapper}>
-    <button className="auth-language-trigger home-lang-trigger" type="button" aria-label={`${label}: ${selected.label}`} aria-expanded={open} aria-haspopup="menu" onClick={() => setOpen(!open)}>
-      <LanguageFlag language={language} /><span>{selected.short}</span><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="m3 6 5 5 5-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg>
-    </button>
-    {open && <div className="auth-language-menu home-language-menu" role="menu" aria-label={label}>
-      {languages.map((item) => <button key={item.code} type="button" role="menuitemradio" aria-checked={language === item.code} className={`auth-language-option${language === item.code ? ' auth-language-option-active' : ''}`} onClick={() => { onSelect(item.code); setOpen(false) }}>
-        <LanguageFlag language={item.code} /><span className="auth-language-option-name">{item.label}</span><span className="auth-language-option-short">{item.short}</span>
-      </button>)}
-    </div>}
-  </div>
-}
-
 function typeForProcess(proces: Proces, index: number): ProcessIconType {
   const slug = proces.slug.toLowerCase()
   if (slug.includes('banc') || slug.includes('bank')) return 'bank'
@@ -122,14 +64,13 @@ function typeForProcess(proces: Proces, index: number): ProcessIconType {
   return (['permit', 'renewal', 'bank'] as const)[index % 3]
 }
 
-export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
+export default function HomePage({ language, onLanguageChange, access, onRequireLogin, onSignOut }: Props) {
   const [section, setSection] = useState<Section>('home')
   const mainScrollRef = useRef<HTMLDivElement>(null)
   const [selectedProcess, setSelectedProcess] = useState<Proces | null>(null)
   const [processOrigin, setProcessOrigin] = useState<'home' | 'my'>('home')
   const [processes, setProcesses] = useState<Proces[]>([])
   const [busy, setBusy] = useState(true)
-  const [language, setLanguage] = useState<Language>(getStoredLanguage)
   const [displayName, setDisplayName] = useState('')
   const firstName = displayName.trim().split(/\s+/)[0]
   const [userId, setUserId] = useState<string | null>(null)
@@ -215,11 +156,6 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
     return details.length ? details.map(item => <p key={item.id}>{item.title}</p>) : <p>{empty}</p>
   }
 
-  function chooseLanguage(next: Language) {
-    setLanguage(next)
-    try { localStorage.setItem('auslender.language', next) } catch { /* Opcionalno. */ }
-  }
-
   function openSection(next: Section) {
     setDetails([])
     setDetailLoading(true)
@@ -243,7 +179,7 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
     })}</div>
   }
 
-  return <main className="home-page" lang={language === 'cnr' ? 'sr' : language}>
+  return <main className="home-page">
     <div className={`home-shell${section === 'process' || section === 'documents' ? ' home-shell--process' : ''}`}>
       <header className="home-header">
         <svg className="home-header-shape" viewBox="0 0 430 185" preserveAspectRatio="none" aria-hidden="true">
@@ -282,7 +218,7 @@ export default function HomePage({ access, onRequireLogin, onSignOut }: Props) {
 
         {section === 'profile' && <ProfilePage
           language={language}
-          languageControl={<LanguagePicker language={language} onSelect={chooseLanguage} label={text.chooseLanguage} />}
+          languageControl={<LanguagePicker language={language} onChange={onLanguageChange} label={text.chooseLanguage} />}
           userId={access === 'authenticated' ? userId : null}
           onRequireLogin={onRequireLogin}
           onSignOut={onSignOut}
