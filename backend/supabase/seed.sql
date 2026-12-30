@@ -10055,3 +10055,1147 @@ begin
     end loop;
 end
 $import$;
+
+-- Guide: tecaj_slovenscine_zip
+-- Imports one validated guide atomically. Generated seed data comes from process.json and Markdown.
+-- Used by the AuslenderSI Python importer and local Supabase initialization.
+do $import$
+declare
+    content jsonb := '{
+  "koda": "tecaj_slovenscine_zip",
+  "ciljna_skupina": "NON_EU",
+  "drzava_koda": null,
+  "documents": {
+    "zip-application-form": {
+      "id": "6e86dc06-14ce-5bf0-8363-6e5222128a26",
+      "naziv": {
+        "sr": "Zahtev za ZIP – Priloga 1",
+        "en": "ZIP application form – Priloga 1",
+        "sl": "Zahtevek za ZIP – Priloga 1"
+      },
+      "kratek_opis": {
+        "sr": "Preuzmi zvanični obrazac i zaokruži tačku 1.",
+        "en": "Download the official form and circle option 1.",
+        "sl": "Prenesi uradni obrazec in obkroži točko 1."
+      },
+      "podroben_opis": {
+        "sr": "Popuni podatke i potpiši zahtev pre predaje upravnoj enoti.",
+        "_meta": {
+          "slug": "zip-application-form",
+          "type": "obrazac"
+        },
+        "en": "Fill in your details and sign the form before submitting it to the administrative unit.",
+        "sl": "Izpolni podatke in podpiši zahtevek pred oddajo upravni enoti."
+      },
+      "pristojna_ustanova": {
+        "sr": "Upravna enota",
+        "en": "Administrative unit",
+        "sl": "Upravna enota"
+      },
+      "obrazec_url": "https://pisrs.si/api/datoteke/integracije/358438243",
+      "polozaj_na_seznamu": 1
+    },
+    "passport": {
+      "id": "3a80059b-4c17-5be4-b9e4-cfdba6774d6d",
+      "naziv": {
+        "sr": "Važeći pasoš",
+        "en": "Valid passport",
+        "sl": "Veljaven potni list"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi važeći pasoš.",
+        "en": "Prepare a valid passport.",
+        "sl": "Pripravi veljaven potni list."
+      },
+      "podroben_opis": {
+        "sr": "Ako ti treba novi pasoš, obrati se nadležnom organu svoje države. Način predaje i posebne uslove važenja proveri u uputstvu za korak.",
+        "_meta": {
+          "slug": "passport",
+          "type": "licni_dokument"
+        },
+        "en": "If you need a new passport, contact the competent authority in your country. Check the instructions for this step for submission details and any special validity requirements.",
+        "sl": "Če potrebuješ nov potni list, se obrni na pristojni organ svoje države. Način oddaje in posebne pogoje veljavnosti preveri v navodilih za korak."
+      },
+      "pristojna_ustanova": {
+        "sr": "Organ tvoje države zadužen za izdavanje pasoša",
+        "en": "The authority in your country responsible for issuing passports",
+        "sl": "Organ tvoje države, pristojen za izdajo potnih listov"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 2
+    },
+    "zip-eligibility-certificate": {
+      "id": "a254b6a1-b139-5e4b-8afe-310f12407f77",
+      "naziv": {
+        "sr": "Potvrda o ispunjenosti uslova za ZIP",
+        "en": "ZIP eligibility certificate",
+        "sl": "Potrdilo o izpolnjevanju pogojev za ZIP"
+      },
+      "kratek_opis": {
+        "sr": "Dobijaš je od upravne enote ako ispunjavaš uslove.",
+        "en": "The administrative unit issues this if you meet the conditions.",
+        "sl": "Če izpolnjuješ pogoje, ti jo izda upravna enota."
+      },
+      "podroben_opis": {
+        "sr": "Predaj potvrdu izvođaču za upis i sačuvaj je za prvo besplatno polaganje.",
+        "_meta": {
+          "slug": "zip-eligibility-certificate",
+          "type": "potvrda"
+        },
+        "en": "Submit the certificate when enrolling and keep it for your first free exam attempt.",
+        "sl": "Potrdilo oddaj izvajalcu za vpis in ga shrani za prvi brezplačni preizkus."
+      },
+      "pristojna_ustanova": {
+        "sr": "Upravna enota",
+        "en": "Administrative unit",
+        "sl": "Upravna enota"
+      },
+      "obrazec_url": null
+    },
+    "zip-enrolment-confirmation": {
+      "id": "2eb29055-0364-5e02-bf46-31fc10f02c5a",
+      "naziv": {
+        "sr": "Potvrda o upisu na ZIP",
+        "en": "ZIP enrolment confirmation",
+        "sl": "Potrdilo o vpisu v program ZIP"
+      },
+      "kratek_opis": {
+        "sr": "Dobijaš je od izvođača pri upisu.",
+        "en": "The provider gives you this when you enrol.",
+        "sl": "Ob vpisu ti jo izda izvajalec."
+      },
+      "podroben_opis": {
+        "sr": "Sačuvaj Potrdilo o vpisu nakon predaje potvrde upravne enote.",
+        "_meta": {
+          "slug": "zip-enrolment-confirmation",
+          "type": "potvrda"
+        },
+        "en": "Keep the Potrdilo o vpisu after submitting the administrative unit''s certificate.",
+        "sl": "Po oddaji potrdila upravne enote shrani Potrdilo o vpisu."
+      },
+      "pristojna_ustanova": {
+        "sr": "Ovlašćeni izvođač ZIP-a",
+        "en": "Authorised ZIP provider",
+        "sl": "Pooblaščeni izvajalec ZIP"
+      },
+      "obrazec_url": null
+    },
+    "zip-completion-certificate": {
+      "id": "361a6482-0351-5190-8807-d94b125b487f",
+      "naziv": {
+        "sr": "Potvrda o završenom pohađanju ZIP-a",
+        "en": "ZIP course completion certificate",
+        "sl": "Potrdilo o zaključeni udeležbi v programu ZIP"
+      },
+      "kratek_opis": {
+        "sr": "Dobijaš je od izvođača po završetku programa.",
+        "en": "The provider issues this when you complete the programme.",
+        "sl": "Po zaključku programa ti jo izda izvajalec."
+      },
+      "podroben_opis": {
+        "sr": "Ako želiš prvo besplatno polaganje nakon kursa, potrebna ti je i ova potvrda. Rok za izlazak na ispit je godinu dana od njenog izdavanja.",
+        "_meta": {
+          "slug": "zip-completion-certificate",
+          "type": "potvrda"
+        },
+        "en": "You also need this certificate for your first free exam after the course. Take the exam within one year of its issue date.",
+        "sl": "Če želiš po tečaju prvi brezplačni preizkus, potrebuješ tudi to potrdilo. Izpita se moraš udeležiti v enem letu od izdaje potrdila."
+      },
+      "pristojna_ustanova": {
+        "sr": "Ovlašćeni izvođač ZIP-a",
+        "en": "Authorised ZIP provider",
+        "sl": "Pooblaščeni izvajalec ZIP"
+      },
+      "obrazec_url": null
+    },
+    "slovenian-exam-certificate": {
+      "id": "25369739-34d5-5942-9d51-99054cb6c50f",
+      "naziv": {
+        "sr": "Uverenje o znanju slovenačkog jezika",
+        "en": "Slovenian language exam certificate",
+        "sl": "Spričevalo o znanju slovenskega jezika"
+      },
+      "kratek_opis": {
+        "sr": "Dobijaš ga nakon položenog ispita.",
+        "en": "You receive this after passing the exam.",
+        "sl": "Dobiš ga po uspešno opravljenem izpitu."
+      },
+      "podroben_opis": {
+        "sr": "Sačuvaj uverenje (spričevalo). Na njemu je naveden nivo ispita koji si položio.",
+        "_meta": {
+          "slug": "slovenian-exam-certificate",
+          "type": "potvrda"
+        },
+        "en": "Keep the spričevalo. It records the level of the exam you passed.",
+        "sl": "Shrani spričevalo, na katerem je zapisana raven opravljenega izpita."
+      },
+      "pristojna_ustanova": {
+        "sr": "Ovlašćeni izvođač ispita",
+        "en": "Authorised exam provider",
+        "sl": "Pooblaščeni izvajalec preizkusa"
+      },
+      "obrazec_url": null
+    }
+  },
+  "naziv": {
+    "sr": "Kurs slovenačkog ZIP za 22,60 € (oko 6 meseci)",
+    "en": "ZIP Slovenian course for €22.60 (around 6 months)",
+    "sl": "Tečaj slovenščine ZIP za 22,60 € (približno 6 mesecev)"
+  },
+  "opis": {
+    "sr": "Za potvrdu za upis plaćaš upravnu taksu od 22,60 €. Program pokriva 180 školskih časova nastave i obavezni materijal. Prevoz i dodatni pribor plaćaš sam.",
+    "_meta": {
+      "target": "NON_EU",
+      "status": "published"
+    },
+    "en": "The enrolment certificate costs €22.60 in administrative fees. The programme covers 180 teaching hours and required materials. You pay for travel and any extra supplies.",
+    "sl": "Za potrdilo za vpis plačaš upravno takso 22,60 €. Program krije 180 pedagoških ur pouka in obvezno gradivo. Prevoz in dodatne pripomočke plačaš sam."
+  },
+  "vrstni_red": 10,
+  "steps": [
+    {
+      "id": "253ecf13-09cf-5ce9-a827-ae07d2c8011d",
+      "vrstni_red": 1,
+      "naziv": {
+        "sr": "Proveri da li imaš pravo na ZIP",
+        "en": "Check if you qualify for ZIP",
+        "sl": "Preveri, ali izpolnjuješ pogoje za ZIP"
+      },
+      "opis": {
+        "sr": "## Ko može da se prijavi?\n\n- Ako si državljanin zemlje van EU, EEP i Švajcarske, proveri da li imaš jedan od sledećih statusa u Sloveniji.\n- Imaš dozvolu za stalni boravak ili dozvolu za privremeni boravak izdatu na najmanje godinu dana. Gleda se period na koji je dozvola izdata.\n- Imaš dozvolu kao član porodice slovenačkog državljanina ili državljanina EU. Za ovaj slučaj nema uslova da dozvola važi najmanje godinu dana.\n- Imaš priznatu privremenu zaštitu.\n\n## Kada ne ispunjavaš uslove?\n\n- Pravo nemaš ako si u Sloveniji završio neki nivo školovanja na slovenačkom ili si trenutno upisan u redovni obrazovni program koji se u Sloveniji izvodi na slovenačkom.\n- Ako studiraš na engleskom, proveri ostale uslove. Redovne studije na slovenačkom isključuju pravo na ZIP.\n- Pravo nemaš ni ako već imaš potvrdu o položenom slovenačkom na osnovnom ili višem nivou ili si već iskoristio pravo na ZIP.",
+        "_meta": {
+          "slug": "check-zip-eligibility",
+          "summary": {
+            "sr": "Proveri državljanstvo, boravišni status i uslove koji se odnose na školovanje i znanje jezika.",
+            "en": "Check your nationality, residence status, education and language qualifications.",
+            "sl": "Preveri državljanstvo, status prebivanja in pogoje glede šolanja in znanja jezika."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "Infotujci – Tečaj slovenskega jezika (ZIP)",
+              "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/slovenski-jezik/tecaj-slovenskega-jezika-zacetna-integracija-priseljencev-zip/"
+            },
+            {
+              "title": "Uradni list – Zakon o tujcih (106. člen)",
+              "url": "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2025-01-1891"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Ko može da se prijavi?",
+                "markdown": "- Ako si državljanin zemlje van EU, EEP i Švajcarske, proveri da li imaš jedan od sledećih statusa u Sloveniji.\n- Imaš dozvolu za stalni boravak ili dozvolu za privremeni boravak izdatu na najmanje godinu dana. Gleda se period na koji je dozvola izdata.\n- Imaš dozvolu kao član porodice slovenačkog državljanina ili državljanina EU. Za ovaj slučaj nema uslova da dozvola važi najmanje godinu dana.\n- Imaš priznatu privremenu zaštitu.",
+                "type": "eligibility",
+                "items": [
+                  "Ako si državljanin zemlje van EU, EEP i Švajcarske, proveri da li imaš jedan od sledećih statusa u Sloveniji.",
+                  "Imaš dozvolu za stalni boravak ili dozvolu za privremeni boravak izdatu na najmanje godinu dana. Gleda se period na koji je dozvola izdata.",
+                  "Imaš dozvolu kao član porodice slovenačkog državljanina ili državljanina EU. Za ovaj slučaj nema uslova da dozvola važi najmanje godinu dana.",
+                  "Imaš priznatu privremenu zaštitu."
+                ]
+              },
+              {
+                "title": "Kada ne ispunjavaš uslove?",
+                "markdown": "- Pravo nemaš ako si u Sloveniji završio neki nivo školovanja na slovenačkom ili si trenutno upisan u redovni obrazovni program koji se u Sloveniji izvodi na slovenačkom.\n- Ako studiraš na engleskom, proveri ostale uslove. Redovne studije na slovenačkom isključuju pravo na ZIP.\n- Pravo nemaš ni ako već imaš potvrdu o položenom slovenačkom na osnovnom ili višem nivou ili si već iskoristio pravo na ZIP.",
+                "type": "warning",
+                "items": [
+                  "Pravo nemaš ako si u Sloveniji završio neki nivo školovanja na slovenačkom ili si trenutno upisan u redovni obrazovni program koji se u Sloveniji izvodi na slovenačkom.",
+                  "Ako studiraš na engleskom, proveri ostale uslove. Redovne studije na slovenačkom isključuju pravo na ZIP.",
+                  "Pravo nemaš ni ako već imaš potvrdu o položenom slovenačkom na osnovnom ili višem nivou ili si već iskoristio pravo na ZIP."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "Who can apply?",
+                "markdown": "- If you are a national of a country outside the EU, EEA and Switzerland, check whether you have one of the following statuses in Slovenia.\n- You have a permanent residence permit or a temporary residence permit issued for at least one year. Check the period the permit was issued for.\n- You hold a residence permit as the family member of a Slovenian or EU citizen. The one-year minimum permit validity does not apply in this case.\n- You have been granted temporary protection.",
+                "type": "eligibility",
+                "items": [
+                  "If you are a national of a country outside the EU, EEA and Switzerland, check whether you have one of the following statuses in Slovenia.",
+                  "You have a permanent residence permit or a temporary residence permit issued for at least one year. Check the period the permit was issued for.",
+                  "You hold a residence permit as the family member of a Slovenian or EU citizen. The one-year minimum permit validity does not apply in this case.",
+                  "You have been granted temporary protection."
+                ]
+              },
+              {
+                "title": "When are you ineligible?",
+                "markdown": "- You are ineligible if you completed any level of education in Slovenian in Slovenia or are currently enrolled in a regular education programme taught in Slovenian in Slovenia.\n- If you study in English, check the other conditions. Regular studies taught in Slovenian rule out eligibility for ZIP.\n- You are also ineligible if you already hold a certificate for passing a Slovenian exam at basic level or higher, or have already used your entitlement to ZIP.",
+                "type": "warning",
+                "items": [
+                  "You are ineligible if you completed any level of education in Slovenian in Slovenia or are currently enrolled in a regular education programme taught in Slovenian in Slovenia.",
+                  "If you study in English, check the other conditions. Regular studies taught in Slovenian rule out eligibility for ZIP.",
+                  "You are also ineligible if you already hold a certificate for passing a Slovenian exam at basic level or higher, or have already used your entitlement to ZIP."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kdo se lahko prijavi?",
+                "markdown": "- Če si državljan države zunaj EU, EGP in Švice, preveri, ali imaš v Sloveniji enega od naslednjih statusov.\n- Imaš dovoljenje za stalno prebivanje ali dovoljenje za začasno prebivanje, izdano za najmanj eno leto. Upošteva se obdobje, za katero je bilo dovoljenje izdano.\n- Imaš dovoljenje za prebivanje kot družinski član slovenskega državljana ali državljana EU. V tem primeru dovoljenju ni treba veljati najmanj eno leto.\n- Imaš priznano začasno zaščito.",
+                "type": "eligibility",
+                "items": [
+                  "Če si državljan države zunaj EU, EGP in Švice, preveri, ali imaš v Sloveniji enega od naslednjih statusov.",
+                  "Imaš dovoljenje za stalno prebivanje ali dovoljenje za začasno prebivanje, izdano za najmanj eno leto. Upošteva se obdobje, za katero je bilo dovoljenje izdano.",
+                  "Imaš dovoljenje za prebivanje kot družinski član slovenskega državljana ali državljana EU. V tem primeru dovoljenju ni treba veljati najmanj eno leto.",
+                  "Imaš priznano začasno zaščito."
+                ]
+              },
+              {
+                "title": "Kdaj ne izpolnjuješ pogojev?",
+                "markdown": "- Do programa nisi upravičen, če si v Sloveniji končal katerokoli stopnjo šolanja v slovenščini ali si trenutno vpisan v redni izobraževalni program, ki v Sloveniji poteka v slovenščini.\n- Če študiraš v angleščini, preveri še ostale pogoje. Redni študij v slovenščini izključuje pravico do programa ZIP.\n- Prav tako nisi upravičen, če že imaš potrdilo o opravljenem izpitu iz slovenščine na osnovni ali višji ravni ali si že izkoristil pravico do programa ZIP.",
+                "type": "warning",
+                "items": [
+                  "Do programa nisi upravičen, če si v Sloveniji končal katerokoli stopnjo šolanja v slovenščini ali si trenutno vpisan v redni izobraževalni program, ki v Sloveniji poteka v slovenščini.",
+                  "Če študiraš v angleščini, preveri še ostale pogoje. Redni študij v slovenščini izključuje pravico do programa ZIP.",
+                  "Prav tako nisi upravičen, če že imaš potrdilo o opravljenem izpitu iz slovenščine na osnovni ali višji ravni ali si že izkoristil pravico do programa ZIP."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## Who can apply?\n\n- If you are a national of a country outside the EU, EEA and Switzerland, check whether you have one of the following statuses in Slovenia.\n- You have a permanent residence permit or a temporary residence permit issued for at least one year. Check the period the permit was issued for.\n- You hold a residence permit as the family member of a Slovenian or EU citizen. The one-year minimum permit validity does not apply in this case.\n- You have been granted temporary protection.\n\n## When are you ineligible?\n\n- You are ineligible if you completed any level of education in Slovenian in Slovenia or are currently enrolled in a regular education programme taught in Slovenian in Slovenia.\n- If you study in English, check the other conditions. Regular studies taught in Slovenian rule out eligibility for ZIP.\n- You are also ineligible if you already hold a certificate for passing a Slovenian exam at basic level or higher, or have already used your entitlement to ZIP.",
+        "sl": "## Kdo se lahko prijavi?\n\n- Če si državljan države zunaj EU, EGP in Švice, preveri, ali imaš v Sloveniji enega od naslednjih statusov.\n- Imaš dovoljenje za stalno prebivanje ali dovoljenje za začasno prebivanje, izdano za najmanj eno leto. Upošteva se obdobje, za katero je bilo dovoljenje izdano.\n- Imaš dovoljenje za prebivanje kot družinski član slovenskega državljana ali državljana EU. V tem primeru dovoljenju ni treba veljati najmanj eno leto.\n- Imaš priznano začasno zaščito.\n\n## Kdaj ne izpolnjuješ pogojev?\n\n- Do programa nisi upravičen, če si v Sloveniji končal katerokoli stopnjo šolanja v slovenščini ali si trenutno vpisan v redni izobraževalni program, ki v Sloveniji poteka v slovenščini.\n- Če študiraš v angleščini, preveri še ostale pogoje. Redni študij v slovenščini izključuje pravico do programa ZIP.\n- Prav tako nisi upravičen, če že imaš potrdilo o opravljenem izpitu iz slovenščine na osnovni ali višji ravni ali si že izkoristil pravico do programa ZIP."
+      },
+      "ciljna_skupina": "NON_EU"
+    },
+    {
+      "id": "d11c61a7-9de6-507d-b2ff-c197eb17d416",
+      "vrstni_red": 2,
+      "naziv": {
+        "sr": "Popuni obrazac za ZIP",
+        "en": "Complete the ZIP application form",
+        "sl": "Izpolni zahtevek za ZIP"
+      },
+      "opis": {
+        "sr": "## Kako da popuniš obrazac?\n\n- Ime – upiši ime kako je navedeno u pasošu.\n- Priimek – upiši prezime kako je navedeno u pasošu.\n- Datum rojstva – upiši datum rođenja.\n- Kraj in država rojstva – upiši mesto i državu rođenja.\n- Naslov prebivališča – upiši adresu prebivališta u Sloveniji.\n- Vrsta osebnega dokumenta – upiši vrstu isprave, na primer potni list.\n- Zahtevek oddajam za – zaokruži tačku 1 za ZIP (enotni program) i prvi besplatan ispit. Tačka 2 je za poseban neformalni program na nivou preživljavanja.\n- Izjavljam – pročitaj izjavu o školovanju i prethodnom ispitu i proveri da li ispunjavaš uslove pre potpisivanja.\n- Kraj in datum – upiši mesto i datum potpisivanja.\n- Podpis vlagatelja/-ice – potpiši zahtev.",
+        "_meta": {
+          "slug": "fill-zip-form",
+          "summary": {
+            "sr": "Preuzmi Priloga 1, zaokruži tačku 1 i potpiši zahtev.",
+            "en": "Download Priloga 1, circle option 1 and sign the application.",
+            "sl": "Prenesi obrazec Priloga 1, obkroži točko 1 in podpiši zahtevek."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "PISRS – Zahtevek (Priloga 1)",
+              "url": "https://pisrs.si/api/datoteke/integracije/358438243"
+            },
+            {
+              "title": "Infotujci – Tečaj slovenskega jezika (ZIP)",
+              "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/slovenski-jezik/tecaj-slovenskega-jezika-zacetna-integracija-priseljencev-zip/"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "zip-application-form",
+              "roles": [
+                "potreban",
+                "za_preuzimanje"
+              ],
+              "requirement": "required",
+              "condition": null
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Kako da popuniš obrazac?",
+                "markdown": "- Ime – upiši ime kako je navedeno u pasošu.\n- Priimek – upiši prezime kako je navedeno u pasošu.\n- Datum rojstva – upiši datum rođenja.\n- Kraj in država rojstva – upiši mesto i državu rođenja.\n- Naslov prebivališča – upiši adresu prebivališta u Sloveniji.\n- Vrsta osebnega dokumenta – upiši vrstu isprave, na primer potni list.\n- Zahtevek oddajam za – zaokruži tačku 1 za ZIP (enotni program) i prvi besplatan ispit. Tačka 2 je za poseban neformalni program na nivou preživljavanja.\n- Izjavljam – pročitaj izjavu o školovanju i prethodnom ispitu i proveri da li ispunjavaš uslove pre potpisivanja.\n- Kraj in datum – upiši mesto i datum potpisivanja.\n- Podpis vlagatelja/-ice – potpiši zahtev.",
+                "type": "actions",
+                "items": [
+                  "Ime – upiši ime kako je navedeno u pasošu.",
+                  "Priimek – upiši prezime kako je navedeno u pasošu.",
+                  "Datum rojstva – upiši datum rođenja.",
+                  "Kraj in država rojstva – upiši mesto i državu rođenja.",
+                  "Naslov prebivališča – upiši adresu prebivališta u Sloveniji.",
+                  "Vrsta osebnega dokumenta – upiši vrstu isprave, na primer potni list.",
+                  "Zahtevek oddajam za – zaokruži tačku 1 za ZIP (enotni program) i prvi besplatan ispit. Tačka 2 je za poseban neformalni program na nivou preživljavanja.",
+                  "Izjavljam – pročitaj izjavu o školovanju i prethodnom ispitu i proveri da li ispunjavaš uslove pre potpisivanja.",
+                  "Kraj in datum – upiši mesto i datum potpisivanja.",
+                  "Podpis vlagatelja/-ice – potpiši zahtev."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "How do you fill in the form?",
+                "markdown": "- Ime – enter your given name as it appears in your passport.\n- Priimek – enter your surname as it appears in your passport.\n- Datum rojstva – enter your date of birth.\n- Kraj in država rojstva – enter your place and country of birth.\n- Naslov prebivališča – enter your residential address in Slovenia.\n- Vrsta osebnega dokumenta – enter your document type, for example potni list for a passport.\n- Zahtevek oddajam za – circle option 1 for ZIP (enotni program) and the first free exam. Option 2 is for the separate informal course at survival level.\n- Izjavljam – read the declaration about schooling and previous exams, and check that you meet the conditions before signing.\n- Kraj in datum – enter the place and date of signing.\n- Podpis vlagatelja/-ice – sign the application.",
+                "type": "actions",
+                "items": [
+                  "Ime – enter your given name as it appears in your passport.",
+                  "Priimek – enter your surname as it appears in your passport.",
+                  "Datum rojstva – enter your date of birth.",
+                  "Kraj in država rojstva – enter your place and country of birth.",
+                  "Naslov prebivališča – enter your residential address in Slovenia.",
+                  "Vrsta osebnega dokumenta – enter your document type, for example potni list for a passport.",
+                  "Zahtevek oddajam za – circle option 1 for ZIP (enotni program) and the first free exam. Option 2 is for the separate informal course at survival level.",
+                  "Izjavljam – read the declaration about schooling and previous exams, and check that you meet the conditions before signing.",
+                  "Kraj in datum – enter the place and date of signing.",
+                  "Podpis vlagatelja/-ice – sign the application."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kako izpolniš obrazec?",
+                "markdown": "- Ime – vpiši ime, kot je navedeno v potnem listu.\n- Priimek – vpiši priimek, kot je naveden v potnem listu.\n- Datum rojstva – vpiši datum rojstva.\n- Kraj in država rojstva – vpiši kraj in državo rojstva.\n- Naslov prebivališča – vpiši naslov prebivališča v Sloveniji.\n- Vrsta osebnega dokumenta – vpiši vrsto dokumenta, na primer potni list.\n- Zahtevek oddajam za – obkroži točko 1 za ZIP (enotni program) in prvi brezplačni preizkus. Točka 2 je namenjena neformalnemu programu na preživetveni ravni.\n- Izjavljam – preberi izjavo o šolanju in predhodnem izpitu ter pred podpisom preveri, ali izpolnjuješ pogoje.\n- Kraj in datum – vpiši kraj in datum podpisa.\n- Podpis vlagatelja/-ice – podpiši zahtevek.",
+                "type": "actions",
+                "items": [
+                  "Ime – vpiši ime, kot je navedeno v potnem listu.",
+                  "Priimek – vpiši priimek, kot je naveden v potnem listu.",
+                  "Datum rojstva – vpiši datum rojstva.",
+                  "Kraj in država rojstva – vpiši kraj in državo rojstva.",
+                  "Naslov prebivališča – vpiši naslov prebivališča v Sloveniji.",
+                  "Vrsta osebnega dokumenta – vpiši vrsto dokumenta, na primer potni list.",
+                  "Zahtevek oddajam za – obkroži točko 1 za ZIP (enotni program) in prvi brezplačni preizkus. Točka 2 je namenjena neformalnemu programu na preživetveni ravni.",
+                  "Izjavljam – preberi izjavo o šolanju in predhodnem izpitu ter pred podpisom preveri, ali izpolnjuješ pogoje.",
+                  "Kraj in datum – vpiši kraj in datum podpisa.",
+                  "Podpis vlagatelja/-ice – podpiši zahtevek."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## How do you fill in the form?\n\n- Ime – enter your given name as it appears in your passport.\n- Priimek – enter your surname as it appears in your passport.\n- Datum rojstva – enter your date of birth.\n- Kraj in država rojstva – enter your place and country of birth.\n- Naslov prebivališča – enter your residential address in Slovenia.\n- Vrsta osebnega dokumenta – enter your document type, for example potni list for a passport.\n- Zahtevek oddajam za – circle option 1 for ZIP (enotni program) and the first free exam. Option 2 is for the separate informal course at survival level.\n- Izjavljam – read the declaration about schooling and previous exams, and check that you meet the conditions before signing.\n- Kraj in datum – enter the place and date of signing.\n- Podpis vlagatelja/-ice – sign the application.",
+        "sl": "## Kako izpolniš obrazec?\n\n- Ime – vpiši ime, kot je navedeno v potnem listu.\n- Priimek – vpiši priimek, kot je naveden v potnem listu.\n- Datum rojstva – vpiši datum rojstva.\n- Kraj in država rojstva – vpiši kraj in državo rojstva.\n- Naslov prebivališča – vpiši naslov prebivališča v Sloveniji.\n- Vrsta osebnega dokumenta – vpiši vrsto dokumenta, na primer potni list.\n- Zahtevek oddajam za – obkroži točko 1 za ZIP (enotni program) in prvi brezplačni preizkus. Točka 2 je namenjena neformalnemu programu na preživetveni ravni.\n- Izjavljam – preberi izjavo o šolanju in predhodnem izpitu ter pred podpisom preveri, ali izpolnjuješ pogoje.\n- Kraj in datum – vpiši kraj in datum podpisa.\n- Podpis vlagatelja/-ice – podpiši zahtevek."
+      },
+      "ciljna_skupina": "NON_EU"
+    },
+    {
+      "id": "7aed32db-733e-541b-9812-832de84550fb",
+      "vrstni_red": 3,
+      "naziv": {
+        "sr": "Predaj zahtev, plati 22,60 € i preuzmi potvrdu",
+        "en": "Submit the application, pay €22.60 and get your certificate",
+        "sl": "Oddaj zahtevek, plačaj 22,60 € in prevzemi potrdilo"
+      },
+      "opis": {
+        "sr": "## Kako predaješ zahtev?\n\n- Prema Infotujci, potpisan zahtev možeš predati bilo kojoj upravnoj enoti u Sloveniji lično, poštom ili mejlom. Na spisku upravnih enota pronađi adresu ili mejl izabrane enote.\n- Za ličnu predaju ponesi važeći pasoš za identifikaciju. Drži pri ruci dokument kojim možeš da proveriš svoj boravišni status ako enota zatraži podatke ili dopunu.\n\n## Koliko plaćaš?\n\n- Upravna taksa iznosi 22,60 € i plaća se pre izdavanja potvrde. Proveri način plaćanja kod enote kojoj predaješ zahtev.\n- Taksa je za potvrdu. Nastava i obavezni nastavni materijal su pokriveni programom.\n\n## Šta dobijaš?\n\n- Ako upravna enota utvrdi da ispunjavaš uslove, izdaje ti Potrdilo o izpolnjevanju pogojev. Sačuvaj potvrdu za upis i eventualni ispit.",
+        "_meta": {
+          "slug": "submit-zip-application",
+          "summary": {
+            "sr": "Pošalji potpisan zahtev upravnoj enoti. Za ličnu predaju ponesi važeći pasoš.",
+            "en": "Submit the signed application to an administrative unit. Bring a valid passport if applying in person.",
+            "sl": "Podpisani zahtevek pošlji upravni enoti. Za osebno oddajo prinesi veljaven potni list."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "Infotujci – Tečaj slovenskega jezika (ZIP)",
+              "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/slovenski-jezik/tecaj-slovenskega-jezika-zacetna-integracija-priseljencev-zip/"
+            },
+            {
+              "title": "GOV.SI – Upravne enote",
+              "url": "https://www.gov.si/drzavni-organi/upravne-enote/"
+            },
+            {
+              "title": "Uradni list – Uredba o zagotavljanju pomoči pri vključevanju tujcev",
+              "url": "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2024-01-0817"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "zip-application-form",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "required",
+              "condition": null
+            },
+            {
+              "slug": "passport",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ako zahtev predaješ lično, ponesi važeći pasoš za identifikaciju.",
+                "en": "Bring a valid passport for identification if you submit the application in person.",
+                "sl": "Če zahtevek oddaš osebno, prinesi veljaven potni list za identifikacijo."
+              }
+            },
+            {
+              "slug": "zip-eligibility-certificate",
+              "roles": [
+                "dobijate"
+              ],
+              "requirement": "required",
+              "condition": null
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Kako predaješ zahtev?",
+                "markdown": "- Prema Infotujci, potpisan zahtev možeš predati bilo kojoj upravnoj enoti u Sloveniji lično, poštom ili mejlom. Na spisku upravnih enota pronađi adresu ili mejl izabrane enote.\n- Za ličnu predaju ponesi važeći pasoš za identifikaciju. Drži pri ruci dokument kojim možeš da proveriš svoj boravišni status ako enota zatraži podatke ili dopunu.",
+                "type": "location",
+                "items": [
+                  "Prema Infotujci, potpisan zahtev možeš predati bilo kojoj upravnoj enoti u Sloveniji lično, poštom ili mejlom. Na spisku upravnih enota pronađi adresu ili mejl izabrane enote.",
+                  "Za ličnu predaju ponesi važeći pasoš za identifikaciju. Drži pri ruci dokument kojim možeš da proveriš svoj boravišni status ako enota zatraži podatke ili dopunu."
+                ]
+              },
+              {
+                "title": "Koliko plaćaš?",
+                "markdown": "- Upravna taksa iznosi 22,60 € i plaća se pre izdavanja potvrde. Proveri način plaćanja kod enote kojoj predaješ zahtev.\n- Taksa je za potvrdu. Nastava i obavezni nastavni materijal su pokriveni programom.",
+                "type": "fees",
+                "items": [
+                  "Upravna taksa iznosi 22,60 € i plaća se pre izdavanja potvrde. Proveri način plaćanja kod enote kojoj predaješ zahtev.",
+                  "Taksa je za potvrdu. Nastava i obavezni nastavni materijal su pokriveni programom."
+                ]
+              },
+              {
+                "title": "Šta dobijaš?",
+                "markdown": "- Ako upravna enota utvrdi da ispunjavaš uslove, izdaje ti Potrdilo o izpolnjevanju pogojev. Sačuvaj potvrdu za upis i eventualni ispit.",
+                "type": "result",
+                "items": [
+                  "Ako upravna enota utvrdi da ispunjavaš uslove, izdaje ti Potrdilo o izpolnjevanju pogojev. Sačuvaj potvrdu za upis i eventualni ispit."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "How do you submit the application?",
+                "markdown": "- According to Infotujci, you can submit the signed application to any Slovenian administrative unit in person, by post or by email. Find the address or email of the unit you choose in the official directory.\n- Bring a valid passport for identification if applying in person. Keep the document showing your residence status handy in case the unit requests information or further evidence.",
+                "type": "location",
+                "items": [
+                  "According to Infotujci, you can submit the signed application to any Slovenian administrative unit in person, by post or by email. Find the address or email of the unit you choose in the official directory.",
+                  "Bring a valid passport for identification if applying in person. Keep the document showing your residence status handy in case the unit requests information or further evidence."
+                ]
+              },
+              {
+                "title": "What do you pay?",
+                "markdown": "- The administrative fee is €22.60 and is payable before the certificate is issued. Check payment instructions with the unit handling your application.\n- The fee is for issuing the certificate. The programme covers tuition and required course materials.",
+                "type": "fees",
+                "items": [
+                  "The administrative fee is €22.60 and is payable before the certificate is issued. Check payment instructions with the unit handling your application.",
+                  "The fee is for issuing the certificate. The programme covers tuition and required course materials."
+                ]
+              },
+              {
+                "title": "What do you receive?",
+                "markdown": "- If the administrative unit confirms you qualify, it issues the Potrdilo o izpolnjevanju pogojev. Keep it for enrolment and for the exam if you decide to take it.",
+                "type": "result",
+                "items": [
+                  "If the administrative unit confirms you qualify, it issues the Potrdilo o izpolnjevanju pogojev. Keep it for enrolment and for the exam if you decide to take it."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kako oddaš zahtevek?",
+                "markdown": "- Po navodilih portala Infotujci lahko podpisani zahtevek oddaš na kateri koli upravni enoti v Sloveniji osebno, po pošti ali po e-pošti. Na seznamu upravnih enot poišči naslov ali e-naslov izbrane enote.\n- Za osebno oddajo prinesi veljaven potni list za identifikacijo. Pripravi tudi dokument, s katerim lahko preveriš svoj status prebivanja, če upravna enota zahteva podatke ali dopolnitev.",
+                "type": "location",
+                "items": [
+                  "Po navodilih portala Infotujci lahko podpisani zahtevek oddaš na kateri koli upravni enoti v Sloveniji osebno, po pošti ali po e-pošti. Na seznamu upravnih enot poišči naslov ali e-naslov izbrane enote.",
+                  "Za osebno oddajo prinesi veljaven potni list za identifikacijo. Pripravi tudi dokument, s katerim lahko preveriš svoj status prebivanja, če upravna enota zahteva podatke ali dopolnitev."
+                ]
+              },
+              {
+                "title": "Koliko plačaš?",
+                "markdown": "- Upravna taksa znaša 22,60 € in se plača pred izdajo potrdila. Način plačila preveri pri enoti, na kateri oddaš zahtevek.\n- Taksa je za potrdilo. Pouk in obvezno učno gradivo krije program.",
+                "type": "fees",
+                "items": [
+                  "Upravna taksa znaša 22,60 € in se plača pred izdajo potrdila. Način plačila preveri pri enoti, na kateri oddaš zahtevek.",
+                  "Taksa je za potrdilo. Pouk in obvezno učno gradivo krije program."
+                ]
+              },
+              {
+                "title": "Kaj dobiš?",
+                "markdown": "- Če upravna enota ugotovi, da izpolnjuješ pogoje, ti izda Potrdilo o izpolnjevanju pogojev. Shrani ga za vpis in morebitni izpit.",
+                "type": "result",
+                "items": [
+                  "Če upravna enota ugotovi, da izpolnjuješ pogoje, ti izda Potrdilo o izpolnjevanju pogojev. Shrani ga za vpis in morebitni izpit."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## How do you submit the application?\n\n- According to Infotujci, you can submit the signed application to any Slovenian administrative unit in person, by post or by email. Find the address or email of the unit you choose in the official directory.\n- Bring a valid passport for identification if applying in person. Keep the document showing your residence status handy in case the unit requests information or further evidence.\n\n## What do you pay?\n\n- The administrative fee is €22.60 and is payable before the certificate is issued. Check payment instructions with the unit handling your application.\n- The fee is for issuing the certificate. The programme covers tuition and required course materials.\n\n## What do you receive?\n\n- If the administrative unit confirms you qualify, it issues the Potrdilo o izpolnjevanju pogojev. Keep it for enrolment and for the exam if you decide to take it.",
+        "sl": "## Kako oddaš zahtevek?\n\n- Po navodilih portala Infotujci lahko podpisani zahtevek oddaš na kateri koli upravni enoti v Sloveniji osebno, po pošti ali po e-pošti. Na seznamu upravnih enot poišči naslov ali e-naslov izbrane enote.\n- Za osebno oddajo prinesi veljaven potni list za identifikacijo. Pripravi tudi dokument, s katerim lahko preveriš svoj status prebivanja, če upravna enota zahteva podatke ali dopolnitev.\n\n## Koliko plačaš?\n\n- Upravna taksa znaša 22,60 € in se plača pred izdajo potrdila. Način plačila preveri pri enoti, na kateri oddaš zahtevek.\n- Taksa je za potrdilo. Pouk in obvezno učno gradivo krije program.\n\n## Kaj dobiš?\n\n- Če upravna enota ugotovi, da izpolnjuješ pogoje, ti izda Potrdilo o izpolnjevanju pogojev. Shrani ga za vpis in morebitni izpit."
+      },
+      "ciljna_skupina": "NON_EU"
+    },
+    {
+      "id": "b2265d30-fc14-5c6a-a6a0-af46cc1c4146",
+      "vrstni_red": 4,
+      "naziv": {
+        "sr": "Pronađi izvođača i upiši se",
+        "en": "Find a ZIP provider and enrol",
+        "sl": "Poišči izvajalca in se vpiši"
+      },
+      "opis": {
+        "sr": "## Kako da se upišeš?\n\n- Na mapi Infotujci izaberi filter Začetna integracija priseljencev (ZIP) i pronađi ovlašćenog izvođača u mestu koje ti odgovara.\n- Pitaj kada kreće sledeća grupa i ima li mesta. Predaj Potrdilo o izpolnjevanju pogojev, preuzmi Potrdilo o vpisu i dogovori početno testiranje.\n\n## Mejl za izvođača\n\n- Zameni ime u uglastim zagradama i pošalji poruku izabranom izvođaču.\n- Zadeva: Prijava na tečaj slovenščine ZIP\n- Spoštovani, želim se prijaviti na tečaj slovenščine v okviru programa Začetna integracija priseljencev (ZIP). Potrdilo upravne enote o izpolnjevanju pogojev že imam. Kdaj se začne naslednja skupina, ali imate še prosta mesta in kako se lahko prijavim na uvodno testiranje? Hvala in lep pozdrav, [ime in priimek]",
+        "_meta": {
+          "slug": "enrol-with-zip-provider",
+          "summary": {
+            "sr": "Na zvaničnoj mapi izaberi ZIP izvođača, predaj mu potvrdu i dogovori početno testiranje.",
+            "en": "Choose a ZIP provider from the official map, hand over your certificate and arrange a placement test.",
+            "sl": "Na uradnem zemljevidu izberi izvajalca, mu oddaj potrdilo in se dogovori za uvodno testiranje."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "Infotujci – Zemljevid izvajalcev programov",
+              "url": "https://infotujci.si/brezplacni-tecaji-slovenskega-jezika/"
+            },
+            {
+              "title": "Infotujci – Tečaj slovenskega jezika (ZIP)",
+              "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/slovenski-jezik/tecaj-slovenskega-jezika-zacetna-integracija-priseljencev-zip/"
+            },
+            {
+              "title": "Uradni list – Uredba o zagotavljanju pomoči pri vključevanju tujcev",
+              "url": "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2024-01-0817"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "zip-eligibility-certificate",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "required",
+              "condition": null
+            },
+            {
+              "slug": "zip-enrolment-confirmation",
+              "roles": [
+                "dobijate"
+              ],
+              "requirement": "required",
+              "condition": null
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Kako da se upišeš?",
+                "markdown": "- Na mapi Infotujci izaberi filter Začetna integracija priseljencev (ZIP) i pronađi ovlašćenog izvođača u mestu koje ti odgovara.\n- Pitaj kada kreće sledeća grupa i ima li mesta. Predaj Potrdilo o izpolnjevanju pogojev, preuzmi Potrdilo o vpisu i dogovori početno testiranje.",
+                "type": "actions",
+                "items": [
+                  "Na mapi Infotujci izaberi filter Začetna integracija priseljencev (ZIP) i pronađi ovlašćenog izvođača u mestu koje ti odgovara.",
+                  "Pitaj kada kreće sledeća grupa i ima li mesta. Predaj Potrdilo o izpolnjevanju pogojev, preuzmi Potrdilo o vpisu i dogovori početno testiranje."
+                ]
+              },
+              {
+                "title": "Mejl za izvođača",
+                "markdown": "- Zameni ime u uglastim zagradama i pošalji poruku izabranom izvođaču.\n- Zadeva: Prijava na tečaj slovenščine ZIP\n- Spoštovani, želim se prijaviti na tečaj slovenščine v okviru programa Začetna integracija priseljencev (ZIP). Potrdilo upravne enote o izpolnjevanju pogojev že imam. Kdaj se začne naslednja skupina, ali imate še prosta mesta in kako se lahko prijavim na uvodno testiranje? Hvala in lep pozdrav, [ime in priimek]",
+                "type": "actions",
+                "items": [
+                  "Zameni ime u uglastim zagradama i pošalji poruku izabranom izvođaču.",
+                  "Zadeva: Prijava na tečaj slovenščine ZIP",
+                  "Spoštovani, želim se prijaviti na tečaj slovenščine v okviru programa Začetna integracija priseljencev (ZIP). Potrdilo upravne enote o izpolnjevanju pogojev že imam. Kdaj se začne naslednja skupina, ali imate še prosta mesta in kako se lahko prijavim na uvodno testiranje? Hvala in lep pozdrav, [ime in priimek]"
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "How do you enrol?",
+                "markdown": "- On the Infotujci map, select the Začetna integracija priseljencev (ZIP) filter and find an authorised provider in a location that works for you.\n- Ask when the next group starts and whether there are places available. Submit your Potrdilo o izpolnjevanju pogojev, collect the Potrdilo o vpisu and arrange a placement test.",
+                "type": "actions",
+                "items": [
+                  "On the Infotujci map, select the Začetna integracija priseljencev (ZIP) filter and find an authorised provider in a location that works for you.",
+                  "Ask when the next group starts and whether there are places available. Submit your Potrdilo o izpolnjevanju pogojev, collect the Potrdilo o vpisu and arrange a placement test."
+                ]
+              },
+              {
+                "title": "Email to the provider",
+                "markdown": "- Replace the name in square brackets and send the message to your chosen provider.\n- Zadeva: Prijava na tečaj slovenščine ZIP\n- Spoštovani, želim se prijaviti na tečaj slovenščine v okviru programa Začetna integracija priseljencev (ZIP). Potrdilo upravne enote o izpolnjevanju pogojev že imam. Kdaj se začne naslednja skupina, ali imate še prosta mesta in kako se lahko prijavim na uvodno testiranje? Hvala in lep pozdrav, [ime in priimek]",
+                "type": "actions",
+                "items": [
+                  "Replace the name in square brackets and send the message to your chosen provider.",
+                  "Zadeva: Prijava na tečaj slovenščine ZIP",
+                  "Spoštovani, želim se prijaviti na tečaj slovenščine v okviru programa Začetna integracija priseljencev (ZIP). Potrdilo upravne enote o izpolnjevanju pogojev že imam. Kdaj se začne naslednja skupina, ali imate še prosta mesta in kako se lahko prijavim na uvodno testiranje? Hvala in lep pozdrav, [ime in priimek]"
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kako se vpišeš?",
+                "markdown": "- Na zemljevidu portala Infotujci izberi filter Začetna integracija priseljencev (ZIP) in poišči pooblaščenega izvajalca v kraju, ki ti ustreza.\n- Vprašaj, kdaj začne naslednja skupina in ali so še prosta mesta. Oddaj Potrdilo o izpolnjevanju pogojev, prevzemi Potrdilo o vpisu in se dogovori za uvodno testiranje.",
+                "type": "actions",
+                "items": [
+                  "Na zemljevidu portala Infotujci izberi filter Začetna integracija priseljencev (ZIP) in poišči pooblaščenega izvajalca v kraju, ki ti ustreza.",
+                  "Vprašaj, kdaj začne naslednja skupina in ali so še prosta mesta. Oddaj Potrdilo o izpolnjevanju pogojev, prevzemi Potrdilo o vpisu in se dogovori za uvodno testiranje."
+                ]
+              },
+              {
+                "title": "E-pošta izvajalcu",
+                "markdown": "- Zamenjaj ime v oglatih oklepajih in sporočilo pošlji izbranemu izvajalcu.\n- Zadeva: Prijava na tečaj slovenščine ZIP\n- Spoštovani, želim se prijaviti na tečaj slovenščine v okviru programa Začetna integracija priseljencev (ZIP). Potrdilo upravne enote o izpolnjevanju pogojev že imam. Kdaj se začne naslednja skupina, ali imate še prosta mesta in kako se lahko prijavim na uvodno testiranje? Hvala in lep pozdrav, [ime in priimek]",
+                "type": "actions",
+                "items": [
+                  "Zamenjaj ime v oglatih oklepajih in sporočilo pošlji izbranemu izvajalcu.",
+                  "Zadeva: Prijava na tečaj slovenščine ZIP",
+                  "Spoštovani, želim se prijaviti na tečaj slovenščine v okviru programa Začetna integracija priseljencev (ZIP). Potrdilo upravne enote o izpolnjevanju pogojev že imam. Kdaj se začne naslednja skupina, ali imate še prosta mesta in kako se lahko prijavim na uvodno testiranje? Hvala in lep pozdrav, [ime in priimek]"
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## How do you enrol?\n\n- On the Infotujci map, select the Začetna integracija priseljencev (ZIP) filter and find an authorised provider in a location that works for you.\n- Ask when the next group starts and whether there are places available. Submit your Potrdilo o izpolnjevanju pogojev, collect the Potrdilo o vpisu and arrange a placement test.\n\n## Email to the provider\n\n- Replace the name in square brackets and send the message to your chosen provider.\n- Zadeva: Prijava na tečaj slovenščine ZIP\n- Spoštovani, želim se prijaviti na tečaj slovenščine v okviru programa Začetna integracija priseljencev (ZIP). Potrdilo upravne enote o izpolnjevanju pogojev že imam. Kdaj se začne naslednja skupina, ali imate še prosta mesta in kako se lahko prijavim na uvodno testiranje? Hvala in lep pozdrav, [ime in priimek]",
+        "sl": "## Kako se vpišeš?\n\n- Na zemljevidu portala Infotujci izberi filter Začetna integracija priseljencev (ZIP) in poišči pooblaščenega izvajalca v kraju, ki ti ustreza.\n- Vprašaj, kdaj začne naslednja skupina in ali so še prosta mesta. Oddaj Potrdilo o izpolnjevanju pogojev, prevzemi Potrdilo o vpisu in se dogovori za uvodno testiranje.\n\n## E-pošta izvajalcu\n\n- Zamenjaj ime v oglatih oklepajih in sporočilo pošlji izbranemu izvajalcu.\n- Zadeva: Prijava na tečaj slovenščine ZIP\n- Spoštovani, želim se prijaviti na tečaj slovenščine v okviru programa Začetna integracija priseljencev (ZIP). Potrdilo upravne enote o izpolnjevanju pogojev že imam. Kdaj se začne naslednja skupina, ali imate še prosta mesta in kako se lahko prijavim na uvodno testiranje? Hvala in lep pozdrav, [ime in priimek]"
+      },
+      "ciljna_skupina": "NON_EU"
+    },
+    {
+      "id": "2a256a2c-bdf5-535c-a793-16dcd1b01d68",
+      "vrstni_red": 5,
+      "naziv": {
+        "sr": "Uradi početno testiranje i pohađaj kurs",
+        "en": "Take the placement test and attend the course",
+        "sl": "Opravi uvodno testiranje in obiskuj tečaj"
+      },
+      "opis": {
+        "sr": "## Kako izgleda kurs?\n\n- Izvođač proverava tvoje znanje slovenačkog i raspoređuje te u grupu. Na testiranju reci ako ti posao, briga o deci ili druge obaveze utiču na raspoloživost.\n- Program obuhvata 180 školskih časova i obično traje oko šest meseci. Tačan raspored i datum početka dobijaš od izvođača.\n- Ako na internoj proveri ne dostigneš očekivane rezultate, možeš dobiti još 60 časova.\n\n## Kada počinje kurs?\n\n- Uredba propisuje da izvođač treba da te uključi u program u roku od dva meseca od dana kada je primio potvrdu upravne enote.\n\n## Šta plaćaš tokom kursa?\n\n- Sam pokrivaš prevoz i dodatni pribor ili materijal. Program pokriva nastavu i obavezni nastavni materijal.\n\n## Šta dobijaš posle kursa?\n\n- Izvođač izdaje Potrdilo o zaključeni udeležbi v enotnem programu. Sačuvaj ga ako planiraš da polažeš ispit.",
+        "_meta": {
+          "slug": "attend-zip-course",
+          "summary": {
+            "sr": "Na testiranju reci koji ti termini odgovaraju. Posle kursa sačuvaj potvrdu o završenom pohađanju.",
+            "en": "Tell the provider when you are available at the placement test. Keep your completion certificate after the course.",
+            "sl": "Na testiranju povej, kateri termini ti ustrezajo. Po tečaju shrani potrdilo o zaključeni udeležbi."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "Infotujci – Tečaj slovenskega jezika (ZIP)",
+              "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/slovenski-jezik/tecaj-slovenskega-jezika-zacetna-integracija-priseljencev-zip/"
+            },
+            {
+              "title": "Uradni list – Uredba o zagotavljanju pomoči pri vključevanju tujcev",
+              "url": "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2024-01-0817"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "zip-completion-certificate",
+              "roles": [
+                "dobijate"
+              ],
+              "requirement": "required",
+              "condition": null
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Kako izgleda kurs?",
+                "markdown": "- Izvođač proverava tvoje znanje slovenačkog i raspoređuje te u grupu. Na testiranju reci ako ti posao, briga o deci ili druge obaveze utiču na raspoloživost.\n- Program obuhvata 180 školskih časova i obično traje oko šest meseci. Tačan raspored i datum početka dobijaš od izvođača.\n- Ako na internoj proveri ne dostigneš očekivane rezultate, možeš dobiti još 60 časova.",
+                "type": "actions",
+                "items": [
+                  "Izvođač proverava tvoje znanje slovenačkog i raspoređuje te u grupu. Na testiranju reci ako ti posao, briga o deci ili druge obaveze utiču na raspoloživost.",
+                  "Program obuhvata 180 školskih časova i obično traje oko šest meseci. Tačan raspored i datum početka dobijaš od izvođača.",
+                  "Ako na internoj proveri ne dostigneš očekivane rezultate, možeš dobiti još 60 časova."
+                ]
+              },
+              {
+                "title": "Kada počinje kurs?",
+                "markdown": "- Uredba propisuje da izvođač treba da te uključi u program u roku od dva meseca od dana kada je primio potvrdu upravne enote.",
+                "type": "deadline",
+                "items": [
+                  "Uredba propisuje da izvođač treba da te uključi u program u roku od dva meseca od dana kada je primio potvrdu upravne enote."
+                ]
+              },
+              {
+                "title": "Šta plaćaš tokom kursa?",
+                "markdown": "- Sam pokrivaš prevoz i dodatni pribor ili materijal. Program pokriva nastavu i obavezni nastavni materijal.",
+                "type": "fees",
+                "items": [
+                  "Sam pokrivaš prevoz i dodatni pribor ili materijal. Program pokriva nastavu i obavezni nastavni materijal."
+                ]
+              },
+              {
+                "title": "Šta dobijaš posle kursa?",
+                "markdown": "- Izvođač izdaje Potrdilo o zaključeni udeležbi v enotnem programu. Sačuvaj ga ako planiraš da polažeš ispit.",
+                "type": "result",
+                "items": [
+                  "Izvođač izdaje Potrdilo o zaključeni udeležbi v enotnem programu. Sačuvaj ga ako planiraš da polažeš ispit."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "What happens during the course?",
+                "markdown": "- The provider assesses your Slovenian and assigns you to a group. At the placement test, say if work, childcare or other commitments affect your availability.\n- The programme includes 180 teaching hours and typically takes around six months. The provider will give you the schedule and start date.\n- If you fall short of the expected learning outcomes on the internal assessment, you can receive another 60 hours.",
+                "type": "actions",
+                "items": [
+                  "The provider assesses your Slovenian and assigns you to a group. At the placement test, say if work, childcare or other commitments affect your availability.",
+                  "The programme includes 180 teaching hours and typically takes around six months. The provider will give you the schedule and start date.",
+                  "If you fall short of the expected learning outcomes on the internal assessment, you can receive another 60 hours."
+                ]
+              },
+              {
+                "title": "When does the course start?",
+                "markdown": "- The regulation requires the provider to include you in the programme within two months of receiving the administrative unit''s certificate.",
+                "type": "deadline",
+                "items": [
+                  "The regulation requires the provider to include you in the programme within two months of receiving the administrative unit''s certificate."
+                ]
+              },
+              {
+                "title": "What do you pay during the course?",
+                "markdown": "- You cover travel and any extra learning supplies or materials. The programme covers tuition and required course materials.",
+                "type": "fees",
+                "items": [
+                  "You cover travel and any extra learning supplies or materials. The programme covers tuition and required course materials."
+                ]
+              },
+              {
+                "title": "What do you receive after the course?",
+                "markdown": "- The provider issues a Potrdilo o zaključeni udeležbi v enotnem programu. Keep it if you plan to take the exam.",
+                "type": "result",
+                "items": [
+                  "The provider issues a Potrdilo o zaključeni udeležbi v enotnem programu. Keep it if you plan to take the exam."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kako poteka tečaj?",
+                "markdown": "- Izvajalec preveri tvoje znanje slovenščine in te razporedi v skupino. Na testiranju povej, če delo, skrb za otroke ali druge obveznosti vplivajo na tvojo razpoložljivost.\n- Program obsega 180 pedagoških ur in običajno traja približno šest mesecev. Točen urnik in datum začetka sporoči izvajalec.\n- Če na internem preizkusu ne dosežeš pričakovanih učnih rezultatov, lahko dobiš še 60 ur.",
+                "type": "actions",
+                "items": [
+                  "Izvajalec preveri tvoje znanje slovenščine in te razporedi v skupino. Na testiranju povej, če delo, skrb za otroke ali druge obveznosti vplivajo na tvojo razpoložljivost.",
+                  "Program obsega 180 pedagoških ur in običajno traja približno šest mesecev. Točen urnik in datum začetka sporoči izvajalec.",
+                  "Če na internem preizkusu ne dosežeš pričakovanih učnih rezultatov, lahko dobiš še 60 ur."
+                ]
+              },
+              {
+                "title": "Kdaj se začne tečaj?",
+                "markdown": "- Po uredbi te mora izvajalec vključiti v program najpozneje v dveh mesecih od prejema potrdila upravne enote.",
+                "type": "deadline",
+                "items": [
+                  "Po uredbi te mora izvajalec vključiti v program najpozneje v dveh mesecih od prejema potrdila upravne enote."
+                ]
+              },
+              {
+                "title": "Kaj plačaš med tečajem?",
+                "markdown": "- Prevoz ter dodatne učne pripomočke ali dodatno gradivo plačaš sam. Pouk in obvezno učno gradivo krije program.",
+                "type": "fees",
+                "items": [
+                  "Prevoz ter dodatne učne pripomočke ali dodatno gradivo plačaš sam. Pouk in obvezno učno gradivo krije program."
+                ]
+              },
+              {
+                "title": "Kaj dobiš po tečaju?",
+                "markdown": "- Izvajalec izda Potrdilo o zaključeni udeležbi v enotnem programu. Shrani ga, če nameravaš opravljati izpit.",
+                "type": "result",
+                "items": [
+                  "Izvajalec izda Potrdilo o zaključeni udeležbi v enotnem programu. Shrani ga, če nameravaš opravljati izpit."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## What happens during the course?\n\n- The provider assesses your Slovenian and assigns you to a group. At the placement test, say if work, childcare or other commitments affect your availability.\n- The programme includes 180 teaching hours and typically takes around six months. The provider will give you the schedule and start date.\n- If you fall short of the expected learning outcomes on the internal assessment, you can receive another 60 hours.\n\n## When does the course start?\n\n- The regulation requires the provider to include you in the programme within two months of receiving the administrative unit''s certificate.\n\n## What do you pay during the course?\n\n- You cover travel and any extra learning supplies or materials. The programme covers tuition and required course materials.\n\n## What do you receive after the course?\n\n- The provider issues a Potrdilo o zaključeni udeležbi v enotnem programu. Keep it if you plan to take the exam.",
+        "sl": "## Kako poteka tečaj?\n\n- Izvajalec preveri tvoje znanje slovenščine in te razporedi v skupino. Na testiranju povej, če delo, skrb za otroke ali druge obveznosti vplivajo na tvojo razpoložljivost.\n- Program obsega 180 pedagoških ur in običajno traja približno šest mesecev. Točen urnik in datum začetka sporoči izvajalec.\n- Če na internem preizkusu ne dosežeš pričakovanih učnih rezultatov, lahko dobiš še 60 ur.\n\n## Kdaj se začne tečaj?\n\n- Po uredbi te mora izvajalec vključiti v program najpozneje v dveh mesecih od prejema potrdila upravne enote.\n\n## Kaj plačaš med tečajem?\n\n- Prevoz ter dodatne učne pripomočke ali dodatno gradivo plačaš sam. Pouk in obvezno učno gradivo krije program.\n\n## Kaj dobiš po tečaju?\n\n- Izvajalec izda Potrdilo o zaključeni udeležbi v enotnem programu. Shrani ga, če nameravaš opravljati izpit."
+      },
+      "ciljna_skupina": "NON_EU"
+    },
+    {
+      "id": "cb650bbc-2611-520e-afca-61dea774b72a",
+      "vrstni_red": 6,
+      "naziv": {
+        "sr": "Prijavi se za prvo besplatno polaganje",
+        "en": "Register for your first free Slovenian exam",
+        "sl": "Prijavi se na prvi brezplačni preizkus"
+      },
+      "opis": {
+        "sr": "## Kako se prijavljuješ?\n\n- Izaberi nivo koji ti treba. Infotujci navodi A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) i C1–C2 (raven odličnosti).\n- Proveri termine i prijavi se kod ovlašćenog izvođača koji nudi taj nivo. Ispit možeš polagati i kod drugog izvođača.\n- Za polaganje nakon ZIP-a predaj Potrdilo o izpolnjevanju pogojev iz upravne enote i Potrdilo o zaključeni udeležbi v enotnem programu od izvođača. Koristi potvrdu koju već imaš za ZIP.\n\n## Do kada polažeš?\n\n- Izađi na ispit u roku od godinu dana od izdavanja potvrde o završenom pohađanju ZIP-a. Rezerviši termin dovoljno rano da i sam ispit bude u tom roku.\n\n## Šta je pokriveno?\n\n- Prvo polaganje je besplatno. Ako ne položiš, sledeće polaganje plaćaš sam. Prevoz snosiš sam.\n\n## Šta dobijaš ako položiš?\n\n- Dobijaš javno važeće uverenje o položenom ispitu (spričevalo).",
+        "_meta": {
+          "slug": "take-first-slovenian-exam",
+          "summary": {
+            "sr": "Ako želiš zvanično uverenje o znanju, izaberi nivo i rezerviši termin kod ovlašćenog izvođača.",
+            "en": "If you want an official language certificate, select your level and book with an authorised exam provider.",
+            "sl": "Če želiš javno veljavno potrdilo o znanju, izberi raven in se prijavi pri pooblaščenem izvajalcu."
+          },
+          "required": false,
+          "sources": [
+            {
+              "title": "Infotujci – Brezplačni preizkus znanja",
+              "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/slovenski-jezik/brezplacni-preizkus-znanja/"
+            },
+            {
+              "title": "Center za slovenščino – Roki izpitov",
+              "url": "https://centerslo.si/izpiti/roki-izpitov/"
+            },
+            {
+              "title": "Uradni list – Uredba o zagotavljanju pomoči pri vključevanju tujcev",
+              "url": "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2024-01-0817"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "zip-eligibility-certificate",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "required",
+              "condition": null
+            },
+            {
+              "slug": "zip-completion-certificate",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "required",
+              "condition": null
+            },
+            {
+              "slug": "slovenian-exam-certificate",
+              "roles": [
+                "dobijate"
+              ],
+              "requirement": "required",
+              "condition": null
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Kako se prijavljuješ?",
+                "markdown": "- Izaberi nivo koji ti treba. Infotujci navodi A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) i C1–C2 (raven odličnosti).\n- Proveri termine i prijavi se kod ovlašćenog izvođača koji nudi taj nivo. Ispit možeš polagati i kod drugog izvođača.\n- Za polaganje nakon ZIP-a predaj Potrdilo o izpolnjevanju pogojev iz upravne enote i Potrdilo o zaključeni udeležbi v enotnem programu od izvođača. Koristi potvrdu koju već imaš za ZIP.",
+                "type": "actions",
+                "items": [
+                  "Izaberi nivo koji ti treba. Infotujci navodi A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) i C1–C2 (raven odličnosti).",
+                  "Proveri termine i prijavi se kod ovlašćenog izvođača koji nudi taj nivo. Ispit možeš polagati i kod drugog izvođača.",
+                  "Za polaganje nakon ZIP-a predaj Potrdilo o izpolnjevanju pogojev iz upravne enote i Potrdilo o zaključeni udeležbi v enotnem programu od izvođača. Koristi potvrdu koju već imaš za ZIP."
+                ]
+              },
+              {
+                "title": "Do kada polažeš?",
+                "markdown": "- Izađi na ispit u roku od godinu dana od izdavanja potvrde o završenom pohađanju ZIP-a. Rezerviši termin dovoljno rano da i sam ispit bude u tom roku.",
+                "type": "deadline",
+                "items": [
+                  "Izađi na ispit u roku od godinu dana od izdavanja potvrde o završenom pohađanju ZIP-a. Rezerviši termin dovoljno rano da i sam ispit bude u tom roku."
+                ]
+              },
+              {
+                "title": "Šta je pokriveno?",
+                "markdown": "- Prvo polaganje je besplatno. Ako ne položiš, sledeće polaganje plaćaš sam. Prevoz snosiš sam.",
+                "type": "fees",
+                "items": [
+                  "Prvo polaganje je besplatno. Ako ne položiš, sledeće polaganje plaćaš sam. Prevoz snosiš sam."
+                ]
+              },
+              {
+                "title": "Šta dobijaš ako položiš?",
+                "markdown": "- Dobijaš javno važeće uverenje o položenom ispitu (spričevalo).",
+                "type": "result",
+                "items": [
+                  "Dobijaš javno važeće uverenje o položenom ispitu (spričevalo)."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "How do you book?",
+                "markdown": "- Choose the level you need. Infotujci lists A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) and C1–C2 (raven odličnosti).\n- Check exam dates and book with an authorised provider offering that level. You can take the exam with a different provider.\n- For the exam after ZIP, submit the administrative unit''s Potrdilo o izpolnjevanju pogojev and the provider''s Potrdilo o zaključeni udeležbi v enotnem programu. Use the eligibility certificate you already have for ZIP.",
+                "type": "actions",
+                "items": [
+                  "Choose the level you need. Infotujci lists A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) and C1–C2 (raven odličnosti).",
+                  "Check exam dates and book with an authorised provider offering that level. You can take the exam with a different provider.",
+                  "For the exam after ZIP, submit the administrative unit''s Potrdilo o izpolnjevanju pogojev and the provider''s Potrdilo o zaključeni udeležbi v enotnem programu. Use the eligibility certificate you already have for ZIP."
+                ]
+              },
+              {
+                "title": "When must you take the exam?",
+                "markdown": "- Sit the exam within one year of the date your ZIP completion certificate was issued. Book early enough for the exam itself to take place before the deadline.",
+                "type": "deadline",
+                "items": [
+                  "Sit the exam within one year of the date your ZIP completion certificate was issued. Book early enough for the exam itself to take place before the deadline."
+                ]
+              },
+              {
+                "title": "What''s covered?",
+                "markdown": "- The first exam attempt is free. If you do not pass, you pay for the next attempt. You cover your travel costs.",
+                "type": "fees",
+                "items": [
+                  "The first exam attempt is free. If you do not pass, you pay for the next attempt. You cover your travel costs."
+                ]
+              },
+              {
+                "title": "What do you get if you pass?",
+                "markdown": "- You receive an officially recognised exam certificate (spričevalo).",
+                "type": "result",
+                "items": [
+                  "You receive an officially recognised exam certificate (spričevalo)."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kako se prijaviš?",
+                "markdown": "- Izberi raven, ki jo potrebuješ. Portal Infotujci navaja A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) in C1–C2 (raven odličnosti).\n- Preveri termine in se prijavi pri pooblaščenem izvajalcu, ki izvaja preizkus na tej ravni. Izpit lahko opravljaš tudi pri drugem izvajalcu.\n- Po ZIP-u predloži Potrdilo o izpolnjevanju pogojev upravne enote in Potrdilo o zaključeni udeležbi v enotnem programu, ki ga izda izvajalec. Uporabi potrdilo, ki ga že imaš za ZIP.",
+                "type": "actions",
+                "items": [
+                  "Izberi raven, ki jo potrebuješ. Portal Infotujci navaja A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) in C1–C2 (raven odličnosti).",
+                  "Preveri termine in se prijavi pri pooblaščenem izvajalcu, ki izvaja preizkus na tej ravni. Izpit lahko opravljaš tudi pri drugem izvajalcu.",
+                  "Po ZIP-u predloži Potrdilo o izpolnjevanju pogojev upravne enote in Potrdilo o zaključeni udeležbi v enotnem programu, ki ga izda izvajalec. Uporabi potrdilo, ki ga že imaš za ZIP."
+                ]
+              },
+              {
+                "title": "Do kdaj moraš opravljati preizkus?",
+                "markdown": "- Izpita se udeleži v enem letu od izdaje potrdila o zaključeni udeležbi v programu ZIP. Prijavi se dovolj zgodaj, da bo tudi izpit v tem roku.",
+                "type": "deadline",
+                "items": [
+                  "Izpita se udeleži v enem letu od izdaje potrdila o zaključeni udeležbi v programu ZIP. Prijavi se dovolj zgodaj, da bo tudi izpit v tem roku."
+                ]
+              },
+              {
+                "title": "Kaj je krito?",
+                "markdown": "- Prvi preizkus je brezplačen. Če ga ne opraviš, naslednjega plačaš sam. Stroške prevoza kriješ sam.",
+                "type": "fees",
+                "items": [
+                  "Prvi preizkus je brezplačen. Če ga ne opraviš, naslednjega plačaš sam. Stroške prevoza kriješ sam."
+                ]
+              },
+              {
+                "title": "Kaj dobiš, če opraviš preizkus?",
+                "markdown": "- Dobiš javno veljavno spričevalo o opravljenem izpitu.",
+                "type": "result",
+                "items": [
+                  "Dobiš javno veljavno spričevalo o opravljenem izpitu."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## How do you book?\n\n- Choose the level you need. Infotujci lists A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) and C1–C2 (raven odličnosti).\n- Check exam dates and book with an authorised provider offering that level. You can take the exam with a different provider.\n- For the exam after ZIP, submit the administrative unit''s Potrdilo o izpolnjevanju pogojev and the provider''s Potrdilo o zaključeni udeležbi v enotnem programu. Use the eligibility certificate you already have for ZIP.\n\n## When must you take the exam?\n\n- Sit the exam within one year of the date your ZIP completion certificate was issued. Book early enough for the exam itself to take place before the deadline.\n\n## What''s covered?\n\n- The first exam attempt is free. If you do not pass, you pay for the next attempt. You cover your travel costs.\n\n## What do you get if you pass?\n\n- You receive an officially recognised exam certificate (spričevalo).",
+        "sl": "## Kako se prijaviš?\n\n- Izberi raven, ki jo potrebuješ. Portal Infotujci navaja A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) in C1–C2 (raven odličnosti).\n- Preveri termine in se prijavi pri pooblaščenem izvajalcu, ki izvaja preizkus na tej ravni. Izpit lahko opravljaš tudi pri drugem izvajalcu.\n- Po ZIP-u predloži Potrdilo o izpolnjevanju pogojev upravne enote in Potrdilo o zaključeni udeležbi v enotnem programu, ki ga izda izvajalec. Uporabi potrdilo, ki ga že imaš za ZIP.\n\n## Do kdaj moraš opravljati preizkus?\n\n- Izpita se udeleži v enem letu od izdaje potrdila o zaključeni udeležbi v programu ZIP. Prijavi se dovolj zgodaj, da bo tudi izpit v tem roku.\n\n## Kaj je krito?\n\n- Prvi preizkus je brezplačen. Če ga ne opraviš, naslednjega plačaš sam. Stroške prevoza kriješ sam.\n\n## Kaj dobiš, če opraviš preizkus?\n\n- Dobiš javno veljavno spričevalo o opravljenem izpitu."
+      },
+      "ciljna_skupina": "NON_EU"
+    }
+  ],
+  "institutions": [
+    "upravna_enota"
+  ]
+}'::jsonb;
+    process_id uuid;
+    step record;
+    doc record;
+    doc_id uuid;
+    link jsonb;
+    document_ids jsonb := '{}';
+    institution_ids jsonb;
+    missing_institution text;
+begin
+    insert into public.postopki as p (koda, naziv, opis, vrstni_red, ciljna_skupina, drzava_koda, aktiven)
+    values (content->>'koda', content->'naziv', content->'opis', (content->>'vrstni_red')::integer,
+            content->>'ciljna_skupina', content->>'drzava_koda', true)
+    on conflict (koda) do update
+        set naziv = p.naziv || excluded.naziv, opis = p.opis || excluded.opis,
+            vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina,
+            drzava_koda = excluded.drzava_koda, aktiven = true
+    returning id into process_id;
+
+    -- Never mix an unrelated demo or a renamed step with an existing user's guide.
+    if exists (
+        select 1 from public.koraki k where k.postopek_id = process_id
+        and not exists (select 1 from jsonb_array_elements(content->'steps') s
+                        where (s->>'id')::uuid = k.id)
+    ) then
+        raise exception 'Unmanaged steps in %. Review existing data before importing.', content->>'koda';
+    end if;
+
+    -- An explicit list manages links only for this guide. Legacy manifests leave them as they are.
+    if content ? 'institutions' then
+        select coalesce(jsonb_object_agg(i.koda, i.id), '{}'::jsonb)
+        into institution_ids
+        from public.ustanove i
+        where (content->'institutions') ? i.koda;
+
+        select code into missing_institution
+        from jsonb_array_elements_text(content->'institutions') as institutions(code)
+        where not (institution_ids ? code)
+        limit 1;
+        if found then
+            raise exception 'Unknown institution % in %. Use a code from public.ustanove.',
+                missing_institution, content->>'koda';
+        end if;
+
+        delete from public.postopek_ustanove
+        where postopek_id = process_id
+          and not exists (
+              select 1 from jsonb_each_text(institution_ids) as i(code, id)
+              where i.id::uuid = ustanova_id
+          );
+        insert into public.postopek_ustanove (postopek_id, ustanova_id, vrstni_red)
+        select process_id, (institution_ids->>code)::uuid, position::smallint
+        from jsonb_array_elements_text(content->'institutions') with ordinality as institutions(code, position)
+        on conflict (postopek_id, ustanova_id) do update set vrstni_red = excluded.vrstni_red;
+    end if;
+
+    -- Resolve old step-scoped UUIDs by slug. New documents have a shared, step-independent UUID.
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := coalesce(
+            (select d.id from public.dokumenti d where d.podroben_opis#>>'{_meta,slug}' = doc.key),
+            (doc.value->>'id')::uuid
+        );
+        document_ids := document_ids || jsonb_build_object(doc.key, doc_id);
+    end loop;
+    if exists (
+        select 1 from public.postopek_dokumenti pd
+        where pd.postopek_id = process_id
+          and not exists (select 1 from jsonb_each_text(document_ids) item where item.value::uuid = pd.dokument_id)
+    ) then
+        raise exception 'Unmanaged documents in %. Review existing links before importing.', content->>'koda';
+    end if;
+
+    -- Clear positions first so checklist items can swap places without a uniqueness conflict.
+    update public.postopek_dokumenti set polozaj_na_seznamu = null where postopek_id = process_id;
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := (document_ids->>doc.key)::uuid;
+        insert into public.dokumenti as d
+            (id, naziv, kratek_opis, podroben_opis, pristojna_ustanova, obrazec_url)
+        values (doc_id, doc.value->'naziv', doc.value->'kratek_opis', doc.value->'podroben_opis',
+                doc.value->'pristojna_ustanova', doc.value->>'obrazec_url')
+        on conflict (id) do update
+            set naziv = d.naziv || excluded.naziv, kratek_opis = d.kratek_opis || excluded.kratek_opis,
+                podroben_opis = d.podroben_opis || excluded.podroben_opis,
+                pristojna_ustanova = d.pristojna_ustanova || excluded.pristojna_ustanova,
+                obrazec_url = excluded.obrazec_url
+            where d.podroben_opis#>>'{_meta,slug}' = doc.key;
+        if not found then
+            raise exception 'Conflicting document ID for %', doc.key;
+        end if;
+        insert into public.postopek_dokumenti (postopek_id, dokument_id, polozaj_na_seznamu)
+        values (process_id, doc_id, (doc.value->>'polozaj_na_seznamu')::smallint)
+        on conflict (postopek_id, dokument_id) do update
+            set polozaj_na_seznamu = excluded.polozaj_na_seznamu;
+    end loop;
+
+    for step in select * from jsonb_to_recordset(content->'steps')
+        as data(id uuid, naziv jsonb, opis jsonb, vrstni_red integer, ciljna_skupina text)
+    loop
+        -- The validated opis contains localized Markdown and one metadata object.
+        insert into public.koraki as k (id, postopek_id, naziv, opis, podroben_opis, vrstni_red, ciljna_skupina)
+        values (step.id, process_id, step.naziv, step.opis, step.opis - '_meta', step.vrstni_red, step.ciljna_skupina)
+        on conflict (id) do update
+            set naziv = k.naziv || excluded.naziv,
+                -- A shallow merge would lose summaries and sections in languages omitted by this import.
+                opis = k.opis || excluded.opis || jsonb_build_object('_meta',
+                    coalesce(k.opis->'_meta', '{}') || (excluded.opis->'_meta') || jsonb_build_object(
+                        'summary', coalesce(k.opis#>'{_meta,summary}', '{}') || (excluded.opis#>'{_meta,summary}'),
+                        'sections', coalesce(k.opis#>'{_meta,sections}', '{}') || (excluded.opis#>'{_meta,sections}')
+                    )),
+                podroben_opis = k.podroben_opis || excluded.podroben_opis,
+                vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina
+            where k.postopek_id = process_id;
+        if not found then
+            raise exception 'Step % belongs to another process', step.id;
+        end if;
+
+        -- Replace only this step's role links, including placeholder roles from the catalog migration.
+        delete from public.korak_dokumenti where postopek_id = process_id and korak_id = step.id;
+        for link in select value from jsonb_array_elements(step.opis#>'{_meta,documents}')
+        loop
+            insert into public.korak_dokumenti (postopek_id, korak_id, dokument_id, vloga, obvezen)
+            select process_id, step.id, (document_ids->>(link->>'slug'))::uuid, role, link->>'requirement' = 'required'
+            from jsonb_array_elements_text(link->'roles') as roles(role);
+        end loop;
+    end loop;
+end
+$import$;

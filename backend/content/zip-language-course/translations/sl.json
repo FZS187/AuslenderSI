@@ -1,0 +1,273 @@
+{
+  "_source": {
+    "title": [
+      "6349d7e890880705836d5cd6f70edc2b261ccd7d4198783905166e123f8ff410"
+    ],
+    "summary": [
+      "6af996a757fd3127feed65a7a1532f9a9c21626247c6d4306c8cac81dc5933ca"
+    ],
+    "steps/check-zip-eligibility/title": [
+      "2b5cd340b4fc54de5997b3432ff926a39e9c5a2c8fb94007e6fb67aba6d269a6"
+    ],
+    "steps/check-zip-eligibility/summary": [
+      "ae31746017dfa49a94760950bbe60225efbc8fc2a28396fb0ca580c4c88820f3"
+    ],
+    "steps/check-zip-eligibility/markdown": [
+      "0d79537c8393848f933ab4131c0e8139b9d8c98964c8861f90ccb918c5889f2d",
+      "28e9bf651de1ad6f40dbfcc95fa56529d88f6d9935164862e29dd0e5dfe014c6",
+      "4ee04b7d15a419381827abbcc83ca7423d425618bdc82a2d7915daabfacd82c5",
+      "580743f0ce46c4fe66a9f40e7200a4bf7957af239a216b13b48be3363e562c77",
+      "2c052cbb0cacfecf91498303c9f50e79e02c4c2271595682eb3a4affbbc5e446",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "50687e2e584d6d2d080a71090d795c2b2612729b4b62b1241670d2155e4dccfc",
+      "e63f4516cd1762a8c3705218c979baa65d2a04091a70c44cc32b53958db9d862",
+      "b5d86b573d1d0f99fb65b93a52caa4a02b5a998ca9b327b21c93f56cec2da3f9",
+      "48e2dc36b030cc73177c638e87c27e9c37d5ba89a22ee52f99955a3342c78c34"
+    ],
+    "steps/fill-zip-form/title": [
+      "6d7b4e12d62c5c178973e3e56848957107398a234d13847a1552ec93dbe166aa"
+    ],
+    "steps/fill-zip-form/summary": [
+      "daef47a5b1cdb2224db578c234e4be49901dbd8fb6d3b01c53d68ec4d3e13667"
+    ],
+    "steps/fill-zip-form/markdown": [
+      "0bed7d7190a5cb96d8b86a1af3e2f2ee23f9cc0d4e471b343038ba93faf0bb85",
+      "2a6ed04e698f8135ef9512c09712d5ae1891868694c9f4375a382d21e9d1edeb",
+      "60a1e6d31d77287d3fabf9a8e5af9e6b9a748ad39ad65f70278596689ecdfa66",
+      "3b69f4f9d9d7220adc0236740047993b1704528ace84faa2f613cea093e86ca6",
+      "4bd5e501552b89a6a86df5b5261f98f1d425764577e57595bbb728e85e28e21a",
+      "bedf4935e18058af87b0e48f7c9b768498ac161b3fb50c19baa051febc63ffd0",
+      "46f67991910b0531ed4d79424f1a4a531360f86a4be146b7359ed9e9898b3447",
+      "ee5ab79a5a06d7cfc67515c557fee10bd737ef91534c8fa694a4f3c3186d6e7c",
+      "39712e59d1b1f39f87305cf516e5e16ef830266864ec0921330e8ef9a1999584",
+      "952b32e3a7d3982d379f08754d9d07d8a9456b04f4415cb0bc3fad60c6aa660b",
+      "acd61bebef4b2263145deae4d1d0761d2c21a36a6adeb0671119302d63217f14"
+    ],
+    "steps/submit-zip-application/title": [
+      "6e9bff7999014fcc58e0fe3afafb6f2fda8fdca529e1453e79af773f71a64874"
+    ],
+    "steps/submit-zip-application/summary": [
+      "9dc2b233316ea7b3e6eda0143b6f8b075d2994f4d1c6f1c59e56bb5b36f546ba"
+    ],
+    "steps/submit-zip-application/markdown": [
+      "f1b7251ed781b6565bfc21381a3e71ae4731e5071e4e2a50b2d7b93f35f104ad",
+      "808e3b3a9b6c0b66985566d8b9c51004fa886d77cbb006f569f010f97ab4edaf",
+      "b14e8a74cb0821d64ff6c1a6435f15d7529f4db42196b4bacacdde15dc31f1a2",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "65ce922f32959a2a2bd0c38c837f9205485fa5eda60fba861b777258997cf2d8",
+      "42d7316bdd71cde3b0c2b92e5b1bc7149864d4d3efbc1ce350b3c08e7c1d34b5",
+      "89291b4a536ba7075b576cff77d1fdf51aa69df6ed96d773f98c704a52de39dc",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "93d46b6cf4d1891f2616576e05a7ec6a4120c93decb5ad1faabfcfe3c9d5b428",
+      "45555a42c6c528cde8bc5716fe2ca4db492e5908579c8fa17429757f08c12053"
+    ],
+    "steps/submit-zip-application/conditions/passport": [
+      "f0e416f6c2f786ed213502e8ff5bb093be6d475282b89dc74b829f9ae47c5aa7"
+    ],
+    "steps/enrol-with-zip-provider/title": [
+      "af9138db1533838e8411f91fa311a82cdf52cc70176408b08f294219d2237f7c"
+    ],
+    "steps/enrol-with-zip-provider/summary": [
+      "c6482edcd36a8447b32a0dfd7d714febef380db724de5c7f88a3ae3b07b88b75"
+    ],
+    "steps/enrol-with-zip-provider/markdown": [
+      "fcbcc2919cfc2e926a6bfd0b2d77a31defc5532b1ec38d2a27691455f4aedd39",
+      "5dde014d08bf2b7058419b290e6d4ae8bb4f25f312bbc1fc0379dd41010d8f7f",
+      "d732967a11fb4f2b42df94186164cd683d8c3539d629cc8e3fe69c4d23a7e4c6",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "aeee14b9f70b7b7016b774e93c0ae99b2498d52eedba63e0738a4caa7716ca28",
+      "1d50dc101bbe3c0c7299e8c59e91ff8b8b0f5981796d2d181e332993767c34dd",
+      "f978bfd288534e8f4f95ea8ade3f9d37832200c134f8f2fdb5d0ce57be94930e",
+      "d39772e955cce44de205e92fd1548668c93570694e073e05a5c96d2fb25ba293"
+    ],
+    "steps/attend-zip-course/title": [
+      "2200160eb7ea2cb13f693718b18d6a8fc2ff69f7833945eb8d15aeaf71dc3729"
+    ],
+    "steps/attend-zip-course/summary": [
+      "f37d88f1bc33ee6dc232767e332fba8d270c4541ec4e4939796cbad1dda4422b"
+    ],
+    "steps/attend-zip-course/markdown": [
+      "09a50a0c68963564f497c2fb2a851d6ad4cb9a18a00eb5dccb5b4b6336b9426f",
+      "886e2f8453f44e769d712d3a4b18011f3c0d929e9c8a24d38a65e4a3ba2af37e",
+      "ff3673fcc22e25b41a79a64ea9b6b4df05145aa63bae39430fffd81df2135027",
+      "bcab8079f496a5a34c450f0fbd6d8f7ec0cc92de66d0f8f133d28a2359c0fa48",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "2d9a56e483d2fc19e177da5daf768044ddd7f4bd367f468d71656366a95efc15",
+      "422451ebd4fbb352fcfde40b1291f6984383dae54419b107546eddf7d942de92",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "7d955d283947599c3cc62499f09a8285ebc46241c2f79c112f746f4b7b69a831",
+      "a69d4e8aad925bcb03886f18b29629cd2f928bc0d9b8ef338b723fa79d8571db",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "4239d8821ca49aef55091de37b06932c957bca2d662c639ded9d1d5b70663733",
+      "27beee57cc8cc63dcb0fb8220d6d4e2cca7268bee553c3dec19f1ea4c846c7c8"
+    ],
+    "steps/take-first-slovenian-exam/title": [
+      "6a78a5a8e118eb65675090d7e983840bae9c12edb4066f154b4828fea0e23991"
+    ],
+    "steps/take-first-slovenian-exam/summary": [
+      "879f850e73758e30a9751c34694da24dff052ec85360f9352e66485505add83e"
+    ],
+    "steps/take-first-slovenian-exam/markdown": [
+      "385602a738c08037fed16e744744d1849b426d9b2d1951755c935246c5fc8ad4",
+      "5cfb4fcc552d17f348315c5a00811cd7a2af8ff5d3ca9f647bb531ca5c7e8420",
+      "0d5a5fb678047f12f5e8f3bb26db48e40bee1923a5df53dc1eac891989237f28",
+      "322a8a0fd270ab92da9a607b171b5eba3b122cce92080b62387a312f7453f36a",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "c8d67a2d7329dc5cebfd985daca4667415d2ca34adb2cf5230338cb855b43832",
+      "2552da153dd61dc44f85cf99fffd2491414bea1c05bdcc2866edae649a7da463",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "96513c21fe280d221c8cf407d0b07c674a84fdf2fc6f740cc852473caf69266f",
+      "43e95d409942d47fb46c2f31ae6317059ed7791e9567641663c0f121593ba268",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ad6804b64c341a7ade2ea6979d00c8ef59bfc7d9b15ab7cc8e6f641f17f5ee45",
+      "fd4df2d0c7f88c0af8a3c1aa8595b16dfd3c19b9db61293ef8bdb1364c3dd270"
+    ],
+    "documents/zip-application-form/title": [
+      "4376bf6f57b42a043bbff6b8d01915f91fb2af81d500587af5ccb93d567eb94f"
+    ],
+    "documents/zip-application-form/summary": [
+      "3ebe6ce04a8505af52ba2775b828f86c82df166e7eaa9fb46559189f3fb01c42"
+    ],
+    "documents/zip-application-form/details": [
+      "f7fe53edb9a6ef5aed3dfcf753e1ec847caf446c119fcd04a5bd8402ce8820ee"
+    ],
+    "documents/zip-application-form/authority": [
+      "3db4e1181cdd6f046265128c23dff665c61c8e2be215c02e2d9d14eeed99b83d"
+    ],
+    "documents/passport/title": [
+      "25ee6fe3181d7e9dc3a46a473eaf038d0c23e8a4f78eb213a2d73bd8e996b9a4"
+    ],
+    "documents/passport/summary": [
+      "6a8d0d22620cd612e4b3ecb1b92ff5d2d29460a0173371d0cab95bd92785d4a7"
+    ],
+    "documents/passport/details": [
+      "ebf47d0f3db3c17387145b2722440840b0750029140185051cf8c86d1e97d4d6"
+    ],
+    "documents/passport/authority": [
+      "d37f60113d90fc825164dd53c62a2b1a8d07853336fbed183774af2ca1b711a7"
+    ],
+    "documents/zip-eligibility-certificate/title": [
+      "e0109621bc0f998f3c7aa14c98111d6f1cb6d0852175d75ff5636ff585cd425b"
+    ],
+    "documents/zip-eligibility-certificate/summary": [
+      "259f2bfce01d22bf54cd756a810e5e6dca988667dcd18abe4d779e38c21c2fd6"
+    ],
+    "documents/zip-eligibility-certificate/details": [
+      "f3888ba9fcbac349be9750ff6de657238d088845236927cf7dc54fdeff602da3"
+    ],
+    "documents/zip-eligibility-certificate/authority": [
+      "3db4e1181cdd6f046265128c23dff665c61c8e2be215c02e2d9d14eeed99b83d"
+    ],
+    "documents/zip-enrolment-confirmation/title": [
+      "db124465663cdb510bb2f15285fb34f8ac3514dd54e8698f18796b62284f5fae"
+    ],
+    "documents/zip-enrolment-confirmation/summary": [
+      "a77af6d0586ca3bd4c998aeb2032f2039192128bd746f08feaa7fc9f06971f99"
+    ],
+    "documents/zip-enrolment-confirmation/details": [
+      "a820771f2feafb4241f78599c73ebba163931dd4fa5ed1320925f714ea2507c6"
+    ],
+    "documents/zip-enrolment-confirmation/authority": [
+      "5e760fbdaed0a1ac4e72ec0077c69bc6187c646995ff61574c366c3e263289cd"
+    ],
+    "documents/zip-completion-certificate/title": [
+      "5d6585feb6388e74cf1e99b468f46e00ea7d755d382f9b899bfbccc1ae42a515"
+    ],
+    "documents/zip-completion-certificate/summary": [
+      "b08adb82056c1662024b3080bce1bde6a9451c354d0966a85e2d7454cdcf6f2b"
+    ],
+    "documents/zip-completion-certificate/details": [
+      "f9ff8d9405c3055933814b566a2d5050fd9a8cb0c1ee328d9191e6b8e9d3b55d"
+    ],
+    "documents/zip-completion-certificate/authority": [
+      "5e760fbdaed0a1ac4e72ec0077c69bc6187c646995ff61574c366c3e263289cd"
+    ],
+    "documents/slovenian-exam-certificate/title": [
+      "6bd7612b24af9eef6d949606565c90e202ebea321d75e6d9762cf135a48a423e"
+    ],
+    "documents/slovenian-exam-certificate/summary": [
+      "bcbc887958293c79df7c15d5cfe8ff1544ca2ecdd4ba2184fe70c965113ebd96"
+    ],
+    "documents/slovenian-exam-certificate/details": [
+      "cee1de13ea1b6211ef6d5c368c17971bc284527ea799278ceaf73129df8128a3"
+    ],
+    "documents/slovenian-exam-certificate/authority": [
+      "55beca0cd449349795024a40ff5d2f752adeea78beefbd592e7d7524bb455123"
+    ]
+  },
+  "title": "Tečaj slovenščine ZIP za 22,60 € (približno 6 mesecev)",
+  "summary": "Za potrdilo za vpis plačaš upravno takso 22,60 €. Program krije 180 pedagoških ur pouka in obvezno gradivo. Prevoz in dodatne pripomočke plačaš sam.",
+  "steps": {
+    "check-zip-eligibility": {
+      "title": "Preveri, ali izpolnjuješ pogoje za ZIP",
+      "summary": "Preveri državljanstvo, status prebivanja in pogoje glede šolanja in znanja jezika.",
+      "markdown": "## eligibility | Kdo se lahko prijavi?\n- Če si državljan države zunaj EU, EGP in Švice, preveri, ali imaš v Sloveniji enega od naslednjih statusov.\n- Imaš dovoljenje za stalno prebivanje ali dovoljenje za začasno prebivanje, izdano za najmanj eno leto. Upošteva se obdobje, za katero je bilo dovoljenje izdano.\n- Imaš dovoljenje za prebivanje kot družinski član slovenskega državljana ali državljana EU. V tem primeru dovoljenju ni treba veljati najmanj eno leto.\n- Imaš priznano začasno zaščito.\n\n## warning | Kdaj ne izpolnjuješ pogojev?\n- Do programa nisi upravičen, če si v Sloveniji končal katerokoli stopnjo šolanja v slovenščini ali si trenutno vpisan v redni izobraževalni program, ki v Sloveniji poteka v slovenščini.\n- Če študiraš v angleščini, preveri še ostale pogoje. Redni študij v slovenščini izključuje pravico do programa ZIP.\n- Prav tako nisi upravičen, če že imaš potrdilo o opravljenem izpitu iz slovenščine na osnovni ali višji ravni ali si že izkoristil pravico do programa ZIP.\n"
+    },
+    "fill-zip-form": {
+      "title": "Izpolni zahtevek za ZIP",
+      "summary": "Prenesi obrazec Priloga 1, obkroži točko 1 in podpiši zahtevek.",
+      "markdown": "## actions | Kako izpolniš obrazec?\n- Ime – vpiši ime, kot je navedeno v potnem listu.\n- Priimek – vpiši priimek, kot je naveden v potnem listu.\n- Datum rojstva – vpiši datum rojstva.\n- Kraj in država rojstva – vpiši kraj in državo rojstva.\n- Naslov prebivališča – vpiši naslov prebivališča v Sloveniji.\n- Vrsta osebnega dokumenta – vpiši vrsto dokumenta, na primer potni list.\n- Zahtevek oddajam za – obkroži točko 1 za ZIP (enotni program) in prvi brezplačni preizkus. Točka 2 je namenjena neformalnemu programu na preživetveni ravni.\n- Izjavljam – preberi izjavo o šolanju in predhodnem izpitu ter pred podpisom preveri, ali izpolnjuješ pogoje.\n- Kraj in datum – vpiši kraj in datum podpisa.\n- Podpis vlagatelja/-ice – podpiši zahtevek.\n"
+    },
+    "submit-zip-application": {
+      "title": "Oddaj zahtevek, plačaj 22,60 € in prevzemi potrdilo",
+      "summary": "Podpisani zahtevek pošlji upravni enoti. Za osebno oddajo prinesi veljaven potni list.",
+      "conditions": {
+        "passport": "Če zahtevek oddaš osebno, prinesi veljaven potni list za identifikacijo."
+      },
+      "markdown": "## location | Kako oddaš zahtevek?\n- Po navodilih portala Infotujci lahko podpisani zahtevek oddaš na kateri koli upravni enoti v Sloveniji osebno, po pošti ali po e-pošti. Na seznamu upravnih enot poišči naslov ali e-naslov izbrane enote.\n- Za osebno oddajo prinesi veljaven potni list za identifikacijo. Pripravi tudi dokument, s katerim lahko preveriš svoj status prebivanja, če upravna enota zahteva podatke ali dopolnitev.\n\n## fees | Koliko plačaš?\n- Upravna taksa znaša 22,60 € in se plača pred izdajo potrdila. Način plačila preveri pri enoti, na kateri oddaš zahtevek.\n- Taksa je za potrdilo. Pouk in obvezno učno gradivo krije program.\n\n## result | Kaj dobiš?\n- Če upravna enota ugotovi, da izpolnjuješ pogoje, ti izda Potrdilo o izpolnjevanju pogojev. Shrani ga za vpis in morebitni izpit.\n"
+    },
+    "enrol-with-zip-provider": {
+      "title": "Poišči izvajalca in se vpiši",
+      "summary": "Na uradnem zemljevidu izberi izvajalca, mu oddaj potrdilo in se dogovori za uvodno testiranje.",
+      "markdown": "## actions | Kako se vpišeš?\n- Na zemljevidu portala Infotujci izberi filter Začetna integracija priseljencev (ZIP) in poišči pooblaščenega izvajalca v kraju, ki ti ustreza.\n- Vprašaj, kdaj začne naslednja skupina in ali so še prosta mesta. Oddaj Potrdilo o izpolnjevanju pogojev, prevzemi Potrdilo o vpisu in se dogovori za uvodno testiranje.\n\n## actions | E-pošta izvajalcu\n- Zamenjaj ime v oglatih oklepajih in sporočilo pošlji izbranemu izvajalcu.\n- Zadeva: Prijava na tečaj slovenščine ZIP\n- Spoštovani, želim se prijaviti na tečaj slovenščine v okviru programa Začetna integracija priseljencev (ZIP). Potrdilo upravne enote o izpolnjevanju pogojev že imam. Kdaj se začne naslednja skupina, ali imate še prosta mesta in kako se lahko prijavim na uvodno testiranje? Hvala in lep pozdrav, [ime in priimek]\n"
+    },
+    "attend-zip-course": {
+      "title": "Opravi uvodno testiranje in obiskuj tečaj",
+      "summary": "Na testiranju povej, kateri termini ti ustrezajo. Po tečaju shrani potrdilo o zaključeni udeležbi.",
+      "markdown": "## actions | Kako poteka tečaj?\n- Izvajalec preveri tvoje znanje slovenščine in te razporedi v skupino. Na testiranju povej, če delo, skrb za otroke ali druge obveznosti vplivajo na tvojo razpoložljivost.\n- Program obsega 180 pedagoških ur in običajno traja približno šest mesecev. Točen urnik in datum začetka sporoči izvajalec.\n- Če na internem preizkusu ne dosežeš pričakovanih učnih rezultatov, lahko dobiš še 60 ur.\n\n## deadline | Kdaj se začne tečaj?\n- Po uredbi te mora izvajalec vključiti v program najpozneje v dveh mesecih od prejema potrdila upravne enote.\n\n## fees | Kaj plačaš med tečajem?\n- Prevoz ter dodatne učne pripomočke ali dodatno gradivo plačaš sam. Pouk in obvezno učno gradivo krije program.\n\n## result | Kaj dobiš po tečaju?\n- Izvajalec izda Potrdilo o zaključeni udeležbi v enotnem programu. Shrani ga, če nameravaš opravljati izpit.\n"
+    },
+    "take-first-slovenian-exam": {
+      "title": "Prijavi se na prvi brezplačni preizkus",
+      "summary": "Če želiš javno veljavno potrdilo o znanju, izberi raven in se prijavi pri pooblaščenem izvajalcu.",
+      "markdown": "## actions | Kako se prijaviš?\n- Izberi raven, ki jo potrebuješ. Portal Infotujci navaja A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) in C1–C2 (raven odličnosti).\n- Preveri termine in se prijavi pri pooblaščenem izvajalcu, ki izvaja preizkus na tej ravni. Izpit lahko opravljaš tudi pri drugem izvajalcu.\n- Po ZIP-u predloži Potrdilo o izpolnjevanju pogojev upravne enote in Potrdilo o zaključeni udeležbi v enotnem programu, ki ga izda izvajalec. Uporabi potrdilo, ki ga že imaš za ZIP.\n\n## deadline | Do kdaj moraš opravljati preizkus?\n- Izpita se udeleži v enem letu od izdaje potrdila o zaključeni udeležbi v programu ZIP. Prijavi se dovolj zgodaj, da bo tudi izpit v tem roku.\n\n## fees | Kaj je krito?\n- Prvi preizkus je brezplačen. Če ga ne opraviš, naslednjega plačaš sam. Stroške prevoza kriješ sam.\n\n## result | Kaj dobiš, če opraviš preizkus?\n- Dobiš javno veljavno spričevalo o opravljenem izpitu.\n"
+    }
+  },
+  "documents": {
+    "zip-application-form": {
+      "title": "Zahtevek za ZIP – Priloga 1",
+      "summary": "Prenesi uradni obrazec in obkroži točko 1.",
+      "details": "Izpolni podatke in podpiši zahtevek pred oddajo upravni enoti.",
+      "authority": "Upravna enota"
+    },
+    "passport": {
+      "title": "Veljaven potni list",
+      "summary": "Pripravi veljaven potni list.",
+      "details": "Če potrebuješ nov potni list, se obrni na pristojni organ svoje države. Način oddaje in posebne pogoje veljavnosti preveri v navodilih za korak.",
+      "authority": "Organ tvoje države, pristojen za izdajo potnih listov"
+    },
+    "zip-eligibility-certificate": {
+      "title": "Potrdilo o izpolnjevanju pogojev za ZIP",
+      "summary": "Če izpolnjuješ pogoje, ti jo izda upravna enota.",
+      "details": "Potrdilo oddaj izvajalcu za vpis in ga shrani za prvi brezplačni preizkus.",
+      "authority": "Upravna enota"
+    },
+    "zip-enrolment-confirmation": {
+      "title": "Potrdilo o vpisu v program ZIP",
+      "summary": "Ob vpisu ti jo izda izvajalec.",
+      "details": "Po oddaji potrdila upravne enote shrani Potrdilo o vpisu.",
+      "authority": "Pooblaščeni izvajalec ZIP"
+    },
+    "zip-completion-certificate": {
+      "title": "Potrdilo o zaključeni udeležbi v programu ZIP",
+      "summary": "Po zaključku programa ti jo izda izvajalec.",
+      "details": "Če želiš po tečaju prvi brezplačni preizkus, potrebuješ tudi to potrdilo. Izpita se moraš udeležiti v enem letu od izdaje potrdila.",
+      "authority": "Pooblaščeni izvajalec ZIP"
+    },
+    "slovenian-exam-certificate": {
+      "title": "Spričevalo o znanju slovenskega jezika",
+      "summary": "Dobiš ga po uspešno opravljenem izpitu.",
+      "details": "Shrani spričevalo, na katerem je zapisana raven opravljenega izpita.",
+      "authority": "Pooblaščeni izvajalec preizkusa"
+    }
+  }
+}
