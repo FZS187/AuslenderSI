@@ -2,6 +2,7 @@
   "code": "davcna_stevilka",
   "target": "ALL",
   "status": "published",
+  "institutions": ["furs"],
   "order": 2,
   "checklist": [
     "tax-number-form-dr-02",

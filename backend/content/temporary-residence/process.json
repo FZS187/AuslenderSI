@@ -2,6 +2,7 @@
   "code": "prijava_zacasnega_prebivalisca",
   "target": "ALL",
   "status": "published",
+  "institutions": ["upravna_enota"],
   "order": 3,
   "checklist": [
     "right-to-reside-at-address",

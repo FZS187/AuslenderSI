@@ -2,6 +2,7 @@
   "code": "eu_residence_registration",
   "target": "EU",
   "status": "published",
+  "institutions": ["upravna_enota"],
   "order": 5,
   "checklist": [
     "eu-residence-application-form",

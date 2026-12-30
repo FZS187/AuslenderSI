@@ -281,6 +281,12 @@ def prepare_bundle(path, manifest=None, *, include_translations=True):
     require(country is None or (text(country) and re.fullmatch("[A-Z]{2}", country)), "country code")
     catalog = {}
     steps = [prepare_step(step, path.parent, code, target, catalog) for step in manifest["steps"]]
+    institutions = manifest.get("institutions", [])
+    require(isinstance(institutions, list) and len(institutions) <= 32767, "process institutions")
+    for institution in institutions:
+        require(text(institution) and re.fullmatch(r"[a-z0-9]+(?:_[a-z0-9]+)*", institution),
+                "institution code")
+    unique(institutions, "process institutions")
     checklist = manifest["checklist"]
     require(isinstance(checklist, list) and len(checklist) <= 32767, "checklist")
     unique(checklist, "checklist")
@@ -302,6 +308,8 @@ def prepare_bundle(path, manifest=None, *, include_translations=True):
         "vrstni_red": order(manifest["order"], "process order"),
         "steps": steps,
     }
+    if "institutions" in manifest:
+        bundle["institutions"] = institutions
     if include_translations:
         read_translations(bundle, path.parent)
     return bundle

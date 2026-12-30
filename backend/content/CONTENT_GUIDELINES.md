@@ -9,6 +9,8 @@ Use these rules when researching, writing or reviewing an AuslenderSI procedure.
 3. Record conflicting or unverified information in the review notes and keep the guide in draft while an unresolved point affects the user's instructions. Keep raw research notes separate from the reviewed guide.
 4. Present the proposed steps, checklist, sources and unresolved questions for review before implementing a new guide. Preserve the distinct steps shown in the official procedure and keep them in the order users follow them.
 
+Use `institutions` in `process.json` to list the institutions that handle the procedure itself. Use existing `ustanove.koda` values in display order, with the main institution first. Keep submission routes in the instructions and record each document's issuer in its existing `authority` field.
+
 ## Write each step
 
 | Element | What to write | Serbian Latin example |
