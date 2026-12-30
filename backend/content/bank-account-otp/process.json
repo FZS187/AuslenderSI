@@ -2,6 +2,7 @@
   "code": "bank_account_otp",
   "target": "ALL",
   "status": "published",
+  "institutions": ["banka"],
   "order": 7,
   "checklist": [
     "passport",

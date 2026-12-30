@@ -2,6 +2,7 @@
   "code": "bank_account_nlb",
   "target": "ALL",
   "status": "published",
+  "institutions": ["banka"],
   "order": 6,
   "checklist": [
     "national-identity-card",

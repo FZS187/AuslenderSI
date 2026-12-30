@@ -22,8 +22,19 @@ Localized fields are nonempty objects with language keys `sr`, `sl` or `en` and 
 | `country` | Optional uppercase two-letter code from `drzave` for a country-specific procedure |
 | `status` | `draft` for preview or `published` for import |
 | `order` | Positive integer for catalog ordering |
+| `institutions` | Ordered list of unique `ustanove.koda` values used to group the entire procedure in the catalog |
 | `steps` | Nonempty list of step objects |
 | `checklist` | Ordered list of unique document slugs from the steps. Use an empty list when there is nothing to prepare. |
+
+Set `"institutions": ["furs"]` for a FURS procedure. The importer resolves each code against `public.ustanove` and takes the link order from the list. An explicit list replaces the procedure's existing links, including when the list is empty. Older manifests without the field leave existing links intact.
+
+Filter the public catalog by sending `{"drzavljanstvo":"RS","ustanova":"furs"}` to `POST /rest/v1/rpc/katalog_postopkov`. To group the eligible catalog in one request, omit `ustanova` from the body and use this selection on the same endpoint.
+
+```text
+id,koda,naziv,postopek_ustanove(vrstni_red,ustanove(koda,naziv))
+```
+
+Each result includes a procedure UUID in `id` and localized names under the nested `ustanove.naziv` object. For the tax-number procedure, the nested link is `{"vrstni_red":1,"ustanove":{"koda":"furs","naziv":{"sr":"FURS","sl":"FURS","en":"FURS"}}}`.
 
 | Step field | Value |
 | --- | --- |

@@ -2,6 +2,7 @@
   "code": "podaljsanje_dovoljenja",
   "target": "NON_EU",
   "status": "published",
+  "institutions": ["upravna_enota"],
   "order": 4,
   "checklist": [
     "study-permit-form-11-1",

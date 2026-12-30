@@ -445,6 +445,9 @@ declare
       },
       "ciljna_skupina": "ALL"
     }
+  ],
+  "institutions": [
+    "banka"
   ]
 }'::jsonb;
     process_id uuid;
@@ -453,6 +456,8 @@ declare
     doc_id uuid;
     link jsonb;
     document_ids jsonb := '{}';
+    institution_ids jsonb;
+    missing_institution text;
 begin
     insert into public.postopki as p (koda, naziv, opis, vrstni_red, ciljna_skupina, drzava_koda, aktiven)
     values (content->>'koda', content->'naziv', content->'opis', (content->>'vrstni_red')::integer,
@@ -470,6 +475,34 @@ begin
                         where (s->>'id')::uuid = k.id)
     ) then
         raise exception 'Unmanaged steps in %. Review existing data before importing.', content->>'koda';
+    end if;
+
+    -- An explicit list manages links only for this guide. Legacy manifests leave them as they are.
+    if content ? 'institutions' then
+        select coalesce(jsonb_object_agg(i.koda, i.id), '{}'::jsonb)
+        into institution_ids
+        from public.ustanove i
+        where (content->'institutions') ? i.koda;
+
+        select code into missing_institution
+        from jsonb_array_elements_text(content->'institutions') as institutions(code)
+        where not (institution_ids ? code)
+        limit 1;
+        if found then
+            raise exception 'Unknown institution % in %. Use a code from public.ustanove.',
+                missing_institution, content->>'koda';
+        end if;
+
+        delete from public.postopek_ustanove
+        where postopek_id = process_id
+          and not exists (
+              select 1 from jsonb_each_text(institution_ids) as i(code, id)
+              where i.id::uuid = ustanova_id
+          );
+        insert into public.postopek_ustanove (postopek_id, ustanova_id, vrstni_red)
+        select process_id, (institution_ids->>code)::uuid, position::smallint
+        from jsonb_array_elements_text(content->'institutions') with ordinality as institutions(code, position)
+        on conflict (postopek_id, ustanova_id) do update set vrstni_red = excluded.vrstni_red;
     end if;
 
     -- Resolve old step-scoped UUIDs by slug. New documents have a shared, step-independent UUID.
@@ -1150,6 +1183,9 @@ declare
       },
       "ciljna_skupina": "ALL"
     }
+  ],
+  "institutions": [
+    "banka"
   ]
 }'::jsonb;
     process_id uuid;
@@ -1158,6 +1194,8 @@ declare
     doc_id uuid;
     link jsonb;
     document_ids jsonb := '{}';
+    institution_ids jsonb;
+    missing_institution text;
 begin
     insert into public.postopki as p (koda, naziv, opis, vrstni_red, ciljna_skupina, drzava_koda, aktiven)
     values (content->>'koda', content->'naziv', content->'opis', (content->>'vrstni_red')::integer,
@@ -1175,6 +1213,34 @@ begin
                         where (s->>'id')::uuid = k.id)
     ) then
         raise exception 'Unmanaged steps in %. Review existing data before importing.', content->>'koda';
+    end if;
+
+    -- An explicit list manages links only for this guide. Legacy manifests leave them as they are.
+    if content ? 'institutions' then
+        select coalesce(jsonb_object_agg(i.koda, i.id), '{}'::jsonb)
+        into institution_ids
+        from public.ustanove i
+        where (content->'institutions') ? i.koda;
+
+        select code into missing_institution
+        from jsonb_array_elements_text(content->'institutions') as institutions(code)
+        where not (institution_ids ? code)
+        limit 1;
+        if found then
+            raise exception 'Unknown institution % in %. Use a code from public.ustanove.',
+                missing_institution, content->>'koda';
+        end if;
+
+        delete from public.postopek_ustanove
+        where postopek_id = process_id
+          and not exists (
+              select 1 from jsonb_each_text(institution_ids) as i(code, id)
+              where i.id::uuid = ustanova_id
+          );
+        insert into public.postopek_ustanove (postopek_id, ustanova_id, vrstni_red)
+        select process_id, (institution_ids->>code)::uuid, position::smallint
+        from jsonb_array_elements_text(content->'institutions') with ordinality as institutions(code, position)
+        on conflict (postopek_id, ustanova_id) do update set vrstni_red = excluded.vrstni_red;
     end if;
 
     -- Resolve old step-scoped UUIDs by slug. New documents have a shared, step-independent UUID.
@@ -1997,6 +2063,9 @@ declare
       },
       "ciljna_skupina": "EU"
     }
+  ],
+  "institutions": [
+    "upravna_enota"
   ]
 }'::jsonb;
     process_id uuid;
@@ -2005,6 +2074,8 @@ declare
     doc_id uuid;
     link jsonb;
     document_ids jsonb := '{}';
+    institution_ids jsonb;
+    missing_institution text;
 begin
     insert into public.postopki as p (koda, naziv, opis, vrstni_red, ciljna_skupina, drzava_koda, aktiven)
     values (content->>'koda', content->'naziv', content->'opis', (content->>'vrstni_red')::integer,
@@ -2022,6 +2093,34 @@ begin
                         where (s->>'id')::uuid = k.id)
     ) then
         raise exception 'Unmanaged steps in %. Review existing data before importing.', content->>'koda';
+    end if;
+
+    -- An explicit list manages links only for this guide. Legacy manifests leave them as they are.
+    if content ? 'institutions' then
+        select coalesce(jsonb_object_agg(i.koda, i.id), '{}'::jsonb)
+        into institution_ids
+        from public.ustanove i
+        where (content->'institutions') ? i.koda;
+
+        select code into missing_institution
+        from jsonb_array_elements_text(content->'institutions') as institutions(code)
+        where not (institution_ids ? code)
+        limit 1;
+        if found then
+            raise exception 'Unknown institution % in %. Use a code from public.ustanove.',
+                missing_institution, content->>'koda';
+        end if;
+
+        delete from public.postopek_ustanove
+        where postopek_id = process_id
+          and not exists (
+              select 1 from jsonb_each_text(institution_ids) as i(code, id)
+              where i.id::uuid = ustanova_id
+          );
+        insert into public.postopek_ustanove (postopek_id, ustanova_id, vrstni_red)
+        select process_id, (institution_ids->>code)::uuid, position::smallint
+        from jsonb_array_elements_text(content->'institutions') with ordinality as institutions(code, position)
+        on conflict (postopek_id, ustanova_id) do update set vrstni_red = excluded.vrstni_red;
     end if;
 
     -- Resolve old step-scoped UUIDs by slug. New documents have a shared, step-independent UUID.
@@ -3138,6 +3237,9 @@ declare
       },
       "ciljna_skupina": "NON_EU"
     }
+  ],
+  "institutions": [
+    "upravna_enota"
   ]
 }'::jsonb;
     process_id uuid;
@@ -3146,6 +3248,8 @@ declare
     doc_id uuid;
     link jsonb;
     document_ids jsonb := '{}';
+    institution_ids jsonb;
+    missing_institution text;
 begin
     insert into public.postopki as p (koda, naziv, opis, vrstni_red, ciljna_skupina, drzava_koda, aktiven)
     values (content->>'koda', content->'naziv', content->'opis', (content->>'vrstni_red')::integer,
@@ -3163,6 +3267,34 @@ begin
                         where (s->>'id')::uuid = k.id)
     ) then
         raise exception 'Unmanaged steps in %. Review existing data before importing.', content->>'koda';
+    end if;
+
+    -- An explicit list manages links only for this guide. Legacy manifests leave them as they are.
+    if content ? 'institutions' then
+        select coalesce(jsonb_object_agg(i.koda, i.id), '{}'::jsonb)
+        into institution_ids
+        from public.ustanove i
+        where (content->'institutions') ? i.koda;
+
+        select code into missing_institution
+        from jsonb_array_elements_text(content->'institutions') as institutions(code)
+        where not (institution_ids ? code)
+        limit 1;
+        if found then
+            raise exception 'Unknown institution % in %. Use a code from public.ustanove.',
+                missing_institution, content->>'koda';
+        end if;
+
+        delete from public.postopek_ustanove
+        where postopek_id = process_id
+          and not exists (
+              select 1 from jsonb_each_text(institution_ids) as i(code, id)
+              where i.id::uuid = ustanova_id
+          );
+        insert into public.postopek_ustanove (postopek_id, ustanova_id, vrstni_red)
+        select process_id, (institution_ids->>code)::uuid, position::smallint
+        from jsonb_array_elements_text(content->'institutions') with ordinality as institutions(code, position)
+        on conflict (postopek_id, ustanova_id) do update set vrstni_red = excluded.vrstni_red;
     end if;
 
     -- Resolve old step-scoped UUIDs by slug. New documents have a shared, step-independent UUID.
@@ -4405,6 +4537,9 @@ declare
       },
       "ciljna_skupina": "NON_EU"
     }
+  ],
+  "institutions": [
+    "upravna_enota"
   ]
 }'::jsonb;
     process_id uuid;
@@ -4413,6 +4548,8 @@ declare
     doc_id uuid;
     link jsonb;
     document_ids jsonb := '{}';
+    institution_ids jsonb;
+    missing_institution text;
 begin
     insert into public.postopki as p (koda, naziv, opis, vrstni_red, ciljna_skupina, drzava_koda, aktiven)
     values (content->>'koda', content->'naziv', content->'opis', (content->>'vrstni_red')::integer,
@@ -4430,6 +4567,34 @@ begin
                         where (s->>'id')::uuid = k.id)
     ) then
         raise exception 'Unmanaged steps in %. Review existing data before importing.', content->>'koda';
+    end if;
+
+    -- An explicit list manages links only for this guide. Legacy manifests leave them as they are.
+    if content ? 'institutions' then
+        select coalesce(jsonb_object_agg(i.koda, i.id), '{}'::jsonb)
+        into institution_ids
+        from public.ustanove i
+        where (content->'institutions') ? i.koda;
+
+        select code into missing_institution
+        from jsonb_array_elements_text(content->'institutions') as institutions(code)
+        where not (institution_ids ? code)
+        limit 1;
+        if found then
+            raise exception 'Unknown institution % in %. Use a code from public.ustanove.',
+                missing_institution, content->>'koda';
+        end if;
+
+        delete from public.postopek_ustanove
+        where postopek_id = process_id
+          and not exists (
+              select 1 from jsonb_each_text(institution_ids) as i(code, id)
+              where i.id::uuid = ustanova_id
+          );
+        insert into public.postopek_ustanove (postopek_id, ustanova_id, vrstni_red)
+        select process_id, (institution_ids->>code)::uuid, position::smallint
+        from jsonb_array_elements_text(content->'institutions') with ordinality as institutions(code, position)
+        on conflict (postopek_id, ustanova_id) do update set vrstni_red = excluded.vrstni_red;
     end if;
 
     -- Resolve old step-scoped UUIDs by slug. New documents have a shared, step-independent UUID.
@@ -5344,6 +5509,9 @@ declare
       },
       "ciljna_skupina": "ALL"
     }
+  ],
+  "institutions": [
+    "furs"
   ]
 }'::jsonb;
     process_id uuid;
@@ -5352,6 +5520,8 @@ declare
     doc_id uuid;
     link jsonb;
     document_ids jsonb := '{}';
+    institution_ids jsonb;
+    missing_institution text;
 begin
     insert into public.postopki as p (koda, naziv, opis, vrstni_red, ciljna_skupina, drzava_koda, aktiven)
     values (content->>'koda', content->'naziv', content->'opis', (content->>'vrstni_red')::integer,
@@ -5369,6 +5539,34 @@ begin
                         where (s->>'id')::uuid = k.id)
     ) then
         raise exception 'Unmanaged steps in %. Review existing data before importing.', content->>'koda';
+    end if;
+
+    -- An explicit list manages links only for this guide. Legacy manifests leave them as they are.
+    if content ? 'institutions' then
+        select coalesce(jsonb_object_agg(i.koda, i.id), '{}'::jsonb)
+        into institution_ids
+        from public.ustanove i
+        where (content->'institutions') ? i.koda;
+
+        select code into missing_institution
+        from jsonb_array_elements_text(content->'institutions') as institutions(code)
+        where not (institution_ids ? code)
+        limit 1;
+        if found then
+            raise exception 'Unknown institution % in %. Use a code from public.ustanove.',
+                missing_institution, content->>'koda';
+        end if;
+
+        delete from public.postopek_ustanove
+        where postopek_id = process_id
+          and not exists (
+              select 1 from jsonb_each_text(institution_ids) as i(code, id)
+              where i.id::uuid = ustanova_id
+          );
+        insert into public.postopek_ustanove (postopek_id, ustanova_id, vrstni_red)
+        select process_id, (institution_ids->>code)::uuid, position::smallint
+        from jsonb_array_elements_text(content->'institutions') with ordinality as institutions(code, position)
+        on conflict (postopek_id, ustanova_id) do update set vrstni_red = excluded.vrstni_red;
     end if;
 
     -- Resolve old step-scoped UUIDs by slug. New documents have a shared, step-independent UUID.
@@ -6143,6 +6341,9 @@ declare
       },
       "ciljna_skupina": "ALL"
     }
+  ],
+  "institutions": [
+    "upravna_enota"
   ]
 }'::jsonb;
     process_id uuid;
@@ -6151,6 +6352,8 @@ declare
     doc_id uuid;
     link jsonb;
     document_ids jsonb := '{}';
+    institution_ids jsonb;
+    missing_institution text;
 begin
     insert into public.postopki as p (koda, naziv, opis, vrstni_red, ciljna_skupina, drzava_koda, aktiven)
     values (content->>'koda', content->'naziv', content->'opis', (content->>'vrstni_red')::integer,
@@ -6168,6 +6371,34 @@ begin
                         where (s->>'id')::uuid = k.id)
     ) then
         raise exception 'Unmanaged steps in %. Review existing data before importing.', content->>'koda';
+    end if;
+
+    -- An explicit list manages links only for this guide. Legacy manifests leave them as they are.
+    if content ? 'institutions' then
+        select coalesce(jsonb_object_agg(i.koda, i.id), '{}'::jsonb)
+        into institution_ids
+        from public.ustanove i
+        where (content->'institutions') ? i.koda;
+
+        select code into missing_institution
+        from jsonb_array_elements_text(content->'institutions') as institutions(code)
+        where not (institution_ids ? code)
+        limit 1;
+        if found then
+            raise exception 'Unknown institution % in %. Use a code from public.ustanove.',
+                missing_institution, content->>'koda';
+        end if;
+
+        delete from public.postopek_ustanove
+        where postopek_id = process_id
+          and not exists (
+              select 1 from jsonb_each_text(institution_ids) as i(code, id)
+              where i.id::uuid = ustanova_id
+          );
+        insert into public.postopek_ustanove (postopek_id, ustanova_id, vrstni_red)
+        select process_id, (institution_ids->>code)::uuid, position::smallint
+        from jsonb_array_elements_text(content->'institutions') with ordinality as institutions(code, position)
+        on conflict (postopek_id, ustanova_id) do update set vrstni_red = excluded.vrstni_red;
     end if;
 
     -- Resolve old step-scoped UUIDs by slug. New documents have a shared, step-independent UUID.
