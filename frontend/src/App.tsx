@@ -3,6 +3,7 @@ import AuthPage, { type AccessMode } from './pages/AuthPage'
 import SplashIntro from './components/SplashIntro'
 import HomePage from './pages/HomePage'
 import { supabase } from './lib/supabase'
+import { initialLanguage, languageKey, locale } from './language'
 
 function shouldShowIntro(): boolean {
   // Uvod predvajamo samo ob nalaganju aplikacije (F5 za preizkus),
@@ -14,6 +15,13 @@ function shouldShowIntro(): boolean {
 export default function App() {
   const [access, setAccess] = useState<AccessMode | null>(null)
   const [accountId, setAccountId] = useState<string | null>(null)
+  const [language, setLanguage] = useState(initialLanguage)
+  useEffect(() => {
+    document.documentElement.lang = locale(language)
+    try {
+      localStorage.setItem(languageKey, language)
+    } catch { /* The in-memory selection still works when storage is blocked. */ }
+  }, [language])
   const [introVisible, setIntroVisible] = useState(shouldShowIntro)
 
   const completeIntro = useCallback(() => setIntroVisible(false), [])
@@ -39,10 +47,12 @@ export default function App() {
     <div className={introVisible ? 'app-root app-root--intro' : 'app-root'}>
       <div aria-hidden={introVisible} inert={introVisible}>
         {!access ? (
-          <AuthPage onContinue={setAccess} />
+          <AuthPage language={language} onLanguageChange={setLanguage} onContinue={setAccess} />
         ) : (
           <HomePage
             key={accountId ?? access}
+            language={language}
+            onLanguageChange={setLanguage}
             access={access}
             onRequireLogin={() => setAccess(null)}
             onSignOut={() => {

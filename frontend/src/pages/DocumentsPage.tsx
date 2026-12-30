@@ -1,3 +1,4 @@
+import { type Language } from '../language'
 import { reportFailure } from '../lib/diagnostics'
 import { useDocumentProgress } from '../hooks/useDocumentProgress'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
@@ -7,7 +8,6 @@ import { guideLabels } from '../components/guideLabels'
 import { fetchChecklist, isDocumentReady, saveDocumentProgress, type DocumentItem } from '../services/documents'
 import '../documents.css'
 
-type Language = 'sl' | 'en' | 'sr' | 'mk' | 'bs' | 'cnr'
 type Props = {
   process: Proces
   language: Language
@@ -23,8 +23,6 @@ const copy = {
   en: { heading: 'Document checklist', back: 'Back', loading: 'Loading documents ...', error: 'Could not load documents.', saveError: 'Could not save your change.', retry: 'Try again', empty: 'No documents have been added to this procedure.', prepared: 'prepared', ready: 'Document prepared', mark: 'Mark document as prepared', details: 'Document details', description: 'About this document', office: 'Where to obtain it', download: 'Download official form', notAvailable: 'There is no form link for this document.', loginTitle: 'Log in required', loginText: 'Log in to mark documents as prepared and save your progress.', login: 'Log in', cancel: 'Close', expired: 'Document expired', validUntil: 'Valid until' },
   sr: { heading: 'Spisak dokumenata', back: 'Nazad', loading: 'Učitavanje dokumenata ...', error: 'Dokumenti nisu dostupni.', saveError: 'Promena nije sačuvana.', retry: 'Pokušaj ponovo', empty: 'Za ovaj postupak još nema dokumenata.', prepared: 'pripremljeno', ready: 'Dokument je pripremljen', mark: 'Označi da imam dokument', details: 'Detalji dokumenta', description: 'Opis dokumenta', office: 'Gde se nabavlja', download: 'Preuzmi zvanični obrazac', notAvailable: 'Za ovaj dokument nema linka do obrasca.', loginTitle: 'Potrebna je prijava', loginText: 'Prijavite se da označite dokumente koje imate i sačuvate napredak.', login: 'Prijava', cancel: 'Zatvori', expired: 'Dokument je istekao', validUntil: 'Važi do' },
   mk: { heading: 'Список на документи', back: 'Назад', loading: 'Се вчитуваат документи ...', error: 'Документите не се достапни.', saveError: 'Промената не е зачувана.', retry: 'Обиди се повторно', empty: 'Нема документи за оваа постапка.', prepared: 'подготвени', ready: 'Документот е подготвен', mark: 'Означи како подготвен', details: 'Детали за документот', description: 'Опис', office: 'Каде да се добие', download: 'Преземи образец', notAvailable: 'Нема образец за преземање.', loginTitle: 'Потребна е најава', loginText: 'Најавете се за да го зачувате напредокот.', login: 'Најава', cancel: 'Затвори', expired: 'Документот е истечен', validUntil: 'Важи до' },
-  bs: { heading: 'Spisak dokumenata', back: 'Nazad', loading: 'Učitavanje dokumenata ...', error: 'Dokumenti nisu dostupni.', saveError: 'Promjena nije sačuvana.', retry: 'Pokušaj ponovo', empty: 'Za ovaj postupak nema dokumenata.', prepared: 'pripremljeno', ready: 'Dokument je pripremljen', mark: 'Označi dokument kao pripremljen', details: 'Detalji dokumenta', description: 'Opis', office: 'Gdje se pribavlja', download: 'Preuzmi službeni obrazac', notAvailable: 'Nema obrasca za preuzimanje.', loginTitle: 'Potrebna je prijava', loginText: 'Prijavite se da sačuvate napredak.', login: 'Prijava', cancel: 'Zatvori', expired: 'Dokument je istekao', validUntil: 'Važi do' },
-  cnr: { heading: 'Spisak dokumenata', back: 'Nazad', loading: 'Učitavanje dokumenata ...', error: 'Dokumenti nisu dostupni.', saveError: 'Promjena nije sačuvana.', retry: 'Pokušaj ponovo', empty: 'Za ovaj postupak nema dokumenata.', prepared: 'pripremljeno', ready: 'Dokument je pripremljen', mark: 'Označi dokument kao pripremljen', details: 'Detalji dokumenta', description: 'Opis', office: 'Gdje se pribavlja', download: 'Preuzmi zvanični obrazac', notAvailable: 'Nema obrasca za preuzimanje.', loginTitle: 'Potrebna je prijava', loginText: 'Prijavite se da sačuvate napredak.', login: 'Prijava', cancel: 'Zatvori', expired: 'Dokument je istekao', validUntil: 'Važi do' },
 } as const
 
 function Icon({ name }: { name: 'doc' | 'back' | 'right' | 'check' | 'download' }) {

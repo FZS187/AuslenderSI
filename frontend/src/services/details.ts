@@ -1,3 +1,4 @@
+import { locale } from '../language'
 import { db, translated } from './common'
 
 export async function documentNames(id: string, language: string) {
@@ -14,7 +15,7 @@ export async function documentNames(id: string, language: string) {
 export async function notices(user: string, language: string) {
   const { data } = await db().from('opomniki').select('id,naslov,rok_ob')
     .eq('uporabnik_id', user).order('rok_ob').throwOnError()
-  const date = new Intl.DateTimeFormat(language === 'cnr' ? 'sr-Latn' : language, {
+  const date = new Intl.DateTimeFormat(locale(language), {
     dateStyle: 'medium', timeStyle: 'short',
   })
   return data.map(row => ({ id: row.id, title: row.naslov + ' · ' + date.format(new Date(row.rok_ob)) }))

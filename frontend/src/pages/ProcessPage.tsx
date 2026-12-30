@@ -1,3 +1,4 @@
+import { locale, type Language } from '../language'
 import { reportFailure } from '../lib/diagnostics'
 import { lazy, Suspense, useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import StepDialog from '../components/StepDialog'
@@ -11,7 +12,6 @@ import '../process.css'
 
 const StepSections = lazy(() => import('../components/StepSections'))
 
-type Language = 'sl' | 'en' | 'sr' | 'mk' | 'bs' | 'cnr'
 type AccessMode = 'guest' | 'authenticated'
 
 type Props = {
@@ -26,12 +26,10 @@ type Props = {
   onRequireLogin: () => void
 }
 
-const loadErrors = {
+const loadErrors: Record<Language, string> = {
   sl: 'Korakov ni bilo mogoče naložiti.',
   en: 'Unable to load step information.',
   sr: 'Nije moguće učitati podatke o koraku.',
-  bs: 'Nije moguće učitati podatke o koraku.',
-  cnr: 'Nije moguće učitati podatke o koraku.',
   mk: 'Не може да се вчитаат податоците за чекорот.',
 }
 
@@ -56,16 +54,6 @@ const translations = {
     detail: 'Детали за чекорот', close: 'Затвори', login: 'Најава', guest: 'Само најавени корисници можат да означат завршен чекор и да го зачуваат напредокот.', guestTitle: 'Потребна е најава',
     loading: 'Се вчитуваат чекорите ...', empty: 'Чекорите не се достапни.',
     saving: 'Зачувување ...', error: 'Не може да се зачува напредокот.', progressError: 'Не може да се вчита напредокот.' },
-  bs: { back: 'Nazad', documents: 'Spisak dokumenata', step: 'korak', required: 'Obavezan korak',
-    completed: 'Završeno', checkbox: 'Korak je završen', markDone: 'Označi kao završeno', markUndone: 'Označi kao nezavršeno',
-    detail: 'Detalji koraka', close: 'Zatvori', login: 'Prijava', guest: 'Samo prijavljeni korisnici mogu označiti korak kao završen i sačuvati napredak.', guestTitle: 'Potrebna je prijava',
-    loading: 'Učitavanje koraka ...', empty: 'Koraci trenutno nisu dostupni.',
-    saving: 'Čuvanje ...', error: 'Napredak nije moguće sačuvati.', progressError: 'Napredak nije moguće učitati.' },
-  cnr: { back: 'Nazad', documents: 'Spisak dokumenata', step: 'korak', required: 'Obavezan korak',
-    completed: 'Završeno', checkbox: 'Korak je završen', markDone: 'Označi kao završeno', markUndone: 'Označi kao nezavršeno',
-    detail: 'Detalji koraka', close: 'Zatvori', login: 'Prijava', guest: 'Samo prijavljeni korisnici mogu označiti korak kao završen i sačuvati napredak.', guestTitle: 'Potrebna je prijava',
-    loading: 'Učitavanje koraka ...', empty: 'Koraci trenutno nisu dostupni.',
-    saving: 'Čuvanje ...', error: 'Napredak nije moguće sačuvati.', progressError: 'Napredak nije moguće učitati.' },
 } as const
 
 function Glyph({ name, size = 22 }: { name: string; size?: number }) {
@@ -150,7 +138,7 @@ export default function ProcessPage({ process, language, access, onBack, onDocum
     </button>
   </p>
   const fallback = [...new Set(steps.map(row => row.korak.language).filter(code => code !== language))]
-  const names = fallback.length ? new Intl.DisplayNames([language === 'cnr' ? 'sr-Latn' : language], { type: 'language' }) : null
+  const names = fallback.length ? new Intl.DisplayNames([locale(language)], { type: 'language' }) : null
   const selectedStep = steps.find((row) => row.korak_id === selectedId) ?? null
   // Completed steps first, in their completion order. Unfinished retain database vrstni_red.
   // Only the visual order changes: the stored progress and process steps are untouched.
@@ -270,14 +258,14 @@ export default function ProcessPage({ process, language, access, onBack, onDocum
           {savingId ? text.saving : isComplete(selectedStep.korak_id) ? text.markUndone : text.markDone}
         </button>
       </>}>
-      <div lang={selectedStep.korak.language}>
+      <div lang={locale(selectedStep.korak.language)}>
         {selectedStep.korak.kratak_opis && <p className="step-summary">{selectedStep.korak.kratak_opis}</p>}
-        {selectedStep.obavezan && <span className="process-required-tag" lang={language}>{text.required}</span>}
+        {selectedStep.obavezan && <span className="process-required-tag" lang={locale(language)}>{text.required}</span>}
       </div>
       <StepContent key={selectedStep.korak_id} overview={selectedStep} process={process} language={language}>
         {row => <>
           <Suspense fallback={<p role="status">{text.loading}</p>}>
-            <div lang={row.korak.language}><StepSections step={row.korak} /></div>
+            <div lang={locale(row.korak.language)}><StepSections step={row.korak} /></div>
           </Suspense>
           <StepDocuments progressRevision={progressRevision} group={group} onProgressChanged={onProgressChanged}
             row={row} processId={process.id} language={language} userId={userId} text={text}

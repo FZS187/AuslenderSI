@@ -59,11 +59,7 @@
   white-space: nowrap;
 }
 .home-brand-mark { width: 44px; height: 32px; flex: none; }
-.home-lang-wrap { position: relative; z-index: 20; flex: none; }
-.home-lang-trigger { min-width: 90px; height: 41px; padding: 5px 10px; }
-.home-lang-trigger svg:not(.home-flag) { flex: none; }
-.home-flag { width: 27px; height: 27px; display: block; border-radius: 50%; overflow: hidden; border: 1px solid #d4dfeb; }
-.home-language-menu { right: 0; top: calc(100% + 8px); }
+
 .home-profile-button {
   display: inline-flex; flex-direction: column; align-items: center; justify-content: center;
   gap: 2px; max-width: 118px; min-width: 66px;
@@ -162,8 +158,7 @@
   .home-profile-name { max-width: 49px; }
   .home-brand-mark { width: 35px; }
   .home-brand { gap: 5px; font-size: var(--app-body); }
-  .home-lang-trigger { min-width: 85px; padding-inline: 8px; gap: 5px; }
-  .home-flag { width: 24px; height: 24px; }
+
   .home-view { padding-inline: 18px; }
   .home-process-icon { flex-basis: 47px; height: 47px; width: 47px; }
   .home-process-card { padding: 12px; gap: 10px; }
