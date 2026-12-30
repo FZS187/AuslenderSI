@@ -1,0 +1,350 @@
+{
+  "_source": {
+    "title": [
+      "0199f71db8b25c0d86f1cb2b2aa86918db6c358e9248c6e08b7bc80f79a6c266"
+    ],
+    "summary": [
+      "9588f8e9230ff5f59fce6dc87e6f8f1a1841bce9a46ecec83b307930300577df"
+    ],
+    "steps/check-tax-residency/title": [
+      "ec5e47c0325ed88cb5dd42f65db4db014fbb70529ba6e7bd5f035d99bf8f48d8"
+    ],
+    "steps/check-tax-residency/summary": [
+      "5ff2ebd4e3ecc3cf35c996b6ac4274324a52c4ca67a9b792124568663cb794aa"
+    ],
+    "steps/check-tax-residency/markdown": [
+      "90afbfc9955a2148c97d3121c247629ede41940d6f8e1a8f63bab8e87989ecb6",
+      "400e56ea897e389a5787e9f0357a9a8cb66615b38a70afd0ab2ff06df812ffb6",
+      "2b1107c480554364106d41c21ae660bb3256763bed4f798b87a624953ead574b",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "702d90987d25d3cdae7409011e3148d7f1e0fb2dcde37a79b2204b4b9973a92f",
+      "2133b4398c237bb54dd30076598eb07023c19b34f1b3a5ce5ac123eadc0dc56d",
+      "586eee6cc910fd84cbaccd76191414705f02fa1243ac75c1f8ede5e242e668c0",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "64235f6ad3f0eb245cddd9d064742f16cf52c5244a5618652ce1701652bd8102",
+      "df94a8fe285020ecceaad855ef83155d79c7b3441517da124087a7abec841e7e"
+    ],
+    "steps/collect-residency-evidence/title": [
+      "257e8f1997a9002bd58907edfa36619fc209c94f66755b1316c27cd8a30254a4"
+    ],
+    "steps/collect-residency-evidence/summary": [
+      "3fb020eaebf6cfb7ded7d59a78c309d6a63ad9c3eac6774b5d8dd8e4728ae133"
+    ],
+    "steps/collect-residency-evidence/markdown": [
+      "a61495ba1c22a63044cceb764e2e0e98ccee43ce8c4c0bee2eaadee064643756",
+      "5d527562c68f2308a0080b40f704ff9faf4cdf5804e3e799fbe8d3a1e14ad2d7",
+      "d20917c22ae2cfb0eccb599aae4303592a143ccd95a904187c99e9b12f7aa81b",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "c8878e7154ba3967390f843d5d2a3c8eab4b0392c95b1205cbebdbba270784ea",
+      "b89b68beb80b9a9f096ad081145b2c9ff8b03d22fe218870ee5832771fe819d9",
+      "6e51ea3c207ffb7c3a4550389aec5a1d5daeca183c4c0d47069a4e3dcc44b510"
+    ],
+    "steps/collect-residency-evidence/conditions/single-residence-work-permit": [
+      "bda97467cdd2af3c4c2fa8f89e4516475bb2e0252002f38f367929724afd1331"
+    ],
+    "steps/collect-residency-evidence/conditions/temporary-address-registration-certificate": [
+      "7ad1034f4bafe87bad2f150a4bc6b2b87e17983825af1299a502b24f1ab8e879"
+    ],
+    "steps/collect-residency-evidence/conditions/rental-agreement": [
+      "833423b46887747f03461173ae6e937c18ba7f7a5410f629d35da27be6610c16"
+    ],
+    "steps/collect-residency-evidence/conditions/employment-contract": [
+      "9e0fc8ae9dd6b006cb974892db27783c73c226f77f9944afb7eca28ec7c3ea6b"
+    ],
+    "steps/collect-residency-evidence/conditions/work-permit": [
+      "7c0645e6ccf0dbfad9f8ef893cae87ab66da5c757162a49f5ac3161722cae134"
+    ],
+    "steps/collect-residency-evidence/conditions/study-admission": [
+      "f3797639be8f534e9317d74e8594393ce6fdbcb5a02362e058292245e9136516"
+    ],
+    "steps/complete-arrival-questionnaire/title": [
+      "cc3023f9858dd4d7be5b2cbee5ecc9bb18b1a42a814fd57dcf2c8f5a4384bea4"
+    ],
+    "steps/complete-arrival-questionnaire/summary": [
+      "d4c99b56db5cf2163ee4607cee11fbda15aff54718c06379de0369a0d30d56c4"
+    ],
+    "steps/complete-arrival-questionnaire/markdown": [
+      "c5bbf604a2f69dbf5e0bcf92ca3f319b37f2cd547095aaf032894b20d1d280a6",
+      "19b8bedec33c2815dbb9d7ac3f530a49446554f0dd054e106d0e1e677a743338",
+      "7f3249e74e3b6d0f9d710da6549683d98a117743ca76025bf894b4051ca65ae3",
+      "d2bc51fa6dc6e113cf8e507e8ee1280d736f18e04129e9b6776cbf98429dc177",
+      "52d9a84738c8dbfd24cd31d829399b0b829fc4a6fd461dc62426200fbeee226c",
+      "656ee55a7c983e3f8cbabe5e00263043ddc6344bec4b67e3bca03a1b5804fdc7",
+      "706941942cff216a0531f81bccb47841fc7b601d43435a2d743f9558e4109d94",
+      "c1558bc15a81e2dcc00f0770e51017a25bfad690968bd51d9d551f4b0a2be61d",
+      "ed668adaaea47bf52a39cb6679262432654d2abfe979d55719105d70845f7cbb",
+      "217c6e3f59200b586ba38e55f52033ee6bef7a7de2ba97b1958a439620b1aef6",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "7ee19c6a268323a4964ce172b6f129f9b2ab516bf5f2991cfdbf5664d17bbeb7",
+      "6a3d05956a231db6e28646046b27d4e72da3071fb060474e5f54bcb4caf9a97d",
+      "7686f41d411177daffa7af7295b3901ad842dea1515f85b75b472e43067799bb",
+      "5e8e092baf0e3dc7719f7227e74585788f5306a627c957f1e4848d74b61a8783",
+      "a03031241ea7cc0681d9f0743d6fcf17afc814056ad45cb6f6e761a1c7af73cd",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "3739ddcb35bdb45bfa8d4e630a2251e1a5a988eb34c4d1100311600214b17d09",
+      "e8afa356893452d4aabdc129029160171b3182202d1b7d4c13f5d79baaced5df",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "6c310c7d5b8f90e4b25569a61ace4ea97f8b78c46bb352ebc075e15db0660356",
+      "15eaedfb3358650c7f2c27c40ff151bebf770932bd9e160434fb6500f80ae7d1",
+      "46a9bd12e2504ed78a19f2a45cea8f42086eac413aef33bd1755f8d831c119aa",
+      "1f8c17b1163768e17d558db682709eb3d74c628677725154c9996909ff5e3d82",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a72953238e896a9c40cd9155a6b586af6d37905358abfd62884a070679dc3c20",
+      "ff2134ba7aa76769966e2ab3880010c506c34d60c143b6b82eafbc227cc0b209",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ffb7f307960fbb5a6a106f42718cf4d02dd4273103e9b94b0b50057765a0ef1b",
+      "ced20a1815911e29f10856792dae6cb5269c7024a1946c243f84534ae6b857ec"
+    ],
+    "steps/submit-residency-application/title": [
+      "6539fde022056dd1e4b01cc8ef0bf6ce0e977e1c862ee214b028b284a7db035a"
+    ],
+    "steps/submit-residency-application/summary": [
+      "e83cb2bdd302d82e629518feed168f733f0e41caca0d49941d91a5ad34344527"
+    ],
+    "steps/submit-residency-application/markdown": [
+      "f1b7251ed781b6565bfc21381a3e71ae4731e5071e4e2a50b2d7b93f35f104ad",
+      "aee67d682fa0e404df8bcbe86633cc8c4d6fa651057906cb1f47e797fdedd1fc",
+      "30b61674193094dff496e74b78ab1a3c1c0b2854410df2b3da13a580bbe286c2",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "e6a679c5a1120c6ce6aaa74942d004fd96cad522d0bd53a0ae7862995c2f7103",
+      "0ddfc443aa48ba7234fd2c54e70659f08b2d14be0e2e1163fb565a0e875d73a6"
+    ],
+    "steps/follow-residency-application/title": [
+      "d861c99959ef9cd75473fca7f71ac5b1787123a2662ab53dae79b3d5619e3d22"
+    ],
+    "steps/follow-residency-application/summary": [
+      "358f6cde1f97194dd01c041316c5dd19ced9909ae55d747a0b23beabf1d14a4e"
+    ],
+    "steps/follow-residency-application/markdown": [
+      "e6410513b37f9023adedde12f00d56739dc47d84afa894d617453bfd1e8be047",
+      "916aeb58a26b6f1d8acd8304262af2ddc61f7516bcc156c7db06c9f5fded75be",
+      "51fd9d0d98f53fa41c16f2ced3295c7b8c09a35e9e02fcf49074959b3c448177"
+    ],
+    "steps/follow-residency-application/conditions/family-residence-evidence": [
+      "85d829957280cd91a13a5dbe6a73d2e48dd46d5dae5e58355600e40c99e6a409"
+    ],
+    "steps/receive-residency-decision/title": [
+      "2e0e04f55de632ae5ce14c1ca2f1123821e500150bb33dc1caec4c9eec61f512"
+    ],
+    "steps/receive-residency-decision/summary": [
+      "863e5a861f1cc46c8c9a43f4a9f8d2e3e9688cd2abe884422735825305f88659"
+    ],
+    "steps/receive-residency-decision/markdown": [
+      "4e1ff14b2fe64a64e40296afdad3809e99c8c2c5cdb0e6d611dd4801766a942a",
+      "9734dc6085d458607e458db3c0bc2d2e4486fc10f373ca9027dd21fe4fe9f602",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "c4c1fd80d2fdd963170a56c30cf1dfcba7b8536a86c4b77f416c1832c1b6ed2d",
+      "5f8cbe9f74362f22576a3cf8f9a3f858bb85c9d756049c466da061649c6b4b45",
+      "4e97e85650c440cfed99f5166146b8273ce1012f0116dc983a0f3ff1ba68eb04"
+    ],
+    "documents/single-residence-work-permit/title": [
+      "113fbe3c673c47f3c0699fb1f9576f6209f030a1a6479b350456bf4bf04f62d7"
+    ],
+    "documents/single-residence-work-permit/summary": [
+      "f07abf6744d2972c5d5f83165c1d6a84b9e0d192b9f5b9a184cd31d89ea19e01"
+    ],
+    "documents/single-residence-work-permit/details": [
+      "547a5611325679ee66d3b3791346f837f8b58f92a15ee75556c48ee9a2b3bd8d"
+    ],
+    "documents/single-residence-work-permit/authority": [
+      "3db4e1181cdd6f046265128c23dff665c61c8e2be215c02e2d9d14eeed99b83d"
+    ],
+    "documents/temporary-address-registration-certificate/title": [
+      "4169815d2907c645eb4d6db75058563522f8411d3d35221ff066c5652e21cc08"
+    ],
+    "documents/temporary-address-registration-certificate/summary": [
+      "b768e6f4eb1ee315b5a18d3f45ca33905746ab2ba91385d110a5d3c9ad532de0"
+    ],
+    "documents/temporary-address-registration-certificate/details": [
+      "5871241579b65b33aa285e67dd13dd767d6da411c20c33ec68e9e7a8ae34623f"
+    ],
+    "documents/temporary-address-registration-certificate/authority": [
+      "e21a0d1597db22d7223510b306054306886ba7fa9a3baac57cf37a1190162735"
+    ],
+    "documents/rental-agreement/title": [
+      "3e5213153169c4fbc81b80a281141dd2fa6d2c7b7f9a980fd0399da684779a8c"
+    ],
+    "documents/rental-agreement/summary": [
+      "126e26a8d734f700875db10c9c92224a540a9be3f365061e3173e2ae93058ea0"
+    ],
+    "documents/rental-agreement/details": [
+      "43aac0abb15ffe78df9e9e0b0359a68fcf7f9becdc93a45e9bcda5e1f697c83e"
+    ],
+    "documents/rental-agreement/authority": [
+      "5c69794d6fe77f1348cbefaeddb2c9c42881b44b57e2ff6c498ce9e9b0473d86"
+    ],
+    "documents/employment-contract/title": [
+      "ccbec6db622cc4e5804f1c03c1ca292470534bff94b1412da400be94017d8779"
+    ],
+    "documents/employment-contract/summary": [
+      "c694ec7ce97a1be4144cbf39b919f5063ba5705ec47b011d0584d8dfbfaaffb4"
+    ],
+    "documents/employment-contract/details": [
+      "c9dd0b8e0a45518bb89d0c04468b8c8bc53a9cd317f5fbf789581277ff3b332d"
+    ],
+    "documents/employment-contract/authority": [
+      "f80b12e125281f1aab770f1323032da58a094c0153e3f877831f9356a9d1716d"
+    ],
+    "documents/work-permit/title": [
+      "5581e56326e297348a59cca294c6fd17356b5ef05d36a24c56d1af0eb68ca9e0"
+    ],
+    "documents/work-permit/summary": [
+      "20b930e96963dbba0f3e1b6b35673e0c350c7af1b9c58935c8f4374e688f5a3d"
+    ],
+    "documents/work-permit/details": [
+      "93a57adff30458299f2fca95b21ec578ec0f9a2cf1fe44738df13d127e94ed0f"
+    ],
+    "documents/work-permit/authority": [
+      "ca315008aa9d9e466dcb222fc7f0e8de0b5a224ba58878163964eeccecd1b8c9"
+    ],
+    "documents/study-admission/title": [
+      "7d5249f6c429f7f5e2fb9652141e6dad1b80c591f172f81494810a8571fa8aec"
+    ],
+    "documents/study-admission/summary": [
+      "49eb54f4229696c5c50f5cbfa74c5fe06ede15fd8086f1ecdc9bc9560ce9aa9a"
+    ],
+    "documents/study-admission/details": [
+      "f767cd3b702b8db43cc996706a1f02a890e134f80750a68c82aadb00491f5540"
+    ],
+    "documents/study-admission/authority": [
+      "3a9edfa7dc8da3d76b1d627ff727ecaca545ab0bd21f2794fdac4ccf8431a16b"
+    ],
+    "documents/tax-residence-arrival-form/title": [
+      "e7cd5bf2122165b16235614438625bf191d3beacf5e0b91011febe31a2cf7199"
+    ],
+    "documents/tax-residence-arrival-form/summary": [
+      "28a621ff10121f914796f9297b100a5c72670f0a0b4f43c6142569900f375c7c"
+    ],
+    "documents/tax-residence-arrival-form/details": [
+      "93224e0a902f7c1e5cf3de58128a561d1a7d933ca1cee346dbd790f65d7e0f81"
+    ],
+    "documents/tax-residence-arrival-form/authority": [
+      "0ec7b2fabc6448c666500b478eb894e2c53d8a9cb567ddd3afa10322af74ece4"
+    ],
+    "documents/family-residence-evidence/title": [
+      "9aa8025765ec7afe608b960c7953828754a0b197b27b742f9040bfa2dd8f8328"
+    ],
+    "documents/family-residence-evidence/summary": [
+      "8b91cd3e6d7b36f702c248018736b04fe443012a1f19ad509b2c5452098cbc7e"
+    ],
+    "documents/family-residence-evidence/details": [
+      "318a1da43b421c7fadf4b20615aa3be0c95d6188b2b92d7535a23fab6ef52101"
+    ],
+    "documents/family-residence-evidence/authority": [
+      "baca4c887915e504c1455ec06efc114ef0eabdb77cafb6fcdbeae38fcd264b8d"
+    ],
+    "documents/tax-residency-status-decision/title": [
+      "fbb8a597f8e2a7266ac354f8ee3b9c7e543bcc9bcc499edbe82c66b0c9a62948"
+    ],
+    "documents/tax-residency-status-decision/summary": [
+      "2e29730505b0ea1cbef076708493dfb568bc6f1f3e6d9887b82629b50f4cb9ea"
+    ],
+    "documents/tax-residency-status-decision/details": [
+      "ad986bbd231a8d8fd0cafa192a0611441583d6d9792a4b31a8bdf8d9e04cab63"
+    ],
+    "documents/tax-residency-status-decision/authority": [
+      "0ec7b2fabc6448c666500b478eb894e2c53d8a9cb567ddd3afa10322af74ece4"
+    ]
+  },
+  "title": "Ugotovitev rezidentskega statusa – prihod v Republiko Slovenijo",
+  "summary": "Po preselitvi ali vrnitvi v Slovenijo vloži vlogo pri FURS-u za ugotovitev davčnega rezidentstva.",
+  "steps": {
+    "check-tax-residency": {
+      "title": "Preveri, ali moraš urediti davčno rezidentstvo",
+      "summary": "Preveri merila FURS-a in rok po spremembi, ki vpliva na tvoj davčni status.",
+      "markdown": "## eligibility | Kdaj vložiš vlogo?\n- Če se preseliš ali vrneš v Slovenijo in vzpostaviš vezi, ki vplivajo na davčno rezidentstvo, vloži vlogo pri FURS-u za ugotovitev statusa. Davčni status ureja FURS. Prijavo naslova in dovoljenje za prebivanje urediš v ustreznem postopku pri upravni enoti.\n- FURS med drugim presoja uradno prijavljeno stalno prebivališče, običajno bivališče, središče osebnih in ekonomskih interesov ter prisotnost v Sloveniji več kot 183 dni v koledarskem letu. Druge vezi lahko zadoščajo že pred tem pragom.\n\n## warning | Če si v Sloveniji izključno zaradi študija\n- FURS navaja, da se oseba, ki je v Slovenijo prišla izključno zaradi študija, šteje za nerezidenta. Če izpolnjuješ merila za rezidentstvo ali so se ti okoliščine spremenile, lahko vložiš vlogo, da FURS ugotovi tvoj status.\n- Če te dve državi štejeta za davčnega rezidenta, to navedi FURS-u. Sporazum o izogibanju dvojnega obdavčevanja lahko vpliva na status za to obdobje.\n\n## deadline | Kateri rok velja?\n- eDavki navaja rok 8 dni od nastanka spremembe, ki vpliva na davčno rezidentstvo. Ugotovi datum te spremembe in pripravi ustrezna dokazila."
+    },
+    "collect-residency-evidence": {
+      "title": "Pripravi podatke in dokazila",
+      "summary": "Pripravi davčno številko, naslove, datum prihoda in dokazila za okoliščine, ki jih navajaš.",
+      "markdown": "## actions | Katere podatke pripraviš?\n- Poišči slovensko davčno številko. Če je še nimaš, poglej vodič Pridobitev slovenske davčne številke in postopek DR-02.\n- Zapiši naslov v Sloveniji, prejšnji naslov v tujini, datum prihoda, predvideno trajanje bivanja in obdobje, za katero želiš odločbo. Pripravi podatke o tem, kje živiš ter kje imaš zaposlitev, družino ali druge pomembne vezi.\n\n## actions | Katera dokazila priložiš?\n- Priloži dokazila za svoje navedbe. Na primer, priloži kopijo enotnega dovoljenja, če ga imaš, najemno pogodbo, če najemaš stanovanje, ali pogodbo o zaposlitvi, če navajaš zaposlitev.\n- Glede na primer pripravi dokazilo o prijavljenem prebivališču, delovno dovoljenje ali potrdilo o študiju. FURS lahko zahteva tudi dokazila o naslovu partnerja ali otrok.",
+      "conditions": {
+        "single-residence-work-permit": "Priloži, če imaš enotno dovoljenje, ki dokazuje navedene okoliščine.",
+        "temporary-address-registration-certificate": "Priloži, če je prijava začasnega prebivališča pomembna za tvoje navedbe ali če FURS zahteva dokazilo.",
+        "rental-agreement": "Priloži, če najemaš stanovanje in pogodba dokazuje navedeni naslov ali obdobje bivanja.",
+        "employment-contract": "Priloži, če zaposlitev navajaš kot razlog prihoda ali kot dokaz ekonomske vezi.",
+        "work-permit": "Priloži, če imaš ločeno delovno dovoljenje, ki dokazuje navedbe o delu.",
+        "study-admission": "Priloži, če študij navajaš kot razlog bivanja ali kot pomembno vez s Slovenijo."
+      }
+    },
+    "complete-arrival-questionnaire": {
+      "title": "Izpolni vlogo za prihod v Slovenijo",
+      "summary": "Uradni obrazec izpolni glede na svoje okoliščine, navedi priloge in se podpiši.",
+      "markdown": "## actions | Identifikacija posameznika\n- Ime in priimek — vpiši svoje polno ime in priimek.\n- Davčna številka — vpiši slovensko davčno številko.\n- Naslov v Sloveniji — vpiši naslov, na katerem prebivaš v Sloveniji.\n- Datum rojstva — vpiši datum rojstva.\n- Naslov v tujini pred prihodom v Republiko Slovenijo — vpiši naslov, na katerem si prebival pred prihodom.\n- Kontaktni podatki (e-naslov, telefon) — vpiši e-naslov in telefonsko številko, na katerih si dosegljiv.\n- Datum prihoda v Republiko Slovenijo — vpiši dejanski datum prihoda v obliki DD.MM.LLLL.\n- V Sloveniji boste bivali — označi stalno ali začasno. Pri začasnem bivanju vpiši predvidena datuma od in do.\n- Vloga se nanaša na — označi obdobje od in vpiši začetni datum ali označi obdobje, ko so izpolnjeni pogoji, če želiš ugotovitev za obdobje, v katerem izpolnjuješ pogoje za rezidenta.\n\n## actions | Razlog prihoda oziroma bivanja\n- Označi dejanski razlog. Možnosti za delo ločujejo zaposlitev pri slovenskem delodajalcu na ozemlju Slovenije, dnevni prihod na delo iz druge države, delo pri slovenskem delodajalcu pretežno zunaj Slovenije (več kot 183 dni v koledarskem letu) in napotitev na delo v Slovenijo s strani tujega delodajalca.\n- Če v Sloveniji opravljaš dejavnost, označi opravljanje dejavnosti v Sloveniji. Če prihajaš kot partner, otrok ali drug vzdrževani družinski član, v Ime/priimek vpiši ime in priimek te osebe, v DŠ njeno davčno številko, v razmerje vajino razmerje in v čas bivanja v Sloveniji predvideno trajanje bivanja.\n- Možnost 1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 se nanaša na posebne primere, med drugim na določene diplomatske in konzularne statuse ter delo za mednarodne organizacije ali ustanove EU. Preden jo označiš, preveri natančne pogoje v navodilih.\n- Če nobena prejšnja možnost ne ustreza, označi drugi razlogi in navedi dejanski razlog, na primer študij, upokojitev ali zdravljenje.\n\n## actions | Izjava o zakonskem stanu\n- Označi, ali si samski ali v zakonski oziroma zunajzakonski zvezi in ali imaš otroke. Kjer je ustrezno, označi, ali partner ali otroci živijo v tujini ali v Sloveniji. Če živijo v različnih državah, to pojasni v Drugi podatki.\n\n## actions | Vezi v Sloveniji in vezi v tujini\n- Središče vaših osebnih interesov — označi, kje imaš najpomembnejše osebne vezi, na primer kje živijo partner ali otroci. Če označiš TUJINA, vpiši državo. Če osebnih vezi nimaš v nobeni državi, obrazec ponuja možnost OSEBNIH VEZI NIMAM V NOBENI DRŽAVI.\n- Središče vaših ekonomskih interesov — označi, kje imaš glavno zaposlitev, dejavnost, premoženje ali naložbe. Če so v tujini, vpiši državo.\n- Običajno bivališče — označi državo, v kateri redno prebivaš v ustaljenem teku življenja. Če označiš TUJINA, vpiši državo. Obrazec tu sprašuje, kje običajno prebivaš več kot eno leto.\n\n## actions | Drugi podatki\n- Pojasni pomembne okoliščine, ki jih prejšnja polja ne zajemajo, na primer kdaj si se vrnil v Slovenijo ali zakaj so tvoje osebne in ekonomske vezi v različnih državah.\n\n## actions | Priloge in podpis\n- V Priloge označi kopije, ki jih pošiljaš, in dopiši druga dokazila. V V/Na vpiši kraj, v dne datum, v Podpis davčnega zavezanca/ke pa se podpiši. S podpisom potrdiš, da so podatki resnični, točni in popolni."
+    },
+    "submit-residency-application": {
+      "title": "Vloži vlogo pri FURS-u",
+      "summary": "Podpisano vlogo in dokazila oddaj prek eDavkov, po e-pošti, po pošti ali osebno.",
+      "markdown": "## location | Kako oddaš vlogo?\n- V eDavkih izberi Lastni dokument (NF-LD) in dodaj izpolnjen in podpisan obrazec z dokazili. Shrani potrdilo o oddaji.\n- Vlogo lahko oddaš tudi osebno, po pošti ali po e-pošti kot podpisan sken s prilogami. Za stik začni pri finančnem uradu, pri katerem si vpisan v davčni register, kot svetuje obvestilo FURS-a.\n\n## fees | Ali je treba plačati takso?\n- eDavki navaja, da za vložitev te vloge ni upravne takse."
+    },
+    "follow-residency-application": {
+      "title": "Spremljaj obravnavo in po potrebi dopolni vlogo",
+      "summary": "Spremljaj obvestila in dopolni vlogo, če FURS zahteva dokazila ali pojasnila.",
+      "markdown": "## actions | Kako odgovoriš na poziv za dopolnitev?\n- Shrani kopijo vloge in prilog. Če FURS zahteva dodatna dokazila, preveri, katere okoliščine moraš dokazati, kako pošlješ odgovor in kateri rok je naveden v pozivu.\n- Če FURS zahteva dokazilo o prebivališču družine ali drugi vezi, predloži dokument za ustrezno obdobje oziroma pojasni okoliščine po navodilih v pozivu.",
+      "conditions": {
+        "family-residence-evidence": "Priloži, če moraš dokazati naslov partnerja ali otrok ali če FURS zahteva dopolnitev."
+      }
+    },
+    "receive-residency-decision": {
+      "title": "Preveri odločbo in obvesti izplačevalce",
+      "summary": "Preveri status in obdobje iz odločbe FURS-a ter jo posreduj izplačevalcem dohodkov v Sloveniji.",
+      "markdown": "## result | Kaj prejmeš od FURS-a?\n- FURS izda odločbo o ugotovitvi rezidentskega statusa. Preveri ugotovljeni status in obdobje, na katero se odločba nanaša. Shrani kopijo in preberi pravni pouk, če meniš, da je kaj napačno.\n\n## actions | Koga obvestiš in kaj preveriš?\n- Obvesti izplačevalce dohodkov v Sloveniji, na primer delodajalca ali študentski servis, o ugotovljenem ali spremenjenem statusu in jim predloži odločbo FURS-a.\n- Preveri davčne obveznosti za obdobje iz odločbe. Slovenski rezidenti praviloma prijavljajo obdavčljive dohodke iz Slovenije in tujine. Nerezidenti v Sloveniji plačujejo davek od dohodkov z virom v Sloveniji ob upoštevanju ustreznega mednarodnega sporazuma."
+    }
+  },
+  "documents": {
+    "single-residence-work-permit": {
+      "title": "Enotno dovoljenje za prebivanje in delo",
+      "summary": "Pripravi kopijo veljavnega dovoljenja, če ga imaš.",
+      "details": "Uporabi kopijo dovoljenja za obdobje, na katero se nanaša vloga. Če imaš drugo listino o prebivanju ali delu, navedi, katera listina dokazuje tvoje navedbe.",
+      "authority": "Upravna enota"
+    },
+    "temporary-address-registration-certificate": {
+      "title": "Potrdilo o prijavi ali odjavi začasnega prebivališča",
+      "summary": "Pripravi potrdilo o prijavi ali odjavi začasnega naslova.",
+      "details": "Za potrdilo zaprosi pri organu, ki je evidentiral prijavo ali odjavo začasnega prebivališča.",
+      "authority": "Organ, pristojen za evidenco začasnega prebivališča"
+    },
+    "rental-agreement": {
+      "title": "Najemna pogodba",
+      "summary": "Pripravi kopijo najemne pogodbe za naslov, ki ga navajaš.",
+      "details": "Uporabi podpisano pogodbo z naslovom in obdobjem najema. Če kopije nimaš, zanjo prosi najemodajalca.",
+      "authority": "Najemodajalec in najemnik"
+    },
+    "employment-contract": {
+      "title": "Pogodba o zaposlitvi",
+      "summary": "Pripravi kopijo pogodbe, ki velja za zadevno obdobje.",
+      "details": "Uporabi kopijo podpisane pogodbe s podatki o delodajalcu in obdobju zaposlitve. Če je nimaš, zanjo prosi delodajalca.",
+      "authority": "Delodajalec in zaposleni"
+    },
+    "work-permit": {
+      "title": "Delovno dovoljenje",
+      "summary": "Pripravi kopijo delovnega dovoljenja, če je bilo izdano za tvoj primer.",
+      "details": "Uporabi dovoljenje, ki se nanaša na delo in obdobje, navedeno v vlogi.",
+      "authority": "Organ, ki je izdal delovno dovoljenje"
+    },
+    "study-admission": {
+      "title": "Potrdilo o vpisu ali ustrezno dokazilo o sprejemu",
+      "summary": "Pri ustanovi zaprosi za potrdilo o vpisu ali drugo dokazilo o sprejemu, ki ustreza tvojemu programu.",
+      "details": "Pri rednem študiju se obrni na študentski referat ustanove. Za izmenjavo ali usposabljanje zaprosi za dokazilo pri ustanovi ali organizaciji, ki izvaja program. Kjer je ustrezno, lahko potrdilo izda pristojni državni organ ali štipenditor.",
+      "authority": "Izobraževalna ustanova ali drug pristojni izdajatelj za tvoj program"
+    },
+    "tax-residence-arrival-form": {
+      "title": "Vloga za ugotavljanje rezidentskega statusa – prihod v RS",
+      "summary": "Prenesi veljavni obrazec za prihod v Slovenijo.",
+      "details": "Izpolni obrazec za prihod, navedi priložena dokazila in ga pred oddajo podpiši.",
+      "authority": "Finančna uprava Republike Slovenije (FURS)"
+    },
+    "family-residence-evidence": {
+      "title": "Dokazilo o naslovu partnerja ali otrok",
+      "summary": "Pripravi dokazilo o prebivališču družinskega člana za zadevno obdobje.",
+      "details": "Uporabi dokazilo za naslov ali državo, ki jo navajaš. Če prejmeš poziv, upoštevaj navodila FURS-a glede vrste dokazila.",
+      "authority": "Organ ali drug izdajatelj zahtevanega dokazila"
+    },
+    "tax-residency-status-decision": {
+      "title": "Odločba o ugotovitvi rezidentskega statusa",
+      "summary": "Preveri status in obdobje iz odločbe FURS-a.",
+      "details": "Odločbo shrani in jo predloži izplačevalcem dohodkov v Sloveniji, da jih obvestiš o ugotovljenem ali spremenjenem davčnem statusu.",
+      "authority": "Finančna uprava Republike Slovenije (FURS)"
+    }
+  }
+}

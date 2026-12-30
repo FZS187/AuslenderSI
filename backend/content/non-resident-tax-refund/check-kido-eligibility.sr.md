@@ -1,0 +1,10 @@
+## eligibility | Kada možeš da koristiš KIDO 12?
+- Koristi KIDO 12 ako si u vreme isplate bio poreski rezident druge države, slovenački isplatilac je već odbio i uplatio porez, a sporazum sa tom državom predviđa oslobođenje ili niži porez za taj prihod.
+- Odaberi sporazum prema državi poreskog rezidentstva. Za povrat poreza na dividende, kamate i naknade za korišćenje imovinskih prava eDavki navodi posebne obrasce KIDO 9, KIDO 10 i KIDO 11.
+
+## actions | Ako radiš preko studentskog servisa
+- Proveri da li član o studentima daje pravo na domaće olakšice i da li ispunjavaš uslove u godini isplate, uključujući status i starost. Ako je porez već plaćen, zahtev podnosiš FURS-u. Za oslobođenje pre isplate proveri KIDO 4 kod studentskog servisa.
+- Za 2026. godinu FURS navodi posebnu studentsku olakšicu od 3.886,35 EUR poreske osnovice. Za isplate u drugoj godini proveri iznos koji je važio tada.
+
+## warning | Ako radiš po ugovoru o radu
+- Proveri član o zaposlenju i gde se rad obavlja. Za rad u Sloveniji, član 15 sporazuma sa Srbijom dopušta oporezivanje u Sloveniji. Za izuzetak iz stava 2. moraju zajedno biti ispunjeni uslovi o trajanju boravka, rezidentstvu poslodavca i tome da zaradu ne snosi njegova stalna poslovna jedinica ili baza u Sloveniji.

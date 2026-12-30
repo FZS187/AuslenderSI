@@ -1,0 +1,347 @@
+{
+  "_source": {
+    "title": [
+      "bfe281b1739ac4c80a85d067c182fbd24fea52c4cca77c2efd44985fb1b0ee40"
+    ],
+    "summary": [
+      "234f8ed5ba076484dbdb50381c812948f8f7d982eee787ddea7e4e63f8a0e02c"
+    ],
+    "steps/check-kido-eligibility/title": [
+      "41dd3fe2a4bbae914bf8066f4fd82efea30ddb4e1be8faed0aed453ce6599be4"
+    ],
+    "steps/check-kido-eligibility/summary": [
+      "5eee85759722e3c898f20ae4f9678fc3c1e07cfdeded2036a18cd549150e530b"
+    ],
+    "steps/check-kido-eligibility/markdown": [
+      "fb131cf511cfec26fa99eb3d30273977a72bf5395b63ef6343bf5b3225cfa126",
+      "2142f2b91192bfc7b93c443177f958134bd360cc80456ac520fd8a7b1f43a7c4",
+      "e6b9705be66bb28327f3cfa75423413cd8e934e055ec14dbb20f9188282a5a50",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "9a55d4adb6341aaa2e8c0c580f2604894325728061cdc235db2404bf2ec093ab",
+      "2727231c60742579fdde5a769f9916e66e3d07a67f2295647001b0a61e32d224",
+      "882c49a1d461afbc5e14f38a9d5fdc4598c7bc2759f2527ec8839a64fe15328c",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a8e460765ddbff95a30f28a14be9caf992c83c588fce5f4a7ffa6eb84dd630e9",
+      "fa30ee64acc472965b5220c87562e82bf0e333a04c9ca51e952db5012e2ea654"
+    ],
+    "steps/get-tax-residence-certificate/title": [
+      "e764c38791fad01adcc9a2e328a695e2d45a4aa5c1694817a25d68bf6bd4a3e9"
+    ],
+    "steps/get-tax-residence-certificate/summary": [
+      "35ce4f589495f8e97d42cd48c836214eb48da28babef052edcb9b49b89669d8a"
+    ],
+    "steps/get-tax-residence-certificate/markdown": [
+      "727139278a1979730eec9e66b6c96e49a144684c32d2b1a545e0c98bfc709d7a",
+      "3607e6e8a01d3894fdbb3c1ad09204e2d947a54ef64c0fdccdd5200c2a32605a",
+      "81a8b54f91901f390860032d931416fecbc8e2248b4015bf080d750e29d8a6c9",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "e2afe577feefc9946bb1b20509d54a29a97cf02cf370191ff3bc74d6d5007815",
+      "006f1a3617455b6b0253f7a320369454a614402b130d15b39ce6d32480803b8c",
+      "4b146856092a26705c7f6f803b88a405d73af7d7721aa4fdda4ade92bd69d190"
+    ],
+    "steps/get-tax-residence-certificate/conditions/foreign-tax-residency-certificate": [
+      "b01affdd3d6f4321ff6d7467c795f9856476b4e076463dd5ad90bdf0e7531dde"
+    ],
+    "steps/collect-payment-records/title": [
+      "ec76b7c77ba589884cd7f9709a629f2089ab3ee448514d26f58b47299274cd08"
+    ],
+    "steps/collect-payment-records/summary": [
+      "e8321ec2e9a012373055cad74f0127e8b74e3b7f1ec2e1dbf075f374a351e27c"
+    ],
+    "steps/collect-payment-records/markdown": [
+      "5ab25e98edc4751b9793ea295d714c900429335b622e75c4b8aaac5c3e58dc8c",
+      "ea9285193e89d1f66edae56146564b9928cfcc44d90f7a787840674fb015480b",
+      "4ddb505ddc23a417f270d384097e5b5d836e64d98ecc5de2ebc9e6abffc4abff",
+      "2c489b34a6c053aeeefa8405a232814e84a4f0550a7ef99b140c72f96dd3d1fe",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "c10ce4cd7722dd0958f3ec58f4df7d3ee4604db00f6269478d386647d653ab74",
+      "1d718038ee225f34ebbebe59da6b8460529ca50924d5da3fee3eef84b152cdef",
+      "3dda8b449ce72123acaabbde203d5763eb788e7d734cfad753bab01716962949",
+      "4bff00ba08019b52a840e69569589d7f3a490ef3828525223c4cc503abf1eab7",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "28aefefdced1566649c6eaf620490f4c5ff4ed7be06bc5e1a4d3b87ac1ab1046",
+      "c5f39ec15e6b08e7dbfda89f6c9510471a2e7f4b1a6412ab25bc5329095cad32",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "e9ae7aa11ae23759878b2d583df18464ac2c98df9b518bb277610e012ab3de3d",
+      "96afffa0787c9ca82c6af37e02e1a3c175755525203d4a0d357e11e0ab91bc61"
+    ],
+    "steps/collect-payment-records/conditions/kido-payment-tax-statement": [
+      "3879165c91f535b8c00137748c3905e8ebe6ab6f395119de9902f591f74ee2f9"
+    ],
+    "steps/collect-payment-records/conditions/study-admission": [
+      "3ae45fb881b51589f990c9e7793cbd218891625fdde5d35ee76c922bb1bcee90"
+    ],
+    "steps/collect-payment-records/conditions/employment-contract": [
+      "9e672bb2f06ce76cc1733315308ad82a57910ea445d7e46100fc58da921369a4"
+    ],
+    "steps/fill-kido-12/title": [
+      "47ead46f4dae53006c6d27eef391325270e5fd3508557f9f8eb2d99e3e4908d1"
+    ],
+    "steps/fill-kido-12/summary": [
+      "4a193138b11069361f68624d6775690b9fadf1aadb13f63079eac155794ff6b0"
+    ],
+    "steps/fill-kido-12/markdown": [
+      "779dc3347ec5af77f9fef1c5b94fb76f84fc62edd7f4c16f5bb10392dd9a8a77",
+      "4f60d33b2b1da3f6a3d270df149107403ddc9a1c2200cef3cbf835bfa8fc75c2",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "aa08bf6734d4bb93e6484bd4cb8a0748c7a434584ca074ecb604de034e273fe1",
+      "20458e1189b59561b5d576dcefc72bc9fe939733f300a5b39298025b86b2444b",
+      "ca73eb6bf08c2857a0bddf0e78b4f0a07a6114d3f620de8db53976f1222ea542",
+      "e798279e9a8af770cf3638daa5edebfd682768a2deb0c99e25027a53f4b1e54b",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "b37ce236d6d8a3c0bbcd2977e2a07d705a14ca9a6b0cdb4c6eeacddebfeb6f34",
+      "c3bbed7a5af9bf358575cca95e0610a153daf15c15689a0a2b682536836be0c8",
+      "99350768bf8a07b68a2d29dd9f32cfc01f4ac601ec32c7f7b3f621d1cf5989b9",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "f8e13f0672eede84cb6e26cccad8f61962b87946e1f9f111dabcb422fb4d8184",
+      "609fa4fe38d63bb2f5b217dd937efc70a2c1505ffe09fc19c2cd5fda9f568b5b",
+      "1e520bc03a1114333782acf32332b84713a09cd5fbac4bb0d1b1f7e3b6aecec3",
+      "9e222d7db5971d100e72c0ebd23cf4f14e14f3597778109d3fdb36d44431a5c1",
+      "bc6c912ea4dfc6ee6b95b3d6401da5bfa9ffd1f224e542699b36ed614b99dbbb",
+      "6bd3da4281b42eb8d038e3696309be63c640ec4ec81e1724d2fd0e3120eacc0a",
+      "eb27bd3df44371e4e2e9de2c09a34dd0cb224d897b01070e01dcd5084d01cc57",
+      "5d5172cfbdb938e9e7e3cb71bb2cff74544d13be1bf5e413a83f10df85f150d2",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a11a00b13924b35cbe37e8b6e1aa2d71ed0ac9943e568568f1a22d93891947c3",
+      "ef8448000e005d3a2db710d59dda932df3a7e7921d35130170d77d471bb3542a",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bc0c8eac9f382730e17328a5a828d5084986be3969c31b79daab9b7c770af95c",
+      "6ee5b149ebe88b15f9e0072d0a9ff0b5af90003c3a3ed6643091b9f13fdaa794",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "95e9e736370020f12b716535729659069dd01aab411413f7b0df9b90f042a85a",
+      "d6b6257a72fad10136614b3c09f31d05f674cc24af238346798b660e6b8ab0d7",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "40ca96c3cf1b20b64df79b6ff92116798ca586e45a9e7f3945920b8956ac88a3",
+      "87997ae867e9e9d1ea0af9f7574dad3df2061db908a1031ce2133655f3ad4f95",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "f46ebcb47fecc9fc00474d79baf6021c444349dd5183a7b1f52c93b85f6ed0bf",
+      "cfb47bb89ce74e91f435878534cc0c3183a3e715dce77519918c984947f5f541"
+    ],
+    "steps/fill-kido-12/conditions/kido-12-power-of-attorney": [
+      "d7640554595d6c8ccbc9bfe999bbbf15a2fb0c69e59e3d110be622b13d9822aa"
+    ],
+    "steps/submit-kido-12/title": [
+      "46246debfbbf21be22e048af0c1acca6a04801e235391698853078170002495a"
+    ],
+    "steps/submit-kido-12/summary": [
+      "c8394e0293ddeed5c127a6d30f0087652d4fce3ccc1365c62874884bac366bff"
+    ],
+    "steps/submit-kido-12/markdown": [
+      "00ac3ba4e1060b41dfdfde891ba7bf1f117ad690d159e16f6bc795f944b62f9a",
+      "20af263dd74124df8fe6ff4918a7ac0a492a6e52772be54621f30294b3a57390",
+      "177b1a3896c13c3060780860a5993cccc458515b0330ff8c2711a1f468b3518c",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "5bb47a05062756a78bfdc848d7a967b8e504d47be6bd07e2f72379b13bdf008e",
+      "d6c36afc26f6ed391b281ddc40ca170e746dead256b28d314a26a9443ac446aa",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "897348c795a1ac108d6138da2a80260ec3ef4b3345913107cb303087408bc015",
+      "6d5e5ec8b3dad458b40ce447cad91d622aa8a60b5a613d60019f1e268222283e"
+    ],
+    "steps/follow-kido-claim/title": [
+      "d861c99959ef9cd75473fca7f71ac5b1787123a2662ab53dae79b3d5619e3d22"
+    ],
+    "steps/follow-kido-claim/summary": [
+      "86a3374b6af3a7dfaad6a5a6188697fb09d97581f69adb36b997c0a6500a1072"
+    ],
+    "steps/follow-kido-claim/markdown": [
+      "60f8420dfbd8aeacb01b213d1d6ca87dcea57c48ccef91ef00eeaceccd40e974",
+      "4bab77f9745d0729d68ed1a1f4131fdb9cd227af5d097b9a856b2db81850835d",
+      "1e6fcf64ce8bbfe5ffa87abb2f3df95d5c965effc1330bf4eed56cacc3185aa4"
+    ],
+    "steps/follow-kido-claim/conditions/kido-eligibility-evidence": [
+      "2cb74027c8c90af38ac6b89df208d9dc568b5997c198a9cb18cda09d31f0527c"
+    ],
+    "steps/review-kido-decision/title": [
+      "c0d1053e8efc4113e588586b10b9448e58e8f2fb230eccf61b56aa1f25037386"
+    ],
+    "steps/review-kido-decision/summary": [
+      "f4500745f18083238d3231dfb0515e1dcb1ba85e9044b41370d9e2d5aacc4522"
+    ],
+    "steps/review-kido-decision/markdown": [
+      "93d46b6cf4d1891f2616576e05a7ec6a4120c93decb5ad1faabfcfe3c9d5b428",
+      "e502f28d934daff456c4e2cd89cc515edfcfe6d06c04f38d213669f45a674b24",
+      "b9c55f29f998561cba6dc79152e3920beeb76e7cac6ada947cee7306b1a442dc"
+    ],
+    "documents/foreign-tax-residency-certificate/title": [
+      "8e4c9ab947896e73977dbd9db4a3f44a4cb245eff8924938db5d01646709ff74"
+    ],
+    "documents/foreign-tax-residency-certificate/summary": [
+      "ac9c35e322ab59e8e464fedf1348bd9e66d75d2be417fbe1df5ba9f2cf77cd9f"
+    ],
+    "documents/foreign-tax-residency-certificate/details": [
+      "aeb7fcdd84ecfc26c2c4110d1887e14b99077587d3eed840f45d91c51ca7c281"
+    ],
+    "documents/foreign-tax-residency-certificate/authority": [
+      "4c570dc482dd06d699351be673e90ebf9e6ffe5300301562f97ecaa3e84d98fc"
+    ],
+    "documents/kido-payment-tax-statement/title": [
+      "48d483da20d921e64f41701cbe70f8a266ee56ba3e5ba364002e29882b4df301"
+    ],
+    "documents/kido-payment-tax-statement/summary": [
+      "e537891ccbe625aeac82d8d0f9e1735b6e0c674f885e814709cb4c7cf6e826e7"
+    ],
+    "documents/kido-payment-tax-statement/details": [
+      "a8301be3af0590a97bfa0a4cd44f6f53139965a73e7c2c982a974ac61101c7b5"
+    ],
+    "documents/kido-payment-tax-statement/authority": [
+      "8d16518b52079b813dc0abf6560c39efa9c46a2768497e7e7897fc64cc8b41d4"
+    ],
+    "documents/study-admission/title": [
+      "7d5249f6c429f7f5e2fb9652141e6dad1b80c591f172f81494810a8571fa8aec"
+    ],
+    "documents/study-admission/summary": [
+      "49eb54f4229696c5c50f5cbfa74c5fe06ede15fd8086f1ecdc9bc9560ce9aa9a"
+    ],
+    "documents/study-admission/details": [
+      "f767cd3b702b8db43cc996706a1f02a890e134f80750a68c82aadb00491f5540"
+    ],
+    "documents/study-admission/authority": [
+      "3a9edfa7dc8da3d76b1d627ff727ecaca545ab0bd21f2794fdac4ccf8431a16b"
+    ],
+    "documents/employment-contract/title": [
+      "ccbec6db622cc4e5804f1c03c1ca292470534bff94b1412da400be94017d8779"
+    ],
+    "documents/employment-contract/summary": [
+      "c694ec7ce97a1be4144cbf39b919f5063ba5705ec47b011d0584d8dfbfaaffb4"
+    ],
+    "documents/employment-contract/details": [
+      "c9dd0b8e0a45518bb89d0c04468b8c8bc53a9cd317f5fbf789581277ff3b332d"
+    ],
+    "documents/employment-contract/authority": [
+      "f80b12e125281f1aab770f1323032da58a094c0153e3f877831f9356a9d1716d"
+    ],
+    "documents/kido-12-form/title": [
+      "b6b6b356b143f03030789b289792a9fba9c670abb7ec1bef222e368a6100b24e"
+    ],
+    "documents/kido-12-form/summary": [
+      "232b4f76d236528c9b5347fe934e18f2e9786a744a70359aab3d68da16bfac0e"
+    ],
+    "documents/kido-12-form/details": [
+      "31e20beea8a9c2b7b95c299d39240dc34027d45c3b75fc865e27e51475019d1c"
+    ],
+    "documents/kido-12-form/authority": [
+      "0ec7b2fabc6448c666500b478eb894e2c53d8a9cb567ddd3afa10322af74ece4"
+    ],
+    "documents/kido-12-power-of-attorney/title": [
+      "2ffdc6715c5e113b91480863c195a070b6fc4a84381116c7700e1719455cdd0e"
+    ],
+    "documents/kido-12-power-of-attorney/summary": [
+      "c8a7543f2230c56f18a38bcaeac390f693acc2ef1f7050764ad7204f63b265d4"
+    ],
+    "documents/kido-12-power-of-attorney/details": [
+      "49047696fdb049e371dbc1a65c1b2c0b598f20bd70212164c84acddc18091d80"
+    ],
+    "documents/kido-12-power-of-attorney/authority": [
+      "be01df00087d4fcaa0ea75459a04ff3264041339da883471a6e75907604aada4"
+    ],
+    "documents/kido-eligibility-evidence/title": [
+      "f2a3e57955549a25794d13e842ad77a2172556e1bb84dc131c42b2f6e51fa96b"
+    ],
+    "documents/kido-eligibility-evidence/summary": [
+      "d5684f2f57c9f30f692dae768753cbbda5600eda573cdfba295be07a6027ff6a"
+    ],
+    "documents/kido-eligibility-evidence/details": [
+      "bb01f24ce632c96fd192472453dc7c9a4a6bc91a8c2993745824810e7a38095f"
+    ],
+    "documents/kido-eligibility-evidence/authority": [
+      "fa9749057a3eda1b73fdf843fb4c136cf51f70cb6192c08bf9b9c331b6127ff5"
+    ]
+  },
+  "title": "Tax refund for non-residents – KIDO 12",
+  "summary": "Claim back tax paid in Slovenia if the applicable treaty exempts your income or reduces the tax.",
+  "steps": {
+    "check-kido-eligibility": {
+      "title": "Check whether you can claim a refund",
+      "summary": "Check your tax residence, the type of income and whether tax has already been paid in Slovenia.",
+      "markdown": "## eligibility | When can you use KIDO 12?\n- Use KIDO 12 if you were tax resident in another country when paid, the Slovenian payer already withheld and paid the tax, and the treaty with that country exempts the income or provides for a lower tax.\n- Choose the treaty that applies to your country of tax residence. eDavki lists separate forms for refunds on dividends, interest and royalties, KIDO 9, KIDO 10 and KIDO 11.\n\n## actions | If you work through a student employment service\n- Check that the student article grants domestic relief and that you meet the conditions for the year of payment, including student status and age. If tax has already been paid, submit the claim to FURS. For relief before payment, ask your student employment service about KIDO 4.\n- For 2026, FURS lists a special student allowance covering EUR 3,886.35 of the tax base. For payments in another year, check the figure that applied at the time.\n\n## warning | If you work under an employment contract\n- Check the employment article and where the work is carried out. Article 15 of the treaty with Serbia allows Slovenia to tax work carried out in Slovenia. The paragraph 2 exception requires all conditions to be met, including length of presence, employer residence and that the pay is not borne by the employer’s permanent establishment or fixed base in Slovenia."
+    },
+    "get-tax-residence-certificate": {
+      "title": "Get proof of tax residence",
+      "summary": "Ask the tax authority in your country of residence to certify your status at the time of payment.",
+      "markdown": "## actions | How do you prove tax residence?\n- The competent foreign tax authority certifies your residence at the time of payment in section 7 of KIDO 12. Gather the payment dates and request certification that covers them.\n- If you have a separate tax residence certificate, ask FURS whether it accepts it in place of certification in section 7 for your payments. Proof of a registered address may support a request for a tax certificate and does not by itself prove tax residence for KIDO 12.\n\n## location | If you are tax resident in Serbia\n- Submit a signed request to the Serbian Tax Administration office responsible for your permanent or temporary address. You can submit it at the registry desk, by post or to the published address for electronic submissions. Include your personal details, address, Slovenia as the treaty country, the payment year and the date of your request.\n- For POR-1, follow the branch’s instructions for resident individuals. Attach the Serbian Interior Ministry’s proof of registered residence showing the registration date and proof of payment of the Serbian administrative fee. Check the current amount and payment details. If FURS requires section 7 to be certified, give the branch the bilingual KIDO 12 and request certification on that form.",
+      "conditions": {
+        "foreign-tax-residency-certificate": "If FURS accepts a separate certificate, attach evidence covering the time of payment. Otherwise request certification in section 7."
+      }
+    },
+    "collect-payment-records": {
+      "title": "Collect payment and tax records",
+      "summary": "Ask the payer or student employment service for dates, amounts and evidence of tax.",
+      "markdown": "## actions | Student work\n- Ask your student employment service for an itemized statement for the year you are claiming. You need the payer’s details, payment dates, income amounts and tax withheld.\n- If you worked through e-Študentski Servis, request the documents using the contact on its KIDO 12 page. After the payment reaches your account, the service will email you the prepared form and statement on request.\n- Ask your school or university for proof of student status covering the payment period. If you rely on an exception to the age condition, prepare evidence of your first enrollment as well.\n\n## actions | Email template for your student employment service\n- Replace the dates and name in square brackets. Send the message to your student employment service.\n- Zadeva: Prošnja za KIDO 12 in specifikacijo izplačil\n- Pozdravljeni, prosim, da mi za zahtevek KIDO 12 pošljete pripravljen obrazec in specifikacijo izplačil za obdobje od [datum] do [datum], z datumi izplačil, zneski dohodka in odtegnjeno akontacijo dohodnine. Hvala in lep pozdrav, [ime in priimek]\n\n## actions | Salary or another payment\n- Ask the payer for a statement or payslip showing the income and tax withheld and paid. Prepare evidence supporting the treaty article you rely on, such as an employment contract if relevant to your case.\n\n## warning | One or more payments\n- The general KIDO 12 instructions require a separate claim for each payment. FURS allows one student-work claim to cover several payments if you attach an itemized statement. If you have several services or years, separate the records by payer and year and check with FURS how to submit them.",
+      "conditions": {
+        "kido-payment-tax-statement": "Attach an itemized statement if the claim covers several student payments. Prepare a statement for individual payments and attach it if needed as evidence.",
+        "study-admission": "If you claim student relief, attach proof of status for the payment period. If you rely on an exception to the age condition, also prepare proof of first enrollment.",
+        "employment-contract": "Attach it if the contract supports the refund claim for employment or FURS asks for it."
+      }
+    },
+    "fill-kido-12": {
+      "title": "Complete the KIDO 12 form",
+      "summary": "Enter the legal basis, payment details and refund amount, then check signatures and the bank account.",
+      "markdown": "## actions | 1. Mednarodna pogodba\n- Enter your country of tax residence and the treaty article and paragraph granting relief. If your version shows this option, select exemption or enter the applicable lower rate.\n\n## actions | 2. Podatki o prejemniku dohodka\n- Enter your full name in Ime in priimek/firma. Under Podatki o prebivališču, enter your town, street, house number and postal details. Enter your contact number in Telefon and your country of citizenship in Državljanstvo.\n- Država rezidentstva prejemnika means your country of tax residence at the time of payment. The instructions allow a tax or other identification number in Davčna številka and say it is optional on the paper form.\n- Sedež and Kraj dejanskega upravljanja apply to entities. Select Ne under Poslovna enota v Republiki Sloveniji if this does not apply to you. Complete the establishment’s Naziv, Sedež/kraj, Telefon and Opis dejavnosti only if you select Da.\n\n## actions | 3. Podatki o plačniku dohodka\n- Use the payment statement to enter the payer’s Naziv in pravno-organizacijska oblika, Naslov, Telefon and Davčna številka. For student work, use the details of the service that paid the income.\n- Select Da under Poslovna enota v Republiki Sloveniji only if the payer is a Slovenian permanent establishment of a non-resident. Use the payer’s records for the establishment’s Naziv, Opis dejavnosti, Sedež/kraj, Telefon and Davčna številka. Otherwise select Ne.\n\n## actions | 4. Podatki o dohodku\n- Vrsta dohodka — describe the income precisely enough to apply the treaty, for example študentsko delo (student work).\n- Datum plačila — copy the actual payment date from your statement or payslip.\n- Znesek dohodka — enter the income amount shown on the statement. Use EUR to two decimal places.\n- Znesek odtegnjenega davka — enter the tax the payer has already withheld and paid.\n- Znesek davka po pogodbi — enter the tax due for this payment under the treaty and applicable relief.\n- Znesek zahtevanega vračila — enter the difference between the tax paid and the tax due under the treaty.\n- Example for Serbia — if you are a Serbian tax resident and qualify for student-work relief under Article 20(2), enter Serbia and that provision in section 1. If the service withheld and paid EUR 50.00 on one payment and the allowance covers that payment in full so the treaty tax is EUR 0.00, claim EUR 50.00. The amounts are illustrative.\n\n## actions | 5. Drugo\n- Add an explanation if it helps, for example that your student claim includes an itemized statement for multiple payments.\n\n## actions | 6. Izjavljam\n- Check the declarations on beneficial ownership, entitlement to relief and accuracy. Enter the place in V/Na and the date in dne, then sign the claim yourself or have your authorized representative sign.\n\n## actions | 7. Potrdilo pristojnega organa\n- Leave this section to your country’s competent authority. It certifies your country of residence at the time of payment under the residence provision, enters the place and date, then stamps and signs. The residence article and paragraph serve a different purpose from the relief provision in section 1.\n\n## actions | 8. Podatki o pooblaščencu\n- If a representative is acting for you, enter their Ime in priimek, Naslov and Telefon and attach the Pooblastilo. Leave the area marked Izpolni davčni organ for FURS.\n\n## actions | 9. Podatki o bančnem računu\n- Enter the account number and bank name for payment of the refund. Copy the details from your bank and check every digit.",
+      "conditions": {
+        "kido-12-power-of-attorney": "Attach it if a representative submits the claim."
+      }
+    },
+    "submit-kido-12": {
+      "title": "Submit your claim to FURS",
+      "summary": "Submit the claim after payment and keep proof of submission.",
+      "markdown": "## location | Where and how do you submit the claim?\n- In eDavki, open electronic submission for KIDO 12 in the KIDO 9–12 group. You can also submit by post or in person at a financial office. Attach the evidence relevant to your case.\n- If a representative acting for an individual is a business or carries out a professional activity, eDavki requires electronic submission.\n\n## deadline | Which time limit applies?\n- Article 125(4) of ZDavP-2 sets a general five-year limitation period for recovering tax you did not owe. It runs from payment or from obtaining the legal basis establishing that the tax was not due. For older payments, ask FURS to confirm when the period started in your case.\n\n## fees | What does it cost?\n- FURS charges no filing fee for KIDO 12. The foreign authority may charge for issuing the residence certificate."
+    },
+    "follow-kido-claim": {
+      "title": "Track the claim and provide evidence if asked",
+      "summary": "Watch for notices and respond if FURS requests more information.",
+      "markdown": "## actions | What should you do while FURS reviews the claim?\n- Keep a copy of your claim and proof of submission. Check eDavki or post, depending on how notices are delivered.\n- If FURS requests more information, submit the requested evidence or explanation by the deadline in the notice. It may, for example, ask for more proof that you qualify under the treaty.",
+      "conditions": {
+        "kido-eligibility-evidence": "Provide it if FURS requests additional evidence."
+      }
+    },
+    "review-kido-decision": {
+      "title": "Check the decision and refund payment",
+      "summary": "Check the approved amount and payment account and read the appeal instructions if needed.",
+      "markdown": "## result | What do you receive?\n- Read the FURS decision, check which payments it covers and what refund was approved. If approved, check the payment to the account you supplied.\n- If the claim is refused or only partly approved, read the reasons and the appeal instructions. Check the decision for the deadline and method for filing an appeal."
+    }
+  },
+  "documents": {
+    "foreign-tax-residency-certificate": {
+      "title": "Certificate of foreign tax residence",
+      "summary": "Request a certificate from the country where you are tax resident.",
+      "details": "Contact the competent authority in your country of tax residence for proof of your status.",
+      "authority": "The competent authority in your country of tax residence"
+    },
+    "kido-payment-tax-statement": {
+      "title": "Itemized statement of payments and tax withheld",
+      "summary": "Ask the payer for a breakdown of income and tax withheld.",
+      "details": "Ask your student employment service for an itemized statement. For salary or other income, use a payslip or payer statement showing the income amount and tax.",
+      "authority": "Income payer or student employment service"
+    },
+    "study-admission": {
+      "title": "Certificate of enrolment or other suitable proof of admission",
+      "summary": "Ask the institution for a potrdilo o vpisu or other proof of admission that fits your programme.",
+      "details": "For regular studies, contact the institution’s student services. For an exchange or training programme, ask the institution or organisation that runs it. Where applicable, the relevant public authority or scholarship provider can issue the certificate.",
+      "authority": "The educational institution or another competent issuer for your programme"
+    },
+    "employment-contract": {
+      "title": "Employment contract",
+      "summary": "Prepare a copy of the contract covering the relevant period.",
+      "details": "Use a copy of the signed contract showing the employer and employment period. Ask your employer for a copy if you do not have one.",
+      "authority": "Employer and employee"
+    },
+    "kido-12-form": {
+      "title": "Tax refund claim – KIDO 12",
+      "summary": "Download and fill in the form for a tax refund on other income.",
+      "details": "Open KIDO 12 on eDavki. For paper submission, write legibly and sign the claim. You can use the bilingual version to request certification abroad.",
+      "authority": "Finančna uprava Republike Slovenije (FURS)"
+    },
+    "kido-12-power-of-attorney": {
+      "title": "Authorization for KIDO 12",
+      "summary": "Prepare an authorization if someone represents you.",
+      "details": "Name the person you authorize and state that they may file the KIDO 12 claim. Sign the authorization and attach it to the claim.",
+      "authority": "Claimant"
+    },
+    "kido-eligibility-evidence": {
+      "title": "Additional evidence for treaty eligibility",
+      "summary": "Prepare any evidence FURS requests for your claim.",
+      "details": "If you receive a notice, check which facts you need to substantiate and attach the requested evidence or explanation.",
+      "authority": "Issuer of the relevant evidence"
+    }
+  }
+}
