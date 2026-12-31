@@ -6085,6 +6085,959 @@ begin
 end
 $import$;
 
+-- Guide: izbira_osebnega_zdravnika
+-- Imports one validated guide atomically. Generated seed data comes from process.json and Markdown.
+-- Used by the AuslenderSI Python importer and local Supabase initialization.
+do $import$
+declare
+    content jsonb := '{
+  "koda": "izbira_osebnega_zdravnika",
+  "ciljna_skupina": "ALL",
+  "drzava_koda": null,
+  "documents": {
+    "zzzs-doctor-choice-dispute": {
+      "id": "7f1303ab-67f1-5fb2-b76d-eccba5078dfd",
+      "naziv": {
+        "sr": "Pisani zahtev ZZZS-u u slučaju spora",
+        "en": "Written request to ZZZS in case of a dispute",
+        "sl": "Pisna vloga ZZZS v primeru spora"
+      },
+      "kratek_opis": {
+        "sr": "Ako postoji spor oko prava na izbor, podnesi pisani zahtev nadležnoj jedinici ili ispostavi ZZZS-a.",
+        "en": "For a dispute about the right to choose, submit a written request to the competent ZZZS regional unit or branch.",
+        "sl": "Če gre za spor o pravici do izbire, vloži pisno vlogo pri pristojni območni enoti ali izpostavi ZZZS."
+      },
+      "podroben_opis": {
+        "sr": "Opiši prigovor i pitaj jedinicu ZZZS-a kako da predaš zahtev i eventualne priloge.",
+        "_meta": {
+          "slug": "zzzs-doctor-choice-dispute",
+          "type": "ostalo"
+        },
+        "en": "Describe the dispute and ask the ZZZS unit how to submit the request and any supporting documents.",
+        "sl": "Opiši spor in vprašaj enoto ZZZS, kako oddaš vlogo in morebitne priloge."
+      },
+      "pristojna_ustanova": {
+        "sr": "Podnosilac zahteva",
+        "en": "Applicant",
+        "sl": "Vlagatelj"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 4
+    },
+    "slovenian-health-insurance-card": {
+      "id": "bda9de26-98db-5a1c-80be-408466989596",
+      "naziv": {
+        "sr": "Slovenačka kartica zdravstvenog osiguranja",
+        "en": "Slovenian health insurance card",
+        "sl": "Slovenska kartica zdravstvenega zavarovanja"
+      },
+      "kratek_opis": {
+        "sr": "Ponesi karticu na kojoj je tvoj ZZZS broj.",
+        "en": "Bring the card showing your ZZZS number.",
+        "sl": "Prinesi kartico, na kateri je tvoja številka ZZZS."
+      },
+      "podroben_opis": {
+        "sr": "Ako čekaš izdavanje kartice, pitaj za privremenu potvrdu ZZZS-a koja je zamenjuje.",
+        "_meta": {
+          "slug": "slovenian-health-insurance-card",
+          "type": "licni_dokument"
+        },
+        "en": "If you are awaiting your card, ask about the temporary ZZZS replacement certificate.",
+        "sl": "Če še čakaš na kartico, vprašaj za začasno potrdilo ZZZS, ki jo nadomešča."
+      },
+      "pristojna_ustanova": {
+        "sr": "ZZZS",
+        "en": "ZZZS",
+        "sl": "ZZZS"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 1
+    },
+    "passport": {
+      "id": "3a80059b-4c17-5be4-b9e4-cfdba6774d6d",
+      "naziv": {
+        "sr": "Važeći pasoš",
+        "en": "Valid passport",
+        "sl": "Veljaven potni list"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi važeći pasoš.",
+        "en": "Prepare a valid passport.",
+        "sl": "Pripravi veljaven potni list."
+      },
+      "podroben_opis": {
+        "sr": "Ako ti treba novi pasoš, obrati se nadležnom organu svoje države. Način predaje i posebne uslove važenja proveri u uputstvu za korak.",
+        "_meta": {
+          "slug": "passport",
+          "type": "licni_dokument"
+        },
+        "en": "If you need a new passport, contact the competent authority in your country. Check the instructions for this step for submission details and any special validity requirements.",
+        "sl": "Če potrebuješ nov potni list, se obrni na pristojni organ svoje države. Način oddaje in posebne pogoje veljavnosti preveri v navodilih za korak."
+      },
+      "pristojna_ustanova": {
+        "sr": "Organ tvoje države zadužen za izdavanje pasoša",
+        "en": "The authority in your country responsible for issuing passports",
+        "sl": "Organ tvoje države, pristojen za izdajo potnih listov"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 2
+    },
+    "national-identity-card": {
+      "id": "4971891d-f595-50ea-b39c-5dace08e7a63",
+      "naziv": {
+        "sr": "Lična karta",
+        "en": "Identity card",
+        "sl": "Osebna izkaznica"
+      },
+      "kratek_opis": {
+        "sr": "Ličnom kartom možeš da dokažeš identitet.",
+        "en": "You can use an identity card to prove your identity.",
+        "sl": "Z osebno izkaznico lahko dokažeš istovetnost."
+      },
+      "podroben_opis": {
+        "sr": "Ličnu kartu izdaje nadležni organ države koja ti izdaje dokument.",
+        "_meta": {
+          "slug": "national-identity-card",
+          "type": "licni_dokument"
+        },
+        "en": "The competent authority of the country issuing your identity card is responsible for issuing it.",
+        "sl": "Osebno izkaznico izda pristojni organ države, ki ti izdaja dokument."
+      },
+      "pristojna_ustanova": {
+        "sr": "Organ tvoje države zadužen za izdavanje lične karte",
+        "en": "The authority in your country responsible for issuing identity cards",
+        "sl": "Organ tvoje države, pristojen za izdajo osebnih izkaznic"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 3
+    },
+    "personal-doctor-selection-form": {
+      "id": "e514befa-c757-59a0-bced-2947ff18373d",
+      "naziv": {
+        "sr": "Izjava o izboru ličnog lekara (IOZ-V5)",
+        "en": "Declaration of choice of personal doctor (IOZ-V5)",
+        "sl": "Izjava o izbiri osebnega zdravnika (IOZ-V5)"
+      },
+      "kratek_opis": {
+        "sr": "Proveri podatke i potpiši izjavu koju pripremi ambulanta.",
+        "en": "Check the details and sign the declaration prepared by the practice.",
+        "sl": "Preveri podatke in podpiši izjavo, ki jo pripravi ambulanta."
+      },
+      "podroben_opis": {
+        "sr": "Pregledaj zvanični PDF unapred. Zdravstveno osoblje popunjava izjavu i čuva potpisani obrazac.",
+        "_meta": {
+          "slug": "personal-doctor-selection-form",
+          "type": "obrazac"
+        },
+        "en": "Review the official PDF in advance. Practice staff fill in the declaration and retain the signed form.",
+        "sl": "Uradni PDF si lahko ogledaš vnaprej. Zdravstveno osebje izpolni izjavo in hrani podpisani obrazec."
+      },
+      "pristojna_ustanova": {
+        "sr": "Izabrana ambulanta",
+        "en": "Chosen practice",
+        "sl": "Izbrana ambulanta"
+      },
+      "obrazec_url": "https://pisrs.si/api/datoteke/integracije/351602627"
+    }
+  },
+  "naziv": {
+    "sr": "Izbor ličnog lekara u Sloveniji",
+    "en": "Choose a personal doctor in Slovenia",
+    "sl": "Izbira osebnega zdravnika v Sloveniji"
+  },
+  "opis": {
+    "sr": "Proveri pravo na izbor, pronađi ambulantu i u njoj potpiši izjavu o izboru lekara.",
+    "_meta": {
+      "target": "ALL",
+      "status": "published"
+    },
+    "en": "Check your eligibility, find a practice and sign the declaration there.",
+    "sl": "Preveri pravico do izbire, poišči ambulanto in tam podpiši izjavo o izbiri zdravnika."
+  },
+  "vrstni_red": 12,
+  "steps": [
+    {
+      "id": "f86cb99d-0204-520d-8790-9511d58ebdd4",
+      "vrstni_red": 1,
+      "naziv": {
+        "sr": "Proveri da li imaš pravo na izbor lekara",
+        "en": "Check whether you can choose a personal doctor",
+        "sl": "Preveri pravico do izbire osebnega zdravnika"
+      },
+      "opis": {
+        "sr": "## Ko može da izabere ličnog lekara?\n\n- Ako imaš uređeno slovenačko obavezno zdravstveno osiguranje, na primer preko zaposlenja ili kao osigurani član porodice, možeš da biraš ličnog lekara. Ako si osiguran preko ustanove iz druge države, proveri kod ZZZS-a da li tvoj osnov osiguranja daje pravo na izbor.\n\n## Kako proveravaš osiguranje?\n\n- Na stranici Status zavarovanja proveri osiguranje pomoću ZZZS broja sa zdravstvene kartice. Ako nemaš broj ili status ne razjašnjava tvoje pravo na izbor lekara, pozovi ZZZS na 01 30 77 300.\n\n## Ako imaš studentsku potvrdu MedZZ\n\n- Potrdilo MedZZ za studente osigurane u Srbiji, BiH, Crnoj Gori ili Severnoj Makedoniji služi za hitne zdravstvene usluge u okviru javnog sistema. Za izbor ličnog lekara proveri da li imaš i osnov osiguranja koji ti daje to pravo.",
+        "_meta": {
+          "slug": "check-doctor-eligibility",
+          "summary": {
+            "sr": "Proveri status zdravstvenog osiguranja i pravo na izbor prema svom osnovu osiguranja.",
+            "en": "Check your health insurance status and whether your coverage lets you choose a personal doctor.",
+            "sl": "Preveri status zdravstvenega zavarovanja in pravico do izbire glede na svojo zavarovalno podlago."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "ZZZS – Izbira in zamenjava osebnega zdravnika",
+              "url": "https://zavarovanec.zzzs.si/izbira-in-zamenjava-osebnega-zdravnika/"
+            },
+            {
+              "title": "ZZZS – Status zavarovanja",
+              "url": "https://zavarovanec.zzzs.si/e-storitve-zzzs/status-zavarovanja/"
+            },
+            {
+              "title": "ZZZS – Studying in Slovenia",
+              "url": "https://www.zzzs.si/en/accessing-healthcare-in-slovenia/studying-in-slovenia/"
+            },
+            {
+              "title": "ZZZS – Navodilo izvajalcem za izbiro osebnega zdravnika",
+              "url": "https://api.zzzs.si/ZZZS/info/egradiva.nsf/0/1a1b4aa1077a4915c1257bf8001afa3e/%24FILE/Navodilo_izvajalcem_IOZ_V16-1.2.2025.pdf"
+            },
+            {
+              "title": "ZZZS – Kontaktni center",
+              "url": "https://www.zzzs.si/kontaktni-center-zzzs/"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Ko može da izabere ličnog lekara?",
+                "markdown": "- Ako imaš uređeno slovenačko obavezno zdravstveno osiguranje, na primer preko zaposlenja ili kao osigurani član porodice, možeš da biraš ličnog lekara. Ako si osiguran preko ustanove iz druge države, proveri kod ZZZS-a da li tvoj osnov osiguranja daje pravo na izbor.",
+                "type": "eligibility",
+                "items": [
+                  "Ako imaš uređeno slovenačko obavezno zdravstveno osiguranje, na primer preko zaposlenja ili kao osigurani član porodice, možeš da biraš ličnog lekara. Ako si osiguran preko ustanove iz druge države, proveri kod ZZZS-a da li tvoj osnov osiguranja daje pravo na izbor."
+                ]
+              },
+              {
+                "title": "Kako proveravaš osiguranje?",
+                "markdown": "- Na stranici Status zavarovanja proveri osiguranje pomoću ZZZS broja sa zdravstvene kartice. Ako nemaš broj ili status ne razjašnjava tvoje pravo na izbor lekara, pozovi ZZZS na 01 30 77 300.",
+                "type": "actions",
+                "items": [
+                  "Na stranici Status zavarovanja proveri osiguranje pomoću ZZZS broja sa zdravstvene kartice. Ako nemaš broj ili status ne razjašnjava tvoje pravo na izbor lekara, pozovi ZZZS na 01 30 77 300."
+                ]
+              },
+              {
+                "title": "Ako imaš studentsku potvrdu MedZZ",
+                "markdown": "- Potrdilo MedZZ za studente osigurane u Srbiji, BiH, Crnoj Gori ili Severnoj Makedoniji služi za hitne zdravstvene usluge u okviru javnog sistema. Za izbor ličnog lekara proveri da li imaš i osnov osiguranja koji ti daje to pravo.",
+                "type": "warning",
+                "items": [
+                  "Potrdilo MedZZ za studente osigurane u Srbiji, BiH, Crnoj Gori ili Severnoj Makedoniji služi za hitne zdravstvene usluge u okviru javnog sistema. Za izbor ličnog lekara proveri da li imaš i osnov osiguranja koji ti daje to pravo."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "Who can choose a personal doctor?",
+                "markdown": "- If you have active Slovenian compulsory health insurance, for example through employment or as an insured family member, you can choose a personal doctor. If you are insured by an institution in another country, ask ZZZS whether your coverage gives you the right to choose.",
+                "type": "eligibility",
+                "items": [
+                  "If you have active Slovenian compulsory health insurance, for example through employment or as an insured family member, you can choose a personal doctor. If you are insured by an institution in another country, ask ZZZS whether your coverage gives you the right to choose."
+                ]
+              },
+              {
+                "title": "How do you check your insurance?",
+                "markdown": "- Use your ZZZS number from your health insurance card on the Status zavarovanja page. If you have no number or your status does not explain whether you can choose a doctor, call ZZZS on 01 30 77 300.",
+                "type": "actions",
+                "items": [
+                  "Use your ZZZS number from your health insurance card on the Status zavarovanja page. If you have no number or your status does not explain whether you can choose a doctor, call ZZZS on 01 30 77 300."
+                ]
+              },
+              {
+                "title": "If you have a student MedZZ certificate",
+                "markdown": "- Potrdilo MedZZ gives students insured in Serbia, Bosnia and Herzegovina, Montenegro or North Macedonia access to emergency healthcare within the public system. To choose a personal doctor, check whether you also have a basis of insurance that gives you that right.",
+                "type": "warning",
+                "items": [
+                  "Potrdilo MedZZ gives students insured in Serbia, Bosnia and Herzegovina, Montenegro or North Macedonia access to emergency healthcare within the public system. To choose a personal doctor, check whether you also have a basis of insurance that gives you that right."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kdo lahko izbere osebnega zdravnika?",
+                "markdown": "- Če imaš urejeno slovensko obvezno zdravstveno zavarovanje, na primer iz zaposlitve ali kot zavarovani družinski član, lahko izbereš osebnega zdravnika. Če si zavarovan pri nosilcu iz druge države, pri ZZZS preveri, ali ti tvoja zavarovalna podlaga daje pravico do izbire.",
+                "type": "eligibility",
+                "items": [
+                  "Če imaš urejeno slovensko obvezno zdravstveno zavarovanje, na primer iz zaposlitve ali kot zavarovani družinski član, lahko izbereš osebnega zdravnika. Če si zavarovan pri nosilcu iz druge države, pri ZZZS preveri, ali ti tvoja zavarovalna podlaga daje pravico do izbire."
+                ]
+              },
+              {
+                "title": "Kako preveriš zavarovanje?",
+                "markdown": "- Na strani Status zavarovanja preveri zavarovanje s številko ZZZS s kartice zdravstvenega zavarovanja. Če številke nimaš ali status ne pojasni pravice do izbire zdravnika, pokliči ZZZS na 01 30 77 300.",
+                "type": "actions",
+                "items": [
+                  "Na strani Status zavarovanja preveri zavarovanje s številko ZZZS s kartice zdravstvenega zavarovanja. Če številke nimaš ali status ne pojasni pravice do izbire zdravnika, pokliči ZZZS na 01 30 77 300."
+                ]
+              },
+              {
+                "title": "Če imaš študentsko potrdilo MedZZ",
+                "markdown": "- Potrdilo MedZZ za študente, zavarovane v Srbiji, BiH, Črni gori ali Severni Makedoniji, je namenjeno nujnim zdravstvenim storitvam v javni mreži. Za izbiro osebnega zdravnika preveri, ali imaš tudi zavarovalno podlago, ki ti daje to pravico.",
+                "type": "warning",
+                "items": [
+                  "Potrdilo MedZZ za študente, zavarovane v Srbiji, BiH, Črni gori ali Severni Makedoniji, je namenjeno nujnim zdravstvenim storitvam v javni mreži. Za izbiro osebnega zdravnika preveri, ali imaš tudi zavarovalno podlago, ki ti daje to pravico."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## Who can choose a personal doctor?\n\n- If you have active Slovenian compulsory health insurance, for example through employment or as an insured family member, you can choose a personal doctor. If you are insured by an institution in another country, ask ZZZS whether your coverage gives you the right to choose.\n\n## How do you check your insurance?\n\n- Use your ZZZS number from your health insurance card on the Status zavarovanja page. If you have no number or your status does not explain whether you can choose a doctor, call ZZZS on 01 30 77 300.\n\n## If you have a student MedZZ certificate\n\n- Potrdilo MedZZ gives students insured in Serbia, Bosnia and Herzegovina, Montenegro or North Macedonia access to emergency healthcare within the public system. To choose a personal doctor, check whether you also have a basis of insurance that gives you that right.",
+        "sl": "## Kdo lahko izbere osebnega zdravnika?\n\n- Če imaš urejeno slovensko obvezno zdravstveno zavarovanje, na primer iz zaposlitve ali kot zavarovani družinski član, lahko izbereš osebnega zdravnika. Če si zavarovan pri nosilcu iz druge države, pri ZZZS preveri, ali ti tvoja zavarovalna podlaga daje pravico do izbire.\n\n## Kako preveriš zavarovanje?\n\n- Na strani Status zavarovanja preveri zavarovanje s številko ZZZS s kartice zdravstvenega zavarovanja. Če številke nimaš ali status ne pojasni pravice do izbire zdravnika, pokliči ZZZS na 01 30 77 300.\n\n## Če imaš študentsko potrdilo MedZZ\n\n- Potrdilo MedZZ za študente, zavarovane v Srbiji, BiH, Črni gori ali Severni Makedoniji, je namenjeno nujnim zdravstvenim storitvam v javni mreži. Za izbiro osebnega zdravnika preveri, ali imaš tudi zavarovalno podlago, ki ti daje to pravico."
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "fbf8c075-aac0-5454-aa17-a444d8b57202",
+      "vrstni_red": 2,
+      "naziv": {
+        "sr": "Pronađi lekara koji prima nove pacijente",
+        "en": "Find a doctor accepting new patients",
+        "sl": "Poišči zdravnika, ki sprejema nove paciente"
+      },
+      "opis": {
+        "sr": "## Koji spisak da otvoriš?\n\n- Na ZZZS stranici Seznami zdravnikov otvori spisak Splošni zdravniki za lekare opšte i porodične medicine, pedijatre i školske lekare. Za stomatologa ili ginekologa postoje zasebni spiskovi.\n- Pronađi ambulantu blizu mesta stanovanja. Možeš birati u domu zdravlja ili kod privatnog lekara koji ima ugovor sa ZZZS-om.\n- Proveri da li prima nove pacijente. Spiskovi se ažuriraju svakodnevno, pa proveri trenutnu dostupnost direktno s ambulantom.\n\n## Ako ne možeš da pronađeš lekara\n\n- Ako si osiguran, imaš više od 19 godina i nemaš ličnog lekara opšte prakse ili je trajno odsutan, proveri spisak Dodatne ambulante družinske medicine. U toj ambulanti potpisuješ isti obrazac, a rubrike o konkretnom lekaru ostaju prazne.\n- Ova mera je zakonskom izmenom produžena do 31. decembra 2028. Od 1. januara 2027. postoje i dodatne pedijatrijske ambulante za osigurane osobe mlađe od 19 godina bez izabranog pedijatra. Proveri dostupnost u svom kraju.\n- Ako te lekar odbije iako prema ZZZS podacima prima nove pacijente, traži obrazloženje. Za javni dom zdravlja obrati se najpre rukovodstvu ustanove. Ako postoji spor oko prava na izbor, obrati se pisanim putem nadležnoj jedinici ili ispostavi ZZZS-a. Za odlučivanje ZZZS-a o sporu nema upravne takse.",
+        "_meta": {
+          "slug": "find-available-doctor",
+          "summary": {
+            "sr": "U ZZZS spisku pronađi odgovarajućeg lekara ili alternativnu ambulantu.",
+            "en": "Use the ZZZS lists to find a suitable doctor or an alternative clinic.",
+            "sl": "Na seznamu ZZZS poišči ustreznega zdravnika ali drugo ambulanto."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "ZZZS – Izbira in zamenjava osebnega zdravnika",
+              "url": "https://zavarovanec.zzzs.si/izbira-in-zamenjava-osebnega-zdravnika/"
+            },
+            {
+              "title": "ZZZS – Seznami zdravnikov",
+              "url": "https://zavarovanec.zzzs.si/izbira-in-zamenjava-osebnega-zdravnika/seznami-zdravnikov/"
+            },
+            {
+              "title": "PISRS – ZDIUPZ-B",
+              "url": "https://pisrs.si/api/uradni-list/objava/u20262566.pdf"
+            },
+            {
+              "title": "ZZZS – Pravno varstvo",
+              "url": "https://zavarovanec.zzzs.si/pravno-varstvo/"
+            },
+            {
+              "title": "ZZZS – Izbira zdravnika in izvajalca zdravstvene dejavnosti",
+              "url": "https://zavarovanec.zzzs.si/pogosta-vprasanja-in-odgovori/izbira-zdravnika-in-izvajalca-zdravstvene-dejavnosti/"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "zzzs-doctor-choice-dispute",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Podnesi samo ako postoji spor oko prava na izbor lekara i tražiš odluku ZZZS-a.",
+                "en": "Submit only if there is a dispute about your right to choose a doctor and you are seeking a ZZZS decision.",
+                "sl": "Vlogo vloži samo, če gre za spor o pravici do izbire zdravnika in želiš odločitev ZZZS."
+              }
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Koji spisak da otvoriš?",
+                "markdown": "- Na ZZZS stranici Seznami zdravnikov otvori spisak Splošni zdravniki za lekare opšte i porodične medicine, pedijatre i školske lekare. Za stomatologa ili ginekologa postoje zasebni spiskovi.\n- Pronađi ambulantu blizu mesta stanovanja. Možeš birati u domu zdravlja ili kod privatnog lekara koji ima ugovor sa ZZZS-om.\n- Proveri da li prima nove pacijente. Spiskovi se ažuriraju svakodnevno, pa proveri trenutnu dostupnost direktno s ambulantom.",
+                "type": "actions",
+                "items": [
+                  "Na ZZZS stranici Seznami zdravnikov otvori spisak Splošni zdravniki za lekare opšte i porodične medicine, pedijatre i školske lekare. Za stomatologa ili ginekologa postoje zasebni spiskovi.",
+                  "Pronađi ambulantu blizu mesta stanovanja. Možeš birati u domu zdravlja ili kod privatnog lekara koji ima ugovor sa ZZZS-om.",
+                  "Proveri da li prima nove pacijente. Spiskovi se ažuriraju svakodnevno, pa proveri trenutnu dostupnost direktno s ambulantom."
+                ]
+              },
+              {
+                "title": "Ako ne možeš da pronađeš lekara",
+                "markdown": "- Ako si osiguran, imaš više od 19 godina i nemaš ličnog lekara opšte prakse ili je trajno odsutan, proveri spisak Dodatne ambulante družinske medicine. U toj ambulanti potpisuješ isti obrazac, a rubrike o konkretnom lekaru ostaju prazne.\n- Ova mera je zakonskom izmenom produžena do 31. decembra 2028. Od 1. januara 2027. postoje i dodatne pedijatrijske ambulante za osigurane osobe mlađe od 19 godina bez izabranog pedijatra. Proveri dostupnost u svom kraju.\n- Ako te lekar odbije iako prema ZZZS podacima prima nove pacijente, traži obrazloženje. Za javni dom zdravlja obrati se najpre rukovodstvu ustanove. Ako postoji spor oko prava na izbor, obrati se pisanim putem nadležnoj jedinici ili ispostavi ZZZS-a. Za odlučivanje ZZZS-a o sporu nema upravne takse.",
+                "type": "warning",
+                "items": [
+                  "Ako si osiguran, imaš više od 19 godina i nemaš ličnog lekara opšte prakse ili je trajno odsutan, proveri spisak Dodatne ambulante družinske medicine. U toj ambulanti potpisuješ isti obrazac, a rubrike o konkretnom lekaru ostaju prazne.",
+                  "Ova mera je zakonskom izmenom produžena do 31. decembra 2028. Od 1. januara 2027. postoje i dodatne pedijatrijske ambulante za osigurane osobe mlađe od 19 godina bez izabranog pedijatra. Proveri dostupnost u svom kraju.",
+                  "Ako te lekar odbije iako prema ZZZS podacima prima nove pacijente, traži obrazloženje. Za javni dom zdravlja obrati se najpre rukovodstvu ustanove. Ako postoji spor oko prava na izbor, obrati se pisanim putem nadležnoj jedinici ili ispostavi ZZZS-a. Za odlučivanje ZZZS-a o sporu nema upravne takse."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "Which list should you open?",
+                "markdown": "- On the Seznami zdravnikov page, open the Splošni zdravniki list for general and family doctors, paediatricians and school doctors. Dentists and gynaecologists have separate lists.\n- Find a practice near your home. You can choose a doctor at a public health centre or a private doctor with a ZZZS contract.\n- Check whether the practice takes new patients. The lists are updated daily, so confirm current availability with the practice.",
+                "type": "actions",
+                "items": [
+                  "On the Seznami zdravnikov page, open the Splošni zdravniki list for general and family doctors, paediatricians and school doctors. Dentists and gynaecologists have separate lists.",
+                  "Find a practice near your home. You can choose a doctor at a public health centre or a private doctor with a ZZZS contract.",
+                  "Check whether the practice takes new patients. The lists are updated daily, so confirm current availability with the practice."
+                ]
+              },
+              {
+                "title": "If you cannot find a doctor",
+                "markdown": "- If you are insured, over 19 and have no personal general doctor or your doctor is permanently absent, check the Dodatne ambulante družinske medicine list. You sign the same form at the clinic and leave the individual doctor''s fields blank.\n- A legislative amendment extended the scheme through 31 December 2028. From 1 January 2027 it also provides for additional paediatric clinics for insured people under 19 without a chosen paediatrician. Check availability in your area.\n- If a doctor refuses you despite ZZZS records showing they are taking new patients, ask for an explanation. At a public health centre, first contact its management. For a dispute about your right to choose a doctor, contact the competent ZZZS regional unit or branch in writing. ZZZS charges no administrative fee for deciding the dispute.",
+                "type": "warning",
+                "items": [
+                  "If you are insured, over 19 and have no personal general doctor or your doctor is permanently absent, check the Dodatne ambulante družinske medicine list. You sign the same form at the clinic and leave the individual doctor''s fields blank.",
+                  "A legislative amendment extended the scheme through 31 December 2028. From 1 January 2027 it also provides for additional paediatric clinics for insured people under 19 without a chosen paediatrician. Check availability in your area.",
+                  "If a doctor refuses you despite ZZZS records showing they are taking new patients, ask for an explanation. At a public health centre, first contact its management. For a dispute about your right to choose a doctor, contact the competent ZZZS regional unit or branch in writing. ZZZS charges no administrative fee for deciding the dispute."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kateri seznam odpreš?",
+                "markdown": "- Na strani Seznami zdravnikov odpri seznam Splošni zdravniki za zdravnike splošne in družinske medicine, pediatre in šolske zdravnike. Za zobozdravnike in ginekologe so ločeni seznami.\n- Poišči ambulanto blizu prebivališča. Izbiraš lahko v zdravstvenem domu ali pri zasebnem zdravniku s pogodbo z ZZZS.\n- Preveri, ali sprejema nove paciente. Seznami se osvežujejo vsak dan, trenutno dostopnost pa preveri neposredno pri ambulanti.",
+                "type": "actions",
+                "items": [
+                  "Na strani Seznami zdravnikov odpri seznam Splošni zdravniki za zdravnike splošne in družinske medicine, pediatre in šolske zdravnike. Za zobozdravnike in ginekologe so ločeni seznami.",
+                  "Poišči ambulanto blizu prebivališča. Izbiraš lahko v zdravstvenem domu ali pri zasebnem zdravniku s pogodbo z ZZZS.",
+                  "Preveri, ali sprejema nove paciente. Seznami se osvežujejo vsak dan, trenutno dostopnost pa preveri neposredno pri ambulanti."
+                ]
+              },
+              {
+                "title": "Če ne najdeš zdravnika",
+                "markdown": "- Če si zavarovan, starejši od 19 let in nimaš splošnega osebnega zdravnika ali je trajno odsoten, preveri seznam Dodatne ambulante družinske medicine. V tej ambulanti podpišeš isti obrazec, rubrike za konkretnega zdravnika pa ostanejo prazne.\n- Zakonska sprememba je ukrep podaljšala do 31. decembra 2028. Od 1. januarja 2027 so predvidene tudi dodatne pediatrične ambulante za zavarovane osebe, mlajše od 19 let, brez izbranega pediatra. Preveri dostopnost v svojem kraju.\n- Če zdravnik odkloni izbiro, čeprav po podatkih ZZZS še sprejema nove paciente, prosi za pojasnilo. Pri javnem zdravstvenem domu se najprej obrni na vodstvo zavoda. Če gre za spor o pravici do izbire, se pisno obrni na pristojno območno enoto ali izpostavo ZZZS. Za odločanje ZZZS o sporu se upravna taksa ne plača.",
+                "type": "warning",
+                "items": [
+                  "Če si zavarovan, starejši od 19 let in nimaš splošnega osebnega zdravnika ali je trajno odsoten, preveri seznam Dodatne ambulante družinske medicine. V tej ambulanti podpišeš isti obrazec, rubrike za konkretnega zdravnika pa ostanejo prazne.",
+                  "Zakonska sprememba je ukrep podaljšala do 31. decembra 2028. Od 1. januarja 2027 so predvidene tudi dodatne pediatrične ambulante za zavarovane osebe, mlajše od 19 let, brez izbranega pediatra. Preveri dostopnost v svojem kraju.",
+                  "Če zdravnik odkloni izbiro, čeprav po podatkih ZZZS še sprejema nove paciente, prosi za pojasnilo. Pri javnem zdravstvenem domu se najprej obrni na vodstvo zavoda. Če gre za spor o pravici do izbire, se pisno obrni na pristojno območno enoto ali izpostavo ZZZS. Za odločanje ZZZS o sporu se upravna taksa ne plača."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## Which list should you open?\n\n- On the Seznami zdravnikov page, open the Splošni zdravniki list for general and family doctors, paediatricians and school doctors. Dentists and gynaecologists have separate lists.\n- Find a practice near your home. You can choose a doctor at a public health centre or a private doctor with a ZZZS contract.\n- Check whether the practice takes new patients. The lists are updated daily, so confirm current availability with the practice.\n\n## If you cannot find a doctor\n\n- If you are insured, over 19 and have no personal general doctor or your doctor is permanently absent, check the Dodatne ambulante družinske medicine list. You sign the same form at the clinic and leave the individual doctor''s fields blank.\n- A legislative amendment extended the scheme through 31 December 2028. From 1 January 2027 it also provides for additional paediatric clinics for insured people under 19 without a chosen paediatrician. Check availability in your area.\n- If a doctor refuses you despite ZZZS records showing they are taking new patients, ask for an explanation. At a public health centre, first contact its management. For a dispute about your right to choose a doctor, contact the competent ZZZS regional unit or branch in writing. ZZZS charges no administrative fee for deciding the dispute.",
+        "sl": "## Kateri seznam odpreš?\n\n- Na strani Seznami zdravnikov odpri seznam Splošni zdravniki za zdravnike splošne in družinske medicine, pediatre in šolske zdravnike. Za zobozdravnike in ginekologe so ločeni seznami.\n- Poišči ambulanto blizu prebivališča. Izbiraš lahko v zdravstvenem domu ali pri zasebnem zdravniku s pogodbo z ZZZS.\n- Preveri, ali sprejema nove paciente. Seznami se osvežujejo vsak dan, trenutno dostopnost pa preveri neposredno pri ambulanti.\n\n## Če ne najdeš zdravnika\n\n- Če si zavarovan, starejši od 19 let in nimaš splošnega osebnega zdravnika ali je trajno odsoten, preveri seznam Dodatne ambulante družinske medicine. V tej ambulanti podpišeš isti obrazec, rubrike za konkretnega zdravnika pa ostanejo prazne.\n- Zakonska sprememba je ukrep podaljšala do 31. decembra 2028. Od 1. januarja 2027 so predvidene tudi dodatne pediatrične ambulante za zavarovane osebe, mlajše od 19 let, brez izbranega pediatra. Preveri dostopnost v svojem kraju.\n- Če zdravnik odkloni izbiro, čeprav po podatkih ZZZS še sprejema nove paciente, prosi za pojasnilo. Pri javnem zdravstvenem domu se najprej obrni na vodstvo zavoda. Če gre za spor o pravici do izbire, se pisno obrni na pristojno območno enoto ali izpostavo ZZZS. Za odločanje ZZZS o sporu se upravna taksa ne plača."
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "40c59a3c-06a8-5e89-bc5d-bcceea934d23",
+      "vrstni_red": 3,
+      "naziv": {
+        "sr": "Kontaktiraj ambulantu i dogovori upis",
+        "en": "Contact the practice to arrange registration",
+        "sl": "Pokliči ambulanto ali ji piši in se dogovori za vpis"
+      },
+      "opis": {
+        "sr": "## Mejl na slovenačkom\n\n- Prilagodi ime i pošalji poruku ambulanti ako ti odgovara da se prvo javiš mejlom.\n- Zadeva – Izbira osebnega zdravnika\n- Spoštovani, v Sloveniji imam urejeno obvezno zdravstveno zavarovanje in iščem osebnega zdravnika. Ali v vaši ambulanti še sprejemate nove paciente? Prosim, sporočite mi, kdaj lahko pridem podpisat izjavo o izbiri osebnega zdravnika in katere dokumente naj prinesem. Hvala in lep pozdrav, [ime in priimek]\n\n## Telefonski razgovor na slovenačkom\n\n- Ako zoveš telefonom, možeš da koristiš ovaj primer.\n- Ti – Dober dan, zanima me, ali še sprejemate nove paciente. Želim si izbrati osebnega zdravnika.\n- Ambulanta – Da, še sprejemamo. Ali želite termin za podpis izjave?\n- Ti – Da, prosim. Katere dokumente naj prinesem?",
+        "_meta": {
+          "slug": "contact-doctor-practice",
+          "summary": {
+            "sr": "Pitaj da li primaju nove pacijente, kada možeš da dođeš i šta treba da poneseš.",
+            "en": "Ask whether they are taking new patients, when you can visit and what to bring.",
+            "sl": "Vprašaj, ali sprejemajo nove paciente, kdaj lahko prideš in kaj moraš prinesti."
+          },
+          "required": false,
+          "sources": [
+            {
+              "title": "ZZZS – Izbira in zamenjava osebnega zdravnika",
+              "url": "https://zavarovanec.zzzs.si/izbira-in-zamenjava-osebnega-zdravnika/"
+            },
+            {
+              "title": "ZZZS – Seznami zdravnikov",
+              "url": "https://zavarovanec.zzzs.si/izbira-in-zamenjava-osebnega-zdravnika/seznami-zdravnikov/"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Mejl na slovenačkom",
+                "markdown": "- Prilagodi ime i pošalji poruku ambulanti ako ti odgovara da se prvo javiš mejlom.\n- Zadeva – Izbira osebnega zdravnika\n- Spoštovani, v Sloveniji imam urejeno obvezno zdravstveno zavarovanje in iščem osebnega zdravnika. Ali v vaši ambulanti še sprejemate nove paciente? Prosim, sporočite mi, kdaj lahko pridem podpisat izjavo o izbiri osebnega zdravnika in katere dokumente naj prinesem. Hvala in lep pozdrav, [ime in priimek]",
+                "type": "actions",
+                "items": [
+                  "Prilagodi ime i pošalji poruku ambulanti ako ti odgovara da se prvo javiš mejlom.",
+                  "Zadeva – Izbira osebnega zdravnika",
+                  "Spoštovani, v Sloveniji imam urejeno obvezno zdravstveno zavarovanje in iščem osebnega zdravnika. Ali v vaši ambulanti še sprejemate nove paciente? Prosim, sporočite mi, kdaj lahko pridem podpisat izjavo o izbiri osebnega zdravnika in katere dokumente naj prinesem. Hvala in lep pozdrav, [ime in priimek]"
+                ]
+              },
+              {
+                "title": "Telefonski razgovor na slovenačkom",
+                "markdown": "- Ako zoveš telefonom, možeš da koristiš ovaj primer.\n- Ti – Dober dan, zanima me, ali še sprejemate nove paciente. Želim si izbrati osebnega zdravnika.\n- Ambulanta – Da, še sprejemamo. Ali želite termin za podpis izjave?\n- Ti – Da, prosim. Katere dokumente naj prinesem?",
+                "type": "actions",
+                "items": [
+                  "Ako zoveš telefonom, možeš da koristiš ovaj primer.",
+                  "Ti – Dober dan, zanima me, ali še sprejemate nove paciente. Želim si izbrati osebnega zdravnika.",
+                  "Ambulanta – Da, še sprejemamo. Ali želite termin za podpis izjave?",
+                  "Ti – Da, prosim. Katere dokumente naj prinesem?"
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "Example email in Slovenian",
+                "markdown": "- Add your name and send the message to the practice if you prefer to get in touch by email first.\n- Zadeva – Izbira osebnega zdravnika\n- Spoštovani, v Sloveniji imam urejeno obvezno zdravstveno zavarovanje in iščem osebnega zdravnika. Ali v vaši ambulanti še sprejemate nove paciente? Prosim, sporočite mi, kdaj lahko pridem podpisat izjavo o izbiri osebnega zdravnika in katere dokumente naj prinesem. Hvala in lep pozdrav, [ime in priimek]",
+                "type": "actions",
+                "items": [
+                  "Add your name and send the message to the practice if you prefer to get in touch by email first.",
+                  "Zadeva – Izbira osebnega zdravnika",
+                  "Spoštovani, v Sloveniji imam urejeno obvezno zdravstveno zavarovanje in iščem osebnega zdravnika. Ali v vaši ambulanti še sprejemate nove paciente? Prosim, sporočite mi, kdaj lahko pridem podpisat izjavo o izbiri osebnega zdravnika in katere dokumente naj prinesem. Hvala in lep pozdrav, [ime in priimek]"
+                ]
+              },
+              {
+                "title": "Example phone call in Slovenian",
+                "markdown": "- You can use this example when you call.\n- Ti – Dober dan, zanima me, ali še sprejemate nove paciente. Želim si izbrati osebnega zdravnika.\n- Ambulanta – Da, še sprejemamo. Ali želite termin za podpis izjave?\n- Ti – Da, prosim. Katere dokumente naj prinesem?",
+                "type": "actions",
+                "items": [
+                  "You can use this example when you call.",
+                  "Ti – Dober dan, zanima me, ali še sprejemate nove paciente. Želim si izbrati osebnega zdravnika.",
+                  "Ambulanta – Da, še sprejemamo. Ali želite termin za podpis izjave?",
+                  "Ti – Da, prosim. Katere dokumente naj prinesem?"
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Primer e-pošte",
+                "markdown": "- Dodaj svoje ime in pošlji sporočilo ambulanti, če ti ustreza prvi stik po e-pošti.\n- Zadeva – Izbira osebnega zdravnika\n- Spoštovani, v Sloveniji imam urejeno obvezno zdravstveno zavarovanje in iščem osebnega zdravnika. Ali v vaši ambulanti še sprejemate nove paciente? Prosim, sporočite mi, kdaj lahko pridem podpisat izjavo o izbiri osebnega zdravnika in katere dokumente naj prinesem. Hvala in lep pozdrav, [ime in priimek]",
+                "type": "actions",
+                "items": [
+                  "Dodaj svoje ime in pošlji sporočilo ambulanti, če ti ustreza prvi stik po e-pošti.",
+                  "Zadeva – Izbira osebnega zdravnika",
+                  "Spoštovani, v Sloveniji imam urejeno obvezno zdravstveno zavarovanje in iščem osebnega zdravnika. Ali v vaši ambulanti še sprejemate nove paciente? Prosim, sporočite mi, kdaj lahko pridem podpisat izjavo o izbiri osebnega zdravnika in katere dokumente naj prinesem. Hvala in lep pozdrav, [ime in priimek]"
+                ]
+              },
+              {
+                "title": "Primer telefonskega pogovora",
+                "markdown": "- Pri klicu si lahko pomagaš s tem primerom.\n- Ti – Dober dan, zanima me, ali še sprejemate nove paciente. Želim si izbrati osebnega zdravnika.\n- Ambulanta – Da, še sprejemamo. Ali želite termin za podpis izjave?\n- Ti – Da, prosim. Katere dokumente naj prinesem?",
+                "type": "actions",
+                "items": [
+                  "Pri klicu si lahko pomagaš s tem primerom.",
+                  "Ti – Dober dan, zanima me, ali še sprejemate nove paciente. Želim si izbrati osebnega zdravnika.",
+                  "Ambulanta – Da, še sprejemamo. Ali želite termin za podpis izjave?",
+                  "Ti – Da, prosim. Katere dokumente naj prinesem?"
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## Example email in Slovenian\n\n- Add your name and send the message to the practice if you prefer to get in touch by email first.\n- Zadeva – Izbira osebnega zdravnika\n- Spoštovani, v Sloveniji imam urejeno obvezno zdravstveno zavarovanje in iščem osebnega zdravnika. Ali v vaši ambulanti še sprejemate nove paciente? Prosim, sporočite mi, kdaj lahko pridem podpisat izjavo o izbiri osebnega zdravnika in katere dokumente naj prinesem. Hvala in lep pozdrav, [ime in priimek]\n\n## Example phone call in Slovenian\n\n- You can use this example when you call.\n- Ti – Dober dan, zanima me, ali še sprejemate nove paciente. Želim si izbrati osebnega zdravnika.\n- Ambulanta – Da, še sprejemamo. Ali želite termin za podpis izjave?\n- Ti – Da, prosim. Katere dokumente naj prinesem?",
+        "sl": "## Primer e-pošte\n\n- Dodaj svoje ime in pošlji sporočilo ambulanti, če ti ustreza prvi stik po e-pošti.\n- Zadeva – Izbira osebnega zdravnika\n- Spoštovani, v Sloveniji imam urejeno obvezno zdravstveno zavarovanje in iščem osebnega zdravnika. Ali v vaši ambulanti še sprejemate nove paciente? Prosim, sporočite mi, kdaj lahko pridem podpisat izjavo o izbiri osebnega zdravnika in katere dokumente naj prinesem. Hvala in lep pozdrav, [ime in priimek]\n\n## Primer telefonskega pogovora\n\n- Pri klicu si lahko pomagaš s tem primerom.\n- Ti – Dober dan, zanima me, ali še sprejemate nove paciente. Želim si izbrati osebnega zdravnika.\n- Ambulanta – Da, še sprejemamo. Ali želite termin za podpis izjave?\n- Ti – Da, prosim. Katere dokumente naj prinesem?"
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "f9dacb16-27e0-5f40-9eb1-6567ad752cf6",
+      "vrstni_red": 4,
+      "naziv": {
+        "sr": "Potpiši izjavu u ambulanti",
+        "en": "Sign the declaration at the practice",
+        "sl": "Podpiši izjavo v ambulanti"
+      },
+      "opis": {
+        "sr": "## Šta nosiš u ambulantu?\n\n- Ponesi Kartica zdravstvenega zavarovanja. Ako čekaš karticu, proveri da li možeš koristiti privremenu potvrdu ZZZS-a koja je zamenjuje.\n- Ako ambulanta traži identifikaciju, ponesi važeći pasoš. Ako si državljanin EU, proveri da li prihvata važeću ličnu kartu države EU kao alternativu pasošu.\n- Za dete mlađe od 15 godina izbor obavlja roditelj ili staratelj. Pitaj ambulantu šta da poneseš ako biraš za dete ili drugu osobu.\n\n## Šta proveravaš na IOZ-V5?\n\n- ŠTEVILKA IZVAJALCA i naziv izvajalca su službeni broj i naziv ustanove. Unosi ih ambulanta.\n- Številka zavarovane osebe je devetocifreni broj ZZZS. Proveri i datum roj. (datum rođenja), priimek (prezime) i ime. Ambulanta preuzima ove podatke iz evidencije.\n- IZJAVLJAM, DA JE – 01 MOJ ZDRAVNIK za izbor za sebe, 02 ZDRAVNIK MOJEGA OTROKA za dete ili 03 ZDRAVNIK DRUGE OSEBE ako biraš kao ovlašćena osoba.\n- Priimek zdravnika i ime zdravnika označavaju izabranog lekara. Številka zdravnika i šifra zdravstvene dejavnosti zdravnika su službeni kodovi koje unosi osoblje. Pri upisu u dodatnu ambulantu podaci o konkretnom lekaru ostaju prazni.\n- RAZLOG ZAMENJAVE popunjava se pri promeni pre isteka jedne godine. Opcije su 01 PRESELITEV ZAVAROVANCA (preseljenje), 02 NEZAUPANJE ZAVAROVANCA (gubitak poverenja), 03 ODSOTNOST ZDRAVNIKA (odsustvo lekara) i 04 DRUGO (drugi razlog).\n- Kraj i datum unosi osoblje. U polju podpis zavarovane oziroma pooblaščene osebe svojeručno se potpisuje osigurana ili ovlašćena osoba.\n\n## Ko završava upis?\n\n- Osoblje obezbeđuje i popunjava obrazac. PDF služi za pregled. Ambulanta čuva potpisanu izjavu i evidentira izbor u sistemu ZZZS-a istog dana, izuzetno u roku od sedam dana.",
+        "_meta": {
+          "slug": "sign-doctor-selection",
+          "summary": {
+            "sr": "Ponesi zdravstvenu karticu. Za identifikaciju ponesi važeći pasoš. Ako si državljanin EU, pitaj da li možeš pokazati važeću ličnu kartu države EU.",
+            "en": "Bring your health insurance card. For identification, bring a valid passport. If you are an EU citizen, ask whether you can show a valid EU national identity card.",
+            "sl": "Prinesi kartico zdravstvenega zavarovanja. Za identifikacijo prinesi veljaven potni list. Če si državljan EU, vprašaj, ali lahko pokažeš veljavno osebno izkaznico države EU."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "ZZZS – Izbira in zamenjava osebnega zdravnika",
+              "url": "https://zavarovanec.zzzs.si/izbira-in-zamenjava-osebnega-zdravnika/"
+            },
+            {
+              "title": "ZZZS – Kartica zdravstvenega zavarovanja",
+              "url": "https://zavarovanec.zzzs.si/vkljucitev-v-obvezno-zdravstveno-zavarovanje-in-pridobitev-kartice-zdravstvenega-zavarovanja/kartica-zdravstvenega-zavarovanja/"
+            },
+            {
+              "title": "PISRS – Obrazec IOZ-V5",
+              "url": "https://pisrs.si/api/datoteke/integracije/351602627"
+            },
+            {
+              "title": "ZZZS – Navodilo izvajalcem za izbiro osebnega zdravnika",
+              "url": "https://api.zzzs.si/ZZZS/info/egradiva.nsf/0/1a1b4aa1077a4915c1257bf8001afa3e/%24FILE/Navodilo_izvajalcem_IOZ_V16-1.2.2025.pdf"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "slovenian-health-insurance-card",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "required",
+              "condition": null
+            },
+            {
+              "slug": "passport",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ako ambulanta traži identifikaciju, ponesi važeći pasoš. Državljani EU mogu proveriti da li ambulanta prihvata važeću ličnu kartu države EU kao alternativu.",
+                "en": "If the practice asks for identification, bring a valid passport. EU citizens can ask whether the practice accepts a valid EU national identity card as an alternative.",
+                "sl": "Če ambulanta zahteva identifikacijo, prinesi veljaven potni list. Državljani EU lahko preverijo, ali ambulanta sprejema veljavno osebno izkaznico države EU kot alternativo."
+              }
+            },
+            {
+              "slug": "national-identity-card",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ponesi važeću ličnu kartu države EU kao alternativu pasošu ako si državljanin EU i ambulanta je prihvata.",
+                "en": "Bring a valid EU national identity card as an alternative to a passport if you are an EU citizen and the practice accepts it.",
+                "sl": "Veljavno osebno izkaznico države EU prinesi kot alternativo potnemu listu, če si državljan EU in jo ambulanta sprejema."
+              }
+            },
+            {
+              "slug": "personal-doctor-selection-form",
+              "roles": [
+                "potreban",
+                "za_preuzimanje"
+              ],
+              "requirement": "required",
+              "condition": null
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Šta nosiš u ambulantu?",
+                "markdown": "- Ponesi Kartica zdravstvenega zavarovanja. Ako čekaš karticu, proveri da li možeš koristiti privremenu potvrdu ZZZS-a koja je zamenjuje.\n- Ako ambulanta traži identifikaciju, ponesi važeći pasoš. Ako si državljanin EU, proveri da li prihvata važeću ličnu kartu države EU kao alternativu pasošu.\n- Za dete mlađe od 15 godina izbor obavlja roditelj ili staratelj. Pitaj ambulantu šta da poneseš ako biraš za dete ili drugu osobu.",
+                "type": "actions",
+                "items": [
+                  "Ponesi Kartica zdravstvenega zavarovanja. Ako čekaš karticu, proveri da li možeš koristiti privremenu potvrdu ZZZS-a koja je zamenjuje.",
+                  "Ako ambulanta traži identifikaciju, ponesi važeći pasoš. Ako si državljanin EU, proveri da li prihvata važeću ličnu kartu države EU kao alternativu pasošu.",
+                  "Za dete mlađe od 15 godina izbor obavlja roditelj ili staratelj. Pitaj ambulantu šta da poneseš ako biraš za dete ili drugu osobu."
+                ]
+              },
+              {
+                "title": "Šta proveravaš na IOZ-V5?",
+                "markdown": "- ŠTEVILKA IZVAJALCA i naziv izvajalca su službeni broj i naziv ustanove. Unosi ih ambulanta.\n- Številka zavarovane osebe je devetocifreni broj ZZZS. Proveri i datum roj. (datum rođenja), priimek (prezime) i ime. Ambulanta preuzima ove podatke iz evidencije.\n- IZJAVLJAM, DA JE – 01 MOJ ZDRAVNIK za izbor za sebe, 02 ZDRAVNIK MOJEGA OTROKA za dete ili 03 ZDRAVNIK DRUGE OSEBE ako biraš kao ovlašćena osoba.\n- Priimek zdravnika i ime zdravnika označavaju izabranog lekara. Številka zdravnika i šifra zdravstvene dejavnosti zdravnika su službeni kodovi koje unosi osoblje. Pri upisu u dodatnu ambulantu podaci o konkretnom lekaru ostaju prazni.\n- RAZLOG ZAMENJAVE popunjava se pri promeni pre isteka jedne godine. Opcije su 01 PRESELITEV ZAVAROVANCA (preseljenje), 02 NEZAUPANJE ZAVAROVANCA (gubitak poverenja), 03 ODSOTNOST ZDRAVNIKA (odsustvo lekara) i 04 DRUGO (drugi razlog).\n- Kraj i datum unosi osoblje. U polju podpis zavarovane oziroma pooblaščene osebe svojeručno se potpisuje osigurana ili ovlašćena osoba.",
+                "type": "actions",
+                "items": [
+                  "ŠTEVILKA IZVAJALCA i naziv izvajalca su službeni broj i naziv ustanove. Unosi ih ambulanta.",
+                  "Številka zavarovane osebe je devetocifreni broj ZZZS. Proveri i datum roj. (datum rođenja), priimek (prezime) i ime. Ambulanta preuzima ove podatke iz evidencije.",
+                  "IZJAVLJAM, DA JE – 01 MOJ ZDRAVNIK za izbor za sebe, 02 ZDRAVNIK MOJEGA OTROKA za dete ili 03 ZDRAVNIK DRUGE OSEBE ako biraš kao ovlašćena osoba.",
+                  "Priimek zdravnika i ime zdravnika označavaju izabranog lekara. Številka zdravnika i šifra zdravstvene dejavnosti zdravnika su službeni kodovi koje unosi osoblje. Pri upisu u dodatnu ambulantu podaci o konkretnom lekaru ostaju prazni.",
+                  "RAZLOG ZAMENJAVE popunjava se pri promeni pre isteka jedne godine. Opcije su 01 PRESELITEV ZAVAROVANCA (preseljenje), 02 NEZAUPANJE ZAVAROVANCA (gubitak poverenja), 03 ODSOTNOST ZDRAVNIKA (odsustvo lekara) i 04 DRUGO (drugi razlog).",
+                  "Kraj i datum unosi osoblje. U polju podpis zavarovane oziroma pooblaščene osebe svojeručno se potpisuje osigurana ili ovlašćena osoba."
+                ]
+              },
+              {
+                "title": "Ko završava upis?",
+                "markdown": "- Osoblje obezbeđuje i popunjava obrazac. PDF služi za pregled. Ambulanta čuva potpisanu izjavu i evidentira izbor u sistemu ZZZS-a istog dana, izuzetno u roku od sedam dana.",
+                "type": "result",
+                "items": [
+                  "Osoblje obezbeđuje i popunjava obrazac. PDF služi za pregled. Ambulanta čuva potpisanu izjavu i evidentira izbor u sistemu ZZZS-a istog dana, izuzetno u roku od sedam dana."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "What do you bring to the practice?",
+                "markdown": "- Bring your Kartica zdravstvenega zavarovanja. If you are waiting for the card, ask whether you can use the temporary ZZZS certificate that replaces it.\n- If the practice asks for identification, bring a valid passport. If you are an EU citizen, ask whether they accept a valid EU national identity card as an alternative to a passport.\n- For a child under 15, a parent or guardian makes the choice. Ask the practice what to bring if making the choice for a child or another person.",
+                "type": "actions",
+                "items": [
+                  "Bring your Kartica zdravstvenega zavarovanja. If you are waiting for the card, ask whether you can use the temporary ZZZS certificate that replaces it.",
+                  "If the practice asks for identification, bring a valid passport. If you are an EU citizen, ask whether they accept a valid EU national identity card as an alternative to a passport.",
+                  "For a child under 15, a parent or guardian makes the choice. Ask the practice what to bring if making the choice for a child or another person."
+                ]
+              },
+              {
+                "title": "What should you check on the IOZ-V5?",
+                "markdown": "- ŠTEVILKA IZVAJALCA and naziv izvajalca are the provider''s official number and name. The practice enters them.\n- Številka zavarovane osebe is the nine-digit ZZZS number. Also check datum roj. (date of birth), priimek (surname) and ime (given name). The practice retrieves these from its records.\n- IZJAVLJAM, DA JE – 01 MOJ ZDRAVNIK when choosing for yourself, 02 ZDRAVNIK MOJEGA OTROKA for your child, or 03 ZDRAVNIK DRUGE OSEBE if choosing as an authorised person.\n- Priimek zdravnika and ime zdravnika identify the chosen doctor. Staff enter the official codes in številka zdravnika and šifra zdravstvene dejavnosti zdravnika. For an additional family medicine clinic, the individual doctor''s fields stay blank.\n- RAZLOG ZAMENJAVE applies when changing doctors before one year has passed. The options are 01 PRESELITEV ZAVAROVANCA (moving), 02 NEZAUPANJE ZAVAROVANCA (loss of trust), 03 ODSOTNOST ZDRAVNIKA (doctor''s absence) and 04 DRUGO (other).\n- Staff enter kraj (place) and datum (date). The insured or authorised person signs by hand in the podpis zavarovane oziroma pooblaščene osebe field.",
+                "type": "actions",
+                "items": [
+                  "ŠTEVILKA IZVAJALCA and naziv izvajalca are the provider''s official number and name. The practice enters them.",
+                  "Številka zavarovane osebe is the nine-digit ZZZS number. Also check datum roj. (date of birth), priimek (surname) and ime (given name). The practice retrieves these from its records.",
+                  "IZJAVLJAM, DA JE – 01 MOJ ZDRAVNIK when choosing for yourself, 02 ZDRAVNIK MOJEGA OTROKA for your child, or 03 ZDRAVNIK DRUGE OSEBE if choosing as an authorised person.",
+                  "Priimek zdravnika and ime zdravnika identify the chosen doctor. Staff enter the official codes in številka zdravnika and šifra zdravstvene dejavnosti zdravnika. For an additional family medicine clinic, the individual doctor''s fields stay blank.",
+                  "RAZLOG ZAMENJAVE applies when changing doctors before one year has passed. The options are 01 PRESELITEV ZAVAROVANCA (moving), 02 NEZAUPANJE ZAVAROVANCA (loss of trust), 03 ODSOTNOST ZDRAVNIKA (doctor''s absence) and 04 DRUGO (other).",
+                  "Staff enter kraj (place) and datum (date). The insured or authorised person signs by hand in the podpis zavarovane oziroma pooblaščene osebe field."
+                ]
+              },
+              {
+                "title": "Who completes the registration?",
+                "markdown": "- Practice staff provide and fill in the form. Use the PDF as a reference. The practice retains the signed declaration and records the choice in the ZZZS system on the same day or, in exceptional cases, within seven days.",
+                "type": "result",
+                "items": [
+                  "Practice staff provide and fill in the form. Use the PDF as a reference. The practice retains the signed declaration and records the choice in the ZZZS system on the same day or, in exceptional cases, within seven days."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kaj prineseš v ambulanto?",
+                "markdown": "- Prinesi Kartico zdravstvenega zavarovanja. Če še čakaš nanjo, preveri, ali lahko uporabiš začasno potrdilo ZZZS, ki jo nadomešča.\n- Če ambulanta zahteva identifikacijo, prinesi veljaven potni list. Če si državljan EU, preveri, ali sprejema veljavno osebno izkaznico države EU kot alternativo potnemu listu.\n- Za otroka, mlajšega od 15 let, izbiro opravi eden od staršev ali skrbnik. Vprašaj ambulanto, kaj moraš prinesti pri izbiri za otroka ali drugo osebo.",
+                "type": "actions",
+                "items": [
+                  "Prinesi Kartico zdravstvenega zavarovanja. Če še čakaš nanjo, preveri, ali lahko uporabiš začasno potrdilo ZZZS, ki jo nadomešča.",
+                  "Če ambulanta zahteva identifikacijo, prinesi veljaven potni list. Če si državljan EU, preveri, ali sprejema veljavno osebno izkaznico države EU kot alternativo potnemu listu.",
+                  "Za otroka, mlajšega od 15 let, izbiro opravi eden od staršev ali skrbnik. Vprašaj ambulanto, kaj moraš prinesti pri izbiri za otroka ali drugo osebo."
+                ]
+              },
+              {
+                "title": "Kaj preveriš na obrazcu IOZ-V5?",
+                "markdown": "- ŠTEVILKA IZVAJALCA in naziv izvajalca sta uradna številka in naziv ustanove. Vpiše ju ambulanta.\n- Številka zavarovane osebe je devetmestna številka ZZZS. Preveri tudi datum roj. (datum rojstva), priimek in ime. Ambulanta pridobi podatke iz evidence.\n- IZJAVLJAM, DA JE – 01 MOJ ZDRAVNIK pri izbiri zase, 02 ZDRAVNIK MOJEGA OTROKA za otroka ali 03 ZDRAVNIK DRUGE OSEBE, če izbiraš kot pooblaščena oseba.\n- Priimek zdravnika in ime zdravnika označujeta izbranega zdravnika. Številka zdravnika in šifra zdravstvene dejavnosti zdravnika sta uradni šifri, ki ju vpiše osebje. Pri opredelitvi na dodatno ambulanto ostanejo podatki o konkretnem zdravniku prazni.\n- RAZLOG ZAMENJAVE se navede pri menjavi pred iztekom enega leta. Možnosti so 01 PRESELITEV ZAVAROVANCA, 02 NEZAUPANJE ZAVAROVANCA, 03 ODSOTNOST ZDRAVNIKA in 04 DRUGO.\n- Kraj in datum vpiše osebje. Na mestu podpis zavarovane oziroma pooblaščene osebe se zavarovana ali pooblaščena oseba lastnoročno podpiše.",
+                "type": "actions",
+                "items": [
+                  "ŠTEVILKA IZVAJALCA in naziv izvajalca sta uradna številka in naziv ustanove. Vpiše ju ambulanta.",
+                  "Številka zavarovane osebe je devetmestna številka ZZZS. Preveri tudi datum roj. (datum rojstva), priimek in ime. Ambulanta pridobi podatke iz evidence.",
+                  "IZJAVLJAM, DA JE – 01 MOJ ZDRAVNIK pri izbiri zase, 02 ZDRAVNIK MOJEGA OTROKA za otroka ali 03 ZDRAVNIK DRUGE OSEBE, če izbiraš kot pooblaščena oseba.",
+                  "Priimek zdravnika in ime zdravnika označujeta izbranega zdravnika. Številka zdravnika in šifra zdravstvene dejavnosti zdravnika sta uradni šifri, ki ju vpiše osebje. Pri opredelitvi na dodatno ambulanto ostanejo podatki o konkretnem zdravniku prazni.",
+                  "RAZLOG ZAMENJAVE se navede pri menjavi pred iztekom enega leta. Možnosti so 01 PRESELITEV ZAVAROVANCA, 02 NEZAUPANJE ZAVAROVANCA, 03 ODSOTNOST ZDRAVNIKA in 04 DRUGO.",
+                  "Kraj in datum vpiše osebje. Na mestu podpis zavarovane oziroma pooblaščene osebe se zavarovana ali pooblaščena oseba lastnoročno podpiše."
+                ]
+              },
+              {
+                "title": "Kdo dokonča vpis?",
+                "markdown": "- Osebje zagotovi in izpolni obrazec. PDF je namenjen ogledu. Ambulanta hrani podpisano izjavo in izbiro zabeleži v sistem ZZZS isti dan, izjemoma v sedmih dneh.",
+                "type": "result",
+                "items": [
+                  "Osebje zagotovi in izpolni obrazec. PDF je namenjen ogledu. Ambulanta hrani podpisano izjavo in izbiro zabeleži v sistem ZZZS isti dan, izjemoma v sedmih dneh."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## What do you bring to the practice?\n\n- Bring your Kartica zdravstvenega zavarovanja. If you are waiting for the card, ask whether you can use the temporary ZZZS certificate that replaces it.\n- If the practice asks for identification, bring a valid passport. If you are an EU citizen, ask whether they accept a valid EU national identity card as an alternative to a passport.\n- For a child under 15, a parent or guardian makes the choice. Ask the practice what to bring if making the choice for a child or another person.\n\n## What should you check on the IOZ-V5?\n\n- ŠTEVILKA IZVAJALCA and naziv izvajalca are the provider''s official number and name. The practice enters them.\n- Številka zavarovane osebe is the nine-digit ZZZS number. Also check datum roj. (date of birth), priimek (surname) and ime (given name). The practice retrieves these from its records.\n- IZJAVLJAM, DA JE – 01 MOJ ZDRAVNIK when choosing for yourself, 02 ZDRAVNIK MOJEGA OTROKA for your child, or 03 ZDRAVNIK DRUGE OSEBE if choosing as an authorised person.\n- Priimek zdravnika and ime zdravnika identify the chosen doctor. Staff enter the official codes in številka zdravnika and šifra zdravstvene dejavnosti zdravnika. For an additional family medicine clinic, the individual doctor''s fields stay blank.\n- RAZLOG ZAMENJAVE applies when changing doctors before one year has passed. The options are 01 PRESELITEV ZAVAROVANCA (moving), 02 NEZAUPANJE ZAVAROVANCA (loss of trust), 03 ODSOTNOST ZDRAVNIKA (doctor''s absence) and 04 DRUGO (other).\n- Staff enter kraj (place) and datum (date). The insured or authorised person signs by hand in the podpis zavarovane oziroma pooblaščene osebe field.\n\n## Who completes the registration?\n\n- Practice staff provide and fill in the form. Use the PDF as a reference. The practice retains the signed declaration and records the choice in the ZZZS system on the same day or, in exceptional cases, within seven days.",
+        "sl": "## Kaj prineseš v ambulanto?\n\n- Prinesi Kartico zdravstvenega zavarovanja. Če še čakaš nanjo, preveri, ali lahko uporabiš začasno potrdilo ZZZS, ki jo nadomešča.\n- Če ambulanta zahteva identifikacijo, prinesi veljaven potni list. Če si državljan EU, preveri, ali sprejema veljavno osebno izkaznico države EU kot alternativo potnemu listu.\n- Za otroka, mlajšega od 15 let, izbiro opravi eden od staršev ali skrbnik. Vprašaj ambulanto, kaj moraš prinesti pri izbiri za otroka ali drugo osebo.\n\n## Kaj preveriš na obrazcu IOZ-V5?\n\n- ŠTEVILKA IZVAJALCA in naziv izvajalca sta uradna številka in naziv ustanove. Vpiše ju ambulanta.\n- Številka zavarovane osebe je devetmestna številka ZZZS. Preveri tudi datum roj. (datum rojstva), priimek in ime. Ambulanta pridobi podatke iz evidence.\n- IZJAVLJAM, DA JE – 01 MOJ ZDRAVNIK pri izbiri zase, 02 ZDRAVNIK MOJEGA OTROKA za otroka ali 03 ZDRAVNIK DRUGE OSEBE, če izbiraš kot pooblaščena oseba.\n- Priimek zdravnika in ime zdravnika označujeta izbranega zdravnika. Številka zdravnika in šifra zdravstvene dejavnosti zdravnika sta uradni šifri, ki ju vpiše osebje. Pri opredelitvi na dodatno ambulanto ostanejo podatki o konkretnem zdravniku prazni.\n- RAZLOG ZAMENJAVE se navede pri menjavi pred iztekom enega leta. Možnosti so 01 PRESELITEV ZAVAROVANCA, 02 NEZAUPANJE ZAVAROVANCA, 03 ODSOTNOST ZDRAVNIKA in 04 DRUGO.\n- Kraj in datum vpiše osebje. Na mestu podpis zavarovane oziroma pooblaščene osebe se zavarovana ali pooblaščena oseba lastnoročno podpiše.\n\n## Kdo dokonča vpis?\n\n- Osebje zagotovi in izpolni obrazec. PDF je namenjen ogledu. Ambulanta hrani podpisano izjavo in izbiro zabeleži v sistem ZZZS isti dan, izjemoma v sedmih dneh."
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "f1eac9dd-796f-5ea6-a71c-28a0fbfaaceb",
+      "vrstni_red": 5,
+      "naziv": {
+        "sr": "Proveri da li je izbor evidentiran",
+        "en": "Check that your choice is on record",
+        "sl": "Preveri, ali je izbira evidentirana"
+      },
+      "opis": {
+        "sr": "## Kako proveravaš izbor?\n\n- Prijavi se u zVEM i proveri podatke o izabranom lekaru. Ako nemaš pristup ili podaci nedostaju, kontaktiraj ambulantu koja je primila tvoju izjavu.\n- Kada je izbor evidentiran u sistemu ZZZS-a, postupak je završen u ambulanti.\n\n## Kako kasnije menjaš lekara?\n\n- Kod novog lekara potpiši novu izjavu. Ako prethodni izbor traje kraće od godinu dana, navedi razlog. Nakon godinu dana razlog se ne navodi.\n- Kada se novi izbor evidentira, prethodni izbor u istoj delatnosti automatski prestaje. Prethodna ambulanta šalje medicinsku dokumentaciju novoj.",
+        "_meta": {
+          "slug": "verify-doctor-registration",
+          "summary": {
+            "sr": "Proveri ime lekara u zVEM-u ili pitaj ambulantu da potvrdi upis.",
+            "en": "Check your doctor''s name in zVEM or ask the practice to confirm your registration.",
+            "sl": "V portalu zVEM preveri zdravnika ali prosi ambulanto za potrditev vpisa."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "ZZZS – Izbira in zamenjava osebnega zdravnika",
+              "url": "https://zavarovanec.zzzs.si/izbira-in-zamenjava-osebnega-zdravnika/"
+            },
+            {
+              "title": "Portal zVEM",
+              "url": "https://zvem.ezdrav.si/portal"
+            },
+            {
+              "title": "ZZZS – Navodilo izvajalcem za izbiro osebnega zdravnika",
+              "url": "https://api.zzzs.si/ZZZS/info/egradiva.nsf/0/1a1b4aa1077a4915c1257bf8001afa3e/%24FILE/Navodilo_izvajalcem_IOZ_V16-1.2.2025.pdf"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Kako proveravaš izbor?",
+                "markdown": "- Prijavi se u zVEM i proveri podatke o izabranom lekaru. Ako nemaš pristup ili podaci nedostaju, kontaktiraj ambulantu koja je primila tvoju izjavu.\n- Kada je izbor evidentiran u sistemu ZZZS-a, postupak je završen u ambulanti.",
+                "type": "result",
+                "items": [
+                  "Prijavi se u zVEM i proveri podatke o izabranom lekaru. Ako nemaš pristup ili podaci nedostaju, kontaktiraj ambulantu koja je primila tvoju izjavu.",
+                  "Kada je izbor evidentiran u sistemu ZZZS-a, postupak je završen u ambulanti."
+                ]
+              },
+              {
+                "title": "Kako kasnije menjaš lekara?",
+                "markdown": "- Kod novog lekara potpiši novu izjavu. Ako prethodni izbor traje kraće od godinu dana, navedi razlog. Nakon godinu dana razlog se ne navodi.\n- Kada se novi izbor evidentira, prethodni izbor u istoj delatnosti automatski prestaje. Prethodna ambulanta šalje medicinsku dokumentaciju novoj.",
+                "type": "actions",
+                "items": [
+                  "Kod novog lekara potpiši novu izjavu. Ako prethodni izbor traje kraće od godinu dana, navedi razlog. Nakon godinu dana razlog se ne navodi.",
+                  "Kada se novi izbor evidentira, prethodni izbor u istoj delatnosti automatski prestaje. Prethodna ambulanta šalje medicinsku dokumentaciju novoj."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "How do you check your choice?",
+                "markdown": "- Sign in to zVEM and check your chosen doctor''s details. If you cannot access zVEM or the record is missing, contact the practice that received your declaration.\n- Once the choice is recorded in the ZZZS system, the practice has completed the process.",
+                "type": "result",
+                "items": [
+                  "Sign in to zVEM and check your chosen doctor''s details. If you cannot access zVEM or the record is missing, contact the practice that received your declaration.",
+                  "Once the choice is recorded in the ZZZS system, the practice has completed the process."
+                ]
+              },
+              {
+                "title": "How do you change doctors later?",
+                "markdown": "- Sign a new declaration at the new practice. If you have been with the previous practice for less than one year, give a reason. After one year you do not have to give a reason.\n- When the new choice is recorded, your previous choice in the same area of care ends automatically. The previous practice sends your medical records to the new one.",
+                "type": "actions",
+                "items": [
+                  "Sign a new declaration at the new practice. If you have been with the previous practice for less than one year, give a reason. After one year you do not have to give a reason.",
+                  "When the new choice is recorded, your previous choice in the same area of care ends automatically. The previous practice sends your medical records to the new one."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kako preveriš izbiro?",
+                "markdown": "- Prijavi se v zVEM in preveri podatke o izbranem zdravniku. Če nimaš dostopa ali podatki manjkajo, se obrni na ambulanto, ki je prejela tvojo izjavo.\n- Ko je izbira evidentirana v sistemu ZZZS, je postopek v ambulanti končan.",
+                "type": "result",
+                "items": [
+                  "Prijavi se v zVEM in preveri podatke o izbranem zdravniku. Če nimaš dostopa ali podatki manjkajo, se obrni na ambulanto, ki je prejela tvojo izjavo.",
+                  "Ko je izbira evidentirana v sistemu ZZZS, je postopek v ambulanti končan."
+                ]
+              },
+              {
+                "title": "Kako pozneje zamenjaš zdravnika?",
+                "markdown": "- Pri novem zdravniku podpiši novo izjavo. Če je od prejšnje izbire minilo manj kot eno leto, navedi razlog. Po enem letu razloga ni treba navesti.\n- Ko je nova izbira evidentirana, prejšnja izbira v isti dejavnosti samodejno preneha. Prejšnja ambulanta pošlje zdravstveno dokumentacijo novi.",
+                "type": "actions",
+                "items": [
+                  "Pri novem zdravniku podpiši novo izjavo. Če je od prejšnje izbire minilo manj kot eno leto, navedi razlog. Po enem letu razloga ni treba navesti.",
+                  "Ko je nova izbira evidentirana, prejšnja izbira v isti dejavnosti samodejno preneha. Prejšnja ambulanta pošlje zdravstveno dokumentacijo novi."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## How do you check your choice?\n\n- Sign in to zVEM and check your chosen doctor''s details. If you cannot access zVEM or the record is missing, contact the practice that received your declaration.\n- Once the choice is recorded in the ZZZS system, the practice has completed the process.\n\n## How do you change doctors later?\n\n- Sign a new declaration at the new practice. If you have been with the previous practice for less than one year, give a reason. After one year you do not have to give a reason.\n- When the new choice is recorded, your previous choice in the same area of care ends automatically. The previous practice sends your medical records to the new one.",
+        "sl": "## Kako preveriš izbiro?\n\n- Prijavi se v zVEM in preveri podatke o izbranem zdravniku. Če nimaš dostopa ali podatki manjkajo, se obrni na ambulanto, ki je prejela tvojo izjavo.\n- Ko je izbira evidentirana v sistemu ZZZS, je postopek v ambulanti končan.\n\n## Kako pozneje zamenjaš zdravnika?\n\n- Pri novem zdravniku podpiši novo izjavo. Če je od prejšnje izbire minilo manj kot eno leto, navedi razlog. Po enem letu razloga ni treba navesti.\n- Ko je nova izbira evidentirana, prejšnja izbira v isti dejavnosti samodejno preneha. Prejšnja ambulanta pošlje zdravstveno dokumentacijo novi."
+      },
+      "ciljna_skupina": "ALL"
+    }
+  ],
+  "institutions": [
+    "zzzs"
+  ]
+}'::jsonb;
+    process_id uuid;
+    step record;
+    doc record;
+    doc_id uuid;
+    link jsonb;
+    document_ids jsonb := '{}';
+    institution_ids jsonb;
+    missing_institution text;
+begin
+    insert into public.postopki as p (koda, naziv, opis, vrstni_red, ciljna_skupina, drzava_koda, aktiven)
+    values (content->>'koda', content->'naziv', content->'opis', (content->>'vrstni_red')::integer,
+            content->>'ciljna_skupina', content->>'drzava_koda', true)
+    on conflict (koda) do update
+        set naziv = p.naziv || excluded.naziv, opis = p.opis || excluded.opis,
+            vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina,
+            drzava_koda = excluded.drzava_koda, aktiven = true
+    returning id into process_id;
+
+    -- Never mix an unrelated demo or a renamed step with an existing user's guide.
+    if exists (
+        select 1 from public.koraki k where k.postopek_id = process_id
+        and not exists (select 1 from jsonb_array_elements(content->'steps') s
+                        where (s->>'id')::uuid = k.id)
+    ) then
+        raise exception 'Unmanaged steps in %. Review existing data before importing.', content->>'koda';
+    end if;
+
+    -- An explicit list manages links only for this guide. Legacy manifests leave them as they are.
+    if content ? 'institutions' then
+        select coalesce(jsonb_object_agg(i.koda, i.id), '{}'::jsonb)
+        into institution_ids
+        from public.ustanove i
+        where (content->'institutions') ? i.koda;
+
+        select code into missing_institution
+        from jsonb_array_elements_text(content->'institutions') as institutions(code)
+        where not (institution_ids ? code)
+        limit 1;
+        if found then
+            raise exception 'Unknown institution % in %. Use a code from public.ustanove.',
+                missing_institution, content->>'koda';
+        end if;
+
+        delete from public.postopek_ustanove
+        where postopek_id = process_id
+          and not exists (
+              select 1 from jsonb_each_text(institution_ids) as i(code, id)
+              where i.id::uuid = ustanova_id
+          );
+        insert into public.postopek_ustanove (postopek_id, ustanova_id, vrstni_red)
+        select process_id, (institution_ids->>code)::uuid, position::smallint
+        from jsonb_array_elements_text(content->'institutions') with ordinality as institutions(code, position)
+        on conflict (postopek_id, ustanova_id) do update set vrstni_red = excluded.vrstni_red;
+    end if;
+
+    -- Resolve old step-scoped UUIDs by slug. New documents have a shared, step-independent UUID.
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := coalesce(
+            (select d.id from public.dokumenti d where d.podroben_opis#>>'{_meta,slug}' = doc.key),
+            (doc.value->>'id')::uuid
+        );
+        document_ids := document_ids || jsonb_build_object(doc.key, doc_id);
+    end loop;
+    if exists (
+        select 1 from public.postopek_dokumenti pd
+        where pd.postopek_id = process_id
+          and not exists (select 1 from jsonb_each_text(document_ids) item where item.value::uuid = pd.dokument_id)
+    ) then
+        raise exception 'Unmanaged documents in %. Review existing links before importing.', content->>'koda';
+    end if;
+
+    -- Clear positions first so checklist items can swap places without a uniqueness conflict.
+    update public.postopek_dokumenti set polozaj_na_seznamu = null where postopek_id = process_id;
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := (document_ids->>doc.key)::uuid;
+        insert into public.dokumenti as d
+            (id, naziv, kratek_opis, podroben_opis, pristojna_ustanova, obrazec_url)
+        values (doc_id, doc.value->'naziv', doc.value->'kratek_opis', doc.value->'podroben_opis',
+                doc.value->'pristojna_ustanova', doc.value->>'obrazec_url')
+        on conflict (id) do update
+            set naziv = d.naziv || excluded.naziv, kratek_opis = d.kratek_opis || excluded.kratek_opis,
+                podroben_opis = d.podroben_opis || excluded.podroben_opis,
+                pristojna_ustanova = d.pristojna_ustanova || excluded.pristojna_ustanova,
+                obrazec_url = excluded.obrazec_url
+            where d.podroben_opis#>>'{_meta,slug}' = doc.key;
+        if not found then
+            raise exception 'Conflicting document ID for %', doc.key;
+        end if;
+        insert into public.postopek_dokumenti (postopek_id, dokument_id, polozaj_na_seznamu)
+        values (process_id, doc_id, (doc.value->>'polozaj_na_seznamu')::smallint)
+        on conflict (postopek_id, dokument_id) do update
+            set polozaj_na_seznamu = excluded.polozaj_na_seznamu;
+    end loop;
+
+    for step in select * from jsonb_to_recordset(content->'steps')
+        as data(id uuid, naziv jsonb, opis jsonb, vrstni_red integer, ciljna_skupina text)
+    loop
+        -- The validated opis contains localized Markdown and one metadata object.
+        insert into public.koraki as k (id, postopek_id, naziv, opis, podroben_opis, vrstni_red, ciljna_skupina)
+        values (step.id, process_id, step.naziv, step.opis, step.opis - '_meta', step.vrstni_red, step.ciljna_skupina)
+        on conflict (id) do update
+            set naziv = k.naziv || excluded.naziv,
+                -- A shallow merge would lose summaries and sections in languages omitted by this import.
+                opis = k.opis || excluded.opis || jsonb_build_object('_meta',
+                    coalesce(k.opis->'_meta', '{}') || (excluded.opis->'_meta') || jsonb_build_object(
+                        'summary', coalesce(k.opis#>'{_meta,summary}', '{}') || (excluded.opis#>'{_meta,summary}'),
+                        'sections', coalesce(k.opis#>'{_meta,sections}', '{}') || (excluded.opis#>'{_meta,sections}')
+                    )),
+                podroben_opis = k.podroben_opis || excluded.podroben_opis,
+                vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina
+            where k.postopek_id = process_id;
+        if not found then
+            raise exception 'Step % belongs to another process', step.id;
+        end if;
+
+        -- Replace only this step's role links, including placeholder roles from the catalog migration.
+        delete from public.korak_dokumenti where postopek_id = process_id and korak_id = step.id;
+        for link in select value from jsonb_array_elements(step.opis#>'{_meta,documents}')
+        loop
+            insert into public.korak_dokumenti (postopek_id, korak_id, dokument_id, vloga, obvezen)
+            select process_id, step.id, (document_ids->>(link->>'slug'))::uuid, role, link->>'requirement' = 'required'
+            from jsonb_array_elements_text(link->'roles') as roles(role);
+        end loop;
+    end loop;
+end
+$import$;
+
 -- Guide: prvo_dovoljenje
 -- Imports one validated guide atomically. Generated seed data comes from process.json and Markdown.
 -- Used by the AuslenderSI Python importer and local Supabase initialization.

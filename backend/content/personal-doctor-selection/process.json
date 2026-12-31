@@ -1,0 +1,297 @@
+{
+  "code": "izbira_osebnega_zdravnika",
+  "target": "ALL",
+  "status": "published",
+  "institutions": [
+    "zzzs"
+  ],
+  "order": 12,
+  "checklist": [
+    "slovenian-health-insurance-card",
+    "passport",
+    "national-identity-card",
+    "zzzs-doctor-choice-dispute"
+  ],
+  "title": {
+    "sr": "Izbor ličnog lekara u Sloveniji"
+  },
+  "summary": {
+    "sr": "Proveri pravo na izbor, pronađi ambulantu i u njoj potpiši izjavu o izboru lekara."
+  },
+  "steps": [
+    {
+      "slug": "check-doctor-eligibility",
+      "order": 1,
+      "required": true,
+      "title": {
+        "sr": "Proveri da li imaš pravo na izbor lekara"
+      },
+      "summary": {
+        "sr": "Proveri status zdravstvenog osiguranja i pravo na izbor prema svom osnovu osiguranja."
+      },
+      "markdown": {
+        "sr": "check-doctor-eligibility.sr.md"
+      },
+      "sources": [
+        {
+          "title": "ZZZS – Izbira in zamenjava osebnega zdravnika",
+          "url": "https://zavarovanec.zzzs.si/izbira-in-zamenjava-osebnega-zdravnika/"
+        },
+        {
+          "title": "ZZZS – Status zavarovanja",
+          "url": "https://zavarovanec.zzzs.si/e-storitve-zzzs/status-zavarovanja/"
+        },
+        {
+          "title": "ZZZS – Studying in Slovenia",
+          "url": "https://www.zzzs.si/en/accessing-healthcare-in-slovenia/studying-in-slovenia/"
+        },
+        {
+          "title": "ZZZS – Navodilo izvajalcem za izbiro osebnega zdravnika",
+          "url": "https://api.zzzs.si/ZZZS/info/egradiva.nsf/0/1a1b4aa1077a4915c1257bf8001afa3e/%24FILE/Navodilo_izvajalcem_IOZ_V16-1.2.2025.pdf"
+        },
+        {
+          "title": "ZZZS – Kontaktni center",
+          "url": "https://www.zzzs.si/kontaktni-center-zzzs/"
+        }
+      ],
+      "documents": []
+    },
+    {
+      "slug": "find-available-doctor",
+      "order": 2,
+      "required": true,
+      "title": {
+        "sr": "Pronađi lekara koji prima nove pacijente"
+      },
+      "summary": {
+        "sr": "U ZZZS spisku pronađi odgovarajućeg lekara ili alternativnu ambulantu."
+      },
+      "markdown": {
+        "sr": "find-available-doctor.sr.md"
+      },
+      "sources": [
+        {
+          "title": "ZZZS – Izbira in zamenjava osebnega zdravnika",
+          "url": "https://zavarovanec.zzzs.si/izbira-in-zamenjava-osebnega-zdravnika/"
+        },
+        {
+          "title": "ZZZS – Seznami zdravnikov",
+          "url": "https://zavarovanec.zzzs.si/izbira-in-zamenjava-osebnega-zdravnika/seznami-zdravnikov/"
+        },
+        {
+          "title": "PISRS – ZDIUPZ-B",
+          "url": "https://pisrs.si/api/uradni-list/objava/u20262566.pdf"
+        },
+        {
+          "title": "ZZZS – Pravno varstvo",
+          "url": "https://zavarovanec.zzzs.si/pravno-varstvo/"
+        },
+        {
+          "title": "ZZZS – Izbira zdravnika in izvajalca zdravstvene dejavnosti",
+          "url": "https://zavarovanec.zzzs.si/pogosta-vprasanja-in-odgovori/izbira-zdravnika-in-izvajalca-zdravstvene-dejavnosti/"
+        }
+      ],
+      "documents": [
+        {
+          "slug": "zzzs-doctor-choice-dispute",
+          "type": "ostalo",
+          "title": {
+            "sr": "Pisani zahtev ZZZS-u u slučaju spora"
+          },
+          "summary": {
+            "sr": "Ako postoji spor oko prava na izbor, podnesi pisani zahtev nadležnoj jedinici ili ispostavi ZZZS-a."
+          },
+          "details": {
+            "sr": "Opiši prigovor i pitaj jedinicu ZZZS-a kako da predaš zahtev i eventualne priloge."
+          },
+          "authority": {
+            "sr": "Podnosilac zahteva"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Podnesi samo ako postoji spor oko prava na izbor lekara i tražiš odluku ZZZS-a."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "contact-doctor-practice",
+      "order": 3,
+      "required": false,
+      "title": {
+        "sr": "Kontaktiraj ambulantu i dogovori upis"
+      },
+      "summary": {
+        "sr": "Pitaj da li primaju nove pacijente, kada možeš da dođeš i šta treba da poneseš."
+      },
+      "markdown": {
+        "sr": "contact-doctor-practice.sr.md"
+      },
+      "sources": [
+        {
+          "title": "ZZZS – Izbira in zamenjava osebnega zdravnika",
+          "url": "https://zavarovanec.zzzs.si/izbira-in-zamenjava-osebnega-zdravnika/"
+        },
+        {
+          "title": "ZZZS – Seznami zdravnikov",
+          "url": "https://zavarovanec.zzzs.si/izbira-in-zamenjava-osebnega-zdravnika/seznami-zdravnikov/"
+        }
+      ],
+      "documents": []
+    },
+    {
+      "slug": "sign-doctor-selection",
+      "order": 4,
+      "required": true,
+      "title": {
+        "sr": "Potpiši izjavu u ambulanti"
+      },
+      "summary": {
+        "sr": "Ponesi zdravstvenu karticu. Za identifikaciju ponesi važeći pasoš. Ako si državljanin EU, pitaj da li možeš pokazati važeću ličnu kartu države EU."
+      },
+      "markdown": {
+        "sr": "sign-doctor-selection.sr.md"
+      },
+      "sources": [
+        {
+          "title": "ZZZS – Izbira in zamenjava osebnega zdravnika",
+          "url": "https://zavarovanec.zzzs.si/izbira-in-zamenjava-osebnega-zdravnika/"
+        },
+        {
+          "title": "ZZZS – Kartica zdravstvenega zavarovanja",
+          "url": "https://zavarovanec.zzzs.si/vkljucitev-v-obvezno-zdravstveno-zavarovanje-in-pridobitev-kartice-zdravstvenega-zavarovanja/kartica-zdravstvenega-zavarovanja/"
+        },
+        {
+          "title": "PISRS – Obrazec IOZ-V5",
+          "url": "https://pisrs.si/api/datoteke/integracije/351602627"
+        },
+        {
+          "title": "ZZZS – Navodilo izvajalcem za izbiro osebnega zdravnika",
+          "url": "https://api.zzzs.si/ZZZS/info/egradiva.nsf/0/1a1b4aa1077a4915c1257bf8001afa3e/%24FILE/Navodilo_izvajalcem_IOZ_V16-1.2.2025.pdf"
+        }
+      ],
+      "documents": [
+        {
+          "slug": "slovenian-health-insurance-card",
+          "type": "licni_dokument",
+          "title": {
+            "sr": "Slovenačka kartica zdravstvenog osiguranja"
+          },
+          "summary": {
+            "sr": "Ponesi karticu na kojoj je tvoj ZZZS broj."
+          },
+          "details": {
+            "sr": "Ako čekaš izdavanje kartice, pitaj za privremenu potvrdu ZZZS-a koja je zamenjuje."
+          },
+          "authority": {
+            "sr": "ZZZS"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "required"
+        },
+        {
+          "slug": "passport",
+          "type": "licni_dokument",
+          "title": {
+            "sr": "Važeći pasoš"
+          },
+          "summary": {
+            "sr": "Pripremi važeći pasoš."
+          },
+          "details": {
+            "sr": "Ako ti treba novi pasoš, obrati se nadležnom organu svoje države. Način predaje i posebne uslove važenja proveri u uputstvu za korak."
+          },
+          "authority": {
+            "sr": "Organ tvoje države zadužen za izdavanje pasoša"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Ako ambulanta traži identifikaciju, ponesi važeći pasoš. Državljani EU mogu proveriti da li ambulanta prihvata važeću ličnu kartu države EU kao alternativu."
+          }
+        },
+        {
+          "slug": "national-identity-card",
+          "type": "licni_dokument",
+          "title": {
+            "sr": "Lična karta"
+          },
+          "summary": {
+            "sr": "Ličnom kartom možeš da dokažeš identitet."
+          },
+          "details": {
+            "sr": "Ličnu kartu izdaje nadležni organ države koja ti izdaje dokument."
+          },
+          "authority": {
+            "sr": "Organ tvoje države zadužen za izdavanje lične karte"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Ponesi važeću ličnu kartu države EU kao alternativu pasošu ako si državljanin EU i ambulanta je prihvata."
+          }
+        },
+        {
+          "slug": "personal-doctor-selection-form",
+          "type": "obrazac",
+          "title": {
+            "sr": "Izjava o izboru ličnog lekara (IOZ-V5)"
+          },
+          "summary": {
+            "sr": "Proveri podatke i potpiši izjavu koju pripremi ambulanta."
+          },
+          "details": {
+            "sr": "Pregledaj zvanični PDF unapred. Zdravstveno osoblje popunjava izjavu i čuva potpisani obrazac."
+          },
+          "authority": {
+            "sr": "Izabrana ambulanta"
+          },
+          "url": "https://pisrs.si/api/datoteke/integracije/351602627",
+          "roles": [
+            "potreban",
+            "za_preuzimanje"
+          ],
+          "requirement": "required"
+        }
+      ]
+    },
+    {
+      "slug": "verify-doctor-registration",
+      "order": 5,
+      "required": true,
+      "title": {
+        "sr": "Proveri da li je izbor evidentiran"
+      },
+      "summary": {
+        "sr": "Proveri ime lekara u zVEM-u ili pitaj ambulantu da potvrdi upis."
+      },
+      "markdown": {
+        "sr": "verify-doctor-registration.sr.md"
+      },
+      "sources": [
+        {
+          "title": "ZZZS – Izbira in zamenjava osebnega zdravnika",
+          "url": "https://zavarovanec.zzzs.si/izbira-in-zamenjava-osebnega-zdravnika/"
+        },
+        {
+          "title": "Portal zVEM",
+          "url": "https://zvem.ezdrav.si/portal"
+        },
+        {
+          "title": "ZZZS – Navodilo izvajalcem za izbiro osebnega zdravnika",
+          "url": "https://api.zzzs.si/ZZZS/info/egradiva.nsf/0/1a1b4aa1077a4915c1257bf8001afa3e/%24FILE/Navodilo_izvajalcem_IOZ_V16-1.2.2025.pdf"
+        }
+      ],
+      "documents": []
+    }
+  ]
+}

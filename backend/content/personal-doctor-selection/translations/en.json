@@ -1,0 +1,236 @@
+{
+  "_source": {
+    "title": [
+      "0d00e33900829bcd8344f65678608802d6b8268d2a3bab9d9baff0c6a91dcace"
+    ],
+    "summary": [
+      "be2fe21c9756c5fd298439df1bdc8949675dd45b687a8e454a189dbbb8e2aab6"
+    ],
+    "steps/check-doctor-eligibility/title": [
+      "8d146c53a75b7d01556a57b820cbb5e473e8da9c5e388ec83b2c58da55bca988"
+    ],
+    "steps/check-doctor-eligibility/summary": [
+      "54f2ba5fa84159e43bdbc4331844e2be1a56fa912f5e92e50d4609321ac7d0ad"
+    ],
+    "steps/check-doctor-eligibility/markdown": [
+      "5ac3dad10ace9b917d1fa0f81fe4df1b0f5f63c1cbda9803bec0677bca32f914",
+      "f450c35e3f3d24b60afbcebfea1b25e12f62d0f79dc77e4ce2547df500eb5935",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "6c4536663126612136f8947f3bd5822dd76a65006129c3db17685bcece4d3fbb",
+      "8bf51ad338650d76a4fe27c3c4cf32dabf575b5f1ff02fdf93a1504bffe72404",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "f1c50b81d64ac2487a7760d7443375181a64ccc36f9332ad84d84837f42f8779",
+      "812b12e974684067c3475ea3d7cc501368b63c638a4208ad2ead976836ade555"
+    ],
+    "steps/find-available-doctor/title": [
+      "17415e65f7650c161eaa5864416b80fc0adc19da70b3dba2fa4b0a45ab58e0f8"
+    ],
+    "steps/find-available-doctor/summary": [
+      "9df8b3152b4514075f31855c685ac5f0a997a31819320e6d71d810d40c99e696"
+    ],
+    "steps/find-available-doctor/markdown": [
+      "1dc06e3eef7e494d9eb6cbd536846fb5d9c088ac75ca0655352b031e377d2a1d",
+      "f13c0b2dd3511c157531b1634602bf206536c13328038cb8f2c6ea837a15c916",
+      "4e0f3e6271bf0568fe9eaf30dbdb7e6b04881f0fe1d8730c77ff7b56e2978a7a",
+      "61b193856cc203ff4238bc6b8c8c590125cb4e7e74e31e2f145bfa5ad81981e5",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "0ea53d187b66935d5d109c5963bc244d32960bf2044c56260e9ebd84dde47ffe",
+      "0e18b6e5472d61bb93f6e6b5a86e2f68c0129be9430dffa644bd747ca9d8e1e5",
+      "52a72a971f515f5b7ee5bb49210f144ac4ac2c35a1bea81a4a4ca56274cad0c0",
+      "9ce8abe14d4358b4316bd35f5ea15517fa59e235f50e8ef89bdebb0855132344"
+    ],
+    "steps/find-available-doctor/conditions/zzzs-doctor-choice-dispute": [
+      "9de22da0283a137acc0b7b4e5c55232da097079de2993f984fd755c9d6ff4543"
+    ],
+    "steps/contact-doctor-practice/title": [
+      "04470bcc95f1e50b84210de6c351268b2a0e429e57fe9eb81108686641b9242e"
+    ],
+    "steps/contact-doctor-practice/summary": [
+      "1dad9f16189d954b2f2bf287ddfa362acc7cf061b9fa13745cad258a23392a83"
+    ],
+    "steps/contact-doctor-practice/markdown": [
+      "4a4e46fd5bde7e8719ae45f9a7409ac1fe1dd41b173814041a4ad3a5c8fd0445",
+      "bdf5f32b0ed84148d1f844182b359ad6fca393828995adc0d3aedb294c5d46b7",
+      "191f2062f0eab18c2d12cb639c9fd6dc2f57b93a468fac7cbb53f009354722eb",
+      "b5d4ada1557d79468487d0eeb171d777309329ce61589b7d8b7065e9ee6b4b1d",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "85e33805dd3da9c56198e0d8bbddcf76bd08c58ef8416108e74360b1c69a208e",
+      "6f91b6ebcb750e0d1898315dc340ce0447fee3b5d7efacbcdab4d60bd50bcdd0",
+      "de2790d1f723c0470b29c81d6cb859f0545fcd1e8b27736ef4224b3e38417d41",
+      "1d1e9d09ee0c8160b8ef53be368dcd01f31a3acb5142314e9aa4bb22184a4439",
+      "f86a8f68fe86031b57a353631d1165fa9a96211c984a2853bd05edd982bd7ba2"
+    ],
+    "steps/sign-doctor-selection/title": [
+      "dc654967642600662abc945b1f13ab70931fc9895cb11006d61bb5d4b4407879"
+    ],
+    "steps/sign-doctor-selection/summary": [
+      "5c8bfdfd4e9e14043a0c86245cac585afaf6e69c969cb4d8d8692b6be03372cd"
+    ],
+    "steps/sign-doctor-selection/markdown": [
+      "fb1d0aa99d5f77f93b3ab4ff6868d5f93ca8ce246d138e655096d5a66152b727",
+      "f84b2b810535635db95791b50c6f4876b054657371213dae7a773a4cc6726913",
+      "d0071913670a5d9bfadc48231df5f961eba05e834cb8a4103e209245563aedbd",
+      "e6c172f697e33463054b53f42cf63407511671c4f8217363efe8b1b1afa28c18",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "43d3742ef06d5998d7f790796544d1e52f5214eff19029ff17778e6f142b7ced",
+      "c8ec6438e5f396d0bb00cc0869c002b03414a07a7e69242b40ccd071a8399f9e",
+      "a2da3ebb407c7868aa44818488cc8fbc6ff9d216dd62aa5acb4226ddafc74d38",
+      "52ce802452ae562ebf0292ce07165c6565e48ec680cce8090a7dc5b3d81e86c5",
+      "1803c2027fbfce9aa8e8af70d8abe30b7896cfa96272987685db07f6da277645",
+      "dadbf1a753ffb79cb644cc862143d295cd56abe641ea086e1fb738b384d1130c",
+      "161f821c6ef7d9ebbd6283dd9c0af5acfd94859e811bd3f565e71ca8f57feee6",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a4e7c2197217479dc54ad8720c4d50c4b639ea1582c3c430c33f2e05ce5a0959",
+      "5f451031739be46b02e9e18f1e290211d27b5de7a6435bdce8e8425920e68d7b"
+    ],
+    "steps/sign-doctor-selection/conditions/passport": [
+      "c79bf88710005c2978d3b4a969eb174f15e8239145cdbe18b62ab5c129a0e2af"
+    ],
+    "steps/sign-doctor-selection/conditions/national-identity-card": [
+      "6f84fa2a3c3abb42bf40eea03c4f2eca81bf89b03ef2b705714377288eb07a88"
+    ],
+    "steps/verify-doctor-registration/title": [
+      "5ea0e3e2163f53d633bf38549abaaec5cc10a21cecb0060c500b3a641c783247"
+    ],
+    "steps/verify-doctor-registration/summary": [
+      "356fd5979abde83de84804069c74f380416779e5e9e6079cee6e9e42fa815868"
+    ],
+    "steps/verify-doctor-registration/markdown": [
+      "fba22fab71abf6e9340f530f3b1a76879a1da02e2b78127afda1e32f61d09fc5",
+      "c2efe4737c010e9d4b29c7a9a6c6bd210aa0d94d8391666459568a42b4506e29",
+      "0f959d0ba6deb13fe02d8b63b28ddfac49ab26cd656e69c605bc54a7b60aba0f",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "140316f6b98aa8e9b8e1d28ce14b15cc946afc46266998fab29d743577c17e7f",
+      "8676c38d7b8790e584e666651245b57de7174936475b9885ee9085df2f96c192",
+      "4affb77042c68e4a406f58f3f45f15b4c8692829078476f5feb0f1750c9100d4"
+    ],
+    "documents/zzzs-doctor-choice-dispute/title": [
+      "9dab4b1c168e8ce15384cc9842c523139a8024bb215a130bf537730adc4b8afe"
+    ],
+    "documents/zzzs-doctor-choice-dispute/summary": [
+      "38f80837e22dfb90c3b404e5a9cb89f3d7edae4a0e194e4f1b46071ad605fd44"
+    ],
+    "documents/zzzs-doctor-choice-dispute/details": [
+      "96e5d64e7c8883af14618979d96f31196ed10f971ab7031b4225284e35b562a2"
+    ],
+    "documents/zzzs-doctor-choice-dispute/authority": [
+      "be01df00087d4fcaa0ea75459a04ff3264041339da883471a6e75907604aada4"
+    ],
+    "documents/slovenian-health-insurance-card/title": [
+      "bb25d2cb4ff509117d950b552cd267502a089c028483db8a6c26d815904fe163"
+    ],
+    "documents/slovenian-health-insurance-card/summary": [
+      "ced04550ea717dbe3fa2c175b468c97ae59b3e51239f739d55865cc4435aac58"
+    ],
+    "documents/slovenian-health-insurance-card/details": [
+      "5e04a69e2ba27493445e45e0a6058cf94ea46289fa1a928b45b0b15f8f894f12"
+    ],
+    "documents/slovenian-health-insurance-card/authority": [
+      "6da63cee75bc25566643740d28c36dcf9ceb03d6e37bbc9ac5143aba011bfeda"
+    ],
+    "documents/passport/title": [
+      "25ee6fe3181d7e9dc3a46a473eaf038d0c23e8a4f78eb213a2d73bd8e996b9a4"
+    ],
+    "documents/passport/summary": [
+      "6a8d0d22620cd612e4b3ecb1b92ff5d2d29460a0173371d0cab95bd92785d4a7"
+    ],
+    "documents/passport/details": [
+      "ebf47d0f3db3c17387145b2722440840b0750029140185051cf8c86d1e97d4d6"
+    ],
+    "documents/passport/authority": [
+      "d37f60113d90fc825164dd53c62a2b1a8d07853336fbed183774af2ca1b711a7"
+    ],
+    "documents/national-identity-card/title": [
+      "3309410cc2d2b404234d80370ae650a5a77b31a96f69eb46f52dab745b7a47aa"
+    ],
+    "documents/national-identity-card/summary": [
+      "3fc409dcf079edeafdc677a927da4727f20d7ffc2ecb293e0bd95ed118f5b0c9"
+    ],
+    "documents/national-identity-card/details": [
+      "f72814174e815347d0bb8d642a662f25d06188a81405c876b6534146b061cc36"
+    ],
+    "documents/national-identity-card/authority": [
+      "57c0b4764ccec02f071ef6eeb7b823a69c919f032a3fb2d833a11d85f153d9b2"
+    ],
+    "documents/personal-doctor-selection-form/title": [
+      "3a2c59bf147efd88e1991e6afb54aaa9ebc44c79e6d39efc72d5b2fd2889fc0f"
+    ],
+    "documents/personal-doctor-selection-form/summary": [
+      "ab5efc44ace3ad68ff018f8322c1f033ccce4a3772dcbcfb1c634472c517262a"
+    ],
+    "documents/personal-doctor-selection-form/details": [
+      "a1c29cec1a063bd40dbe0ed3e5f60b61cf1534b63c8dc73bd195fbef0cb17ff4"
+    ],
+    "documents/personal-doctor-selection-form/authority": [
+      "5c03bd2ed190f38a9113c6e59c3cfdbd1e51d2bbad90cdbd2a9eeb9d91898dd6"
+    ]
+  },
+  "title": "Choose a personal doctor in Slovenia",
+  "summary": "Check your eligibility, find a practice and sign the declaration there.",
+  "steps": {
+    "check-doctor-eligibility": {
+      "title": "Check whether you can choose a personal doctor",
+      "summary": "Check your health insurance status and whether your coverage lets you choose a personal doctor.",
+      "markdown": "## eligibility | Who can choose a personal doctor?\n- If you have active Slovenian compulsory health insurance, for example through employment or as an insured family member, you can choose a personal doctor. If you are insured by an institution in another country, ask ZZZS whether your coverage gives you the right to choose.\n\n## actions | How do you check your insurance?\n- Use your ZZZS number from your health insurance card on the Status zavarovanja page. If you have no number or your status does not explain whether you can choose a doctor, call ZZZS on 01 30 77 300.\n\n## warning | If you have a student MedZZ certificate\n- Potrdilo MedZZ gives students insured in Serbia, Bosnia and Herzegovina, Montenegro or North Macedonia access to emergency healthcare within the public system. To choose a personal doctor, check whether you also have a basis of insurance that gives you that right."
+    },
+    "find-available-doctor": {
+      "title": "Find a doctor accepting new patients",
+      "summary": "Use the ZZZS lists to find a suitable doctor or an alternative clinic.",
+      "markdown": "## actions | Which list should you open?\n- On the Seznami zdravnikov page, open the Splošni zdravniki list for general and family doctors, paediatricians and school doctors. Dentists and gynaecologists have separate lists.\n- Find a practice near your home. You can choose a doctor at a public health centre or a private doctor with a ZZZS contract.\n- Check whether the practice takes new patients. The lists are updated daily, so confirm current availability with the practice.\n\n## warning | If you cannot find a doctor\n- If you are insured, over 19 and have no personal general doctor or your doctor is permanently absent, check the Dodatne ambulante družinske medicine list. You sign the same form at the clinic and leave the individual doctor's fields blank.\n- A legislative amendment extended the scheme through 31 December 2028. From 1 January 2027 it also provides for additional paediatric clinics for insured people under 19 without a chosen paediatrician. Check availability in your area.\n- If a doctor refuses you despite ZZZS records showing they are taking new patients, ask for an explanation. At a public health centre, first contact its management. For a dispute about your right to choose a doctor, contact the competent ZZZS regional unit or branch in writing. ZZZS charges no administrative fee for deciding the dispute.",
+      "conditions": {
+        "zzzs-doctor-choice-dispute": "Submit only if there is a dispute about your right to choose a doctor and you are seeking a ZZZS decision."
+      }
+    },
+    "contact-doctor-practice": {
+      "title": "Contact the practice to arrange registration",
+      "summary": "Ask whether they are taking new patients, when you can visit and what to bring.",
+      "markdown": "## actions | Example email in Slovenian\n- Add your name and send the message to the practice if you prefer to get in touch by email first.\n- Zadeva – Izbira osebnega zdravnika\n- Spoštovani, v Sloveniji imam urejeno obvezno zdravstveno zavarovanje in iščem osebnega zdravnika. Ali v vaši ambulanti še sprejemate nove paciente? Prosim, sporočite mi, kdaj lahko pridem podpisat izjavo o izbiri osebnega zdravnika in katere dokumente naj prinesem. Hvala in lep pozdrav, [ime in priimek]\n\n## actions | Example phone call in Slovenian\n- You can use this example when you call.\n- Ti – Dober dan, zanima me, ali še sprejemate nove paciente. Želim si izbrati osebnega zdravnika.\n- Ambulanta – Da, še sprejemamo. Ali želite termin za podpis izjave?\n- Ti – Da, prosim. Katere dokumente naj prinesem?"
+    },
+    "sign-doctor-selection": {
+      "title": "Sign the declaration at the practice",
+      "summary": "Bring your health insurance card. For identification, bring a valid passport. If you are an EU citizen, ask whether you can show a valid EU national identity card.",
+      "markdown": "## actions | What do you bring to the practice?\n- Bring your Kartica zdravstvenega zavarovanja. If you are waiting for the card, ask whether you can use the temporary ZZZS certificate that replaces it.\n- If the practice asks for identification, bring a valid passport. If you are an EU citizen, ask whether they accept a valid EU national identity card as an alternative to a passport.\n- For a child under 15, a parent or guardian makes the choice. Ask the practice what to bring if making the choice for a child or another person.\n\n## actions | What should you check on the IOZ-V5?\n- ŠTEVILKA IZVAJALCA and naziv izvajalca are the provider's official number and name. The practice enters them.\n- Številka zavarovane osebe is the nine-digit ZZZS number. Also check datum roj. (date of birth), priimek (surname) and ime (given name). The practice retrieves these from its records.\n- IZJAVLJAM, DA JE – 01 MOJ ZDRAVNIK when choosing for yourself, 02 ZDRAVNIK MOJEGA OTROKA for your child, or 03 ZDRAVNIK DRUGE OSEBE if choosing as an authorised person.\n- Priimek zdravnika and ime zdravnika identify the chosen doctor. Staff enter the official codes in številka zdravnika and šifra zdravstvene dejavnosti zdravnika. For an additional family medicine clinic, the individual doctor's fields stay blank.\n- RAZLOG ZAMENJAVE applies when changing doctors before one year has passed. The options are 01 PRESELITEV ZAVAROVANCA (moving), 02 NEZAUPANJE ZAVAROVANCA (loss of trust), 03 ODSOTNOST ZDRAVNIKA (doctor's absence) and 04 DRUGO (other).\n- Staff enter kraj (place) and datum (date). The insured or authorised person signs by hand in the podpis zavarovane oziroma pooblaščene osebe field.\n\n## result | Who completes the registration?\n- Practice staff provide and fill in the form. Use the PDF as a reference. The practice retains the signed declaration and records the choice in the ZZZS system on the same day or, in exceptional cases, within seven days.",
+      "conditions": {
+        "passport": "If the practice asks for identification, bring a valid passport. EU citizens can ask whether the practice accepts a valid EU national identity card as an alternative.",
+        "national-identity-card": "Bring a valid EU national identity card as an alternative to a passport if you are an EU citizen and the practice accepts it."
+      }
+    },
+    "verify-doctor-registration": {
+      "title": "Check that your choice is on record",
+      "summary": "Check your doctor's name in zVEM or ask the practice to confirm your registration.",
+      "markdown": "## result | How do you check your choice?\n- Sign in to zVEM and check your chosen doctor's details. If you cannot access zVEM or the record is missing, contact the practice that received your declaration.\n- Once the choice is recorded in the ZZZS system, the practice has completed the process.\n\n## actions | How do you change doctors later?\n- Sign a new declaration at the new practice. If you have been with the previous practice for less than one year, give a reason. After one year you do not have to give a reason.\n- When the new choice is recorded, your previous choice in the same area of care ends automatically. The previous practice sends your medical records to the new one."
+    }
+  },
+  "documents": {
+    "zzzs-doctor-choice-dispute": {
+      "title": "Written request to ZZZS in case of a dispute",
+      "summary": "For a dispute about the right to choose, submit a written request to the competent ZZZS regional unit or branch.",
+      "details": "Describe the dispute and ask the ZZZS unit how to submit the request and any supporting documents.",
+      "authority": "Applicant"
+    },
+    "slovenian-health-insurance-card": {
+      "title": "Slovenian health insurance card",
+      "summary": "Bring the card showing your ZZZS number.",
+      "details": "If you are awaiting your card, ask about the temporary ZZZS replacement certificate.",
+      "authority": "ZZZS"
+    },
+    "passport": {
+      "title": "Valid passport",
+      "summary": "Prepare a valid passport.",
+      "details": "If you need a new passport, contact the competent authority in your country. Check the instructions for this step for submission details and any special validity requirements.",
+      "authority": "The authority in your country responsible for issuing passports"
+    },
+    "national-identity-card": {
+      "title": "Identity card",
+      "summary": "You can use an identity card to prove your identity.",
+      "details": "The competent authority of the country issuing your identity card is responsible for issuing it.",
+      "authority": "The authority in your country responsible for issuing identity cards"
+    },
+    "personal-doctor-selection-form": {
+      "title": "Declaration of choice of personal doctor (IOZ-V5)",
+      "summary": "Check the details and sign the declaration prepared by the practice.",
+      "details": "Review the official PDF in advance. Practice staff fill in the declaration and retain the signed form.",
+      "authority": "Chosen practice"
+    }
+  }
+}
