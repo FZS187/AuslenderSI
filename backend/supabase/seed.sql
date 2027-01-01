@@ -4680,6 +4680,1269 @@ begin
 end
 $import$;
 
+-- Guide: prijava_druzinskega_clana_v_zavarovanje
+-- Imports one validated guide atomically. Generated seed data comes from process.json and Markdown.
+-- Used by the AuslenderSI Python importer and local Supabase initialization.
+do $import$
+declare
+    content jsonb := '{
+  "koda": "prijava_druzinskega_clana_v_zavarovanje",
+  "ciljna_skupina": "ALL",
+  "drzava_koda": null,
+  "documents": {
+    "family-insurance-other-basis": {
+      "id": "10e8ba71-0144-5cd6-9e48-34caa5558a54",
+      "naziv": {
+        "sr": "Izjava o drugom osnovu osiguranja",
+        "en": "Declaration about other grounds for insurance",
+        "sl": "Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi"
+      },
+      "kratek_opis": {
+        "sr": "Popuni odgovore o drugim osnovima osiguranja i potpiši izjavu.",
+        "en": "Answer the questions about other grounds for insurance and sign the declaration.",
+        "sl": "Izpolni odgovore o drugih zavarovalnih podlagah in podpiši izjavo."
+      },
+      "podroben_opis": {
+        "sr": "Osoba koja se prijavljuje navodi drugi osnov, stranu penziju ili osiguranje prema pitanjima na obrascu i sama potpisuje izjavu.",
+        "_meta": {
+          "slug": "family-insurance-other-basis",
+          "type": "obrazac"
+        },
+        "en": "The person being enrolled discloses other grounds for insurance, a foreign pension or insurance as asked on the form, then signs the declaration.",
+        "sl": "Oseba, ki jo prijavljaš, navede druge podlage, tujo pokojnino ali zavarovanje v skladu z vprašanji na obrazcu in izjavo sama podpiše."
+      },
+      "pristojna_ustanova": {
+        "sr": "Osoba koja se prijavljuje",
+        "en": "Person being enrolled",
+        "sl": "Oseba, ki jo prijavljaš"
+      },
+      "obrazec_url": "https://zavarovanec.zzzs.si/fileadmin/user_upload/dokumenti/zavezanec/priloge/izjava_druzinskega_clana_zakonec.pdf",
+      "polozaj_na_seznamu": 2
+    },
+    "family-insurance-partnership": {
+      "id": "92352c75-e36f-53b6-94e6-844dbf7f318b",
+      "naziv": {
+        "sr": "Izjava o vanbračnoj zajednici",
+        "en": "Declaration of an unmarried partnership",
+        "sl": "Izjava o obstoju zunajzakonske skupnosti"
+      },
+      "kratek_opis": {
+        "sr": "Upišite podatke oba partnera i svako neka potpiše svoje polje.",
+        "en": "Enter both partners'' details and sign in your respective fields.",
+        "sl": "Vpišita podatke obeh partnerjev in se podpišita vsak v svoje polje."
+      },
+      "podroben_opis": {
+        "sr": "Nosilac i partner upisuju ime, prezime i datum rođenja. Oboje potpisuju izjavu o zajednici.",
+        "_meta": {
+          "slug": "family-insurance-partnership",
+          "type": "obrazac"
+        },
+        "en": "The insurance holder and partner enter their given name, surname and date of birth. Both sign the declaration.",
+        "sl": "Nosilec in partner vpišeta ime, priimek in datum rojstva. Oba podpišeta izjavo o skupnosti."
+      },
+      "pristojna_ustanova": {
+        "sr": "Nosilac osiguranja i vanbračni partner",
+        "en": "Insurance holder and unmarried partner",
+        "sl": "Nosilec zavarovanja in zunajzakonski partner"
+      },
+      "obrazec_url": "https://zavarovanec.zzzs.si/fileadmin/user_upload/dokumenti/zavezanec/priloge/izjava_o_obstoju_zunajzakonske_skupnosti_v1.pdf",
+      "polozaj_na_seznamu": 3
+    },
+    "marriage-register-extract": {
+      "id": "85add642-e82b-506a-a93b-5713781eabc8",
+      "naziv": {
+        "sr": "Izvod iz matične knjige venčanih",
+        "en": "Marriage register extract",
+        "sl": "Izpisek iz matičnega registra o sklenjeni zakonski zvezi"
+      },
+      "kratek_opis": {
+        "sr": "Zatraži izvod od organa koji vodi matični registar venčanih.",
+        "en": "Request the extract from the authority that keeps the marriage register.",
+        "sl": "Za izpisek zaprosi pri organu, ki vodi matični register."
+      },
+      "podroben_opis": {
+        "sr": "Ako je brak sklopljen u inostranstvu, pitaj ZZZS da li prihvata izvod koji imaš i da li traži prevod ili overu.",
+        "_meta": {
+          "slug": "marriage-register-extract",
+          "type": "potvrda"
+        },
+        "en": "If the marriage was registered abroad, ask ZZZS whether it accepts your extract and whether translation or legalisation is required.",
+        "sl": "Če je bila zveza sklenjena v tujini, pri ZZZS preveri, ali sprejme tvoj izpisek in ali potrebuješ prevod ali overitev."
+      },
+      "pristojna_ustanova": {
+        "sr": "Nadležni matični organ",
+        "en": "Competent civil registration authority",
+        "sl": "Pristojni matični organ"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 4
+    },
+    "birth-register-extract": {
+      "id": "3436b04d-7943-5835-821b-c6bf1f8394a2",
+      "naziv": {
+        "sr": "Izvod iz matične knjige rođenih",
+        "en": "Birth register extract",
+        "sl": "Izpisek iz matičnega registra o rojstvu"
+      },
+      "kratek_opis": {
+        "sr": "Zatraži izvod od organa koji vodi matični registar rođenih.",
+        "en": "Request the extract from the authority that keeps the birth register.",
+        "sl": "Za izpisek zaprosi pri organu, ki vodi matični register."
+      },
+      "podroben_opis": {
+        "sr": "Ako je dete rođeno u inostranstvu, pitaj ZZZS da li prihvata izvod koji imaš i da li traži prevod ili overu.",
+        "_meta": {
+          "slug": "birth-register-extract",
+          "type": "potvrda"
+        },
+        "en": "If the child was born abroad, ask ZZZS whether it accepts your extract and whether translation or legalisation is required.",
+        "sl": "Če se je otrok rodil v tujini, pri ZZZS preveri, ali sprejme tvoj izpisek in ali potrebuješ prevod ali overitev."
+      },
+      "pristojna_ustanova": {
+        "sr": "Nadležni matični organ",
+        "en": "Competent civil registration authority",
+        "sl": "Pristojni matični organ"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 5
+    },
+    "education-abroad-certificate": {
+      "id": "8085ec79-d0c2-5842-b0d3-1907c5aad172",
+      "naziv": {
+        "sr": "Potvrda o školovanju u inostranstvu",
+        "en": "Certificate of education abroad",
+        "sl": "Potrdilo o šolanju v tujini"
+      },
+      "kratek_opis": {
+        "sr": "Zatraži od škole ili fakulteta potvrdu za odgovarajuću školsku ili studijsku godinu.",
+        "en": "Ask the school or university for a certificate for the relevant school or academic year.",
+        "sl": "Od šole ali fakultete zahtevaj potrdilo za ustrezno šolsko ali študijsko leto."
+      },
+      "podroben_opis": {
+        "sr": "Koristi potvrdu za tekuću školsku ili studijsku godinu. Ako osiguranje traje i u narednoj godini, dostavi novu potvrdu pre isteka prethodne.",
+        "_meta": {
+          "slug": "education-abroad-certificate",
+          "type": "potvrda"
+        },
+        "en": "Use the certificate for the current year. If cover continues in the following year, submit a new certificate before the previous one expires.",
+        "sl": "Uporabi potrdilo za tekoče leto. Če se zavarovanje nadaljuje naslednje leto, predloži novo potrdilo pred iztekom prejšnjega."
+      },
+      "pristojna_ustanova": {
+        "sr": "Škola ili fakultet u inostranstvu",
+        "en": "School or university abroad",
+        "sl": "Šola ali fakulteta v tujini"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 6
+    },
+    "court-maintenance-decision": {
+      "id": "02982f2a-be6e-54f0-b4a3-d129952ac49a",
+      "naziv": {
+        "sr": "Sudska odluka o izdržavanju",
+        "en": "Court decision on maintenance",
+        "sl": "Sodna odločba o preživnini"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi odluku kojom je dosuđeno izdržavanje koje plaća nosilac osiguranja.",
+        "en": "Prepare the decision awarding maintenance payable by the insurance holder.",
+        "sl": "Pripravi odločbo o preživnini, ki jo mora plačevati nosilec zavarovanja."
+      },
+      "podroben_opis": {
+        "sr": "Odluka treba da potvrdi pravo na izdržavanje i da je nosilac osiguranja obavezan da ga plaća.",
+        "_meta": {
+          "slug": "court-maintenance-decision",
+          "type": "potvrda"
+        },
+        "en": "The decision must confirm the right to maintenance and require the insurance holder to pay it.",
+        "sl": "Odločba mora potrjevati pravico do preživnine in obveznost nosilca zavarovanja, da jo plačuje."
+      },
+      "pristojna_ustanova": {
+        "sr": "Nadležni sud",
+        "en": "Competent court",
+        "sl": "Pristojno sodišče"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 7
+    },
+    "placement-for-adoption-decision": {
+      "id": "b2aecf14-9cc7-504a-b271-0b3e4a28b6d3",
+      "naziv": {
+        "sr": "Odluka o smeštaju deteta radi usvojenja",
+        "en": "Decision on the placement of a child for adoption",
+        "sl": "Odločba o namestitvi otroka z namenom posvojitve"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi odluku kojom je dete smešteno u porodicu nosioca radi usvojenja.",
+        "en": "Prepare the decision placing the child with the insurance holder''s family for adoption.",
+        "sl": "Pripravi odločbo o namestitvi otroka v družino nosilca z namenom posvojitve."
+      },
+      "podroben_opis": {
+        "sr": "Priloži odluku nadležnog organa o smeštaju deteta kod nosioca radi usvojenja.",
+        "_meta": {
+          "slug": "placement-for-adoption-decision",
+          "type": "potvrda"
+        },
+        "en": "Submit the decision issued by the competent authority on that placement.",
+        "sl": "Predloži odločbo pristojnega organa o namestitvi otroka v zavarovančevo družino z namenom posvojitve."
+      },
+      "pristojna_ustanova": {
+        "sr": "Nadležni organ",
+        "en": "Competent authority",
+        "sl": "Pristojni organ"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 8
+    },
+    "permanent-incapacity-evidence": {
+      "id": "d61e9215-ebe1-54cd-9480-45d76f529f3c",
+      "naziv": {
+        "sr": "Dokaz o potpunoj i trajnoj nesposobnosti za rad",
+        "en": "Evidence of complete and permanent incapacity for work",
+        "sl": "Dokazilo o popolni in trajni nezmožnosti za delo"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi dokaz o nesposobnosti i o tome kada je nastala. Pitaj ZZZS da li treba i dokaz o izdržavanju.",
+        "en": "Prepare proof of incapacity and when it began. Ask ZZZS whether evidence of financial support is also needed.",
+        "sl": "Pripravi dokazilo o nezmožnosti in začetku nezmožnosti. Pri ZZZS preveri, ali potrebuješ tudi dokazilo o preživljanju."
+      },
+      "podroben_opis": {
+        "sr": "Dokaz treba da pokaže da je potpuna i trajna nesposobnost nastala do 18. godine ili do kraja redovnog školovanja.",
+        "_meta": {
+          "slug": "permanent-incapacity-evidence",
+          "type": "ostalo"
+        },
+        "en": "The evidence should show that complete and permanent incapacity arose by age 18 or by the end of regular education.",
+        "sl": "Dokazilo mora izkazovati, da je popolna in trajna nezmožnost nastala do 18. leta ali do konca rednega šolanja."
+      },
+      "pristojna_ustanova": {
+        "sr": "Nadležni izdavalac dokaza",
+        "en": "Competent issuing authority",
+        "sl": "Pristojni izdajatelj"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 9
+    },
+    "foreign-coverage-evidence": {
+      "id": "133ac95f-8880-553e-beaf-d0239a01df23",
+      "naziv": {
+        "sr": "Dokaz o statusu osiguranja u inostranstvu",
+        "en": "Evidence of insurance status abroad",
+        "sl": "Dokazilo o statusu zavarovanja v tujini"
+      },
+      "kratek_opis": {
+        "sr": "Pitaj ZZZS kakav dokaz treba i ko treba da ga izda za tvoj slučaj.",
+        "en": "Ask ZZZS which evidence you need and who issues it.",
+        "sl": "Vprašaj ZZZS, katero dokazilo potrebuješ in kdo ga izda."
+      },
+      "podroben_opis": {
+        "sr": "Pre pribavljanja potvrde navedi ZZZS-u državu stalnog prebivališta člana i da li je tamo osiguran.",
+        "_meta": {
+          "slug": "foreign-coverage-evidence",
+          "type": "potvrda"
+        },
+        "en": "Before obtaining the certificate, tell ZZZS the member''s country of permanent residence and whether they are insured there.",
+        "sl": "Preden pridobiš potrdilo, sporoči ZZZS državo stalnega prebivališča člana in ali je tam zavarovan."
+      },
+      "pristojna_ustanova": {
+        "sr": "Nadležni nosilac osiguranja",
+        "en": "Competent insurance institution",
+        "sl": "Pristojni nosilec zavarovanja"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 10
+    },
+    "mdc-family-insurance-form": {
+      "id": "0e427b99-823c-58e0-9382-14943ad11bc6",
+      "naziv": {
+        "sr": "M-DČ za prijavu člana porodice",
+        "en": "M-DČ form for enrolling a family member",
+        "sl": "M-DČ za prijavo družinskega člana"
+      },
+      "kratek_opis": {
+        "sr": "Preuzmi PDF, popuni Prijava i Potrdilo o prijavi i potpiši oba dela.",
+        "en": "Download the PDF, complete Prijava and Potrdilo o prijavi and sign both parts.",
+        "sl": "Prenesi PDF, izpolni Prijava in Potrdilo o prijavi ter podpiši oba dela."
+      },
+      "podroben_opis": {
+        "sr": "Nosilac popunjava i potpisuje obe strane. Na jednom obrascu može prijaviti najviše dva člana porodice.",
+        "_meta": {
+          "slug": "mdc-family-insurance-form",
+          "type": "obrazac"
+        },
+        "en": "The insurance holder completes and signs both pages. A single form covers up to two family members.",
+        "sl": "Nosilec izpolni in podpiše obe strani. Z enim obrazcem lahko prijavi največ dva družinska člana."
+      },
+      "pristojna_ustanova": {
+        "sr": "ZZZS",
+        "en": "ZZZS",
+        "sl": "ZZZS"
+      },
+      "obrazec_url": "https://zavarovanec.zzzs.si/fileadmin/user_upload/dokumenti/zavarovanec/obrazec_mdc_i.pdf",
+      "polozaj_na_seznamu": 1
+    },
+    "mdc-enrolment-confirmation": {
+      "id": "32d2791c-37f5-539f-817d-ec2bbd2727cc",
+      "naziv": {
+        "sr": "Potvrda o uređenoj prijavi člana porodice",
+        "en": "Confirmation of a family member''s enrolment",
+        "sl": "Potrdilo o urejeni prijavi družinskega člana"
+      },
+      "kratek_opis": {
+        "sr": "Sačuvaj deo Potrdilo o prijavi koji ZZZS vraća nosiocu poštom.",
+        "en": "Keep the Potrdilo o prijavi that ZZZS posts back to the insurance holder.",
+        "sl": "Shrani Potrdilo o prijavi, ki ga ZZZS vrne nosilcu po pošti."
+      },
+      "podroben_opis": {
+        "sr": "Proveri da li su podaci prijavljenog člana i datum na potvrdi tačni.",
+        "_meta": {
+          "slug": "mdc-enrolment-confirmation",
+          "type": "potvrda"
+        },
+        "en": "Check the family member''s details and the date on the confirmation.",
+        "sl": "Preveri podatke prijavljenega člana in datum na potrdilu."
+      },
+      "pristojna_ustanova": {
+        "sr": "ZZZS",
+        "en": "ZZZS",
+        "sl": "ZZZS"
+      },
+      "obrazec_url": null
+    }
+  },
+  "naziv": {
+    "sr": "Prijava člana porodice na obavezno zdravstveno osiguranje",
+    "en": "Enrol a family member in compulsory health insurance",
+    "sl": "Prijava družinskega člana v obvezno zdravstveno zavarovanje"
+  },
+  "opis": {
+    "sr": "Proveri pravo na osiguranje preko člana porodice, popuni M-DČ i predaj prijavu ZZZS-u.",
+    "_meta": {
+      "target": "ALL",
+      "status": "published"
+    },
+    "en": "Check eligibility for cover through a family member, complete form M-DČ and submit it to ZZZS.",
+    "sl": "Preveri pravico do zavarovanja po družinskem članu, izpolni M-DČ in oddaj prijavo ZZZS."
+  },
+  "vrstni_red": 13,
+  "steps": [
+    {
+      "id": "e91505be-7bf6-53f2-b678-ae1377e93dad",
+      "vrstni_red": 1,
+      "naziv": {
+        "sr": "Proveri ko može da se prijavi",
+        "en": "Check who can be enrolled",
+        "sl": "Preveri, koga lahko prijaviš"
+      },
+      "opis": {
+        "sr": "## Ko podnosi prijavu?\n\n- Prijavu podnosi nosilac osiguranja (nosilec zavarovanja). To je osoba čije obavezno osiguranje omogućava da se osigura član porodice.\n- Prijaviti možeš supružnika, vanbračnog partnera, bivšeg supružnika ili partnera kome je sud dosudio izdržavanje koje plaćaš, ili dete. Proveri da li član ima drugi, prvenstveni osnov osiguranja, na primer preko zaposlenja.\n- Za užeg člana koji živi u Sloveniji ZZZS traži stalno prebivalište ili privremeno prebivalište koje važi još najmanje tri meseca. Za šire članove, na primer pastorče ili unuka, važe dodatni uslovi i za domaću prijavu traži se stalno prebivalište u Sloveniji.\n\n## Kada dete može biti osigurano preko roditelja?\n\n- Za dete koje se školuje nakon 18. godine osiguranje po ovom osnovu može trajati do kraja školovanja, najduže do kraja školske ili studijske godine u kojoj navrši 26 godina.\n- Za dete koje je do 18. godine ili do kraja redovnog školovanja postalo potpuno i trajno nesposobno za rad, pitaj ZZZS o posebnom osnovu, dokazima i uslovu izdržavanja.\n\n## Ako član porodice živi u inostranstvu\n\n- Pre predaje pitaj ZZZS da potvrdi osnov osiguranja i potrebne dokaze prema državi prebivališta i postojećem osiguranju člana. Proveri to i ako član ima privremeno prebivalište u Sloveniji i stalno prebivalište u inostranstvu.",
+        "_meta": {
+          "slug": "check-family-eligibility",
+          "summary": {
+            "sr": "Proveri osnov osiguranja, porodični odnos i gde član porodice živi.",
+            "en": "Check the basis of insurance, family relationship and where the family member lives.",
+            "sl": "Preveri zavarovalno podlago, družinsko razmerje in kraj prebivanja družinskega člana."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "ZZZS – Družinski člani",
+              "url": "https://zavarovanec.zzzs.si/vkljucitev-v-obvezno-zdravstveno-zavarovanje-in-pridobitev-kartice-zdravstvenega-zavarovanja/kategorije-zavarovanih-oseb/druzinski-clani/"
+            },
+            {
+              "title": "ZZZS – Navodilo za izpolnjevanje obrazca M-DČ",
+              "url": "https://www.zzzs.si/fileadmin/user_upload/dokumenti/zavezanec/navodila/navodilo_za_izpolnjevanje_obrazca_m-dc_maj2024_01.pdf"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Ko podnosi prijavu?",
+                "markdown": "- Prijavu podnosi nosilac osiguranja (nosilec zavarovanja). To je osoba čije obavezno osiguranje omogućava da se osigura član porodice.\n- Prijaviti možeš supružnika, vanbračnog partnera, bivšeg supružnika ili partnera kome je sud dosudio izdržavanje koje plaćaš, ili dete. Proveri da li član ima drugi, prvenstveni osnov osiguranja, na primer preko zaposlenja.\n- Za užeg člana koji živi u Sloveniji ZZZS traži stalno prebivalište ili privremeno prebivalište koje važi još najmanje tri meseca. Za šire članove, na primer pastorče ili unuka, važe dodatni uslovi i za domaću prijavu traži se stalno prebivalište u Sloveniji.",
+                "type": "eligibility",
+                "items": [
+                  "Prijavu podnosi nosilac osiguranja (nosilec zavarovanja). To je osoba čije obavezno osiguranje omogućava da se osigura član porodice.",
+                  "Prijaviti možeš supružnika, vanbračnog partnera, bivšeg supružnika ili partnera kome je sud dosudio izdržavanje koje plaćaš, ili dete. Proveri da li član ima drugi, prvenstveni osnov osiguranja, na primer preko zaposlenja.",
+                  "Za užeg člana koji živi u Sloveniji ZZZS traži stalno prebivalište ili privremeno prebivalište koje važi još najmanje tri meseca. Za šire članove, na primer pastorče ili unuka, važe dodatni uslovi i za domaću prijavu traži se stalno prebivalište u Sloveniji."
+                ]
+              },
+              {
+                "title": "Kada dete može biti osigurano preko roditelja?",
+                "markdown": "- Za dete koje se školuje nakon 18. godine osiguranje po ovom osnovu može trajati do kraja školovanja, najduže do kraja školske ili studijske godine u kojoj navrši 26 godina.\n- Za dete koje je do 18. godine ili do kraja redovnog školovanja postalo potpuno i trajno nesposobno za rad, pitaj ZZZS o posebnom osnovu, dokazima i uslovu izdržavanja.",
+                "type": "eligibility",
+                "items": [
+                  "Za dete koje se školuje nakon 18. godine osiguranje po ovom osnovu može trajati do kraja školovanja, najduže do kraja školske ili studijske godine u kojoj navrši 26 godina.",
+                  "Za dete koje je do 18. godine ili do kraja redovnog školovanja postalo potpuno i trajno nesposobno za rad, pitaj ZZZS o posebnom osnovu, dokazima i uslovu izdržavanja."
+                ]
+              },
+              {
+                "title": "Ako član porodice živi u inostranstvu",
+                "markdown": "- Pre predaje pitaj ZZZS da potvrdi osnov osiguranja i potrebne dokaze prema državi prebivališta i postojećem osiguranju člana. Proveri to i ako član ima privremeno prebivalište u Sloveniji i stalno prebivalište u inostranstvu.",
+                "type": "warning",
+                "items": [
+                  "Pre predaje pitaj ZZZS da potvrdi osnov osiguranja i potrebne dokaze prema državi prebivališta i postojećem osiguranju člana. Proveri to i ako član ima privremeno prebivalište u Sloveniji i stalno prebivalište u inostranstvu."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "Who submits the application?",
+                "markdown": "- The insurance holder (nosilec zavarovanja) submits the application. This is the insured person whose compulsory health insurance allows a family member to be covered.\n- You can enrol your spouse, unmarried partner, former spouse or partner receiving court-ordered maintenance from you, or your child. Check whether the family member has a basis for insurance that takes priority, such as employment.\n- For an immediate family member living in Slovenia, ZZZS requires permanent residence or temporary residence valid for at least three more months. Extended family members, such as a stepchild or grandchild, have additional conditions and need permanent residence in Slovenia for enrolment on the domestic basis.",
+                "type": "eligibility",
+                "items": [
+                  "The insurance holder (nosilec zavarovanja) submits the application. This is the insured person whose compulsory health insurance allows a family member to be covered.",
+                  "You can enrol your spouse, unmarried partner, former spouse or partner receiving court-ordered maintenance from you, or your child. Check whether the family member has a basis for insurance that takes priority, such as employment.",
+                  "For an immediate family member living in Slovenia, ZZZS requires permanent residence or temporary residence valid for at least three more months. Extended family members, such as a stepchild or grandchild, have additional conditions and need permanent residence in Slovenia for enrolment on the domestic basis."
+                ]
+              },
+              {
+                "title": "When can a child be insured through a parent?",
+                "markdown": "- If a child continues education after turning 18, cover on this basis may continue until the end of their education, up to the end of the school or academic year in which they turn 26.\n- If a child became completely and permanently unable to work by age 18 or by the end of regular education, ask ZZZS about the special basis, required evidence and whether the insurance holder needs to support the child financially.",
+                "type": "eligibility",
+                "items": [
+                  "If a child continues education after turning 18, cover on this basis may continue until the end of their education, up to the end of the school or academic year in which they turn 26.",
+                  "If a child became completely and permanently unable to work by age 18 or by the end of regular education, ask ZZZS about the special basis, required evidence and whether the insurance holder needs to support the child financially."
+                ]
+              },
+              {
+                "title": "If the family member lives abroad",
+                "markdown": "- Before submitting the application, ask ZZZS to confirm the correct basis and evidence given the family member''s country of residence and existing insurance. Also check if the member has temporary residence in Slovenia and permanent residence abroad.",
+                "type": "warning",
+                "items": [
+                  "Before submitting the application, ask ZZZS to confirm the correct basis and evidence given the family member''s country of residence and existing insurance. Also check if the member has temporary residence in Slovenia and permanent residence abroad."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kdo vloži prijavo?",
+                "markdown": "- Prijavo vloži nosilec zavarovanja. To je oseba, po kateri se lahko družinski član vključi v obvezno zdravstveno zavarovanje.\n- Prijaviš lahko zakonca, zunajzakonskega partnerja, nekdanjega zakonca ali partnerja, ki mu po sodni odločbi plačuješ preživnino, ali otroka. Preveri, ali ima družinski član drugo prednostno zavarovalno podlago, na primer iz zaposlitve.\n- Za ožjega družinskega člana, ki živi v Sloveniji, ZZZS zahteva stalno prebivališče ali začasno prebivališče, ki velja še najmanj tri mesece. Za širše družinske člane, na primer pastorka ali vnuka, veljajo dodatni pogoji, pri prijavi na domači podlagi pa se zahteva stalno prebivališče v Sloveniji.",
+                "type": "eligibility",
+                "items": [
+                  "Prijavo vloži nosilec zavarovanja. To je oseba, po kateri se lahko družinski član vključi v obvezno zdravstveno zavarovanje.",
+                  "Prijaviš lahko zakonca, zunajzakonskega partnerja, nekdanjega zakonca ali partnerja, ki mu po sodni odločbi plačuješ preživnino, ali otroka. Preveri, ali ima družinski član drugo prednostno zavarovalno podlago, na primer iz zaposlitve.",
+                  "Za ožjega družinskega člana, ki živi v Sloveniji, ZZZS zahteva stalno prebivališče ali začasno prebivališče, ki velja še najmanj tri mesece. Za širše družinske člane, na primer pastorka ali vnuka, veljajo dodatni pogoji, pri prijavi na domači podlagi pa se zahteva stalno prebivališče v Sloveniji."
+                ]
+              },
+              {
+                "title": "Kdaj je otrok lahko zavarovan po staršu?",
+                "markdown": "- Če se otrok po 18. letu še šola, lahko zavarovanje na tej podlagi traja do konca šolanja, najdlje do konca šolskega ali študijskega leta, v katerem dopolni 26 let.\n- Če je otrok do 18. leta ali do konca rednega šolanja postal popolnoma in trajno nezmožen za delo, pri ZZZS preveri posebno podlago, dokazila in pogoj preživljanja.",
+                "type": "eligibility",
+                "items": [
+                  "Če se otrok po 18. letu še šola, lahko zavarovanje na tej podlagi traja do konca šolanja, najdlje do konca šolskega ali študijskega leta, v katerem dopolni 26 let.",
+                  "Če je otrok do 18. leta ali do konca rednega šolanja postal popolnoma in trajno nezmožen za delo, pri ZZZS preveri posebno podlago, dokazila in pogoj preživljanja."
+                ]
+              },
+              {
+                "title": "Če družinski član živi v tujini",
+                "markdown": "- Pred oddajo pri ZZZS preveri zavarovalno podlago in potrebna dokazila glede na državo prebivališča in obstoječe zavarovanje člana. To preveri tudi, če ima član začasno prebivališče v Sloveniji in stalno prebivališče v tujini.",
+                "type": "warning",
+                "items": [
+                  "Pred oddajo pri ZZZS preveri zavarovalno podlago in potrebna dokazila glede na državo prebivališča in obstoječe zavarovanje člana. To preveri tudi, če ima član začasno prebivališče v Sloveniji in stalno prebivališče v tujini."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## Who submits the application?\n\n- The insurance holder (nosilec zavarovanja) submits the application. This is the insured person whose compulsory health insurance allows a family member to be covered.\n- You can enrol your spouse, unmarried partner, former spouse or partner receiving court-ordered maintenance from you, or your child. Check whether the family member has a basis for insurance that takes priority, such as employment.\n- For an immediate family member living in Slovenia, ZZZS requires permanent residence or temporary residence valid for at least three more months. Extended family members, such as a stepchild or grandchild, have additional conditions and need permanent residence in Slovenia for enrolment on the domestic basis.\n\n## When can a child be insured through a parent?\n\n- If a child continues education after turning 18, cover on this basis may continue until the end of their education, up to the end of the school or academic year in which they turn 26.\n- If a child became completely and permanently unable to work by age 18 or by the end of regular education, ask ZZZS about the special basis, required evidence and whether the insurance holder needs to support the child financially.\n\n## If the family member lives abroad\n\n- Before submitting the application, ask ZZZS to confirm the correct basis and evidence given the family member''s country of residence and existing insurance. Also check if the member has temporary residence in Slovenia and permanent residence abroad.",
+        "sl": "## Kdo vloži prijavo?\n\n- Prijavo vloži nosilec zavarovanja. To je oseba, po kateri se lahko družinski član vključi v obvezno zdravstveno zavarovanje.\n- Prijaviš lahko zakonca, zunajzakonskega partnerja, nekdanjega zakonca ali partnerja, ki mu po sodni odločbi plačuješ preživnino, ali otroka. Preveri, ali ima družinski član drugo prednostno zavarovalno podlago, na primer iz zaposlitve.\n- Za ožjega družinskega člana, ki živi v Sloveniji, ZZZS zahteva stalno prebivališče ali začasno prebivališče, ki velja še najmanj tri mesece. Za širše družinske člane, na primer pastorka ali vnuka, veljajo dodatni pogoji, pri prijavi na domači podlagi pa se zahteva stalno prebivališče v Sloveniji.\n\n## Kdaj je otrok lahko zavarovan po staršu?\n\n- Če se otrok po 18. letu še šola, lahko zavarovanje na tej podlagi traja do konca šolanja, najdlje do konca šolskega ali študijskega leta, v katerem dopolni 26 let.\n- Če je otrok do 18. leta ali do konca rednega šolanja postal popolnoma in trajno nezmožen za delo, pri ZZZS preveri posebno podlago, dokazila in pogoj preživljanja.\n\n## Če družinski član živi v tujini\n\n- Pred oddajo pri ZZZS preveri zavarovalno podlago in potrebna dokazila glede na državo prebivališča in obstoječe zavarovanje člana. To preveri tudi, če ima član začasno prebivališče v Sloveniji in stalno prebivališče v tujini."
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "5aa1b930-637f-5f6a-9e7b-23648d2db9ea",
+      "vrstni_red": 2,
+      "naziv": {
+        "sr": "Pripremi priloge prema porodičnom odnosu",
+        "en": "Gather evidence for your family relationship",
+        "sl": "Pripravi priloge glede na družinsko razmerje"
+      },
+      "opis": {
+        "sr": "## Za supružnika ili partnera\n\n- Supružnik, vanbračni partner ili bivši supružnik u obuhvaćenom slučaju popunjava i potpisuje Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi.\n- Na izjavi upiši Ime in priimek i EMŠO osobe koja se prijavljuje. Telefonska številka i Elektronski naslov su opcioni. Označi DA ili NE za svako pitanje. Kada obrazac to traži uz odgovor DA, navedi državu ili osnov penzije odnosno osiguranja. Na kraju upiši Datum i potpiši polje Podpis.\n- Za vanbračnu zajednicu oboje popunjavate Izjava o obstoju zunajzakonske skupnosti. Za svakog upišite priimek in ime i datum rojstva. Upišite Datum i potpišite svako svoje polje. Za brak koji nije upisan u slovenački matični registar pripremi izvod iz registra venčanih. Za bivšeg supružnika priloži sudsku odluku o izdržavanju.\n\n## Za dete\n\n- Pripremi izvod iz registra rođenih ako rođenje nije upisano u slovenački matični registar.\n- Ako se dete posle 18. godine školuje u inostranstvu, priloži potvrdu za svaku školsku ili studijsku godinu. Ako je već osigurano i puni 18 godina, dostavi potvrdu najkasnije osam dana nakon rođendana. Sledeću potvrdu dostavi pre isteka prethodne.\n- Ako je dete smešteno u porodicu radi usvojenja, priloži odluku nadležnog organa. Ako se prijava zasniva na trajnoj nesposobnosti za rad, pripremi dokaz o potpunoj i trajnoj nesposobnosti i o tome kada je nastala. Proveri treba li i dokaz da izdržavaš dete.\n\n## Šta ZZZS proverava i kada su potrebni dodatni dokazi?\n\n- ZZZS po službenoj dužnosti proverava prijavljeno prebivalište, podatke u slovenačkim matičnim evidencijama i školovanje u Sloveniji kad su podaci u dostupnoj evidenciji.\n- Za stalno prebivalište u inostranstvu pitaj ZZZS koji dokaz o osiguranju ili neosiguranosti treba da dostaviš. Za strane izvode pre plaćanja prevoda ili overe proveri šta ZZZS traži za tvoj dokument.",
+        "_meta": {
+          "slug": "prepare-family-evidence",
+          "summary": {
+            "sr": "Proveri koje dokaze ZZZS već može da pribavi i koje izjave član porodice treba da potpiše.",
+            "en": "Check which evidence ZZZS can obtain itself and which declarations the family member needs to sign.",
+            "sl": "Preveri, katera dokazila lahko ZZZS pridobi sam in katere izjave mora podpisati družinski član."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "ZZZS – Družinski člani",
+              "url": "https://zavarovanec.zzzs.si/vkljucitev-v-obvezno-zdravstveno-zavarovanje-in-pridobitev-kartice-zdravstvenega-zavarovanja/kategorije-zavarovanih-oseb/druzinski-clani/"
+            },
+            {
+              "title": "ZZZS – Navodilo za prijavo družinskega člana – zakonec",
+              "url": "https://zavarovanec.zzzs.si/fileadmin/user_upload/dokumenti/zavarovanec/navodilo_za_prijavo_v_zavarovanje_kot_druzinski_clan_zakonec_maj2024.pdf"
+            },
+            {
+              "title": "ZZZS – Navodilo za prijavo družinskega člana – otrok",
+              "url": "https://zavarovanec.zzzs.si/fileadmin/user_upload/dokumenti/zavarovanec/navodilo_za_prijavo_v_zavarovanje_kot_druzinski_clan_otrok_maj2024.pdf"
+            },
+            {
+              "title": "ZZZS – Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi",
+              "url": "https://zavarovanec.zzzs.si/fileadmin/user_upload/dokumenti/zavezanec/priloge/izjava_druzinskega_clana_zakonec.pdf"
+            },
+            {
+              "title": "ZZZS – Izjava o obstoju zunajzakonske skupnosti",
+              "url": "https://zavarovanec.zzzs.si/fileadmin/user_upload/dokumenti/zavezanec/priloge/izjava_o_obstoju_zunajzakonske_skupnosti_v1.pdf"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "family-insurance-other-basis",
+              "roles": [
+                "potreban",
+                "za_preuzimanje"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Priloži za supružnika, vanbračnog partnera ili bivšeg supružnika u obuhvaćenom slučaju.",
+                "en": "Attach for a spouse, unmarried partner or former spouse in the applicable category.",
+                "sl": "Priloži za zakonca, zunajzakonskega partnerja ali nekdanjega zakonca v ustreznem primeru."
+              }
+            },
+            {
+              "slug": "family-insurance-partnership",
+              "roles": [
+                "potreban",
+                "za_preuzimanje"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Priloži ako prijavljuješ vanbračnog partnera.",
+                "en": "Attach if enrolling an unmarried partner.",
+                "sl": "Priloži, če prijavljaš zunajzakonskega partnerja."
+              }
+            },
+            {
+              "slug": "marriage-register-extract",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Priloži ako brak nije evidentiran u slovenačkom matičnom registru.",
+                "en": "Attach if the marriage is missing from the Slovenian civil register.",
+                "sl": "Priloži, če zakonska zveza ni vpisana v slovenski matični register."
+              }
+            },
+            {
+              "slug": "birth-register-extract",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Priloži za dete čije rođenje nije evidentirano u slovenačkom matičnom registru.",
+                "en": "Attach if the birth is missing from the Slovenian civil register.",
+                "sl": "Priloži, če otrokovo rojstvo ni vpisano v slovenski matični register."
+              }
+            },
+            {
+              "slug": "education-abroad-certificate",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Priloži za svaku godinu ako se dete posle 18. godine školuje u inostranstvu i ostaje osigurano kao član porodice.",
+                "en": "Attach each year if the child is in education abroad after turning 18 and remains insured as a family member.",
+                "sl": "Priloži za vsako leto, če se otrok po 18. letu šola v tujini in ostane zavarovan kot družinski član."
+              }
+            },
+            {
+              "slug": "court-maintenance-decision",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Priloži ako prijavljuješ bivšeg supružnika ili partnera na osnovu sudski dosuđenog izdržavanja.",
+                "en": "Attach if enrolling a former spouse or partner on the basis of court-ordered maintenance.",
+                "sl": "Priloži, če prijavljaš nekdanjega zakonca ali partnerja na podlagi sodno določene preživnine."
+              }
+            },
+            {
+              "slug": "placement-for-adoption-decision",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Priloži ako prijavljuješ dete smešteno u porodicu radi usvojenja.",
+                "en": "Attach if enrolling a child placed with the family for adoption.",
+                "sl": "Priloži za otroka, ki je bil nameščen v družino z namenom posvojitve."
+              }
+            },
+            {
+              "slug": "permanent-incapacity-evidence",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Priloži ako prijavljuješ dete po posebnom pravilu za potpunu i trajnu nesposobnost za rad.",
+                "en": "Attach if enrolling a child under the special rule for complete and permanent incapacity for work.",
+                "sl": "Priloži pri prijavi otroka po posebnem pravilu za popolno in trajno nezmožnost za delo."
+              }
+            },
+            {
+              "slug": "foreign-coverage-evidence",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Priloži ako član ima stalno prebivalište u inostranstvu i ZZZS traži dokaz o osiguranju ili neosiguranosti.",
+                "en": "Attach if the member has permanent residence abroad and ZZZS asks for evidence of insurance or lack of insurance.",
+                "sl": "Priloži, če ima član stalno prebivališče v tujini in ZZZS zahteva dokazilo o zavarovanju ali nezavarovanju."
+              }
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Za supružnika ili partnera",
+                "markdown": "- Supružnik, vanbračni partner ili bivši supružnik u obuhvaćenom slučaju popunjava i potpisuje Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi.\n- Na izjavi upiši Ime in priimek i EMŠO osobe koja se prijavljuje. Telefonska številka i Elektronski naslov su opcioni. Označi DA ili NE za svako pitanje. Kada obrazac to traži uz odgovor DA, navedi državu ili osnov penzije odnosno osiguranja. Na kraju upiši Datum i potpiši polje Podpis.\n- Za vanbračnu zajednicu oboje popunjavate Izjava o obstoju zunajzakonske skupnosti. Za svakog upišite priimek in ime i datum rojstva. Upišite Datum i potpišite svako svoje polje. Za brak koji nije upisan u slovenački matični registar pripremi izvod iz registra venčanih. Za bivšeg supružnika priloži sudsku odluku o izdržavanju.",
+                "type": "actions",
+                "items": [
+                  "Supružnik, vanbračni partner ili bivši supružnik u obuhvaćenom slučaju popunjava i potpisuje Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi.",
+                  "Na izjavi upiši Ime in priimek i EMŠO osobe koja se prijavljuje. Telefonska številka i Elektronski naslov su opcioni. Označi DA ili NE za svako pitanje. Kada obrazac to traži uz odgovor DA, navedi državu ili osnov penzije odnosno osiguranja. Na kraju upiši Datum i potpiši polje Podpis.",
+                  "Za vanbračnu zajednicu oboje popunjavate Izjava o obstoju zunajzakonske skupnosti. Za svakog upišite priimek in ime i datum rojstva. Upišite Datum i potpišite svako svoje polje. Za brak koji nije upisan u slovenački matični registar pripremi izvod iz registra venčanih. Za bivšeg supružnika priloži sudsku odluku o izdržavanju."
+                ]
+              },
+              {
+                "title": "Za dete",
+                "markdown": "- Pripremi izvod iz registra rođenih ako rođenje nije upisano u slovenački matični registar.\n- Ako se dete posle 18. godine školuje u inostranstvu, priloži potvrdu za svaku školsku ili studijsku godinu. Ako je već osigurano i puni 18 godina, dostavi potvrdu najkasnije osam dana nakon rođendana. Sledeću potvrdu dostavi pre isteka prethodne.\n- Ako je dete smešteno u porodicu radi usvojenja, priloži odluku nadležnog organa. Ako se prijava zasniva na trajnoj nesposobnosti za rad, pripremi dokaz o potpunoj i trajnoj nesposobnosti i o tome kada je nastala. Proveri treba li i dokaz da izdržavaš dete.",
+                "type": "actions",
+                "items": [
+                  "Pripremi izvod iz registra rođenih ako rođenje nije upisano u slovenački matični registar.",
+                  "Ako se dete posle 18. godine školuje u inostranstvu, priloži potvrdu za svaku školsku ili studijsku godinu. Ako je već osigurano i puni 18 godina, dostavi potvrdu najkasnije osam dana nakon rođendana. Sledeću potvrdu dostavi pre isteka prethodne.",
+                  "Ako je dete smešteno u porodicu radi usvojenja, priloži odluku nadležnog organa. Ako se prijava zasniva na trajnoj nesposobnosti za rad, pripremi dokaz o potpunoj i trajnoj nesposobnosti i o tome kada je nastala. Proveri treba li i dokaz da izdržavaš dete."
+                ]
+              },
+              {
+                "title": "Šta ZZZS proverava i kada su potrebni dodatni dokazi?",
+                "markdown": "- ZZZS po službenoj dužnosti proverava prijavljeno prebivalište, podatke u slovenačkim matičnim evidencijama i školovanje u Sloveniji kad su podaci u dostupnoj evidenciji.\n- Za stalno prebivalište u inostranstvu pitaj ZZZS koji dokaz o osiguranju ili neosiguranosti treba da dostaviš. Za strane izvode pre plaćanja prevoda ili overe proveri šta ZZZS traži za tvoj dokument.",
+                "type": "warning",
+                "items": [
+                  "ZZZS po službenoj dužnosti proverava prijavljeno prebivalište, podatke u slovenačkim matičnim evidencijama i školovanje u Sloveniji kad su podaci u dostupnoj evidenciji.",
+                  "Za stalno prebivalište u inostranstvu pitaj ZZZS koji dokaz o osiguranju ili neosiguranosti treba da dostaviš. Za strane izvode pre plaćanja prevoda ili overe proveri šta ZZZS traži za tvoj dokument."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "For a spouse or partner",
+                "markdown": "- The spouse, unmarried partner or former spouse in the applicable category completes and signs Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi, the declaration about other grounds for insurance.\n- Enter Ime in priimek (given name and surname) and EMŠO (Slovenian personal identification number) of the person being enrolled. Telefonska številka and Elektronski naslov are optional. Tick DA or NE for each question. If the form asks for more information after a DA answer, enter the country or basis of the pension or insurance as requested. Enter Datum and sign in Podpis.\n- For an unmarried partnership, both partners complete Izjava o obstoju zunajzakonske skupnosti. Enter each partner''s priimek in ime (surname and given name) and datum rojstva (date of birth). Add the Datum and sign in your respective fields. If the marriage is missing from the Slovenian civil register, prepare a marriage register extract. For a former spouse, attach the court decision awarding maintenance.",
+                "type": "actions",
+                "items": [
+                  "The spouse, unmarried partner or former spouse in the applicable category completes and signs Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi, the declaration about other grounds for insurance.",
+                  "Enter Ime in priimek (given name and surname) and EMŠO (Slovenian personal identification number) of the person being enrolled. Telefonska številka and Elektronski naslov are optional. Tick DA or NE for each question. If the form asks for more information after a DA answer, enter the country or basis of the pension or insurance as requested. Enter Datum and sign in Podpis.",
+                  "For an unmarried partnership, both partners complete Izjava o obstoju zunajzakonske skupnosti. Enter each partner''s priimek in ime (surname and given name) and datum rojstva (date of birth). Add the Datum and sign in your respective fields. If the marriage is missing from the Slovenian civil register, prepare a marriage register extract. For a former spouse, attach the court decision awarding maintenance."
+                ]
+              },
+              {
+                "title": "For a child",
+                "markdown": "- Prepare a birth register extract if the birth is missing from the Slovenian civil register.\n- If the child attends school or university abroad after turning 18, attach a certificate for each school or academic year. If the child is already covered and turns 18, submit it within eight days of their birthday. Provide the next certificate before the previous one expires.\n- For a child placed with a family for adoption, attach the decision of the competent authority. If the application rests on permanent incapacity for work, prepare proof of total and permanent incapacity and when it arose. Check whether proof of financial support is required as well.",
+                "type": "actions",
+                "items": [
+                  "Prepare a birth register extract if the birth is missing from the Slovenian civil register.",
+                  "If the child attends school or university abroad after turning 18, attach a certificate for each school or academic year. If the child is already covered and turns 18, submit it within eight days of their birthday. Provide the next certificate before the previous one expires.",
+                  "For a child placed with a family for adoption, attach the decision of the competent authority. If the application rests on permanent incapacity for work, prepare proof of total and permanent incapacity and when it arose. Check whether proof of financial support is required as well."
+                ]
+              },
+              {
+                "title": "What does ZZZS check and when is more evidence needed?",
+                "markdown": "- ZZZS checks registered residence, Slovenian civil records and schooling in Slovenia through official records when the data is available.\n- For permanent residence abroad, ask ZZZS which proof of insurance or lack of insurance to provide. Before paying to translate or legalise a foreign extract, ask what ZZZS requires for your document.",
+                "type": "warning",
+                "items": [
+                  "ZZZS checks registered residence, Slovenian civil records and schooling in Slovenia through official records when the data is available.",
+                  "For permanent residence abroad, ask ZZZS which proof of insurance or lack of insurance to provide. Before paying to translate or legalise a foreign extract, ask what ZZZS requires for your document."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Za zakonca ali partnerja",
+                "markdown": "- Zakonec, zunajzakonski partner ali nekdanji zakonec v ustreznem primeru izpolni in podpiše obrazec Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi.\n- Vpiši Ime in priimek ter EMŠO osebe, ki jo prijavljaš. Telefonska številka in Elektronski naslov sta neobvezna. Pri vsakem vprašanju označi DA ali NE. Če obrazec ob odgovoru DA to zahteva, navedi državo ali podlago za pokojnino oziroma zavarovanje. Vpiši Datum in se podpiši v polje Podpis.\n- Z zunajzakonskim partnerjem izpolnita obrazec Izjava o obstoju zunajzakonske skupnosti. Vpišita priimek in ime ter datum rojstva za vsakega partnerja, dodajta Datum in se podpišita vsak v svoje polje. Če zakonska zveza ni vpisana v slovenski matični register, pripravi izpisek o sklenjeni zakonski zvezi. Za nekdanjega zakonca priloži sodno odločbo o preživnini.",
+                "type": "actions",
+                "items": [
+                  "Zakonec, zunajzakonski partner ali nekdanji zakonec v ustreznem primeru izpolni in podpiše obrazec Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi.",
+                  "Vpiši Ime in priimek ter EMŠO osebe, ki jo prijavljaš. Telefonska številka in Elektronski naslov sta neobvezna. Pri vsakem vprašanju označi DA ali NE. Če obrazec ob odgovoru DA to zahteva, navedi državo ali podlago za pokojnino oziroma zavarovanje. Vpiši Datum in se podpiši v polje Podpis.",
+                  "Z zunajzakonskim partnerjem izpolnita obrazec Izjava o obstoju zunajzakonske skupnosti. Vpišita priimek in ime ter datum rojstva za vsakega partnerja, dodajta Datum in se podpišita vsak v svoje polje. Če zakonska zveza ni vpisana v slovenski matični register, pripravi izpisek o sklenjeni zakonski zvezi. Za nekdanjega zakonca priloži sodno odločbo o preživnini."
+                ]
+              },
+              {
+                "title": "Za otroka",
+                "markdown": "- Pripravi izpisek iz matičnega registra o rojstvu, če rojstvo ni vpisano v slovenski matični register.\n- Če se otrok po 18. letu šola v tujini, priloži potrdilo za vsako šolsko ali študijsko leto. Če je že zavarovan in dopolni 18 let, predloži potrdilo najpozneje osem dni po rojstnem dnevu. Naslednje potrdilo predloži pred iztekom prejšnjega.\n- Za otroka, ki je nameščen v družino z namenom posvojitve, priloži odločbo pristojnega organa. Če prijava temelji na trajni nezmožnosti za delo, pripravi dokazilo o popolni in trajni nezmožnosti ter o tem, kdaj je nastala. Preveri, ali potrebuješ tudi dokazilo o preživljanju otroka.",
+                "type": "actions",
+                "items": [
+                  "Pripravi izpisek iz matičnega registra o rojstvu, če rojstvo ni vpisano v slovenski matični register.",
+                  "Če se otrok po 18. letu šola v tujini, priloži potrdilo za vsako šolsko ali študijsko leto. Če je že zavarovan in dopolni 18 let, predloži potrdilo najpozneje osem dni po rojstnem dnevu. Naslednje potrdilo predloži pred iztekom prejšnjega.",
+                  "Za otroka, ki je nameščen v družino z namenom posvojitve, priloži odločbo pristojnega organa. Če prijava temelji na trajni nezmožnosti za delo, pripravi dokazilo o popolni in trajni nezmožnosti ter o tem, kdaj je nastala. Preveri, ali potrebuješ tudi dokazilo o preživljanju otroka."
+                ]
+              },
+              {
+                "title": "Katera dokazila pridobi ZZZS?",
+                "markdown": "- ZZZS po uradni dolžnosti preveri prijavljeno prebivališče, podatke v slovenskih matičnih evidencah in šolanje v Sloveniji, kadar so podatki v dostopnih evidencah.\n- Pri stalnem prebivališču v tujini vprašaj ZZZS, katero dokazilo o zavarovanju ali nezavarovanju potrebuješ. Za tuje izpiske preveri, kaj ZZZS zahteva, preden plačaš prevod ali overitev.",
+                "type": "warning",
+                "items": [
+                  "ZZZS po uradni dolžnosti preveri prijavljeno prebivališče, podatke v slovenskih matičnih evidencah in šolanje v Sloveniji, kadar so podatki v dostopnih evidencah.",
+                  "Pri stalnem prebivališču v tujini vprašaj ZZZS, katero dokazilo o zavarovanju ali nezavarovanju potrebuješ. Za tuje izpiske preveri, kaj ZZZS zahteva, preden plačaš prevod ali overitev."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## For a spouse or partner\n\n- The spouse, unmarried partner or former spouse in the applicable category completes and signs Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi, the declaration about other grounds for insurance.\n- Enter Ime in priimek (given name and surname) and EMŠO (Slovenian personal identification number) of the person being enrolled. Telefonska številka and Elektronski naslov are optional. Tick DA or NE for each question. If the form asks for more information after a DA answer, enter the country or basis of the pension or insurance as requested. Enter Datum and sign in Podpis.\n- For an unmarried partnership, both partners complete Izjava o obstoju zunajzakonske skupnosti. Enter each partner''s priimek in ime (surname and given name) and datum rojstva (date of birth). Add the Datum and sign in your respective fields. If the marriage is missing from the Slovenian civil register, prepare a marriage register extract. For a former spouse, attach the court decision awarding maintenance.\n\n## For a child\n\n- Prepare a birth register extract if the birth is missing from the Slovenian civil register.\n- If the child attends school or university abroad after turning 18, attach a certificate for each school or academic year. If the child is already covered and turns 18, submit it within eight days of their birthday. Provide the next certificate before the previous one expires.\n- For a child placed with a family for adoption, attach the decision of the competent authority. If the application rests on permanent incapacity for work, prepare proof of total and permanent incapacity and when it arose. Check whether proof of financial support is required as well.\n\n## What does ZZZS check and when is more evidence needed?\n\n- ZZZS checks registered residence, Slovenian civil records and schooling in Slovenia through official records when the data is available.\n- For permanent residence abroad, ask ZZZS which proof of insurance or lack of insurance to provide. Before paying to translate or legalise a foreign extract, ask what ZZZS requires for your document.",
+        "sl": "## Za zakonca ali partnerja\n\n- Zakonec, zunajzakonski partner ali nekdanji zakonec v ustreznem primeru izpolni in podpiše obrazec Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi.\n- Vpiši Ime in priimek ter EMŠO osebe, ki jo prijavljaš. Telefonska številka in Elektronski naslov sta neobvezna. Pri vsakem vprašanju označi DA ali NE. Če obrazec ob odgovoru DA to zahteva, navedi državo ali podlago za pokojnino oziroma zavarovanje. Vpiši Datum in se podpiši v polje Podpis.\n- Z zunajzakonskim partnerjem izpolnita obrazec Izjava o obstoju zunajzakonske skupnosti. Vpišita priimek in ime ter datum rojstva za vsakega partnerja, dodajta Datum in se podpišita vsak v svoje polje. Če zakonska zveza ni vpisana v slovenski matični register, pripravi izpisek o sklenjeni zakonski zvezi. Za nekdanjega zakonca priloži sodno odločbo o preživnini.\n\n## Za otroka\n\n- Pripravi izpisek iz matičnega registra o rojstvu, če rojstvo ni vpisano v slovenski matični register.\n- Če se otrok po 18. letu šola v tujini, priloži potrdilo za vsako šolsko ali študijsko leto. Če je že zavarovan in dopolni 18 let, predloži potrdilo najpozneje osem dni po rojstnem dnevu. Naslednje potrdilo predloži pred iztekom prejšnjega.\n- Za otroka, ki je nameščen v družino z namenom posvojitve, priloži odločbo pristojnega organa. Če prijava temelji na trajni nezmožnosti za delo, pripravi dokazilo o popolni in trajni nezmožnosti ter o tem, kdaj je nastala. Preveri, ali potrebuješ tudi dokazilo o preživljanju otroka.\n\n## Katera dokazila pridobi ZZZS?\n\n- ZZZS po uradni dolžnosti preveri prijavljeno prebivališče, podatke v slovenskih matičnih evidencah in šolanje v Sloveniji, kadar so podatki v dostopnih evidencah.\n- Pri stalnem prebivališču v tujini vprašaj ZZZS, katero dokazilo o zavarovanju ali nezavarovanju potrebuješ. Za tuje izpiske preveri, kaj ZZZS zahteva, preden plačaš prevod ali overitev."
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "5a0aa7ff-829f-5f3f-8123-a14180182948",
+      "vrstni_red": 3,
+      "naziv": {
+        "sr": "Popuni oba dela obrasca M-DČ",
+        "en": "Complete both parts of form M-DČ",
+        "sl": "Izpolni oba dela obrazca M-DČ"
+      },
+      "opis": {
+        "sr": "## Ko popunjava obrazac?\n\n- Preuzmi PDF M-DČ i sačuvaj ga na računaru pre popunjavanja. Nosilac popunjava obe strane, Prijava i Potrdilo o prijavi. Na jednom obrascu možeš prijaviti najviše dva člana porodice.\n- 1 EMŠO, 2 Priimek i 3 Ime odnose se na nosioca osiguranja. Upiši njegov slovenački matični broj, prezime i ime.\n- 4 EMŠO je slovenački matični broj člana porodice. Za osnov 098 ili 109, ako član nema dodeljen EMŠO, upiši datum rođenja u formatu DDMMGGGG.\n- 5 Državljanstvo popuni samo ako član nije slovenački državljanin. Upiši trocifrenu šifru države iz SURS šifrarnika ili 999 za osobu bez državljanstva. U 6 Priimek i 7 Ime upiši prezime i ime člana.\n- 8 Vrsta dogodka označi šifrom 1 za prijavu. 9 Vzrok odjave ostavi prazno.\n- 10 Datum dogodka je datum početka osiguranja. Za novorođenče upiši datum rođenja. Ako supružnik prelazi sa prethodnog osiguranja i ispunjava uslove, uputstvo navodi prvi dan nakon prestanka prethodnog osiguranja. Ako datum nije jasan, proveri ga sa ZZZS-om.\n\n## Kako biraš šifre i kada upisuješ stranu adresu?\n\n- 11 Podlaga za zavarovanje. Šifra 077 je uobičajena za člana koji živi u Sloveniji i ispunjava uslove. Za BiH, Crnu Goru, Severnu Makedoniju i Srbiju šifra 098 važi u odgovarajućim slučajevima po sporazumu. Šifra 109 je za odgovarajuće slučajeve u EU, EEP i Švajcarskoj.\n- Primer. Supružnik iz Srbije koji živi u Sloveniji i ispunjava uslove obično ide po osnovu 077. Za supružnika koji živi u Srbiji proveri uslove za 098. Ako član živi u Hrvatskoj, potvrdi šifru sa ZZZS-om jer se njihovi izvori razlikuju.\n- 12 Sorodstvo označi šifrom 1 za supružnika ili partnera u obuhvaćenoj kategoriji, odnosno 2 za dete kao užeg člana porodice. Posebne šifre su 3 za roditelja, 4 za dete kao šireg člana, 5 za dete sa invaliditetom kao užeg i 6 kao šireg člana. Za 098 dozvoljene su samo 1, 2 i 5.\n- 13 Potrdilo o šolanju do ostavi prazno pri redovnoj prijavi deteta prema uputstvu ZZZS-a. Priloži dokaz o školovanju u inostranstvu kada je potreban.\n- Za 098 ili 109 popuni Stalno prebivališče v tujini. U 14 Naselje, ulica, hišna številka upiši naselje, ulicu i kućni broj. U 15 Številka in kraj pošte upiši poštanski broj i mesto, a u 16 Država trocifrenu šifru države prebivališta. Ako oba člana imaju istu stranu adresu, dovoljno je upisati je kod prvog.\n\n## Šta popunjavaš na kraju?\n\n- U Opombe možeš dodati potrebno objašnjenje. U Datum izpolnitve prijave upiši datum popunjavanja. Nosilac potpisuje oba dela u Podpis nosilca zavarovanja. Polja Potrditev prejema prijave i Potrditev vpisa v evidenco popunjava ZZZS.\n- Obrazac obuhvata i osiguranje za dugotrajnu negu (zavarovanje za dolgotrajno oskrbo) kad su ispunjeni uslovi. Za već osigurano dete koje navrši 18 godina ZZZS po službenoj dužnosti proverava i uređuje ovaj upis kada su uslovi ispunjeni.",
+        "_meta": {
+          "slug": "complete-mdc-form",
+          "summary": {
+            "sr": "Popuni Prijava i Potrdilo o prijavi. Odaberi šifre prema osnovu osiguranja i porodičnom odnosu.",
+            "en": "Complete Prijava and Potrdilo o prijavi. Choose the codes for the insurance basis and family relationship.",
+            "sl": "Izpolni Prijava in Potrdilo o prijavi. Izberi šifre glede na zavarovalno podlago in sorodstvo."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "ZZZS – Obrazec M-DČ",
+              "url": "https://zavarovanec.zzzs.si/fileadmin/user_upload/dokumenti/zavarovanec/obrazec_mdc_i.pdf"
+            },
+            {
+              "title": "ZZZS – Navodilo za izpolnjevanje obrazca M-DČ",
+              "url": "https://www.zzzs.si/fileadmin/user_upload/dokumenti/zavezanec/navodila/navodilo_za_izpolnjevanje_obrazca_m-dc_maj2024_01.pdf"
+            },
+            {
+              "title": "ZZZS – Navodilo za prijavo družinskega člana – zakonec",
+              "url": "https://zavarovanec.zzzs.si/fileadmin/user_upload/dokumenti/zavarovanec/navodilo_za_prijavo_v_zavarovanje_kot_druzinski_clan_zakonec_maj2024.pdf"
+            },
+            {
+              "title": "ZZZS – Navodilo za prijavo družinskega člana – otrok",
+              "url": "https://zavarovanec.zzzs.si/fileadmin/user_upload/dokumenti/zavarovanec/navodilo_za_prijavo_v_zavarovanje_kot_druzinski_clan_otrok_maj2024.pdf"
+            },
+            {
+              "title": "ZZZS – Obvezno zavarovanje za dolgotrajno oskrbo",
+              "url": "https://www.zzzs.si/obvezno-zavarovanje-za-dolgotrajno-oskrbo/aktivnosti-uvedbe-dolgotrajne-oskrbe/"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "mdc-family-insurance-form",
+              "roles": [
+                "potreban",
+                "za_preuzimanje"
+              ],
+              "requirement": "required",
+              "condition": null
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Ko popunjava obrazac?",
+                "markdown": "- Preuzmi PDF M-DČ i sačuvaj ga na računaru pre popunjavanja. Nosilac popunjava obe strane, Prijava i Potrdilo o prijavi. Na jednom obrascu možeš prijaviti najviše dva člana porodice.\n- 1 EMŠO, 2 Priimek i 3 Ime odnose se na nosioca osiguranja. Upiši njegov slovenački matični broj, prezime i ime.\n- 4 EMŠO je slovenački matični broj člana porodice. Za osnov 098 ili 109, ako član nema dodeljen EMŠO, upiši datum rođenja u formatu DDMMGGGG.\n- 5 Državljanstvo popuni samo ako član nije slovenački državljanin. Upiši trocifrenu šifru države iz SURS šifrarnika ili 999 za osobu bez državljanstva. U 6 Priimek i 7 Ime upiši prezime i ime člana.\n- 8 Vrsta dogodka označi šifrom 1 za prijavu. 9 Vzrok odjave ostavi prazno.\n- 10 Datum dogodka je datum početka osiguranja. Za novorođenče upiši datum rođenja. Ako supružnik prelazi sa prethodnog osiguranja i ispunjava uslove, uputstvo navodi prvi dan nakon prestanka prethodnog osiguranja. Ako datum nije jasan, proveri ga sa ZZZS-om.",
+                "type": "actions",
+                "items": [
+                  "Preuzmi PDF M-DČ i sačuvaj ga na računaru pre popunjavanja. Nosilac popunjava obe strane, Prijava i Potrdilo o prijavi. Na jednom obrascu možeš prijaviti najviše dva člana porodice.",
+                  "1 EMŠO, 2 Priimek i 3 Ime odnose se na nosioca osiguranja. Upiši njegov slovenački matični broj, prezime i ime.",
+                  "4 EMŠO je slovenački matični broj člana porodice. Za osnov 098 ili 109, ako član nema dodeljen EMŠO, upiši datum rođenja u formatu DDMMGGGG.",
+                  "5 Državljanstvo popuni samo ako član nije slovenački državljanin. Upiši trocifrenu šifru države iz SURS šifrarnika ili 999 za osobu bez državljanstva. U 6 Priimek i 7 Ime upiši prezime i ime člana.",
+                  "8 Vrsta dogodka označi šifrom 1 za prijavu. 9 Vzrok odjave ostavi prazno.",
+                  "10 Datum dogodka je datum početka osiguranja. Za novorođenče upiši datum rođenja. Ako supružnik prelazi sa prethodnog osiguranja i ispunjava uslove, uputstvo navodi prvi dan nakon prestanka prethodnog osiguranja. Ako datum nije jasan, proveri ga sa ZZZS-om."
+                ]
+              },
+              {
+                "title": "Kako biraš šifre i kada upisuješ stranu adresu?",
+                "markdown": "- 11 Podlaga za zavarovanje. Šifra 077 je uobičajena za člana koji živi u Sloveniji i ispunjava uslove. Za BiH, Crnu Goru, Severnu Makedoniju i Srbiju šifra 098 važi u odgovarajućim slučajevima po sporazumu. Šifra 109 je za odgovarajuće slučajeve u EU, EEP i Švajcarskoj.\n- Primer. Supružnik iz Srbije koji živi u Sloveniji i ispunjava uslove obično ide po osnovu 077. Za supružnika koji živi u Srbiji proveri uslove za 098. Ako član živi u Hrvatskoj, potvrdi šifru sa ZZZS-om jer se njihovi izvori razlikuju.\n- 12 Sorodstvo označi šifrom 1 za supružnika ili partnera u obuhvaćenoj kategoriji, odnosno 2 za dete kao užeg člana porodice. Posebne šifre su 3 za roditelja, 4 za dete kao šireg člana, 5 za dete sa invaliditetom kao užeg i 6 kao šireg člana. Za 098 dozvoljene su samo 1, 2 i 5.\n- 13 Potrdilo o šolanju do ostavi prazno pri redovnoj prijavi deteta prema uputstvu ZZZS-a. Priloži dokaz o školovanju u inostranstvu kada je potreban.\n- Za 098 ili 109 popuni Stalno prebivališče v tujini. U 14 Naselje, ulica, hišna številka upiši naselje, ulicu i kućni broj. U 15 Številka in kraj pošte upiši poštanski broj i mesto, a u 16 Država trocifrenu šifru države prebivališta. Ako oba člana imaju istu stranu adresu, dovoljno je upisati je kod prvog.",
+                "type": "actions",
+                "items": [
+                  "11 Podlaga za zavarovanje. Šifra 077 je uobičajena za člana koji živi u Sloveniji i ispunjava uslove. Za BiH, Crnu Goru, Severnu Makedoniju i Srbiju šifra 098 važi u odgovarajućim slučajevima po sporazumu. Šifra 109 je za odgovarajuće slučajeve u EU, EEP i Švajcarskoj.",
+                  "Primer. Supružnik iz Srbije koji živi u Sloveniji i ispunjava uslove obično ide po osnovu 077. Za supružnika koji živi u Srbiji proveri uslove za 098. Ako član živi u Hrvatskoj, potvrdi šifru sa ZZZS-om jer se njihovi izvori razlikuju.",
+                  "12 Sorodstvo označi šifrom 1 za supružnika ili partnera u obuhvaćenoj kategoriji, odnosno 2 za dete kao užeg člana porodice. Posebne šifre su 3 za roditelja, 4 za dete kao šireg člana, 5 za dete sa invaliditetom kao užeg i 6 kao šireg člana. Za 098 dozvoljene su samo 1, 2 i 5.",
+                  "13 Potrdilo o šolanju do ostavi prazno pri redovnoj prijavi deteta prema uputstvu ZZZS-a. Priloži dokaz o školovanju u inostranstvu kada je potreban.",
+                  "Za 098 ili 109 popuni Stalno prebivališče v tujini. U 14 Naselje, ulica, hišna številka upiši naselje, ulicu i kućni broj. U 15 Številka in kraj pošte upiši poštanski broj i mesto, a u 16 Država trocifrenu šifru države prebivališta. Ako oba člana imaju istu stranu adresu, dovoljno je upisati je kod prvog."
+                ]
+              },
+              {
+                "title": "Šta popunjavaš na kraju?",
+                "markdown": "- U Opombe možeš dodati potrebno objašnjenje. U Datum izpolnitve prijave upiši datum popunjavanja. Nosilac potpisuje oba dela u Podpis nosilca zavarovanja. Polja Potrditev prejema prijave i Potrditev vpisa v evidenco popunjava ZZZS.\n- Obrazac obuhvata i osiguranje za dugotrajnu negu (zavarovanje za dolgotrajno oskrbo) kad su ispunjeni uslovi. Za već osigurano dete koje navrši 18 godina ZZZS po službenoj dužnosti proverava i uređuje ovaj upis kada su uslovi ispunjeni.",
+                "type": "actions",
+                "items": [
+                  "U Opombe možeš dodati potrebno objašnjenje. U Datum izpolnitve prijave upiši datum popunjavanja. Nosilac potpisuje oba dela u Podpis nosilca zavarovanja. Polja Potrditev prejema prijave i Potrditev vpisa v evidenco popunjava ZZZS.",
+                  "Obrazac obuhvata i osiguranje za dugotrajnu negu (zavarovanje za dolgotrajno oskrbo) kad su ispunjeni uslovi. Za već osigurano dete koje navrši 18 godina ZZZS po službenoj dužnosti proverava i uređuje ovaj upis kada su uslovi ispunjeni."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "Who fills in the form?",
+                "markdown": "- Download the M-DČ PDF and save it to your computer before filling it in. The insurance holder completes both pages, Prijava (application) and Potrdilo o prijavi (confirmation of enrolment). A single form can cover up to two family members.\n- 1 EMŠO, 2 Priimek and 3 Ime refer to the insurance holder. Enter their Slovenian personal identification number, surname and given name.\n- 4 EMŠO is the family member''s Slovenian personal identification number. For basis 098 or 109, if the family member does not have an EMŠO, enter their date of birth in DDMMYYYY format.\n- Fill in 5 Državljanstvo only if the family member is not a Slovenian citizen. Enter the three-digit country code from the SURS classification or 999 for a stateless person. In 6 Priimek and 7 Ime, enter the family member''s surname and given name.\n- For 8 Vrsta dogodka, enter 1 for registration. Leave 9 Vzrok odjave (reason for deregistration) blank.\n- 10 Datum dogodka is the start date of insurance. For a newborn, enter the date of birth. For an eligible spouse transferring from previous insurance, the instructions give the first day after the previous cover ends. If the date is unclear, check with ZZZS.",
+                "type": "actions",
+                "items": [
+                  "Download the M-DČ PDF and save it to your computer before filling it in. The insurance holder completes both pages, Prijava (application) and Potrdilo o prijavi (confirmation of enrolment). A single form can cover up to two family members.",
+                  "1 EMŠO, 2 Priimek and 3 Ime refer to the insurance holder. Enter their Slovenian personal identification number, surname and given name.",
+                  "4 EMŠO is the family member''s Slovenian personal identification number. For basis 098 or 109, if the family member does not have an EMŠO, enter their date of birth in DDMMYYYY format.",
+                  "Fill in 5 Državljanstvo only if the family member is not a Slovenian citizen. Enter the three-digit country code from the SURS classification or 999 for a stateless person. In 6 Priimek and 7 Ime, enter the family member''s surname and given name.",
+                  "For 8 Vrsta dogodka, enter 1 for registration. Leave 9 Vzrok odjave (reason for deregistration) blank.",
+                  "10 Datum dogodka is the start date of insurance. For a newborn, enter the date of birth. For an eligible spouse transferring from previous insurance, the instructions give the first day after the previous cover ends. If the date is unclear, check with ZZZS."
+                ]
+              },
+              {
+                "title": "How do you choose the codes and enter a foreign address?",
+                "markdown": "- 11 Podlaga za zavarovanje. Code 077 usually applies to a family member who lives in Slovenia and meets the conditions. Code 098 applies in eligible cases under the agreements with Bosnia and Herzegovina, Montenegro, North Macedonia and Serbia. Code 109 applies in eligible cases involving the EU, EEA or Switzerland.\n- For example, a spouse from Serbia living in Slovenia who meets the conditions usually enrols on basis 077. For a spouse living in Serbia, check whether they qualify for 098. If the member lives in Croatia, confirm the code with ZZZS, as its sources differ.\n- For 12 Sorodstvo, enter 1 for a spouse or partner in an eligible category or 2 for a child who is an immediate family member. Special codes are 3 for a parent, 4 for a child in the extended family, 5 for a child with a disability in the immediate family and 6 for a child with a disability in the extended family. Only 1, 2 and 5 are allowed under 098.\n- Leave 13 Potrdilo o šolanju do blank for a regular child enrolment, as shown in the ZZZS instructions. Attach the certificate of education abroad when required.\n- For 098 or 109, complete Stalno prebivališče v tujini (permanent residence abroad). For 14 Naselje, ulica, hišna številka, enter the locality, street and house number. For 15 Številka in kraj pošte, enter the postcode and postal town. For 16 Država, enter the three-digit country code. If both members have the same foreign address, enter it for the first member only.",
+                "type": "actions",
+                "items": [
+                  "11 Podlaga za zavarovanje. Code 077 usually applies to a family member who lives in Slovenia and meets the conditions. Code 098 applies in eligible cases under the agreements with Bosnia and Herzegovina, Montenegro, North Macedonia and Serbia. Code 109 applies in eligible cases involving the EU, EEA or Switzerland.",
+                  "For example, a spouse from Serbia living in Slovenia who meets the conditions usually enrols on basis 077. For a spouse living in Serbia, check whether they qualify for 098. If the member lives in Croatia, confirm the code with ZZZS, as its sources differ.",
+                  "For 12 Sorodstvo, enter 1 for a spouse or partner in an eligible category or 2 for a child who is an immediate family member. Special codes are 3 for a parent, 4 for a child in the extended family, 5 for a child with a disability in the immediate family and 6 for a child with a disability in the extended family. Only 1, 2 and 5 are allowed under 098.",
+                  "Leave 13 Potrdilo o šolanju do blank for a regular child enrolment, as shown in the ZZZS instructions. Attach the certificate of education abroad when required.",
+                  "For 098 or 109, complete Stalno prebivališče v tujini (permanent residence abroad). For 14 Naselje, ulica, hišna številka, enter the locality, street and house number. For 15 Številka in kraj pošte, enter the postcode and postal town. For 16 Država, enter the three-digit country code. If both members have the same foreign address, enter it for the first member only."
+                ]
+              },
+              {
+                "title": "What do you fill in at the end?",
+                "markdown": "- Use Opombe for additional information. Enter the date you filled out the form in Datum izpolnitve prijave. The insurance holder signs both parts in Podpis nosilca zavarovanja. ZZZS completes Potrditev prejema prijave and Potrditev vpisa v evidenco.\n- The form also covers long-term care insurance (zavarovanje za dolgotrajno oskrbo) when the conditions are met. When an already insured child turns 18, ZZZS checks eligibility and enrols them on its own initiative if they qualify.",
+                "type": "actions",
+                "items": [
+                  "Use Opombe for additional information. Enter the date you filled out the form in Datum izpolnitve prijave. The insurance holder signs both parts in Podpis nosilca zavarovanja. ZZZS completes Potrditev prejema prijave and Potrditev vpisa v evidenco.",
+                  "The form also covers long-term care insurance (zavarovanje za dolgotrajno oskrbo) when the conditions are met. When an already insured child turns 18, ZZZS checks eligibility and enrols them on its own initiative if they qualify."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kdo izpolni obrazec?",
+                "markdown": "- Prenesi PDF M-DČ in ga pred izpolnjevanjem shrani na računalnik. Nosilec izpolni obe strani, Prijava in Potrdilo o prijavi. Na enem obrazcu lahko prijaviš največ dva družinska člana.\n- 1 EMŠO, 2 Priimek in 3 Ime se nanašajo na nosilca zavarovanja. Vpiši njegov EMŠO, priimek in ime.\n- 4 EMŠO je enotna matična številka družinskega člana. Pri podlagi 098 ali 109 vpiši datum rojstva v obliki DDMMLLLL, če članu EMŠO še ni dodeljen.\n- 5 Državljanstvo izpolni samo, če član ni slovenski državljan. Vpiši trimestno šifro države iz šifranta SURS ali 999 za osebo brez državljanstva. V 6 Priimek in 7 Ime vpiši priimek in ime člana.\n- Pri 8 Vrsta dogodka vpiši šifro 1 za prijavo. Rubriko 9 Vzrok odjave pusti prazno.\n- 10 Datum dogodka je datum začetka zavarovanja. Za novorojenčka vpiši datum rojstva. Če zakonec izpolnjuje pogoje in prehaja iz prejšnjega zavarovanja, navodilo določa prvi dan po prenehanju prejšnjega zavarovanja. Če datum ni jasen, ga preveri pri ZZZS.",
+                "type": "actions",
+                "items": [
+                  "Prenesi PDF M-DČ in ga pred izpolnjevanjem shrani na računalnik. Nosilec izpolni obe strani, Prijava in Potrdilo o prijavi. Na enem obrazcu lahko prijaviš največ dva družinska člana.",
+                  "1 EMŠO, 2 Priimek in 3 Ime se nanašajo na nosilca zavarovanja. Vpiši njegov EMŠO, priimek in ime.",
+                  "4 EMŠO je enotna matična številka družinskega člana. Pri podlagi 098 ali 109 vpiši datum rojstva v obliki DDMMLLLL, če članu EMŠO še ni dodeljen.",
+                  "5 Državljanstvo izpolni samo, če član ni slovenski državljan. Vpiši trimestno šifro države iz šifranta SURS ali 999 za osebo brez državljanstva. V 6 Priimek in 7 Ime vpiši priimek in ime člana.",
+                  "Pri 8 Vrsta dogodka vpiši šifro 1 za prijavo. Rubriko 9 Vzrok odjave pusti prazno.",
+                  "10 Datum dogodka je datum začetka zavarovanja. Za novorojenčka vpiši datum rojstva. Če zakonec izpolnjuje pogoje in prehaja iz prejšnjega zavarovanja, navodilo določa prvi dan po prenehanju prejšnjega zavarovanja. Če datum ni jasen, ga preveri pri ZZZS."
+                ]
+              },
+              {
+                "title": "Kako izbereš šifre in kdaj vpišeš naslov v tujini?",
+                "markdown": "- 11 Podlaga za zavarovanje. Šifra 077 se običajno uporablja za člana, ki živi v Sloveniji in izpolnjuje pogoje. Za BiH, Črno goro, Severno Makedonijo in Srbijo se šifra 098 uporablja v ustreznih primerih po sporazumu. Šifra 109 velja za ustrezne primere v EU, EGP in Švici.\n- Primer. Zakonec iz Srbije, ki živi v Sloveniji in izpolnjuje pogoje, se običajno prijavi po podlagi 077. Za zakonca, ki živi v Srbiji, preveri pogoje za 098. Če član živi na Hrvaškem, šifro preveri pri ZZZS, saj se njihovi viri razlikujejo.\n- Pri 12 Sorodstvo vpiši 1 za zakonca ali partnerja v ustrezni kategoriji oziroma 2 za otroka kot ožjega družinskega člana. Posebne šifre so 3 za starša, 4 za otroka kot širšega člana, 5 za otroka z invalidnostjo kot ožjega in 6 za otroka z invalidnostjo kot širšega člana. Pri 098 so dovoljene samo 1, 2 in 5.\n- Rubriko 13 Potrdilo o šolanju do pri običajni prijavi otroka po navodilu ZZZS pusti prazno. Po potrebi priloži potrdilo o šolanju v tujini.\n- Za 098 ali 109 izpolni Stalno prebivališče v tujini. V 14 Naselje, ulica, hišna številka vpiši naselje, ulico in hišno številko. V 15 Številka in kraj pošte vpiši poštno številko in kraj, v 16 Država pa trimestno šifro države prebivališča. Če imata oba člana isti naslov v tujini, zadostuje vpis pri prvem.",
+                "type": "actions",
+                "items": [
+                  "11 Podlaga za zavarovanje. Šifra 077 se običajno uporablja za člana, ki živi v Sloveniji in izpolnjuje pogoje. Za BiH, Črno goro, Severno Makedonijo in Srbijo se šifra 098 uporablja v ustreznih primerih po sporazumu. Šifra 109 velja za ustrezne primere v EU, EGP in Švici.",
+                  "Primer. Zakonec iz Srbije, ki živi v Sloveniji in izpolnjuje pogoje, se običajno prijavi po podlagi 077. Za zakonca, ki živi v Srbiji, preveri pogoje za 098. Če član živi na Hrvaškem, šifro preveri pri ZZZS, saj se njihovi viri razlikujejo.",
+                  "Pri 12 Sorodstvo vpiši 1 za zakonca ali partnerja v ustrezni kategoriji oziroma 2 za otroka kot ožjega družinskega člana. Posebne šifre so 3 za starša, 4 za otroka kot širšega člana, 5 za otroka z invalidnostjo kot ožjega in 6 za otroka z invalidnostjo kot širšega člana. Pri 098 so dovoljene samo 1, 2 in 5.",
+                  "Rubriko 13 Potrdilo o šolanju do pri običajni prijavi otroka po navodilu ZZZS pusti prazno. Po potrebi priloži potrdilo o šolanju v tujini.",
+                  "Za 098 ali 109 izpolni Stalno prebivališče v tujini. V 14 Naselje, ulica, hišna številka vpiši naselje, ulico in hišno številko. V 15 Številka in kraj pošte vpiši poštno številko in kraj, v 16 Država pa trimestno šifro države prebivališča. Če imata oba člana isti naslov v tujini, zadostuje vpis pri prvem."
+                ]
+              },
+              {
+                "title": "Kaj izpolniš na koncu?",
+                "markdown": "- V Opombe lahko dodaš pojasnilo. V Datum izpolnitve prijave vpiši datum izpolnitve. Nosilec oba dela podpiše v polju Podpis nosilca zavarovanja. Polji Potrditev prejema prijave in Potrditev vpisa v evidenco izpolni ZZZS.\n- Obrazec vključuje tudi zavarovanje za dolgotrajno oskrbo, kadar so izpolnjeni pogoji. Pri že zavarovanem otroku, ki dopolni 18 let, ZZZS po uradni dolžnosti preveri pogoje in uredi vpis, če so izpolnjeni.",
+                "type": "actions",
+                "items": [
+                  "V Opombe lahko dodaš pojasnilo. V Datum izpolnitve prijave vpiši datum izpolnitve. Nosilec oba dela podpiše v polju Podpis nosilca zavarovanja. Polji Potrditev prejema prijave in Potrditev vpisa v evidenco izpolni ZZZS.",
+                  "Obrazec vključuje tudi zavarovanje za dolgotrajno oskrbo, kadar so izpolnjeni pogoji. Pri že zavarovanem otroku, ki dopolni 18 let, ZZZS po uradni dolžnosti preveri pogoje in uredi vpis, če so izpolnjeni."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## Who fills in the form?\n\n- Download the M-DČ PDF and save it to your computer before filling it in. The insurance holder completes both pages, Prijava (application) and Potrdilo o prijavi (confirmation of enrolment). A single form can cover up to two family members.\n- 1 EMŠO, 2 Priimek and 3 Ime refer to the insurance holder. Enter their Slovenian personal identification number, surname and given name.\n- 4 EMŠO is the family member''s Slovenian personal identification number. For basis 098 or 109, if the family member does not have an EMŠO, enter their date of birth in DDMMYYYY format.\n- Fill in 5 Državljanstvo only if the family member is not a Slovenian citizen. Enter the three-digit country code from the SURS classification or 999 for a stateless person. In 6 Priimek and 7 Ime, enter the family member''s surname and given name.\n- For 8 Vrsta dogodka, enter 1 for registration. Leave 9 Vzrok odjave (reason for deregistration) blank.\n- 10 Datum dogodka is the start date of insurance. For a newborn, enter the date of birth. For an eligible spouse transferring from previous insurance, the instructions give the first day after the previous cover ends. If the date is unclear, check with ZZZS.\n\n## How do you choose the codes and enter a foreign address?\n\n- 11 Podlaga za zavarovanje. Code 077 usually applies to a family member who lives in Slovenia and meets the conditions. Code 098 applies in eligible cases under the agreements with Bosnia and Herzegovina, Montenegro, North Macedonia and Serbia. Code 109 applies in eligible cases involving the EU, EEA or Switzerland.\n- For example, a spouse from Serbia living in Slovenia who meets the conditions usually enrols on basis 077. For a spouse living in Serbia, check whether they qualify for 098. If the member lives in Croatia, confirm the code with ZZZS, as its sources differ.\n- For 12 Sorodstvo, enter 1 for a spouse or partner in an eligible category or 2 for a child who is an immediate family member. Special codes are 3 for a parent, 4 for a child in the extended family, 5 for a child with a disability in the immediate family and 6 for a child with a disability in the extended family. Only 1, 2 and 5 are allowed under 098.\n- Leave 13 Potrdilo o šolanju do blank for a regular child enrolment, as shown in the ZZZS instructions. Attach the certificate of education abroad when required.\n- For 098 or 109, complete Stalno prebivališče v tujini (permanent residence abroad). For 14 Naselje, ulica, hišna številka, enter the locality, street and house number. For 15 Številka in kraj pošte, enter the postcode and postal town. For 16 Država, enter the three-digit country code. If both members have the same foreign address, enter it for the first member only.\n\n## What do you fill in at the end?\n\n- Use Opombe for additional information. Enter the date you filled out the form in Datum izpolnitve prijave. The insurance holder signs both parts in Podpis nosilca zavarovanja. ZZZS completes Potrditev prejema prijave and Potrditev vpisa v evidenco.\n- The form also covers long-term care insurance (zavarovanje za dolgotrajno oskrbo) when the conditions are met. When an already insured child turns 18, ZZZS checks eligibility and enrols them on its own initiative if they qualify.",
+        "sl": "## Kdo izpolni obrazec?\n\n- Prenesi PDF M-DČ in ga pred izpolnjevanjem shrani na računalnik. Nosilec izpolni obe strani, Prijava in Potrdilo o prijavi. Na enem obrazcu lahko prijaviš največ dva družinska člana.\n- 1 EMŠO, 2 Priimek in 3 Ime se nanašajo na nosilca zavarovanja. Vpiši njegov EMŠO, priimek in ime.\n- 4 EMŠO je enotna matična številka družinskega člana. Pri podlagi 098 ali 109 vpiši datum rojstva v obliki DDMMLLLL, če članu EMŠO še ni dodeljen.\n- 5 Državljanstvo izpolni samo, če član ni slovenski državljan. Vpiši trimestno šifro države iz šifranta SURS ali 999 za osebo brez državljanstva. V 6 Priimek in 7 Ime vpiši priimek in ime člana.\n- Pri 8 Vrsta dogodka vpiši šifro 1 za prijavo. Rubriko 9 Vzrok odjave pusti prazno.\n- 10 Datum dogodka je datum začetka zavarovanja. Za novorojenčka vpiši datum rojstva. Če zakonec izpolnjuje pogoje in prehaja iz prejšnjega zavarovanja, navodilo določa prvi dan po prenehanju prejšnjega zavarovanja. Če datum ni jasen, ga preveri pri ZZZS.\n\n## Kako izbereš šifre in kdaj vpišeš naslov v tujini?\n\n- 11 Podlaga za zavarovanje. Šifra 077 se običajno uporablja za člana, ki živi v Sloveniji in izpolnjuje pogoje. Za BiH, Črno goro, Severno Makedonijo in Srbijo se šifra 098 uporablja v ustreznih primerih po sporazumu. Šifra 109 velja za ustrezne primere v EU, EGP in Švici.\n- Primer. Zakonec iz Srbije, ki živi v Sloveniji in izpolnjuje pogoje, se običajno prijavi po podlagi 077. Za zakonca, ki živi v Srbiji, preveri pogoje za 098. Če član živi na Hrvaškem, šifro preveri pri ZZZS, saj se njihovi viri razlikujejo.\n- Pri 12 Sorodstvo vpiši 1 za zakonca ali partnerja v ustrezni kategoriji oziroma 2 za otroka kot ožjega družinskega člana. Posebne šifre so 3 za starša, 4 za otroka kot širšega člana, 5 za otroka z invalidnostjo kot ožjega in 6 za otroka z invalidnostjo kot širšega člana. Pri 098 so dovoljene samo 1, 2 in 5.\n- Rubriko 13 Potrdilo o šolanju do pri običajni prijavi otroka po navodilu ZZZS pusti prazno. Po potrebi priloži potrdilo o šolanju v tujini.\n- Za 098 ali 109 izpolni Stalno prebivališče v tujini. V 14 Naselje, ulica, hišna številka vpiši naselje, ulico in hišno številko. V 15 Številka in kraj pošte vpiši poštno številko in kraj, v 16 Država pa trimestno šifro države prebivališča. Če imata oba člana isti naslov v tujini, zadostuje vpis pri prvem.\n\n## Kaj izpolniš na koncu?\n\n- V Opombe lahko dodaš pojasnilo. V Datum izpolnitve prijave vpiši datum izpolnitve. Nosilec oba dela podpiše v polju Podpis nosilca zavarovanja. Polji Potrditev prejema prijave in Potrditev vpisa v evidenco izpolni ZZZS.\n- Obrazec vključuje tudi zavarovanje za dolgotrajno oskrbo, kadar so izpolnjeni pogoji. Pri že zavarovanem otroku, ki dopolni 18 let, ZZZS po uradni dolžnosti preveri pogoje in uredi vpis, če so izpolnjeni."
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "2199982d-91cf-597d-9336-17a9e29e3f70",
+      "vrstni_red": 4,
+      "naziv": {
+        "sr": "Predaj prijavu ZZZS-u",
+        "en": "Submit the application to ZZZS",
+        "sl": "Oddaj prijavo ZZZS"
+      },
+      "opis": {
+        "sr": "## Kada da predaš prijavu?\n\n- Predaj prijavu u roku od osam dana od nastanka uslova za osiguranje. Novorođenče prijavi što pre, najkasnije do navršenih 60 dana života.\n\n## Kako da predaš prijavu?\n\n- Podnesi oba dela M-DČ i primenljive priloge lično ili poštom regionalnoj jedinici (območna enota) ili ispostavi ZZZS-a. Na papiru nosilac svojeručno potpisuje oba dela. Član porodice potpisuje svoju izjavu, a izjavu o vanbračnoj zajednici potpisuju oba partnera.\n- Za predaju mejlom prvo potpiši PDF kvalifikovanim digitalnim potpisom. Svaki potpisnik potpisuje dokument za koji je odgovoran svojim kvalifikovanim digitalnim sertifikatom. Pošalji potpisane fajlove i priloge na zvaničnu adresu odabrane jedinice ili ispostave.\n- Možeš dodati broj telefona za kontakt ako ZZZS-u zatreba dopuna.",
+        "_meta": {
+          "slug": "submit-family-insurance",
+          "summary": {
+            "sr": "Predaj potpisana oba dela M-DČ i potrebne priloge regionalnoj jedinici ili ispostavi ZZZS-a.",
+            "en": "Submit both signed parts of form M-DČ and the applicable supporting documents to a ZZZS regional unit or branch.",
+            "sl": "Podpisana dela M-DČ in ustrezne priloge oddaj območni enoti ali izpostavi ZZZS."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "ZZZS – Navodilo za izpolnjevanje obrazca M-DČ",
+              "url": "https://www.zzzs.si/fileadmin/user_upload/dokumenti/zavezanec/navodila/navodilo_za_izpolnjevanje_obrazca_m-dc_maj2024_01.pdf"
+            },
+            {
+              "title": "ZZZS – Družinski člani",
+              "url": "https://zavarovanec.zzzs.si/vkljucitev-v-obvezno-zdravstveno-zavarovanje-in-pridobitev-kartice-zdravstvenega-zavarovanja/kategorije-zavarovanih-oseb/druzinski-clani/"
+            },
+            {
+              "title": "ZZZS – Navodilo za podpis s kvalificiranim digitalnim potrdilom",
+              "url": "https://zavarovanec.zzzs.si/fileadmin/user_upload/dokumenti/zavezanec/navodila/navodilo_za_podpis_s_kvalificiranim_digitalnim_potrdilom_i.pdf"
+            },
+            {
+              "title": "ZZZS – Kontaktni center in enote",
+              "url": "https://www.zzzs.si/kontaktni-center-zzzs/"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Kada da predaš prijavu?",
+                "markdown": "- Predaj prijavu u roku od osam dana od nastanka uslova za osiguranje. Novorođenče prijavi što pre, najkasnije do navršenih 60 dana života.",
+                "type": "deadline",
+                "items": [
+                  "Predaj prijavu u roku od osam dana od nastanka uslova za osiguranje. Novorođenče prijavi što pre, najkasnije do navršenih 60 dana života."
+                ]
+              },
+              {
+                "title": "Kako da predaš prijavu?",
+                "markdown": "- Podnesi oba dela M-DČ i primenljive priloge lično ili poštom regionalnoj jedinici (območna enota) ili ispostavi ZZZS-a. Na papiru nosilac svojeručno potpisuje oba dela. Član porodice potpisuje svoju izjavu, a izjavu o vanbračnoj zajednici potpisuju oba partnera.\n- Za predaju mejlom prvo potpiši PDF kvalifikovanim digitalnim potpisom. Svaki potpisnik potpisuje dokument za koji je odgovoran svojim kvalifikovanim digitalnim sertifikatom. Pošalji potpisane fajlove i priloge na zvaničnu adresu odabrane jedinice ili ispostave.\n- Možeš dodati broj telefona za kontakt ako ZZZS-u zatreba dopuna.",
+                "type": "location",
+                "items": [
+                  "Podnesi oba dela M-DČ i primenljive priloge lično ili poštom regionalnoj jedinici (območna enota) ili ispostavi ZZZS-a. Na papiru nosilac svojeručno potpisuje oba dela. Član porodice potpisuje svoju izjavu, a izjavu o vanbračnoj zajednici potpisuju oba partnera.",
+                  "Za predaju mejlom prvo potpiši PDF kvalifikovanim digitalnim potpisom. Svaki potpisnik potpisuje dokument za koji je odgovoran svojim kvalifikovanim digitalnim sertifikatom. Pošalji potpisane fajlove i priloge na zvaničnu adresu odabrane jedinice ili ispostave.",
+                  "Možeš dodati broj telefona za kontakt ako ZZZS-u zatreba dopuna."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "When should you apply?",
+                "markdown": "- Apply within eight days of meeting the conditions for insurance. Register a newborn as soon as possible and no later than 60 days after birth.",
+                "type": "deadline",
+                "items": [
+                  "Apply within eight days of meeting the conditions for insurance. Register a newborn as soon as possible and no later than 60 days after birth."
+                ]
+              },
+              {
+                "title": "How do you submit the application?",
+                "markdown": "- Submit both parts of M-DČ and the applicable attachments in person or by post to a ZZZS regional unit (območna enota) or branch (izpostava). The insurance holder signs both paper pages by hand. The family member signs their own declaration, and both partners sign the unmarried partnership declaration.\n- To submit by email, sign the PDF with a qualified digital signature. Each signatory uses their own qualified digital certificate to sign the document they are responsible for. Email the signed files and attachments to the official address of the chosen unit or branch.\n- Optionally include a phone number in case ZZZS needs further information.",
+                "type": "location",
+                "items": [
+                  "Submit both parts of M-DČ and the applicable attachments in person or by post to a ZZZS regional unit (območna enota) or branch (izpostava). The insurance holder signs both paper pages by hand. The family member signs their own declaration, and both partners sign the unmarried partnership declaration.",
+                  "To submit by email, sign the PDF with a qualified digital signature. Each signatory uses their own qualified digital certificate to sign the document they are responsible for. Email the signed files and attachments to the official address of the chosen unit or branch.",
+                  "Optionally include a phone number in case ZZZS needs further information."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kdaj oddaš prijavo?",
+                "markdown": "- Prijavo oddaj v osmih dneh od nastanka pogojev za zavarovanje. Novorojenčka prijavi čim prej, najpozneje do starosti 60 dni.",
+                "type": "deadline",
+                "items": [
+                  "Prijavo oddaj v osmih dneh od nastanka pogojev za zavarovanje. Novorojenčka prijavi čim prej, najpozneje do starosti 60 dni."
+                ]
+              },
+              {
+                "title": "Kako oddaš prijavo?",
+                "markdown": "- Oba dela M-DČ in potrebne priloge oddaj osebno ali po pošti na območni enoti ali izpostavi ZZZS. Nosilec oba dela na papirju lastnoročno podpiše. Družinski član podpiše svojo izjavo, izjavo o zunajzakonski skupnosti pa podpišeta oba partnerja.\n- Za oddajo po e-pošti PDF podpiši s kvalificiranim digitalnim podpisom. Vsak podpisnik svoj dokument podpiše s svojim kvalificiranim digitalnim potrdilom. Podpisane datoteke in priloge pošlji na uradni naslov izbrane območne enote ali izpostave.\n- Dodaš lahko telefonsko številko za primer, da ZZZS potrebuje dopolnitev.",
+                "type": "location",
+                "items": [
+                  "Oba dela M-DČ in potrebne priloge oddaj osebno ali po pošti na območni enoti ali izpostavi ZZZS. Nosilec oba dela na papirju lastnoročno podpiše. Družinski član podpiše svojo izjavo, izjavo o zunajzakonski skupnosti pa podpišeta oba partnerja.",
+                  "Za oddajo po e-pošti PDF podpiši s kvalificiranim digitalnim podpisom. Vsak podpisnik svoj dokument podpiše s svojim kvalificiranim digitalnim potrdilom. Podpisane datoteke in priloge pošlji na uradni naslov izbrane območne enote ali izpostave.",
+                  "Dodaš lahko telefonsko številko za primer, da ZZZS potrebuje dopolnitev."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## When should you apply?\n\n- Apply within eight days of meeting the conditions for insurance. Register a newborn as soon as possible and no later than 60 days after birth.\n\n## How do you submit the application?\n\n- Submit both parts of M-DČ and the applicable attachments in person or by post to a ZZZS regional unit (območna enota) or branch (izpostava). The insurance holder signs both paper pages by hand. The family member signs their own declaration, and both partners sign the unmarried partnership declaration.\n- To submit by email, sign the PDF with a qualified digital signature. Each signatory uses their own qualified digital certificate to sign the document they are responsible for. Email the signed files and attachments to the official address of the chosen unit or branch.\n- Optionally include a phone number in case ZZZS needs further information.",
+        "sl": "## Kdaj oddaš prijavo?\n\n- Prijavo oddaj v osmih dneh od nastanka pogojev za zavarovanje. Novorojenčka prijavi čim prej, najpozneje do starosti 60 dni.\n\n## Kako oddaš prijavo?\n\n- Oba dela M-DČ in potrebne priloge oddaj osebno ali po pošti na območni enoti ali izpostavi ZZZS. Nosilec oba dela na papirju lastnoročno podpiše. Družinski član podpiše svojo izjavo, izjavo o zunajzakonski skupnosti pa podpišeta oba partnerja.\n- Za oddajo po e-pošti PDF podpiši s kvalificiranim digitalnim podpisom. Vsak podpisnik svoj dokument podpiše s svojim kvalificiranim digitalnim potrdilom. Podpisane datoteke in priloge pošlji na uradni naslov izbrane območne enote ali izpostave.\n- Dodaš lahko telefonsko številko za primer, da ZZZS potrebuje dopolnitev."
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "a1f9215b-458e-53c5-9612-b35924c288e4",
+      "vrstni_red": 5,
+      "naziv": {
+        "sr": "Sačekaj potvrdu i proveri osiguranje",
+        "en": "Wait for confirmation and check insurance status",
+        "sl": "Počakaj na potrdilo in preveri zavarovanje"
+      },
+      "opis": {
+        "sr": "## Šta dobijaš posle prijave?\n\n- ZZZS zadržava deo Prijava, a nosiocu poštom vraća potvrdu o uređenoj prijavi. Proveri podatke člana i datum upisa na potvrdi.\n- Pomoću ZZZS broja prijavljenog člana proveri status na stranici Status zavarovanja. Ako broj ili potvrda još nisu dostupni, pitaj jedinicu ZZZS-a koja obrađuje prijavu.\n\n## Da li se plaća doprinos?\n\n- Za osiguranog supružnika ili partnera ZZZS po pravilu šalje mesečni nalog za obavezni zdravstveni doprinos (OZP). Deca osigurana kao članovi porodice oslobođena su OZP-a. Proveri sa ZZZS-om šta važi za tvoj slučaj i aktuelni iznos ako si obveznik.\n\n## Šta ako se okolnosti promene?\n\n- Nosilac prijavljuje promenu ili odjavu ZZZS-u u roku od osam dana od promene podatka ili prestanka uslova. To je važno, na primer, ako član stekne prvenstveni osnov preko zaposlenja ili prestane da ispunjava uslove kao član porodice.",
+        "_meta": {
+          "slug": "verify-family-insurance",
+          "summary": {
+            "sr": "Proveri potvrdu i status osiguranja prijavljenog člana, pa prijavi promenu ako se okolnosti izmene.",
+            "en": "Check the confirmation and the family member''s insurance status. Report changes if the circumstances change.",
+            "sl": "Preveri potrdilo in status prijavljenega družinskega člana. Če se okoliščine spremenijo, sporoči spremembo."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "ZZZS – Družinski člani",
+              "url": "https://zavarovanec.zzzs.si/vkljucitev-v-obvezno-zdravstveno-zavarovanje-in-pridobitev-kartice-zdravstvenega-zavarovanja/kategorije-zavarovanih-oseb/druzinski-clani/"
+            },
+            {
+              "title": "ZZZS – Navodilo za izpolnjevanje obrazca M-DČ",
+              "url": "https://www.zzzs.si/fileadmin/user_upload/dokumenti/zavezanec/navodila/navodilo_za_izpolnjevanje_obrazca_m-dc_maj2024_01.pdf"
+            },
+            {
+              "title": "ZZZS – Status zavarovanja",
+              "url": "https://zavarovanec.zzzs.si/e-storitve-zzzs/status-zavarovanja/"
+            },
+            {
+              "title": "ZZZS – Obvezni zdravstveni prispevek (OZP)",
+              "url": "https://zavezanec.zzzs.si/prispevki-za-obvezno-zdravstveno-zavarovanje/obvezni-zdravstveni-prispevek/"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "mdc-enrolment-confirmation",
+              "roles": [
+                "dobijate"
+              ],
+              "requirement": "required",
+              "condition": null
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Šta dobijaš posle prijave?",
+                "markdown": "- ZZZS zadržava deo Prijava, a nosiocu poštom vraća potvrdu o uređenoj prijavi. Proveri podatke člana i datum upisa na potvrdi.\n- Pomoću ZZZS broja prijavljenog člana proveri status na stranici Status zavarovanja. Ako broj ili potvrda još nisu dostupni, pitaj jedinicu ZZZS-a koja obrađuje prijavu.",
+                "type": "result",
+                "items": [
+                  "ZZZS zadržava deo Prijava, a nosiocu poštom vraća potvrdu o uređenoj prijavi. Proveri podatke člana i datum upisa na potvrdi.",
+                  "Pomoću ZZZS broja prijavljenog člana proveri status na stranici Status zavarovanja. Ako broj ili potvrda još nisu dostupni, pitaj jedinicu ZZZS-a koja obrađuje prijavu."
+                ]
+              },
+              {
+                "title": "Da li se plaća doprinos?",
+                "markdown": "- Za osiguranog supružnika ili partnera ZZZS po pravilu šalje mesečni nalog za obavezni zdravstveni doprinos (OZP). Deca osigurana kao članovi porodice oslobođena su OZP-a. Proveri sa ZZZS-om šta važi za tvoj slučaj i aktuelni iznos ako si obveznik.",
+                "type": "fees",
+                "items": [
+                  "Za osiguranog supružnika ili partnera ZZZS po pravilu šalje mesečni nalog za obavezni zdravstveni doprinos (OZP). Deca osigurana kao članovi porodice oslobođena su OZP-a. Proveri sa ZZZS-om šta važi za tvoj slučaj i aktuelni iznos ako si obveznik."
+                ]
+              },
+              {
+                "title": "Šta ako se okolnosti promene?",
+                "markdown": "- Nosilac prijavljuje promenu ili odjavu ZZZS-u u roku od osam dana od promene podatka ili prestanka uslova. To je važno, na primer, ako član stekne prvenstveni osnov preko zaposlenja ili prestane da ispunjava uslove kao član porodice.",
+                "type": "deadline",
+                "items": [
+                  "Nosilac prijavljuje promenu ili odjavu ZZZS-u u roku od osam dana od promene podatka ili prestanka uslova. To je važno, na primer, ako član stekne prvenstveni osnov preko zaposlenja ili prestane da ispunjava uslove kao član porodice."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "What do you receive after applying?",
+                "markdown": "- ZZZS keeps Prijava and posts confirmation of enrolment to the insurance holder. Check the family member''s details and the enrolment date on the confirmation.\n- Use the registered member''s ZZZS number on the Status zavarovanja page to check their insurance status. If you do not yet have the number or the confirmation, ask the ZZZS unit processing the application.",
+                "type": "result",
+                "items": [
+                  "ZZZS keeps Prijava and posts confirmation of enrolment to the insurance holder. Check the family member''s details and the enrolment date on the confirmation.",
+                  "Use the registered member''s ZZZS number on the Status zavarovanja page to check their insurance status. If you do not yet have the number or the confirmation, ask the ZZZS unit processing the application."
+                ]
+              },
+              {
+                "title": "Is there a contribution to pay?",
+                "markdown": "- ZZZS usually sends the insured spouse or partner a monthly payment slip for the compulsory health contribution (OZP). Children covered as family members are exempt from OZP. Ask ZZZS what applies in your case and check the current amount if you are liable to pay.",
+                "type": "fees",
+                "items": [
+                  "ZZZS usually sends the insured spouse or partner a monthly payment slip for the compulsory health contribution (OZP). Children covered as family members are exempt from OZP. Ask ZZZS what applies in your case and check the current amount if you are liable to pay."
+                ]
+              },
+              {
+                "title": "What if circumstances change?",
+                "markdown": "- The insurance holder reports a change or deregistration to ZZZS within eight days of the change in details or the end of eligibility. For example, report it if the member gains a basis of insurance that takes priority through employment or no longer qualifies as a family member.",
+                "type": "deadline",
+                "items": [
+                  "The insurance holder reports a change or deregistration to ZZZS within eight days of the change in details or the end of eligibility. For example, report it if the member gains a basis of insurance that takes priority through employment or no longer qualifies as a family member."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kaj prejmeš po prijavi?",
+                "markdown": "- ZZZS obdrži Prijava, nosilcu pa po pošti vrne potrdilo o urejeni prijavi. Na potrdilu preveri podatke člana in datum vpisa.\n- Na strani Status zavarovanja preveri status s številko ZZZS prijavljenega člana. Če številke ali potrdila še nimaš, se obrni na enoto ZZZS, ki obravnava prijavo.",
+                "type": "result",
+                "items": [
+                  "ZZZS obdrži Prijava, nosilcu pa po pošti vrne potrdilo o urejeni prijavi. Na potrdilu preveri podatke člana in datum vpisa.",
+                  "Na strani Status zavarovanja preveri status s številko ZZZS prijavljenega člana. Če številke ali potrdila še nimaš, se obrni na enoto ZZZS, ki obravnava prijavo."
+                ]
+              },
+              {
+                "title": "Ali je treba plačati prispevek?",
+                "markdown": "- ZZZS zavarovanemu zakoncu ali partnerju praviloma pošlje mesečni plačilni nalog za obvezni zdravstveni prispevek (OZP). Otroci, zavarovani kot družinski člani, so oproščeni OZP. Pri ZZZS preveri, kaj velja zate, in trenutni znesek, če si zavezanec.",
+                "type": "fees",
+                "items": [
+                  "ZZZS zavarovanemu zakoncu ali partnerju praviloma pošlje mesečni plačilni nalog za obvezni zdravstveni prispevek (OZP). Otroci, zavarovani kot družinski člani, so oproščeni OZP. Pri ZZZS preveri, kaj velja zate, in trenutni znesek, če si zavezanec."
+                ]
+              },
+              {
+                "title": "Kaj storiti ob spremembi okoliščin?",
+                "markdown": "- Nosilec sporoči spremembo ali odjavo ZZZS v osmih dneh od spremembe podatka ali prenehanja pogojev. To velja na primer, če član pridobi prednostno podlago iz zaposlitve ali ne izpolnjuje več pogojev za zavarovanje kot družinski član.",
+                "type": "deadline",
+                "items": [
+                  "Nosilec sporoči spremembo ali odjavo ZZZS v osmih dneh od spremembe podatka ali prenehanja pogojev. To velja na primer, če član pridobi prednostno podlago iz zaposlitve ali ne izpolnjuje več pogojev za zavarovanje kot družinski član."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## What do you receive after applying?\n\n- ZZZS keeps Prijava and posts confirmation of enrolment to the insurance holder. Check the family member''s details and the enrolment date on the confirmation.\n- Use the registered member''s ZZZS number on the Status zavarovanja page to check their insurance status. If you do not yet have the number or the confirmation, ask the ZZZS unit processing the application.\n\n## Is there a contribution to pay?\n\n- ZZZS usually sends the insured spouse or partner a monthly payment slip for the compulsory health contribution (OZP). Children covered as family members are exempt from OZP. Ask ZZZS what applies in your case and check the current amount if you are liable to pay.\n\n## What if circumstances change?\n\n- The insurance holder reports a change or deregistration to ZZZS within eight days of the change in details or the end of eligibility. For example, report it if the member gains a basis of insurance that takes priority through employment or no longer qualifies as a family member.",
+        "sl": "## Kaj prejmeš po prijavi?\n\n- ZZZS obdrži Prijava, nosilcu pa po pošti vrne potrdilo o urejeni prijavi. Na potrdilu preveri podatke člana in datum vpisa.\n- Na strani Status zavarovanja preveri status s številko ZZZS prijavljenega člana. Če številke ali potrdila še nimaš, se obrni na enoto ZZZS, ki obravnava prijavo.\n\n## Ali je treba plačati prispevek?\n\n- ZZZS zavarovanemu zakoncu ali partnerju praviloma pošlje mesečni plačilni nalog za obvezni zdravstveni prispevek (OZP). Otroci, zavarovani kot družinski člani, so oproščeni OZP. Pri ZZZS preveri, kaj velja zate, in trenutni znesek, če si zavezanec.\n\n## Kaj storiti ob spremembi okoliščin?\n\n- Nosilec sporoči spremembo ali odjavo ZZZS v osmih dneh od spremembe podatka ali prenehanja pogojev. To velja na primer, če član pridobi prednostno podlago iz zaposlitve ali ne izpolnjuje več pogojev za zavarovanje kot družinski član."
+      },
+      "ciljna_skupina": "ALL"
+    }
+  ],
+  "institutions": [
+    "zzzs"
+  ]
+}'::jsonb;
+    process_id uuid;
+    step record;
+    doc record;
+    doc_id uuid;
+    link jsonb;
+    document_ids jsonb := '{}';
+    institution_ids jsonb;
+    missing_institution text;
+begin
+    insert into public.postopki as p (koda, naziv, opis, vrstni_red, ciljna_skupina, drzava_koda, aktiven)
+    values (content->>'koda', content->'naziv', content->'opis', (content->>'vrstni_red')::integer,
+            content->>'ciljna_skupina', content->>'drzava_koda', true)
+    on conflict (koda) do update
+        set naziv = p.naziv || excluded.naziv, opis = p.opis || excluded.opis,
+            vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina,
+            drzava_koda = excluded.drzava_koda, aktiven = true
+    returning id into process_id;
+
+    -- Never mix an unrelated demo or a renamed step with an existing user's guide.
+    if exists (
+        select 1 from public.koraki k where k.postopek_id = process_id
+        and not exists (select 1 from jsonb_array_elements(content->'steps') s
+                        where (s->>'id')::uuid = k.id)
+    ) then
+        raise exception 'Unmanaged steps in %. Review existing data before importing.', content->>'koda';
+    end if;
+
+    -- An explicit list manages links only for this guide. Legacy manifests leave them as they are.
+    if content ? 'institutions' then
+        select coalesce(jsonb_object_agg(i.koda, i.id), '{}'::jsonb)
+        into institution_ids
+        from public.ustanove i
+        where (content->'institutions') ? i.koda;
+
+        select code into missing_institution
+        from jsonb_array_elements_text(content->'institutions') as institutions(code)
+        where not (institution_ids ? code)
+        limit 1;
+        if found then
+            raise exception 'Unknown institution % in %. Use a code from public.ustanove.',
+                missing_institution, content->>'koda';
+        end if;
+
+        delete from public.postopek_ustanove
+        where postopek_id = process_id
+          and not exists (
+              select 1 from jsonb_each_text(institution_ids) as i(code, id)
+              where i.id::uuid = ustanova_id
+          );
+        insert into public.postopek_ustanove (postopek_id, ustanova_id, vrstni_red)
+        select process_id, (institution_ids->>code)::uuid, position::smallint
+        from jsonb_array_elements_text(content->'institutions') with ordinality as institutions(code, position)
+        on conflict (postopek_id, ustanova_id) do update set vrstni_red = excluded.vrstni_red;
+    end if;
+
+    -- Resolve old step-scoped UUIDs by slug. New documents have a shared, step-independent UUID.
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := coalesce(
+            (select d.id from public.dokumenti d where d.podroben_opis#>>'{_meta,slug}' = doc.key),
+            (doc.value->>'id')::uuid
+        );
+        document_ids := document_ids || jsonb_build_object(doc.key, doc_id);
+    end loop;
+    if exists (
+        select 1 from public.postopek_dokumenti pd
+        where pd.postopek_id = process_id
+          and not exists (select 1 from jsonb_each_text(document_ids) item where item.value::uuid = pd.dokument_id)
+    ) then
+        raise exception 'Unmanaged documents in %. Review existing links before importing.', content->>'koda';
+    end if;
+
+    -- Clear positions first so checklist items can swap places without a uniqueness conflict.
+    update public.postopek_dokumenti set polozaj_na_seznamu = null where postopek_id = process_id;
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := (document_ids->>doc.key)::uuid;
+        insert into public.dokumenti as d
+            (id, naziv, kratek_opis, podroben_opis, pristojna_ustanova, obrazec_url)
+        values (doc_id, doc.value->'naziv', doc.value->'kratek_opis', doc.value->'podroben_opis',
+                doc.value->'pristojna_ustanova', doc.value->>'obrazec_url')
+        on conflict (id) do update
+            set naziv = d.naziv || excluded.naziv, kratek_opis = d.kratek_opis || excluded.kratek_opis,
+                podroben_opis = d.podroben_opis || excluded.podroben_opis,
+                pristojna_ustanova = d.pristojna_ustanova || excluded.pristojna_ustanova,
+                obrazec_url = excluded.obrazec_url
+            where d.podroben_opis#>>'{_meta,slug}' = doc.key;
+        if not found then
+            raise exception 'Conflicting document ID for %', doc.key;
+        end if;
+        insert into public.postopek_dokumenti (postopek_id, dokument_id, polozaj_na_seznamu)
+        values (process_id, doc_id, (doc.value->>'polozaj_na_seznamu')::smallint)
+        on conflict (postopek_id, dokument_id) do update
+            set polozaj_na_seznamu = excluded.polozaj_na_seznamu;
+    end loop;
+
+    for step in select * from jsonb_to_recordset(content->'steps')
+        as data(id uuid, naziv jsonb, opis jsonb, vrstni_red integer, ciljna_skupina text)
+    loop
+        -- The validated opis contains localized Markdown and one metadata object.
+        insert into public.koraki as k (id, postopek_id, naziv, opis, podroben_opis, vrstni_red, ciljna_skupina)
+        values (step.id, process_id, step.naziv, step.opis, step.opis - '_meta', step.vrstni_red, step.ciljna_skupina)
+        on conflict (id) do update
+            set naziv = k.naziv || excluded.naziv,
+                -- A shallow merge would lose summaries and sections in languages omitted by this import.
+                opis = k.opis || excluded.opis || jsonb_build_object('_meta',
+                    coalesce(k.opis->'_meta', '{}') || (excluded.opis->'_meta') || jsonb_build_object(
+                        'summary', coalesce(k.opis#>'{_meta,summary}', '{}') || (excluded.opis#>'{_meta,summary}'),
+                        'sections', coalesce(k.opis#>'{_meta,sections}', '{}') || (excluded.opis#>'{_meta,sections}')
+                    )),
+                podroben_opis = k.podroben_opis || excluded.podroben_opis,
+                vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina
+            where k.postopek_id = process_id;
+        if not found then
+            raise exception 'Step % belongs to another process', step.id;
+        end if;
+
+        -- Replace only this step's role links, including placeholder roles from the catalog migration.
+        delete from public.korak_dokumenti where postopek_id = process_id and korak_id = step.id;
+        for link in select value from jsonb_array_elements(step.opis#>'{_meta,documents}')
+        loop
+            insert into public.korak_dokumenti (postopek_id, korak_id, dokument_id, vloga, obvezen)
+            select process_id, step.id, (document_ids->>(link->>'slug'))::uuid, role, link->>'requirement' = 'required'
+            from jsonb_array_elements_text(link->'roles') as roles(role);
+        end loop;
+    end loop;
+end
+$import$;
+
 -- Guide: vracilo_davka_nerezidenti
 -- Imports one validated guide atomically. Generated seed data comes from process.json and Markdown.
 -- Used by the AuslenderSI Python importer and local Supabase initialization.

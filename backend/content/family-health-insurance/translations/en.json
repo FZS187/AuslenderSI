@@ -1,0 +1,375 @@
+{
+  "_source": {
+    "title": [
+      "f8e1c4ae0ec73dd5d0da4eb078f60b7f72468b297f8317a3c8dd31acc2139c83"
+    ],
+    "summary": [
+      "91243a755968ed2f7c0351aa827de9b1fef41bd87825b1a10bada06975b05e58"
+    ],
+    "steps/check-family-eligibility/title": [
+      "df62b45e9a6ffc2063fa75c028cc891454a6c078255d649ec4e991012d5bc064"
+    ],
+    "steps/check-family-eligibility/summary": [
+      "9b6fca5ca89c97d302cb7fa0fb897d46fa24fdb70a302dab4257ad125e2bfc0f"
+    ],
+    "steps/check-family-eligibility/markdown": [
+      "0ec0ec0923d98a98121168d67fc36fc39d7cd18489ead71395f0c0d4e4089e91",
+      "52e96c0b1b1c58c35592e1f35de0a9ddf6db4592bb7dd9bbc540bc2fd5edd8e3",
+      "f6bb5717e8e1492462bae16e788484d0ecfbfce02d56dc51488c86b2a965dfaa",
+      "0f1f32fe10a821265c907dcefc46c5e527749b421d52279eb818dbee479f885e",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "3b8c0b0929bd322837c0da8feefafb8e1744760d30b545d7f531d28ba9a5598e",
+      "cc7ae76ba97e863c6ed803af7918cd9734bbdaf8729c1d1ac19627b30b765541",
+      "f033a1b96fa1d9869242f4de3837cd09ca5e8c5fb3af99be739d3bb0d94a35b3",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "d676729a248f85bb1c943dc97d13ab1c472f6ceaafc56e8dace8db38f52bac79",
+      "33ffe5df8a9fee41219e2f8321e2582082168f50706f566f3b7ef41c0d502714"
+    ],
+    "steps/prepare-family-evidence/title": [
+      "946d863a3af369ad83f728ef7425c14102b107ba8fc19be2da5f28041bcaf2dd"
+    ],
+    "steps/prepare-family-evidence/summary": [
+      "17cb8224da5d269dcf77274ce184503b3083a78b3485ab2644f9eda55ed15d25"
+    ],
+    "steps/prepare-family-evidence/markdown": [
+      "f8f73f56788842312446167056c924cfb843500b62c58b649b2ec013671766f4",
+      "a55a70b6a85c3e2d0939dc0e356c618c681eeb8c0c5e0a4e778e119ee0e30815",
+      "058b17df11726490b77d154d15aa15504aba984800c63613023e5cda2ec9fb1d",
+      "7b74cd50395aadbd627c37ce4d97cfa1bbe3bc27f759f6c5c45c55335d42cb9f",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "210fd85cc441fcfbf59a503013f6efaa919c98cdbbccc99ba516de36bc0aad45",
+      "000163d226725a4a3a5d7c6549ef2a572290867a2c842101e2995ab8d67914a5",
+      "6c45305b23f28680b74302b4a35d493da7dc923b3f834079bd7fcd47b29ef239",
+      "d13a18f2942d23f9ababedcafdd104ef93c5039df8933b9abfcfcab0b1cfc50d",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "997979267b2dcfa084bdbeff52504c47df980cad29b8eabcb0bc9bf8da2edb52",
+      "f2498114dba3d819bf1a10c031f2ea80e49a2d271a189b3f3d1929b0f7a7c1af",
+      "d7e50e208ce9f2d52d9d46ff6089cafb3068ab464e6831a983feb31268207c20"
+    ],
+    "steps/prepare-family-evidence/conditions/family-insurance-other-basis": [
+      "a40d7e123cfc347b444f05d44ec0336e9a0816b8accc87cf0d1e3dcf3c5f92fa"
+    ],
+    "steps/prepare-family-evidence/conditions/family-insurance-partnership": [
+      "e992f5c4bce517a0647e6d32afdd1fc46369a2db492e1d59beb5f337996ef556"
+    ],
+    "steps/prepare-family-evidence/conditions/marriage-register-extract": [
+      "43f66c6c0e4776428ab2c8aeb6106737e246c4218aae833d199154d15e1abbde"
+    ],
+    "steps/prepare-family-evidence/conditions/birth-register-extract": [
+      "6ede06b8b5e45ebcedbcdc111a8df7eb5226d66a4aa7017052f36028404c5fd9"
+    ],
+    "steps/prepare-family-evidence/conditions/education-abroad-certificate": [
+      "82a2d75f06e56156ef6be1877c5d863c655d6e8f8a24e577feea687e606b3711"
+    ],
+    "steps/prepare-family-evidence/conditions/court-maintenance-decision": [
+      "93de474450bd65cac09a4a37d8f46ea76ecc81118bd40e5a1469e14206ce2d0c"
+    ],
+    "steps/prepare-family-evidence/conditions/placement-for-adoption-decision": [
+      "5078e6b8a6cdca0fa0e4800f27f18ec8d0e27e5a77ce8b698aaa016a7885ca6b"
+    ],
+    "steps/prepare-family-evidence/conditions/permanent-incapacity-evidence": [
+      "2f18daf9f7e6822d8e3450f105e244677f57096e3d68577ad45e5a153270a971"
+    ],
+    "steps/prepare-family-evidence/conditions/foreign-coverage-evidence": [
+      "3749508f284fca20b5a2818b20f209f144fad7083e999409de82f0815db425b7"
+    ],
+    "steps/complete-mdc-form/title": [
+      "880b382de7f7c3bd97afe7a1f4c88fa28f0adda3ebc0d27731014f3de2036908"
+    ],
+    "steps/complete-mdc-form/summary": [
+      "fea606d55c421746a34078a327f244c649e76c6ac3f9a7d005f208d19e415ba8"
+    ],
+    "steps/complete-mdc-form/markdown": [
+      "698ecac4475408f4d3156abc9952980db82d914b527797465e2bf22cb3e2bbef",
+      "5064b0baac720125ebf7ceda840077dc3e6b66bd29d90d8886b252c24fbaff92",
+      "19307da9c1669821457df87c238be1a8db246a0658c404d60d7b218a0cb45564",
+      "3cbc6bb50b60fba8e0a7e81828a359ff435afcf1434d3c98898af35389bb4019",
+      "1443d92f18f59f4501e1ab7c77996251b4dd8072a52d04094fe63a728a41822f",
+      "e9e12cb20daaaea38a636a6239244b0eb82b8e3a2935fd8b1ef6cb6a4815a751",
+      "9e371c746e60aad17ac178cdd36c1b7d016b3b7e3de3e68d84eeb235c93d605b",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a930d7580286bfb0975b0fd6c6997518017ec9e3a883383915fc4d91916d2912",
+      "511eb9c0421c1c6b40502fec8db32bd77a35d263c6a220f1a823de071b64565b",
+      "2c53d9d2df256a074667a25a43907e26746ef44bf63a8a6cb10e456261e99126",
+      "8ccb41dfd5a2d503cf2212ac14df103c9b194004a598cc0f5b3891c67505c604",
+      "8ec136f830281bc0b615ef801ec8940a0389ce7b9ac87de06ecbef91728a2dd9",
+      "00b7fe0a2606560a35f4d0ed5388fd4f754eba38a3d46db0ad4d8f978d096347",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "8bd0140b8860098ba2604857ad70dcdee1eb193978526721e0b319ebbeada355",
+      "f966d64fab3c94a7da294d033ea7d8e3c7f42e11ea525c205492e9ecffdfc99b",
+      "1187f95862bf602095526f02390debeab9e9404ad09234c0d396ea771ec0a028"
+    ],
+    "steps/submit-family-insurance/title": [
+      "c4c33d003a7a7696894e37baa60c95909c3817a40253e0a1ac49431d086483bd"
+    ],
+    "steps/submit-family-insurance/summary": [
+      "46dd495beeef5a0f30ca537d241c5d713330f10d3b6a4e5f03e2e23d3b65fa63"
+    ],
+    "steps/submit-family-insurance/markdown": [
+      "81a011c1295b9fc467aeca479f944a920c82db18faf8c9909ffc9d5f660b1a66",
+      "da88ecc125f1613d2ef27cbaf5747e27271945c95c142c1c25e558f181caeeab",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "2c75fe6e8df23cae16b2e5fd17346c7f5dec9fef70d700f7f1711f7eecb9bd3c",
+      "fd449d28a2779b159402d6f3d3fc5aeec3016cc4125419ed73a8bceade95d38d",
+      "ce3f0696b5526a9fffc332ea76058898011dc0b1b6e4f7595b3485bf40ceabe0",
+      "95eec081527b92def6e745218370321398a33dd84e37579ab2f07684e66c4b8f"
+    ],
+    "steps/verify-family-insurance/title": [
+      "b1b6c3f187fe0536b0d4d65b17a3a5513beec9e110821918d3b091425e310c55"
+    ],
+    "steps/verify-family-insurance/summary": [
+      "82c845517b5700c09da9df430b50eadeeb71fb4c3b34c9fbc4d0bfa29990761b"
+    ],
+    "steps/verify-family-insurance/markdown": [
+      "a157c0f012daed3eff0d3a86562bb3e1424052c20957b79e4a5bbbaaf5cdbe77",
+      "e5b45704e4b40e81758e922cd165c5f4493f7e212b1967348de49431a2c071a7",
+      "8df5da38336da2c4294c900c9ef248ac723afbd12c2a25b3f11764c37f0230b0",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "2649b30d3f24fc6459f0ead337aa58d6095bc928f6a994fb3124cb6827c4be1d",
+      "aa85c045d45fa564f0edbd2948352ccd41f7360a4d19aea5940b6768c4960963",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "fda4f2570b2a4e21eefdb4be47539f88fef7e45e9f9e7e17d3d26aebcf54d5ba",
+      "2139c8277b9684b49f39ac03f346b674df351830128b9833cccf74446684c061"
+    ],
+    "documents/family-insurance-other-basis/title": [
+      "742ebafda7a6f0bb0412f24e8b4e7a229c10f46daa11568a45a6a758409b4d08"
+    ],
+    "documents/family-insurance-other-basis/summary": [
+      "acc3a8b71a97b3736e8cf37cdfda9f9ec583d598e949b3e930afa2be6e4dd956"
+    ],
+    "documents/family-insurance-other-basis/details": [
+      "522fed5b5de10c115325b6bbd7593e05631547f5b4bf970129e9e5b75c97cc74"
+    ],
+    "documents/family-insurance-other-basis/authority": [
+      "e88ec09e67f6318751c6b8571a6bf0d23affcd7c6272525a2e0afb73b3160498"
+    ],
+    "documents/family-insurance-partnership/title": [
+      "318c90623bdaf0df279a9e37b5edda42984f745afe3a96a0dfd10017afe7cfe7"
+    ],
+    "documents/family-insurance-partnership/summary": [
+      "4c992d30204ecc724516be80be59ddbaabdb02358bc03e0cd4a84affbf5289ef"
+    ],
+    "documents/family-insurance-partnership/details": [
+      "8ccd93d1035cb100ba157ada4d00e1dcd14f62c21c860bf8ff75399c3681596c"
+    ],
+    "documents/family-insurance-partnership/authority": [
+      "c1a00bd4f4908a2e5ac6378ecc90744e8fc35b7ad3a0bb70cedd1984208ac319"
+    ],
+    "documents/marriage-register-extract/title": [
+      "c7aae16ad9af42ac806941f825915e61b6b1c1d53f705b6b069029c157e8fd05"
+    ],
+    "documents/marriage-register-extract/summary": [
+      "7b054dfee49ad0313d33357aef3b046366cfcbae02fc918b34d2a3e1fb3cabf6"
+    ],
+    "documents/marriage-register-extract/details": [
+      "e2d671db3fa0542c27f4cee6de44da3b1aa41fc3379afdb2a736dec832f720b4"
+    ],
+    "documents/marriage-register-extract/authority": [
+      "f87743fe073108492366b9732a65e06ba577c17e3972542732eaf1c180690f7d"
+    ],
+    "documents/birth-register-extract/title": [
+      "3778ab4bdf726029d6915ff23f475c3dbe49ae281ab7ab7ee2b2b885514d9b75"
+    ],
+    "documents/birth-register-extract/summary": [
+      "03c80f6cea6f45937b8c0024a20438dd109173bc15b62e79700552963634d172"
+    ],
+    "documents/birth-register-extract/details": [
+      "20d1e6a45bb6ff5fd82b77a4f5bf8734a3738f4b89c904f4642e99d7549d9d4e"
+    ],
+    "documents/birth-register-extract/authority": [
+      "f87743fe073108492366b9732a65e06ba577c17e3972542732eaf1c180690f7d"
+    ],
+    "documents/education-abroad-certificate/title": [
+      "d938ec9dbb8308da8df59e497d3078682d10e829ccb41b294f3c74bf1c92bccd"
+    ],
+    "documents/education-abroad-certificate/summary": [
+      "e9e7bac281bc5dbd87c03a7c3ef51cfbc00deff23f185b251621d0d02726ec60"
+    ],
+    "documents/education-abroad-certificate/details": [
+      "bba768e5a9521b1bc786386789f8d04091c010224ac1ff602cbe43a71b327020"
+    ],
+    "documents/education-abroad-certificate/authority": [
+      "caf2eda88c6be43f401f8824939111623c5dbf2e7666592dd157a74c3affe647"
+    ],
+    "documents/court-maintenance-decision/title": [
+      "8d50613b18c6d7981b9a40b29b2505189f8c8009eca1b063b24e81f609361736"
+    ],
+    "documents/court-maintenance-decision/summary": [
+      "eb216404246b270bf389096addde5edf7572cddf0f8b23f16cc2f9f5aa3334c8"
+    ],
+    "documents/court-maintenance-decision/details": [
+      "f170b3bdbcf783790bd45975d352d620b217ab025a8f5d8e77274cb6558b6615"
+    ],
+    "documents/court-maintenance-decision/authority": [
+      "60600c715821e0d468e9fb82f7c97551e41fe54f54b131b743090995e1ec90dd"
+    ],
+    "documents/placement-for-adoption-decision/title": [
+      "d6b149a19c4e6703605de0e5a17e6da7819d6409c7829f4c4bd4d0463fc1811f"
+    ],
+    "documents/placement-for-adoption-decision/summary": [
+      "ea924111e1cdb48445f71a5512ee427fabf3a88b7cddce4d123e236323cc9445"
+    ],
+    "documents/placement-for-adoption-decision/details": [
+      "8a13a83129376577166a4557f05ff247dec60d385e856b9a7585968601bab4bd"
+    ],
+    "documents/placement-for-adoption-decision/authority": [
+      "2f7c3b81e69eee2219b98fffa3d3d8acf603ba30b28b461bb6c43b6ee31b3ff9"
+    ],
+    "documents/permanent-incapacity-evidence/title": [
+      "3fce5caa07e44c47be69af23f3b155d69875b2b7b959206f1fc2e1cea5579087"
+    ],
+    "documents/permanent-incapacity-evidence/summary": [
+      "73b1ce56bdc5e1ddf91fa35d39eceb1bda4185eeb4929461aed863cae61346e6"
+    ],
+    "documents/permanent-incapacity-evidence/details": [
+      "00db99bee0bdfe35b350b77e351450db9df24d8ec3ad920ad7059f72475218ac"
+    ],
+    "documents/permanent-incapacity-evidence/authority": [
+      "8e1ae7442379326e753e35456fcb9675eeae26960f2297b3fc8117c47ad230ff"
+    ],
+    "documents/foreign-coverage-evidence/title": [
+      "6c31f7cc0de40496fdaedc0addbad1af9cde31f2fb4272cce1e37d2b363f22d0"
+    ],
+    "documents/foreign-coverage-evidence/summary": [
+      "c05b036078c5bba97ffee1b87c06df82053c203bc4b6c6c750018b70abd86b2e"
+    ],
+    "documents/foreign-coverage-evidence/details": [
+      "9c4e1c12434acd3797249ef2d58a9d6c037d7f0f3f227d7dbd9a9135628f9d22"
+    ],
+    "documents/foreign-coverage-evidence/authority": [
+      "bd868483ed05ea8db53a948211da579c4d3363e53add8f6ac618a098c43dd91d"
+    ],
+    "documents/mdc-family-insurance-form/title": [
+      "9ed1f1a0970e72637509fbd0ac23d5b8fb5da4b658032bd9f866a6fdebc1e474"
+    ],
+    "documents/mdc-family-insurance-form/summary": [
+      "83a82bdddc812462869877a9b8784e1fe5c343ffd77553b38dc18b94f2c38052"
+    ],
+    "documents/mdc-family-insurance-form/details": [
+      "f9d98be8d7ffc56fdcc7cbc5bdca930072656c7c5304a48d2e68e7edd6c38882"
+    ],
+    "documents/mdc-family-insurance-form/authority": [
+      "6da63cee75bc25566643740d28c36dcf9ceb03d6e37bbc9ac5143aba011bfeda"
+    ],
+    "documents/mdc-enrolment-confirmation/title": [
+      "0485878610754c3af54519b521ef5fc615ae41cd13b07101fa22553395733f07"
+    ],
+    "documents/mdc-enrolment-confirmation/summary": [
+      "13e79a570b03ebe128505c934e859905020bea537bdbb7f96aee8c06f0e22496"
+    ],
+    "documents/mdc-enrolment-confirmation/details": [
+      "394a7b2d6dac91b2e0ed6929f82153e7398747e25006acd50c30755e9514e566"
+    ],
+    "documents/mdc-enrolment-confirmation/authority": [
+      "6da63cee75bc25566643740d28c36dcf9ceb03d6e37bbc9ac5143aba011bfeda"
+    ]
+  },
+  "title": "Enrol a family member in compulsory health insurance",
+  "summary": "Check eligibility for cover through a family member, complete form M-DČ and submit it to ZZZS.",
+  "steps": {
+    "check-family-eligibility": {
+      "title": "Check who can be enrolled",
+      "summary": "Check the basis of insurance, family relationship and where the family member lives.",
+      "markdown": "## eligibility | Who submits the application?\n- The insurance holder (nosilec zavarovanja) submits the application. This is the insured person whose compulsory health insurance allows a family member to be covered.\n- You can enrol your spouse, unmarried partner, former spouse or partner receiving court-ordered maintenance from you, or your child. Check whether the family member has a basis for insurance that takes priority, such as employment.\n- For an immediate family member living in Slovenia, ZZZS requires permanent residence or temporary residence valid for at least three more months. Extended family members, such as a stepchild or grandchild, have additional conditions and need permanent residence in Slovenia for enrolment on the domestic basis.\n\n## eligibility | When can a child be insured through a parent?\n- If a child continues education after turning 18, cover on this basis may continue until the end of their education, up to the end of the school or academic year in which they turn 26.\n- If a child became completely and permanently unable to work by age 18 or by the end of regular education, ask ZZZS about the special basis, required evidence and whether the insurance holder needs to support the child financially.\n\n## warning | If the family member lives abroad\n- Before submitting the application, ask ZZZS to confirm the correct basis and evidence given the family member's country of residence and existing insurance. Also check if the member has temporary residence in Slovenia and permanent residence abroad."
+    },
+    "prepare-family-evidence": {
+      "title": "Gather evidence for your family relationship",
+      "summary": "Check which evidence ZZZS can obtain itself and which declarations the family member needs to sign.",
+      "markdown": "## actions | For a spouse or partner\n- The spouse, unmarried partner or former spouse in the applicable category completes and signs Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi, the declaration about other grounds for insurance.\n- Enter Ime in priimek (given name and surname) and EMŠO (Slovenian personal identification number) of the person being enrolled. Telefonska številka and Elektronski naslov are optional. Tick DA or NE for each question. If the form asks for more information after a DA answer, enter the country or basis of the pension or insurance as requested. Enter Datum and sign in Podpis.\n- For an unmarried partnership, both partners complete Izjava o obstoju zunajzakonske skupnosti. Enter each partner's priimek in ime (surname and given name) and datum rojstva (date of birth). Add the Datum and sign in your respective fields. If the marriage is missing from the Slovenian civil register, prepare a marriage register extract. For a former spouse, attach the court decision awarding maintenance.\n\n## actions | For a child\n- Prepare a birth register extract if the birth is missing from the Slovenian civil register.\n- If the child attends school or university abroad after turning 18, attach a certificate for each school or academic year. If the child is already covered and turns 18, submit it within eight days of their birthday. Provide the next certificate before the previous one expires.\n- For a child placed with a family for adoption, attach the decision of the competent authority. If the application rests on permanent incapacity for work, prepare proof of total and permanent incapacity and when it arose. Check whether proof of financial support is required as well.\n\n## warning | What does ZZZS check and when is more evidence needed?\n- ZZZS checks registered residence, Slovenian civil records and schooling in Slovenia through official records when the data is available.\n- For permanent residence abroad, ask ZZZS which proof of insurance or lack of insurance to provide. Before paying to translate or legalise a foreign extract, ask what ZZZS requires for your document.",
+      "conditions": {
+        "family-insurance-other-basis": "Attach for a spouse, unmarried partner or former spouse in the applicable category.",
+        "family-insurance-partnership": "Attach if enrolling an unmarried partner.",
+        "marriage-register-extract": "Attach if the marriage is missing from the Slovenian civil register.",
+        "birth-register-extract": "Attach if the birth is missing from the Slovenian civil register.",
+        "education-abroad-certificate": "Attach each year if the child is in education abroad after turning 18 and remains insured as a family member.",
+        "court-maintenance-decision": "Attach if enrolling a former spouse or partner on the basis of court-ordered maintenance.",
+        "placement-for-adoption-decision": "Attach if enrolling a child placed with the family for adoption.",
+        "permanent-incapacity-evidence": "Attach if enrolling a child under the special rule for complete and permanent incapacity for work.",
+        "foreign-coverage-evidence": "Attach if the member has permanent residence abroad and ZZZS asks for evidence of insurance or lack of insurance."
+      }
+    },
+    "complete-mdc-form": {
+      "title": "Complete both parts of form M-DČ",
+      "summary": "Complete Prijava and Potrdilo o prijavi. Choose the codes for the insurance basis and family relationship.",
+      "markdown": "## actions | Who fills in the form?\n- Download the M-DČ PDF and save it to your computer before filling it in. The insurance holder completes both pages, Prijava (application) and Potrdilo o prijavi (confirmation of enrolment). A single form can cover up to two family members.\n- 1 EMŠO, 2 Priimek and 3 Ime refer to the insurance holder. Enter their Slovenian personal identification number, surname and given name.\n- 4 EMŠO is the family member's Slovenian personal identification number. For basis 098 or 109, if the family member does not have an EMŠO, enter their date of birth in DDMMYYYY format.\n- Fill in 5 Državljanstvo only if the family member is not a Slovenian citizen. Enter the three-digit country code from the SURS classification or 999 for a stateless person. In 6 Priimek and 7 Ime, enter the family member's surname and given name.\n- For 8 Vrsta dogodka, enter 1 for registration. Leave 9 Vzrok odjave (reason for deregistration) blank.\n- 10 Datum dogodka is the start date of insurance. For a newborn, enter the date of birth. For an eligible spouse transferring from previous insurance, the instructions give the first day after the previous cover ends. If the date is unclear, check with ZZZS.\n\n## actions | How do you choose the codes and enter a foreign address?\n- 11 Podlaga za zavarovanje. Code 077 usually applies to a family member who lives in Slovenia and meets the conditions. Code 098 applies in eligible cases under the agreements with Bosnia and Herzegovina, Montenegro, North Macedonia and Serbia. Code 109 applies in eligible cases involving the EU, EEA or Switzerland.\n- For example, a spouse from Serbia living in Slovenia who meets the conditions usually enrols on basis 077. For a spouse living in Serbia, check whether they qualify for 098. If the member lives in Croatia, confirm the code with ZZZS, as its sources differ.\n- For 12 Sorodstvo, enter 1 for a spouse or partner in an eligible category or 2 for a child who is an immediate family member. Special codes are 3 for a parent, 4 for a child in the extended family, 5 for a child with a disability in the immediate family and 6 for a child with a disability in the extended family. Only 1, 2 and 5 are allowed under 098.\n- Leave 13 Potrdilo o šolanju do blank for a regular child enrolment, as shown in the ZZZS instructions. Attach the certificate of education abroad when required.\n- For 098 or 109, complete Stalno prebivališče v tujini (permanent residence abroad). For 14 Naselje, ulica, hišna številka, enter the locality, street and house number. For 15 Številka in kraj pošte, enter the postcode and postal town. For 16 Država, enter the three-digit country code. If both members have the same foreign address, enter it for the first member only.\n\n## actions | What do you fill in at the end?\n- Use Opombe for additional information. Enter the date you filled out the form in Datum izpolnitve prijave. The insurance holder signs both parts in Podpis nosilca zavarovanja. ZZZS completes Potrditev prejema prijave and Potrditev vpisa v evidenco.\n- The form also covers long-term care insurance (zavarovanje za dolgotrajno oskrbo) when the conditions are met. When an already insured child turns 18, ZZZS checks eligibility and enrols them on its own initiative if they qualify."
+    },
+    "submit-family-insurance": {
+      "title": "Submit the application to ZZZS",
+      "summary": "Submit both signed parts of form M-DČ and the applicable supporting documents to a ZZZS regional unit or branch.",
+      "markdown": "## deadline | When should you apply?\n- Apply within eight days of meeting the conditions for insurance. Register a newborn as soon as possible and no later than 60 days after birth.\n\n## location | How do you submit the application?\n- Submit both parts of M-DČ and the applicable attachments in person or by post to a ZZZS regional unit (območna enota) or branch (izpostava). The insurance holder signs both paper pages by hand. The family member signs their own declaration, and both partners sign the unmarried partnership declaration.\n- To submit by email, sign the PDF with a qualified digital signature. Each signatory uses their own qualified digital certificate to sign the document they are responsible for. Email the signed files and attachments to the official address of the chosen unit or branch.\n- Optionally include a phone number in case ZZZS needs further information."
+    },
+    "verify-family-insurance": {
+      "title": "Wait for confirmation and check insurance status",
+      "summary": "Check the confirmation and the family member's insurance status. Report changes if the circumstances change.",
+      "markdown": "## result | What do you receive after applying?\n- ZZZS keeps Prijava and posts confirmation of enrolment to the insurance holder. Check the family member's details and the enrolment date on the confirmation.\n- Use the registered member's ZZZS number on the Status zavarovanja page to check their insurance status. If you do not yet have the number or the confirmation, ask the ZZZS unit processing the application.\n\n## fees | Is there a contribution to pay?\n- ZZZS usually sends the insured spouse or partner a monthly payment slip for the compulsory health contribution (OZP). Children covered as family members are exempt from OZP. Ask ZZZS what applies in your case and check the current amount if you are liable to pay.\n\n## deadline | What if circumstances change?\n- The insurance holder reports a change or deregistration to ZZZS within eight days of the change in details or the end of eligibility. For example, report it if the member gains a basis of insurance that takes priority through employment or no longer qualifies as a family member."
+    }
+  },
+  "documents": {
+    "family-insurance-other-basis": {
+      "title": "Declaration about other grounds for insurance",
+      "summary": "Answer the questions about other grounds for insurance and sign the declaration.",
+      "details": "The person being enrolled discloses other grounds for insurance, a foreign pension or insurance as asked on the form, then signs the declaration.",
+      "authority": "Person being enrolled"
+    },
+    "family-insurance-partnership": {
+      "title": "Declaration of an unmarried partnership",
+      "summary": "Enter both partners' details and sign in your respective fields.",
+      "details": "The insurance holder and partner enter their given name, surname and date of birth. Both sign the declaration.",
+      "authority": "Insurance holder and unmarried partner"
+    },
+    "marriage-register-extract": {
+      "title": "Marriage register extract",
+      "summary": "Request the extract from the authority that keeps the marriage register.",
+      "details": "If the marriage was registered abroad, ask ZZZS whether it accepts your extract and whether translation or legalisation is required.",
+      "authority": "Competent civil registration authority"
+    },
+    "birth-register-extract": {
+      "title": "Birth register extract",
+      "summary": "Request the extract from the authority that keeps the birth register.",
+      "details": "If the child was born abroad, ask ZZZS whether it accepts your extract and whether translation or legalisation is required.",
+      "authority": "Competent civil registration authority"
+    },
+    "education-abroad-certificate": {
+      "title": "Certificate of education abroad",
+      "summary": "Ask the school or university for a certificate for the relevant school or academic year.",
+      "details": "Use the certificate for the current year. If cover continues in the following year, submit a new certificate before the previous one expires.",
+      "authority": "School or university abroad"
+    },
+    "court-maintenance-decision": {
+      "title": "Court decision on maintenance",
+      "summary": "Prepare the decision awarding maintenance payable by the insurance holder.",
+      "details": "The decision must confirm the right to maintenance and require the insurance holder to pay it.",
+      "authority": "Competent court"
+    },
+    "placement-for-adoption-decision": {
+      "title": "Decision on the placement of a child for adoption",
+      "summary": "Prepare the decision placing the child with the insurance holder's family for adoption.",
+      "details": "Submit the decision issued by the competent authority on that placement.",
+      "authority": "Competent authority"
+    },
+    "permanent-incapacity-evidence": {
+      "title": "Evidence of complete and permanent incapacity for work",
+      "summary": "Prepare proof of incapacity and when it began. Ask ZZZS whether evidence of financial support is also needed.",
+      "details": "The evidence should show that complete and permanent incapacity arose by age 18 or by the end of regular education.",
+      "authority": "Competent issuing authority"
+    },
+    "foreign-coverage-evidence": {
+      "title": "Evidence of insurance status abroad",
+      "summary": "Ask ZZZS which evidence you need and who issues it.",
+      "details": "Before obtaining the certificate, tell ZZZS the member's country of permanent residence and whether they are insured there.",
+      "authority": "Competent insurance institution"
+    },
+    "mdc-family-insurance-form": {
+      "title": "M-DČ form for enrolling a family member",
+      "summary": "Download the PDF, complete Prijava and Potrdilo o prijavi and sign both parts.",
+      "details": "The insurance holder completes and signs both pages. A single form covers up to two family members.",
+      "authority": "ZZZS"
+    },
+    "mdc-enrolment-confirmation": {
+      "title": "Confirmation of a family member's enrolment",
+      "summary": "Keep the Potrdilo o prijavi that ZZZS posts back to the insurance holder.",
+      "details": "Check the family member's details and the date on the confirmation.",
+      "authority": "ZZZS"
+    }
+  }
+}
