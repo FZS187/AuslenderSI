@@ -3125,6 +3125,1411 @@ begin
 end
 $import$;
 
+-- Guide: vracilo_davka_nerezidenti
+-- Imports one validated guide atomically. Generated seed data comes from process.json and Markdown.
+-- Used by the AuslenderSI Python importer and local Supabase initialization.
+do $import$
+declare
+    content jsonb := '{
+  "koda": "vracilo_davka_nerezidenti",
+  "ciljna_skupina": "ALL",
+  "drzava_koda": null,
+  "documents": {
+    "foreign-tax-residency-certificate": {
+      "id": "49348889-493a-5b67-bc74-b518a73a67be",
+      "naziv": {
+        "sr": "Potvrda o stranoj poreskoj rezidentnosti",
+        "en": "Certificate of foreign tax residence",
+        "sl": "Potrdilo o davčnem rezidentstvu v tujini"
+      },
+      "kratek_opis": {
+        "sr": "Zatraži potvrdu države u kojoj si poreski rezident.",
+        "en": "Request a certificate from the country where you are tax resident.",
+        "sl": "Zaprosi za potrdilo države, v kateri si davčni rezident."
+      },
+      "podroben_opis": {
+        "sr": "Obrati se nadležnom organu države poreske rezidentnosti za potvrdu o svom statusu.",
+        "_meta": {
+          "slug": "foreign-tax-residency-certificate",
+          "type": "potvrda"
+        },
+        "en": "Contact the competent authority in your country of tax residence for proof of your status.",
+        "sl": "Za potrdilo o statusu se obrni na pristojni organ države davčnega rezidentstva."
+      },
+      "pristojna_ustanova": {
+        "sr": "Nadležni organ države poreske rezidentnosti",
+        "en": "The competent authority in your country of tax residence",
+        "sl": "Pristojni organ države davčnega rezidentstva"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 2
+    },
+    "kido-payment-tax-statement": {
+      "id": "d6a66b19-412e-5e2f-bb33-e992112b0243",
+      "naziv": {
+        "sr": "Specifikacija isplata i odbijenog poreza",
+        "en": "Itemized statement of payments and tax withheld",
+        "sl": "Specifikacija izplačil in odtegnjenega davka"
+      },
+      "kratek_opis": {
+        "sr": "Zatraži od isplatioca pregled prihoda i odbijenog poreza.",
+        "en": "Ask the payer for a breakdown of income and tax withheld.",
+        "sl": "Plačnika prosi za pregled dohodkov in odtegnjenega davka."
+      },
+      "podroben_opis": {
+        "sr": "Od studentskog servisa traži specifikaciju po isplatama. Za zaradu ili drugi prihod koristi obračun ili potvrdu isplatioca koja pokazuje iznos prihoda i porez.",
+        "_meta": {
+          "slug": "kido-payment-tax-statement",
+          "type": "potvrda"
+        },
+        "en": "Ask your student employment service for an itemized statement. For salary or other income, use a payslip or payer statement showing the income amount and tax.",
+        "sl": "Študentski servis prosi za specifikacijo po izplačilih. Za plačo ali drug dohodek uporabi obračun ali potrdilo plačnika, ki prikazuje znesek dohodka in davek."
+      },
+      "pristojna_ustanova": {
+        "sr": "Isplatilac prihoda ili studentski servis",
+        "en": "Income payer or student employment service",
+        "sl": "Plačnik dohodka ali študentski servis"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 3
+    },
+    "study-admission": {
+      "id": "00562d55-4fc6-538d-b842-54352189c8f0",
+      "naziv": {
+        "sr": "Potvrda o upisu ili odgovarajući dokaz o prijemu",
+        "en": "Certificate of enrolment or other suitable proof of admission",
+        "sl": "Potrdilo o vpisu ali ustrezno dokazilo o sprejemu"
+      },
+      "kratek_opis": {
+        "sr": "Od ustanove traži potrdilo o vpisu ili drugi dokaz o prijemu koji odgovara tvom programu.",
+        "en": "Ask the institution for a potrdilo o vpisu or other proof of admission that fits your programme.",
+        "sl": "Pri ustanovi zaprosi za potrdilo o vpisu ali drugo dokazilo o sprejemu, ki ustreza tvojemu programu."
+      },
+      "podroben_opis": {
+        "sr": "Za redovne studije obrati se studentskoj službi ustanove. Za razmenu ili obuku traži dokaz od ustanove ili organizacije koja vodi program. U odgovarajućim slučajevima potvrdu može izdati nadležni državni organ ili davalac stipendije.",
+        "_meta": {
+          "slug": "study-admission",
+          "type": "potvrda"
+        },
+        "en": "For regular studies, contact the institution’s student services. For an exchange or training programme, ask the institution or organisation that runs it. Where applicable, the relevant public authority or scholarship provider can issue the certificate.",
+        "sl": "Pri rednem študiju se obrni na študentski referat ustanove. Za izmenjavo ali usposabljanje zaprosi za dokazilo pri ustanovi ali organizaciji, ki izvaja program. Kjer je ustrezno, lahko potrdilo izda pristojni državni organ ali štipenditor."
+      },
+      "pristojna_ustanova": {
+        "sr": "Obrazovna ustanova ili drugi nadležni izdavalac za tvoj program",
+        "en": "The educational institution or another competent issuer for your programme",
+        "sl": "Izobraževalna ustanova ali drug pristojni izdajatelj za tvoj program"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 4
+    },
+    "employment-contract": {
+      "id": "09ef5d33-6dc0-58a6-8dbd-6f828d652acd",
+      "naziv": {
+        "sr": "Ugovor o radu",
+        "en": "Employment contract",
+        "sl": "Pogodba o zaposlitvi"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi kopiju ugovora koji važi za relevantan period.",
+        "en": "Prepare a copy of the contract covering the relevant period.",
+        "sl": "Pripravi kopijo pogodbe, ki velja za zadevno obdobje."
+      },
+      "podroben_opis": {
+        "sr": "Uzmi kopiju potpisanog ugovora sa podacima o poslodavcu i periodu zaposlenja. Zatraži kopiju od poslodavca ako je nemaš.",
+        "_meta": {
+          "slug": "employment-contract",
+          "type": "ostalo"
+        },
+        "en": "Use a copy of the signed contract showing the employer and employment period. Ask your employer for a copy if you do not have one.",
+        "sl": "Uporabi kopijo podpisane pogodbe s podatki o delodajalcu in obdobju zaposlitve. Če je nimaš, zanjo prosi delodajalca."
+      },
+      "pristojna_ustanova": {
+        "sr": "Poslodavac i zaposleni",
+        "en": "Employer and employee",
+        "sl": "Delodajalec in zaposleni"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 5
+    },
+    "kido-12-form": {
+      "id": "ed3f8b0a-4450-5aff-ae94-fe9169575bb2",
+      "naziv": {
+        "sr": "Zahtev za povrat poreza – KIDO 12",
+        "en": "Tax refund claim – KIDO 12",
+        "sl": "Zahtevek za vračilo davka – KIDO 12"
+      },
+      "kratek_opis": {
+        "sr": "Preuzmi i popuni obrazac za povrat poreza na druge prihode.",
+        "en": "Download and fill in the form for a tax refund on other income.",
+        "sl": "Prenesi in izpolni obrazec za vračilo davka od drugih dohodkov."
+      },
+      "podroben_opis": {
+        "sr": "Otvori KIDO 12 na eDavki. Za papirnu predaju upiši podatke čitko i potpiši zahtev. Dvojezičnu verziju možeš koristiti za potvrdu u inostranstvu.",
+        "_meta": {
+          "slug": "kido-12-form",
+          "type": "obrazac"
+        },
+        "en": "Open KIDO 12 on eDavki. For paper submission, write legibly and sign the claim. You can use the bilingual version to request certification abroad.",
+        "sl": "Odpri KIDO 12 na eDavkih. Za oddajo na papirju podatke vpiši čitljivo in zahtevek podpiši. Dvojezično različico lahko uporabiš za potrditev v tujini."
+      },
+      "pristojna_ustanova": {
+        "sr": "Finančna uprava Republike Slovenije (FURS)",
+        "en": "Finančna uprava Republike Slovenije (FURS)",
+        "sl": "Finančna uprava Republike Slovenije (FURS)"
+      },
+      "obrazec_url": "https://edavki.durs.si/OpenPortal/Dokumenti/kido_12.i.sl.pdf",
+      "polozaj_na_seznamu": 1
+    },
+    "kido-12-power-of-attorney": {
+      "id": "11ec9cc8-4555-5b2d-8264-d87b88df17ac",
+      "naziv": {
+        "sr": "Punomoćje za KIDO 12",
+        "en": "Authorization for KIDO 12",
+        "sl": "Pooblastilo za KIDO 12"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi punomoćje ako te neko zastupa.",
+        "en": "Prepare an authorization if someone represents you.",
+        "sl": "Pripravi pooblastilo, če te kdo zastopa."
+      },
+      "podroben_opis": {
+        "sr": "Navedi koga ovlašćuješ i da ovlašćenje obuhvata podnošenje zahteva KIDO 12. Potpiši punomoćje i priloži ga uz zahtev.",
+        "_meta": {
+          "slug": "kido-12-power-of-attorney",
+          "type": "ostalo"
+        },
+        "en": "Name the person you authorize and state that they may file the KIDO 12 claim. Sign the authorization and attach it to the claim.",
+        "sl": "Navedi, koga pooblaščaš in da pooblastilo zajema vložitev zahtevka KIDO 12. Pooblastilo podpiši in ga priloži zahtevku."
+      },
+      "pristojna_ustanova": {
+        "sr": "Podnosilac zahteva",
+        "en": "Claimant",
+        "sl": "Vlagatelj zahtevka"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 6
+    },
+    "kido-eligibility-evidence": {
+      "id": "c3ebadde-bcc7-59dd-8de0-865edd6625e1",
+      "naziv": {
+        "sr": "Dodatni dokazi za primenu poreskog sporazuma",
+        "en": "Additional evidence for treaty eligibility",
+        "sl": "Dodatna dokazila za uporabo davčnega sporazuma"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi dokaze koje FURS zatraži za tvoj zahtev.",
+        "en": "Prepare any evidence FURS requests for your claim.",
+        "sl": "Pripravi dokazila, ki jih FURS zahteva za tvoj zahtevek."
+      },
+      "podroben_opis": {
+        "sr": "Po pozivu proveri koje činjenice treba dodatno dokazati i priloži tražena dokazila ili objašnjenje.",
+        "_meta": {
+          "slug": "kido-eligibility-evidence",
+          "type": "ostalo"
+        },
+        "en": "If you receive a notice, check which facts you need to substantiate and attach the requested evidence or explanation.",
+        "sl": "Po prejemu poziva preveri, katera dejstva moraš dodatno dokazati, ter priloži zahtevana dokazila ali pojasnilo."
+      },
+      "pristojna_ustanova": {
+        "sr": "Izdavalac odgovarajućeg dokaza",
+        "en": "Issuer of the relevant evidence",
+        "sl": "Izdajatelj ustreznega dokazila"
+      },
+      "obrazec_url": null
+    }
+  },
+  "naziv": {
+    "sr": "Povrat poreza za nerezidente – KIDO 12",
+    "en": "Tax refund for non-residents – KIDO 12",
+    "sl": "Vračilo davka za nerezidente – KIDO 12"
+  },
+  "opis": {
+    "sr": "Zatraži povrat poreza plaćenog u Sloveniji ako ti primenljivi sporazum daje oslobođenje ili niži porez.",
+    "_meta": {
+      "target": "ALL",
+      "status": "published"
+    },
+    "en": "Claim back tax paid in Slovenia if the applicable treaty exempts your income or reduces the tax.",
+    "sl": "Zahtevaj vračilo davka, plačanega v Sloveniji, če ti veljavni sporazum daje pravico do oprostitve ali nižjega davka."
+  },
+  "vrstni_red": 8,
+  "steps": [
+    {
+      "id": "1bce69a5-18ea-53ef-a6a2-507de9373f3d",
+      "vrstni_red": 1,
+      "naziv": {
+        "sr": "Proveri da li možeš tražiti povrat",
+        "en": "Check whether you can claim a refund",
+        "sl": "Preveri, ali lahko zahtevaš vračilo"
+      },
+      "opis": {
+        "sr": "## Kada možeš da koristiš KIDO 12?\n\n- Koristi KIDO 12 ako si u vreme isplate bio poreski rezident druge države, slovenački isplatilac je već odbio i uplatio porez, a sporazum sa tom državom predviđa oslobođenje ili niži porez za taj prihod.\n- Odaberi sporazum prema državi poreskog rezidentstva. Za povrat poreza na dividende, kamate i naknade za korišćenje imovinskih prava eDavki navodi posebne obrasce KIDO 9, KIDO 10 i KIDO 11.\n\n## Ako radiš preko studentskog servisa\n\n- Proveri da li član o studentima daje pravo na domaće olakšice i da li ispunjavaš uslove u godini isplate, uključujući status i starost. Ako je porez već plaćen, zahtev podnosiš FURS-u. Za oslobođenje pre isplate proveri KIDO 4 kod studentskog servisa.\n- Za 2026. godinu FURS navodi posebnu studentsku olakšicu od 3.886,35 EUR poreske osnovice. Za isplate u drugoj godini proveri iznos koji je važio tada.\n\n## Ako radiš po ugovoru o radu\n\n- Proveri član o zaposlenju i gde se rad obavlja. Za rad u Sloveniji, član 15 sporazuma sa Srbijom dopušta oporezivanje u Sloveniji. Za izuzetak iz stava 2. moraju zajedno biti ispunjeni uslovi o trajanju boravka, rezidentstvu poslodavca i tome da zaradu ne snosi njegova stalna poslovna jedinica ili baza u Sloveniji.",
+        "_meta": {
+          "slug": "check-kido-eligibility",
+          "summary": {
+            "sr": "Proveri poresko rezidentstvo, vrstu prihoda i da li je u Sloveniji već plaćen porez.",
+            "en": "Check your tax residence, the type of income and whether tax has already been paid in Slovenia.",
+            "sl": "Preveri davčno rezidentstvo, vrsto dohodka in ali je bil v Sloveniji davek že plačan."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "FURS – Sem tuj študent in opravljam študentsko delo v Sloveniji",
+              "url": "https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/sem_tuj_student_in_opravljam_studentsko_delo_v_sloveniji/"
+            },
+            {
+              "title": "FURS – Sem nerezident in pridobivam obdavčljive dohodke v Sloveniji",
+              "url": "https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/sem_nerezident_in_pridobivam_obdavcljive_dohodke_v_sloveniji/"
+            },
+            {
+              "title": "Ministrstvo za finance – Seznam veljavnih konvencij",
+              "url": "https://www.gov.si/drzavna-uprava/ministrstva/ministrstvo-za-finance/o-ministrstvu/direktorat-za-sistem-davcnih-carinskih-in-drugih-javnih-prihodkov/seznam-veljavnih-konvencij-o-izogibanju-dvojnega-obdavcevanja-dohodka-in-premozenja/"
+            },
+            {
+              "title": "Ministrstvo za finance – Konvencija s Srbijo in MLI, 15. in 20. člen",
+              "url": "https://www.gov.si/assets/ministrstva/MF/Davcni-direktorat/KIDO/ZB_MLI_KIDO_SLO_-_SRB_slov.pdf"
+            },
+            {
+              "title": "eDavki – Vračilo davka na podlagi mednarodnih pogodb",
+              "url": "https://edavki.durs.si/EdavkiPortal/OpenPortal/CommonPages/Opdynp/PageD.aspx?category=vracilo_fo"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Kada možeš da koristiš KIDO 12?",
+                "markdown": "- Koristi KIDO 12 ako si u vreme isplate bio poreski rezident druge države, slovenački isplatilac je već odbio i uplatio porez, a sporazum sa tom državom predviđa oslobođenje ili niži porez za taj prihod.\n- Odaberi sporazum prema državi poreskog rezidentstva. Za povrat poreza na dividende, kamate i naknade za korišćenje imovinskih prava eDavki navodi posebne obrasce KIDO 9, KIDO 10 i KIDO 11.",
+                "type": "eligibility",
+                "items": [
+                  "Koristi KIDO 12 ako si u vreme isplate bio poreski rezident druge države, slovenački isplatilac je već odbio i uplatio porez, a sporazum sa tom državom predviđa oslobođenje ili niži porez za taj prihod.",
+                  "Odaberi sporazum prema državi poreskog rezidentstva. Za povrat poreza na dividende, kamate i naknade za korišćenje imovinskih prava eDavki navodi posebne obrasce KIDO 9, KIDO 10 i KIDO 11."
+                ]
+              },
+              {
+                "title": "Ako radiš preko studentskog servisa",
+                "markdown": "- Proveri da li član o studentima daje pravo na domaće olakšice i da li ispunjavaš uslove u godini isplate, uključujući status i starost. Ako je porez već plaćen, zahtev podnosiš FURS-u. Za oslobođenje pre isplate proveri KIDO 4 kod studentskog servisa.\n- Za 2026. godinu FURS navodi posebnu studentsku olakšicu od 3.886,35 EUR poreske osnovice. Za isplate u drugoj godini proveri iznos koji je važio tada.",
+                "type": "actions",
+                "items": [
+                  "Proveri da li član o studentima daje pravo na domaće olakšice i da li ispunjavaš uslove u godini isplate, uključujući status i starost. Ako je porez već plaćen, zahtev podnosiš FURS-u. Za oslobođenje pre isplate proveri KIDO 4 kod studentskog servisa.",
+                  "Za 2026. godinu FURS navodi posebnu studentsku olakšicu od 3.886,35 EUR poreske osnovice. Za isplate u drugoj godini proveri iznos koji je važio tada."
+                ]
+              },
+              {
+                "title": "Ako radiš po ugovoru o radu",
+                "markdown": "- Proveri član o zaposlenju i gde se rad obavlja. Za rad u Sloveniji, član 15 sporazuma sa Srbijom dopušta oporezivanje u Sloveniji. Za izuzetak iz stava 2. moraju zajedno biti ispunjeni uslovi o trajanju boravka, rezidentstvu poslodavca i tome da zaradu ne snosi njegova stalna poslovna jedinica ili baza u Sloveniji.",
+                "type": "warning",
+                "items": [
+                  "Proveri član o zaposlenju i gde se rad obavlja. Za rad u Sloveniji, član 15 sporazuma sa Srbijom dopušta oporezivanje u Sloveniji. Za izuzetak iz stava 2. moraju zajedno biti ispunjeni uslovi o trajanju boravka, rezidentstvu poslodavca i tome da zaradu ne snosi njegova stalna poslovna jedinica ili baza u Sloveniji."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "When can you use KIDO 12?",
+                "markdown": "- Use KIDO 12 if you were tax resident in another country when paid, the Slovenian payer already withheld and paid the tax, and the treaty with that country exempts the income or provides for a lower tax.\n- Choose the treaty that applies to your country of tax residence. eDavki lists separate forms for refunds on dividends, interest and royalties, KIDO 9, KIDO 10 and KIDO 11.",
+                "type": "eligibility",
+                "items": [
+                  "Use KIDO 12 if you were tax resident in another country when paid, the Slovenian payer already withheld and paid the tax, and the treaty with that country exempts the income or provides for a lower tax.",
+                  "Choose the treaty that applies to your country of tax residence. eDavki lists separate forms for refunds on dividends, interest and royalties, KIDO 9, KIDO 10 and KIDO 11."
+                ]
+              },
+              {
+                "title": "If you work through a student employment service",
+                "markdown": "- Check that the student article grants domestic relief and that you meet the conditions for the year of payment, including student status and age. If tax has already been paid, submit the claim to FURS. For relief before payment, ask your student employment service about KIDO 4.\n- For 2026, FURS lists a special student allowance covering EUR 3,886.35 of the tax base. For payments in another year, check the figure that applied at the time.",
+                "type": "actions",
+                "items": [
+                  "Check that the student article grants domestic relief and that you meet the conditions for the year of payment, including student status and age. If tax has already been paid, submit the claim to FURS. For relief before payment, ask your student employment service about KIDO 4.",
+                  "For 2026, FURS lists a special student allowance covering EUR 3,886.35 of the tax base. For payments in another year, check the figure that applied at the time."
+                ]
+              },
+              {
+                "title": "If you work under an employment contract",
+                "markdown": "- Check the employment article and where the work is carried out. Article 15 of the treaty with Serbia allows Slovenia to tax work carried out in Slovenia. The paragraph 2 exception requires all conditions to be met, including length of presence, employer residence and that the pay is not borne by the employer’s permanent establishment or fixed base in Slovenia.",
+                "type": "warning",
+                "items": [
+                  "Check the employment article and where the work is carried out. Article 15 of the treaty with Serbia allows Slovenia to tax work carried out in Slovenia. The paragraph 2 exception requires all conditions to be met, including length of presence, employer residence and that the pay is not borne by the employer’s permanent establishment or fixed base in Slovenia."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kdaj lahko uporabiš KIDO 12?",
+                "markdown": "- KIDO 12 uporabi, če si bil ob izplačilu davčni rezident druge države, je slovenski plačnik davek že odtegnil in plačal, sporazum s to državo pa za ta dohodek določa oprostitev ali nižji davek.\n- Sporazum izberi glede na državo davčnega rezidentstva. Za vračilo davka od dividend, obresti in plačil za uporabo premoženjskih pravic eDavki navaja ločene obrazce KIDO 9, KIDO 10 in KIDO 11.",
+                "type": "eligibility",
+                "items": [
+                  "KIDO 12 uporabi, če si bil ob izplačilu davčni rezident druge države, je slovenski plačnik davek že odtegnil in plačal, sporazum s to državo pa za ta dohodek določa oprostitev ali nižji davek.",
+                  "Sporazum izberi glede na državo davčnega rezidentstva. Za vračilo davka od dividend, obresti in plačil za uporabo premoženjskih pravic eDavki navaja ločene obrazce KIDO 9, KIDO 10 in KIDO 11."
+                ]
+              },
+              {
+                "title": "Če delaš prek študentskega servisa",
+                "markdown": "- Preveri, ali člen o študentih omogoča domače olajšave in ali v letu izplačila izpolnjuješ pogoje glede statusa in starosti. Če je davek že plačan, zahtevek vložiš pri FURS-u. Za oprostitev pred izplačilom se pri študentskem servisu pozanimaj o KIDO 4.\n- Za leto 2026 FURS navaja posebno študentsko olajšavo v višini 3.886,35 EUR davčne osnove. Za izplačila v drugem letu preveri takrat veljavni znesek.",
+                "type": "actions",
+                "items": [
+                  "Preveri, ali člen o študentih omogoča domače olajšave in ali v letu izplačila izpolnjuješ pogoje glede statusa in starosti. Če je davek že plačan, zahtevek vložiš pri FURS-u. Za oprostitev pred izplačilom se pri študentskem servisu pozanimaj o KIDO 4.",
+                  "Za leto 2026 FURS navaja posebno študentsko olajšavo v višini 3.886,35 EUR davčne osnove. Za izplačila v drugem letu preveri takrat veljavni znesek."
+                ]
+              },
+              {
+                "title": "Če delaš po pogodbi o zaposlitvi",
+                "markdown": "- Preveri člen o zaposlitvi in kraj opravljanja dela. Pri delu v Sloveniji člen 15 sporazuma s Srbijo dopušča obdavčitev v Sloveniji. Za izjemo iz drugega odstavka morajo biti hkrati izpolnjeni pogoji glede trajanja navzočnosti, rezidentstva delodajalca in tega, da plačila ne krije njegova stalna poslovna enota ali stalna baza v Sloveniji.",
+                "type": "warning",
+                "items": [
+                  "Preveri člen o zaposlitvi in kraj opravljanja dela. Pri delu v Sloveniji člen 15 sporazuma s Srbijo dopušča obdavčitev v Sloveniji. Za izjemo iz drugega odstavka morajo biti hkrati izpolnjeni pogoji glede trajanja navzočnosti, rezidentstva delodajalca in tega, da plačila ne krije njegova stalna poslovna enota ali stalna baza v Sloveniji."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## When can you use KIDO 12?\n\n- Use KIDO 12 if you were tax resident in another country when paid, the Slovenian payer already withheld and paid the tax, and the treaty with that country exempts the income or provides for a lower tax.\n- Choose the treaty that applies to your country of tax residence. eDavki lists separate forms for refunds on dividends, interest and royalties, KIDO 9, KIDO 10 and KIDO 11.\n\n## If you work through a student employment service\n\n- Check that the student article grants domestic relief and that you meet the conditions for the year of payment, including student status and age. If tax has already been paid, submit the claim to FURS. For relief before payment, ask your student employment service about KIDO 4.\n- For 2026, FURS lists a special student allowance covering EUR 3,886.35 of the tax base. For payments in another year, check the figure that applied at the time.\n\n## If you work under an employment contract\n\n- Check the employment article and where the work is carried out. Article 15 of the treaty with Serbia allows Slovenia to tax work carried out in Slovenia. The paragraph 2 exception requires all conditions to be met, including length of presence, employer residence and that the pay is not borne by the employer’s permanent establishment or fixed base in Slovenia.",
+        "sl": "## Kdaj lahko uporabiš KIDO 12?\n\n- KIDO 12 uporabi, če si bil ob izplačilu davčni rezident druge države, je slovenski plačnik davek že odtegnil in plačal, sporazum s to državo pa za ta dohodek določa oprostitev ali nižji davek.\n- Sporazum izberi glede na državo davčnega rezidentstva. Za vračilo davka od dividend, obresti in plačil za uporabo premoženjskih pravic eDavki navaja ločene obrazce KIDO 9, KIDO 10 in KIDO 11.\n\n## Če delaš prek študentskega servisa\n\n- Preveri, ali člen o študentih omogoča domače olajšave in ali v letu izplačila izpolnjuješ pogoje glede statusa in starosti. Če je davek že plačan, zahtevek vložiš pri FURS-u. Za oprostitev pred izplačilom se pri študentskem servisu pozanimaj o KIDO 4.\n- Za leto 2026 FURS navaja posebno študentsko olajšavo v višini 3.886,35 EUR davčne osnove. Za izplačila v drugem letu preveri takrat veljavni znesek.\n\n## Če delaš po pogodbi o zaposlitvi\n\n- Preveri člen o zaposlitvi in kraj opravljanja dela. Pri delu v Sloveniji člen 15 sporazuma s Srbijo dopušča obdavčitev v Sloveniji. Za izjemo iz drugega odstavka morajo biti hkrati izpolnjeni pogoji glede trajanja navzočnosti, rezidentstva delodajalca in tega, da plačila ne krije njegova stalna poslovna enota ali stalna baza v Sloveniji."
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "f9d47168-b6b7-5710-8fd6-15c026d9f441",
+      "vrstni_red": 2,
+      "naziv": {
+        "sr": "Pribavi dokaz o poreskom rezidentstvu",
+        "en": "Get proof of tax residence",
+        "sl": "Pridobi dokazilo o davčnem rezidentstvu"
+      },
+      "opis": {
+        "sr": "## Kako potvrđuješ rezidentstvo?\n\n- U rubrici 7 obrasca KIDO 12 rezidentstvo u vreme primitka prihoda potvrđuje nadležni strani poreski organ. Pripremi datume isplata i zatraži potvrdu koja ih pokriva.\n- Ako imaš zasebnu poresku potvrdu, pitaj FURS da li je prihvata umesto overe rubrike 7 za tvoje isplate. Potvrda o prijavljenoj adresi može biti prilog za dobijanje poreske potvrde i sama ne potvrđuje poreski status za KIDO 12.\n\n## Ako si poreski rezident Srbije\n\n- Podnesi potpisan zahtev nadležnoj filijali Poreske uprave Srbije prema mestu prebivališta ili boravišta. Možeš ga predati na pisarnici, poštom ili na objavljenu adresu za elektronske podneske. Navedi lične podatke, adresu, Sloveniju kao državu za primenu sporazuma, godinu isplate i datum zahteva.\n- Za POR-1 domaće fizičko lice po uputstvu filijale prilaže potvrdu MUP-a o prebivalištu sa datumom prijave i dokaz o uplati srpske administrativne takse. Proveri važeći iznos i podatke za uplatu. Ako FURS traži overu rubrike 7, dostavi filijali dvojezični KIDO 12 i zatraži potvrdu na tom obrascu.",
+        "_meta": {
+          "slug": "get-tax-residence-certificate",
+          "summary": {
+            "sr": "Traži potvrdu za vreme isplate od poreskog organa države rezidentstva.",
+            "en": "Ask the tax authority in your country of residence to certify your status at the time of payment.",
+            "sl": "Pristojni davčni organ države rezidentstva prosi za potrditev rezidentstva ob izplačilu."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "eDavki – Obrazec KIDO 12",
+              "url": "https://edavki.durs.si/OpenPortal/Dokumenti/kido_12.i.sl.pdf"
+            },
+            {
+              "title": "eDavki – Navodila za KIDO 12",
+              "url": "https://edavki.durs.si/OpenPortal/Dokumenti/kido_12.n.sl.pdf"
+            },
+            {
+              "title": "eDavki – Dvojezični obrazec KIDO 12",
+              "url": "https://edavki.durs.si/OpenPortal/Dokumenti/kido_12.i.en.pdf"
+            },
+            {
+              "title": "Poreska uprava Srbije – Potvrda o rezidentnosti (POR-1)",
+              "url": "https://purs.gov.rs/upload/media/2026/2/2/760624/%D0%9F%D0%BE%D1%82%D0%B2%D1%80%D0%B4%D0%B0_%D0%BE_%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8.pdf#page=6"
+            },
+            {
+              "title": "Poreska uprava Srbije – Adresar",
+              "url": "https://www.purs.gov.rs/kontakt/adresar.html"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "foreign-tax-residency-certificate",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ako FURS prihvati zasebnu potvrdu, priloži dokaz koji pokriva vreme isplate. U suprotnom traži potvrdu u rubrici 7.",
+                "en": "If FURS accepts a separate certificate, attach evidence covering the time of payment. Otherwise request certification in section 7.",
+                "sl": "Če FURS sprejme ločeno potrdilo, priloži dokazilo, ki zajema čas izplačila. Sicer zaprosi za potrditev v točki 7."
+              }
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Kako potvrđuješ rezidentstvo?",
+                "markdown": "- U rubrici 7 obrasca KIDO 12 rezidentstvo u vreme primitka prihoda potvrđuje nadležni strani poreski organ. Pripremi datume isplata i zatraži potvrdu koja ih pokriva.\n- Ako imaš zasebnu poresku potvrdu, pitaj FURS da li je prihvata umesto overe rubrike 7 za tvoje isplate. Potvrda o prijavljenoj adresi može biti prilog za dobijanje poreske potvrde i sama ne potvrđuje poreski status za KIDO 12.",
+                "type": "actions",
+                "items": [
+                  "U rubrici 7 obrasca KIDO 12 rezidentstvo u vreme primitka prihoda potvrđuje nadležni strani poreski organ. Pripremi datume isplata i zatraži potvrdu koja ih pokriva.",
+                  "Ako imaš zasebnu poresku potvrdu, pitaj FURS da li je prihvata umesto overe rubrike 7 za tvoje isplate. Potvrda o prijavljenoj adresi može biti prilog za dobijanje poreske potvrde i sama ne potvrđuje poreski status za KIDO 12."
+                ]
+              },
+              {
+                "title": "Ako si poreski rezident Srbije",
+                "markdown": "- Podnesi potpisan zahtev nadležnoj filijali Poreske uprave Srbije prema mestu prebivališta ili boravišta. Možeš ga predati na pisarnici, poštom ili na objavljenu adresu za elektronske podneske. Navedi lične podatke, adresu, Sloveniju kao državu za primenu sporazuma, godinu isplate i datum zahteva.\n- Za POR-1 domaće fizičko lice po uputstvu filijale prilaže potvrdu MUP-a o prebivalištu sa datumom prijave i dokaz o uplati srpske administrativne takse. Proveri važeći iznos i podatke za uplatu. Ako FURS traži overu rubrike 7, dostavi filijali dvojezični KIDO 12 i zatraži potvrdu na tom obrascu.",
+                "type": "location",
+                "items": [
+                  "Podnesi potpisan zahtev nadležnoj filijali Poreske uprave Srbije prema mestu prebivališta ili boravišta. Možeš ga predati na pisarnici, poštom ili na objavljenu adresu za elektronske podneske. Navedi lične podatke, adresu, Sloveniju kao državu za primenu sporazuma, godinu isplate i datum zahteva.",
+                  "Za POR-1 domaće fizičko lice po uputstvu filijale prilaže potvrdu MUP-a o prebivalištu sa datumom prijave i dokaz o uplati srpske administrativne takse. Proveri važeći iznos i podatke za uplatu. Ako FURS traži overu rubrike 7, dostavi filijali dvojezični KIDO 12 i zatraži potvrdu na tom obrascu."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "How do you prove tax residence?",
+                "markdown": "- The competent foreign tax authority certifies your residence at the time of payment in section 7 of KIDO 12. Gather the payment dates and request certification that covers them.\n- If you have a separate tax residence certificate, ask FURS whether it accepts it in place of certification in section 7 for your payments. Proof of a registered address may support a request for a tax certificate and does not by itself prove tax residence for KIDO 12.",
+                "type": "actions",
+                "items": [
+                  "The competent foreign tax authority certifies your residence at the time of payment in section 7 of KIDO 12. Gather the payment dates and request certification that covers them.",
+                  "If you have a separate tax residence certificate, ask FURS whether it accepts it in place of certification in section 7 for your payments. Proof of a registered address may support a request for a tax certificate and does not by itself prove tax residence for KIDO 12."
+                ]
+              },
+              {
+                "title": "If you are tax resident in Serbia",
+                "markdown": "- Submit a signed request to the Serbian Tax Administration office responsible for your permanent or temporary address. You can submit it at the registry desk, by post or to the published address for electronic submissions. Include your personal details, address, Slovenia as the treaty country, the payment year and the date of your request.\n- For POR-1, follow the branch’s instructions for resident individuals. Attach the Serbian Interior Ministry’s proof of registered residence showing the registration date and proof of payment of the Serbian administrative fee. Check the current amount and payment details. If FURS requires section 7 to be certified, give the branch the bilingual KIDO 12 and request certification on that form.",
+                "type": "location",
+                "items": [
+                  "Submit a signed request to the Serbian Tax Administration office responsible for your permanent or temporary address. You can submit it at the registry desk, by post or to the published address for electronic submissions. Include your personal details, address, Slovenia as the treaty country, the payment year and the date of your request.",
+                  "For POR-1, follow the branch’s instructions for resident individuals. Attach the Serbian Interior Ministry’s proof of registered residence showing the registration date and proof of payment of the Serbian administrative fee. Check the current amount and payment details. If FURS requires section 7 to be certified, give the branch the bilingual KIDO 12 and request certification on that form."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kako dokažeš rezidentstvo?",
+                "markdown": "- V točki 7 obrazca KIDO 12 rezidentstvo v času prejema dohodka potrdi pristojni tuji davčni organ. Pripravi datume izplačil in zaprosi za potrditev, ki jih zajema.\n- Če imaš ločeno davčno potrdilo, pri FURS-u preveri, ali ga za tvoja izplačila sprejme namesto potrditve točke 7. Potrdilo o prijavljenem prebivališču je lahko priloga k zahtevi za davčno potrdilo in samo po sebi ne dokazuje davčnega rezidentstva za KIDO 12.",
+                "type": "actions",
+                "items": [
+                  "V točki 7 obrazca KIDO 12 rezidentstvo v času prejema dohodka potrdi pristojni tuji davčni organ. Pripravi datume izplačil in zaprosi za potrditev, ki jih zajema.",
+                  "Če imaš ločeno davčno potrdilo, pri FURS-u preveri, ali ga za tvoja izplačila sprejme namesto potrditve točke 7. Potrdilo o prijavljenem prebivališču je lahko priloga k zahtevi za davčno potrdilo in samo po sebi ne dokazuje davčnega rezidentstva za KIDO 12."
+                ]
+              },
+              {
+                "title": "Če si davčni rezident Srbije",
+                "markdown": "- Podpisano zahtevo vloži pri pristojni izpostavi srbske davčne uprave glede na prebivališče ali bivališče. Oddaš jo lahko v vložišču, po pošti ali na objavljeni naslov za elektronske vloge. Navedi osebne podatke, naslov, Slovenijo kot državo za uporabo sporazuma, leto izplačila in datum vloge.\n- Po navodilih izpostave domača fizična oseba za POR-1 priloži potrdilo srbskega notranjega ministrstva o prebivališču z datumom prijave in dokazilo o plačilu srbske upravne takse. Preveri veljavni znesek in podatke za plačilo. Če FURS zahteva potrditev točke 7, izpostavi predloži dvojezični KIDO 12 in zaprosi za potrditev na tem obrazcu.",
+                "type": "location",
+                "items": [
+                  "Podpisano zahtevo vloži pri pristojni izpostavi srbske davčne uprave glede na prebivališče ali bivališče. Oddaš jo lahko v vložišču, po pošti ali na objavljeni naslov za elektronske vloge. Navedi osebne podatke, naslov, Slovenijo kot državo za uporabo sporazuma, leto izplačila in datum vloge.",
+                  "Po navodilih izpostave domača fizična oseba za POR-1 priloži potrdilo srbskega notranjega ministrstva o prebivališču z datumom prijave in dokazilo o plačilu srbske upravne takse. Preveri veljavni znesek in podatke za plačilo. Če FURS zahteva potrditev točke 7, izpostavi predloži dvojezični KIDO 12 in zaprosi za potrditev na tem obrazcu."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## How do you prove tax residence?\n\n- The competent foreign tax authority certifies your residence at the time of payment in section 7 of KIDO 12. Gather the payment dates and request certification that covers them.\n- If you have a separate tax residence certificate, ask FURS whether it accepts it in place of certification in section 7 for your payments. Proof of a registered address may support a request for a tax certificate and does not by itself prove tax residence for KIDO 12.\n\n## If you are tax resident in Serbia\n\n- Submit a signed request to the Serbian Tax Administration office responsible for your permanent or temporary address. You can submit it at the registry desk, by post or to the published address for electronic submissions. Include your personal details, address, Slovenia as the treaty country, the payment year and the date of your request.\n- For POR-1, follow the branch’s instructions for resident individuals. Attach the Serbian Interior Ministry’s proof of registered residence showing the registration date and proof of payment of the Serbian administrative fee. Check the current amount and payment details. If FURS requires section 7 to be certified, give the branch the bilingual KIDO 12 and request certification on that form.",
+        "sl": "## Kako dokažeš rezidentstvo?\n\n- V točki 7 obrazca KIDO 12 rezidentstvo v času prejema dohodka potrdi pristojni tuji davčni organ. Pripravi datume izplačil in zaprosi za potrditev, ki jih zajema.\n- Če imaš ločeno davčno potrdilo, pri FURS-u preveri, ali ga za tvoja izplačila sprejme namesto potrditve točke 7. Potrdilo o prijavljenem prebivališču je lahko priloga k zahtevi za davčno potrdilo in samo po sebi ne dokazuje davčnega rezidentstva za KIDO 12.\n\n## Če si davčni rezident Srbije\n\n- Podpisano zahtevo vloži pri pristojni izpostavi srbske davčne uprave glede na prebivališče ali bivališče. Oddaš jo lahko v vložišču, po pošti ali na objavljeni naslov za elektronske vloge. Navedi osebne podatke, naslov, Slovenijo kot državo za uporabo sporazuma, leto izplačila in datum vloge.\n- Po navodilih izpostave domača fizična oseba za POR-1 priloži potrdilo srbskega notranjega ministrstva o prebivališču z datumom prijave in dokazilo o plačilu srbske upravne takse. Preveri veljavni znesek in podatke za plačilo. Če FURS zahteva potrditev točke 7, izpostavi predloži dvojezični KIDO 12 in zaprosi za potrditev na tem obrazcu."
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "72ed5286-db56-5a1e-a880-19e1c715e87d",
+      "vrstni_red": 3,
+      "naziv": {
+        "sr": "Prikupi podatke o isplatama i porezu",
+        "en": "Collect payment and tax records",
+        "sl": "Zberi podatke o izplačilih in davku"
+      },
+      "opis": {
+        "sr": "## Studentski rad\n\n- Zatraži od svog studentskog servisa specifikaciju po isplatama za godinu za koju tražiš povrat. Trebaju ti podaci o isplatiocu, datumi isplata, iznosi prihoda i odbijene akontacije.\n- Ako si radio preko e-Študentskog Servisa, zatraži dokumenta preko kontakta na njihovoj stranici za KIDO 12. Nakon uplate na račun servis ti na zahtev šalje pripremljeni obrazac i specifikaciju mejlom.\n- Od škole ili fakulteta zatraži potvrdu o statusu za period isplata. Ako pravo zasnivaš na izuzetku od starosnog uslova, pripremi i dokaz o prvom upisu.\n\n## Mejl koji možeš poslati servisu\n\n- Zameni datume i ime u uglastim zagradama. Pošalji poruku svom studentskom servisu.\n- Zadeva: Prošnja za KIDO 12 in specifikacijo izplačil\n- Pozdravljeni, prosim, da mi za zahtevek KIDO 12 pošljete pripravljen obrazec in specifikacijo izplačil za obdobje od [datum] do [datum], z datumi izplačil, zneski dohodka in odtegnjeno akontacijo dohodnine. Hvala in lep pozdrav, [ime in priimek]\n\n## Zarada ili druga isplata\n\n- Od isplatioca zatraži obračun ili potvrdu sa iznosom prihoda i porezom koji je odbijen i plaćen. Pripremi dodatne dokaze koji potkrepljuju član sporazuma na koji se pozivaš, na primer ugovor o radu ako je bitan za taj slučaj.\n\n## Jedna ili više isplata\n\n- Opšte uputstvo KIDO 12 traži poseban zahtev za svaku isplatu. FURS za studentski rad dopušta da u jednom zahtevu obuhvatiš više isplata uz njihovu specifikaciju. Ako imaš više servisa ili godina, prikupi podatke razvrstane po isplatiocu i godini i proveri sa FURS-om kako da ih priložiš.",
+        "_meta": {
+          "slug": "collect-payment-records",
+          "summary": {
+            "sr": "Zatraži datume, iznose i potvrdu o porezu od isplatioca ili studentskog servisa.",
+            "en": "Ask the payer or student employment service for dates, amounts and evidence of tax.",
+            "sl": "Plačnika ali študentski servis prosi za datume, zneske in dokazilo o davku."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "FURS – Sem tuj študent in opravljam študentsko delo v Sloveniji",
+              "url": "https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/sem_tuj_student_in_opravljam_studentsko_delo_v_sloveniji/"
+            },
+            {
+              "title": "eDavki – Navodila za KIDO 12",
+              "url": "https://edavki.durs.si/OpenPortal/Dokumenti/kido_12.n.sl.pdf"
+            },
+            {
+              "title": "e-Študentski Servis – Kaj je obrazec KIDO 12 in kje ga dobim?",
+              "url": "https://www.studentski-servis.com/studenti/pomembne-informacije/za-tuje-studente/kaj-je-obrazec-kido-12-kje-ga-dobim"
+            },
+            {
+              "title": "PISRS – ZDavP-2, 262. člen",
+              "url": "https://pisrs.si/api/datoteke/integracije/358731846#page=160"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "kido-payment-tax-statement",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Priloži specifikaciju ako zahtev obuhvata više studentskih isplata. Za pojedinačne isplate pripremi obračun i priloži ga ako je potreban kao dokaz.",
+                "en": "Attach an itemized statement if the claim covers several student payments. Prepare a statement for individual payments and attach it if needed as evidence.",
+                "sl": "Priloži specifikacijo, če zahtevek obsega več študentskih izplačil. Za posamezna izplačila pripravi obračun in ga priloži, če ga potrebuješ kot dokazilo."
+              }
+            },
+            {
+              "slug": "study-admission",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ako tražiš studentsku olakšicu, priloži dokaz o statusu za period isplate. Ako koristiš izuzetak od starosnog uslova, pripremi i dokaz o prvom upisu.",
+                "en": "If you claim student relief, attach proof of status for the payment period. If you rely on an exception to the age condition, also prepare proof of first enrollment.",
+                "sl": "Če uveljavljaš študentsko olajšavo, priloži dokazilo o statusu za obdobje izplačila. Če uveljavljaš izjemo od starostnega pogoja, pripravi tudi dokazilo o prvem vpisu."
+              }
+            },
+            {
+              "slug": "employment-contract",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Priloži ako ugovor potkrepljuje osnov povrata za redovno zaposlenje ili ako ga FURS traži.",
+                "en": "Attach it if the contract supports the refund claim for employment or FURS asks for it.",
+                "sl": "Priloži, če pogodba dokazuje podlago za vračilo pri zaposlitvi ali če jo zahteva FURS."
+              }
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Studentski rad",
+                "markdown": "- Zatraži od svog studentskog servisa specifikaciju po isplatama za godinu za koju tražiš povrat. Trebaju ti podaci o isplatiocu, datumi isplata, iznosi prihoda i odbijene akontacije.\n- Ako si radio preko e-Študentskog Servisa, zatraži dokumenta preko kontakta na njihovoj stranici za KIDO 12. Nakon uplate na račun servis ti na zahtev šalje pripremljeni obrazac i specifikaciju mejlom.\n- Od škole ili fakulteta zatraži potvrdu o statusu za period isplata. Ako pravo zasnivaš na izuzetku od starosnog uslova, pripremi i dokaz o prvom upisu.",
+                "type": "actions",
+                "items": [
+                  "Zatraži od svog studentskog servisa specifikaciju po isplatama za godinu za koju tražiš povrat. Trebaju ti podaci o isplatiocu, datumi isplata, iznosi prihoda i odbijene akontacije.",
+                  "Ako si radio preko e-Študentskog Servisa, zatraži dokumenta preko kontakta na njihovoj stranici za KIDO 12. Nakon uplate na račun servis ti na zahtev šalje pripremljeni obrazac i specifikaciju mejlom.",
+                  "Od škole ili fakulteta zatraži potvrdu o statusu za period isplata. Ako pravo zasnivaš na izuzetku od starosnog uslova, pripremi i dokaz o prvom upisu."
+                ]
+              },
+              {
+                "title": "Mejl koji možeš poslati servisu",
+                "markdown": "- Zameni datume i ime u uglastim zagradama. Pošalji poruku svom studentskom servisu.\n- Zadeva: Prošnja za KIDO 12 in specifikacijo izplačil\n- Pozdravljeni, prosim, da mi za zahtevek KIDO 12 pošljete pripravljen obrazec in specifikacijo izplačil za obdobje od [datum] do [datum], z datumi izplačil, zneski dohodka in odtegnjeno akontacijo dohodnine. Hvala in lep pozdrav, [ime in priimek]",
+                "type": "actions",
+                "items": [
+                  "Zameni datume i ime u uglastim zagradama. Pošalji poruku svom studentskom servisu.",
+                  "Zadeva: Prošnja za KIDO 12 in specifikacijo izplačil",
+                  "Pozdravljeni, prosim, da mi za zahtevek KIDO 12 pošljete pripravljen obrazec in specifikacijo izplačil za obdobje od [datum] do [datum], z datumi izplačil, zneski dohodka in odtegnjeno akontacijo dohodnine. Hvala in lep pozdrav, [ime in priimek]"
+                ]
+              },
+              {
+                "title": "Zarada ili druga isplata",
+                "markdown": "- Od isplatioca zatraži obračun ili potvrdu sa iznosom prihoda i porezom koji je odbijen i plaćen. Pripremi dodatne dokaze koji potkrepljuju član sporazuma na koji se pozivaš, na primer ugovor o radu ako je bitan za taj slučaj.",
+                "type": "actions",
+                "items": [
+                  "Od isplatioca zatraži obračun ili potvrdu sa iznosom prihoda i porezom koji je odbijen i plaćen. Pripremi dodatne dokaze koji potkrepljuju član sporazuma na koji se pozivaš, na primer ugovor o radu ako je bitan za taj slučaj."
+                ]
+              },
+              {
+                "title": "Jedna ili više isplata",
+                "markdown": "- Opšte uputstvo KIDO 12 traži poseban zahtev za svaku isplatu. FURS za studentski rad dopušta da u jednom zahtevu obuhvatiš više isplata uz njihovu specifikaciju. Ako imaš više servisa ili godina, prikupi podatke razvrstane po isplatiocu i godini i proveri sa FURS-om kako da ih priložiš.",
+                "type": "warning",
+                "items": [
+                  "Opšte uputstvo KIDO 12 traži poseban zahtev za svaku isplatu. FURS za studentski rad dopušta da u jednom zahtevu obuhvatiš više isplata uz njihovu specifikaciju. Ako imaš više servisa ili godina, prikupi podatke razvrstane po isplatiocu i godini i proveri sa FURS-om kako da ih priložiš."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "Student work",
+                "markdown": "- Ask your student employment service for an itemized statement for the year you are claiming. You need the payer’s details, payment dates, income amounts and tax withheld.\n- If you worked through e-Študentski Servis, request the documents using the contact on its KIDO 12 page. After the payment reaches your account, the service will email you the prepared form and statement on request.\n- Ask your school or university for proof of student status covering the payment period. If you rely on an exception to the age condition, prepare evidence of your first enrollment as well.",
+                "type": "actions",
+                "items": [
+                  "Ask your student employment service for an itemized statement for the year you are claiming. You need the payer’s details, payment dates, income amounts and tax withheld.",
+                  "If you worked through e-Študentski Servis, request the documents using the contact on its KIDO 12 page. After the payment reaches your account, the service will email you the prepared form and statement on request.",
+                  "Ask your school or university for proof of student status covering the payment period. If you rely on an exception to the age condition, prepare evidence of your first enrollment as well."
+                ]
+              },
+              {
+                "title": "Email template for your student employment service",
+                "markdown": "- Replace the dates and name in square brackets. Send the message to your student employment service.\n- Zadeva: Prošnja za KIDO 12 in specifikacijo izplačil\n- Pozdravljeni, prosim, da mi za zahtevek KIDO 12 pošljete pripravljen obrazec in specifikacijo izplačil za obdobje od [datum] do [datum], z datumi izplačil, zneski dohodka in odtegnjeno akontacijo dohodnine. Hvala in lep pozdrav, [ime in priimek]",
+                "type": "actions",
+                "items": [
+                  "Replace the dates and name in square brackets. Send the message to your student employment service.",
+                  "Zadeva: Prošnja za KIDO 12 in specifikacijo izplačil",
+                  "Pozdravljeni, prosim, da mi za zahtevek KIDO 12 pošljete pripravljen obrazec in specifikacijo izplačil za obdobje od [datum] do [datum], z datumi izplačil, zneski dohodka in odtegnjeno akontacijo dohodnine. Hvala in lep pozdrav, [ime in priimek]"
+                ]
+              },
+              {
+                "title": "Salary or another payment",
+                "markdown": "- Ask the payer for a statement or payslip showing the income and tax withheld and paid. Prepare evidence supporting the treaty article you rely on, such as an employment contract if relevant to your case.",
+                "type": "actions",
+                "items": [
+                  "Ask the payer for a statement or payslip showing the income and tax withheld and paid. Prepare evidence supporting the treaty article you rely on, such as an employment contract if relevant to your case."
+                ]
+              },
+              {
+                "title": "One or more payments",
+                "markdown": "- The general KIDO 12 instructions require a separate claim for each payment. FURS allows one student-work claim to cover several payments if you attach an itemized statement. If you have several services or years, separate the records by payer and year and check with FURS how to submit them.",
+                "type": "warning",
+                "items": [
+                  "The general KIDO 12 instructions require a separate claim for each payment. FURS allows one student-work claim to cover several payments if you attach an itemized statement. If you have several services or years, separate the records by payer and year and check with FURS how to submit them."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Študentsko delo",
+                "markdown": "- Svoj študentski servis prosi za specifikacijo posameznih izplačil za leto, za katero zahtevaš vračilo. Potrebuješ podatke o plačniku, datume izplačil, zneske dohodkov in odtegnjene akontacije.\n- Če si delal prek e-Študentskega Servisa, zaprosi za dokumente prek kontakta na njihovi strani za KIDO 12. Po nakazilu na račun ti servis na zahtevo po e-pošti pošlje pripravljen obrazec in specifikacijo.\n- Šolo ali fakulteto prosi za potrdilo o statusu za obdobje izplačil. Če uveljavljaš izjemo od starostnega pogoja, pripravi tudi dokazilo o prvem vpisu.",
+                "type": "actions",
+                "items": [
+                  "Svoj študentski servis prosi za specifikacijo posameznih izplačil za leto, za katero zahtevaš vračilo. Potrebuješ podatke o plačniku, datume izplačil, zneske dohodkov in odtegnjene akontacije.",
+                  "Če si delal prek e-Študentskega Servisa, zaprosi za dokumente prek kontakta na njihovi strani za KIDO 12. Po nakazilu na račun ti servis na zahtevo po e-pošti pošlje pripravljen obrazec in specifikacijo.",
+                  "Šolo ali fakulteto prosi za potrdilo o statusu za obdobje izplačil. Če uveljavljaš izjemo od starostnega pogoja, pripravi tudi dokazilo o prvem vpisu."
+                ]
+              },
+              {
+                "title": "Predloga e-pošte za študentski servis",
+                "markdown": "- Zamenjaj datume in ime v oglatih oklepajih. Sporočilo pošlji svojemu študentskemu servisu.\n- Zadeva: Prošnja za KIDO 12 in specifikacijo izplačil\n- Pozdravljeni, prosim, da mi za zahtevek KIDO 12 pošljete pripravljen obrazec in specifikacijo izplačil za obdobje od [datum] do [datum], z datumi izplačil, zneski dohodka in odtegnjeno akontacijo dohodnine. Hvala in lep pozdrav, [ime in priimek]",
+                "type": "actions",
+                "items": [
+                  "Zamenjaj datume in ime v oglatih oklepajih. Sporočilo pošlji svojemu študentskemu servisu.",
+                  "Zadeva: Prošnja za KIDO 12 in specifikacijo izplačil",
+                  "Pozdravljeni, prosim, da mi za zahtevek KIDO 12 pošljete pripravljen obrazec in specifikacijo izplačil za obdobje od [datum] do [datum], z datumi izplačil, zneski dohodka in odtegnjeno akontacijo dohodnine. Hvala in lep pozdrav, [ime in priimek]"
+                ]
+              },
+              {
+                "title": "Plača ali drugo izplačilo",
+                "markdown": "- Plačnika prosi za obračun ali potrdilo z zneskom dohodka ter odtegnjenim in plačanim davkom. Pripravi dodatna dokazila za člen sporazuma, na katerega se sklicuješ, na primer pogodbo o zaposlitvi, če je pomembna za tvoj primer.",
+                "type": "actions",
+                "items": [
+                  "Plačnika prosi za obračun ali potrdilo z zneskom dohodka ter odtegnjenim in plačanim davkom. Pripravi dodatna dokazila za člen sporazuma, na katerega se sklicuješ, na primer pogodbo o zaposlitvi, če je pomembna za tvoj primer."
+                ]
+              },
+              {
+                "title": "Eno ali več izplačil",
+                "markdown": "- Splošna navodila za KIDO 12 zahtevajo ločen zahtevek za vsako izplačilo. FURS pri študentskem delu dopušča en zahtevek za več izplačil, če priložiš njihovo specifikacijo. Če imaš več servisov ali let, zberi podatke po plačniku in letu ter pri FURS-u preveri, kako jih priložiti.",
+                "type": "warning",
+                "items": [
+                  "Splošna navodila za KIDO 12 zahtevajo ločen zahtevek za vsako izplačilo. FURS pri študentskem delu dopušča en zahtevek za več izplačil, če priložiš njihovo specifikacijo. Če imaš več servisov ali let, zberi podatke po plačniku in letu ter pri FURS-u preveri, kako jih priložiti."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## Student work\n\n- Ask your student employment service for an itemized statement for the year you are claiming. You need the payer’s details, payment dates, income amounts and tax withheld.\n- If you worked through e-Študentski Servis, request the documents using the contact on its KIDO 12 page. After the payment reaches your account, the service will email you the prepared form and statement on request.\n- Ask your school or university for proof of student status covering the payment period. If you rely on an exception to the age condition, prepare evidence of your first enrollment as well.\n\n## Email template for your student employment service\n\n- Replace the dates and name in square brackets. Send the message to your student employment service.\n- Zadeva: Prošnja za KIDO 12 in specifikacijo izplačil\n- Pozdravljeni, prosim, da mi za zahtevek KIDO 12 pošljete pripravljen obrazec in specifikacijo izplačil za obdobje od [datum] do [datum], z datumi izplačil, zneski dohodka in odtegnjeno akontacijo dohodnine. Hvala in lep pozdrav, [ime in priimek]\n\n## Salary or another payment\n\n- Ask the payer for a statement or payslip showing the income and tax withheld and paid. Prepare evidence supporting the treaty article you rely on, such as an employment contract if relevant to your case.\n\n## One or more payments\n\n- The general KIDO 12 instructions require a separate claim for each payment. FURS allows one student-work claim to cover several payments if you attach an itemized statement. If you have several services or years, separate the records by payer and year and check with FURS how to submit them.",
+        "sl": "## Študentsko delo\n\n- Svoj študentski servis prosi za specifikacijo posameznih izplačil za leto, za katero zahtevaš vračilo. Potrebuješ podatke o plačniku, datume izplačil, zneske dohodkov in odtegnjene akontacije.\n- Če si delal prek e-Študentskega Servisa, zaprosi za dokumente prek kontakta na njihovi strani za KIDO 12. Po nakazilu na račun ti servis na zahtevo po e-pošti pošlje pripravljen obrazec in specifikacijo.\n- Šolo ali fakulteto prosi za potrdilo o statusu za obdobje izplačil. Če uveljavljaš izjemo od starostnega pogoja, pripravi tudi dokazilo o prvem vpisu.\n\n## Predloga e-pošte za študentski servis\n\n- Zamenjaj datume in ime v oglatih oklepajih. Sporočilo pošlji svojemu študentskemu servisu.\n- Zadeva: Prošnja za KIDO 12 in specifikacijo izplačil\n- Pozdravljeni, prosim, da mi za zahtevek KIDO 12 pošljete pripravljen obrazec in specifikacijo izplačil za obdobje od [datum] do [datum], z datumi izplačil, zneski dohodka in odtegnjeno akontacijo dohodnine. Hvala in lep pozdrav, [ime in priimek]\n\n## Plača ali drugo izplačilo\n\n- Plačnika prosi za obračun ali potrdilo z zneskom dohodka ter odtegnjenim in plačanim davkom. Pripravi dodatna dokazila za člen sporazuma, na katerega se sklicuješ, na primer pogodbo o zaposlitvi, če je pomembna za tvoj primer.\n\n## Eno ali več izplačil\n\n- Splošna navodila za KIDO 12 zahtevajo ločen zahtevek za vsako izplačilo. FURS pri študentskem delu dopušča en zahtevek za več izplačil, če priložiš njihovo specifikacijo. Če imaš več servisov ali let, zberi podatke po plačniku in letu ter pri FURS-u preveri, kako jih priložiti."
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "a29f9eb3-412c-562e-8d56-39707bf7987b",
+      "vrstni_red": 4,
+      "naziv": {
+        "sr": "Popuni obrazac KIDO 12",
+        "en": "Complete the KIDO 12 form",
+        "sl": "Izpolni obrazec KIDO 12"
+      },
+      "opis": {
+        "sr": "## 1. Mednarodna pogodba\n\n- Upiši državu poreskog rezidentstva, član i stav sporazuma koji daju pravo na olakšicu. Ako verzija obrasca prikazuje izbor, označi oslobođenje ili upiši primenljivu nižu stopu.\n\n## 2. Podatki o prejemniku dohodka\n\n- Pod Ime in priimek/firma upiši ime i prezime. U Podatki o prebivališču unesi mesto, ulicu, kućni broj i poštu. U Telefon upiši kontakt, a u Državljanstvo svoju državu državljanstva.\n- Država rezidentstva prejemnika označava poresko rezidentstvo u vreme isplate. Za Davčna številka uputstvo dopušta poreski ili drugi identifikacioni broj i navodi da ovaj podatak na papirnom obrascu nije obavezan.\n- Polja Sedež i Kraj dejanskega upravljanja namenjena su pravnim licima. Kod Poslovna enota v Republiki Sloveniji označi Ne ako se to na tebe ne odnosi. Naziv, Sedež/kraj, Telefon i Opis dejavnosti te jedinice popunjavaju se samo uz Da.\n\n## 3. Podatki o plačniku dohodka\n\n- Iz specifikacije ili obračuna prepiši Naziv in pravno-organizacijska oblika, Naslov, Telefon i Davčna številka isplatioca. Kod studentskog rada koristi podatke servisa koji je isplatio prihod.\n- Kod Poslovna enota v Republiki Sloveniji označi Da samo ako je isplatilac slovenačka poslovna jedinica nerezidenta. Tada iz podataka isplatioca popuni Naziv, Opis dejavnosti, Sedež/kraj, Telefon i Davčna številka jedinice. U suprotnom označi Ne.\n\n## 4. Podatki o dohodku\n\n- Vrsta dohodka — opiši prihod dovoljno precizno za primenu sporazuma, na primer študentsko delo.\n- Datum plačila — prepiši stvarni datum isplate iz specifikacije ili obračuna.\n- Znesek dohodka — unesi iznos prihoda iz obračuna. Iznose unesi u EUR na dve decimale.\n- Znesek odtegnjenega davka — upiši iznos poreza koji je isplatilac već odbio i uplatio.\n- Znesek davka po pogodbi — upiši porez koji za tu isplatu proizlazi iz sporazuma i primenljive olakšice.\n- Znesek zahtevanega vračila — upiši razliku između plaćenog poreza i poreza po sporazumu.\n- Primer iz Srbije — ako si poreski rezident Srbije i ispunjavaš uslove iz člana 20, stav 2 za studentski rad, u tački 1 navedi Srbiju i tu odredbu. Ako je servis na jednoj isplati odbio i platio 50,00 EUR, a olakšica pokriva celu isplatu tako da po sporazumu duguješ 0,00 EUR, tražiš 50,00 EUR. Iznosi su ilustrativni.\n\n## 5. Drugo\n\n- Navedi dodatno objašnjenje ako pomaže obradi, na primer da uz studentski zahtev prilažeš specifikaciju više isplata.\n\n## 6. Izjavljam\n\n- Proveri izjave o stvarnom primaocu prihoda, pravu na olakšicu i tačnosti podataka. U V/Na upiši mesto, u dne datum, a zahtev potpisuješ ti ili punomoćnik.\n\n## 7. Potrdilo pristojnega organa\n\n- Ovu rubriku prepusti nadležnom organu države rezidentstva. Organ potvrđuje državu rezidentstva u vreme isplate prema odredbi o rezidentstvu, upisuje mesto i datum, pečatira i potpisuje. Član i stav o rezidentstvu u ovoj rubrici imaju drugu svrhu od osnova olakšice iz tačke 1.\n\n## 8. Podatki o pooblaščencu\n\n- Ako te zastupa punomoćnik, upiši njegovo Ime in priimek, Naslov i Telefon i uz zahtev priloži Pooblastilo. Polje označeno Izpolni davčni organ ostavi FURS-u.\n\n## 9. Podatki o bančnem računu\n\n- Upiši broj računa i naziv banke za uplatu povrata. Prepiši podatke iz svoje banke i proveri svaku cifru.",
+        "_meta": {
+          "slug": "fill-kido-12",
+          "summary": {
+            "sr": "Upiši pravni osnov, podatke o isplati i iznos povrata, pa proveri potpise i račun.",
+            "en": "Enter the legal basis, payment details and refund amount, then check signatures and the bank account.",
+            "sl": "Vpiši pravno podlago, podatke o izplačilu in znesek vračila ter preveri podpise in račun."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "eDavki – Obrazec KIDO 12",
+              "url": "https://edavki.durs.si/OpenPortal/Dokumenti/kido_12.i.sl.pdf"
+            },
+            {
+              "title": "eDavki – Dvojezični obrazec KIDO 12",
+              "url": "https://edavki.durs.si/OpenPortal/Dokumenti/kido_12.i.en.pdf"
+            },
+            {
+              "title": "eDavki – Navodila za KIDO 12",
+              "url": "https://edavki.durs.si/OpenPortal/Dokumenti/kido_12.n.sl.pdf"
+            },
+            {
+              "title": "Ministrstvo za finance – Konvencija s Srbijo in MLI, 15. in 20. člen",
+              "url": "https://www.gov.si/assets/ministrstva/MF/Davcni-direktorat/KIDO/ZB_MLI_KIDO_SLO_-_SRB_slov.pdf"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "kido-12-form",
+              "roles": [
+                "potreban",
+                "za_preuzimanje"
+              ],
+              "requirement": "required",
+              "condition": null
+            },
+            {
+              "slug": "kido-12-power-of-attorney",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Priloži ako zahtev podnosi punomoćnik.",
+                "en": "Attach it if a representative submits the claim.",
+                "sl": "Priloži, če zahtevek vloži pooblaščenec."
+              }
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "1. Mednarodna pogodba",
+                "markdown": "- Upiši državu poreskog rezidentstva, član i stav sporazuma koji daju pravo na olakšicu. Ako verzija obrasca prikazuje izbor, označi oslobođenje ili upiši primenljivu nižu stopu.",
+                "type": "actions",
+                "items": [
+                  "Upiši državu poreskog rezidentstva, član i stav sporazuma koji daju pravo na olakšicu. Ako verzija obrasca prikazuje izbor, označi oslobođenje ili upiši primenljivu nižu stopu."
+                ]
+              },
+              {
+                "title": "2. Podatki o prejemniku dohodka",
+                "markdown": "- Pod Ime in priimek/firma upiši ime i prezime. U Podatki o prebivališču unesi mesto, ulicu, kućni broj i poštu. U Telefon upiši kontakt, a u Državljanstvo svoju državu državljanstva.\n- Država rezidentstva prejemnika označava poresko rezidentstvo u vreme isplate. Za Davčna številka uputstvo dopušta poreski ili drugi identifikacioni broj i navodi da ovaj podatak na papirnom obrascu nije obavezan.\n- Polja Sedež i Kraj dejanskega upravljanja namenjena su pravnim licima. Kod Poslovna enota v Republiki Sloveniji označi Ne ako se to na tebe ne odnosi. Naziv, Sedež/kraj, Telefon i Opis dejavnosti te jedinice popunjavaju se samo uz Da.",
+                "type": "actions",
+                "items": [
+                  "Pod Ime in priimek/firma upiši ime i prezime. U Podatki o prebivališču unesi mesto, ulicu, kućni broj i poštu. U Telefon upiši kontakt, a u Državljanstvo svoju državu državljanstva.",
+                  "Država rezidentstva prejemnika označava poresko rezidentstvo u vreme isplate. Za Davčna številka uputstvo dopušta poreski ili drugi identifikacioni broj i navodi da ovaj podatak na papirnom obrascu nije obavezan.",
+                  "Polja Sedež i Kraj dejanskega upravljanja namenjena su pravnim licima. Kod Poslovna enota v Republiki Sloveniji označi Ne ako se to na tebe ne odnosi. Naziv, Sedež/kraj, Telefon i Opis dejavnosti te jedinice popunjavaju se samo uz Da."
+                ]
+              },
+              {
+                "title": "3. Podatki o plačniku dohodka",
+                "markdown": "- Iz specifikacije ili obračuna prepiši Naziv in pravno-organizacijska oblika, Naslov, Telefon i Davčna številka isplatioca. Kod studentskog rada koristi podatke servisa koji je isplatio prihod.\n- Kod Poslovna enota v Republiki Sloveniji označi Da samo ako je isplatilac slovenačka poslovna jedinica nerezidenta. Tada iz podataka isplatioca popuni Naziv, Opis dejavnosti, Sedež/kraj, Telefon i Davčna številka jedinice. U suprotnom označi Ne.",
+                "type": "actions",
+                "items": [
+                  "Iz specifikacije ili obračuna prepiši Naziv in pravno-organizacijska oblika, Naslov, Telefon i Davčna številka isplatioca. Kod studentskog rada koristi podatke servisa koji je isplatio prihod.",
+                  "Kod Poslovna enota v Republiki Sloveniji označi Da samo ako je isplatilac slovenačka poslovna jedinica nerezidenta. Tada iz podataka isplatioca popuni Naziv, Opis dejavnosti, Sedež/kraj, Telefon i Davčna številka jedinice. U suprotnom označi Ne."
+                ]
+              },
+              {
+                "title": "4. Podatki o dohodku",
+                "markdown": "- Vrsta dohodka — opiši prihod dovoljno precizno za primenu sporazuma, na primer študentsko delo.\n- Datum plačila — prepiši stvarni datum isplate iz specifikacije ili obračuna.\n- Znesek dohodka — unesi iznos prihoda iz obračuna. Iznose unesi u EUR na dve decimale.\n- Znesek odtegnjenega davka — upiši iznos poreza koji je isplatilac već odbio i uplatio.\n- Znesek davka po pogodbi — upiši porez koji za tu isplatu proizlazi iz sporazuma i primenljive olakšice.\n- Znesek zahtevanega vračila — upiši razliku između plaćenog poreza i poreza po sporazumu.\n- Primer iz Srbije — ako si poreski rezident Srbije i ispunjavaš uslove iz člana 20, stav 2 za studentski rad, u tački 1 navedi Srbiju i tu odredbu. Ako je servis na jednoj isplati odbio i platio 50,00 EUR, a olakšica pokriva celu isplatu tako da po sporazumu duguješ 0,00 EUR, tražiš 50,00 EUR. Iznosi su ilustrativni.",
+                "type": "actions",
+                "items": [
+                  "Vrsta dohodka — opiši prihod dovoljno precizno za primenu sporazuma, na primer študentsko delo.",
+                  "Datum plačila — prepiši stvarni datum isplate iz specifikacije ili obračuna.",
+                  "Znesek dohodka — unesi iznos prihoda iz obračuna. Iznose unesi u EUR na dve decimale.",
+                  "Znesek odtegnjenega davka — upiši iznos poreza koji je isplatilac već odbio i uplatio.",
+                  "Znesek davka po pogodbi — upiši porez koji za tu isplatu proizlazi iz sporazuma i primenljive olakšice.",
+                  "Znesek zahtevanega vračila — upiši razliku između plaćenog poreza i poreza po sporazumu.",
+                  "Primer iz Srbije — ako si poreski rezident Srbije i ispunjavaš uslove iz člana 20, stav 2 za studentski rad, u tački 1 navedi Srbiju i tu odredbu. Ako je servis na jednoj isplati odbio i platio 50,00 EUR, a olakšica pokriva celu isplatu tako da po sporazumu duguješ 0,00 EUR, tražiš 50,00 EUR. Iznosi su ilustrativni."
+                ]
+              },
+              {
+                "title": "5. Drugo",
+                "markdown": "- Navedi dodatno objašnjenje ako pomaže obradi, na primer da uz studentski zahtev prilažeš specifikaciju više isplata.",
+                "type": "actions",
+                "items": [
+                  "Navedi dodatno objašnjenje ako pomaže obradi, na primer da uz studentski zahtev prilažeš specifikaciju više isplata."
+                ]
+              },
+              {
+                "title": "6. Izjavljam",
+                "markdown": "- Proveri izjave o stvarnom primaocu prihoda, pravu na olakšicu i tačnosti podataka. U V/Na upiši mesto, u dne datum, a zahtev potpisuješ ti ili punomoćnik.",
+                "type": "actions",
+                "items": [
+                  "Proveri izjave o stvarnom primaocu prihoda, pravu na olakšicu i tačnosti podataka. U V/Na upiši mesto, u dne datum, a zahtev potpisuješ ti ili punomoćnik."
+                ]
+              },
+              {
+                "title": "7. Potrdilo pristojnega organa",
+                "markdown": "- Ovu rubriku prepusti nadležnom organu države rezidentstva. Organ potvrđuje državu rezidentstva u vreme isplate prema odredbi o rezidentstvu, upisuje mesto i datum, pečatira i potpisuje. Član i stav o rezidentstvu u ovoj rubrici imaju drugu svrhu od osnova olakšice iz tačke 1.",
+                "type": "actions",
+                "items": [
+                  "Ovu rubriku prepusti nadležnom organu države rezidentstva. Organ potvrđuje državu rezidentstva u vreme isplate prema odredbi o rezidentstvu, upisuje mesto i datum, pečatira i potpisuje. Član i stav o rezidentstvu u ovoj rubrici imaju drugu svrhu od osnova olakšice iz tačke 1."
+                ]
+              },
+              {
+                "title": "8. Podatki o pooblaščencu",
+                "markdown": "- Ako te zastupa punomoćnik, upiši njegovo Ime in priimek, Naslov i Telefon i uz zahtev priloži Pooblastilo. Polje označeno Izpolni davčni organ ostavi FURS-u.",
+                "type": "actions",
+                "items": [
+                  "Ako te zastupa punomoćnik, upiši njegovo Ime in priimek, Naslov i Telefon i uz zahtev priloži Pooblastilo. Polje označeno Izpolni davčni organ ostavi FURS-u."
+                ]
+              },
+              {
+                "title": "9. Podatki o bančnem računu",
+                "markdown": "- Upiši broj računa i naziv banke za uplatu povrata. Prepiši podatke iz svoje banke i proveri svaku cifru.",
+                "type": "actions",
+                "items": [
+                  "Upiši broj računa i naziv banke za uplatu povrata. Prepiši podatke iz svoje banke i proveri svaku cifru."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "1. Mednarodna pogodba",
+                "markdown": "- Enter your country of tax residence and the treaty article and paragraph granting relief. If your version shows this option, select exemption or enter the applicable lower rate.",
+                "type": "actions",
+                "items": [
+                  "Enter your country of tax residence and the treaty article and paragraph granting relief. If your version shows this option, select exemption or enter the applicable lower rate."
+                ]
+              },
+              {
+                "title": "2. Podatki o prejemniku dohodka",
+                "markdown": "- Enter your full name in Ime in priimek/firma. Under Podatki o prebivališču, enter your town, street, house number and postal details. Enter your contact number in Telefon and your country of citizenship in Državljanstvo.\n- Država rezidentstva prejemnika means your country of tax residence at the time of payment. The instructions allow a tax or other identification number in Davčna številka and say it is optional on the paper form.\n- Sedež and Kraj dejanskega upravljanja apply to entities. Select Ne under Poslovna enota v Republiki Sloveniji if this does not apply to you. Complete the establishment’s Naziv, Sedež/kraj, Telefon and Opis dejavnosti only if you select Da.",
+                "type": "actions",
+                "items": [
+                  "Enter your full name in Ime in priimek/firma. Under Podatki o prebivališču, enter your town, street, house number and postal details. Enter your contact number in Telefon and your country of citizenship in Državljanstvo.",
+                  "Država rezidentstva prejemnika means your country of tax residence at the time of payment. The instructions allow a tax or other identification number in Davčna številka and say it is optional on the paper form.",
+                  "Sedež and Kraj dejanskega upravljanja apply to entities. Select Ne under Poslovna enota v Republiki Sloveniji if this does not apply to you. Complete the establishment’s Naziv, Sedež/kraj, Telefon and Opis dejavnosti only if you select Da."
+                ]
+              },
+              {
+                "title": "3. Podatki o plačniku dohodka",
+                "markdown": "- Use the payment statement to enter the payer’s Naziv in pravno-organizacijska oblika, Naslov, Telefon and Davčna številka. For student work, use the details of the service that paid the income.\n- Select Da under Poslovna enota v Republiki Sloveniji only if the payer is a Slovenian permanent establishment of a non-resident. Use the payer’s records for the establishment’s Naziv, Opis dejavnosti, Sedež/kraj, Telefon and Davčna številka. Otherwise select Ne.",
+                "type": "actions",
+                "items": [
+                  "Use the payment statement to enter the payer’s Naziv in pravno-organizacijska oblika, Naslov, Telefon and Davčna številka. For student work, use the details of the service that paid the income.",
+                  "Select Da under Poslovna enota v Republiki Sloveniji only if the payer is a Slovenian permanent establishment of a non-resident. Use the payer’s records for the establishment’s Naziv, Opis dejavnosti, Sedež/kraj, Telefon and Davčna številka. Otherwise select Ne."
+                ]
+              },
+              {
+                "title": "4. Podatki o dohodku",
+                "markdown": "- Vrsta dohodka — describe the income precisely enough to apply the treaty, for example študentsko delo (student work).\n- Datum plačila — copy the actual payment date from your statement or payslip.\n- Znesek dohodka — enter the income amount shown on the statement. Use EUR to two decimal places.\n- Znesek odtegnjenega davka — enter the tax the payer has already withheld and paid.\n- Znesek davka po pogodbi — enter the tax due for this payment under the treaty and applicable relief.\n- Znesek zahtevanega vračila — enter the difference between the tax paid and the tax due under the treaty.\n- Example for Serbia — if you are a Serbian tax resident and qualify for student-work relief under Article 20(2), enter Serbia and that provision in section 1. If the service withheld and paid EUR 50.00 on one payment and the allowance covers that payment in full so the treaty tax is EUR 0.00, claim EUR 50.00. The amounts are illustrative.",
+                "type": "actions",
+                "items": [
+                  "Vrsta dohodka — describe the income precisely enough to apply the treaty, for example študentsko delo (student work).",
+                  "Datum plačila — copy the actual payment date from your statement or payslip.",
+                  "Znesek dohodka — enter the income amount shown on the statement. Use EUR to two decimal places.",
+                  "Znesek odtegnjenega davka — enter the tax the payer has already withheld and paid.",
+                  "Znesek davka po pogodbi — enter the tax due for this payment under the treaty and applicable relief.",
+                  "Znesek zahtevanega vračila — enter the difference between the tax paid and the tax due under the treaty.",
+                  "Example for Serbia — if you are a Serbian tax resident and qualify for student-work relief under Article 20(2), enter Serbia and that provision in section 1. If the service withheld and paid EUR 50.00 on one payment and the allowance covers that payment in full so the treaty tax is EUR 0.00, claim EUR 50.00. The amounts are illustrative."
+                ]
+              },
+              {
+                "title": "5. Drugo",
+                "markdown": "- Add an explanation if it helps, for example that your student claim includes an itemized statement for multiple payments.",
+                "type": "actions",
+                "items": [
+                  "Add an explanation if it helps, for example that your student claim includes an itemized statement for multiple payments."
+                ]
+              },
+              {
+                "title": "6. Izjavljam",
+                "markdown": "- Check the declarations on beneficial ownership, entitlement to relief and accuracy. Enter the place in V/Na and the date in dne, then sign the claim yourself or have your authorized representative sign.",
+                "type": "actions",
+                "items": [
+                  "Check the declarations on beneficial ownership, entitlement to relief and accuracy. Enter the place in V/Na and the date in dne, then sign the claim yourself or have your authorized representative sign."
+                ]
+              },
+              {
+                "title": "7. Potrdilo pristojnega organa",
+                "markdown": "- Leave this section to your country’s competent authority. It certifies your country of residence at the time of payment under the residence provision, enters the place and date, then stamps and signs. The residence article and paragraph serve a different purpose from the relief provision in section 1.",
+                "type": "actions",
+                "items": [
+                  "Leave this section to your country’s competent authority. It certifies your country of residence at the time of payment under the residence provision, enters the place and date, then stamps and signs. The residence article and paragraph serve a different purpose from the relief provision in section 1."
+                ]
+              },
+              {
+                "title": "8. Podatki o pooblaščencu",
+                "markdown": "- If a representative is acting for you, enter their Ime in priimek, Naslov and Telefon and attach the Pooblastilo. Leave the area marked Izpolni davčni organ for FURS.",
+                "type": "actions",
+                "items": [
+                  "If a representative is acting for you, enter their Ime in priimek, Naslov and Telefon and attach the Pooblastilo. Leave the area marked Izpolni davčni organ for FURS."
+                ]
+              },
+              {
+                "title": "9. Podatki o bančnem računu",
+                "markdown": "- Enter the account number and bank name for payment of the refund. Copy the details from your bank and check every digit.",
+                "type": "actions",
+                "items": [
+                  "Enter the account number and bank name for payment of the refund. Copy the details from your bank and check every digit."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "1. Mednarodna pogodba",
+                "markdown": "- Vpiši državo davčnega rezidentstva ter člen in odstavek sporazuma, ki omogočata olajšavo. Če različica obrazca ponuja izbiro, označi oprostitev ali vpiši veljavno nižjo stopnjo.",
+                "type": "actions",
+                "items": [
+                  "Vpiši državo davčnega rezidentstva ter člen in odstavek sporazuma, ki omogočata olajšavo. Če različica obrazca ponuja izbiro, označi oprostitev ali vpiši veljavno nižjo stopnjo."
+                ]
+              },
+              {
+                "title": "2. Podatki o prejemniku dohodka",
+                "markdown": "- V Ime in priimek/firma vpiši ime in priimek. V Podatki o prebivališču vpiši naselje, ulico, hišno številko in pošto. V Telefon vpiši kontaktno številko, v Državljanstvo pa državo državljanstva.\n- Država rezidentstva prejemnika pomeni državo davčnega rezidentstva ob izplačilu. Navodila pri Davčna številka dopuščajo davčno ali drugo identifikacijsko številko in določajo, da ta podatek na papirnem obrazcu ni obvezen.\n- Polji Sedež in Kraj dejanskega upravljanja sta namenjeni pravnim osebam. Pri Poslovna enota v Republiki Sloveniji označi Ne, če ne velja zate. Naziv, Sedež/kraj, Telefon in Opis dejavnosti enote izpolniš le ob odgovoru Da.",
+                "type": "actions",
+                "items": [
+                  "V Ime in priimek/firma vpiši ime in priimek. V Podatki o prebivališču vpiši naselje, ulico, hišno številko in pošto. V Telefon vpiši kontaktno številko, v Državljanstvo pa državo državljanstva.",
+                  "Država rezidentstva prejemnika pomeni državo davčnega rezidentstva ob izplačilu. Navodila pri Davčna številka dopuščajo davčno ali drugo identifikacijsko številko in določajo, da ta podatek na papirnem obrazcu ni obvezen.",
+                  "Polji Sedež in Kraj dejanskega upravljanja sta namenjeni pravnim osebam. Pri Poslovna enota v Republiki Sloveniji označi Ne, če ne velja zate. Naziv, Sedež/kraj, Telefon in Opis dejavnosti enote izpolniš le ob odgovoru Da."
+                ]
+              },
+              {
+                "title": "3. Podatki o plačniku dohodka",
+                "markdown": "- Iz specifikacije ali obračuna prepiši Naziv in pravno-organizacijska oblika, Naslov, Telefon in Davčna številka plačnika. Pri študentskem delu uporabi podatke servisa, ki je izplačal dohodek.\n- Pri Poslovna enota v Republiki Sloveniji označi Da le, če je plačnik slovenska poslovna enota nerezidenta. Nato iz podatkov plačnika izpolni Naziv, Opis dejavnosti, Sedež/kraj, Telefon in Davčna številka enote. Sicer označi Ne.",
+                "type": "actions",
+                "items": [
+                  "Iz specifikacije ali obračuna prepiši Naziv in pravno-organizacijska oblika, Naslov, Telefon in Davčna številka plačnika. Pri študentskem delu uporabi podatke servisa, ki je izplačal dohodek.",
+                  "Pri Poslovna enota v Republiki Sloveniji označi Da le, če je plačnik slovenska poslovna enota nerezidenta. Nato iz podatkov plačnika izpolni Naziv, Opis dejavnosti, Sedež/kraj, Telefon in Davčna številka enote. Sicer označi Ne."
+                ]
+              },
+              {
+                "title": "4. Podatki o dohodku",
+                "markdown": "- Vrsta dohodka — dohodek opiši dovolj natančno za uporabo sporazuma, na primer študentsko delo.\n- Datum plačila — prepiši dejanski datum izplačila iz specifikacije ali obračuna.\n- Znesek dohodka — vpiši znesek dohodka iz obračuna. Zneske vpiši v EUR na dve decimalni mesti.\n- Znesek odtegnjenega davka — vpiši znesek davka, ki ga je plačnik že odtegnil in plačal.\n- Znesek davka po pogodbi — vpiši davek, ki za to izplačilo izhaja iz sporazuma in veljavne olajšave.\n- Znesek zahtevanega vračila — vpiši razliko med plačanim davkom in davkom po sporazumu.\n- Primer iz Srbije — če si davčni rezident Srbije in pri študentskem delu izpolnjuješ pogoje iz drugega odstavka 20. člena, v točki 1 navedi Srbijo in to določbo. Če je servis ob enem izplačilu odtegnil in plačal 50,00 EUR, olajšava pa pokriva celotno izplačilo tako, da po sporazumu dolguješ 0,00 EUR, zahtevaš 50,00 EUR. Zneski so ponazoritveni.",
+                "type": "actions",
+                "items": [
+                  "Vrsta dohodka — dohodek opiši dovolj natančno za uporabo sporazuma, na primer študentsko delo.",
+                  "Datum plačila — prepiši dejanski datum izplačila iz specifikacije ali obračuna.",
+                  "Znesek dohodka — vpiši znesek dohodka iz obračuna. Zneske vpiši v EUR na dve decimalni mesti.",
+                  "Znesek odtegnjenega davka — vpiši znesek davka, ki ga je plačnik že odtegnil in plačal.",
+                  "Znesek davka po pogodbi — vpiši davek, ki za to izplačilo izhaja iz sporazuma in veljavne olajšave.",
+                  "Znesek zahtevanega vračila — vpiši razliko med plačanim davkom in davkom po sporazumu.",
+                  "Primer iz Srbije — če si davčni rezident Srbije in pri študentskem delu izpolnjuješ pogoje iz drugega odstavka 20. člena, v točki 1 navedi Srbijo in to določbo. Če je servis ob enem izplačilu odtegnil in plačal 50,00 EUR, olajšava pa pokriva celotno izplačilo tako, da po sporazumu dolguješ 0,00 EUR, zahtevaš 50,00 EUR. Zneski so ponazoritveni."
+                ]
+              },
+              {
+                "title": "5. Drugo",
+                "markdown": "- Po potrebi dodaj pojasnilo, na primer da k študentskemu zahtevku prilagaš specifikacijo več izplačil.",
+                "type": "actions",
+                "items": [
+                  "Po potrebi dodaj pojasnilo, na primer da k študentskemu zahtevku prilagaš specifikacijo več izplačil."
+                ]
+              },
+              {
+                "title": "6. Izjavljam",
+                "markdown": "- Preveri izjave o upravičenem lastniku dohodka, pravici do ugodnosti in točnosti podatkov. V V/Na vpiši kraj, v dne datum, zahtevek pa podpišeš ti ali pooblaščenec.",
+                "type": "actions",
+                "items": [
+                  "Preveri izjave o upravičenem lastniku dohodka, pravici do ugodnosti in točnosti podatkov. V V/Na vpiši kraj, v dne datum, zahtevek pa podpišeš ti ali pooblaščenec."
+                ]
+              },
+              {
+                "title": "7. Potrdilo pristojnega organa",
+                "markdown": "- To rubriko prepusti pristojnemu organu države rezidentstva. Organ potrdi državo rezidentstva ob izplačilu po določbi o rezidentstvu, vpiše kraj in datum ter obrazec žigosa in podpiše. Člen in odstavek o rezidentstvu imata drug namen kot podlaga za olajšavo v točki 1.",
+                "type": "actions",
+                "items": [
+                  "To rubriko prepusti pristojnemu organu države rezidentstva. Organ potrdi državo rezidentstva ob izplačilu po določbi o rezidentstvu, vpiše kraj in datum ter obrazec žigosa in podpiše. Člen in odstavek o rezidentstvu imata drug namen kot podlaga za olajšavo v točki 1."
+                ]
+              },
+              {
+                "title": "8. Podatki o pooblaščencu",
+                "markdown": "- Če te zastopa pooblaščenec, vpiši njegovo Ime in priimek, Naslov in Telefon ter zahtevku priloži Pooblastilo. Polje z oznako Izpolni davčni organ prepusti FURS-u.",
+                "type": "actions",
+                "items": [
+                  "Če te zastopa pooblaščenec, vpiši njegovo Ime in priimek, Naslov in Telefon ter zahtevku priloži Pooblastilo. Polje z oznako Izpolni davčni organ prepusti FURS-u."
+                ]
+              },
+              {
+                "title": "9. Podatki o bančnem računu",
+                "markdown": "- Vpiši številko računa in naziv banke za nakazilo vračila. Podatke prepiši iz podatkov banke in preveri vsako številko.",
+                "type": "actions",
+                "items": [
+                  "Vpiši številko računa in naziv banke za nakazilo vračila. Podatke prepiši iz podatkov banke in preveri vsako številko."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## 1. Mednarodna pogodba\n\n- Enter your country of tax residence and the treaty article and paragraph granting relief. If your version shows this option, select exemption or enter the applicable lower rate.\n\n## 2. Podatki o prejemniku dohodka\n\n- Enter your full name in Ime in priimek/firma. Under Podatki o prebivališču, enter your town, street, house number and postal details. Enter your contact number in Telefon and your country of citizenship in Državljanstvo.\n- Država rezidentstva prejemnika means your country of tax residence at the time of payment. The instructions allow a tax or other identification number in Davčna številka and say it is optional on the paper form.\n- Sedež and Kraj dejanskega upravljanja apply to entities. Select Ne under Poslovna enota v Republiki Sloveniji if this does not apply to you. Complete the establishment’s Naziv, Sedež/kraj, Telefon and Opis dejavnosti only if you select Da.\n\n## 3. Podatki o plačniku dohodka\n\n- Use the payment statement to enter the payer’s Naziv in pravno-organizacijska oblika, Naslov, Telefon and Davčna številka. For student work, use the details of the service that paid the income.\n- Select Da under Poslovna enota v Republiki Sloveniji only if the payer is a Slovenian permanent establishment of a non-resident. Use the payer’s records for the establishment’s Naziv, Opis dejavnosti, Sedež/kraj, Telefon and Davčna številka. Otherwise select Ne.\n\n## 4. Podatki o dohodku\n\n- Vrsta dohodka — describe the income precisely enough to apply the treaty, for example študentsko delo (student work).\n- Datum plačila — copy the actual payment date from your statement or payslip.\n- Znesek dohodka — enter the income amount shown on the statement. Use EUR to two decimal places.\n- Znesek odtegnjenega davka — enter the tax the payer has already withheld and paid.\n- Znesek davka po pogodbi — enter the tax due for this payment under the treaty and applicable relief.\n- Znesek zahtevanega vračila — enter the difference between the tax paid and the tax due under the treaty.\n- Example for Serbia — if you are a Serbian tax resident and qualify for student-work relief under Article 20(2), enter Serbia and that provision in section 1. If the service withheld and paid EUR 50.00 on one payment and the allowance covers that payment in full so the treaty tax is EUR 0.00, claim EUR 50.00. The amounts are illustrative.\n\n## 5. Drugo\n\n- Add an explanation if it helps, for example that your student claim includes an itemized statement for multiple payments.\n\n## 6. Izjavljam\n\n- Check the declarations on beneficial ownership, entitlement to relief and accuracy. Enter the place in V/Na and the date in dne, then sign the claim yourself or have your authorized representative sign.\n\n## 7. Potrdilo pristojnega organa\n\n- Leave this section to your country’s competent authority. It certifies your country of residence at the time of payment under the residence provision, enters the place and date, then stamps and signs. The residence article and paragraph serve a different purpose from the relief provision in section 1.\n\n## 8. Podatki o pooblaščencu\n\n- If a representative is acting for you, enter their Ime in priimek, Naslov and Telefon and attach the Pooblastilo. Leave the area marked Izpolni davčni organ for FURS.\n\n## 9. Podatki o bančnem računu\n\n- Enter the account number and bank name for payment of the refund. Copy the details from your bank and check every digit.",
+        "sl": "## 1. Mednarodna pogodba\n\n- Vpiši državo davčnega rezidentstva ter člen in odstavek sporazuma, ki omogočata olajšavo. Če različica obrazca ponuja izbiro, označi oprostitev ali vpiši veljavno nižjo stopnjo.\n\n## 2. Podatki o prejemniku dohodka\n\n- V Ime in priimek/firma vpiši ime in priimek. V Podatki o prebivališču vpiši naselje, ulico, hišno številko in pošto. V Telefon vpiši kontaktno številko, v Državljanstvo pa državo državljanstva.\n- Država rezidentstva prejemnika pomeni državo davčnega rezidentstva ob izplačilu. Navodila pri Davčna številka dopuščajo davčno ali drugo identifikacijsko številko in določajo, da ta podatek na papirnem obrazcu ni obvezen.\n- Polji Sedež in Kraj dejanskega upravljanja sta namenjeni pravnim osebam. Pri Poslovna enota v Republiki Sloveniji označi Ne, če ne velja zate. Naziv, Sedež/kraj, Telefon in Opis dejavnosti enote izpolniš le ob odgovoru Da.\n\n## 3. Podatki o plačniku dohodka\n\n- Iz specifikacije ali obračuna prepiši Naziv in pravno-organizacijska oblika, Naslov, Telefon in Davčna številka plačnika. Pri študentskem delu uporabi podatke servisa, ki je izplačal dohodek.\n- Pri Poslovna enota v Republiki Sloveniji označi Da le, če je plačnik slovenska poslovna enota nerezidenta. Nato iz podatkov plačnika izpolni Naziv, Opis dejavnosti, Sedež/kraj, Telefon in Davčna številka enote. Sicer označi Ne.\n\n## 4. Podatki o dohodku\n\n- Vrsta dohodka — dohodek opiši dovolj natančno za uporabo sporazuma, na primer študentsko delo.\n- Datum plačila — prepiši dejanski datum izplačila iz specifikacije ali obračuna.\n- Znesek dohodka — vpiši znesek dohodka iz obračuna. Zneske vpiši v EUR na dve decimalni mesti.\n- Znesek odtegnjenega davka — vpiši znesek davka, ki ga je plačnik že odtegnil in plačal.\n- Znesek davka po pogodbi — vpiši davek, ki za to izplačilo izhaja iz sporazuma in veljavne olajšave.\n- Znesek zahtevanega vračila — vpiši razliko med plačanim davkom in davkom po sporazumu.\n- Primer iz Srbije — če si davčni rezident Srbije in pri študentskem delu izpolnjuješ pogoje iz drugega odstavka 20. člena, v točki 1 navedi Srbijo in to določbo. Če je servis ob enem izplačilu odtegnil in plačal 50,00 EUR, olajšava pa pokriva celotno izplačilo tako, da po sporazumu dolguješ 0,00 EUR, zahtevaš 50,00 EUR. Zneski so ponazoritveni.\n\n## 5. Drugo\n\n- Po potrebi dodaj pojasnilo, na primer da k študentskemu zahtevku prilagaš specifikacijo več izplačil.\n\n## 6. Izjavljam\n\n- Preveri izjave o upravičenem lastniku dohodka, pravici do ugodnosti in točnosti podatkov. V V/Na vpiši kraj, v dne datum, zahtevek pa podpišeš ti ali pooblaščenec.\n\n## 7. Potrdilo pristojnega organa\n\n- To rubriko prepusti pristojnemu organu države rezidentstva. Organ potrdi državo rezidentstva ob izplačilu po določbi o rezidentstvu, vpiše kraj in datum ter obrazec žigosa in podpiše. Člen in odstavek o rezidentstvu imata drug namen kot podlaga za olajšavo v točki 1.\n\n## 8. Podatki o pooblaščencu\n\n- Če te zastopa pooblaščenec, vpiši njegovo Ime in priimek, Naslov in Telefon ter zahtevku priloži Pooblastilo. Polje z oznako Izpolni davčni organ prepusti FURS-u.\n\n## 9. Podatki o bančnem računu\n\n- Vpiši številko računa in naziv banke za nakazilo vračila. Podatke prepiši iz podatkov banke in preveri vsako številko."
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "d3191f84-7982-5d7a-94f2-3327aa628d30",
+      "vrstni_red": 5,
+      "naziv": {
+        "sr": "Predaj zahtev FURS-u",
+        "en": "Submit your claim to FURS",
+        "sl": "Oddaj zahtevek FURS-u"
+      },
+      "opis": {
+        "sr": "## Gde i kako predaješ zahtev?\n\n- U eDavki otvori elektronsku predaju uz KIDO 12 u grupi KIDO 9–12. Možeš ga predati i poštom ili lično u finansijskom uredu. Priloži dokaze za scenario koji se odnosi na tebe.\n- Ako za fizičko lice zahtev podnosi punomoćnik koji obavlja delatnost, eDavki navodi obaveznu elektronsku predaju.\n\n## Na koji rok da paziš?\n\n- Po članu 125, stav 4 ZDavP-2, opšti rok za povrat poreza koji nisi bio dužan da platiš je pet godina od plaćanja ili od sticanja pravnog osnova kojim je utvrđeno da porez nije bio dugovan. Za starije isplate zatraži od FURS-a da potvrdi početak roka za konkretan slučaj.\n\n## Koliko košta?\n\n- FURS ne naplaćuje taksu za podnošenje KIDO 12. Strani organ može naplatiti izdavanje potvrde o rezidentstvu.",
+        "_meta": {
+          "slug": "submit-kido-12",
+          "summary": {
+            "sr": "Predaj zahtev posle isplate i sačuvaj potvrdu o predaji.",
+            "en": "Submit the claim after payment and keep proof of submission.",
+            "sl": "Zahtevek oddaj po izplačilu in shrani potrdilo o oddaji."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "eDavki – Vračilo davka na podlagi mednarodnih pogodb",
+              "url": "https://edavki.durs.si/EdavkiPortal/OpenPortal/CommonPages/Opdynp/PageD.aspx?category=vracilo_fo"
+            },
+            {
+              "title": "PISRS – ZDavP-2, 125. člen",
+              "url": "https://pisrs.si/api/datoteke/integracije/358731846#page=69"
+            },
+            {
+              "title": "FURS – Finančni uradi",
+              "url": "https://www.fu.gov.si/kontakti/kontaktni_center_furs/#c6535"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Gde i kako predaješ zahtev?",
+                "markdown": "- U eDavki otvori elektronsku predaju uz KIDO 12 u grupi KIDO 9–12. Možeš ga predati i poštom ili lično u finansijskom uredu. Priloži dokaze za scenario koji se odnosi na tebe.\n- Ako za fizičko lice zahtev podnosi punomoćnik koji obavlja delatnost, eDavki navodi obaveznu elektronsku predaju.",
+                "type": "location",
+                "items": [
+                  "U eDavki otvori elektronsku predaju uz KIDO 12 u grupi KIDO 9–12. Možeš ga predati i poštom ili lično u finansijskom uredu. Priloži dokaze za scenario koji se odnosi na tebe.",
+                  "Ako za fizičko lice zahtev podnosi punomoćnik koji obavlja delatnost, eDavki navodi obaveznu elektronsku predaju."
+                ]
+              },
+              {
+                "title": "Na koji rok da paziš?",
+                "markdown": "- Po članu 125, stav 4 ZDavP-2, opšti rok za povrat poreza koji nisi bio dužan da platiš je pet godina od plaćanja ili od sticanja pravnog osnova kojim je utvrđeno da porez nije bio dugovan. Za starije isplate zatraži od FURS-a da potvrdi početak roka za konkretan slučaj.",
+                "type": "deadline",
+                "items": [
+                  "Po članu 125, stav 4 ZDavP-2, opšti rok za povrat poreza koji nisi bio dužan da platiš je pet godina od plaćanja ili od sticanja pravnog osnova kojim je utvrđeno da porez nije bio dugovan. Za starije isplate zatraži od FURS-a da potvrdi početak roka za konkretan slučaj."
+                ]
+              },
+              {
+                "title": "Koliko košta?",
+                "markdown": "- FURS ne naplaćuje taksu za podnošenje KIDO 12. Strani organ može naplatiti izdavanje potvrde o rezidentstvu.",
+                "type": "fees",
+                "items": [
+                  "FURS ne naplaćuje taksu za podnošenje KIDO 12. Strani organ može naplatiti izdavanje potvrde o rezidentstvu."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "Where and how do you submit the claim?",
+                "markdown": "- In eDavki, open electronic submission for KIDO 12 in the KIDO 9–12 group. You can also submit by post or in person at a financial office. Attach the evidence relevant to your case.\n- If a representative acting for an individual is a business or carries out a professional activity, eDavki requires electronic submission.",
+                "type": "location",
+                "items": [
+                  "In eDavki, open electronic submission for KIDO 12 in the KIDO 9–12 group. You can also submit by post or in person at a financial office. Attach the evidence relevant to your case.",
+                  "If a representative acting for an individual is a business or carries out a professional activity, eDavki requires electronic submission."
+                ]
+              },
+              {
+                "title": "Which time limit applies?",
+                "markdown": "- Article 125(4) of ZDavP-2 sets a general five-year limitation period for recovering tax you did not owe. It runs from payment or from obtaining the legal basis establishing that the tax was not due. For older payments, ask FURS to confirm when the period started in your case.",
+                "type": "deadline",
+                "items": [
+                  "Article 125(4) of ZDavP-2 sets a general five-year limitation period for recovering tax you did not owe. It runs from payment or from obtaining the legal basis establishing that the tax was not due. For older payments, ask FURS to confirm when the period started in your case."
+                ]
+              },
+              {
+                "title": "What does it cost?",
+                "markdown": "- FURS charges no filing fee for KIDO 12. The foreign authority may charge for issuing the residence certificate.",
+                "type": "fees",
+                "items": [
+                  "FURS charges no filing fee for KIDO 12. The foreign authority may charge for issuing the residence certificate."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kje in kako oddaš zahtevek?",
+                "markdown": "- V eDavkih odpri elektronsko oddajo pri KIDO 12 v skupini KIDO 9–12. Zahtevek lahko oddaš tudi po pošti ali osebno na finančnem uradu. Priloži dokazila za svoj primer.\n- Če vlogo za fizično osebo oddaja pooblaščenec, ki opravlja dejavnost, je po navodilih eDavkov obvezna elektronska oddaja.",
+                "type": "location",
+                "items": [
+                  "V eDavkih odpri elektronsko oddajo pri KIDO 12 v skupini KIDO 9–12. Zahtevek lahko oddaš tudi po pošti ali osebno na finančnem uradu. Priloži dokazila za svoj primer.",
+                  "Če vlogo za fizično osebo oddaja pooblaščenec, ki opravlja dejavnost, je po navodilih eDavkov obvezna elektronska oddaja."
+                ]
+              },
+              {
+                "title": "Na kateri rok moraš paziti?",
+                "markdown": "- Po četrtem odstavku 125. člena ZDavP-2 je splošni zastaralni rok za vračilo davka, ki ga nisi bil dolžan plačati, pet let od plačila ali pridobitve pravnega naslova, s katerim je bilo ugotovljeno, da davek ni bil dolgovan. Pri starejših izplačilih naj FURS potrdi začetek roka za tvoj primer.",
+                "type": "deadline",
+                "items": [
+                  "Po četrtem odstavku 125. člena ZDavP-2 je splošni zastaralni rok za vračilo davka, ki ga nisi bil dolžan plačati, pet let od plačila ali pridobitve pravnega naslova, s katerim je bilo ugotovljeno, da davek ni bil dolgovan. Pri starejših izplačilih naj FURS potrdi začetek roka za tvoj primer."
+                ]
+              },
+              {
+                "title": "Koliko stane?",
+                "markdown": "- FURS za vložitev KIDO 12 ne zaračuna takse. Tuji organ lahko zaračuna izdajo potrdila o rezidentstvu.",
+                "type": "fees",
+                "items": [
+                  "FURS za vložitev KIDO 12 ne zaračuna takse. Tuji organ lahko zaračuna izdajo potrdila o rezidentstvu."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## Where and how do you submit the claim?\n\n- In eDavki, open electronic submission for KIDO 12 in the KIDO 9–12 group. You can also submit by post or in person at a financial office. Attach the evidence relevant to your case.\n- If a representative acting for an individual is a business or carries out a professional activity, eDavki requires electronic submission.\n\n## Which time limit applies?\n\n- Article 125(4) of ZDavP-2 sets a general five-year limitation period for recovering tax you did not owe. It runs from payment or from obtaining the legal basis establishing that the tax was not due. For older payments, ask FURS to confirm when the period started in your case.\n\n## What does it cost?\n\n- FURS charges no filing fee for KIDO 12. The foreign authority may charge for issuing the residence certificate.",
+        "sl": "## Kje in kako oddaš zahtevek?\n\n- V eDavkih odpri elektronsko oddajo pri KIDO 12 v skupini KIDO 9–12. Zahtevek lahko oddaš tudi po pošti ali osebno na finančnem uradu. Priloži dokazila za svoj primer.\n- Če vlogo za fizično osebo oddaja pooblaščenec, ki opravlja dejavnost, je po navodilih eDavkov obvezna elektronska oddaja.\n\n## Na kateri rok moraš paziti?\n\n- Po četrtem odstavku 125. člena ZDavP-2 je splošni zastaralni rok za vračilo davka, ki ga nisi bil dolžan plačati, pet let od plačila ali pridobitve pravnega naslova, s katerim je bilo ugotovljeno, da davek ni bil dolgovan. Pri starejših izplačilih naj FURS potrdi začetek roka za tvoj primer.\n\n## Koliko stane?\n\n- FURS za vložitev KIDO 12 ne zaračuna takse. Tuji organ lahko zaračuna izdajo potrdila o rezidentstvu."
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "339ceac9-b3e1-5d79-ab4b-1ebd7ac10cad",
+      "vrstni_red": 6,
+      "naziv": {
+        "sr": "Prati obradu i po potrebi dopuni zahtev",
+        "en": "Track the claim and provide evidence if asked",
+        "sl": "Spremljaj obravnavo in po potrebi dopolni zahtevek"
+      },
+      "opis": {
+        "sr": "## Šta radiš dok FURS obrađuje zahtev?\n\n- Sačuvaj kopiju zahteva i dokaz o predaji. Prati eDavki ili poštu, zavisno od načina dostave.\n- Ako te FURS pozove da dopuniš zahtev, predaj tražene dokaze ili pojašnjenja do roka iz poziva. Na primer, može tražiti dodatne dokaze da ispunjavaš uslove sporazuma.",
+        "_meta": {
+          "slug": "follow-kido-claim",
+          "summary": {
+            "sr": "Prati obaveštenja i odgovori na zahtev FURS-a za dopunu.",
+            "en": "Watch for notices and respond if FURS requests more information.",
+            "sl": "Spremljaj obvestila in odgovori na poziv FURS-a za dopolnitev."
+          },
+          "required": false,
+          "sources": [
+            {
+              "title": "eDavki – Obrazec KIDO 12",
+              "url": "https://edavki.durs.si/OpenPortal/Dokumenti/kido_12.i.sl.pdf"
+            },
+            {
+              "title": "eDavki – Vračilo davka na podlagi mednarodnih pogodb",
+              "url": "https://edavki.durs.si/EdavkiPortal/OpenPortal/CommonPages/Opdynp/PageD.aspx?category=vracilo_fo"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "kido-eligibility-evidence",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Priloži ako FURS zatraži dopunu.",
+                "en": "Provide it if FURS requests additional evidence.",
+                "sl": "Priloži, če FURS zahteva dopolnitev."
+              }
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Šta radiš dok FURS obrađuje zahtev?",
+                "markdown": "- Sačuvaj kopiju zahteva i dokaz o predaji. Prati eDavki ili poštu, zavisno od načina dostave.\n- Ako te FURS pozove da dopuniš zahtev, predaj tražene dokaze ili pojašnjenja do roka iz poziva. Na primer, može tražiti dodatne dokaze da ispunjavaš uslove sporazuma.",
+                "type": "actions",
+                "items": [
+                  "Sačuvaj kopiju zahteva i dokaz o predaji. Prati eDavki ili poštu, zavisno od načina dostave.",
+                  "Ako te FURS pozove da dopuniš zahtev, predaj tražene dokaze ili pojašnjenja do roka iz poziva. Na primer, može tražiti dodatne dokaze da ispunjavaš uslove sporazuma."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "What should you do while FURS reviews the claim?",
+                "markdown": "- Keep a copy of your claim and proof of submission. Check eDavki or post, depending on how notices are delivered.\n- If FURS requests more information, submit the requested evidence or explanation by the deadline in the notice. It may, for example, ask for more proof that you qualify under the treaty.",
+                "type": "actions",
+                "items": [
+                  "Keep a copy of your claim and proof of submission. Check eDavki or post, depending on how notices are delivered.",
+                  "If FURS requests more information, submit the requested evidence or explanation by the deadline in the notice. It may, for example, ask for more proof that you qualify under the treaty."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kaj storiš med obravnavo zahtevka?",
+                "markdown": "- Shrani kopijo zahtevka in dokazilo o oddaji. Spremljaj eDavke ali pošto glede na način vročanja.\n- Če te FURS pozove k dopolnitvi, predloži zahtevana dokazila ali pojasnila do roka v pozivu. Zahteva lahko na primer dodatna dokazila o izpolnjevanju pogojev iz sporazuma.",
+                "type": "actions",
+                "items": [
+                  "Shrani kopijo zahtevka in dokazilo o oddaji. Spremljaj eDavke ali pošto glede na način vročanja.",
+                  "Če te FURS pozove k dopolnitvi, predloži zahtevana dokazila ali pojasnila do roka v pozivu. Zahteva lahko na primer dodatna dokazila o izpolnjevanju pogojev iz sporazuma."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## What should you do while FURS reviews the claim?\n\n- Keep a copy of your claim and proof of submission. Check eDavki or post, depending on how notices are delivered.\n- If FURS requests more information, submit the requested evidence or explanation by the deadline in the notice. It may, for example, ask for more proof that you qualify under the treaty.",
+        "sl": "## Kaj storiš med obravnavo zahtevka?\n\n- Shrani kopijo zahtevka in dokazilo o oddaji. Spremljaj eDavke ali pošto glede na način vročanja.\n- Če te FURS pozove k dopolnitvi, predloži zahtevana dokazila ali pojasnila do roka v pozivu. Zahteva lahko na primer dodatna dokazila o izpolnjevanju pogojev iz sporazuma."
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "cb3dc38f-7545-57b8-8f0e-b7c7c41cb0a3",
+      "vrstni_red": 7,
+      "naziv": {
+        "sr": "Proveri odluku i uplatu",
+        "en": "Check the decision and refund payment",
+        "sl": "Preveri odločbo in nakazilo"
+      },
+      "opis": {
+        "sr": "## Šta dobijaš?\n\n- Pročitaj odluku FURS-a, proveri na koje se isplate odnosi i koliki je povrat odobren. Ako je odobren, proveri uplatu na račun koji si naveo.\n- Ako je zahtev odbijen ili delimično odobren, pročitaj razloge i pouku o pravnom leku. U odluci proveri rok i način podnošenja pravnog leka.",
+        "_meta": {
+          "slug": "review-kido-decision",
+          "summary": {
+            "sr": "Proveri odobreni iznos i račun za uplatu, a po potrebi pročitaj uputstvo o pravnom leku.",
+            "en": "Check the approved amount and payment account and read the appeal instructions if needed.",
+            "sl": "Preveri odobreni znesek in račun za nakazilo ter po potrebi preberi pravni pouk."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "eDavki – Vračilo davka na podlagi mednarodnih pogodb",
+              "url": "https://edavki.durs.si/EdavkiPortal/OpenPortal/CommonPages/Opdynp/PageD.aspx?category=vracilo_fo"
+            },
+            {
+              "title": "PISRS – ZDavP-2, 262. člen",
+              "url": "https://pisrs.si/api/datoteke/integracije/358731846#page=160"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Šta dobijaš?",
+                "markdown": "- Pročitaj odluku FURS-a, proveri na koje se isplate odnosi i koliki je povrat odobren. Ako je odobren, proveri uplatu na račun koji si naveo.\n- Ako je zahtev odbijen ili delimično odobren, pročitaj razloge i pouku o pravnom leku. U odluci proveri rok i način podnošenja pravnog leka.",
+                "type": "result",
+                "items": [
+                  "Pročitaj odluku FURS-a, proveri na koje se isplate odnosi i koliki je povrat odobren. Ako je odobren, proveri uplatu na račun koji si naveo.",
+                  "Ako je zahtev odbijen ili delimično odobren, pročitaj razloge i pouku o pravnom leku. U odluci proveri rok i način podnošenja pravnog leka."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "What do you receive?",
+                "markdown": "- Read the FURS decision, check which payments it covers and what refund was approved. If approved, check the payment to the account you supplied.\n- If the claim is refused or only partly approved, read the reasons and the appeal instructions. Check the decision for the deadline and method for filing an appeal.",
+                "type": "result",
+                "items": [
+                  "Read the FURS decision, check which payments it covers and what refund was approved. If approved, check the payment to the account you supplied.",
+                  "If the claim is refused or only partly approved, read the reasons and the appeal instructions. Check the decision for the deadline and method for filing an appeal."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kaj prejmeš?",
+                "markdown": "- Preberi odločbo FURS-a, preveri, na katera izplačila se nanaša, in višino odobrenega vračila. Če je vračilo odobreno, preveri nakazilo na račun, ki si ga navedel.\n- Če je zahtevek zavrnjen ali je vračilo odobreno le delno, preberi obrazložitev in pravni pouk. V odločbi preveri rok in način vložitve pravnega sredstva.",
+                "type": "result",
+                "items": [
+                  "Preberi odločbo FURS-a, preveri, na katera izplačila se nanaša, in višino odobrenega vračila. Če je vračilo odobreno, preveri nakazilo na račun, ki si ga navedel.",
+                  "Če je zahtevek zavrnjen ali je vračilo odobreno le delno, preberi obrazložitev in pravni pouk. V odločbi preveri rok in način vložitve pravnega sredstva."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## What do you receive?\n\n- Read the FURS decision, check which payments it covers and what refund was approved. If approved, check the payment to the account you supplied.\n- If the claim is refused or only partly approved, read the reasons and the appeal instructions. Check the decision for the deadline and method for filing an appeal.",
+        "sl": "## Kaj prejmeš?\n\n- Preberi odločbo FURS-a, preveri, na katera izplačila se nanaša, in višino odobrenega vračila. Če je vračilo odobreno, preveri nakazilo na račun, ki si ga navedel.\n- Če je zahtevek zavrnjen ali je vračilo odobreno le delno, preberi obrazložitev in pravni pouk. V odločbi preveri rok in način vložitve pravnega sredstva."
+      },
+      "ciljna_skupina": "ALL"
+    }
+  ],
+  "institutions": [
+    "furs"
+  ]
+}'::jsonb;
+    process_id uuid;
+    step record;
+    doc record;
+    doc_id uuid;
+    link jsonb;
+    document_ids jsonb := '{}';
+    institution_ids jsonb;
+    missing_institution text;
+begin
+    insert into public.postopki as p (koda, naziv, opis, vrstni_red, ciljna_skupina, drzava_koda, aktiven)
+    values (content->>'koda', content->'naziv', content->'opis', (content->>'vrstni_red')::integer,
+            content->>'ciljna_skupina', content->>'drzava_koda', true)
+    on conflict (koda) do update
+        set naziv = p.naziv || excluded.naziv, opis = p.opis || excluded.opis,
+            vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina,
+            drzava_koda = excluded.drzava_koda, aktiven = true
+    returning id into process_id;
+
+    -- Never mix an unrelated demo or a renamed step with an existing user's guide.
+    if exists (
+        select 1 from public.koraki k where k.postopek_id = process_id
+        and not exists (select 1 from jsonb_array_elements(content->'steps') s
+                        where (s->>'id')::uuid = k.id)
+    ) then
+        raise exception 'Unmanaged steps in %. Review existing data before importing.', content->>'koda';
+    end if;
+
+    -- An explicit list manages links only for this guide. Legacy manifests leave them as they are.
+    if content ? 'institutions' then
+        select coalesce(jsonb_object_agg(i.koda, i.id), '{}'::jsonb)
+        into institution_ids
+        from public.ustanove i
+        where (content->'institutions') ? i.koda;
+
+        select code into missing_institution
+        from jsonb_array_elements_text(content->'institutions') as institutions(code)
+        where not (institution_ids ? code)
+        limit 1;
+        if found then
+            raise exception 'Unknown institution % in %. Use a code from public.ustanove.',
+                missing_institution, content->>'koda';
+        end if;
+
+        delete from public.postopek_ustanove
+        where postopek_id = process_id
+          and not exists (
+              select 1 from jsonb_each_text(institution_ids) as i(code, id)
+              where i.id::uuid = ustanova_id
+          );
+        insert into public.postopek_ustanove (postopek_id, ustanova_id, vrstni_red)
+        select process_id, (institution_ids->>code)::uuid, position::smallint
+        from jsonb_array_elements_text(content->'institutions') with ordinality as institutions(code, position)
+        on conflict (postopek_id, ustanova_id) do update set vrstni_red = excluded.vrstni_red;
+    end if;
+
+    -- Resolve old step-scoped UUIDs by slug. New documents have a shared, step-independent UUID.
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := coalesce(
+            (select d.id from public.dokumenti d where d.podroben_opis#>>'{_meta,slug}' = doc.key),
+            (doc.value->>'id')::uuid
+        );
+        document_ids := document_ids || jsonb_build_object(doc.key, doc_id);
+    end loop;
+    if exists (
+        select 1 from public.postopek_dokumenti pd
+        where pd.postopek_id = process_id
+          and not exists (select 1 from jsonb_each_text(document_ids) item where item.value::uuid = pd.dokument_id)
+    ) then
+        raise exception 'Unmanaged documents in %. Review existing links before importing.', content->>'koda';
+    end if;
+
+    -- Clear positions first so checklist items can swap places without a uniqueness conflict.
+    update public.postopek_dokumenti set polozaj_na_seznamu = null where postopek_id = process_id;
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := (document_ids->>doc.key)::uuid;
+        insert into public.dokumenti as d
+            (id, naziv, kratek_opis, podroben_opis, pristojna_ustanova, obrazec_url)
+        values (doc_id, doc.value->'naziv', doc.value->'kratek_opis', doc.value->'podroben_opis',
+                doc.value->'pristojna_ustanova', doc.value->>'obrazec_url')
+        on conflict (id) do update
+            set naziv = d.naziv || excluded.naziv, kratek_opis = d.kratek_opis || excluded.kratek_opis,
+                podroben_opis = d.podroben_opis || excluded.podroben_opis,
+                pristojna_ustanova = d.pristojna_ustanova || excluded.pristojna_ustanova,
+                obrazec_url = excluded.obrazec_url
+            where d.podroben_opis#>>'{_meta,slug}' = doc.key;
+        if not found then
+            raise exception 'Conflicting document ID for %', doc.key;
+        end if;
+        insert into public.postopek_dokumenti (postopek_id, dokument_id, polozaj_na_seznamu)
+        values (process_id, doc_id, (doc.value->>'polozaj_na_seznamu')::smallint)
+        on conflict (postopek_id, dokument_id) do update
+            set polozaj_na_seznamu = excluded.polozaj_na_seznamu;
+    end loop;
+
+    for step in select * from jsonb_to_recordset(content->'steps')
+        as data(id uuid, naziv jsonb, opis jsonb, vrstni_red integer, ciljna_skupina text)
+    loop
+        -- The validated opis contains localized Markdown and one metadata object.
+        insert into public.koraki as k (id, postopek_id, naziv, opis, podroben_opis, vrstni_red, ciljna_skupina)
+        values (step.id, process_id, step.naziv, step.opis, step.opis - '_meta', step.vrstni_red, step.ciljna_skupina)
+        on conflict (id) do update
+            set naziv = k.naziv || excluded.naziv,
+                -- A shallow merge would lose summaries and sections in languages omitted by this import.
+                opis = k.opis || excluded.opis || jsonb_build_object('_meta',
+                    coalesce(k.opis->'_meta', '{}') || (excluded.opis->'_meta') || jsonb_build_object(
+                        'summary', coalesce(k.opis#>'{_meta,summary}', '{}') || (excluded.opis#>'{_meta,summary}'),
+                        'sections', coalesce(k.opis#>'{_meta,sections}', '{}') || (excluded.opis#>'{_meta,sections}')
+                    )),
+                podroben_opis = k.podroben_opis || excluded.podroben_opis,
+                vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina
+            where k.postopek_id = process_id;
+        if not found then
+            raise exception 'Step % belongs to another process', step.id;
+        end if;
+
+        -- Replace only this step's role links, including placeholder roles from the catalog migration.
+        delete from public.korak_dokumenti where postopek_id = process_id and korak_id = step.id;
+        for link in select value from jsonb_array_elements(step.opis#>'{_meta,documents}')
+        loop
+            insert into public.korak_dokumenti (postopek_id, korak_id, dokument_id, vloga, obvezen)
+            select process_id, step.id, (document_ids->>(link->>'slug'))::uuid, role, link->>'requirement' = 'required'
+            from jsonb_array_elements_text(link->'roles') as roles(role);
+        end loop;
+    end loop;
+end
+$import$;
+
 -- Guide: prvo_dovoljenje
 -- Imports one validated guide atomically. Generated seed data comes from process.json and Markdown.
 -- Used by the AuslenderSI Python importer and local Supabase initialization.
@@ -6434,6 +7839,1254 @@ declare
         },
         "en": "## What should you do?\n\n- Check your post. If FURS asks for additional information, follow the instructions in its notice.\n- Check the details on the Potrdilo o dodeljeni davčni številki certificate and keep it.\n\n## When will the certificate arrive?\n\n- Within 8 days of receipt of your complete application, usually by post.\n- Report changes that FURS does not obtain from official records within 8 days of the change.",
         "sl": "## Kaj moraš narediti?\n\n- Spremljaj pošto. Če FURS zahteva dopolnitev, odgovori v skladu z navodili iz poziva.\n- Preveri podatke na potrdilu Potrdilo o dodeljeni davčni številki in ga shrani.\n\n## Kdaj prejmeš potrdilo?\n\n- V 8 dneh od prejema popolne prijave, praviloma po pošti.\n- Spremembe, ki jih FURS ne pridobi po uradni dolžnosti, prijavi v 8 dneh od nastanka."
+      },
+      "ciljna_skupina": "ALL"
+    }
+  ],
+  "institutions": [
+    "furs"
+  ]
+}'::jsonb;
+    process_id uuid;
+    step record;
+    doc record;
+    doc_id uuid;
+    link jsonb;
+    document_ids jsonb := '{}';
+    institution_ids jsonb;
+    missing_institution text;
+begin
+    insert into public.postopki as p (koda, naziv, opis, vrstni_red, ciljna_skupina, drzava_koda, aktiven)
+    values (content->>'koda', content->'naziv', content->'opis', (content->>'vrstni_red')::integer,
+            content->>'ciljna_skupina', content->>'drzava_koda', true)
+    on conflict (koda) do update
+        set naziv = p.naziv || excluded.naziv, opis = p.opis || excluded.opis,
+            vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina,
+            drzava_koda = excluded.drzava_koda, aktiven = true
+    returning id into process_id;
+
+    -- Never mix an unrelated demo or a renamed step with an existing user's guide.
+    if exists (
+        select 1 from public.koraki k where k.postopek_id = process_id
+        and not exists (select 1 from jsonb_array_elements(content->'steps') s
+                        where (s->>'id')::uuid = k.id)
+    ) then
+        raise exception 'Unmanaged steps in %. Review existing data before importing.', content->>'koda';
+    end if;
+
+    -- An explicit list manages links only for this guide. Legacy manifests leave them as they are.
+    if content ? 'institutions' then
+        select coalesce(jsonb_object_agg(i.koda, i.id), '{}'::jsonb)
+        into institution_ids
+        from public.ustanove i
+        where (content->'institutions') ? i.koda;
+
+        select code into missing_institution
+        from jsonb_array_elements_text(content->'institutions') as institutions(code)
+        where not (institution_ids ? code)
+        limit 1;
+        if found then
+            raise exception 'Unknown institution % in %. Use a code from public.ustanove.',
+                missing_institution, content->>'koda';
+        end if;
+
+        delete from public.postopek_ustanove
+        where postopek_id = process_id
+          and not exists (
+              select 1 from jsonb_each_text(institution_ids) as i(code, id)
+              where i.id::uuid = ustanova_id
+          );
+        insert into public.postopek_ustanove (postopek_id, ustanova_id, vrstni_red)
+        select process_id, (institution_ids->>code)::uuid, position::smallint
+        from jsonb_array_elements_text(content->'institutions') with ordinality as institutions(code, position)
+        on conflict (postopek_id, ustanova_id) do update set vrstni_red = excluded.vrstni_red;
+    end if;
+
+    -- Resolve old step-scoped UUIDs by slug. New documents have a shared, step-independent UUID.
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := coalesce(
+            (select d.id from public.dokumenti d where d.podroben_opis#>>'{_meta,slug}' = doc.key),
+            (doc.value->>'id')::uuid
+        );
+        document_ids := document_ids || jsonb_build_object(doc.key, doc_id);
+    end loop;
+    if exists (
+        select 1 from public.postopek_dokumenti pd
+        where pd.postopek_id = process_id
+          and not exists (select 1 from jsonb_each_text(document_ids) item where item.value::uuid = pd.dokument_id)
+    ) then
+        raise exception 'Unmanaged documents in %. Review existing links before importing.', content->>'koda';
+    end if;
+
+    -- Clear positions first so checklist items can swap places without a uniqueness conflict.
+    update public.postopek_dokumenti set polozaj_na_seznamu = null where postopek_id = process_id;
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := (document_ids->>doc.key)::uuid;
+        insert into public.dokumenti as d
+            (id, naziv, kratek_opis, podroben_opis, pristojna_ustanova, obrazec_url)
+        values (doc_id, doc.value->'naziv', doc.value->'kratek_opis', doc.value->'podroben_opis',
+                doc.value->'pristojna_ustanova', doc.value->>'obrazec_url')
+        on conflict (id) do update
+            set naziv = d.naziv || excluded.naziv, kratek_opis = d.kratek_opis || excluded.kratek_opis,
+                podroben_opis = d.podroben_opis || excluded.podroben_opis,
+                pristojna_ustanova = d.pristojna_ustanova || excluded.pristojna_ustanova,
+                obrazec_url = excluded.obrazec_url
+            where d.podroben_opis#>>'{_meta,slug}' = doc.key;
+        if not found then
+            raise exception 'Conflicting document ID for %', doc.key;
+        end if;
+        insert into public.postopek_dokumenti (postopek_id, dokument_id, polozaj_na_seznamu)
+        values (process_id, doc_id, (doc.value->>'polozaj_na_seznamu')::smallint)
+        on conflict (postopek_id, dokument_id) do update
+            set polozaj_na_seznamu = excluded.polozaj_na_seznamu;
+    end loop;
+
+    for step in select * from jsonb_to_recordset(content->'steps')
+        as data(id uuid, naziv jsonb, opis jsonb, vrstni_red integer, ciljna_skupina text)
+    loop
+        -- The validated opis contains localized Markdown and one metadata object.
+        insert into public.koraki as k (id, postopek_id, naziv, opis, podroben_opis, vrstni_red, ciljna_skupina)
+        values (step.id, process_id, step.naziv, step.opis, step.opis - '_meta', step.vrstni_red, step.ciljna_skupina)
+        on conflict (id) do update
+            set naziv = k.naziv || excluded.naziv,
+                -- A shallow merge would lose summaries and sections in languages omitted by this import.
+                opis = k.opis || excluded.opis || jsonb_build_object('_meta',
+                    coalesce(k.opis->'_meta', '{}') || (excluded.opis->'_meta') || jsonb_build_object(
+                        'summary', coalesce(k.opis#>'{_meta,summary}', '{}') || (excluded.opis#>'{_meta,summary}'),
+                        'sections', coalesce(k.opis#>'{_meta,sections}', '{}') || (excluded.opis#>'{_meta,sections}')
+                    )),
+                podroben_opis = k.podroben_opis || excluded.podroben_opis,
+                vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina
+            where k.postopek_id = process_id;
+        if not found then
+            raise exception 'Step % belongs to another process', step.id;
+        end if;
+
+        -- Replace only this step's role links, including placeholder roles from the catalog migration.
+        delete from public.korak_dokumenti where postopek_id = process_id and korak_id = step.id;
+        for link in select value from jsonb_array_elements(step.opis#>'{_meta,documents}')
+        loop
+            insert into public.korak_dokumenti (postopek_id, korak_id, dokument_id, vloga, obvezen)
+            select process_id, step.id, (document_ids->>(link->>'slug'))::uuid, role, link->>'requirement' = 'required'
+            from jsonb_array_elements_text(link->'roles') as roles(role);
+        end loop;
+    end loop;
+end
+$import$;
+
+-- Guide: ugotovitev_rezidentstva_prihod
+-- Imports one validated guide atomically. Generated seed data comes from process.json and Markdown.
+-- Used by the AuslenderSI Python importer and local Supabase initialization.
+do $import$
+declare
+    content jsonb := '{
+  "koda": "ugotovitev_rezidentstva_prihod",
+  "ciljna_skupina": "ALL",
+  "drzava_koda": null,
+  "documents": {
+    "single-residence-work-permit": {
+      "id": "cfbfa903-e60e-59e1-8421-68d6dbee56fc",
+      "naziv": {
+        "sr": "Jedinstvena dozvola za boravak i rad",
+        "en": "Single residence and work permit",
+        "sl": "Enotno dovoljenje za prebivanje in delo"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi kopiju važeće dozvole ako je imaš.",
+        "en": "Prepare a copy of your valid permit if you hold one.",
+        "sl": "Pripravi kopijo veljavnega dovoljenja, če ga imaš."
+      },
+      "podroben_opis": {
+        "sr": "Koristi kopiju dozvole za period na koji se odnosi zahtev. Ako imaš drugi dokument o boravku ili radu, navedi koji dokument potkrepljuje tvoje navode.",
+        "_meta": {
+          "slug": "single-residence-work-permit",
+          "type": "potvrda"
+        },
+        "en": "Use a copy of the permit covering the application period. If you hold another residence or work document, indicate which document supports your statements.",
+        "sl": "Uporabi kopijo dovoljenja za obdobje, na katero se nanaša vloga. Če imaš drugo listino o prebivanju ali delu, navedi, katera listina dokazuje tvoje navedbe."
+      },
+      "pristojna_ustanova": {
+        "sr": "Upravna enota",
+        "en": "Administrative unit (upravna enota)",
+        "sl": "Upravna enota"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 2
+    },
+    "temporary-address-registration-certificate": {
+      "id": "3cce36db-31f0-5bd6-8c5e-84aadb0f54ce",
+      "naziv": {
+        "sr": "Potvrda o prijavi ili odjavi privremenog prebivališta",
+        "en": "Certificate of registration or deregistration of temporary residence",
+        "sl": "Potrdilo o prijavi ali odjavi začasnega prebivališča"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi potvrdu koja dokazuje prijavu ili odjavu privremene adrese.",
+        "en": "Prepare a certificate showing that your temporary address was registered or deregistered.",
+        "sl": "Pripravi potrdilo o prijavi ali odjavi začasnega naslova."
+      },
+      "podroben_opis": {
+        "sr": "Potvrdu zatraži od organa koji je evidentirao prijavu ili odjavu privremenog prebivališta.",
+        "_meta": {
+          "slug": "temporary-address-registration-certificate",
+          "type": "potvrda"
+        },
+        "en": "Request the certificate from the authority that recorded the registration or deregistration of your temporary residence.",
+        "sl": "Za potrdilo zaprosi pri organu, ki je evidentiral prijavo ali odjavo začasnega prebivališča."
+      },
+      "pristojna_ustanova": {
+        "sr": "Organ nadležan za evidenciju privremenog prebivališta",
+        "en": "The authority responsible for temporary residence records",
+        "sl": "Organ, pristojen za evidenco začasnega prebivališča"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 3
+    },
+    "rental-agreement": {
+      "id": "76905358-ad0e-5cae-9781-bc0ca873981f",
+      "naziv": {
+        "sr": "Ugovor o zakupu stana",
+        "en": "Tenancy agreement",
+        "sl": "Najemna pogodba"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi kopiju ugovora za adresu koju navodiš.",
+        "en": "Prepare a copy of the agreement for the address you report.",
+        "sl": "Pripravi kopijo najemne pogodbe za naslov, ki ga navajaš."
+      },
+      "podroben_opis": {
+        "sr": "Koristi potpisani ugovor sa adresom i periodom zakupa. Zatraži kopiju od stanodavca ako je nemaš.",
+        "_meta": {
+          "slug": "rental-agreement",
+          "type": "ostalo"
+        },
+        "en": "Use the signed agreement showing the address and rental period. Ask your landlord for a copy if you do not have one.",
+        "sl": "Uporabi podpisano pogodbo z naslovom in obdobjem najema. Če kopije nimaš, zanjo prosi najemodajalca."
+      },
+      "pristojna_ustanova": {
+        "sr": "Stanodavac i zakupac",
+        "en": "Landlord and tenant",
+        "sl": "Najemodajalec in najemnik"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 4
+    },
+    "employment-contract": {
+      "id": "09ef5d33-6dc0-58a6-8dbd-6f828d652acd",
+      "naziv": {
+        "sr": "Ugovor o radu",
+        "en": "Employment contract",
+        "sl": "Pogodba o zaposlitvi"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi kopiju ugovora koji važi za relevantan period.",
+        "en": "Prepare a copy of the contract covering the relevant period.",
+        "sl": "Pripravi kopijo pogodbe, ki velja za zadevno obdobje."
+      },
+      "podroben_opis": {
+        "sr": "Uzmi kopiju potpisanog ugovora sa podacima o poslodavcu i periodu zaposlenja. Zatraži kopiju od poslodavca ako je nemaš.",
+        "_meta": {
+          "slug": "employment-contract",
+          "type": "ostalo"
+        },
+        "en": "Use a copy of the signed contract showing the employer and employment period. Ask your employer for a copy if you do not have one.",
+        "sl": "Uporabi kopijo podpisane pogodbe s podatki o delodajalcu in obdobju zaposlitve. Če je nimaš, zanjo prosi delodajalca."
+      },
+      "pristojna_ustanova": {
+        "sr": "Poslodavac i zaposleni",
+        "en": "Employer and employee",
+        "sl": "Delodajalec in zaposleni"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 5
+    },
+    "work-permit": {
+      "id": "3180d8ee-fd3c-5036-952b-2fe9c43dcf3d",
+      "naziv": {
+        "sr": "Radna dozvola",
+        "en": "Work permit",
+        "sl": "Delovno dovoljenje"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi kopiju radne dozvole ako je izdata za tvoj slučaj.",
+        "en": "Prepare a copy of the work permit if one was issued in your case.",
+        "sl": "Pripravi kopijo delovnega dovoljenja, če je bilo izdano za tvoj primer."
+      },
+      "podroben_opis": {
+        "sr": "Koristi dozvolu koja se odnosi na rad i period koji navodiš u zahtevu.",
+        "_meta": {
+          "slug": "work-permit",
+          "type": "potvrda"
+        },
+        "en": "Use the permit covering the work and period you report in the application.",
+        "sl": "Uporabi dovoljenje, ki se nanaša na delo in obdobje, navedeno v vlogi."
+      },
+      "pristojna_ustanova": {
+        "sr": "Organ koji je izdao radnu dozvolu",
+        "en": "Authority that issued the work permit",
+        "sl": "Organ, ki je izdal delovno dovoljenje"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 6
+    },
+    "study-admission": {
+      "id": "00562d55-4fc6-538d-b842-54352189c8f0",
+      "naziv": {
+        "sr": "Potvrda o upisu ili odgovarajući dokaz o prijemu",
+        "en": "Certificate of enrolment or other suitable proof of admission",
+        "sl": "Potrdilo o vpisu ali ustrezno dokazilo o sprejemu"
+      },
+      "kratek_opis": {
+        "sr": "Od ustanove traži potrdilo o vpisu ili drugi dokaz o prijemu koji odgovara tvom programu.",
+        "en": "Ask the institution for a potrdilo o vpisu or other proof of admission that fits your programme.",
+        "sl": "Pri ustanovi zaprosi za potrdilo o vpisu ali drugo dokazilo o sprejemu, ki ustreza tvojemu programu."
+      },
+      "podroben_opis": {
+        "sr": "Za redovne studije obrati se studentskoj službi ustanove. Za razmenu ili obuku traži dokaz od ustanove ili organizacije koja vodi program. U odgovarajućim slučajevima potvrdu može izdati nadležni državni organ ili davalac stipendije.",
+        "_meta": {
+          "slug": "study-admission",
+          "type": "potvrda"
+        },
+        "en": "For regular studies, contact the institution’s student services. For an exchange or training programme, ask the institution or organisation that runs it. Where applicable, the relevant public authority or scholarship provider can issue the certificate.",
+        "sl": "Pri rednem študiju se obrni na študentski referat ustanove. Za izmenjavo ali usposabljanje zaprosi za dokazilo pri ustanovi ali organizaciji, ki izvaja program. Kjer je ustrezno, lahko potrdilo izda pristojni državni organ ali štipenditor."
+      },
+      "pristojna_ustanova": {
+        "sr": "Obrazovna ustanova ili drugi nadležni izdavalac za tvoj program",
+        "en": "The educational institution or another competent issuer for your programme",
+        "sl": "Izobraževalna ustanova ali drug pristojni izdajatelj za tvoj program"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 7
+    },
+    "tax-residence-arrival-form": {
+      "id": "1e1d5157-8c76-5770-acf2-20178805fbfb",
+      "naziv": {
+        "sr": "Zahtev za utvrđivanje poreskog rezidentstva pri dolasku",
+        "en": "Application to determine tax residence on arrival",
+        "sl": "Vloga za ugotavljanje rezidentskega statusa – prihod v RS"
+      },
+      "kratek_opis": {
+        "sr": "Preuzmi aktuelni obrazac za dolazak u Sloveniju.",
+        "en": "Download the current form for moving to Slovenia.",
+        "sl": "Prenesi veljavni obrazec za prihod v Slovenijo."
+      },
+      "podroben_opis": {
+        "sr": "Popuni obrazac za dolazak, navedi dokaze koje prilažeš i potpiši ga pre predaje.",
+        "_meta": {
+          "slug": "tax-residence-arrival-form",
+          "type": "obrazac"
+        },
+        "en": "Complete the arrival form, list your evidence and sign it before submission.",
+        "sl": "Izpolni obrazec za prihod, navedi priložena dokazila in ga pred oddajo podpiši."
+      },
+      "pristojna_ustanova": {
+        "sr": "Finančna uprava Republike Slovenije (FURS)",
+        "en": "Finančna uprava Republike Slovenije (FURS)",
+        "sl": "Finančna uprava Republike Slovenije (FURS)"
+      },
+      "obrazec_url": "https://edavki.durs.si/OpenPortal/Dokumenti/rezid_st_prihod.i.sl.pdf",
+      "polozaj_na_seznamu": 1
+    },
+    "family-residence-evidence": {
+      "id": "e49d28d4-3ed6-55ca-a04e-f5d4fc4f5810",
+      "naziv": {
+        "sr": "Dokaz o adresi partnera ili dece",
+        "en": "Evidence of your partner’s or children’s address",
+        "sl": "Dokazilo o naslovu partnerja ali otrok"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi dokaz o mestu stanovanja člana porodice za relevantan period.",
+        "en": "Prepare evidence showing where the family member lived during the relevant period.",
+        "sl": "Pripravi dokazilo o prebivališču družinskega člana za zadevno obdobje."
+      },
+      "podroben_opis": {
+        "sr": "Koristi dokaz koji pokriva adresu ili državu koju si naveo. Ako dobiješ poziv, prati uputstvo FURS-a o vrsti dokaza.",
+        "_meta": {
+          "slug": "family-residence-evidence",
+          "type": "ostalo"
+        },
+        "en": "Use evidence covering the address or country you reported. If you receive a notice, follow the FURS instructions on what kind of evidence to provide.",
+        "sl": "Uporabi dokazilo za naslov ali državo, ki jo navajaš. Če prejmeš poziv, upoštevaj navodila FURS-a glede vrste dokazila."
+      },
+      "pristojna_ustanova": {
+        "sr": "Organ ili drugi izdavalac traženog dokaza",
+        "en": "Authority or other issuer of the requested evidence",
+        "sl": "Organ ali drug izdajatelj zahtevanega dokazila"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 8
+    },
+    "tax-residency-status-decision": {
+      "id": "9623bda0-326a-5df1-b2c0-33adc9ac1bb4",
+      "naziv": {
+        "sr": "Odluka o poreskom rezidentstvu",
+        "en": "Tax residence determination decision",
+        "sl": "Odločba o ugotovitvi rezidentskega statusa"
+      },
+      "kratek_opis": {
+        "sr": "Proveri status i period iz odluke FURS-a.",
+        "en": "Check the status and period in the FURS decision.",
+        "sl": "Preveri status in obdobje iz odločbe FURS-a."
+      },
+      "podroben_opis": {
+        "sr": "Sačuvaj odluku i dostavi je isplatiocima prihoda u Sloveniji da ih obavestiš o utvrđenom ili promenjenom poreskom statusu.",
+        "_meta": {
+          "slug": "tax-residency-status-decision",
+          "type": "potvrda"
+        },
+        "en": "Keep the decision and provide it to your Slovenian income payers to inform them of the established or changed tax status.",
+        "sl": "Odločbo shrani in jo predloži izplačevalcem dohodkov v Sloveniji, da jih obvestiš o ugotovljenem ali spremenjenem davčnem statusu."
+      },
+      "pristojna_ustanova": {
+        "sr": "Finančna uprava Republike Slovenije (FURS)",
+        "en": "Finančna uprava Republike Slovenije (FURS)",
+        "sl": "Finančna uprava Republike Slovenije (FURS)"
+      },
+      "obrazec_url": null
+    }
+  },
+  "naziv": {
+    "sr": "Utvrđivanje poreskog rezidentstva nakon dolaska u Sloveniju",
+    "en": "Determining tax residence when moving to Slovenia",
+    "sl": "Ugotovitev rezidentskega statusa – prihod v Republiko Slovenijo"
+  },
+  "opis": {
+    "sr": "Podnesi zahtev FURS-u da utvrdi tvoj poreski status nakon preseljenja ili povratka u Sloveniju.",
+    "_meta": {
+      "target": "ALL",
+      "status": "published"
+    },
+    "en": "Ask FURS to determine your tax residence after moving or returning to Slovenia.",
+    "sl": "Po preselitvi ali vrnitvi v Slovenijo vloži vlogo pri FURS-u za ugotovitev davčnega rezidentstva."
+  },
+  "vrstni_red": 9,
+  "steps": [
+    {
+      "id": "3cd55035-214d-591b-be3e-7a3ec60ecf62",
+      "vrstni_red": 1,
+      "naziv": {
+        "sr": "Proveri da li treba da urediš poresko rezidentstvo",
+        "en": "Check whether you need to establish your tax residence",
+        "sl": "Preveri, ali moraš urediti davčno rezidentstvo"
+      },
+      "opis": {
+        "sr": "## Kada podnosiš zahtev?\n\n- Ako se doseliš ili vratiš u Sloveniju i uspostaviš veze koje utiču na poresko rezidentstvo, podnesi zahtev FURS-u da utvrdi tvoj status. Poreski status uređuje FURS. Adresu i dozvolu za boravak uređuješ u odgovarajućem postupku kod upravne enote.\n- FURS, između ostalog, procenjuje prijavljeno stalno prebivalište, uobičajeno mesto stanovanja, središte ličnih i ekonomskih interesa i prisustvo u Sloveniji duže od 183 dana u kalendarskoj godini. Druge veze mogu biti dovoljne i pre tog praga.\n\n## Ako si u Sloveniji isključivo zbog studiranja\n\n- FURS navodi da se osoba koja je došla isključivo zbog studiranja smatra nerezidentom. Ako ispunjavaš kriterijume za rezidentstvo ili su ti se okolnosti promenile, možeš podneti zahtev da FURS utvrdi tvoj status.\n- Ako te dve države smatraju poreskim rezidentom, navedi to FURS-u. Sporazum o izbegavanju dvostrukog oporezivanja može uticati na status za taj period.\n\n## Koji rok važi?\n\n- eDavki navodi rok od 8 dana od nastanka promene koja utiče na poresko rezidentstvo. Utvrdi datum te promene i spremi odgovarajuće dokaze.",
+        "_meta": {
+          "slug": "check-tax-residency",
+          "summary": {
+            "sr": "Proveri kriterijume FURS-a i rok posle promene koja utiče na tvoj poreski status.",
+            "en": "Check the FURS criteria and the deadline after a change that affects your tax status.",
+            "sl": "Preveri merila FURS-a in rok po spremembi, ki vpliva na tvoj davčni status."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "FURS – Preselil oz. vrnil sem se v Slovenijo",
+              "url": "https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/preselil_oz_vrnil_sem_se_v_slovenijo/"
+            },
+            {
+              "title": "FURS – Obvestilo davčnim zavezancem ob prihodu v Republiko Slovenijo",
+              "url": "https://edavki.durs.si/OpenPortal/Dokumenti/rezid_st_prihod_ob.n.sl.pdf"
+            },
+            {
+              "title": "FURS – Sem tuj študent in opravljam študentsko delo v Sloveniji",
+              "url": "https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/sem_tuj_student_in_opravljam_studentsko_delo_v_sloveniji/"
+            },
+            {
+              "title": "eDavki – Ugotovitev rezidentskega statusa po ZDoh-2",
+              "url": "https://edavki.durs.si/EdavkiPortal/OpenPortal/CommonPages/Opdynp/PageD.aspx?category=ugotovitev_rezidentstvo_fo"
+            },
+            {
+              "title": "FURS – Sem nerezident in pridobivam obdavčljive dohodke v Sloveniji",
+              "url": "https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/sem_nerezident_in_pridobivam_obdavcljive_dohodke_v_sloveniji/"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Kada podnosiš zahtev?",
+                "markdown": "- Ako se doseliš ili vratiš u Sloveniju i uspostaviš veze koje utiču na poresko rezidentstvo, podnesi zahtev FURS-u da utvrdi tvoj status. Poreski status uređuje FURS. Adresu i dozvolu za boravak uređuješ u odgovarajućem postupku kod upravne enote.\n- FURS, između ostalog, procenjuje prijavljeno stalno prebivalište, uobičajeno mesto stanovanja, središte ličnih i ekonomskih interesa i prisustvo u Sloveniji duže od 183 dana u kalendarskoj godini. Druge veze mogu biti dovoljne i pre tog praga.",
+                "type": "eligibility",
+                "items": [
+                  "Ako se doseliš ili vratiš u Sloveniju i uspostaviš veze koje utiču na poresko rezidentstvo, podnesi zahtev FURS-u da utvrdi tvoj status. Poreski status uređuje FURS. Adresu i dozvolu za boravak uređuješ u odgovarajućem postupku kod upravne enote.",
+                  "FURS, između ostalog, procenjuje prijavljeno stalno prebivalište, uobičajeno mesto stanovanja, središte ličnih i ekonomskih interesa i prisustvo u Sloveniji duže od 183 dana u kalendarskoj godini. Druge veze mogu biti dovoljne i pre tog praga."
+                ]
+              },
+              {
+                "title": "Ako si u Sloveniji isključivo zbog studiranja",
+                "markdown": "- FURS navodi da se osoba koja je došla isključivo zbog studiranja smatra nerezidentom. Ako ispunjavaš kriterijume za rezidentstvo ili su ti se okolnosti promenile, možeš podneti zahtev da FURS utvrdi tvoj status.\n- Ako te dve države smatraju poreskim rezidentom, navedi to FURS-u. Sporazum o izbegavanju dvostrukog oporezivanja može uticati na status za taj period.",
+                "type": "warning",
+                "items": [
+                  "FURS navodi da se osoba koja je došla isključivo zbog studiranja smatra nerezidentom. Ako ispunjavaš kriterijume za rezidentstvo ili su ti se okolnosti promenile, možeš podneti zahtev da FURS utvrdi tvoj status.",
+                  "Ako te dve države smatraju poreskim rezidentom, navedi to FURS-u. Sporazum o izbegavanju dvostrukog oporezivanja može uticati na status za taj period."
+                ]
+              },
+              {
+                "title": "Koji rok važi?",
+                "markdown": "- eDavki navodi rok od 8 dana od nastanka promene koja utiče na poresko rezidentstvo. Utvrdi datum te promene i spremi odgovarajuće dokaze.",
+                "type": "deadline",
+                "items": [
+                  "eDavki navodi rok od 8 dana od nastanka promene koja utiče na poresko rezidentstvo. Utvrdi datum te promene i spremi odgovarajuće dokaze."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "When should you apply?",
+                "markdown": "- If you move or return to Slovenia and establish ties that affect tax residence, apply to FURS for a determination. FURS deals with tax status. Address registration and residence permits are handled through the respective administrative unit procedures.\n- FURS considers factors including officially registered permanent residence, habitual residence, the centre of personal and economic interests, and presence in Slovenia for more than 183 days in a calendar year. Other ties may be sufficient before reaching that threshold.",
+                "type": "eligibility",
+                "items": [
+                  "If you move or return to Slovenia and establish ties that affect tax residence, apply to FURS for a determination. FURS deals with tax status. Address registration and residence permits are handled through the respective administrative unit procedures.",
+                  "FURS considers factors including officially registered permanent residence, habitual residence, the centre of personal and economic interests, and presence in Slovenia for more than 183 days in a calendar year. Other ties may be sufficient before reaching that threshold."
+                ]
+              },
+              {
+                "title": "If you are in Slovenia solely to study",
+                "markdown": "- FURS states that a person who came solely to study is treated as a non-resident. If you meet residence criteria or your circumstances have changed, you can apply for FURS to determine your status.\n- If two countries treat you as a tax resident, tell FURS. A double taxation treaty may affect your status for that period.",
+                "type": "warning",
+                "items": [
+                  "FURS states that a person who came solely to study is treated as a non-resident. If you meet residence criteria or your circumstances have changed, you can apply for FURS to determine your status.",
+                  "If two countries treat you as a tax resident, tell FURS. A double taxation treaty may affect your status for that period."
+                ]
+              },
+              {
+                "title": "What is the deadline?",
+                "markdown": "- eDavki gives a deadline of 8 days from the change that affects tax residence. Identify the date of that change and gather the supporting evidence.",
+                "type": "deadline",
+                "items": [
+                  "eDavki gives a deadline of 8 days from the change that affects tax residence. Identify the date of that change and gather the supporting evidence."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kdaj vložiš vlogo?",
+                "markdown": "- Če se preseliš ali vrneš v Slovenijo in vzpostaviš vezi, ki vplivajo na davčno rezidentstvo, vloži vlogo pri FURS-u za ugotovitev statusa. Davčni status ureja FURS. Prijavo naslova in dovoljenje za prebivanje urediš v ustreznem postopku pri upravni enoti.\n- FURS med drugim presoja uradno prijavljeno stalno prebivališče, običajno bivališče, središče osebnih in ekonomskih interesov ter prisotnost v Sloveniji več kot 183 dni v koledarskem letu. Druge vezi lahko zadoščajo že pred tem pragom.",
+                "type": "eligibility",
+                "items": [
+                  "Če se preseliš ali vrneš v Slovenijo in vzpostaviš vezi, ki vplivajo na davčno rezidentstvo, vloži vlogo pri FURS-u za ugotovitev statusa. Davčni status ureja FURS. Prijavo naslova in dovoljenje za prebivanje urediš v ustreznem postopku pri upravni enoti.",
+                  "FURS med drugim presoja uradno prijavljeno stalno prebivališče, običajno bivališče, središče osebnih in ekonomskih interesov ter prisotnost v Sloveniji več kot 183 dni v koledarskem letu. Druge vezi lahko zadoščajo že pred tem pragom."
+                ]
+              },
+              {
+                "title": "Če si v Sloveniji izključno zaradi študija",
+                "markdown": "- FURS navaja, da se oseba, ki je v Slovenijo prišla izključno zaradi študija, šteje za nerezidenta. Če izpolnjuješ merila za rezidentstvo ali so se ti okoliščine spremenile, lahko vložiš vlogo, da FURS ugotovi tvoj status.\n- Če te dve državi štejeta za davčnega rezidenta, to navedi FURS-u. Sporazum o izogibanju dvojnega obdavčevanja lahko vpliva na status za to obdobje.",
+                "type": "warning",
+                "items": [
+                  "FURS navaja, da se oseba, ki je v Slovenijo prišla izključno zaradi študija, šteje za nerezidenta. Če izpolnjuješ merila za rezidentstvo ali so se ti okoliščine spremenile, lahko vložiš vlogo, da FURS ugotovi tvoj status.",
+                  "Če te dve državi štejeta za davčnega rezidenta, to navedi FURS-u. Sporazum o izogibanju dvojnega obdavčevanja lahko vpliva na status za to obdobje."
+                ]
+              },
+              {
+                "title": "Kateri rok velja?",
+                "markdown": "- eDavki navaja rok 8 dni od nastanka spremembe, ki vpliva na davčno rezidentstvo. Ugotovi datum te spremembe in pripravi ustrezna dokazila.",
+                "type": "deadline",
+                "items": [
+                  "eDavki navaja rok 8 dni od nastanka spremembe, ki vpliva na davčno rezidentstvo. Ugotovi datum te spremembe in pripravi ustrezna dokazila."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## When should you apply?\n\n- If you move or return to Slovenia and establish ties that affect tax residence, apply to FURS for a determination. FURS deals with tax status. Address registration and residence permits are handled through the respective administrative unit procedures.\n- FURS considers factors including officially registered permanent residence, habitual residence, the centre of personal and economic interests, and presence in Slovenia for more than 183 days in a calendar year. Other ties may be sufficient before reaching that threshold.\n\n## If you are in Slovenia solely to study\n\n- FURS states that a person who came solely to study is treated as a non-resident. If you meet residence criteria or your circumstances have changed, you can apply for FURS to determine your status.\n- If two countries treat you as a tax resident, tell FURS. A double taxation treaty may affect your status for that period.\n\n## What is the deadline?\n\n- eDavki gives a deadline of 8 days from the change that affects tax residence. Identify the date of that change and gather the supporting evidence.",
+        "sl": "## Kdaj vložiš vlogo?\n\n- Če se preseliš ali vrneš v Slovenijo in vzpostaviš vezi, ki vplivajo na davčno rezidentstvo, vloži vlogo pri FURS-u za ugotovitev statusa. Davčni status ureja FURS. Prijavo naslova in dovoljenje za prebivanje urediš v ustreznem postopku pri upravni enoti.\n- FURS med drugim presoja uradno prijavljeno stalno prebivališče, običajno bivališče, središče osebnih in ekonomskih interesov ter prisotnost v Sloveniji več kot 183 dni v koledarskem letu. Druge vezi lahko zadoščajo že pred tem pragom.\n\n## Če si v Sloveniji izključno zaradi študija\n\n- FURS navaja, da se oseba, ki je v Slovenijo prišla izključno zaradi študija, šteje za nerezidenta. Če izpolnjuješ merila za rezidentstvo ali so se ti okoliščine spremenile, lahko vložiš vlogo, da FURS ugotovi tvoj status.\n- Če te dve državi štejeta za davčnega rezidenta, to navedi FURS-u. Sporazum o izogibanju dvojnega obdavčevanja lahko vpliva na status za to obdobje.\n\n## Kateri rok velja?\n\n- eDavki navaja rok 8 dni od nastanka spremembe, ki vpliva na davčno rezidentstvo. Ugotovi datum te spremembe in pripravi ustrezna dokazila."
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "5230de31-0104-50e8-a57f-6e395617cade",
+      "vrstni_red": 2,
+      "naziv": {
+        "sr": "Pripremi podatke i dokaze",
+        "en": "Gather your details and evidence",
+        "sl": "Pripravi podatke in dokazila"
+      },
+      "opis": {
+        "sr": "## Koje podatke pripremaš?\n\n- Pronađi slovenačku davčnu številku. Ako je još nemaš, pogledaj vodič Dobijanje slovenačkog poreskog broja i postupak DR-02.\n- Zapiši adresu u Sloveniji, prethodnu adresu u inostranstvu, datum dolaska, planirano trajanje boravka i period za koji tražiš odluku. Pripremi podatke o tome gde živiš i gde su ti posao, porodica ili druge važne veze.\n\n## Koje dokaze prilažeš?\n\n- Priloži dokaze koji potkrepljuju tvoje navode. Na primer, priloži kopiju jedinstvene dozvole za boravak i rad ako ga imaš, ugovor o zakupu ako iznajmljuješ stan ili ugovor o radu ako se pozivaš na zaposlenje.\n- Prema slučaju pripremi dokaz o prijavljenoj adresi, radnu dozvolu ili potvrdu o studiranju. FURS može tražiti i dokaze o adresi partnera ili dece.",
+        "_meta": {
+          "slug": "collect-residency-evidence",
+          "summary": {
+            "sr": "Pripremi poreski broj, adrese, datum dolaska i dokaze za okolnosti koje navodiš.",
+            "en": "Gather your tax number, addresses, arrival date and evidence for the circumstances you report.",
+            "sl": "Pripravi davčno številko, naslove, datum prihoda in dokazila za okoliščine, ki jih navajaš."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "eDavki – Vloga za ugotavljanje rezidentskega statusa – prihod v RS",
+              "url": "https://edavki.durs.si/OpenPortal/Dokumenti/rezid_st_prihod.i.sl.pdf"
+            },
+            {
+              "title": "eDavki – Navodilo za izpolnjevanje vloge – prihod v RS",
+              "url": "https://edavki.durs.si/OpenPortal/Dokumenti/rezid_st_prihod.n.docx"
+            },
+            {
+              "title": "FURS – Pridobitev davčne številke za tujca",
+              "url": "https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/pridobitev_davcne_stevilke_za_tujca/"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "single-residence-work-permit",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Priloži ako imaš jedinstvenu dozvolu koja dokazuje okolnosti koje navodiš.",
+                "en": "Attach this if you hold a single permit that supports the circumstances you report.",
+                "sl": "Priloži, če imaš enotno dovoljenje, ki dokazuje navedene okoliščine."
+              }
+            },
+            {
+              "slug": "temporary-address-registration-certificate",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Priloži ako je prijava privremene adrese relevantna za tvoje navode ili ako FURS zatraži dokaz.",
+                "en": "Attach this if temporary address registration supports your statements or FURS requests evidence.",
+                "sl": "Priloži, če je prijava začasnega prebivališča pomembna za tvoje navedbe ali če FURS zahteva dokazilo."
+              }
+            },
+            {
+              "slug": "rental-agreement",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Priloži ako iznajmljuješ stan i ugovor potkrepljuje navedenu adresu ili period stanovanja.",
+                "en": "Attach this if you rent and the agreement supports the address or period of residence you report.",
+                "sl": "Priloži, če najemaš stanovanje in pogodba dokazuje navedeni naslov ali obdobje bivanja."
+              }
+            },
+            {
+              "slug": "employment-contract",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Priloži ako zaposlenje navodiš kao razlog dolaska ili kao dokaz ekonomske veze.",
+                "en": "Attach this if you cite employment as a reason for moving or as evidence of economic ties.",
+                "sl": "Priloži, če zaposlitev navajaš kot razlog prihoda ali kot dokaz ekonomske vezi."
+              }
+            },
+            {
+              "slug": "work-permit",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Priloži ako imaš zasebnu radnu dozvolu koja potkrepljuje podatke o radu.",
+                "en": "Attach this if you hold a separate work permit that supports your employment details.",
+                "sl": "Priloži, če imaš ločeno delovno dovoljenje, ki dokazuje navedbe o delu."
+              }
+            },
+            {
+              "slug": "study-admission",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Priloži ako studiranje navodiš kao razlog boravka ili kao relevantnu vezu sa Slovenijom.",
+                "en": "Attach this if you cite studying as a reason for staying or as a relevant tie to Slovenia.",
+                "sl": "Priloži, če študij navajaš kot razlog bivanja ali kot pomembno vez s Slovenijo."
+              }
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Koje podatke pripremaš?",
+                "markdown": "- Pronađi slovenačku davčnu številku. Ako je još nemaš, pogledaj vodič Dobijanje slovenačkog poreskog broja i postupak DR-02.\n- Zapiši adresu u Sloveniji, prethodnu adresu u inostranstvu, datum dolaska, planirano trajanje boravka i period za koji tražiš odluku. Pripremi podatke o tome gde živiš i gde su ti posao, porodica ili druge važne veze.",
+                "type": "actions",
+                "items": [
+                  "Pronađi slovenačku davčnu številku. Ako je još nemaš, pogledaj vodič Dobijanje slovenačkog poreskog broja i postupak DR-02.",
+                  "Zapiši adresu u Sloveniji, prethodnu adresu u inostranstvu, datum dolaska, planirano trajanje boravka i period za koji tražiš odluku. Pripremi podatke o tome gde živiš i gde su ti posao, porodica ili druge važne veze."
+                ]
+              },
+              {
+                "title": "Koje dokaze prilažeš?",
+                "markdown": "- Priloži dokaze koji potkrepljuju tvoje navode. Na primer, priloži kopiju jedinstvene dozvole za boravak i rad ako ga imaš, ugovor o zakupu ako iznajmljuješ stan ili ugovor o radu ako se pozivaš na zaposlenje.\n- Prema slučaju pripremi dokaz o prijavljenoj adresi, radnu dozvolu ili potvrdu o studiranju. FURS može tražiti i dokaze o adresi partnera ili dece.",
+                "type": "actions",
+                "items": [
+                  "Priloži dokaze koji potkrepljuju tvoje navode. Na primer, priloži kopiju jedinstvene dozvole za boravak i rad ako ga imaš, ugovor o zakupu ako iznajmljuješ stan ili ugovor o radu ako se pozivaš na zaposlenje.",
+                  "Prema slučaju pripremi dokaz o prijavljenoj adresi, radnu dozvolu ili potvrdu o studiranju. FURS može tražiti i dokaze o adresi partnera ili dece."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "Which details should you gather?",
+                "markdown": "- Find your Slovenian tax number. If you do not have one yet, see the guide to getting a Slovenian tax number and the DR-02 procedure.\n- Write down your Slovenian address, previous address abroad, arrival date, expected length of stay and the period you want the decision to cover. Gather details about where you live and where your job, family or other important ties are.",
+                "type": "actions",
+                "items": [
+                  "Find your Slovenian tax number. If you do not have one yet, see the guide to getting a Slovenian tax number and the DR-02 procedure.",
+                  "Write down your Slovenian address, previous address abroad, arrival date, expected length of stay and the period you want the decision to cover. Gather details about where you live and where your job, family or other important ties are."
+                ]
+              },
+              {
+                "title": "Which evidence should you attach?",
+                "markdown": "- Attach evidence supporting your statements. For example, include a copy of your single permit if you hold one, your lease if you rent, or your employment contract if employment is relevant to the application.\n- Depending on your case, prepare proof of registered residence, a work permit or proof of study. FURS may also request proof of your partner’s or children’s address.",
+                "type": "actions",
+                "items": [
+                  "Attach evidence supporting your statements. For example, include a copy of your single permit if you hold one, your lease if you rent, or your employment contract if employment is relevant to the application.",
+                  "Depending on your case, prepare proof of registered residence, a work permit or proof of study. FURS may also request proof of your partner’s or children’s address."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Katere podatke pripraviš?",
+                "markdown": "- Poišči slovensko davčno številko. Če je še nimaš, poglej vodič Pridobitev slovenske davčne številke in postopek DR-02.\n- Zapiši naslov v Sloveniji, prejšnji naslov v tujini, datum prihoda, predvideno trajanje bivanja in obdobje, za katero želiš odločbo. Pripravi podatke o tem, kje živiš ter kje imaš zaposlitev, družino ali druge pomembne vezi.",
+                "type": "actions",
+                "items": [
+                  "Poišči slovensko davčno številko. Če je še nimaš, poglej vodič Pridobitev slovenske davčne številke in postopek DR-02.",
+                  "Zapiši naslov v Sloveniji, prejšnji naslov v tujini, datum prihoda, predvideno trajanje bivanja in obdobje, za katero želiš odločbo. Pripravi podatke o tem, kje živiš ter kje imaš zaposlitev, družino ali druge pomembne vezi."
+                ]
+              },
+              {
+                "title": "Katera dokazila priložiš?",
+                "markdown": "- Priloži dokazila za svoje navedbe. Na primer, priloži kopijo enotnega dovoljenja, če ga imaš, najemno pogodbo, če najemaš stanovanje, ali pogodbo o zaposlitvi, če navajaš zaposlitev.\n- Glede na primer pripravi dokazilo o prijavljenem prebivališču, delovno dovoljenje ali potrdilo o študiju. FURS lahko zahteva tudi dokazila o naslovu partnerja ali otrok.",
+                "type": "actions",
+                "items": [
+                  "Priloži dokazila za svoje navedbe. Na primer, priloži kopijo enotnega dovoljenja, če ga imaš, najemno pogodbo, če najemaš stanovanje, ali pogodbo o zaposlitvi, če navajaš zaposlitev.",
+                  "Glede na primer pripravi dokazilo o prijavljenem prebivališču, delovno dovoljenje ali potrdilo o študiju. FURS lahko zahteva tudi dokazila o naslovu partnerja ali otrok."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## Which details should you gather?\n\n- Find your Slovenian tax number. If you do not have one yet, see the guide to getting a Slovenian tax number and the DR-02 procedure.\n- Write down your Slovenian address, previous address abroad, arrival date, expected length of stay and the period you want the decision to cover. Gather details about where you live and where your job, family or other important ties are.\n\n## Which evidence should you attach?\n\n- Attach evidence supporting your statements. For example, include a copy of your single permit if you hold one, your lease if you rent, or your employment contract if employment is relevant to the application.\n- Depending on your case, prepare proof of registered residence, a work permit or proof of study. FURS may also request proof of your partner’s or children’s address.",
+        "sl": "## Katere podatke pripraviš?\n\n- Poišči slovensko davčno številko. Če je še nimaš, poglej vodič Pridobitev slovenske davčne številke in postopek DR-02.\n- Zapiši naslov v Sloveniji, prejšnji naslov v tujini, datum prihoda, predvideno trajanje bivanja in obdobje, za katero želiš odločbo. Pripravi podatke o tem, kje živiš ter kje imaš zaposlitev, družino ali druge pomembne vezi.\n\n## Katera dokazila priložiš?\n\n- Priloži dokazila za svoje navedbe. Na primer, priloži kopijo enotnega dovoljenja, če ga imaš, najemno pogodbo, če najemaš stanovanje, ali pogodbo o zaposlitvi, če navajaš zaposlitev.\n- Glede na primer pripravi dokazilo o prijavljenem prebivališču, delovno dovoljenje ali potrdilo o študiju. FURS lahko zahteva tudi dokazila o naslovu partnerja ali otrok."
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "8b3bc78c-995f-52c0-94f8-b37713ea7727",
+      "vrstni_red": 3,
+      "naziv": {
+        "sr": "Popuni zahtev za dolazak u Sloveniju",
+        "en": "Complete the arrival application",
+        "sl": "Izpolni vlogo za prihod v Slovenijo"
+      },
+      "opis": {
+        "sr": "## Identifikacija posameznika\n\n- Ime in priimek — upiši svoje puno ime i prezime.\n- Davčna številka — upiši slovenački poreski broj.\n- Naslov v Sloveniji — upiši adresu na kojoj stanuješ u Sloveniji.\n- Datum rojstva — upiši datum rođenja.\n- Naslov v tujini pred prihodom v Republiko Slovenijo — upiši adresu na kojoj si živeo pre dolaska.\n- Kontaktni podatki (e-naslov, telefon) — upiši mejl i broj telefona na kojima si dostupan.\n- Datum prihoda v Republiko Slovenijo — upiši stvarni datum dolaska u formatu DD.MM.GGGG.\n- V Sloveniji boste bivali — označi stalno ili začasno. Za privremeni boravak upiši predviđene datume od i do.\n- Vloga se nanaša na — označi obdobje od i upiši početni datum ili označi obdobje, ko so izpolnjeni pogoji ako tražiš da se utvrdi period u kojem ispunjavaš uslove rezidentstva.\n\n## Razlog prihoda oziroma bivanja\n\n- Označi stvarni razlog. Opcije za rad razlikuju zaposlenje kod slovenačkog poslodavca na teritoriji Slovenije, dnevni dolazak na posao iz druge države, rad kod slovenačkog poslodavca pretežno izvan Slovenije (više od 183 dana u kalendarskoj godini) i upućivanje na rad u Sloveniju od stranog poslodavca.\n- Ako obavljaš delatnost u Sloveniji, označi opravljanje dejavnosti v Sloveniji. Ako dolaziš kao partner, dete ili drugi izdržavani član porodice, u Ime/priimek upiši ime i prezime te osobe, u DŠ njen poreski broj, u razmerje vaš odnos, a u čas bivanja v Sloveniji predviđeno trajanje boravka.\n- Opcija 1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 odnosi se na posebne slučajeve, uključujući određene diplomatske i konzularne statuse i rad za međunarodne organizacije ili ustanove EU. Pre označavanja proveri tačne uslove u uputstvu.\n- Ako nijedna prethodna opcija ne odgovara, označi drugi razlogi i navedi konkretan razlog, na primer studiranje, penzionisanje ili lečenje.\n\n## Izjava o zakonskem stanu\n\n- Označi da li si sam ili u braku odnosno vanbračnoj zajednici, i da li imaš decu. Gde je primenljivo, označi da li partner ili deca žive v tujini ili v Sloveniji. Ako žive u različitim državama, razjasni to u Drugi podatki.\n\n## Vezi v Sloveniji in vezi v tujini\n\n- Središče vaših osebnih interesov — označi gde su ti najvažnije lične veze, na primer gde žive partner ili deca. Ako označiš TUJINA, upiši državu. Ako nemaš lične veze ni u jednoj državi, obrazac ima opciju OSEBNIH VEZI NIMAM V NOBENI DRŽAVI.\n- Središče vaših ekonomskih interesov — označi gde su ti glavni posao, delatnost, imovina ili ulaganja. Ako su u inostranstvu, upiši državu.\n- Običajno bivališče — označi državu u kojoj redovno živiš u ustaljenom toku života. Ako označiš TUJINA, upiši državu. Obrazac ovde pita gde uobičajeno živiš duže od jedne godine.\n\n## Drugi podatki\n\n- Objasni važne okolnosti koje prethodna polja ne pokrivaju, na primer kada si se vratio u Sloveniju ili zašto su tvoje lične i ekonomske veze u različitim državama.\n\n## Priloge i potpis\n\n- U Priloge označi kopije koje šalješ i dopiši ostale dokaze. U V/Na upiši mesto, u dne datum, a u Podpis davčnega zavezanca/ke se potpiši. Potpisom potvrđuješ da su podaci istiniti, tačni i potpuni.",
+        "_meta": {
+          "slug": "complete-arrival-questionnaire",
+          "summary": {
+            "sr": "Popuni službeni obrazac prema svojim okolnostima, navedi priloge i potpiši ga.",
+            "en": "Fill in the official form for your circumstances, list the evidence and sign it.",
+            "sl": "Uradni obrazec izpolni glede na svoje okoliščine, navedi priloge in se podpiši."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "eDavki – Vloga za ugotavljanje rezidentskega statusa – prihod v RS",
+              "url": "https://edavki.durs.si/OpenPortal/Dokumenti/rezid_st_prihod.i.sl.pdf"
+            },
+            {
+              "title": "eDavki – Navodilo za izpolnjevanje vloge – prihod v RS",
+              "url": "https://edavki.durs.si/OpenPortal/Dokumenti/rezid_st_prihod.n.docx"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "tax-residence-arrival-form",
+              "roles": [
+                "potreban",
+                "za_preuzimanje"
+              ],
+              "requirement": "required",
+              "condition": null
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Identifikacija posameznika",
+                "markdown": "- Ime in priimek — upiši svoje puno ime i prezime.\n- Davčna številka — upiši slovenački poreski broj.\n- Naslov v Sloveniji — upiši adresu na kojoj stanuješ u Sloveniji.\n- Datum rojstva — upiši datum rođenja.\n- Naslov v tujini pred prihodom v Republiko Slovenijo — upiši adresu na kojoj si živeo pre dolaska.\n- Kontaktni podatki (e-naslov, telefon) — upiši mejl i broj telefona na kojima si dostupan.\n- Datum prihoda v Republiko Slovenijo — upiši stvarni datum dolaska u formatu DD.MM.GGGG.\n- V Sloveniji boste bivali — označi stalno ili začasno. Za privremeni boravak upiši predviđene datume od i do.\n- Vloga se nanaša na — označi obdobje od i upiši početni datum ili označi obdobje, ko so izpolnjeni pogoji ako tražiš da se utvrdi period u kojem ispunjavaš uslove rezidentstva.",
+                "type": "actions",
+                "items": [
+                  "Ime in priimek — upiši svoje puno ime i prezime.",
+                  "Davčna številka — upiši slovenački poreski broj.",
+                  "Naslov v Sloveniji — upiši adresu na kojoj stanuješ u Sloveniji.",
+                  "Datum rojstva — upiši datum rođenja.",
+                  "Naslov v tujini pred prihodom v Republiko Slovenijo — upiši adresu na kojoj si živeo pre dolaska.",
+                  "Kontaktni podatki (e-naslov, telefon) — upiši mejl i broj telefona na kojima si dostupan.",
+                  "Datum prihoda v Republiko Slovenijo — upiši stvarni datum dolaska u formatu DD.MM.GGGG.",
+                  "V Sloveniji boste bivali — označi stalno ili začasno. Za privremeni boravak upiši predviđene datume od i do.",
+                  "Vloga se nanaša na — označi obdobje od i upiši početni datum ili označi obdobje, ko so izpolnjeni pogoji ako tražiš da se utvrdi period u kojem ispunjavaš uslove rezidentstva."
+                ]
+              },
+              {
+                "title": "Razlog prihoda oziroma bivanja",
+                "markdown": "- Označi stvarni razlog. Opcije za rad razlikuju zaposlenje kod slovenačkog poslodavca na teritoriji Slovenije, dnevni dolazak na posao iz druge države, rad kod slovenačkog poslodavca pretežno izvan Slovenije (više od 183 dana u kalendarskoj godini) i upućivanje na rad u Sloveniju od stranog poslodavca.\n- Ako obavljaš delatnost u Sloveniji, označi opravljanje dejavnosti v Sloveniji. Ako dolaziš kao partner, dete ili drugi izdržavani član porodice, u Ime/priimek upiši ime i prezime te osobe, u DŠ njen poreski broj, u razmerje vaš odnos, a u čas bivanja v Sloveniji predviđeno trajanje boravka.\n- Opcija 1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 odnosi se na posebne slučajeve, uključujući određene diplomatske i konzularne statuse i rad za međunarodne organizacije ili ustanove EU. Pre označavanja proveri tačne uslove u uputstvu.\n- Ako nijedna prethodna opcija ne odgovara, označi drugi razlogi i navedi konkretan razlog, na primer studiranje, penzionisanje ili lečenje.",
+                "type": "actions",
+                "items": [
+                  "Označi stvarni razlog. Opcije za rad razlikuju zaposlenje kod slovenačkog poslodavca na teritoriji Slovenije, dnevni dolazak na posao iz druge države, rad kod slovenačkog poslodavca pretežno izvan Slovenije (više od 183 dana u kalendarskoj godini) i upućivanje na rad u Sloveniju od stranog poslodavca.",
+                  "Ako obavljaš delatnost u Sloveniji, označi opravljanje dejavnosti v Sloveniji. Ako dolaziš kao partner, dete ili drugi izdržavani član porodice, u Ime/priimek upiši ime i prezime te osobe, u DŠ njen poreski broj, u razmerje vaš odnos, a u čas bivanja v Sloveniji predviđeno trajanje boravka.",
+                  "Opcija 1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 odnosi se na posebne slučajeve, uključujući određene diplomatske i konzularne statuse i rad za međunarodne organizacije ili ustanove EU. Pre označavanja proveri tačne uslove u uputstvu.",
+                  "Ako nijedna prethodna opcija ne odgovara, označi drugi razlogi i navedi konkretan razlog, na primer studiranje, penzionisanje ili lečenje."
+                ]
+              },
+              {
+                "title": "Izjava o zakonskem stanu",
+                "markdown": "- Označi da li si sam ili u braku odnosno vanbračnoj zajednici, i da li imaš decu. Gde je primenljivo, označi da li partner ili deca žive v tujini ili v Sloveniji. Ako žive u različitim državama, razjasni to u Drugi podatki.",
+                "type": "actions",
+                "items": [
+                  "Označi da li si sam ili u braku odnosno vanbračnoj zajednici, i da li imaš decu. Gde je primenljivo, označi da li partner ili deca žive v tujini ili v Sloveniji. Ako žive u različitim državama, razjasni to u Drugi podatki."
+                ]
+              },
+              {
+                "title": "Vezi v Sloveniji in vezi v tujini",
+                "markdown": "- Središče vaših osebnih interesov — označi gde su ti najvažnije lične veze, na primer gde žive partner ili deca. Ako označiš TUJINA, upiši državu. Ako nemaš lične veze ni u jednoj državi, obrazac ima opciju OSEBNIH VEZI NIMAM V NOBENI DRŽAVI.\n- Središče vaših ekonomskih interesov — označi gde su ti glavni posao, delatnost, imovina ili ulaganja. Ako su u inostranstvu, upiši državu.\n- Običajno bivališče — označi državu u kojoj redovno živiš u ustaljenom toku života. Ako označiš TUJINA, upiši državu. Obrazac ovde pita gde uobičajeno živiš duže od jedne godine.",
+                "type": "actions",
+                "items": [
+                  "Središče vaših osebnih interesov — označi gde su ti najvažnije lične veze, na primer gde žive partner ili deca. Ako označiš TUJINA, upiši državu. Ako nemaš lične veze ni u jednoj državi, obrazac ima opciju OSEBNIH VEZI NIMAM V NOBENI DRŽAVI.",
+                  "Središče vaših ekonomskih interesov — označi gde su ti glavni posao, delatnost, imovina ili ulaganja. Ako su u inostranstvu, upiši državu.",
+                  "Običajno bivališče — označi državu u kojoj redovno živiš u ustaljenom toku života. Ako označiš TUJINA, upiši državu. Obrazac ovde pita gde uobičajeno živiš duže od jedne godine."
+                ]
+              },
+              {
+                "title": "Drugi podatki",
+                "markdown": "- Objasni važne okolnosti koje prethodna polja ne pokrivaju, na primer kada si se vratio u Sloveniju ili zašto su tvoje lične i ekonomske veze u različitim državama.",
+                "type": "actions",
+                "items": [
+                  "Objasni važne okolnosti koje prethodna polja ne pokrivaju, na primer kada si se vratio u Sloveniju ili zašto su tvoje lične i ekonomske veze u različitim državama."
+                ]
+              },
+              {
+                "title": "Priloge i potpis",
+                "markdown": "- U Priloge označi kopije koje šalješ i dopiši ostale dokaze. U V/Na upiši mesto, u dne datum, a u Podpis davčnega zavezanca/ke se potpiši. Potpisom potvrđuješ da su podaci istiniti, tačni i potpuni.",
+                "type": "actions",
+                "items": [
+                  "U Priloge označi kopije koje šalješ i dopiši ostale dokaze. U V/Na upiši mesto, u dne datum, a u Podpis davčnega zavezanca/ke se potpiši. Potpisom potvrđuješ da su podaci istiniti, tačni i potpuni."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "Identifikacija posameznika",
+                "markdown": "- Ime in priimek — enter your full name.\n- Davčna številka — enter your Slovenian tax number.\n- Naslov v Sloveniji — enter the address where you live in Slovenia.\n- Datum rojstva — enter your date of birth.\n- Naslov v tujini pred prihodom v Republiko Slovenijo — enter the address where you lived before arriving.\n- Kontaktni podatki (e-naslov, telefon) — enter an email address and phone number where you can be reached.\n- Datum prihoda v Republiko Slovenijo — enter your actual arrival date in DD.MM.YYYY format.\n- V Sloveniji boste bivali — select stalno (permanently) or začasno (temporarily). For a temporary stay, enter the expected start and end dates.\n- Vloga se nanaša na — select obdobje od and enter the start date, or choose obdobje, ko so izpolnjeni pogoji to request a decision for the period in which you meet the tax residence conditions.",
+                "type": "actions",
+                "items": [
+                  "Ime in priimek — enter your full name.",
+                  "Davčna številka — enter your Slovenian tax number.",
+                  "Naslov v Sloveniji — enter the address where you live in Slovenia.",
+                  "Datum rojstva — enter your date of birth.",
+                  "Naslov v tujini pred prihodom v Republiko Slovenijo — enter the address where you lived before arriving.",
+                  "Kontaktni podatki (e-naslov, telefon) — enter an email address and phone number where you can be reached.",
+                  "Datum prihoda v Republiko Slovenijo — enter your actual arrival date in DD.MM.YYYY format.",
+                  "V Sloveniji boste bivali — select stalno (permanently) or začasno (temporarily). For a temporary stay, enter the expected start and end dates.",
+                  "Vloga se nanaša na — select obdobje od and enter the start date, or choose obdobje, ko so izpolnjeni pogoji to request a decision for the period in which you meet the tax residence conditions."
+                ]
+              },
+              {
+                "title": "Razlog prihoda oziroma bivanja",
+                "markdown": "- Select the actual reason. The employment options distinguish work in Slovenia for a Slovenian employer, daily commuting from another country, work mainly outside Slovenia for a Slovenian employer (more than 183 days in the calendar year), and an assignment to Slovenia by a foreign employer.\n- If you carry out a business or professional activity in Slovenia, select opravljanje dejavnosti v Sloveniji. If you are coming as a partner, child or other dependant, enter that person’s name in Ime/priimek, tax number in DŠ, your relationship in razmerje and the expected duration in čas bivanja v Sloveniji.\n- 1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 covers special cases, including certain diplomatic or consular statuses and work for international organizations or EU institutions. Check the precise conditions before selecting it.\n- If none of the earlier options applies, select drugi razlogi and specify the reason, such as studying, retirement or medical treatment.",
+                "type": "actions",
+                "items": [
+                  "Select the actual reason. The employment options distinguish work in Slovenia for a Slovenian employer, daily commuting from another country, work mainly outside Slovenia for a Slovenian employer (more than 183 days in the calendar year), and an assignment to Slovenia by a foreign employer.",
+                  "If you carry out a business or professional activity in Slovenia, select opravljanje dejavnosti v Sloveniji. If you are coming as a partner, child or other dependant, enter that person’s name in Ime/priimek, tax number in DŠ, your relationship in razmerje and the expected duration in čas bivanja v Sloveniji.",
+                  "1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 covers special cases, including certain diplomatic or consular statuses and work for international organizations or EU institutions. Check the precise conditions before selecting it.",
+                  "If none of the earlier options applies, select drugi razlogi and specify the reason, such as studying, retirement or medical treatment."
+                ]
+              },
+              {
+                "title": "Izjava o zakonskem stanu",
+                "markdown": "- Indicate whether you are single, married or in a cohabiting relationship, and whether you have children. Where relevant, mark whether your partner or children live v tujini (abroad) or v Sloveniji (in Slovenia). If they live in different countries, explain in Drugi podatki.",
+                "type": "actions",
+                "items": [
+                  "Indicate whether you are single, married or in a cohabiting relationship, and whether you have children. Where relevant, mark whether your partner or children live v tujini (abroad) or v Sloveniji (in Slovenia). If they live in different countries, explain in Drugi podatki."
+                ]
+              },
+              {
+                "title": "Vezi v Sloveniji in vezi v tujini",
+                "markdown": "- Središče vaših osebnih interesov — indicate where your main personal ties are, such as where your partner or children live. If you select TUJINA, enter the country. If you have no personal ties in any country, use OSEBNIH VEZI NIMAM V NOBENI DRŽAVI.\n- Središče vaših ekonomskih interesov — indicate where your main employment, business activity, property or investments are. If abroad, enter the country.\n- Običajno bivališče — indicate the country where you normally live as part of your regular life. If you select TUJINA, enter the country. The form asks where you have habitually lived for more than one year.",
+                "type": "actions",
+                "items": [
+                  "Središče vaših osebnih interesov — indicate where your main personal ties are, such as where your partner or children live. If you select TUJINA, enter the country. If you have no personal ties in any country, use OSEBNIH VEZI NIMAM V NOBENI DRŽAVI.",
+                  "Središče vaših ekonomskih interesov — indicate where your main employment, business activity, property or investments are. If abroad, enter the country.",
+                  "Običajno bivališče — indicate the country where you normally live as part of your regular life. If you select TUJINA, enter the country. The form asks where you have habitually lived for more than one year."
+                ]
+              },
+              {
+                "title": "Drugi podatki",
+                "markdown": "- Explain important circumstances not captured by earlier fields, such as when you returned to Slovenia or why your personal and economic ties are in different countries.",
+                "type": "actions",
+                "items": [
+                  "Explain important circumstances not captured by earlier fields, such as when you returned to Slovenia or why your personal and economic ties are in different countries."
+                ]
+              },
+              {
+                "title": "Priloge and signature",
+                "markdown": "- Under Priloge, mark the copies you are enclosing and list any other evidence. Enter the place in V/Na and the date in dne, then sign in Podpis davčnega zavezanca/ke. Your signature confirms that the information is true, accurate and complete.",
+                "type": "actions",
+                "items": [
+                  "Under Priloge, mark the copies you are enclosing and list any other evidence. Enter the place in V/Na and the date in dne, then sign in Podpis davčnega zavezanca/ke. Your signature confirms that the information is true, accurate and complete."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Identifikacija posameznika",
+                "markdown": "- Ime in priimek — vpiši svoje polno ime in priimek.\n- Davčna številka — vpiši slovensko davčno številko.\n- Naslov v Sloveniji — vpiši naslov, na katerem prebivaš v Sloveniji.\n- Datum rojstva — vpiši datum rojstva.\n- Naslov v tujini pred prihodom v Republiko Slovenijo — vpiši naslov, na katerem si prebival pred prihodom.\n- Kontaktni podatki (e-naslov, telefon) — vpiši e-naslov in telefonsko številko, na katerih si dosegljiv.\n- Datum prihoda v Republiko Slovenijo — vpiši dejanski datum prihoda v obliki DD.MM.LLLL.\n- V Sloveniji boste bivali — označi stalno ali začasno. Pri začasnem bivanju vpiši predvidena datuma od in do.\n- Vloga se nanaša na — označi obdobje od in vpiši začetni datum ali označi obdobje, ko so izpolnjeni pogoji, če želiš ugotovitev za obdobje, v katerem izpolnjuješ pogoje za rezidenta.",
+                "type": "actions",
+                "items": [
+                  "Ime in priimek — vpiši svoje polno ime in priimek.",
+                  "Davčna številka — vpiši slovensko davčno številko.",
+                  "Naslov v Sloveniji — vpiši naslov, na katerem prebivaš v Sloveniji.",
+                  "Datum rojstva — vpiši datum rojstva.",
+                  "Naslov v tujini pred prihodom v Republiko Slovenijo — vpiši naslov, na katerem si prebival pred prihodom.",
+                  "Kontaktni podatki (e-naslov, telefon) — vpiši e-naslov in telefonsko številko, na katerih si dosegljiv.",
+                  "Datum prihoda v Republiko Slovenijo — vpiši dejanski datum prihoda v obliki DD.MM.LLLL.",
+                  "V Sloveniji boste bivali — označi stalno ali začasno. Pri začasnem bivanju vpiši predvidena datuma od in do.",
+                  "Vloga se nanaša na — označi obdobje od in vpiši začetni datum ali označi obdobje, ko so izpolnjeni pogoji, če želiš ugotovitev za obdobje, v katerem izpolnjuješ pogoje za rezidenta."
+                ]
+              },
+              {
+                "title": "Razlog prihoda oziroma bivanja",
+                "markdown": "- Označi dejanski razlog. Možnosti za delo ločujejo zaposlitev pri slovenskem delodajalcu na ozemlju Slovenije, dnevni prihod na delo iz druge države, delo pri slovenskem delodajalcu pretežno zunaj Slovenije (več kot 183 dni v koledarskem letu) in napotitev na delo v Slovenijo s strani tujega delodajalca.\n- Če v Sloveniji opravljaš dejavnost, označi opravljanje dejavnosti v Sloveniji. Če prihajaš kot partner, otrok ali drug vzdrževani družinski član, v Ime/priimek vpiši ime in priimek te osebe, v DŠ njeno davčno številko, v razmerje vajino razmerje in v čas bivanja v Sloveniji predvideno trajanje bivanja.\n- Možnost 1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 se nanaša na posebne primere, med drugim na določene diplomatske in konzularne statuse ter delo za mednarodne organizacije ali ustanove EU. Preden jo označiš, preveri natančne pogoje v navodilih.\n- Če nobena prejšnja možnost ne ustreza, označi drugi razlogi in navedi dejanski razlog, na primer študij, upokojitev ali zdravljenje.",
+                "type": "actions",
+                "items": [
+                  "Označi dejanski razlog. Možnosti za delo ločujejo zaposlitev pri slovenskem delodajalcu na ozemlju Slovenije, dnevni prihod na delo iz druge države, delo pri slovenskem delodajalcu pretežno zunaj Slovenije (več kot 183 dni v koledarskem letu) in napotitev na delo v Slovenijo s strani tujega delodajalca.",
+                  "Če v Sloveniji opravljaš dejavnost, označi opravljanje dejavnosti v Sloveniji. Če prihajaš kot partner, otrok ali drug vzdrževani družinski član, v Ime/priimek vpiši ime in priimek te osebe, v DŠ njeno davčno številko, v razmerje vajino razmerje in v čas bivanja v Sloveniji predvideno trajanje bivanja.",
+                  "Možnost 1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 se nanaša na posebne primere, med drugim na določene diplomatske in konzularne statuse ter delo za mednarodne organizacije ali ustanove EU. Preden jo označiš, preveri natančne pogoje v navodilih.",
+                  "Če nobena prejšnja možnost ne ustreza, označi drugi razlogi in navedi dejanski razlog, na primer študij, upokojitev ali zdravljenje."
+                ]
+              },
+              {
+                "title": "Izjava o zakonskem stanu",
+                "markdown": "- Označi, ali si samski ali v zakonski oziroma zunajzakonski zvezi in ali imaš otroke. Kjer je ustrezno, označi, ali partner ali otroci živijo v tujini ali v Sloveniji. Če živijo v različnih državah, to pojasni v Drugi podatki.",
+                "type": "actions",
+                "items": [
+                  "Označi, ali si samski ali v zakonski oziroma zunajzakonski zvezi in ali imaš otroke. Kjer je ustrezno, označi, ali partner ali otroci živijo v tujini ali v Sloveniji. Če živijo v različnih državah, to pojasni v Drugi podatki."
+                ]
+              },
+              {
+                "title": "Vezi v Sloveniji in vezi v tujini",
+                "markdown": "- Središče vaših osebnih interesov — označi, kje imaš najpomembnejše osebne vezi, na primer kje živijo partner ali otroci. Če označiš TUJINA, vpiši državo. Če osebnih vezi nimaš v nobeni državi, obrazec ponuja možnost OSEBNIH VEZI NIMAM V NOBENI DRŽAVI.\n- Središče vaših ekonomskih interesov — označi, kje imaš glavno zaposlitev, dejavnost, premoženje ali naložbe. Če so v tujini, vpiši državo.\n- Običajno bivališče — označi državo, v kateri redno prebivaš v ustaljenem teku življenja. Če označiš TUJINA, vpiši državo. Obrazec tu sprašuje, kje običajno prebivaš več kot eno leto.",
+                "type": "actions",
+                "items": [
+                  "Središče vaših osebnih interesov — označi, kje imaš najpomembnejše osebne vezi, na primer kje živijo partner ali otroci. Če označiš TUJINA, vpiši državo. Če osebnih vezi nimaš v nobeni državi, obrazec ponuja možnost OSEBNIH VEZI NIMAM V NOBENI DRŽAVI.",
+                  "Središče vaših ekonomskih interesov — označi, kje imaš glavno zaposlitev, dejavnost, premoženje ali naložbe. Če so v tujini, vpiši državo.",
+                  "Običajno bivališče — označi državo, v kateri redno prebivaš v ustaljenem teku življenja. Če označiš TUJINA, vpiši državo. Obrazec tu sprašuje, kje običajno prebivaš več kot eno leto."
+                ]
+              },
+              {
+                "title": "Drugi podatki",
+                "markdown": "- Pojasni pomembne okoliščine, ki jih prejšnja polja ne zajemajo, na primer kdaj si se vrnil v Slovenijo ali zakaj so tvoje osebne in ekonomske vezi v različnih državah.",
+                "type": "actions",
+                "items": [
+                  "Pojasni pomembne okoliščine, ki jih prejšnja polja ne zajemajo, na primer kdaj si se vrnil v Slovenijo ali zakaj so tvoje osebne in ekonomske vezi v različnih državah."
+                ]
+              },
+              {
+                "title": "Priloge in podpis",
+                "markdown": "- V Priloge označi kopije, ki jih pošiljaš, in dopiši druga dokazila. V V/Na vpiši kraj, v dne datum, v Podpis davčnega zavezanca/ke pa se podpiši. S podpisom potrdiš, da so podatki resnični, točni in popolni.",
+                "type": "actions",
+                "items": [
+                  "V Priloge označi kopije, ki jih pošiljaš, in dopiši druga dokazila. V V/Na vpiši kraj, v dne datum, v Podpis davčnega zavezanca/ke pa se podpiši. S podpisom potrdiš, da so podatki resnični, točni in popolni."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## Identifikacija posameznika\n\n- Ime in priimek — enter your full name.\n- Davčna številka — enter your Slovenian tax number.\n- Naslov v Sloveniji — enter the address where you live in Slovenia.\n- Datum rojstva — enter your date of birth.\n- Naslov v tujini pred prihodom v Republiko Slovenijo — enter the address where you lived before arriving.\n- Kontaktni podatki (e-naslov, telefon) — enter an email address and phone number where you can be reached.\n- Datum prihoda v Republiko Slovenijo — enter your actual arrival date in DD.MM.YYYY format.\n- V Sloveniji boste bivali — select stalno (permanently) or začasno (temporarily). For a temporary stay, enter the expected start and end dates.\n- Vloga se nanaša na — select obdobje od and enter the start date, or choose obdobje, ko so izpolnjeni pogoji to request a decision for the period in which you meet the tax residence conditions.\n\n## Razlog prihoda oziroma bivanja\n\n- Select the actual reason. The employment options distinguish work in Slovenia for a Slovenian employer, daily commuting from another country, work mainly outside Slovenia for a Slovenian employer (more than 183 days in the calendar year), and an assignment to Slovenia by a foreign employer.\n- If you carry out a business or professional activity in Slovenia, select opravljanje dejavnosti v Sloveniji. If you are coming as a partner, child or other dependant, enter that person’s name in Ime/priimek, tax number in DŠ, your relationship in razmerje and the expected duration in čas bivanja v Sloveniji.\n- 1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 covers special cases, including certain diplomatic or consular statuses and work for international organizations or EU institutions. Check the precise conditions before selecting it.\n- If none of the earlier options applies, select drugi razlogi and specify the reason, such as studying, retirement or medical treatment.\n\n## Izjava o zakonskem stanu\n\n- Indicate whether you are single, married or in a cohabiting relationship, and whether you have children. Where relevant, mark whether your partner or children live v tujini (abroad) or v Sloveniji (in Slovenia). If they live in different countries, explain in Drugi podatki.\n\n## Vezi v Sloveniji in vezi v tujini\n\n- Središče vaših osebnih interesov — indicate where your main personal ties are, such as where your partner or children live. If you select TUJINA, enter the country. If you have no personal ties in any country, use OSEBNIH VEZI NIMAM V NOBENI DRŽAVI.\n- Središče vaših ekonomskih interesov — indicate where your main employment, business activity, property or investments are. If abroad, enter the country.\n- Običajno bivališče — indicate the country where you normally live as part of your regular life. If you select TUJINA, enter the country. The form asks where you have habitually lived for more than one year.\n\n## Drugi podatki\n\n- Explain important circumstances not captured by earlier fields, such as when you returned to Slovenia or why your personal and economic ties are in different countries.\n\n## Priloge and signature\n\n- Under Priloge, mark the copies you are enclosing and list any other evidence. Enter the place in V/Na and the date in dne, then sign in Podpis davčnega zavezanca/ke. Your signature confirms that the information is true, accurate and complete.",
+        "sl": "## Identifikacija posameznika\n\n- Ime in priimek — vpiši svoje polno ime in priimek.\n- Davčna številka — vpiši slovensko davčno številko.\n- Naslov v Sloveniji — vpiši naslov, na katerem prebivaš v Sloveniji.\n- Datum rojstva — vpiši datum rojstva.\n- Naslov v tujini pred prihodom v Republiko Slovenijo — vpiši naslov, na katerem si prebival pred prihodom.\n- Kontaktni podatki (e-naslov, telefon) — vpiši e-naslov in telefonsko številko, na katerih si dosegljiv.\n- Datum prihoda v Republiko Slovenijo — vpiši dejanski datum prihoda v obliki DD.MM.LLLL.\n- V Sloveniji boste bivali — označi stalno ali začasno. Pri začasnem bivanju vpiši predvidena datuma od in do.\n- Vloga se nanaša na — označi obdobje od in vpiši začetni datum ali označi obdobje, ko so izpolnjeni pogoji, če želiš ugotovitev za obdobje, v katerem izpolnjuješ pogoje za rezidenta.\n\n## Razlog prihoda oziroma bivanja\n\n- Označi dejanski razlog. Možnosti za delo ločujejo zaposlitev pri slovenskem delodajalcu na ozemlju Slovenije, dnevni prihod na delo iz druge države, delo pri slovenskem delodajalcu pretežno zunaj Slovenije (več kot 183 dni v koledarskem letu) in napotitev na delo v Slovenijo s strani tujega delodajalca.\n- Če v Sloveniji opravljaš dejavnost, označi opravljanje dejavnosti v Sloveniji. Če prihajaš kot partner, otrok ali drug vzdrževani družinski član, v Ime/priimek vpiši ime in priimek te osebe, v DŠ njeno davčno številko, v razmerje vajino razmerje in v čas bivanja v Sloveniji predvideno trajanje bivanja.\n- Možnost 1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 se nanaša na posebne primere, med drugim na določene diplomatske in konzularne statuse ter delo za mednarodne organizacije ali ustanove EU. Preden jo označiš, preveri natančne pogoje v navodilih.\n- Če nobena prejšnja možnost ne ustreza, označi drugi razlogi in navedi dejanski razlog, na primer študij, upokojitev ali zdravljenje.\n\n## Izjava o zakonskem stanu\n\n- Označi, ali si samski ali v zakonski oziroma zunajzakonski zvezi in ali imaš otroke. Kjer je ustrezno, označi, ali partner ali otroci živijo v tujini ali v Sloveniji. Če živijo v različnih državah, to pojasni v Drugi podatki.\n\n## Vezi v Sloveniji in vezi v tujini\n\n- Središče vaših osebnih interesov — označi, kje imaš najpomembnejše osebne vezi, na primer kje živijo partner ali otroci. Če označiš TUJINA, vpiši državo. Če osebnih vezi nimaš v nobeni državi, obrazec ponuja možnost OSEBNIH VEZI NIMAM V NOBENI DRŽAVI.\n- Središče vaših ekonomskih interesov — označi, kje imaš glavno zaposlitev, dejavnost, premoženje ali naložbe. Če so v tujini, vpiši državo.\n- Običajno bivališče — označi državo, v kateri redno prebivaš v ustaljenem teku življenja. Če označiš TUJINA, vpiši državo. Obrazec tu sprašuje, kje običajno prebivaš več kot eno leto.\n\n## Drugi podatki\n\n- Pojasni pomembne okoliščine, ki jih prejšnja polja ne zajemajo, na primer kdaj si se vrnil v Slovenijo ali zakaj so tvoje osebne in ekonomske vezi v različnih državah.\n\n## Priloge in podpis\n\n- V Priloge označi kopije, ki jih pošiljaš, in dopiši druga dokazila. V V/Na vpiši kraj, v dne datum, v Podpis davčnega zavezanca/ke pa se podpiši. S podpisom potrdiš, da so podatki resnični, točni in popolni."
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "c6f6245d-a788-51fb-94f9-7427e237811d",
+      "vrstni_red": 4,
+      "naziv": {
+        "sr": "Podnesi zahtev FURS-u",
+        "en": "Submit the application to FURS",
+        "sl": "Vloži vlogo pri FURS-u"
+      },
+      "opis": {
+        "sr": "## Kako predaješ zahtev?\n\n- U eDavki izaberi Lastni dokument (NF-LD) i dodaj popunjen i potpisan obrazac sa dokazima. Sačuvaj potvrdu o predaji.\n- Zahtev možeš predati i lično, poštom ili mejlom kao potpisan sken sa prilozima. Za kontakt kreni od finansijskog ureda u kojem si upisan u poreski registar, kako upućuje obaveštenje FURS-a.\n\n## Da li se plaća taksa?\n\n- eDavki navodi da za podnošenje ovog zahteva nema administrativne takse.",
+        "_meta": {
+          "slug": "submit-residency-application",
+          "summary": {
+            "sr": "Pošalji potpisani zahtev i dokazila preko eDavki, mejlom, poštom ili ih predaj lično.",
+            "en": "Submit the signed application and evidence through eDavki, by email, by post or in person.",
+            "sl": "Podpisano vlogo in dokazila oddaj prek eDavkov, po e-pošti, po pošti ali osebno."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "eDavki – Ugotovitev rezidentskega statusa po ZDoh-2",
+              "url": "https://edavki.durs.si/EdavkiPortal/OpenPortal/CommonPages/Opdynp/PageD.aspx?category=ugotovitev_rezidentstvo_fo"
+            },
+            {
+              "title": "FURS – Obvestilo davčnim zavezancem ob prihodu v Republiko Slovenijo",
+              "url": "https://edavki.durs.si/OpenPortal/Dokumenti/rezid_st_prihod_ob.n.sl.pdf"
+            },
+            {
+              "title": "FURS – Finančni uradi",
+              "url": "https://www.fu.gov.si/kontakti/kontaktni_center_furs/#c6535"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Kako predaješ zahtev?",
+                "markdown": "- U eDavki izaberi Lastni dokument (NF-LD) i dodaj popunjen i potpisan obrazac sa dokazima. Sačuvaj potvrdu o predaji.\n- Zahtev možeš predati i lično, poštom ili mejlom kao potpisan sken sa prilozima. Za kontakt kreni od finansijskog ureda u kojem si upisan u poreski registar, kako upućuje obaveštenje FURS-a.",
+                "type": "location",
+                "items": [
+                  "U eDavki izaberi Lastni dokument (NF-LD) i dodaj popunjen i potpisan obrazac sa dokazima. Sačuvaj potvrdu o predaji.",
+                  "Zahtev možeš predati i lično, poštom ili mejlom kao potpisan sken sa prilozima. Za kontakt kreni od finansijskog ureda u kojem si upisan u poreski registar, kako upućuje obaveštenje FURS-a."
+                ]
+              },
+              {
+                "title": "Da li se plaća taksa?",
+                "markdown": "- eDavki navodi da za podnošenje ovog zahteva nema administrativne takse.",
+                "type": "fees",
+                "items": [
+                  "eDavki navodi da za podnošenje ovog zahteva nema administrativne takse."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "How do you submit the application?",
+                "markdown": "- In eDavki, select Lastni dokument (NF-LD), attach the completed and signed form and evidence, and keep proof of submission.\n- You can also submit in person, by post or by email as a signed scan with attachments. For contact details, start with the financial office where you are registered for tax, as the FURS notice advises.",
+                "type": "location",
+                "items": [
+                  "In eDavki, select Lastni dokument (NF-LD), attach the completed and signed form and evidence, and keep proof of submission.",
+                  "You can also submit in person, by post or by email as a signed scan with attachments. For contact details, start with the financial office where you are registered for tax, as the FURS notice advises."
+                ]
+              },
+              {
+                "title": "Is there a fee?",
+                "markdown": "- eDavki states that there is no administrative fee for filing this application.",
+                "type": "fees",
+                "items": [
+                  "eDavki states that there is no administrative fee for filing this application."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kako oddaš vlogo?",
+                "markdown": "- V eDavkih izberi Lastni dokument (NF-LD) in dodaj izpolnjen in podpisan obrazec z dokazili. Shrani potrdilo o oddaji.\n- Vlogo lahko oddaš tudi osebno, po pošti ali po e-pošti kot podpisan sken s prilogami. Za stik začni pri finančnem uradu, pri katerem si vpisan v davčni register, kot svetuje obvestilo FURS-a.",
+                "type": "location",
+                "items": [
+                  "V eDavkih izberi Lastni dokument (NF-LD) in dodaj izpolnjen in podpisan obrazec z dokazili. Shrani potrdilo o oddaji.",
+                  "Vlogo lahko oddaš tudi osebno, po pošti ali po e-pošti kot podpisan sken s prilogami. Za stik začni pri finančnem uradu, pri katerem si vpisan v davčni register, kot svetuje obvestilo FURS-a."
+                ]
+              },
+              {
+                "title": "Ali je treba plačati takso?",
+                "markdown": "- eDavki navaja, da za vložitev te vloge ni upravne takse.",
+                "type": "fees",
+                "items": [
+                  "eDavki navaja, da za vložitev te vloge ni upravne takse."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## How do you submit the application?\n\n- In eDavki, select Lastni dokument (NF-LD), attach the completed and signed form and evidence, and keep proof of submission.\n- You can also submit in person, by post or by email as a signed scan with attachments. For contact details, start with the financial office where you are registered for tax, as the FURS notice advises.\n\n## Is there a fee?\n\n- eDavki states that there is no administrative fee for filing this application.",
+        "sl": "## Kako oddaš vlogo?\n\n- V eDavkih izberi Lastni dokument (NF-LD) in dodaj izpolnjen in podpisan obrazec z dokazili. Shrani potrdilo o oddaji.\n- Vlogo lahko oddaš tudi osebno, po pošti ali po e-pošti kot podpisan sken s prilogami. Za stik začni pri finančnem uradu, pri katerem si vpisan v davčni register, kot svetuje obvestilo FURS-a.\n\n## Ali je treba plačati takso?\n\n- eDavki navaja, da za vložitev te vloge ni upravne takse."
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "cfb49632-4b96-5595-b294-8cb08acdeabc",
+      "vrstni_red": 5,
+      "naziv": {
+        "sr": "Prati obradu i po potrebi dopuni zahtev",
+        "en": "Track the application and respond if asked",
+        "sl": "Spremljaj obravnavo in po potrebi dopolni vlogo"
+      },
+      "opis": {
+        "sr": "## Kako odgovaraš na zahtev za dopunu?\n\n- Sačuvaj kopiju zahteva i priloga. Ako FURS traži dodatne dokaze, pročitaj koje okolnosti treba potkrepiti, kako da pošalješ odgovor i koji je rok iz poziva.\n- Ako FURS traži dokaz o mestu stanovanja porodice ili drugoj vezi, dostavi dokument koji pokriva relevantni period ili objasni okolnosti prema uputstvu iz poziva.",
+        "_meta": {
+          "slug": "follow-residency-application",
+          "summary": {
+            "sr": "Prati obaveštenja i dopuni zahtev ako FURS zatraži dokaze ili pojašnjenje.",
+            "en": "Watch for notices and respond if FURS asks for evidence or clarification.",
+            "sl": "Spremljaj obvestila in dopolni vlogo, če FURS zahteva dokazila ali pojasnila."
+          },
+          "required": false,
+          "sources": [
+            {
+              "title": "eDavki – Vloga za ugotavljanje rezidentskega statusa – prihod v RS",
+              "url": "https://edavki.durs.si/OpenPortal/Dokumenti/rezid_st_prihod.i.sl.pdf"
+            },
+            {
+              "title": "eDavki – Navodilo za izpolnjevanje vloge – prihod v RS",
+              "url": "https://edavki.durs.si/OpenPortal/Dokumenti/rezid_st_prihod.n.docx"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "family-residence-evidence",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Priloži ako je potrebno da dokažeš adresu partnera ili dece ili ako FURS zatraži dopunu.",
+                "en": "Attach this if you need to substantiate your partner’s or children’s address or FURS asks for it.",
+                "sl": "Priloži, če moraš dokazati naslov partnerja ali otrok ali če FURS zahteva dopolnitev."
+              }
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Kako odgovaraš na zahtev za dopunu?",
+                "markdown": "- Sačuvaj kopiju zahteva i priloga. Ako FURS traži dodatne dokaze, pročitaj koje okolnosti treba potkrepiti, kako da pošalješ odgovor i koji je rok iz poziva.\n- Ako FURS traži dokaz o mestu stanovanja porodice ili drugoj vezi, dostavi dokument koji pokriva relevantni period ili objasni okolnosti prema uputstvu iz poziva.",
+                "type": "actions",
+                "items": [
+                  "Sačuvaj kopiju zahteva i priloga. Ako FURS traži dodatne dokaze, pročitaj koje okolnosti treba potkrepiti, kako da pošalješ odgovor i koji je rok iz poziva.",
+                  "Ako FURS traži dokaz o mestu stanovanja porodice ili drugoj vezi, dostavi dokument koji pokriva relevantni period ili objasni okolnosti prema uputstvu iz poziva."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "How do you respond to a request for more evidence?",
+                "markdown": "- Keep a copy of the application and attachments. If FURS asks for additional evidence, check what you must demonstrate, how to respond and the deadline stated in the notice.\n- If FURS asks for evidence of where your family lives or of another tie, submit evidence covering the relevant period or explain the circumstances as directed in the notice.",
+                "type": "actions",
+                "items": [
+                  "Keep a copy of the application and attachments. If FURS asks for additional evidence, check what you must demonstrate, how to respond and the deadline stated in the notice.",
+                  "If FURS asks for evidence of where your family lives or of another tie, submit evidence covering the relevant period or explain the circumstances as directed in the notice."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kako odgovoriš na poziv za dopolnitev?",
+                "markdown": "- Shrani kopijo vloge in prilog. Če FURS zahteva dodatna dokazila, preveri, katere okoliščine moraš dokazati, kako pošlješ odgovor in kateri rok je naveden v pozivu.\n- Če FURS zahteva dokazilo o prebivališču družine ali drugi vezi, predloži dokument za ustrezno obdobje oziroma pojasni okoliščine po navodilih v pozivu.",
+                "type": "actions",
+                "items": [
+                  "Shrani kopijo vloge in prilog. Če FURS zahteva dodatna dokazila, preveri, katere okoliščine moraš dokazati, kako pošlješ odgovor in kateri rok je naveden v pozivu.",
+                  "Če FURS zahteva dokazilo o prebivališču družine ali drugi vezi, predloži dokument za ustrezno obdobje oziroma pojasni okoliščine po navodilih v pozivu."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## How do you respond to a request for more evidence?\n\n- Keep a copy of the application and attachments. If FURS asks for additional evidence, check what you must demonstrate, how to respond and the deadline stated in the notice.\n- If FURS asks for evidence of where your family lives or of another tie, submit evidence covering the relevant period or explain the circumstances as directed in the notice.",
+        "sl": "## Kako odgovoriš na poziv za dopolnitev?\n\n- Shrani kopijo vloge in prilog. Če FURS zahteva dodatna dokazila, preveri, katere okoliščine moraš dokazati, kako pošlješ odgovor in kateri rok je naveden v pozivu.\n- Če FURS zahteva dokazilo o prebivališču družine ali drugi vezi, predloži dokument za ustrezno obdobje oziroma pojasni okoliščine po navodilih v pozivu."
+      },
+      "ciljna_skupina": "ALL"
+    },
+    {
+      "id": "22be5be9-56a6-5c74-bfdd-2a27c578fdb2",
+      "vrstni_red": 6,
+      "naziv": {
+        "sr": "Proveri odluku i obavesti isplatioce",
+        "en": "Check the decision and notify your payers",
+        "sl": "Preveri odločbo in obvesti izplačevalce"
+      },
+      "opis": {
+        "sr": "## Šta dobijaš od FURS-a?\n\n- FURS izdaje odločbo o ugotovitvi rezidentskega statusa. Proveri utvrđeni status i period na koji se odluka odnosi. Sačuvaj kopiju i pročitaj pouku o pravnom leku ako smatraš da je nešto pogrešno.\n\n## Koga obaveštavaš i šta dalje proveravaš?\n\n- Obavesti isplatioce prihoda u Sloveniji, na primer poslodavca ili studentski servis, o utvrđenom ili promenjenom statusu i dostavi im odluku FURS-a.\n- Proveri poreske obaveze za period iz odluke. Slovenački rezidenti načelno prijavljuju oporezivi prihod iz Slovenije i inostranstva. Nerezidenti u Sloveniji podležu porezu na prihode sa izvorom u Sloveniji, uz primenu odgovarajućeg međunarodnog sporazuma.",
+        "_meta": {
+          "slug": "receive-residency-decision",
+          "summary": {
+            "sr": "Proveri status i period u odluci FURS-a pa je prosledi isplatiocima prihoda u Sloveniji.",
+            "en": "Check the status and period in the FURS decision, then share it with your Slovenian income payers.",
+            "sl": "Preveri status in obdobje iz odločbe FURS-a ter jo posreduj izplačevalcem dohodkov v Sloveniji."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "FURS – Obvestilo davčnim zavezancem ob prihodu v Republiko Slovenijo",
+              "url": "https://edavki.durs.si/OpenPortal/Dokumenti/rezid_st_prihod_ob.n.sl.pdf"
+            },
+            {
+              "title": "FURS – Sem nerezident in pridobivam obdavčljive dohodke v Sloveniji",
+              "url": "https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/sem_nerezident_in_pridobivam_obdavcljive_dohodke_v_sloveniji/"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "tax-residency-status-decision",
+              "roles": [
+                "dobijate"
+              ],
+              "requirement": "required",
+              "condition": null
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Šta dobijaš od FURS-a?",
+                "markdown": "- FURS izdaje odločbo o ugotovitvi rezidentskega statusa. Proveri utvrđeni status i period na koji se odluka odnosi. Sačuvaj kopiju i pročitaj pouku o pravnom leku ako smatraš da je nešto pogrešno.",
+                "type": "result",
+                "items": [
+                  "FURS izdaje odločbo o ugotovitvi rezidentskega statusa. Proveri utvrđeni status i period na koji se odluka odnosi. Sačuvaj kopiju i pročitaj pouku o pravnom leku ako smatraš da je nešto pogrešno."
+                ]
+              },
+              {
+                "title": "Koga obaveštavaš i šta dalje proveravaš?",
+                "markdown": "- Obavesti isplatioce prihoda u Sloveniji, na primer poslodavca ili studentski servis, o utvrđenom ili promenjenom statusu i dostavi im odluku FURS-a.\n- Proveri poreske obaveze za period iz odluke. Slovenački rezidenti načelno prijavljuju oporezivi prihod iz Slovenije i inostranstva. Nerezidenti u Sloveniji podležu porezu na prihode sa izvorom u Sloveniji, uz primenu odgovarajućeg međunarodnog sporazuma.",
+                "type": "actions",
+                "items": [
+                  "Obavesti isplatioce prihoda u Sloveniji, na primer poslodavca ili studentski servis, o utvrđenom ili promenjenom statusu i dostavi im odluku FURS-a.",
+                  "Proveri poreske obaveze za period iz odluke. Slovenački rezidenti načelno prijavljuju oporezivi prihod iz Slovenije i inostranstva. Nerezidenti u Sloveniji podležu porezu na prihode sa izvorom u Sloveniji, uz primenu odgovarajućeg međunarodnog sporazuma."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "What do you receive from FURS?",
+                "markdown": "- FURS issues an odločba o ugotovitvi rezidentskega statusa, a decision establishing tax residence. Check the status and the period covered. Keep a copy and read the appeal instructions if you think something is incorrect.",
+                "type": "result",
+                "items": [
+                  "FURS issues an odločba o ugotovitvi rezidentskega statusa, a decision establishing tax residence. Check the status and the period covered. Keep a copy and read the appeal instructions if you think something is incorrect."
+                ]
+              },
+              {
+                "title": "Who must you notify and what should you check next?",
+                "markdown": "- Tell your Slovenian income payers, such as your employer or student employment service, about the established or changed status and give them the FURS decision.\n- Check your tax obligations for the period in the decision. Slovenian tax residents generally report taxable income from Slovenia and abroad. Non-residents are taxed in Slovenia on Slovenian-source income, subject to the applicable treaty.",
+                "type": "actions",
+                "items": [
+                  "Tell your Slovenian income payers, such as your employer or student employment service, about the established or changed status and give them the FURS decision.",
+                  "Check your tax obligations for the period in the decision. Slovenian tax residents generally report taxable income from Slovenia and abroad. Non-residents are taxed in Slovenia on Slovenian-source income, subject to the applicable treaty."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kaj prejmeš od FURS-a?",
+                "markdown": "- FURS izda odločbo o ugotovitvi rezidentskega statusa. Preveri ugotovljeni status in obdobje, na katero se odločba nanaša. Shrani kopijo in preberi pravni pouk, če meniš, da je kaj napačno.",
+                "type": "result",
+                "items": [
+                  "FURS izda odločbo o ugotovitvi rezidentskega statusa. Preveri ugotovljeni status in obdobje, na katero se odločba nanaša. Shrani kopijo in preberi pravni pouk, če meniš, da je kaj napačno."
+                ]
+              },
+              {
+                "title": "Koga obvestiš in kaj preveriš?",
+                "markdown": "- Obvesti izplačevalce dohodkov v Sloveniji, na primer delodajalca ali študentski servis, o ugotovljenem ali spremenjenem statusu in jim predloži odločbo FURS-a.\n- Preveri davčne obveznosti za obdobje iz odločbe. Slovenski rezidenti praviloma prijavljajo obdavčljive dohodke iz Slovenije in tujine. Nerezidenti v Sloveniji plačujejo davek od dohodkov z virom v Sloveniji ob upoštevanju ustreznega mednarodnega sporazuma.",
+                "type": "actions",
+                "items": [
+                  "Obvesti izplačevalce dohodkov v Sloveniji, na primer delodajalca ali študentski servis, o ugotovljenem ali spremenjenem statusu in jim predloži odločbo FURS-a.",
+                  "Preveri davčne obveznosti za obdobje iz odločbe. Slovenski rezidenti praviloma prijavljajo obdavčljive dohodke iz Slovenije in tujine. Nerezidenti v Sloveniji plačujejo davek od dohodkov z virom v Sloveniji ob upoštevanju ustreznega mednarodnega sporazuma."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## What do you receive from FURS?\n\n- FURS issues an odločba o ugotovitvi rezidentskega statusa, a decision establishing tax residence. Check the status and the period covered. Keep a copy and read the appeal instructions if you think something is incorrect.\n\n## Who must you notify and what should you check next?\n\n- Tell your Slovenian income payers, such as your employer or student employment service, about the established or changed status and give them the FURS decision.\n- Check your tax obligations for the period in the decision. Slovenian tax residents generally report taxable income from Slovenia and abroad. Non-residents are taxed in Slovenia on Slovenian-source income, subject to the applicable treaty.",
+        "sl": "## Kaj prejmeš od FURS-a?\n\n- FURS izda odločbo o ugotovitvi rezidentskega statusa. Preveri ugotovljeni status in obdobje, na katero se odločba nanaša. Shrani kopijo in preberi pravni pouk, če meniš, da je kaj napačno.\n\n## Koga obvestiš in kaj preveriš?\n\n- Obvesti izplačevalce dohodkov v Sloveniji, na primer delodajalca ali študentski servis, o ugotovljenem ali spremenjenem statusu in jim predloži odločbo FURS-a.\n- Preveri davčne obveznosti za obdobje iz odločbe. Slovenski rezidenti praviloma prijavljajo obdavčljive dohodke iz Slovenije in tujine. Nerezidenti v Sloveniji plačujejo davek od dohodkov z virom v Sloveniji ob upoštevanju ustreznega mednarodnega sporazuma."
       },
       "ciljna_skupina": "ALL"
     }

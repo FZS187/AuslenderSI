@@ -1,0 +1,408 @@
+{
+  "code": "vracilo_davka_nerezidenti",
+  "target": "ALL",
+  "status": "published",
+  "institutions": [
+    "furs"
+  ],
+  "order": 8,
+  "checklist": [
+    "kido-12-form",
+    "foreign-tax-residency-certificate",
+    "kido-payment-tax-statement",
+    "study-admission",
+    "employment-contract",
+    "kido-12-power-of-attorney"
+  ],
+  "title": {
+    "sr": "Povrat poreza za nerezidente – KIDO 12"
+  },
+  "summary": {
+    "sr": "Zatraži povrat poreza plaćenog u Sloveniji ako ti primenljivi sporazum daje oslobođenje ili niži porez."
+  },
+  "steps": [
+    {
+      "slug": "check-kido-eligibility",
+      "order": 1,
+      "required": true,
+      "title": {
+        "sr": "Proveri da li možeš tražiti povrat"
+      },
+      "summary": {
+        "sr": "Proveri poresko rezidentstvo, vrstu prihoda i da li je u Sloveniji već plaćen porez."
+      },
+      "markdown": {
+        "sr": "check-kido-eligibility.sr.md"
+      },
+      "sources": [
+        {
+          "title": "FURS – Sem tuj študent in opravljam študentsko delo v Sloveniji",
+          "url": "https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/sem_tuj_student_in_opravljam_studentsko_delo_v_sloveniji/"
+        },
+        {
+          "title": "FURS – Sem nerezident in pridobivam obdavčljive dohodke v Sloveniji",
+          "url": "https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/sem_nerezident_in_pridobivam_obdavcljive_dohodke_v_sloveniji/"
+        },
+        {
+          "title": "Ministrstvo za finance – Seznam veljavnih konvencij",
+          "url": "https://www.gov.si/drzavna-uprava/ministrstva/ministrstvo-za-finance/o-ministrstvu/direktorat-za-sistem-davcnih-carinskih-in-drugih-javnih-prihodkov/seznam-veljavnih-konvencij-o-izogibanju-dvojnega-obdavcevanja-dohodka-in-premozenja/"
+        },
+        {
+          "title": "Ministrstvo za finance – Konvencija s Srbijo in MLI, 15. in 20. člen",
+          "url": "https://www.gov.si/assets/ministrstva/MF/Davcni-direktorat/KIDO/ZB_MLI_KIDO_SLO_-_SRB_slov.pdf"
+        },
+        {
+          "title": "eDavki – Vračilo davka na podlagi mednarodnih pogodb",
+          "url": "https://edavki.durs.si/EdavkiPortal/OpenPortal/CommonPages/Opdynp/PageD.aspx?category=vracilo_fo"
+        }
+      ],
+      "documents": []
+    },
+    {
+      "slug": "get-tax-residence-certificate",
+      "order": 2,
+      "required": true,
+      "title": {
+        "sr": "Pribavi dokaz o poreskom rezidentstvu"
+      },
+      "summary": {
+        "sr": "Traži potvrdu za vreme isplate od poreskog organa države rezidentstva."
+      },
+      "markdown": {
+        "sr": "get-tax-residence-certificate.sr.md"
+      },
+      "sources": [
+        {
+          "title": "eDavki – Obrazec KIDO 12",
+          "url": "https://edavki.durs.si/OpenPortal/Dokumenti/kido_12.i.sl.pdf"
+        },
+        {
+          "title": "eDavki – Navodila za KIDO 12",
+          "url": "https://edavki.durs.si/OpenPortal/Dokumenti/kido_12.n.sl.pdf"
+        },
+        {
+          "title": "eDavki – Dvojezični obrazec KIDO 12",
+          "url": "https://edavki.durs.si/OpenPortal/Dokumenti/kido_12.i.en.pdf"
+        },
+        {
+          "title": "Poreska uprava Srbije – Potvrda o rezidentnosti (POR-1)",
+          "url": "https://purs.gov.rs/upload/media/2026/2/2/760624/%D0%9F%D0%BE%D1%82%D0%B2%D1%80%D0%B4%D0%B0_%D0%BE_%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8.pdf#page=6"
+        },
+        {
+          "title": "Poreska uprava Srbije – Adresar",
+          "url": "https://www.purs.gov.rs/kontakt/adresar.html"
+        }
+      ],
+      "documents": [
+        {
+          "slug": "foreign-tax-residency-certificate",
+          "title": {
+            "sr": "Potvrda o stranoj poreskoj rezidentnosti"
+          },
+          "summary": {
+            "sr": "Zatraži potvrdu države u kojoj si poreski rezident."
+          },
+          "details": {
+            "sr": "Obrati se nadležnom organu države poreske rezidentnosti za potvrdu o svom statusu."
+          },
+          "authority": {
+            "sr": "Nadležni organ države poreske rezidentnosti"
+          },
+          "type": "potvrda",
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Ako FURS prihvati zasebnu potvrdu, priloži dokaz koji pokriva vreme isplate. U suprotnom traži potvrdu u rubrici 7."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "collect-payment-records",
+      "order": 3,
+      "required": true,
+      "title": {
+        "sr": "Prikupi podatke o isplatama i porezu"
+      },
+      "summary": {
+        "sr": "Zatraži datume, iznose i potvrdu o porezu od isplatioca ili studentskog servisa."
+      },
+      "markdown": {
+        "sr": "collect-payment-records.sr.md"
+      },
+      "sources": [
+        {
+          "title": "FURS – Sem tuj študent in opravljam študentsko delo v Sloveniji",
+          "url": "https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/sem_tuj_student_in_opravljam_studentsko_delo_v_sloveniji/"
+        },
+        {
+          "title": "eDavki – Navodila za KIDO 12",
+          "url": "https://edavki.durs.si/OpenPortal/Dokumenti/kido_12.n.sl.pdf"
+        },
+        {
+          "title": "e-Študentski Servis – Kaj je obrazec KIDO 12 in kje ga dobim?",
+          "url": "https://www.studentski-servis.com/studenti/pomembne-informacije/za-tuje-studente/kaj-je-obrazec-kido-12-kje-ga-dobim"
+        },
+        {
+          "title": "PISRS – ZDavP-2, 262. člen",
+          "url": "https://pisrs.si/api/datoteke/integracije/358731846#page=160"
+        }
+      ],
+      "documents": [
+        {
+          "slug": "kido-payment-tax-statement",
+          "title": {
+            "sr": "Specifikacija isplata i odbijenog poreza"
+          },
+          "summary": {
+            "sr": "Zatraži od isplatioca pregled prihoda i odbijenog poreza."
+          },
+          "details": {
+            "sr": "Od studentskog servisa traži specifikaciju po isplatama. Za zaradu ili drugi prihod koristi obračun ili potvrdu isplatioca koja pokazuje iznos prihoda i porez."
+          },
+          "authority": {
+            "sr": "Isplatilac prihoda ili studentski servis"
+          },
+          "type": "potvrda",
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Priloži specifikaciju ako zahtev obuhvata više studentskih isplata. Za pojedinačne isplate pripremi obračun i priloži ga ako je potreban kao dokaz."
+          }
+        },
+        {
+          "slug": "study-admission",
+          "title": {
+            "sr": "Potvrda o upisu ili odgovarajući dokaz o prijemu"
+          },
+          "summary": {
+            "sr": "Od ustanove traži potrdilo o vpisu ili drugi dokaz o prijemu koji odgovara tvom programu."
+          },
+          "details": {
+            "sr": "Za redovne studije obrati se studentskoj službi ustanove. Za razmenu ili obuku traži dokaz od ustanove ili organizacije koja vodi program. U odgovarajućim slučajevima potvrdu može izdati nadležni državni organ ili davalac stipendije."
+          },
+          "authority": {
+            "sr": "Obrazovna ustanova ili drugi nadležni izdavalac za tvoj program"
+          },
+          "type": "potvrda",
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Ako tražiš studentsku olakšicu, priloži dokaz o statusu za period isplate. Ako koristiš izuzetak od starosnog uslova, pripremi i dokaz o prvom upisu."
+          }
+        },
+        {
+          "slug": "employment-contract",
+          "title": {
+            "sr": "Ugovor o radu"
+          },
+          "summary": {
+            "sr": "Pripremi kopiju ugovora koji važi za relevantan period."
+          },
+          "details": {
+            "sr": "Uzmi kopiju potpisanog ugovora sa podacima o poslodavcu i periodu zaposlenja. Zatraži kopiju od poslodavca ako je nemaš."
+          },
+          "authority": {
+            "sr": "Poslodavac i zaposleni"
+          },
+          "type": "ostalo",
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Priloži ako ugovor potkrepljuje osnov povrata za redovno zaposlenje ili ako ga FURS traži."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "fill-kido-12",
+      "order": 4,
+      "required": true,
+      "title": {
+        "sr": "Popuni obrazac KIDO 12"
+      },
+      "summary": {
+        "sr": "Upiši pravni osnov, podatke o isplati i iznos povrata, pa proveri potpise i račun."
+      },
+      "markdown": {
+        "sr": "fill-kido-12.sr.md"
+      },
+      "sources": [
+        {
+          "title": "eDavki – Obrazec KIDO 12",
+          "url": "https://edavki.durs.si/OpenPortal/Dokumenti/kido_12.i.sl.pdf"
+        },
+        {
+          "title": "eDavki – Dvojezični obrazec KIDO 12",
+          "url": "https://edavki.durs.si/OpenPortal/Dokumenti/kido_12.i.en.pdf"
+        },
+        {
+          "title": "eDavki – Navodila za KIDO 12",
+          "url": "https://edavki.durs.si/OpenPortal/Dokumenti/kido_12.n.sl.pdf"
+        },
+        {
+          "title": "Ministrstvo za finance – Konvencija s Srbijo in MLI, 15. in 20. člen",
+          "url": "https://www.gov.si/assets/ministrstva/MF/Davcni-direktorat/KIDO/ZB_MLI_KIDO_SLO_-_SRB_slov.pdf"
+        }
+      ],
+      "documents": [
+        {
+          "slug": "kido-12-form",
+          "title": {
+            "sr": "Zahtev za povrat poreza – KIDO 12"
+          },
+          "summary": {
+            "sr": "Preuzmi i popuni obrazac za povrat poreza na druge prihode."
+          },
+          "details": {
+            "sr": "Otvori KIDO 12 na eDavki. Za papirnu predaju upiši podatke čitko i potpiši zahtev. Dvojezičnu verziju možeš koristiti za potvrdu u inostranstvu."
+          },
+          "authority": {
+            "sr": "Finančna uprava Republike Slovenije (FURS)"
+          },
+          "type": "obrazac",
+          "url": "https://edavki.durs.si/OpenPortal/Dokumenti/kido_12.i.sl.pdf",
+          "roles": [
+            "potreban",
+            "za_preuzimanje"
+          ],
+          "requirement": "required"
+        },
+        {
+          "slug": "kido-12-power-of-attorney",
+          "title": {
+            "sr": "Punomoćje za KIDO 12"
+          },
+          "summary": {
+            "sr": "Pripremi punomoćje ako te neko zastupa."
+          },
+          "details": {
+            "sr": "Navedi koga ovlašćuješ i da ovlašćenje obuhvata podnošenje zahteva KIDO 12. Potpiši punomoćje i priloži ga uz zahtev."
+          },
+          "authority": {
+            "sr": "Podnosilac zahteva"
+          },
+          "type": "ostalo",
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Priloži ako zahtev podnosi punomoćnik."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "submit-kido-12",
+      "order": 5,
+      "required": true,
+      "title": {
+        "sr": "Predaj zahtev FURS-u"
+      },
+      "summary": {
+        "sr": "Predaj zahtev posle isplate i sačuvaj potvrdu o predaji."
+      },
+      "markdown": {
+        "sr": "submit-kido-12.sr.md"
+      },
+      "sources": [
+        {
+          "title": "eDavki – Vračilo davka na podlagi mednarodnih pogodb",
+          "url": "https://edavki.durs.si/EdavkiPortal/OpenPortal/CommonPages/Opdynp/PageD.aspx?category=vracilo_fo"
+        },
+        {
+          "title": "PISRS – ZDavP-2, 125. člen",
+          "url": "https://pisrs.si/api/datoteke/integracije/358731846#page=69"
+        },
+        {
+          "title": "FURS – Finančni uradi",
+          "url": "https://www.fu.gov.si/kontakti/kontaktni_center_furs/#c6535"
+        }
+      ],
+      "documents": []
+    },
+    {
+      "slug": "follow-kido-claim",
+      "order": 6,
+      "required": false,
+      "title": {
+        "sr": "Prati obradu i po potrebi dopuni zahtev"
+      },
+      "summary": {
+        "sr": "Prati obaveštenja i odgovori na zahtev FURS-a za dopunu."
+      },
+      "markdown": {
+        "sr": "follow-kido-claim.sr.md"
+      },
+      "sources": [
+        {
+          "title": "eDavki – Obrazec KIDO 12",
+          "url": "https://edavki.durs.si/OpenPortal/Dokumenti/kido_12.i.sl.pdf"
+        },
+        {
+          "title": "eDavki – Vračilo davka na podlagi mednarodnih pogodb",
+          "url": "https://edavki.durs.si/EdavkiPortal/OpenPortal/CommonPages/Opdynp/PageD.aspx?category=vracilo_fo"
+        }
+      ],
+      "documents": [
+        {
+          "slug": "kido-eligibility-evidence",
+          "title": {
+            "sr": "Dodatni dokazi za primenu poreskog sporazuma"
+          },
+          "summary": {
+            "sr": "Pripremi dokaze koje FURS zatraži za tvoj zahtev."
+          },
+          "details": {
+            "sr": "Po pozivu proveri koje činjenice treba dodatno dokazati i priloži tražena dokazila ili objašnjenje."
+          },
+          "authority": {
+            "sr": "Izdavalac odgovarajućeg dokaza"
+          },
+          "type": "ostalo",
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Priloži ako FURS zatraži dopunu."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "review-kido-decision",
+      "order": 7,
+      "required": true,
+      "title": {
+        "sr": "Proveri odluku i uplatu"
+      },
+      "summary": {
+        "sr": "Proveri odobreni iznos i račun za uplatu, a po potrebi pročitaj uputstvo o pravnom leku."
+      },
+      "markdown": {
+        "sr": "review-kido-decision.sr.md"
+      },
+      "sources": [
+        {
+          "title": "eDavki – Vračilo davka na podlagi mednarodnih pogodb",
+          "url": "https://edavki.durs.si/EdavkiPortal/OpenPortal/CommonPages/Opdynp/PageD.aspx?category=vracilo_fo"
+        },
+        {
+          "title": "PISRS – ZDavP-2, 262. člen",
+          "url": "https://pisrs.si/api/datoteke/integracije/358731846#page=160"
+        }
+      ],
+      "documents": []
+    }
+  ]
+}

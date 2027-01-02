@@ -1,0 +1,347 @@
+{
+  "_source": {
+    "title": [
+      "bfe281b1739ac4c80a85d067c182fbd24fea52c4cca77c2efd44985fb1b0ee40"
+    ],
+    "summary": [
+      "234f8ed5ba076484dbdb50381c812948f8f7d982eee787ddea7e4e63f8a0e02c"
+    ],
+    "steps/check-kido-eligibility/title": [
+      "41dd3fe2a4bbae914bf8066f4fd82efea30ddb4e1be8faed0aed453ce6599be4"
+    ],
+    "steps/check-kido-eligibility/summary": [
+      "5eee85759722e3c898f20ae4f9678fc3c1e07cfdeded2036a18cd549150e530b"
+    ],
+    "steps/check-kido-eligibility/markdown": [
+      "fb131cf511cfec26fa99eb3d30273977a72bf5395b63ef6343bf5b3225cfa126",
+      "2142f2b91192bfc7b93c443177f958134bd360cc80456ac520fd8a7b1f43a7c4",
+      "e6b9705be66bb28327f3cfa75423413cd8e934e055ec14dbb20f9188282a5a50",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "9a55d4adb6341aaa2e8c0c580f2604894325728061cdc235db2404bf2ec093ab",
+      "2727231c60742579fdde5a769f9916e66e3d07a67f2295647001b0a61e32d224",
+      "882c49a1d461afbc5e14f38a9d5fdc4598c7bc2759f2527ec8839a64fe15328c",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a8e460765ddbff95a30f28a14be9caf992c83c588fce5f4a7ffa6eb84dd630e9",
+      "fa30ee64acc472965b5220c87562e82bf0e333a04c9ca51e952db5012e2ea654"
+    ],
+    "steps/get-tax-residence-certificate/title": [
+      "e764c38791fad01adcc9a2e328a695e2d45a4aa5c1694817a25d68bf6bd4a3e9"
+    ],
+    "steps/get-tax-residence-certificate/summary": [
+      "35ce4f589495f8e97d42cd48c836214eb48da28babef052edcb9b49b89669d8a"
+    ],
+    "steps/get-tax-residence-certificate/markdown": [
+      "727139278a1979730eec9e66b6c96e49a144684c32d2b1a545e0c98bfc709d7a",
+      "3607e6e8a01d3894fdbb3c1ad09204e2d947a54ef64c0fdccdd5200c2a32605a",
+      "81a8b54f91901f390860032d931416fecbc8e2248b4015bf080d750e29d8a6c9",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "e2afe577feefc9946bb1b20509d54a29a97cf02cf370191ff3bc74d6d5007815",
+      "006f1a3617455b6b0253f7a320369454a614402b130d15b39ce6d32480803b8c",
+      "4b146856092a26705c7f6f803b88a405d73af7d7721aa4fdda4ade92bd69d190"
+    ],
+    "steps/get-tax-residence-certificate/conditions/foreign-tax-residency-certificate": [
+      "b01affdd3d6f4321ff6d7467c795f9856476b4e076463dd5ad90bdf0e7531dde"
+    ],
+    "steps/collect-payment-records/title": [
+      "ec76b7c77ba589884cd7f9709a629f2089ab3ee448514d26f58b47299274cd08"
+    ],
+    "steps/collect-payment-records/summary": [
+      "e8321ec2e9a012373055cad74f0127e8b74e3b7f1ec2e1dbf075f374a351e27c"
+    ],
+    "steps/collect-payment-records/markdown": [
+      "5ab25e98edc4751b9793ea295d714c900429335b622e75c4b8aaac5c3e58dc8c",
+      "ea9285193e89d1f66edae56146564b9928cfcc44d90f7a787840674fb015480b",
+      "4ddb505ddc23a417f270d384097e5b5d836e64d98ecc5de2ebc9e6abffc4abff",
+      "2c489b34a6c053aeeefa8405a232814e84a4f0550a7ef99b140c72f96dd3d1fe",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "c10ce4cd7722dd0958f3ec58f4df7d3ee4604db00f6269478d386647d653ab74",
+      "1d718038ee225f34ebbebe59da6b8460529ca50924d5da3fee3eef84b152cdef",
+      "3dda8b449ce72123acaabbde203d5763eb788e7d734cfad753bab01716962949",
+      "4bff00ba08019b52a840e69569589d7f3a490ef3828525223c4cc503abf1eab7",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "28aefefdced1566649c6eaf620490f4c5ff4ed7be06bc5e1a4d3b87ac1ab1046",
+      "c5f39ec15e6b08e7dbfda89f6c9510471a2e7f4b1a6412ab25bc5329095cad32",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "e9ae7aa11ae23759878b2d583df18464ac2c98df9b518bb277610e012ab3de3d",
+      "96afffa0787c9ca82c6af37e02e1a3c175755525203d4a0d357e11e0ab91bc61"
+    ],
+    "steps/collect-payment-records/conditions/kido-payment-tax-statement": [
+      "3879165c91f535b8c00137748c3905e8ebe6ab6f395119de9902f591f74ee2f9"
+    ],
+    "steps/collect-payment-records/conditions/study-admission": [
+      "3ae45fb881b51589f990c9e7793cbd218891625fdde5d35ee76c922bb1bcee90"
+    ],
+    "steps/collect-payment-records/conditions/employment-contract": [
+      "9e672bb2f06ce76cc1733315308ad82a57910ea445d7e46100fc58da921369a4"
+    ],
+    "steps/fill-kido-12/title": [
+      "47ead46f4dae53006c6d27eef391325270e5fd3508557f9f8eb2d99e3e4908d1"
+    ],
+    "steps/fill-kido-12/summary": [
+      "4a193138b11069361f68624d6775690b9fadf1aadb13f63079eac155794ff6b0"
+    ],
+    "steps/fill-kido-12/markdown": [
+      "779dc3347ec5af77f9fef1c5b94fb76f84fc62edd7f4c16f5bb10392dd9a8a77",
+      "4f60d33b2b1da3f6a3d270df149107403ddc9a1c2200cef3cbf835bfa8fc75c2",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "aa08bf6734d4bb93e6484bd4cb8a0748c7a434584ca074ecb604de034e273fe1",
+      "20458e1189b59561b5d576dcefc72bc9fe939733f300a5b39298025b86b2444b",
+      "ca73eb6bf08c2857a0bddf0e78b4f0a07a6114d3f620de8db53976f1222ea542",
+      "e798279e9a8af770cf3638daa5edebfd682768a2deb0c99e25027a53f4b1e54b",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "b37ce236d6d8a3c0bbcd2977e2a07d705a14ca9a6b0cdb4c6eeacddebfeb6f34",
+      "c3bbed7a5af9bf358575cca95e0610a153daf15c15689a0a2b682536836be0c8",
+      "99350768bf8a07b68a2d29dd9f32cfc01f4ac601ec32c7f7b3f621d1cf5989b9",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "f8e13f0672eede84cb6e26cccad8f61962b87946e1f9f111dabcb422fb4d8184",
+      "609fa4fe38d63bb2f5b217dd937efc70a2c1505ffe09fc19c2cd5fda9f568b5b",
+      "1e520bc03a1114333782acf32332b84713a09cd5fbac4bb0d1b1f7e3b6aecec3",
+      "9e222d7db5971d100e72c0ebd23cf4f14e14f3597778109d3fdb36d44431a5c1",
+      "bc6c912ea4dfc6ee6b95b3d6401da5bfa9ffd1f224e542699b36ed614b99dbbb",
+      "6bd3da4281b42eb8d038e3696309be63c640ec4ec81e1724d2fd0e3120eacc0a",
+      "eb27bd3df44371e4e2e9de2c09a34dd0cb224d897b01070e01dcd5084d01cc57",
+      "5d5172cfbdb938e9e7e3cb71bb2cff74544d13be1bf5e413a83f10df85f150d2",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a11a00b13924b35cbe37e8b6e1aa2d71ed0ac9943e568568f1a22d93891947c3",
+      "ef8448000e005d3a2db710d59dda932df3a7e7921d35130170d77d471bb3542a",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bc0c8eac9f382730e17328a5a828d5084986be3969c31b79daab9b7c770af95c",
+      "6ee5b149ebe88b15f9e0072d0a9ff0b5af90003c3a3ed6643091b9f13fdaa794",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "95e9e736370020f12b716535729659069dd01aab411413f7b0df9b90f042a85a",
+      "d6b6257a72fad10136614b3c09f31d05f674cc24af238346798b660e6b8ab0d7",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "40ca96c3cf1b20b64df79b6ff92116798ca586e45a9e7f3945920b8956ac88a3",
+      "87997ae867e9e9d1ea0af9f7574dad3df2061db908a1031ce2133655f3ad4f95",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "f46ebcb47fecc9fc00474d79baf6021c444349dd5183a7b1f52c93b85f6ed0bf",
+      "cfb47bb89ce74e91f435878534cc0c3183a3e715dce77519918c984947f5f541"
+    ],
+    "steps/fill-kido-12/conditions/kido-12-power-of-attorney": [
+      "d7640554595d6c8ccbc9bfe999bbbf15a2fb0c69e59e3d110be622b13d9822aa"
+    ],
+    "steps/submit-kido-12/title": [
+      "46246debfbbf21be22e048af0c1acca6a04801e235391698853078170002495a"
+    ],
+    "steps/submit-kido-12/summary": [
+      "c8394e0293ddeed5c127a6d30f0087652d4fce3ccc1365c62874884bac366bff"
+    ],
+    "steps/submit-kido-12/markdown": [
+      "00ac3ba4e1060b41dfdfde891ba7bf1f117ad690d159e16f6bc795f944b62f9a",
+      "20af263dd74124df8fe6ff4918a7ac0a492a6e52772be54621f30294b3a57390",
+      "177b1a3896c13c3060780860a5993cccc458515b0330ff8c2711a1f468b3518c",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "5bb47a05062756a78bfdc848d7a967b8e504d47be6bd07e2f72379b13bdf008e",
+      "d6c36afc26f6ed391b281ddc40ca170e746dead256b28d314a26a9443ac446aa",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "897348c795a1ac108d6138da2a80260ec3ef4b3345913107cb303087408bc015",
+      "6d5e5ec8b3dad458b40ce447cad91d622aa8a60b5a613d60019f1e268222283e"
+    ],
+    "steps/follow-kido-claim/title": [
+      "d861c99959ef9cd75473fca7f71ac5b1787123a2662ab53dae79b3d5619e3d22"
+    ],
+    "steps/follow-kido-claim/summary": [
+      "86a3374b6af3a7dfaad6a5a6188697fb09d97581f69adb36b997c0a6500a1072"
+    ],
+    "steps/follow-kido-claim/markdown": [
+      "60f8420dfbd8aeacb01b213d1d6ca87dcea57c48ccef91ef00eeaceccd40e974",
+      "4bab77f9745d0729d68ed1a1f4131fdb9cd227af5d097b9a856b2db81850835d",
+      "1e6fcf64ce8bbfe5ffa87abb2f3df95d5c965effc1330bf4eed56cacc3185aa4"
+    ],
+    "steps/follow-kido-claim/conditions/kido-eligibility-evidence": [
+      "2cb74027c8c90af38ac6b89df208d9dc568b5997c198a9cb18cda09d31f0527c"
+    ],
+    "steps/review-kido-decision/title": [
+      "c0d1053e8efc4113e588586b10b9448e58e8f2fb230eccf61b56aa1f25037386"
+    ],
+    "steps/review-kido-decision/summary": [
+      "f4500745f18083238d3231dfb0515e1dcb1ba85e9044b41370d9e2d5aacc4522"
+    ],
+    "steps/review-kido-decision/markdown": [
+      "93d46b6cf4d1891f2616576e05a7ec6a4120c93decb5ad1faabfcfe3c9d5b428",
+      "e502f28d934daff456c4e2cd89cc515edfcfe6d06c04f38d213669f45a674b24",
+      "b9c55f29f998561cba6dc79152e3920beeb76e7cac6ada947cee7306b1a442dc"
+    ],
+    "documents/foreign-tax-residency-certificate/title": [
+      "8e4c9ab947896e73977dbd9db4a3f44a4cb245eff8924938db5d01646709ff74"
+    ],
+    "documents/foreign-tax-residency-certificate/summary": [
+      "ac9c35e322ab59e8e464fedf1348bd9e66d75d2be417fbe1df5ba9f2cf77cd9f"
+    ],
+    "documents/foreign-tax-residency-certificate/details": [
+      "aeb7fcdd84ecfc26c2c4110d1887e14b99077587d3eed840f45d91c51ca7c281"
+    ],
+    "documents/foreign-tax-residency-certificate/authority": [
+      "4c570dc482dd06d699351be673e90ebf9e6ffe5300301562f97ecaa3e84d98fc"
+    ],
+    "documents/kido-payment-tax-statement/title": [
+      "48d483da20d921e64f41701cbe70f8a266ee56ba3e5ba364002e29882b4df301"
+    ],
+    "documents/kido-payment-tax-statement/summary": [
+      "e537891ccbe625aeac82d8d0f9e1735b6e0c674f885e814709cb4c7cf6e826e7"
+    ],
+    "documents/kido-payment-tax-statement/details": [
+      "a8301be3af0590a97bfa0a4cd44f6f53139965a73e7c2c982a974ac61101c7b5"
+    ],
+    "documents/kido-payment-tax-statement/authority": [
+      "8d16518b52079b813dc0abf6560c39efa9c46a2768497e7e7897fc64cc8b41d4"
+    ],
+    "documents/study-admission/title": [
+      "7d5249f6c429f7f5e2fb9652141e6dad1b80c591f172f81494810a8571fa8aec"
+    ],
+    "documents/study-admission/summary": [
+      "49eb54f4229696c5c50f5cbfa74c5fe06ede15fd8086f1ecdc9bc9560ce9aa9a"
+    ],
+    "documents/study-admission/details": [
+      "f767cd3b702b8db43cc996706a1f02a890e134f80750a68c82aadb00491f5540"
+    ],
+    "documents/study-admission/authority": [
+      "3a9edfa7dc8da3d76b1d627ff727ecaca545ab0bd21f2794fdac4ccf8431a16b"
+    ],
+    "documents/employment-contract/title": [
+      "ccbec6db622cc4e5804f1c03c1ca292470534bff94b1412da400be94017d8779"
+    ],
+    "documents/employment-contract/summary": [
+      "c694ec7ce97a1be4144cbf39b919f5063ba5705ec47b011d0584d8dfbfaaffb4"
+    ],
+    "documents/employment-contract/details": [
+      "c9dd0b8e0a45518bb89d0c04468b8c8bc53a9cd317f5fbf789581277ff3b332d"
+    ],
+    "documents/employment-contract/authority": [
+      "f80b12e125281f1aab770f1323032da58a094c0153e3f877831f9356a9d1716d"
+    ],
+    "documents/kido-12-form/title": [
+      "b6b6b356b143f03030789b289792a9fba9c670abb7ec1bef222e368a6100b24e"
+    ],
+    "documents/kido-12-form/summary": [
+      "232b4f76d236528c9b5347fe934e18f2e9786a744a70359aab3d68da16bfac0e"
+    ],
+    "documents/kido-12-form/details": [
+      "31e20beea8a9c2b7b95c299d39240dc34027d45c3b75fc865e27e51475019d1c"
+    ],
+    "documents/kido-12-form/authority": [
+      "0ec7b2fabc6448c666500b478eb894e2c53d8a9cb567ddd3afa10322af74ece4"
+    ],
+    "documents/kido-12-power-of-attorney/title": [
+      "2ffdc6715c5e113b91480863c195a070b6fc4a84381116c7700e1719455cdd0e"
+    ],
+    "documents/kido-12-power-of-attorney/summary": [
+      "c8a7543f2230c56f18a38bcaeac390f693acc2ef1f7050764ad7204f63b265d4"
+    ],
+    "documents/kido-12-power-of-attorney/details": [
+      "49047696fdb049e371dbc1a65c1b2c0b598f20bd70212164c84acddc18091d80"
+    ],
+    "documents/kido-12-power-of-attorney/authority": [
+      "be01df00087d4fcaa0ea75459a04ff3264041339da883471a6e75907604aada4"
+    ],
+    "documents/kido-eligibility-evidence/title": [
+      "f2a3e57955549a25794d13e842ad77a2172556e1bb84dc131c42b2f6e51fa96b"
+    ],
+    "documents/kido-eligibility-evidence/summary": [
+      "d5684f2f57c9f30f692dae768753cbbda5600eda573cdfba295be07a6027ff6a"
+    ],
+    "documents/kido-eligibility-evidence/details": [
+      "bb01f24ce632c96fd192472453dc7c9a4a6bc91a8c2993745824810e7a38095f"
+    ],
+    "documents/kido-eligibility-evidence/authority": [
+      "fa9749057a3eda1b73fdf843fb4c136cf51f70cb6192c08bf9b9c331b6127ff5"
+    ]
+  },
+  "title": "Vračilo davka za nerezidente – KIDO 12",
+  "summary": "Zahtevaj vračilo davka, plačanega v Sloveniji, če ti veljavni sporazum daje pravico do oprostitve ali nižjega davka.",
+  "steps": {
+    "check-kido-eligibility": {
+      "title": "Preveri, ali lahko zahtevaš vračilo",
+      "summary": "Preveri davčno rezidentstvo, vrsto dohodka in ali je bil v Sloveniji davek že plačan.",
+      "markdown": "## eligibility | Kdaj lahko uporabiš KIDO 12?\n- KIDO 12 uporabi, če si bil ob izplačilu davčni rezident druge države, je slovenski plačnik davek že odtegnil in plačal, sporazum s to državo pa za ta dohodek določa oprostitev ali nižji davek.\n- Sporazum izberi glede na državo davčnega rezidentstva. Za vračilo davka od dividend, obresti in plačil za uporabo premoženjskih pravic eDavki navaja ločene obrazce KIDO 9, KIDO 10 in KIDO 11.\n\n## actions | Če delaš prek študentskega servisa\n- Preveri, ali člen o študentih omogoča domače olajšave in ali v letu izplačila izpolnjuješ pogoje glede statusa in starosti. Če je davek že plačan, zahtevek vložiš pri FURS-u. Za oprostitev pred izplačilom se pri študentskem servisu pozanimaj o KIDO 4.\n- Za leto 2026 FURS navaja posebno študentsko olajšavo v višini 3.886,35 EUR davčne osnove. Za izplačila v drugem letu preveri takrat veljavni znesek.\n\n## warning | Če delaš po pogodbi o zaposlitvi\n- Preveri člen o zaposlitvi in kraj opravljanja dela. Pri delu v Sloveniji člen 15 sporazuma s Srbijo dopušča obdavčitev v Sloveniji. Za izjemo iz drugega odstavka morajo biti hkrati izpolnjeni pogoji glede trajanja navzočnosti, rezidentstva delodajalca in tega, da plačila ne krije njegova stalna poslovna enota ali stalna baza v Sloveniji."
+    },
+    "get-tax-residence-certificate": {
+      "title": "Pridobi dokazilo o davčnem rezidentstvu",
+      "summary": "Pristojni davčni organ države rezidentstva prosi za potrditev rezidentstva ob izplačilu.",
+      "markdown": "## actions | Kako dokažeš rezidentstvo?\n- V točki 7 obrazca KIDO 12 rezidentstvo v času prejema dohodka potrdi pristojni tuji davčni organ. Pripravi datume izplačil in zaprosi za potrditev, ki jih zajema.\n- Če imaš ločeno davčno potrdilo, pri FURS-u preveri, ali ga za tvoja izplačila sprejme namesto potrditve točke 7. Potrdilo o prijavljenem prebivališču je lahko priloga k zahtevi za davčno potrdilo in samo po sebi ne dokazuje davčnega rezidentstva za KIDO 12.\n\n## location | Če si davčni rezident Srbije\n- Podpisano zahtevo vloži pri pristojni izpostavi srbske davčne uprave glede na prebivališče ali bivališče. Oddaš jo lahko v vložišču, po pošti ali na objavljeni naslov za elektronske vloge. Navedi osebne podatke, naslov, Slovenijo kot državo za uporabo sporazuma, leto izplačila in datum vloge.\n- Po navodilih izpostave domača fizična oseba za POR-1 priloži potrdilo srbskega notranjega ministrstva o prebivališču z datumom prijave in dokazilo o plačilu srbske upravne takse. Preveri veljavni znesek in podatke za plačilo. Če FURS zahteva potrditev točke 7, izpostavi predloži dvojezični KIDO 12 in zaprosi za potrditev na tem obrazcu.",
+      "conditions": {
+        "foreign-tax-residency-certificate": "Če FURS sprejme ločeno potrdilo, priloži dokazilo, ki zajema čas izplačila. Sicer zaprosi za potrditev v točki 7."
+      }
+    },
+    "collect-payment-records": {
+      "title": "Zberi podatke o izplačilih in davku",
+      "summary": "Plačnika ali študentski servis prosi za datume, zneske in dokazilo o davku.",
+      "markdown": "## actions | Študentsko delo\n- Svoj študentski servis prosi za specifikacijo posameznih izplačil za leto, za katero zahtevaš vračilo. Potrebuješ podatke o plačniku, datume izplačil, zneske dohodkov in odtegnjene akontacije.\n- Če si delal prek e-Študentskega Servisa, zaprosi za dokumente prek kontakta na njihovi strani za KIDO 12. Po nakazilu na račun ti servis na zahtevo po e-pošti pošlje pripravljen obrazec in specifikacijo.\n- Šolo ali fakulteto prosi za potrdilo o statusu za obdobje izplačil. Če uveljavljaš izjemo od starostnega pogoja, pripravi tudi dokazilo o prvem vpisu.\n\n## actions | Predloga e-pošte za študentski servis\n- Zamenjaj datume in ime v oglatih oklepajih. Sporočilo pošlji svojemu študentskemu servisu.\n- Zadeva: Prošnja za KIDO 12 in specifikacijo izplačil\n- Pozdravljeni, prosim, da mi za zahtevek KIDO 12 pošljete pripravljen obrazec in specifikacijo izplačil za obdobje od [datum] do [datum], z datumi izplačil, zneski dohodka in odtegnjeno akontacijo dohodnine. Hvala in lep pozdrav, [ime in priimek]\n\n## actions | Plača ali drugo izplačilo\n- Plačnika prosi za obračun ali potrdilo z zneskom dohodka ter odtegnjenim in plačanim davkom. Pripravi dodatna dokazila za člen sporazuma, na katerega se sklicuješ, na primer pogodbo o zaposlitvi, če je pomembna za tvoj primer.\n\n## warning | Eno ali več izplačil\n- Splošna navodila za KIDO 12 zahtevajo ločen zahtevek za vsako izplačilo. FURS pri študentskem delu dopušča en zahtevek za več izplačil, če priložiš njihovo specifikacijo. Če imaš več servisov ali let, zberi podatke po plačniku in letu ter pri FURS-u preveri, kako jih priložiti.",
+      "conditions": {
+        "kido-payment-tax-statement": "Priloži specifikacijo, če zahtevek obsega več študentskih izplačil. Za posamezna izplačila pripravi obračun in ga priloži, če ga potrebuješ kot dokazilo.",
+        "study-admission": "Če uveljavljaš študentsko olajšavo, priloži dokazilo o statusu za obdobje izplačila. Če uveljavljaš izjemo od starostnega pogoja, pripravi tudi dokazilo o prvem vpisu.",
+        "employment-contract": "Priloži, če pogodba dokazuje podlago za vračilo pri zaposlitvi ali če jo zahteva FURS."
+      }
+    },
+    "fill-kido-12": {
+      "title": "Izpolni obrazec KIDO 12",
+      "summary": "Vpiši pravno podlago, podatke o izplačilu in znesek vračila ter preveri podpise in račun.",
+      "markdown": "## actions | 1. Mednarodna pogodba\n- Vpiši državo davčnega rezidentstva ter člen in odstavek sporazuma, ki omogočata olajšavo. Če različica obrazca ponuja izbiro, označi oprostitev ali vpiši veljavno nižjo stopnjo.\n\n## actions | 2. Podatki o prejemniku dohodka\n- V Ime in priimek/firma vpiši ime in priimek. V Podatki o prebivališču vpiši naselje, ulico, hišno številko in pošto. V Telefon vpiši kontaktno številko, v Državljanstvo pa državo državljanstva.\n- Država rezidentstva prejemnika pomeni državo davčnega rezidentstva ob izplačilu. Navodila pri Davčna številka dopuščajo davčno ali drugo identifikacijsko številko in določajo, da ta podatek na papirnem obrazcu ni obvezen.\n- Polji Sedež in Kraj dejanskega upravljanja sta namenjeni pravnim osebam. Pri Poslovna enota v Republiki Sloveniji označi Ne, če ne velja zate. Naziv, Sedež/kraj, Telefon in Opis dejavnosti enote izpolniš le ob odgovoru Da.\n\n## actions | 3. Podatki o plačniku dohodka\n- Iz specifikacije ali obračuna prepiši Naziv in pravno-organizacijska oblika, Naslov, Telefon in Davčna številka plačnika. Pri študentskem delu uporabi podatke servisa, ki je izplačal dohodek.\n- Pri Poslovna enota v Republiki Sloveniji označi Da le, če je plačnik slovenska poslovna enota nerezidenta. Nato iz podatkov plačnika izpolni Naziv, Opis dejavnosti, Sedež/kraj, Telefon in Davčna številka enote. Sicer označi Ne.\n\n## actions | 4. Podatki o dohodku\n- Vrsta dohodka — dohodek opiši dovolj natančno za uporabo sporazuma, na primer študentsko delo.\n- Datum plačila — prepiši dejanski datum izplačila iz specifikacije ali obračuna.\n- Znesek dohodka — vpiši znesek dohodka iz obračuna. Zneske vpiši v EUR na dve decimalni mesti.\n- Znesek odtegnjenega davka — vpiši znesek davka, ki ga je plačnik že odtegnil in plačal.\n- Znesek davka po pogodbi — vpiši davek, ki za to izplačilo izhaja iz sporazuma in veljavne olajšave.\n- Znesek zahtevanega vračila — vpiši razliko med plačanim davkom in davkom po sporazumu.\n- Primer iz Srbije — če si davčni rezident Srbije in pri študentskem delu izpolnjuješ pogoje iz drugega odstavka 20. člena, v točki 1 navedi Srbijo in to določbo. Če je servis ob enem izplačilu odtegnil in plačal 50,00 EUR, olajšava pa pokriva celotno izplačilo tako, da po sporazumu dolguješ 0,00 EUR, zahtevaš 50,00 EUR. Zneski so ponazoritveni.\n\n## actions | 5. Drugo\n- Po potrebi dodaj pojasnilo, na primer da k študentskemu zahtevku prilagaš specifikacijo več izplačil.\n\n## actions | 6. Izjavljam\n- Preveri izjave o upravičenem lastniku dohodka, pravici do ugodnosti in točnosti podatkov. V V/Na vpiši kraj, v dne datum, zahtevek pa podpišeš ti ali pooblaščenec.\n\n## actions | 7. Potrdilo pristojnega organa\n- To rubriko prepusti pristojnemu organu države rezidentstva. Organ potrdi državo rezidentstva ob izplačilu po določbi o rezidentstvu, vpiše kraj in datum ter obrazec žigosa in podpiše. Člen in odstavek o rezidentstvu imata drug namen kot podlaga za olajšavo v točki 1.\n\n## actions | 8. Podatki o pooblaščencu\n- Če te zastopa pooblaščenec, vpiši njegovo Ime in priimek, Naslov in Telefon ter zahtevku priloži Pooblastilo. Polje z oznako Izpolni davčni organ prepusti FURS-u.\n\n## actions | 9. Podatki o bančnem računu\n- Vpiši številko računa in naziv banke za nakazilo vračila. Podatke prepiši iz podatkov banke in preveri vsako številko.",
+      "conditions": {
+        "kido-12-power-of-attorney": "Priloži, če zahtevek vloži pooblaščenec."
+      }
+    },
+    "submit-kido-12": {
+      "title": "Oddaj zahtevek FURS-u",
+      "summary": "Zahtevek oddaj po izplačilu in shrani potrdilo o oddaji.",
+      "markdown": "## location | Kje in kako oddaš zahtevek?\n- V eDavkih odpri elektronsko oddajo pri KIDO 12 v skupini KIDO 9–12. Zahtevek lahko oddaš tudi po pošti ali osebno na finančnem uradu. Priloži dokazila za svoj primer.\n- Če vlogo za fizično osebo oddaja pooblaščenec, ki opravlja dejavnost, je po navodilih eDavkov obvezna elektronska oddaja.\n\n## deadline | Na kateri rok moraš paziti?\n- Po četrtem odstavku 125. člena ZDavP-2 je splošni zastaralni rok za vračilo davka, ki ga nisi bil dolžan plačati, pet let od plačila ali pridobitve pravnega naslova, s katerim je bilo ugotovljeno, da davek ni bil dolgovan. Pri starejših izplačilih naj FURS potrdi začetek roka za tvoj primer.\n\n## fees | Koliko stane?\n- FURS za vložitev KIDO 12 ne zaračuna takse. Tuji organ lahko zaračuna izdajo potrdila o rezidentstvu."
+    },
+    "follow-kido-claim": {
+      "title": "Spremljaj obravnavo in po potrebi dopolni zahtevek",
+      "summary": "Spremljaj obvestila in odgovori na poziv FURS-a za dopolnitev.",
+      "markdown": "## actions | Kaj storiš med obravnavo zahtevka?\n- Shrani kopijo zahtevka in dokazilo o oddaji. Spremljaj eDavke ali pošto glede na način vročanja.\n- Če te FURS pozove k dopolnitvi, predloži zahtevana dokazila ali pojasnila do roka v pozivu. Zahteva lahko na primer dodatna dokazila o izpolnjevanju pogojev iz sporazuma.",
+      "conditions": {
+        "kido-eligibility-evidence": "Priloži, če FURS zahteva dopolnitev."
+      }
+    },
+    "review-kido-decision": {
+      "title": "Preveri odločbo in nakazilo",
+      "summary": "Preveri odobreni znesek in račun za nakazilo ter po potrebi preberi pravni pouk.",
+      "markdown": "## result | Kaj prejmeš?\n- Preberi odločbo FURS-a, preveri, na katera izplačila se nanaša, in višino odobrenega vračila. Če je vračilo odobreno, preveri nakazilo na račun, ki si ga navedel.\n- Če je zahtevek zavrnjen ali je vračilo odobreno le delno, preberi obrazložitev in pravni pouk. V odločbi preveri rok in način vložitve pravnega sredstva."
+    }
+  },
+  "documents": {
+    "foreign-tax-residency-certificate": {
+      "title": "Potrdilo o davčnem rezidentstvu v tujini",
+      "summary": "Zaprosi za potrdilo države, v kateri si davčni rezident.",
+      "details": "Za potrdilo o statusu se obrni na pristojni organ države davčnega rezidentstva.",
+      "authority": "Pristojni organ države davčnega rezidentstva"
+    },
+    "kido-payment-tax-statement": {
+      "title": "Specifikacija izplačil in odtegnjenega davka",
+      "summary": "Plačnika prosi za pregled dohodkov in odtegnjenega davka.",
+      "details": "Študentski servis prosi za specifikacijo po izplačilih. Za plačo ali drug dohodek uporabi obračun ali potrdilo plačnika, ki prikazuje znesek dohodka in davek.",
+      "authority": "Plačnik dohodka ali študentski servis"
+    },
+    "study-admission": {
+      "title": "Potrdilo o vpisu ali ustrezno dokazilo o sprejemu",
+      "summary": "Pri ustanovi zaprosi za potrdilo o vpisu ali drugo dokazilo o sprejemu, ki ustreza tvojemu programu.",
+      "details": "Pri rednem študiju se obrni na študentski referat ustanove. Za izmenjavo ali usposabljanje zaprosi za dokazilo pri ustanovi ali organizaciji, ki izvaja program. Kjer je ustrezno, lahko potrdilo izda pristojni državni organ ali štipenditor.",
+      "authority": "Izobraževalna ustanova ali drug pristojni izdajatelj za tvoj program"
+    },
+    "employment-contract": {
+      "title": "Pogodba o zaposlitvi",
+      "summary": "Pripravi kopijo pogodbe, ki velja za zadevno obdobje.",
+      "details": "Uporabi kopijo podpisane pogodbe s podatki o delodajalcu in obdobju zaposlitve. Če je nimaš, zanjo prosi delodajalca.",
+      "authority": "Delodajalec in zaposleni"
+    },
+    "kido-12-form": {
+      "title": "Zahtevek za vračilo davka – KIDO 12",
+      "summary": "Prenesi in izpolni obrazec za vračilo davka od drugih dohodkov.",
+      "details": "Odpri KIDO 12 na eDavkih. Za oddajo na papirju podatke vpiši čitljivo in zahtevek podpiši. Dvojezično različico lahko uporabiš za potrditev v tujini.",
+      "authority": "Finančna uprava Republike Slovenije (FURS)"
+    },
+    "kido-12-power-of-attorney": {
+      "title": "Pooblastilo za KIDO 12",
+      "summary": "Pripravi pooblastilo, če te kdo zastopa.",
+      "details": "Navedi, koga pooblaščaš in da pooblastilo zajema vložitev zahtevka KIDO 12. Pooblastilo podpiši in ga priloži zahtevku.",
+      "authority": "Vlagatelj zahtevka"
+    },
+    "kido-eligibility-evidence": {
+      "title": "Dodatna dokazila za uporabo davčnega sporazuma",
+      "summary": "Pripravi dokazila, ki jih FURS zahteva za tvoj zahtevek.",
+      "details": "Po prejemu poziva preveri, katera dejstva moraš dodatno dokazati, ter priloži zahtevana dokazila ali pojasnilo.",
+      "authority": "Izdajatelj ustreznega dokazila"
+    }
+  }
+}

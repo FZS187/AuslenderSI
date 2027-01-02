@@ -1,0 +1,404 @@
+{
+  "code": "ugotovitev_rezidentstva_prihod",
+  "target": "ALL",
+  "status": "published",
+  "institutions": [
+    "furs"
+  ],
+  "order": 9,
+  "checklist": [
+    "tax-residence-arrival-form",
+    "single-residence-work-permit",
+    "temporary-address-registration-certificate",
+    "rental-agreement",
+    "employment-contract",
+    "work-permit",
+    "study-admission",
+    "family-residence-evidence"
+  ],
+  "title": {
+    "sr": "Utvrđivanje poreskog rezidentstva nakon dolaska u Sloveniju"
+  },
+  "summary": {
+    "sr": "Podnesi zahtev FURS-u da utvrdi tvoj poreski status nakon preseljenja ili povratka u Sloveniju."
+  },
+  "steps": [
+    {
+      "slug": "check-tax-residency",
+      "order": 1,
+      "required": true,
+      "title": {
+        "sr": "Proveri da li treba da urediš poresko rezidentstvo"
+      },
+      "summary": {
+        "sr": "Proveri kriterijume FURS-a i rok posle promene koja utiče na tvoj poreski status."
+      },
+      "markdown": {
+        "sr": "check-tax-residency.sr.md"
+      },
+      "sources": [
+        {
+          "title": "FURS – Preselil oz. vrnil sem se v Slovenijo",
+          "url": "https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/preselil_oz_vrnil_sem_se_v_slovenijo/"
+        },
+        {
+          "title": "FURS – Obvestilo davčnim zavezancem ob prihodu v Republiko Slovenijo",
+          "url": "https://edavki.durs.si/OpenPortal/Dokumenti/rezid_st_prihod_ob.n.sl.pdf"
+        },
+        {
+          "title": "FURS – Sem tuj študent in opravljam študentsko delo v Sloveniji",
+          "url": "https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/sem_tuj_student_in_opravljam_studentsko_delo_v_sloveniji/"
+        },
+        {
+          "title": "eDavki – Ugotovitev rezidentskega statusa po ZDoh-2",
+          "url": "https://edavki.durs.si/EdavkiPortal/OpenPortal/CommonPages/Opdynp/PageD.aspx?category=ugotovitev_rezidentstvo_fo"
+        },
+        {
+          "title": "FURS – Sem nerezident in pridobivam obdavčljive dohodke v Sloveniji",
+          "url": "https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/sem_nerezident_in_pridobivam_obdavcljive_dohodke_v_sloveniji/"
+        }
+      ],
+      "documents": []
+    },
+    {
+      "slug": "collect-residency-evidence",
+      "order": 2,
+      "required": true,
+      "title": {
+        "sr": "Pripremi podatke i dokaze"
+      },
+      "summary": {
+        "sr": "Pripremi poreski broj, adrese, datum dolaska i dokaze za okolnosti koje navodiš."
+      },
+      "markdown": {
+        "sr": "collect-residency-evidence.sr.md"
+      },
+      "sources": [
+        {
+          "title": "eDavki – Vloga za ugotavljanje rezidentskega statusa – prihod v RS",
+          "url": "https://edavki.durs.si/OpenPortal/Dokumenti/rezid_st_prihod.i.sl.pdf"
+        },
+        {
+          "title": "eDavki – Navodilo za izpolnjevanje vloge – prihod v RS",
+          "url": "https://edavki.durs.si/OpenPortal/Dokumenti/rezid_st_prihod.n.docx"
+        },
+        {
+          "title": "FURS – Pridobitev davčne številke za tujca",
+          "url": "https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/pridobitev_davcne_stevilke_za_tujca/"
+        }
+      ],
+      "documents": [
+        {
+          "title": {
+            "sr": "Jedinstvena dozvola za boravak i rad"
+          },
+          "summary": {
+            "sr": "Pripremi kopiju važeće dozvole ako je imaš."
+          },
+          "details": {
+            "sr": "Koristi kopiju dozvole za period na koji se odnosi zahtev. Ako imaš drugi dokument o boravku ili radu, navedi koji dokument potkrepljuje tvoje navode."
+          },
+          "authority": {
+            "sr": "Upravna enota"
+          },
+          "slug": "single-residence-work-permit",
+          "type": "potvrda",
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Priloži ako imaš jedinstvenu dozvolu koja dokazuje okolnosti koje navodiš."
+          }
+        },
+        {
+          "slug": "temporary-address-registration-certificate",
+          "title": {
+            "sr": "Potvrda o prijavi ili odjavi privremenog prebivališta"
+          },
+          "summary": {
+            "sr": "Pripremi potvrdu koja dokazuje prijavu ili odjavu privremene adrese."
+          },
+          "details": {
+            "sr": "Potvrdu zatraži od organa koji je evidentirao prijavu ili odjavu privremenog prebivališta."
+          },
+          "authority": {
+            "sr": "Organ nadležan za evidenciju privremenog prebivališta"
+          },
+          "type": "potvrda",
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Priloži ako je prijava privremene adrese relevantna za tvoje navode ili ako FURS zatraži dokaz."
+          }
+        },
+        {
+          "title": {
+            "sr": "Ugovor o zakupu stana"
+          },
+          "summary": {
+            "sr": "Pripremi kopiju ugovora za adresu koju navodiš."
+          },
+          "details": {
+            "sr": "Koristi potpisani ugovor sa adresom i periodom zakupa. Zatraži kopiju od stanodavca ako je nemaš."
+          },
+          "authority": {
+            "sr": "Stanodavac i zakupac"
+          },
+          "slug": "rental-agreement",
+          "type": "ostalo",
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Priloži ako iznajmljuješ stan i ugovor potkrepljuje navedenu adresu ili period stanovanja."
+          }
+        },
+        {
+          "slug": "employment-contract",
+          "title": {
+            "sr": "Ugovor o radu"
+          },
+          "summary": {
+            "sr": "Pripremi kopiju ugovora koji važi za relevantan period."
+          },
+          "details": {
+            "sr": "Uzmi kopiju potpisanog ugovora sa podacima o poslodavcu i periodu zaposlenja. Zatraži kopiju od poslodavca ako je nemaš."
+          },
+          "authority": {
+            "sr": "Poslodavac i zaposleni"
+          },
+          "type": "ostalo",
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Priloži ako zaposlenje navodiš kao razlog dolaska ili kao dokaz ekonomske veze."
+          }
+        },
+        {
+          "title": {
+            "sr": "Radna dozvola"
+          },
+          "summary": {
+            "sr": "Pripremi kopiju radne dozvole ako je izdata za tvoj slučaj."
+          },
+          "details": {
+            "sr": "Koristi dozvolu koja se odnosi na rad i period koji navodiš u zahtevu."
+          },
+          "authority": {
+            "sr": "Organ koji je izdao radnu dozvolu"
+          },
+          "slug": "work-permit",
+          "type": "potvrda",
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Priloži ako imaš zasebnu radnu dozvolu koja potkrepljuje podatke o radu."
+          }
+        },
+        {
+          "slug": "study-admission",
+          "title": {
+            "sr": "Potvrda o upisu ili odgovarajući dokaz o prijemu"
+          },
+          "summary": {
+            "sr": "Od ustanove traži potrdilo o vpisu ili drugi dokaz o prijemu koji odgovara tvom programu."
+          },
+          "details": {
+            "sr": "Za redovne studije obrati se studentskoj službi ustanove. Za razmenu ili obuku traži dokaz od ustanove ili organizacije koja vodi program. U odgovarajućim slučajevima potvrdu može izdati nadležni državni organ ili davalac stipendije."
+          },
+          "authority": {
+            "sr": "Obrazovna ustanova ili drugi nadležni izdavalac za tvoj program"
+          },
+          "type": "potvrda",
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Priloži ako studiranje navodiš kao razlog boravka ili kao relevantnu vezu sa Slovenijom."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "complete-arrival-questionnaire",
+      "order": 3,
+      "required": true,
+      "title": {
+        "sr": "Popuni zahtev za dolazak u Sloveniju"
+      },
+      "summary": {
+        "sr": "Popuni službeni obrazac prema svojim okolnostima, navedi priloge i potpiši ga."
+      },
+      "markdown": {
+        "sr": "complete-arrival-questionnaire.sr.md"
+      },
+      "sources": [
+        {
+          "title": "eDavki – Vloga za ugotavljanje rezidentskega statusa – prihod v RS",
+          "url": "https://edavki.durs.si/OpenPortal/Dokumenti/rezid_st_prihod.i.sl.pdf"
+        },
+        {
+          "title": "eDavki – Navodilo za izpolnjevanje vloge – prihod v RS",
+          "url": "https://edavki.durs.si/OpenPortal/Dokumenti/rezid_st_prihod.n.docx"
+        }
+      ],
+      "documents": [
+        {
+          "title": {
+            "sr": "Zahtev za utvrđivanje poreskog rezidentstva pri dolasku"
+          },
+          "summary": {
+            "sr": "Preuzmi aktuelni obrazac za dolazak u Sloveniju."
+          },
+          "details": {
+            "sr": "Popuni obrazac za dolazak, navedi dokaze koje prilažeš i potpiši ga pre predaje."
+          },
+          "authority": {
+            "sr": "Finančna uprava Republike Slovenije (FURS)"
+          },
+          "slug": "tax-residence-arrival-form",
+          "type": "obrazac",
+          "url": "https://edavki.durs.si/OpenPortal/Dokumenti/rezid_st_prihod.i.sl.pdf",
+          "roles": [
+            "potreban",
+            "za_preuzimanje"
+          ],
+          "requirement": "required"
+        }
+      ]
+    },
+    {
+      "slug": "submit-residency-application",
+      "order": 4,
+      "required": true,
+      "title": {
+        "sr": "Podnesi zahtev FURS-u"
+      },
+      "summary": {
+        "sr": "Pošalji potpisani zahtev i dokazila preko eDavki, mejlom, poštom ili ih predaj lično."
+      },
+      "markdown": {
+        "sr": "submit-residency-application.sr.md"
+      },
+      "sources": [
+        {
+          "title": "eDavki – Ugotovitev rezidentskega statusa po ZDoh-2",
+          "url": "https://edavki.durs.si/EdavkiPortal/OpenPortal/CommonPages/Opdynp/PageD.aspx?category=ugotovitev_rezidentstvo_fo"
+        },
+        {
+          "title": "FURS – Obvestilo davčnim zavezancem ob prihodu v Republiko Slovenijo",
+          "url": "https://edavki.durs.si/OpenPortal/Dokumenti/rezid_st_prihod_ob.n.sl.pdf"
+        },
+        {
+          "title": "FURS – Finančni uradi",
+          "url": "https://www.fu.gov.si/kontakti/kontaktni_center_furs/#c6535"
+        }
+      ],
+      "documents": []
+    },
+    {
+      "slug": "follow-residency-application",
+      "order": 5,
+      "required": false,
+      "title": {
+        "sr": "Prati obradu i po potrebi dopuni zahtev"
+      },
+      "summary": {
+        "sr": "Prati obaveštenja i dopuni zahtev ako FURS zatraži dokaze ili pojašnjenje."
+      },
+      "markdown": {
+        "sr": "follow-residency-application.sr.md"
+      },
+      "sources": [
+        {
+          "title": "eDavki – Vloga za ugotavljanje rezidentskega statusa – prihod v RS",
+          "url": "https://edavki.durs.si/OpenPortal/Dokumenti/rezid_st_prihod.i.sl.pdf"
+        },
+        {
+          "title": "eDavki – Navodilo za izpolnjevanje vloge – prihod v RS",
+          "url": "https://edavki.durs.si/OpenPortal/Dokumenti/rezid_st_prihod.n.docx"
+        }
+      ],
+      "documents": [
+        {
+          "title": {
+            "sr": "Dokaz o adresi partnera ili dece"
+          },
+          "summary": {
+            "sr": "Pripremi dokaz o mestu stanovanja člana porodice za relevantan period."
+          },
+          "details": {
+            "sr": "Koristi dokaz koji pokriva adresu ili državu koju si naveo. Ako dobiješ poziv, prati uputstvo FURS-a o vrsti dokaza."
+          },
+          "authority": {
+            "sr": "Organ ili drugi izdavalac traženog dokaza"
+          },
+          "slug": "family-residence-evidence",
+          "type": "ostalo",
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Priloži ako je potrebno da dokažeš adresu partnera ili dece ili ako FURS zatraži dopunu."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "receive-residency-decision",
+      "order": 6,
+      "required": true,
+      "title": {
+        "sr": "Proveri odluku i obavesti isplatioce"
+      },
+      "summary": {
+        "sr": "Proveri status i period u odluci FURS-a pa je prosledi isplatiocima prihoda u Sloveniji."
+      },
+      "markdown": {
+        "sr": "receive-residency-decision.sr.md"
+      },
+      "sources": [
+        {
+          "title": "FURS – Obvestilo davčnim zavezancem ob prihodu v Republiko Slovenijo",
+          "url": "https://edavki.durs.si/OpenPortal/Dokumenti/rezid_st_prihod_ob.n.sl.pdf"
+        },
+        {
+          "title": "FURS – Sem nerezident in pridobivam obdavčljive dohodke v Sloveniji",
+          "url": "https://www.fu.gov.si/zivljenjski_dogodki_prebivalci/sem_nerezident_in_pridobivam_obdavcljive_dohodke_v_sloveniji/"
+        }
+      ],
+      "documents": [
+        {
+          "title": {
+            "sr": "Odluka o poreskom rezidentstvu"
+          },
+          "summary": {
+            "sr": "Proveri status i period iz odluke FURS-a."
+          },
+          "details": {
+            "sr": "Sačuvaj odluku i dostavi je isplatiocima prihoda u Sloveniji da ih obavestiš o utvrđenom ili promenjenom poreskom statusu."
+          },
+          "authority": {
+            "sr": "Finančna uprava Republike Slovenije (FURS)"
+          },
+          "slug": "tax-residency-status-decision",
+          "type": "potvrda",
+          "roles": [
+            "dobijate"
+          ],
+          "requirement": "required"
+        }
+      ]
+    }
+  ]
+}
