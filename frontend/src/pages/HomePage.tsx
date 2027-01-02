@@ -2,7 +2,7 @@ import LanguagePicker from '../components/LanguagePicker'
 import type { Language } from '../language'
 import { reportFailure } from '../lib/diagnostics'
 import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from 'react'
-import { notices } from '../services/details'
+import Notifications from './Notifications'
 import { fetchCatalog, myProcesses } from '../services/processes'
 import type { Group, Proces } from '../types/process'
 import ProfilePage from './ProfilePage'
@@ -81,9 +81,6 @@ export default function HomePage({ language, onLanguageChange, access, onRequire
   const [progressRevision, setProgressRevision] = useState(0)
   const refreshProgress = () => setProgressRevision(n => n + 1)
   const retry = () => setRevision(n => n + 1)
-  const [details, setDetails] = useState<{ id: string; title: string }[]>([])
-  const [detailError, setDetailError] = useState(false)
-  const [detailLoading, setDetailLoading] = useState(true)
   const [myLoading, setMyLoading] = useState(false)
   const [myError, setMyError] = useState(false)
   const text = labels[language]
@@ -139,32 +136,7 @@ export default function HomePage({ language, onLanguageChange, access, onRequire
   const current = (processOrigin === 'my' ? started : processes)
     .find(row => row.id === selectedProcess?.id) ?? selectedProcess
 
-  useEffect(() => {
-    const request = section === 'notifications' && userId ? notices(userId, language) : null
-    if (!request) return
-    let mounted = true
-    void Promise.resolve().then(() => {
-      if (mounted) { setDetailLoading(true); setDetailError(false) }
-    })
-    void request.then(rows => { if (mounted) setDetails(rows) })
-      .catch(error => {
-        if (!mounted) return
-        reportFailure('HomePage', 'load notifications', error)
-        setDetailError(true)
-      })
-      .finally(() => { if (mounted) setDetailLoading(false) })
-    return () => { mounted = false }
-  }, [section, processId, language, userId, revision])
-
-  function detailRows(empty: string) {
-    if (detailError || catalogError) return <p role="alert">{text.processError} <button className="home-action" onClick={retry}>{text.retry}</button></p>
-    if (detailLoading) return <p role="status">{text.loading}</p>
-    return details.length ? details.map(item => <p key={item.id}>{item.title}</p>) : <p>{empty}</p>
-  }
-
   function openSection(next: Section) {
-    setDetails([])
-    setDetailLoading(true)
     setSelectedProcess(null)
     setSection(next)
   }
@@ -186,7 +158,7 @@ export default function HomePage({ language, onLanguageChange, access, onRequire
   }
 
   return <main className="home-page">
-    <div className={`home-shell${section === 'process' || section === 'documents' ? ' home-shell--process' : ''}`}>
+    <div className={`home-shell${section === 'process' || section === 'documents' ? ' home-shell--process' : section === 'notifications' ? ' home-shell--notices' : ''}`}>
       <header className="home-header">
         <svg className="home-header-shape" viewBox="0 0 430 185" preserveAspectRatio="none" aria-hidden="true">
           <defs><linearGradient id="home-header-gradient" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#245b8e" /><stop offset="1" stopColor="#17486f" /></linearGradient></defs>
@@ -218,8 +190,13 @@ export default function HomePage({ language, onLanguageChange, access, onRequire
           <h1>{text.aiTitle}</h1><div className="home-info-panel"><Icon name="ai" size={42} /><p>{text.aiSoon}</p></div>
         </section>}
 
-        {section === 'notifications' && <section className="home-view home-inner-view">
-          <h1>{text.noticesTitle}</h1><div className="home-info-panel"><Icon name="notices" size={38} />{access === 'guest' ? <p>{text.mustLoginNotices}</p> : detailRows(text.noNotices)}{access === 'guest' && <button className="home-action" type="button" onClick={onRequireLogin}>{text.login}</button>}</div>
+        {section === 'notifications' && <section className="home-view home-inner-view notices-view">
+          <h1>{text.noticesTitle}</h1>
+          {access === 'guest' ? <div className="home-info-panel">
+            <Icon name="notices" size={38} /><p>{text.mustLoginNotices}</p>
+            <button className="home-action" type="button" onClick={onRequireLogin}>{text.login}</button>
+          </div> : <Notifications key={[userId, language].join(':')} userId={userId} language={language}
+            failed={catalogError} onRetry={retry} empty={text.noNotices} retry={text.retry} />}
         </section>}
 
         {section === 'profile' && <ProfilePage
@@ -241,7 +218,7 @@ export default function HomePage({ language, onLanguageChange, access, onRequire
             language={language}
             access={access}
             onBack={() => setSection(processOrigin)}
-            onDocuments={() => { setDetailLoading(true); setSection('documents') }}
+            onDocuments={() => setSection('documents')}
             onRequireLogin={onRequireLogin}
           />}
 
