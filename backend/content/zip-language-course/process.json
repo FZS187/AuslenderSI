@@ -1,0 +1,394 @@
+{
+  "code": "tecaj_slovenscine_zip",
+  "target": "NON_EU",
+  "status": "published",
+  "institutions": [
+    "upravna_enota"
+  ],
+  "order": 10,
+  "checklist": [
+    "zip-application-form",
+    "passport"
+  ],
+  "title": {
+    "sr": "Kurs slovenačkog ZIP za 22,60 € (oko 6 meseci)"
+  },
+  "summary": {
+    "sr": "Za potvrdu za upis plaćaš upravnu taksu od 22,60 €. Program pokriva 180 školskih časova nastave i obavezni materijal. Prevoz i dodatni pribor plaćaš sam."
+  },
+  "steps": [
+    {
+      "slug": "check-zip-eligibility",
+      "order": 1,
+      "required": true,
+      "title": {
+        "sr": "Proveri da li imaš pravo na ZIP"
+      },
+      "summary": {
+        "sr": "Proveri državljanstvo, boravišni status i uslove koji se odnose na školovanje i znanje jezika."
+      },
+      "markdown": {
+        "sr": "check-zip-eligibility.sr.md"
+      },
+      "sources": [
+        {
+          "title": "Infotujci – Tečaj slovenskega jezika (ZIP)",
+          "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/slovenski-jezik/tecaj-slovenskega-jezika-zacetna-integracija-priseljencev-zip/"
+        },
+        {
+          "title": "Uradni list – Zakon o tujcih (106. člen)",
+          "url": "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2025-01-1891"
+        }
+      ],
+      "documents": []
+    },
+    {
+      "slug": "fill-zip-form",
+      "order": 2,
+      "required": true,
+      "title": {
+        "sr": "Popuni obrazac za ZIP"
+      },
+      "summary": {
+        "sr": "Preuzmi Priloga 1, zaokruži tačku 1 i potpiši zahtev."
+      },
+      "markdown": {
+        "sr": "fill-zip-form.sr.md"
+      },
+      "sources": [
+        {
+          "title": "PISRS – Zahtevek (Priloga 1)",
+          "url": "https://pisrs.si/api/datoteke/integracije/358438243"
+        },
+        {
+          "title": "Infotujci – Tečaj slovenskega jezika (ZIP)",
+          "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/slovenski-jezik/tecaj-slovenskega-jezika-zacetna-integracija-priseljencev-zip/"
+        }
+      ],
+      "documents": [
+        {
+          "slug": "zip-application-form",
+          "type": "obrazac",
+          "title": {
+            "sr": "Zahtev za ZIP – Priloga 1"
+          },
+          "summary": {
+            "sr": "Preuzmi zvanični obrazac i zaokruži tačku 1."
+          },
+          "details": {
+            "sr": "Popuni podatke i potpiši zahtev pre predaje upravnoj enoti."
+          },
+          "authority": {
+            "sr": "Upravna enota"
+          },
+          "url": "https://pisrs.si/api/datoteke/integracije/358438243",
+          "roles": [
+            "potreban",
+            "za_preuzimanje"
+          ],
+          "requirement": "required"
+        }
+      ]
+    },
+    {
+      "slug": "submit-zip-application",
+      "order": 3,
+      "required": true,
+      "title": {
+        "sr": "Predaj zahtev, plati 22,60 € i preuzmi potvrdu"
+      },
+      "summary": {
+        "sr": "Pošalji potpisan zahtev upravnoj enoti. Za ličnu predaju ponesi važeći pasoš."
+      },
+      "markdown": {
+        "sr": "submit-zip-application.sr.md"
+      },
+      "sources": [
+        {
+          "title": "Infotujci – Tečaj slovenskega jezika (ZIP)",
+          "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/slovenski-jezik/tecaj-slovenskega-jezika-zacetna-integracija-priseljencev-zip/"
+        },
+        {
+          "title": "GOV.SI – Upravne enote",
+          "url": "https://www.gov.si/drzavni-organi/upravne-enote/"
+        },
+        {
+          "title": "Uradni list – Uredba o zagotavljanju pomoči pri vključevanju tujcev",
+          "url": "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2024-01-0817"
+        }
+      ],
+      "documents": [
+        {
+          "slug": "zip-application-form",
+          "type": "obrazac",
+          "title": {
+            "sr": "Zahtev za ZIP – Priloga 1"
+          },
+          "summary": {
+            "sr": "Preuzmi zvanični obrazac i zaokruži tačku 1."
+          },
+          "details": {
+            "sr": "Popuni podatke i potpiši zahtev pre predaje upravnoj enoti."
+          },
+          "authority": {
+            "sr": "Upravna enota"
+          },
+          "url": "https://pisrs.si/api/datoteke/integracije/358438243",
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "required"
+        },
+        {
+          "slug": "passport",
+          "type": "licni_dokument",
+          "title": {
+            "sr": "Važeći pasoš"
+          },
+          "summary": {
+            "sr": "Pripremi važeći pasoš."
+          },
+          "details": {
+            "sr": "Ako ti treba novi pasoš, obrati se nadležnom organu svoje države. Način predaje i posebne uslove važenja proveri u uputstvu za korak."
+          },
+          "authority": {
+            "sr": "Organ tvoje države zadužen za izdavanje pasoša"
+          },
+          "condition": {
+            "sr": "Ako zahtev predaješ lično, ponesi važeći pasoš za identifikaciju."
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional"
+        },
+        {
+          "slug": "zip-eligibility-certificate",
+          "type": "potvrda",
+          "title": {
+            "sr": "Potvrda o ispunjenosti uslova za ZIP"
+          },
+          "summary": {
+            "sr": "Dobijaš je od upravne enote ako ispunjavaš uslove."
+          },
+          "details": {
+            "sr": "Predaj potvrdu izvođaču za upis i sačuvaj je za prvo besplatno polaganje."
+          },
+          "authority": {
+            "sr": "Upravna enota"
+          },
+          "roles": [
+            "dobijate"
+          ],
+          "requirement": "required"
+        }
+      ]
+    },
+    {
+      "slug": "enrol-with-zip-provider",
+      "order": 4,
+      "required": true,
+      "title": {
+        "sr": "Pronađi izvođača i upiši se"
+      },
+      "summary": {
+        "sr": "Na zvaničnoj mapi izaberi ZIP izvođača, predaj mu potvrdu i dogovori početno testiranje."
+      },
+      "markdown": {
+        "sr": "enrol-with-zip-provider.sr.md"
+      },
+      "sources": [
+        {
+          "title": "Infotujci – Zemljevid izvajalcev programov",
+          "url": "https://infotujci.si/brezplacni-tecaji-slovenskega-jezika/"
+        },
+        {
+          "title": "Infotujci – Tečaj slovenskega jezika (ZIP)",
+          "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/slovenski-jezik/tecaj-slovenskega-jezika-zacetna-integracija-priseljencev-zip/"
+        },
+        {
+          "title": "Uradni list – Uredba o zagotavljanju pomoči pri vključevanju tujcev",
+          "url": "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2024-01-0817"
+        }
+      ],
+      "documents": [
+        {
+          "slug": "zip-eligibility-certificate",
+          "type": "potvrda",
+          "title": {
+            "sr": "Potvrda o ispunjenosti uslova za ZIP"
+          },
+          "summary": {
+            "sr": "Dobijaš je od upravne enote ako ispunjavaš uslove."
+          },
+          "details": {
+            "sr": "Predaj potvrdu izvođaču za upis i sačuvaj je za prvo besplatno polaganje."
+          },
+          "authority": {
+            "sr": "Upravna enota"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "required"
+        },
+        {
+          "slug": "zip-enrolment-confirmation",
+          "type": "potvrda",
+          "title": {
+            "sr": "Potvrda o upisu na ZIP"
+          },
+          "summary": {
+            "sr": "Dobijaš je od izvođača pri upisu."
+          },
+          "details": {
+            "sr": "Sačuvaj Potrdilo o vpisu nakon predaje potvrde upravne enote."
+          },
+          "authority": {
+            "sr": "Ovlašćeni izvođač ZIP-a"
+          },
+          "roles": [
+            "dobijate"
+          ],
+          "requirement": "required"
+        }
+      ]
+    },
+    {
+      "slug": "attend-zip-course",
+      "order": 5,
+      "required": true,
+      "title": {
+        "sr": "Uradi početno testiranje i pohađaj kurs"
+      },
+      "summary": {
+        "sr": "Na testiranju reci koji ti termini odgovaraju. Posle kursa sačuvaj potvrdu o završenom pohađanju."
+      },
+      "markdown": {
+        "sr": "attend-zip-course.sr.md"
+      },
+      "sources": [
+        {
+          "title": "Infotujci – Tečaj slovenskega jezika (ZIP)",
+          "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/slovenski-jezik/tecaj-slovenskega-jezika-zacetna-integracija-priseljencev-zip/"
+        },
+        {
+          "title": "Uradni list – Uredba o zagotavljanju pomoči pri vključevanju tujcev",
+          "url": "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2024-01-0817"
+        }
+      ],
+      "documents": [
+        {
+          "slug": "zip-completion-certificate",
+          "type": "potvrda",
+          "title": {
+            "sr": "Potvrda o završenom pohađanju ZIP-a"
+          },
+          "summary": {
+            "sr": "Dobijaš je od izvođača po završetku programa."
+          },
+          "details": {
+            "sr": "Ako želiš prvo besplatno polaganje nakon kursa, potrebna ti je i ova potvrda. Rok za izlazak na ispit je godinu dana od njenog izdavanja."
+          },
+          "authority": {
+            "sr": "Ovlašćeni izvođač ZIP-a"
+          },
+          "roles": [
+            "dobijate"
+          ],
+          "requirement": "required"
+        }
+      ]
+    },
+    {
+      "slug": "take-first-slovenian-exam",
+      "order": 6,
+      "required": false,
+      "title": {
+        "sr": "Prijavi se za prvo besplatno polaganje"
+      },
+      "summary": {
+        "sr": "Ako želiš zvanično uverenje o znanju, izaberi nivo i rezerviši termin kod ovlašćenog izvođača."
+      },
+      "markdown": {
+        "sr": "take-first-slovenian-exam.sr.md"
+      },
+      "sources": [
+        {
+          "title": "Infotujci – Brezplačni preizkus znanja",
+          "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/slovenski-jezik/brezplacni-preizkus-znanja/"
+        },
+        {
+          "title": "Center za slovenščino – Roki izpitov",
+          "url": "https://centerslo.si/izpiti/roki-izpitov/"
+        },
+        {
+          "title": "Uradni list – Uredba o zagotavljanju pomoči pri vključevanju tujcev",
+          "url": "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2024-01-0817"
+        }
+      ],
+      "documents": [
+        {
+          "slug": "zip-eligibility-certificate",
+          "type": "potvrda",
+          "title": {
+            "sr": "Potvrda o ispunjenosti uslova za ZIP"
+          },
+          "summary": {
+            "sr": "Dobijaš je od upravne enote ako ispunjavaš uslove."
+          },
+          "details": {
+            "sr": "Predaj potvrdu izvođaču za upis i sačuvaj je za prvo besplatno polaganje."
+          },
+          "authority": {
+            "sr": "Upravna enota"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "required"
+        },
+        {
+          "slug": "zip-completion-certificate",
+          "type": "potvrda",
+          "title": {
+            "sr": "Potvrda o završenom pohađanju ZIP-a"
+          },
+          "summary": {
+            "sr": "Dobijaš je od izvođača po završetku programa."
+          },
+          "details": {
+            "sr": "Ako želiš prvo besplatno polaganje nakon kursa, potrebna ti je i ova potvrda. Rok za izlazak na ispit je godinu dana od njenog izdavanja."
+          },
+          "authority": {
+            "sr": "Ovlašćeni izvođač ZIP-a"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "required"
+        },
+        {
+          "slug": "slovenian-exam-certificate",
+          "type": "potvrda",
+          "title": {
+            "sr": "Uverenje o znanju slovenačkog jezika"
+          },
+          "summary": {
+            "sr": "Dobijaš ga nakon položenog ispita."
+          },
+          "details": {
+            "sr": "Sačuvaj uverenje (spričevalo). Na njemu je naveden nivo ispita koji si položio."
+          },
+          "authority": {
+            "sr": "Ovlašćeni izvođač ispita"
+          },
+          "roles": [
+            "dobijate"
+          ],
+          "requirement": "required"
+        }
+      ]
+    }
+  ]
+}

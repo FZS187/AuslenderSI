@@ -1,0 +1,531 @@
+{
+  "code": "zamenjava_tujega_vozniskega_dovoljenja",
+  "target": "ALL",
+  "status": "published",
+  "institutions": [
+    "upravna_enota"
+  ],
+  "order": 11,
+  "checklist": [
+    "foreign-driving-licence",
+    "passport",
+    "national-identity-card",
+    "driving-licence-photo",
+    "issuing-country-residence-proof",
+    "foreign-licence-verification",
+    "foreign-licence-category-proof",
+    "driving-medical-certificate",
+    "driving-licence-payment-proof",
+    "driving-practical-test-proof"
+  ],
+  "title": {
+    "sr": "Zamena strane vozačke dozvole za slovenačku"
+  },
+  "summary": {
+    "sr": "Proveri uslove, rok i potrebu za ispitom prema državi koja je izdala tvoju dozvolu. Zahtev predaj lično u upravnoj enoti."
+  },
+  "steps": [
+    {
+      "slug": "check-exchange-eligibility",
+      "order": 1,
+      "required": true,
+      "title": {
+        "sr": "Proveri da li možeš da zameniš dozvolu"
+      },
+      "summary": {
+        "sr": "Proveri važenje strane dozvole i uslov uobičajenog prebivališta u Sloveniji."
+      },
+      "markdown": {
+        "sr": "check-exchange-eligibility.sr.md"
+      },
+      "sources": [
+        {
+          "title": "PISRS – Zakon o voznikih (ZVoz-1)",
+          "url": "https://pisrs.si/pregledPredpisa?id=ZAKO7164"
+        },
+        {
+          "title": "Infotujci – Zamenjava vozniškega dovoljenja, izdanega v tujini",
+          "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/voznisko-dovoljenje-in-vozila/voznisko-dovoljenje/"
+        },
+        {
+          "title": "Ministrstvo za infrastrukturo – Novosti glede zamenjave vozniških dovoljenj",
+          "url": "https://www.gov.si/novice/2025-12-18-novosti-glede-zamenjave-vozniskih-dovoljenj-nekaterih-drzav/"
+        }
+      ],
+      "documents": []
+    },
+    {
+      "slug": "check-practical-test",
+      "order": 2,
+      "required": true,
+      "title": {
+        "sr": "Proveri da li moraš na praktični ispit"
+      },
+      "summary": {
+        "sr": "Pogledaj državu izdavanja, kategorije i datum prijave prebivališta u Sloveniji."
+      },
+      "markdown": {
+        "sr": "check-practical-test.sr.md"
+      },
+      "sources": [
+        {
+          "title": "Ministrstvo za infrastrukturo – Novosti glede zamenjave vozniških dovoljenj",
+          "url": "https://www.gov.si/novice/2025-12-18-novosti-glede-zamenjave-vozniskih-dovoljenj-nekaterih-drzav/"
+        },
+        {
+          "title": "PISRS – ZVoz-1F (68.a člen in prehodna določba)",
+          "url": "https://pisrs.si/api/datoteke/integracije/415141920"
+        },
+        {
+          "title": "PISRS – Pravilnik o vozniških dovoljenjih",
+          "url": "https://pisrs.si/api/datoteke/integracije/351512624"
+        },
+        {
+          "title": "Infotujci – Zamenjava vozniškega dovoljenja, izdanega v tujini",
+          "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/voznisko-dovoljenje-in-vozila/voznisko-dovoljenje/"
+        }
+      ],
+      "documents": []
+    },
+    {
+      "slug": "prepare-licence-documents",
+      "order": 3,
+      "required": true,
+      "title": {
+        "sr": "Pripremi dokumenta"
+      },
+      "summary": {
+        "sr": "Pripremi stranu dozvolu i fotografiju. Ako si van EU, ponesi važeći pasoš. Kao državljanin EU možeš koristiti važeću ličnu kartu države EU ili pasoš."
+      },
+      "markdown": {
+        "sr": "prepare-licence-documents.sr.md"
+      },
+      "sources": [
+        {
+          "title": "Ministrstvo za infrastrukturo – Novosti glede zamenjave vozniških dovoljenj",
+          "url": "https://www.gov.si/novice/2025-12-18-novosti-glede-zamenjave-vozniskih-dovoljenj-nekaterih-drzav/"
+        },
+        {
+          "title": "PISRS – Pravilnik o vozniških dovoljenjih",
+          "url": "https://pisrs.si/api/datoteke/integracije/351512624"
+        },
+        {
+          "title": "Infotujci – Zamenjava vozniškega dovoljenja, izdanega v tujini",
+          "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/voznisko-dovoljenje-in-vozila/voznisko-dovoljenje/"
+        },
+        {
+          "title": "Ambasada Republike Srbije u Ljubljani – Kontakt",
+          "url": "https://ljubljana.mfa.gov.rs/gradjani/kontakt"
+        }
+      ],
+      "documents": [
+        {
+          "slug": "foreign-driving-licence",
+          "type": "licni_dokument",
+          "title": {
+            "sr": "Važeća strana vozačka dozvola"
+          },
+          "summary": {
+            "sr": "Ponesi original dozvole koju menjaš."
+          },
+          "details": {
+            "sr": "Pripremi karticu čije kategorije želiš da preneseš. Sa upravnom enotom dogovori kada predaješ original."
+          },
+          "authority": {
+            "sr": "Organ koji je izdao stranu vozačku dozvolu"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "required"
+        },
+        {
+          "slug": "passport",
+          "type": "licni_dokument",
+          "title": {
+            "sr": "Važeći pasoš"
+          },
+          "summary": {
+            "sr": "Pripremi važeći pasoš."
+          },
+          "details": {
+            "sr": "Ako ti treba novi pasoš, obrati se nadležnom organu svoje države. Način predaje i posebne uslove važenja proveri u uputstvu za korak."
+          },
+          "authority": {
+            "sr": "Organ tvoje države zadužen za izdavanje pasoša"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Ponesi važeći pasoš ako nisi državljanin EU. Ako jesi, pasoš možeš poneti umesto važeće lične karte države EU."
+          }
+        },
+        {
+          "slug": "national-identity-card",
+          "type": "licni_dokument",
+          "title": {
+            "sr": "Lična karta"
+          },
+          "summary": {
+            "sr": "Ličnom kartom možeš da dokažeš identitet."
+          },
+          "details": {
+            "sr": "Ličnu kartu izdaje nadležni organ države koja ti izdaje dokument."
+          },
+          "authority": {
+            "sr": "Organ tvoje države zadužen za izdavanje lične karte"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Ponesi kao alternativu pasošu samo ako si državljanin EU i imaš važeću ličnu kartu države EU."
+          }
+        },
+        {
+          "slug": "driving-licence-photo",
+          "type": "ostalo",
+          "title": {
+            "sr": "Fotografija ili broj e-fotografije za vozačku dozvolu"
+          },
+          "summary": {
+            "sr": "Pripremi fotografiju 35 × 45 mm ili broj e-fotografije ovlašćenog fotografa."
+          },
+          "details": {
+            "sr": "Fotografu reci da ti treba fotografija za slovenačku vozačku dozvolu."
+          },
+          "authority": {
+            "sr": "Fotograf"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "required"
+        },
+        {
+          "slug": "issuing-country-residence-proof",
+          "type": "ostalo",
+          "title": {
+            "sr": "Dokaz o boravku u državi izdavanja"
+          },
+          "summary": {
+            "sr": "Pripremi dokaz za najmanje šest meseci boravka pri sticanju dozvole."
+          },
+          "details": {
+            "sr": "Dokaz treba da obuhvati relevantni period. Pitaj enotu da li možeš koristiti potvrdu o prebivalištu, školske isprave ili druge dokaze koje imaš."
+          },
+          "authority": {
+            "sr": "Nadležni organ ili drugi izdavalac dokaza"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Pripremi za dozvolu izdatu van EU, Islanda, Norveške i Lihtenštajna. Proveri da li enota već može da pribavi dokaz."
+          }
+        },
+        {
+          "slug": "foreign-licence-verification",
+          "type": "potvrda",
+          "title": {
+            "sr": "Potvrda o verifikaciji vozačke dozvole"
+          },
+          "summary": {
+            "sr": "Pitaj upravnu enotu koju potvrdu treba da tražiš od izdavaoca dozvole."
+          },
+          "details": {
+            "sr": "Ako potvrdu moraš sam da pribaviš, pošalji izdavaocu tačan zahtev upravne enote kako bi potvrdio tražene podatke."
+          },
+          "authority": {
+            "sr": "Organ koji je izdao stranu vozačku dozvolu"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Pribavi potvrdu samo ako upravna enota traži da je sam dostaviš."
+          }
+        },
+        {
+          "slug": "foreign-licence-category-proof",
+          "type": "ostalo",
+          "title": {
+            "sr": "Overeni prevod ili drugi dokaz o kategorijama i važenju"
+          },
+          "summary": {
+            "sr": "Pitaj koji dokaz upravna enota prihvata pre plaćanja prevoda."
+          },
+          "details": {
+            "sr": "Ovaj dokaz razjašnjava koje kategorije smeš da voziš ili da li ti dozvola još važi."
+          },
+          "authority": {
+            "sr": "Sudski prevodilac ili nadležni izdavalac potvrde"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Priloži ako iz strane dozvole nisu jasne kategorije ili važenje i enota traži dokaz."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "get-driving-medical-certificate",
+      "order": 4,
+      "required": false,
+      "title": {
+        "sr": "Obavi lekarski pregled ako je potreban"
+      },
+      "summary": {
+        "sr": "Zakaži pregled za kategorije koje želiš da zameniš i pripremi uverenje za upravnu enotu."
+      },
+      "markdown": {
+        "sr": "get-driving-medical-certificate.sr.md"
+      },
+      "sources": [
+        {
+          "title": "Ministrstvo za infrastrukturo – Novosti glede zamenjave vozniških dovoljenj",
+          "url": "https://www.gov.si/novice/2025-12-18-novosti-glede-zamenjave-vozniskih-dovoljenj-nekaterih-drzav/"
+        },
+        {
+          "title": "PISRS – Pravilnik o vozniških dovoljenjih",
+          "url": "https://pisrs.si/api/datoteke/integracije/351512624"
+        },
+        {
+          "title": "Infotujci – Zamenjava vozniškega dovoljenja, izdanega v tujini",
+          "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/voznisko-dovoljenje-in-vozila/voznisko-dovoljenje/"
+        },
+        {
+          "title": "ZD Logatec – Cenik pregledov voznikov",
+          "url": "https://zd-logatec.si/samoplacnistvo/medicina-dela-prometa-in-sporta/"
+        }
+      ],
+      "documents": [
+        {
+          "slug": "driving-medical-certificate",
+          "type": "potvrda",
+          "title": {
+            "sr": "Lekarsko uverenje za vozače"
+          },
+          "summary": {
+            "sr": "Zakaži pregled kod ovlašćenog pružaoca za kategorije koje menjaš."
+          },
+          "details": {
+            "sr": "Pri zakazivanju reci da menjaš stranu dozvolu. Proveri da uverenje obuhvata odgovarajuće kategorije."
+          },
+          "authority": {
+            "sr": "Ovlašćeni pružalac medicine rada, saobraćaja i sporta"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Obavezno za dozvole iz pet zemalja regiona. Za ostale dozvole proveri izuzetke u koraku za pregled."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "submit-licence-exchange",
+      "order": 5,
+      "required": true,
+      "title": {
+        "sr": "Predaj zahtev lično u upravnoj enoti"
+      },
+      "summary": {
+        "sr": "Na šalteru proveri podatke na obrascu, potpiši zahtev i plati troškove izdavanja."
+      },
+      "markdown": {
+        "sr": "submit-licence-exchange.sr.md"
+      },
+      "sources": [
+        {
+          "title": "eUprava – Vloga za vozniško dovoljenje",
+          "url": "https://e-uprava.gov.si/si/podrocja/vloge/vloga.html?id=2483"
+        },
+        {
+          "title": "PISRS – Pravilnik o vozniških dovoljenjih",
+          "url": "https://pisrs.si/api/datoteke/integracije/351512624"
+        },
+        {
+          "title": "PISRS – Priloga 1 (vzorec vloge)",
+          "url": "https://pisrs.si/api/datoteke/integracije/351512597"
+        },
+        {
+          "title": "GOV.SI – Upravne enote",
+          "url": "https://www.gov.si/drzavni-organi/upravne-enote/"
+        },
+        {
+          "title": "eUprava – eSamonaročanje",
+          "url": "https://esamonarocanje.gov.si/"
+        },
+        {
+          "title": "SPOT – Vozniško dovoljenje in stroški postopka",
+          "url": "https://spot.gov.si/sl/dejavnosti-in-poklici/dovoljenja/dodaj-dovoljenje-230512155246"
+        }
+      ],
+      "documents": [
+        {
+          "slug": "driving-licence-application-form",
+          "type": "obrazac",
+          "title": {
+            "sr": "Zahtev za izdavanje vozačke dozvole (Priloga 1)"
+          },
+          "summary": {
+            "sr": "Pregledaj zvanični obrazac unapred. Na šalteru proveri podatke i potpiši zahtev."
+          },
+          "details": {
+            "sr": "PDF je primer obrasca za pripremu. Podatke proveravaš i potpisuješ u prisustvu službenog lica."
+          },
+          "authority": {
+            "sr": "Upravna enota"
+          },
+          "url": "https://pisrs.si/api/datoteke/integracije/351512597",
+          "roles": [
+            "za_preuzimanje"
+          ],
+          "requirement": "optional"
+        },
+        {
+          "slug": "driving-licence-payment-proof",
+          "type": "potvrda",
+          "title": {
+            "sr": "Dokaz o plaćanju zamene vozačke dozvole"
+          },
+          "summary": {
+            "sr": "Sačuvaj dokaz o plaćanju upravne takse i kartice."
+          },
+          "details": {
+            "sr": "Ako plaćaš unapred po uputstvu enote, ponesi potvrdu banke ili drugog pružaoca platnih usluga."
+          },
+          "authority": {
+            "sr": "Upravna enota ili pružalac platnih usluga"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "required"
+        }
+      ]
+    },
+    {
+      "slug": "take-licence-practical-test",
+      "order": 6,
+      "required": false,
+      "title": {
+        "sr": "Položi praktični ispit ako je potreban"
+      },
+      "summary": {
+        "sr": "Prati poziv za dopunu, dogovori vozilo sa auto-školom i prijavi se kod upravne enote."
+      },
+      "markdown": {
+        "sr": "take-licence-practical-test.sr.md"
+      },
+      "sources": [
+        {
+          "title": "Infotujci – Zamenjava vozniškega dovoljenja, izdanega v tujini",
+          "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/voznisko-dovoljenje-in-vozila/voznisko-dovoljenje/"
+        },
+        {
+          "title": "AVP – Prijava na vozniški izpit",
+          "url": "https://www.avp-rs.si/vozniski-izpiti/o-vozniskem-izpitu/"
+        },
+        {
+          "title": "AVP – Tarifa vozniških izpitov",
+          "url": "https://www.avp-rs.si/tarifa-o-dolocitvi-cene-vozniskega-izpita-javne-agencije-republike-slovenije-za-varnost-prometa/"
+        },
+        {
+          "title": "AVP – Register šol vožnje",
+          "url": "https://rpo.avp-rs.si/Register.aspx"
+        },
+        {
+          "title": "eUprava – Prosti termini za opravljanje vozniškega izpita",
+          "url": "https://e-uprava.gov.si/si/javne-evidence/prosti-termini-zemljevid.html?lang=si"
+        }
+      ],
+      "documents": [
+        {
+          "slug": "driving-practical-test-proof",
+          "type": "potvrda",
+          "title": {
+            "sr": "Dokaz o položenom praktičnom ispitu"
+          },
+          "summary": {
+            "sr": "Ako enota nema podatak u evidenciji, predaj dokaz u roku iz poziva."
+          },
+          "details": {
+            "sr": "Pitaj da li je rezultat praktičnog ispita već evidentiran. Sačuvaj dokaz i poziv za dopunu."
+          },
+          "authority": {
+            "sr": "Javna agencija Republike Slovenije za varnost prometa (AVP)"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Potreban ako za zamenu moraš da položiš praktični deo ispita."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "receive-slovenian-driving-licence",
+      "order": 7,
+      "required": true,
+      "title": {
+        "sr": "Preuzmi i proveri slovenačku dozvolu"
+      },
+      "summary": {
+        "sr": "Dogovori uručenje i predaju strane dozvole, pa proveri podatke na novoj kartici."
+      },
+      "markdown": {
+        "sr": "receive-slovenian-driving-licence.sr.md"
+      },
+      "sources": [
+        {
+          "title": "Infotujci – Zamenjava vozniškega dovoljenja, izdanega v tujini",
+          "url": "https://infotujci.si/vsebina/drzavljani-izven-eu/voznisko-dovoljenje-in-vozila/voznisko-dovoljenje/"
+        },
+        {
+          "title": "PISRS – Pravilnik o vozniških dovoljenjih",
+          "url": "https://pisrs.si/api/datoteke/integracije/351512624"
+        },
+        {
+          "title": "PISRS – ZVoz-1F (68.a člen in prehodna določba)",
+          "url": "https://pisrs.si/api/datoteke/integracije/415141920"
+        }
+      ],
+      "documents": [
+        {
+          "slug": "slovenian-driving-licence",
+          "type": "licni_dokument",
+          "title": {
+            "sr": "Slovenačka vozačka dozvola"
+          },
+          "summary": {
+            "sr": "Po prijemu proveri podatke, kategorije i ograničenja."
+          },
+          "details": {
+            "sr": "Ako primetiš grešku, pokaži karticu upravnoj enoti."
+          },
+          "authority": {
+            "sr": "Upravna enota"
+          },
+          "roles": [
+            "dobijate"
+          ],
+          "requirement": "required"
+        }
+      ]
+    }
+  ]
+}
