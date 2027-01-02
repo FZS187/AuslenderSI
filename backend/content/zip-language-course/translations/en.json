@@ -1,7 +1,7 @@
 {
   "_source": {
     "title": [
-      "6349d7e890880705836d5cd6f70edc2b261ccd7d4198783905166e123f8ff410"
+      "82cb494d987c4cc5fefed2b9a5e11d79a5d1fe471a5a22d16a802e2926d588da"
     ],
     "summary": [
       "6af996a757fd3127feed65a7a1532f9a9c21626247c6d4306c8cac81dc5933ca"
@@ -14,15 +14,22 @@
     ],
     "steps/check-zip-eligibility/markdown": [
       "0d79537c8393848f933ab4131c0e8139b9d8c98964c8861f90ccb918c5889f2d",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "28e9bf651de1ad6f40dbfcc95fa56529d88f6d9935164862e29dd0e5dfe014c6",
-      "4ee04b7d15a419381827abbcc83ca7423d425618bdc82a2d7915daabfacd82c5",
-      "580743f0ce46c4fe66a9f40e7200a4bf7957af239a216b13b48be3363e562c77",
+      "4604c3dcff7d0d3816c3525cafa2c5bd9fb1115eac99d0983e4d11083eebfd90",
+      "d1a2afa2d7612c1cca7edb21012c2cb150c55fedf3bef3d783b43ba0164f114e",
+      "37ef92d4aa39e36a875a1e015607109661c9fcf3acc012a3956ab936dc7015d6",
+      "743370216581a65986ec37dd57c3b0ca0918d132200d85322fe5529501aa5748",
       "2c052cbb0cacfecf91498303c9f50e79e02c4c2271595682eb3a4affbbc5e446",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "50687e2e584d6d2d080a71090d795c2b2612729b4b62b1241670d2155e4dccfc",
-      "e63f4516cd1762a8c3705218c979baa65d2a04091a70c44cc32b53958db9d862",
-      "b5d86b573d1d0f99fb65b93a52caa4a02b5a998ca9b327b21c93f56cec2da3f9",
-      "48e2dc36b030cc73177c638e87c27e9c37d5ba89a22ee52f99955a3342c78c34"
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "6471b14bfb731f9b6aa44493939106435547be67bb933513e5b84d7dbbc188f1",
+      "cf353890261c26eee9494009d5410c969a17064666b467239b57098bdefbc325",
+      "f0882b1bdf990112c1a74c7dab52e32149ef9fdea8e6d6fcf80a06ced8cfd00a",
+      "615f03423c4a5a4faf1ffc7977709ba35515d57ecf803b3839bf8a804cc871f2",
+      "57c186ec35c59df56669f87a5d28df8e1842ccd8d172b5f8a80e07fc77da8dbc",
+      "4ffba4d89ebd0218b420c24cf1611490334cdeb41b9d1e7c901b2c810bd5b32b"
     ],
     "steps/fill-zip-form/title": [
       "6d7b4e12d62c5c178973e3e56848957107398a234d13847a1552ec93dbe166aa"
@@ -31,14 +38,19 @@
       "daef47a5b1cdb2224db578c234e4be49901dbd8fb6d3b01c53d68ec4d3e13667"
     ],
     "steps/fill-zip-form/markdown": [
-      "0bed7d7190a5cb96d8b86a1af3e2f2ee23f9cc0d4e471b343038ba93faf0bb85",
+      "b1282a4f66393b7ae1f24ec41547e393927677f05c4a43e14cb5a82257a7c44d",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "2a6ed04e698f8135ef9512c09712d5ae1891868694c9f4375a382d21e9d1edeb",
       "60a1e6d31d77287d3fabf9a8e5af9e6b9a748ad39ad65f70278596689ecdfa66",
       "3b69f4f9d9d7220adc0236740047993b1704528ace84faa2f613cea093e86ca6",
       "4bd5e501552b89a6a86df5b5261f98f1d425764577e57595bbb728e85e28e21a",
       "bedf4935e18058af87b0e48f7c9b768498ac161b3fb50c19baa051febc63ffd0",
       "46f67991910b0531ed4d79424f1a4a531360f86a4be146b7359ed9e9898b3447",
-      "ee5ab79a5a06d7cfc67515c557fee10bd737ef91534c8fa694a4f3c3186d6e7c",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "957b5ee5554d094f34d633ad0cf872e0b6c8e65e02c7c763663f4791485564a1",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a3024d34294c2de2052fbdb3566ade5c44edc1e0940cfca829c3f0f06353aeb5",
+      "79c0c4c7462fad8f33c7418f6d1dee8106c5a67353b6f47b91116c27a003d7ea",
       "39712e59d1b1f39f87305cf516e5e16ef830266864ec0921330e8ef9a1999584",
       "952b32e3a7d3982d379f08754d9d07d8a9456b04f4415cb0bc3fad60c6aa660b",
       "acd61bebef4b2263145deae4d1d0761d2c21a36a6adeb0671119302d63217f14"
@@ -51,15 +63,22 @@
     ],
     "steps/submit-zip-application/markdown": [
       "f1b7251ed781b6565bfc21381a3e71ae4731e5071e4e2a50b2d7b93f35f104ad",
-      "808e3b3a9b6c0b66985566d8b9c51004fa886d77cbb006f569f010f97ab4edaf",
-      "b14e8a74cb0821d64ff6c1a6435f15d7529f4db42196b4bacacdde15dc31f1a2",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "de52664dc70ffc1cfab1360ee54ea259506671a7337ab3adea5a39adcb81e610",
+      "26f60e70c32b65f4777cfbe9a0f84de0d530e810b525ebdef803847de54d719b",
+      "02429e811ba63e7d5ea10273d8d0d89856136754c0e607b2aa96bfb86ca6b6bc",
+      "37a5c8dc4b513db036311cae18d892bb68dea5b63335fbcc4d17622d582d434d",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "65ce922f32959a2a2bd0c38c837f9205485fa5eda60fba861b777258997cf2d8",
-      "42d7316bdd71cde3b0c2b92e5b1bc7149864d4d3efbc1ce350b3c08e7c1d34b5",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a476216dc492d99f6e0856d6a76fc55b6f747a7aba36f6fb6351e7e38f67a12e",
+      "33adbbf7657e7558521436afefb83ba11f2f55764c62503a40e33d951fcaa6dd",
       "89291b4a536ba7075b576cff77d1fdf51aa69df6ed96d773f98c704a52de39dc",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "93d46b6cf4d1891f2616576e05a7ec6a4120c93decb5ad1faabfcfe3c9d5b428",
-      "45555a42c6c528cde8bc5716fe2ca4db492e5908579c8fa17429757f08c12053"
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ee86911fad2f0182bf29a3b3f5ba1a506fb0ef349ac0f396838c5a39b783b5dd",
+      "ac9a377542d29db3b9c039eae6d7d6f7c3ec2a0acacb5474013b61e43b1296c9"
     ],
     "steps/submit-zip-application/conditions/passport": [
       "f0e416f6c2f786ed213502e8ff5bb093be6d475282b89dc74b829f9ae47c5aa7"
@@ -72,13 +91,16 @@
     ],
     "steps/enrol-with-zip-provider/markdown": [
       "fcbcc2919cfc2e926a6bfd0b2d77a31defc5532b1ec38d2a27691455f4aedd39",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "5dde014d08bf2b7058419b290e6d4ae8bb4f25f312bbc1fc0379dd41010d8f7f",
-      "d732967a11fb4f2b42df94186164cd683d8c3539d629cc8e3fe69c4d23a7e4c6",
+      "df0ab73addb8a94f26923d369412f9b0ee580a31d6b800b56a26505758b6373c",
+      "a9b5500a17b3d91a7d953150d11cf5f1823448323e604ef68e03c5bd8ecdca37",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "aeee14b9f70b7b7016b774e93c0ae99b2498d52eedba63e0738a4caa7716ca28",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "1d50dc101bbe3c0c7299e8c59e91ff8b8b0f5981796d2d181e332993767c34dd",
       "f978bfd288534e8f4f95ea8ade3f9d37832200c134f8f2fdb5d0ce57be94930e",
-      "d39772e955cce44de205e92fd1548668c93570694e073e05a5c96d2fb25ba293"
+      "8a8f9ac9327c35a9e50d7e65c3d0860703b08d4bbb1dbd24f528c2e7a9796f9c"
     ],
     "steps/attend-zip-course/title": [
       "2200160eb7ea2cb13f693718b18d6a8fc2ff69f7833945eb8d15aeaf71dc3729"
@@ -88,17 +110,24 @@
     ],
     "steps/attend-zip-course/markdown": [
       "09a50a0c68963564f497c2fb2a851d6ad4cb9a18a00eb5dccb5b4b6336b9426f",
-      "886e2f8453f44e769d712d3a4b18011f3c0d929e9c8a24d38a65e4a3ba2af37e",
-      "ff3673fcc22e25b41a79a64ea9b6b4df05145aa63bae39430fffd81df2135027",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "3822a680e3fc9df41f834737fe13af11b95951682708d928ff96ecbb43dc42ff",
+      "d0a05e1fd9de68f5083b259efc360ac7c66a6d19b58e5b7eca429989f8c6c917",
+      "2f6ac0dd8ec607a73a04626a9a1880a6e49a3daaa92219c7e9c25eb167766038",
+      "d948755de36d5db81a03df9ddf06191501f392a105cb7330c9f2d19627ca792f",
       "bcab8079f496a5a34c450f0fbd6d8f7ec0cc92de66d0f8f133d28a2359c0fa48",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "2d9a56e483d2fc19e177da5daf768044ddd7f4bd367f468d71656366a95efc15",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "422451ebd4fbb352fcfde40b1291f6984383dae54419b107546eddf7d942de92",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "7d955d283947599c3cc62499f09a8285ebc46241c2f79c112f746f4b7b69a831",
-      "a69d4e8aad925bcb03886f18b29629cd2f928bc0d9b8ef338b723fa79d8571db",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "516679a8364d3ab8c80aa4e031584e4e23b7cd5505c3dc2d8029f02085bb5d26",
+      "b3c514fb5d3d18f94600935474d7f2b3e0f3737d2677ba7ee0f900f35c604bfb",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "4239d8821ca49aef55091de37b06932c957bca2d662c639ded9d1d5b70663733",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "27beee57cc8cc63dcb0fb8220d6d4e2cca7268bee553c3dec19f1ea4c846c7c8"
     ],
     "steps/take-first-slovenian-exam/title": [
@@ -109,17 +138,29 @@
     ],
     "steps/take-first-slovenian-exam/markdown": [
       "385602a738c08037fed16e744744d1849b426d9b2d1951755c935246c5fc8ad4",
-      "5cfb4fcc552d17f348315c5a00811cd7a2af8ff5d3ca9f647bb531ca5c7e8420",
-      "0d5a5fb678047f12f5e8f3bb26db48e40bee1923a5df53dc1eac891989237f28",
-      "322a8a0fd270ab92da9a607b171b5eba3b122cce92080b62387a312f7453f36a",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "adfeaba667a0569134caaebec0ea44984fc7219a7f377e1ba9568be7f7db554c",
+      "98c43ddb59bc2f8f14e90cd158ac7e455c7dfcf34751ab7c79a4d47d138dd21e",
+      "feca6632044241357a9a9c4b32752099a40f21b6da9ff3d3209544ffc1f2c20b",
+      "d483ab656cc8384ab31e4861a8f5fbe141e1445658751997b823d4f117b09acb",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "5895d7b844e46a85b4684e2fbdb76e26e21430488cdb7eaa3367f33acd9395c7",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bd859384cc8de062302a6361fa62f318afa8b6e8603904972abe432d0e386fb1",
+      "a1a4904da4cf1400ac167029a900cf318c96c3d3c7b673b79b668ff5698352ff",
+      "5870af991a9970da14fae16e2f2b36e205c5a8ec2ac075cc01fcd2f90b910f40",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "c8d67a2d7329dc5cebfd985daca4667415d2ca34adb2cf5230338cb855b43832",
-      "2552da153dd61dc44f85cf99fffd2491414bea1c05bdcc2866edae649a7da463",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "b9e11614bd3aa186225a0aea16283afb932910dfcca03dbc55b83acf6babc9e8",
+      "ae3cd25265ccb384f61f9abb4d466d756ac0d3da3ab47f3d5fccc819b79e3969",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "96513c21fe280d221c8cf407d0b07c674a84fdf2fc6f740cc852473caf69266f",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "43e95d409942d47fb46c2f31ae6317059ed7791e9567641663c0f121593ba268",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "ad6804b64c341a7ade2ea6979d00c8ef59bfc7d9b15ab7cc8e6f641f17f5ee45",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "fd4df2d0c7f88c0af8a3c1aa8595b16dfd3c19b9db61293ef8bdb1364c3dd270"
     ],
     "documents/zip-application-form/title": [
@@ -195,18 +236,18 @@
       "55beca0cd449349795024a40ff5d2f752adeea78beefbd592e7d7524bb455123"
     ]
   },
-  "title": "ZIP Slovenian course for €22.60 (around 6 months)",
+  "title": "ZIP Slovenian course – €22.60",
   "summary": "The enrolment certificate costs €22.60 in administrative fees. The programme covers 180 teaching hours and required materials. You pay for travel and any extra supplies.",
   "steps": {
     "check-zip-eligibility": {
       "title": "Check if you qualify for ZIP",
       "summary": "Check your nationality, residence status, education and language qualifications.",
-      "markdown": "## eligibility | Who can apply?\n- If you are a national of a country outside the EU, EEA and Switzerland, check whether you have one of the following statuses in Slovenia.\n- You have a permanent residence permit or a temporary residence permit issued for at least one year. Check the period the permit was issued for.\n- You hold a residence permit as the family member of a Slovenian or EU citizen. The one-year minimum permit validity does not apply in this case.\n- You have been granted temporary protection.\n\n## warning | When are you ineligible?\n- You are ineligible if you completed any level of education in Slovenian in Slovenia or are currently enrolled in a regular education programme taught in Slovenian in Slovenia.\n- If you study in English, check the other conditions. Regular studies taught in Slovenian rule out eligibility for ZIP.\n- You are also ineligible if you already hold a certificate for passing a Slovenian exam at basic level or higher, or have already used your entitlement to ZIP.\n"
+      "markdown": "## eligibility | Who can apply?\n\n- If you are a national of a country outside the EU, EEA and Switzerland, check whether you have one of the following statuses in Slovenia.\n- You have a permanent residence permit or a temporary residence permit issued for at least one year.\n- Check the period the permit was issued for.\n- You hold a residence permit as the family member of a Slovenian or EU citizen.\n- The one-year minimum permit validity does not apply in this case.\n- You have been granted temporary protection.\n\n## warning | When are you ineligible?\n\n- You are ineligible if you completed any level of education in Slovenian in Slovenia.\n- You are also ineligible if you are currently enrolled in a regular programme taught in Slovenian in Slovenia.\n- If you study in English, check the other conditions.\n- Regular studies taught in Slovenian rule out eligibility for ZIP.\n- You are ineligible if you have a certificate for passing Slovenian at basic level or higher.\n- You are also ineligible if you have already used your entitlement to ZIP."
     },
     "fill-zip-form": {
       "title": "Complete the ZIP application form",
       "summary": "Download Priloga 1, circle option 1 and sign the application.",
-      "markdown": "## actions | How do you fill in the form?\n- Ime – enter your given name as it appears in your passport.\n- Priimek – enter your surname as it appears in your passport.\n- Datum rojstva – enter your date of birth.\n- Kraj in država rojstva – enter your place and country of birth.\n- Naslov prebivališča – enter your residential address in Slovenia.\n- Vrsta osebnega dokumenta – enter your document type, for example potni list for a passport.\n- Zahtevek oddajam za – circle option 1 for ZIP (enotni program) and the first free exam. Option 2 is for the separate informal course at survival level.\n- Izjavljam – read the declaration about schooling and previous exams, and check that you meet the conditions before signing.\n- Kraj in datum – enter the place and date of signing.\n- Podpis vlagatelja/-ice – sign the application.\n"
+      "markdown": "## actions | Your details\n\n- Ime – enter your given name as it appears in your passport.\n- Priimek – enter your surname as it appears in your passport.\n- Datum rojstva – enter your date of birth.\n- Kraj in država rojstva – enter your place and country of birth.\n- Naslov prebivališča – enter your residential address in Slovenia.\n- Vrsta osebnega dokumenta – enter your document type, for example potni list for a passport.\n\n## actions | Programme choice and signature\n\n- Zahtevek oddajam za – circle option 1 for ZIP (enotni program) and the first free exam.\n- Option 2 is for the separate informal course at survival level.\n- Izjavljam – read the declaration about schooling and previous exams, and check that you meet the conditions before signing.\n- Kraj in datum – enter the place and date of signing.\n- Podpis vlagatelja/-ice – sign the application."
     },
     "submit-zip-application": {
       "title": "Submit the application, pay €22.60 and get your certificate",
@@ -214,22 +255,22 @@
       "conditions": {
         "passport": "Bring a valid passport for identification if you submit the application in person."
       },
-      "markdown": "## location | How do you submit the application?\n- According to Infotujci, you can submit the signed application to any Slovenian administrative unit in person, by post or by email. Find the address or email of the unit you choose in the official directory.\n- Bring a valid passport for identification if applying in person. Keep the document showing your residence status handy in case the unit requests information or further evidence.\n\n## fees | What do you pay?\n- The administrative fee is €22.60 and is payable before the certificate is issued. Check payment instructions with the unit handling your application.\n- The fee is for issuing the certificate. The programme covers tuition and required course materials.\n\n## result | What do you receive?\n- If the administrative unit confirms you qualify, it issues the Potrdilo o izpolnjevanju pogojev. Keep it for enrolment and for the exam if you decide to take it.\n"
+      "markdown": "## location | How do you submit the application?\n\n- According to Infotujci, you can submit the signed application to any Slovenian administrative unit in person, by post or by email.\n- Find the address or email of the unit you choose in the official directory.\n- Bring a valid passport for identification if applying in person.\n- Keep the document showing your residence status handy in case the unit requests information or further evidence.\n\n## fees | What do you pay?\n\n- The administrative fee is €22.60 and is payable before the certificate is issued.\n- Check payment instructions with the unit handling your application.\n- The fee is for issuing the certificate. The programme covers tuition and required course materials.\n\n## result | What do you receive?\n\n- If the administrative unit confirms you qualify, it issues the Potrdilo o izpolnjevanju pogojev.\n- Keep it for enrolment and for the exam if you decide to take it."
     },
     "enrol-with-zip-provider": {
       "title": "Find a ZIP provider and enrol",
       "summary": "Choose a ZIP provider from the official map, hand over your certificate and arrange a placement test.",
-      "markdown": "## actions | How do you enrol?\n- On the Infotujci map, select the Začetna integracija priseljencev (ZIP) filter and find an authorised provider in a location that works for you.\n- Ask when the next group starts and whether there are places available. Submit your Potrdilo o izpolnjevanju pogojev, collect the Potrdilo o vpisu and arrange a placement test.\n\n## actions | Email to the provider\n- Replace the name in square brackets and send the message to your chosen provider.\n- Zadeva: Prijava na tečaj slovenščine ZIP\n- Spoštovani, želim se prijaviti na tečaj slovenščine v okviru programa Začetna integracija priseljencev (ZIP). Potrdilo upravne enote o izpolnjevanju pogojev že imam. Kdaj se začne naslednja skupina, ali imate še prosta mesta in kako se lahko prijavim na uvodno testiranje? Hvala in lep pozdrav, [ime in priimek]\n"
+      "markdown": "## actions | How do you enrol?\n\n- On the Infotujci map, select the Začetna integracija priseljencev (ZIP) filter and find an authorised provider in a location that works for you.\n- Ask when the next group starts and whether there are places available.\n- Submit your Potrdilo o izpolnjevanju pogojev, collect the Potrdilo o vpisu and arrange a placement test.\n\n## actions | Email to the provider\n\n- Replace the name in square brackets and send the message to your chosen provider.\n- Zadeva: Prijava na tečaj slovenščine ZIP\n- Spoštovani, rad/-a bi se vpisal/-a na ZIP. Potrdilo upravne enote že imam. Kdaj začne naslednja skupina, ali je še prostor in kako se prijavim na uvodno testiranje? Hvala, [ime in priimek]"
     },
     "attend-zip-course": {
       "title": "Take the placement test and attend the course",
       "summary": "Tell the provider when you are available at the placement test. Keep your completion certificate after the course.",
-      "markdown": "## actions | What happens during the course?\n- The provider assesses your Slovenian and assigns you to a group. At the placement test, say if work, childcare or other commitments affect your availability.\n- The programme includes 180 teaching hours and typically takes around six months. The provider will give you the schedule and start date.\n- If you fall short of the expected learning outcomes on the internal assessment, you can receive another 60 hours.\n\n## deadline | When does the course start?\n- The regulation requires the provider to include you in the programme within two months of receiving the administrative unit's certificate.\n\n## fees | What do you pay during the course?\n- You cover travel and any extra learning supplies or materials. The programme covers tuition and required course materials.\n\n## result | What do you receive after the course?\n- The provider issues a Potrdilo o zaključeni udeležbi v enotnem programu. Keep it if you plan to take the exam.\n"
+      "markdown": "## actions | What happens during the course?\n\n- The provider assesses your Slovenian and assigns you to a group.\n- At the placement test, say if work, childcare or other commitments affect your availability.\n- The programme includes 180 teaching hours and typically takes around six months.\n- The provider will give you the schedule and start date.\n- If you fall short of the expected learning outcomes on the internal assessment, you can receive another 60 hours.\n\n## deadline | When does the course start?\n\n- The regulation requires the provider to include you in the programme within two months of receiving the administrative unit's certificate.\n\n## fees | What do you pay during the course?\n\n- You cover travel and any extra learning supplies or materials.\n- The programme covers tuition and required course materials.\n\n## result | What do you receive after the course?\n\n- The provider issues a Potrdilo o zaključeni udeležbi v enotnem programu. Keep it if you plan to take the exam."
     },
     "take-first-slovenian-exam": {
       "title": "Register for your first free Slovenian exam",
       "summary": "If you want an official language certificate, select your level and book with an authorised exam provider.",
-      "markdown": "## actions | How do you book?\n- Choose the level you need. Infotujci lists A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) and C1–C2 (raven odličnosti).\n- Check exam dates and book with an authorised provider offering that level. You can take the exam with a different provider.\n- For the exam after ZIP, submit the administrative unit's Potrdilo o izpolnjevanju pogojev and the provider's Potrdilo o zaključeni udeležbi v enotnem programu. Use the eligibility certificate you already have for ZIP.\n\n## deadline | When must you take the exam?\n- Sit the exam within one year of the date your ZIP completion certificate was issued. Book early enough for the exam itself to take place before the deadline.\n\n## fees | What's covered?\n- The first exam attempt is free. If you do not pass, you pay for the next attempt. You cover your travel costs.\n\n## result | What do you get if you pass?\n- You receive an officially recognised exam certificate (spričevalo).\n"
+      "markdown": "## actions | How do you book?\n\n- Choose the level you need.\n- Infotujci lists A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) and C1–C2 (raven odličnosti).\n- Check exam dates and book with an authorised provider offering that level.\n- You can take the exam with a different provider.\n\n## actions | What do you attach after ZIP?\n\n- For the exam after ZIP, attach the Potrdilo o izpolnjevanju pogojev from the administrative unit.\n- Also attach the Potrdilo o zaključeni udeležbi v enotnem programu from your course provider.\n- Use the eligibility certificate you already have for ZIP.\n\n## deadline | When must you take the exam?\n\n- Sit the exam within one year of the date your ZIP completion certificate was issued.\n- Book early enough for the exam itself to take place before the deadline.\n\n## fees | What's covered?\n\n- The first exam attempt is free. If you do not pass, you pay for the next attempt. You cover your travel costs.\n\n## result | What do you get if you pass?\n\n- You receive an officially recognised exam certificate (spričevalo)."
     }
   },
   "documents": {

@@ -1,0 +1,450 @@
+{
+  "code": "prijava_druzinskega_clana_v_zavarovanje",
+  "target": "ALL",
+  "status": "published",
+  "institutions": [
+    "zzzs"
+  ],
+  "order": 13,
+  "checklist": [
+    "mdc-family-insurance-form",
+    "family-insurance-other-basis",
+    "family-insurance-partnership",
+    "marriage-register-extract",
+    "birth-register-extract",
+    "education-abroad-certificate",
+    "court-maintenance-decision",
+    "placement-for-adoption-decision",
+    "permanent-incapacity-evidence",
+    "foreign-coverage-evidence"
+  ],
+  "title": {
+    "sr": "Zdravstveno osiguranje člana porodice"
+  },
+  "summary": {
+    "sr": "Proveri pravo na osiguranje preko člana porodice, popuni M-DČ i predaj prijavu ZZZS-u."
+  },
+  "steps": [
+    {
+      "slug": "check-family-eligibility",
+      "order": 1,
+      "required": true,
+      "title": {
+        "sr": "Proveri ko može da se prijavi"
+      },
+      "summary": {
+        "sr": "Proveri osnov osiguranja, porodični odnos i gde član porodice živi."
+      },
+      "markdown": {
+        "sr": "check-family-eligibility.sr.md"
+      },
+      "sources": [
+        {
+          "title": "ZZZS – Družinski člani",
+          "url": "https://zavarovanec.zzzs.si/vkljucitev-v-obvezno-zdravstveno-zavarovanje-in-pridobitev-kartice-zdravstvenega-zavarovanja/kategorije-zavarovanih-oseb/druzinski-clani/"
+        },
+        {
+          "title": "ZZZS – Navodilo za izpolnjevanje obrazca M-DČ",
+          "url": "https://www.zzzs.si/fileadmin/user_upload/dokumenti/zavezanec/navodila/navodilo_za_izpolnjevanje_obrazca_m-dc_maj2024_01.pdf"
+        }
+      ],
+      "documents": []
+    },
+    {
+      "slug": "prepare-family-evidence",
+      "order": 2,
+      "required": true,
+      "title": {
+        "sr": "Pripremi priloge prema porodičnom odnosu"
+      },
+      "summary": {
+        "sr": "Proveri koje dokaze ZZZS već može da pribavi i koje izjave član porodice treba da potpiše."
+      },
+      "markdown": {
+        "sr": "prepare-family-evidence.sr.md"
+      },
+      "sources": [
+        {
+          "title": "ZZZS – Družinski člani",
+          "url": "https://zavarovanec.zzzs.si/vkljucitev-v-obvezno-zdravstveno-zavarovanje-in-pridobitev-kartice-zdravstvenega-zavarovanja/kategorije-zavarovanih-oseb/druzinski-clani/"
+        },
+        {
+          "title": "ZZZS – Navodilo za prijavo družinskega člana – zakonec",
+          "url": "https://zavarovanec.zzzs.si/fileadmin/user_upload/dokumenti/zavarovanec/navodilo_za_prijavo_v_zavarovanje_kot_druzinski_clan_zakonec_maj2024.pdf"
+        },
+        {
+          "title": "ZZZS – Navodilo za prijavo družinskega člana – otrok",
+          "url": "https://zavarovanec.zzzs.si/fileadmin/user_upload/dokumenti/zavarovanec/navodilo_za_prijavo_v_zavarovanje_kot_druzinski_clan_otrok_maj2024.pdf"
+        },
+        {
+          "title": "ZZZS – Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi",
+          "url": "https://zavarovanec.zzzs.si/fileadmin/user_upload/dokumenti/zavezanec/priloge/izjava_druzinskega_clana_zakonec.pdf"
+        },
+        {
+          "title": "ZZZS – Izjava o obstoju zunajzakonske skupnosti",
+          "url": "https://zavarovanec.zzzs.si/fileadmin/user_upload/dokumenti/zavezanec/priloge/izjava_o_obstoju_zunajzakonske_skupnosti_v1.pdf"
+        }
+      ],
+      "documents": [
+        {
+          "slug": "family-insurance-other-basis",
+          "type": "obrazac",
+          "title": {
+            "sr": "Izjava o drugom osnovu osiguranja"
+          },
+          "summary": {
+            "sr": "Popuni odgovore o drugim osnovima osiguranja i potpiši izjavu."
+          },
+          "authority": {
+            "sr": "Osoba koja se prijavljuje"
+          },
+          "url": "https://zavarovanec.zzzs.si/fileadmin/user_upload/dokumenti/zavezanec/priloge/izjava_druzinskega_clana_zakonec.pdf",
+          "roles": [
+            "potreban",
+            "za_preuzimanje"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Priloži za supružnika, vanbračnog partnera ili bivšeg supružnika u obuhvaćenom slučaju."
+          },
+          "details": {
+            "sr": "Osoba koja se prijavljuje navodi drugi osnov, stranu penziju ili osiguranje prema pitanjima na obrascu i sama potpisuje izjavu."
+          }
+        },
+        {
+          "slug": "family-insurance-partnership",
+          "type": "obrazac",
+          "title": {
+            "sr": "Izjava o vanbračnoj zajednici"
+          },
+          "summary": {
+            "sr": "Upišite podatke oba partnera i svako neka potpiše svoje polje."
+          },
+          "authority": {
+            "sr": "Nosilac osiguranja i vanbračni partner"
+          },
+          "url": "https://zavarovanec.zzzs.si/fileadmin/user_upload/dokumenti/zavezanec/priloge/izjava_o_obstoju_zunajzakonske_skupnosti_v1.pdf",
+          "roles": [
+            "potreban",
+            "za_preuzimanje"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Priloži ako prijavljuješ vanbračnog partnera."
+          },
+          "details": {
+            "sr": "Nosilac i partner upisuju ime, prezime i datum rođenja. Oboje potpisuju izjavu o zajednici."
+          }
+        },
+        {
+          "slug": "marriage-register-extract",
+          "type": "potvrda",
+          "title": {
+            "sr": "Izvod iz matične knjige venčanih"
+          },
+          "summary": {
+            "sr": "Zatraži izvod od organa koji vodi matični registar venčanih."
+          },
+          "authority": {
+            "sr": "Nadležni matični organ"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Priloži ako brak nije evidentiran u slovenačkom matičnom registru."
+          },
+          "details": {
+            "sr": "Ako je brak sklopljen u inostranstvu, pitaj ZZZS da li prihvata izvod koji imaš i da li traži prevod ili overu."
+          }
+        },
+        {
+          "slug": "birth-register-extract",
+          "type": "potvrda",
+          "title": {
+            "sr": "Izvod iz matične knjige rođenih"
+          },
+          "summary": {
+            "sr": "Zatraži izvod od organa koji vodi matični registar rođenih."
+          },
+          "authority": {
+            "sr": "Nadležni matični organ"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Priloži za dete čije rođenje nije evidentirano u slovenačkom matičnom registru."
+          },
+          "details": {
+            "sr": "Ako je dete rođeno u inostranstvu, pitaj ZZZS da li prihvata izvod koji imaš i da li traži prevod ili overu."
+          }
+        },
+        {
+          "slug": "education-abroad-certificate",
+          "type": "potvrda",
+          "title": {
+            "sr": "Potvrda o školovanju u inostranstvu"
+          },
+          "summary": {
+            "sr": "Zatraži od škole ili fakulteta potvrdu za odgovarajuću školsku ili studijsku godinu."
+          },
+          "authority": {
+            "sr": "Škola ili fakultet u inostranstvu"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Priloži za svaku godinu ako se dete posle 18. godine školuje u inostranstvu i ostaje osigurano kao član porodice."
+          },
+          "details": {
+            "sr": "Koristi potvrdu za tekuću školsku ili studijsku godinu. Ako osiguranje traje i u narednoj godini, dostavi novu potvrdu pre isteka prethodne."
+          }
+        },
+        {
+          "slug": "court-maintenance-decision",
+          "type": "potvrda",
+          "title": {
+            "sr": "Sudska odluka o izdržavanju"
+          },
+          "summary": {
+            "sr": "Pripremi odluku kojom je dosuđeno izdržavanje koje plaća nosilac osiguranja."
+          },
+          "authority": {
+            "sr": "Nadležni sud"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Priloži ako prijavljuješ bivšeg supružnika ili partnera na osnovu sudski dosuđenog izdržavanja."
+          },
+          "details": {
+            "sr": "Odluka treba da potvrdi pravo na izdržavanje i da je nosilac osiguranja obavezan da ga plaća."
+          }
+        },
+        {
+          "slug": "placement-for-adoption-decision",
+          "type": "potvrda",
+          "title": {
+            "sr": "Odluka o smeštaju deteta radi usvojenja"
+          },
+          "summary": {
+            "sr": "Pripremi odluku kojom je dete smešteno u porodicu nosioca radi usvojenja."
+          },
+          "authority": {
+            "sr": "Nadležni organ"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Priloži ako prijavljuješ dete smešteno u porodicu radi usvojenja."
+          },
+          "details": {
+            "sr": "Priloži odluku nadležnog organa o smeštaju deteta kod nosioca radi usvojenja."
+          }
+        },
+        {
+          "slug": "permanent-incapacity-evidence",
+          "type": "ostalo",
+          "title": {
+            "sr": "Dokaz o potpunoj i trajnoj nesposobnosti za rad"
+          },
+          "summary": {
+            "sr": "Pripremi dokaz o nesposobnosti i o tome kada je nastala. Pitaj ZZZS da li treba i dokaz o izdržavanju."
+          },
+          "authority": {
+            "sr": "Nadležni izdavalac dokaza"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Priloži ako prijavljuješ dete po posebnom pravilu za potpunu i trajnu nesposobnost za rad."
+          },
+          "details": {
+            "sr": "Dokaz treba da pokaže da je potpuna i trajna nesposobnost nastala do 18. godine ili do kraja redovnog školovanja."
+          }
+        },
+        {
+          "slug": "foreign-coverage-evidence",
+          "type": "potvrda",
+          "title": {
+            "sr": "Dokaz o statusu osiguranja u inostranstvu"
+          },
+          "summary": {
+            "sr": "Pitaj ZZZS kakav dokaz treba i ko treba da ga izda za tvoj slučaj."
+          },
+          "authority": {
+            "sr": "Nadležni nosilac osiguranja"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Priloži ako član ima stalno prebivalište u inostranstvu i ZZZS traži dokaz o osiguranju ili neosiguranosti."
+          },
+          "details": {
+            "sr": "Pre pribavljanja potvrde navedi ZZZS-u državu stalnog prebivališta člana i da li je tamo osiguran."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "complete-mdc-form",
+      "order": 3,
+      "required": true,
+      "title": {
+        "sr": "Popuni oba dela obrasca M-DČ"
+      },
+      "summary": {
+        "sr": "Popuni Prijava i Potrdilo o prijavi. Odaberi šifre prema osnovu osiguranja i porodičnom odnosu."
+      },
+      "markdown": {
+        "sr": "complete-mdc-form.sr.md"
+      },
+      "sources": [
+        {
+          "title": "ZZZS – Obrazec M-DČ",
+          "url": "https://zavarovanec.zzzs.si/fileadmin/user_upload/dokumenti/zavarovanec/obrazec_mdc_i.pdf"
+        },
+        {
+          "title": "ZZZS – Navodilo za izpolnjevanje obrazca M-DČ",
+          "url": "https://www.zzzs.si/fileadmin/user_upload/dokumenti/zavezanec/navodila/navodilo_za_izpolnjevanje_obrazca_m-dc_maj2024_01.pdf"
+        },
+        {
+          "title": "ZZZS – Navodilo za prijavo družinskega člana – zakonec",
+          "url": "https://zavarovanec.zzzs.si/fileadmin/user_upload/dokumenti/zavarovanec/navodilo_za_prijavo_v_zavarovanje_kot_druzinski_clan_zakonec_maj2024.pdf"
+        },
+        {
+          "title": "ZZZS – Navodilo za prijavo družinskega člana – otrok",
+          "url": "https://zavarovanec.zzzs.si/fileadmin/user_upload/dokumenti/zavarovanec/navodilo_za_prijavo_v_zavarovanje_kot_druzinski_clan_otrok_maj2024.pdf"
+        },
+        {
+          "title": "ZZZS – Obvezno zavarovanje za dolgotrajno oskrbo",
+          "url": "https://www.zzzs.si/obvezno-zavarovanje-za-dolgotrajno-oskrbo/aktivnosti-uvedbe-dolgotrajne-oskrbe/"
+        }
+      ],
+      "documents": [
+        {
+          "slug": "mdc-family-insurance-form",
+          "type": "obrazac",
+          "title": {
+            "sr": "M-DČ za prijavu člana porodice"
+          },
+          "summary": {
+            "sr": "Preuzmi PDF, popuni Prijava i Potrdilo o prijavi i potpiši oba dela."
+          },
+          "authority": {
+            "sr": "ZZZS"
+          },
+          "url": "https://zavarovanec.zzzs.si/fileadmin/user_upload/dokumenti/zavarovanec/obrazec_mdc_i.pdf",
+          "roles": [
+            "potreban",
+            "za_preuzimanje"
+          ],
+          "requirement": "required",
+          "details": {
+            "sr": "Nosilac popunjava i potpisuje obe strane. Na jednom obrascu može prijaviti najviše dva člana porodice."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "submit-family-insurance",
+      "order": 4,
+      "required": true,
+      "title": {
+        "sr": "Predaj prijavu ZZZS-u"
+      },
+      "summary": {
+        "sr": "Predaj potpisana oba dela M-DČ i potrebne priloge regionalnoj jedinici ili ispostavi ZZZS-a."
+      },
+      "markdown": {
+        "sr": "submit-family-insurance.sr.md"
+      },
+      "sources": [
+        {
+          "title": "ZZZS – Navodilo za izpolnjevanje obrazca M-DČ",
+          "url": "https://www.zzzs.si/fileadmin/user_upload/dokumenti/zavezanec/navodila/navodilo_za_izpolnjevanje_obrazca_m-dc_maj2024_01.pdf"
+        },
+        {
+          "title": "ZZZS – Družinski člani",
+          "url": "https://zavarovanec.zzzs.si/vkljucitev-v-obvezno-zdravstveno-zavarovanje-in-pridobitev-kartice-zdravstvenega-zavarovanja/kategorije-zavarovanih-oseb/druzinski-clani/"
+        },
+        {
+          "title": "ZZZS – Navodilo za podpis s kvalificiranim digitalnim potrdilom",
+          "url": "https://zavarovanec.zzzs.si/fileadmin/user_upload/dokumenti/zavezanec/navodila/navodilo_za_podpis_s_kvalificiranim_digitalnim_potrdilom_i.pdf"
+        },
+        {
+          "title": "ZZZS – Kontaktni center in enote",
+          "url": "https://www.zzzs.si/kontaktni-center-zzzs/"
+        }
+      ],
+      "documents": []
+    },
+    {
+      "slug": "verify-family-insurance",
+      "order": 5,
+      "required": true,
+      "title": {
+        "sr": "Sačekaj potvrdu i proveri osiguranje"
+      },
+      "summary": {
+        "sr": "Proveri potvrdu i status osiguranja prijavljenog člana, pa prijavi promenu ako se okolnosti izmene."
+      },
+      "markdown": {
+        "sr": "verify-family-insurance.sr.md"
+      },
+      "sources": [
+        {
+          "title": "ZZZS – Družinski člani",
+          "url": "https://zavarovanec.zzzs.si/vkljucitev-v-obvezno-zdravstveno-zavarovanje-in-pridobitev-kartice-zdravstvenega-zavarovanja/kategorije-zavarovanih-oseb/druzinski-clani/"
+        },
+        {
+          "title": "ZZZS – Navodilo za izpolnjevanje obrazca M-DČ",
+          "url": "https://www.zzzs.si/fileadmin/user_upload/dokumenti/zavezanec/navodila/navodilo_za_izpolnjevanje_obrazca_m-dc_maj2024_01.pdf"
+        },
+        {
+          "title": "ZZZS – Status zavarovanja",
+          "url": "https://zavarovanec.zzzs.si/e-storitve-zzzs/status-zavarovanja/"
+        },
+        {
+          "title": "ZZZS – Obvezni zdravstveni prispevek (OZP)",
+          "url": "https://zavezanec.zzzs.si/prispevki-za-obvezno-zdravstveno-zavarovanje/obvezni-zdravstveni-prispevek/"
+        }
+      ],
+      "documents": [
+        {
+          "slug": "mdc-enrolment-confirmation",
+          "type": "potvrda",
+          "title": {
+            "sr": "Potvrda o uređenoj prijavi člana porodice"
+          },
+          "summary": {
+            "sr": "Sačuvaj deo Potrdilo o prijavi koji ZZZS vraća nosiocu poštom."
+          },
+          "authority": {
+            "sr": "ZZZS"
+          },
+          "roles": [
+            "dobijate"
+          ],
+          "requirement": "required",
+          "details": {
+            "sr": "Proveri da li su podaci prijavljenog člana i datum na potvrdi tačni."
+          }
+        }
+      ]
+    }
+  ]
+}

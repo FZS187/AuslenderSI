@@ -11,9 +11,9 @@
     "temporary-address-power-of-attorney"
   ],
   "title": {
-    "sr": "Prijava privremenog prebivališta u Sloveniji",
+    "sr": "Prijava privremene adrese",
     "sl": "Prijava začasnega prebivališča",
-    "en": "Registering a temporary address in Slovenia"
+    "en": "Register a temporary address"
   },
   "summary": { "sr": "Proveri ko prijavljuje tvoju adresu, koje dokaze pripremaš i kada ističe rok za prijavu." },
   "steps": [

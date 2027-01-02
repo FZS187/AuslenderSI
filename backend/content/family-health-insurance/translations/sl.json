@@ -1,0 +1,474 @@
+{
+  "_source": {
+    "title": [
+      "9cb6aa6bb451c94f28ded1e195b5c3b6ca6012a6dce0e34981d191c3b51e52f3"
+    ],
+    "summary": [
+      "91243a755968ed2f7c0351aa827de9b1fef41bd87825b1a10bada06975b05e58"
+    ],
+    "steps/check-family-eligibility/title": [
+      "df62b45e9a6ffc2063fa75c028cc891454a6c078255d649ec4e991012d5bc064"
+    ],
+    "steps/check-family-eligibility/summary": [
+      "9b6fca5ca89c97d302cb7fa0fb897d46fa24fdb70a302dab4257ad125e2bfc0f"
+    ],
+    "steps/check-family-eligibility/markdown": [
+      "0ec0ec0923d98a98121168d67fc36fc39d7cd18489ead71395f0c0d4e4089e91",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a0ed985f8b9bbf56c1e90e55e61890829bf8cf6e055bdfdf61ccad8502fd3577",
+      "369ecf6274647d7e6b08372b618c105880098938fc469d1903191c3364bd1c1f",
+      "ddcff7718fb3019a891e04a363179aafc86027ce31ba1da9c7464b97c8903d7d",
+      "58fd3452ca3bf8916ba45dee1aa12f62f20e42e072e9a8df417b6684d98a5036",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "59444d94de38c80c8c9ca8079753ad5202133d606e39e1262d849b00bbd01efd",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a50531ac9d314cfbddce6ba556baa8bb2cc7a6047007c0c264b2df8cc553cadf",
+      "f9070438a081baca845f6adcf95371a4e7e65b46baa2055103cfcbd5003efe59",
+      "723f4a73c72f883320d989d328ef92a33bdddfbf3bfdc58233f1456ded960cec",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "3b8c0b0929bd322837c0da8feefafb8e1744760d30b545d7f531d28ba9a5598e",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "98c95ac8c1f5ae8bfcc9e722c927160c709c16bd49d7db2058fd9c78595dc765",
+      "ea362431432aceb536653c178fe9030c4e165d092e0c63073012a9b1cb7daca9",
+      "6188382aef1f315128c5d66b8e433208996f67183c71bd78181bd0792aafe74f",
+      "e348eee0ad9712fcbd454300572bf31f580ed87a2a654ebfa0134342711d9d2b",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "d676729a248f85bb1c943dc97d13ab1c472f6ceaafc56e8dace8db38f52bac79",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "8088ef0aab0dc80a9e9a85c0c1cc34a99ffaa5883b518580d8bcf05f30c55f29",
+      "77cf0e7c1aca45cf35e40479ec174e840d6f81b6d129e29b29b45af086ab7e34",
+      "5dbd2968abaf40be13a950552ff855daa2c8a547eb7be52951a356edab723b60"
+    ],
+    "steps/prepare-family-evidence/title": [
+      "946d863a3af369ad83f728ef7425c14102b107ba8fc19be2da5f28041bcaf2dd"
+    ],
+    "steps/prepare-family-evidence/summary": [
+      "17cb8224da5d269dcf77274ce184503b3083a78b3485ab2644f9eda55ed15d25"
+    ],
+    "steps/prepare-family-evidence/markdown": [
+      "0ff25868bb6e2a8988db8f3f465bece1a87ce9b28aa5ab072e79e951fb327e5b",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "441b47e898fd7eff1ac174feb1ba912b51be17b73c6e4a531b2a5ebeabc254fe",
+      "258d8fb3f83d1f9bcdb3f4dc2861b4a2738713d2d15e7c3c0e27f4f0bc3374ff",
+      "1492ab16940d3c662efffcb699f2e69c7f14773824fc01fcf06654ad46f9d4dc",
+      "4040843151fb46201e4f2f570420963b8fe4d2932e947375876223d2bd204db1",
+      "d82a6328bc2e9bbc10a61450f7f7ef49c4a6ab224046772ea363c31eed2f6c49",
+      "03c2ea44c690bbf459ba486f6a48fdbcf826657ff9ef4d7caf0b33e55d570c8e",
+      "07a337e64ea03c6f2827ec88bae58b0bfb996bfdf700fa1c3cb0450f7fb7e7e0",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "243f60d34c21c16338385a73bad0ff17eb47be48744622594f2d78b799d38e75",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "49e9cf02678b508053ba300e34bab936705336c88d771f973e69ee57910a7561",
+      "dc1356f1169b7abf86bab6737c509c89b3da5ff152ac4e0b9c325e3aa317a968",
+      "1abb86c02c4d84f1ce83ebc4005e2d4090008148dabcc63f3aa7290433f35f24",
+      "ddb4e15232c1cc1c061b654d03ea0de761ffb62ec13e6ae749705d935660548a",
+      "0784c77fde3bbfb35102bbbd54ad115800a78d3220c473235bb31b9e3c0cc1df",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a747163e8d629ea83e4dddc4eaba75fa9c8192caec40d4133c0830cd482c9fb1",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "000163d226725a4a3a5d7c6549ef2a572290867a2c842101e2995ab8d67914a5",
+      "f7422960df76954707a79e2b77f725e6a118d873a1d90d73a64090bbd4ed21f9",
+      "503f0d0bd7d72cc841370eac5a6a0ecddb5af2eba613fa95e9def35cd2446182",
+      "4b2f64086c6db92fa736c7a1347e6a3e7def5e0b38ee8d7914297377b647544b",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "783a7a5ac8f3d38a0fab469de07cae9738ea1bff13969ac1edf5f0dd6772fb73",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "9436f9bd3827213080360e92dce8e489a5f296d6d3b149ba4a079c9eae5d3f0d",
+      "1ac3effa2d640293e74b66c346564b0730804a9524c78c9417a0ac21294d4eb7",
+      "30193cd4eecfec3797e057324a5eb3f281e64e66f2c5a07cff63df3e018a8fd4",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "997979267b2dcfa084bdbeff52504c47df980cad29b8eabcb0bc9bf8da2edb52",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "53b74569f3b9d62b7374a6bc40382e68f592ae6cdd303c65743ce997694a2f83",
+      "3482a90a83ee05603b8ce6a2964eb3e4e1daba7ee0c9e197b9f5e1b2fb4aab48",
+      "0c2066a0d3dc6e0f25376f05230fcfbecca07a416947ff7811213cd05c282394",
+      "9de9c48ec990796868ebf1a7b2273ffb9f1fa0192f2bb8a3a343088780498f51"
+    ],
+    "steps/prepare-family-evidence/conditions/family-insurance-other-basis": [
+      "a40d7e123cfc347b444f05d44ec0336e9a0816b8accc87cf0d1e3dcf3c5f92fa"
+    ],
+    "steps/prepare-family-evidence/conditions/family-insurance-partnership": [
+      "e992f5c4bce517a0647e6d32afdd1fc46369a2db492e1d59beb5f337996ef556"
+    ],
+    "steps/prepare-family-evidence/conditions/marriage-register-extract": [
+      "43f66c6c0e4776428ab2c8aeb6106737e246c4218aae833d199154d15e1abbde"
+    ],
+    "steps/prepare-family-evidence/conditions/birth-register-extract": [
+      "6ede06b8b5e45ebcedbcdc111a8df7eb5226d66a4aa7017052f36028404c5fd9"
+    ],
+    "steps/prepare-family-evidence/conditions/education-abroad-certificate": [
+      "82a2d75f06e56156ef6be1877c5d863c655d6e8f8a24e577feea687e606b3711"
+    ],
+    "steps/prepare-family-evidence/conditions/court-maintenance-decision": [
+      "93de474450bd65cac09a4a37d8f46ea76ecc81118bd40e5a1469e14206ce2d0c"
+    ],
+    "steps/prepare-family-evidence/conditions/placement-for-adoption-decision": [
+      "5078e6b8a6cdca0fa0e4800f27f18ec8d0e27e5a77ce8b698aaa016a7885ca6b"
+    ],
+    "steps/prepare-family-evidence/conditions/permanent-incapacity-evidence": [
+      "2f18daf9f7e6822d8e3450f105e244677f57096e3d68577ad45e5a153270a971"
+    ],
+    "steps/prepare-family-evidence/conditions/foreign-coverage-evidence": [
+      "3749508f284fca20b5a2818b20f209f144fad7083e999409de82f0815db425b7"
+    ],
+    "steps/complete-mdc-form/title": [
+      "880b382de7f7c3bd97afe7a1f4c88fa28f0adda3ebc0d27731014f3de2036908"
+    ],
+    "steps/complete-mdc-form/summary": [
+      "fea606d55c421746a34078a327f244c649e76c6ac3f9a7d005f208d19e415ba8"
+    ],
+    "steps/complete-mdc-form/markdown": [
+      "698ecac4475408f4d3156abc9952980db82d914b527797465e2bf22cb3e2bbef",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "1fb5e1f04442f66e6879029839b07edfbaaa3447ecc9443e79ee11fbf3531fcb",
+      "153ceac56c08d872f225b1163dbdc1c42f053dfca99a3fab8a78b4d359a63579",
+      "a12d1d6ea6d3b0877c1227fba9c243679036654dff6584580e6416616cb334fd",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "4e7c1f59793abd67789e9ceca8cdefc730e717941ffe04399a5f9c8068ea1f86",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "773c1f66bbef6aa1a06a2b794740a64d9459e6ade89ceacf66eac47826b12058",
+      "a38c0e70fadd87cbe008f9c424c7608d8f7fbed82083e3395232e882bb2244ae",
+      "28ed5912dda3f75decf270f8d98add460d27b57ff991490f7bd5ffa59f523e53",
+      "e62baf60da9a0d2acca0fed7e9e3499a5a716798eb2339c9c2e4ce8d61d7c56b",
+      "7d8fca7fdb658db10034d568da5bd82c3ebf0fe47c38d24587333893bc8882a0",
+      "e1a8bbb81afb10269f9d467852dda5b4f53a109b6d030750f8bc69897cf8626f",
+      "f446a9ae964af0bb971d295e60e9cd9a4da514e90672e7514868c348e9644447",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ff5bdb7f2c463b92cb55b1150aad13d544f79a63ef8721457da38094c78784da",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "e9e12cb20daaaea38a636a6239244b0eb82b8e3a2935fd8b1ef6cb6a4815a751",
+      "cc6698bdf7819c91dc229ab48380d4ad55a4df29a9c8a2239f95607b86d2bf5c",
+      "d502f344e52d82bc7ec1f7c86cd4239994e08fe744b44b7cf20e08cc2c18bbf9",
+      "b081e1831634d5bc0bacff5dd6d148c370d319bb52a185e11ad7dc17a8e9bded",
+      "d3e282f0d83e2655f4499c02c2facf9a04b448f33db9ff18a2f1cd7de64a6b5e",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a3a9f2e6ade5db2764c14bf617a6d4a541ef7a03b5cb77c0ad40e374d2f3f621",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "cb2e1a1353271d3e947fe5f23841faf9a6a7d2f8fffb2429abc1080eadd25bfd",
+      "284ea9737baa9edabbb5cffb2abd759c7f9ea2fde48e504c39b68f79eea0d610",
+      "4401908d54573b9c9eb972209bb2f1c64f47536101fca08680d800210a2b2ccf",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a485c3053d1e6dc21914d1766feb83d81cc8487f6e27b231614bd303ee555c9e",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "4fb0b2f5548e0e6de03c2278587cd6bbd002840cd5d47dc4305886597fe01877",
+      "438c61c6e79b6f6284d513a769b21adb4e890a32c84c0285e579e64ea4fb33c2",
+      "8fe3abdd7a03c1b94809f79782c6609931d67899d645dfc9a29dbf559b9b3ca9",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "e8b5ed0c2adf5590b1a515585f170fee4a7c27089ca12f9b4aaab0ef77207460",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dc31a2841e458f30d6595dac298f647fba5544732672fd80f686c1eda1bc1b23",
+      "12591242a6e803468b17f79f686ff16134e71a414eca456fb23cbd7445c26b10",
+      "2f8a113eb5fb43ec51000a9d98e31d45a7d2c08079d833644f1ef7d25f220b94",
+      "dd38a47d60769d98a5474682a9f5f32a73fb8c14b1a9f0e2136f8563e1256581",
+      "d0e060a984eb01bfb4eca8df987c21156417b04669312108fcba4d53083b3d17",
+      "77b12b235f11f9a5394e4a058fe0e6833ac7b4e0657af01ab3c6860da308559c",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "e60cb2a941f5ff4cfa34a65fcbd6a11aca21c75774b7af55b1e0944ad80b0eca",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "c9b133bca7b7f5121f455e98650b4e0af0a07f95e7a0b57ace6e9c2bfa2ac52a",
+      "6a366e1fb080ff2bac3216d578fe82e441a5b36243246dce46846aedc9950be7",
+      "999a163c3064442f639bf7ca7b2f3e15c67a2f91039ec4c5297c0450d02cf86b",
+      "f8ca83ce9528b2ff480e8c2bd2c033f8c3b1f96bbdf8a202df1d39fe0df2cdb8",
+      "5ae6843fffed80e2847a450897b5afed85997a57f284dbb83c79971f42f89683",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "8bd0140b8860098ba2604857ad70dcdee1eb193978526721e0b319ebbeada355",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dc29daf53c1b7c4331739a0ee239c457a9906960f93a04959587ea06908ef045",
+      "9a04b60903bcd7cde22aabdba4f5f786c0dfe9d3986f1087d9d587e167f74ae0",
+      "20043277154cdf01fa71d968b32f7e44dac4a874fea5641ede23fd1c1001740d",
+      "6a73d3be99017989fb5612b23e76719628154fbf5edda97eaa1188fd8e14f5b3",
+      "c89d8b374ebcf3ce914d20197a3f88a246386ec232c456238a05efd43411e222",
+      "761d65ca11d45dd78677dfcc8d6e0a37a34fe4bc46126d6e2791fae0b9d76fd2"
+    ],
+    "steps/submit-family-insurance/title": [
+      "c4c33d003a7a7696894e37baa60c95909c3817a40253e0a1ac49431d086483bd"
+    ],
+    "steps/submit-family-insurance/summary": [
+      "46dd495beeef5a0f30ca537d241c5d713330f10d3b6a4e5f03e2e23d3b65fa63"
+    ],
+    "steps/submit-family-insurance/markdown": [
+      "81a011c1295b9fc467aeca479f944a920c82db18faf8c9909ffc9d5f660b1a66",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "c2cd91f1dc163d229afadae6f111573f59102c3e2ae4a8543590c14f42e8fb23",
+      "c5ecaa9c383799bedb7eee3c23c0aae03b4d96789ef6cb550ab9eb3db5f6510f",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "cdfc2bdf2f0f77b09f160835e8ca2d35c37e223051554344216a434413ccb1ee",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "24e7ee90b8221ead8bff0f3d0284643cf70d2f3d7a88c0673d41e7003a9b79ab",
+      "9f927bd8148433ab2d238717000fec22bd4d208b5c649c4ee20e6e6409d17424",
+      "64c875f68369f7dfe92841872755c34c8b914b17c5f0546536af7c64111c4cb2",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "2440cc29c6e7c39709e91258d9aad0095a8aa3232f671d82bbf66500f74741af",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "e1480873c9c7981b7af9b11c6ddad41332317076d8a863af3d0d52afd9bc36aa",
+      "e8b51d68c2b5a23993d7f89bce45fde4a615ac283011e694cc53313604381d95",
+      "4e46d34df6c2ab4e7767d2b3835c4accf879c6f8f776987da70bf652e564626c",
+      "95eec081527b92def6e745218370321398a33dd84e37579ab2f07684e66c4b8f"
+    ],
+    "steps/verify-family-insurance/title": [
+      "b1b6c3f187fe0536b0d4d65b17a3a5513beec9e110821918d3b091425e310c55"
+    ],
+    "steps/verify-family-insurance/summary": [
+      "82c845517b5700c09da9df430b50eadeeb71fb4c3b34c9fbc4d0bfa29990761b"
+    ],
+    "steps/verify-family-insurance/markdown": [
+      "a157c0f012daed3eff0d3a86562bb3e1424052c20957b79e4a5bbbaaf5cdbe77",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "14c4e27f0099480efc1b90a773905701e2e77a633b50084cf08332c42615accd",
+      "14ca8b8a7acbe7ffdf9af40f9c03292910485167660d1559c9d23be10af7b648",
+      "d6245a0a3e5a138c783fc8a324232559f497f7619199c5e4e03581380e39fdaf",
+      "98eb47025c40dd0054ca50a59d8ded931c21aeac47b57d912641d0e2f6bc95e6",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "2649b30d3f24fc6459f0ead337aa58d6095bc928f6a994fb3124cb6827c4be1d",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "e6961ab8aca601735b6c3622c724a9a3f5502cbfdd19d272266318f42e0600ec",
+      "d7d28f9ade0da8d293abdc7e16c4a712d85a0365e4722d0ebf478fde8632f27b",
+      "b9168363f42519f82893b052cd6ad1e40f7121157ea843014ebc94cdbaabea61",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "fda4f2570b2a4e21eefdb4be47539f88fef7e45e9f9e7e17d3d26aebcf54d5ba",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "0f8875c50c02634a4ad87ac7cf3577e1c2656351b484fb3f7bfe845a028106b4",
+      "e1ea199ba16a78304b5f7efa43725a1cdcd3daff1f71dc472ab8177e6157bb43"
+    ],
+    "documents/family-insurance-other-basis/title": [
+      "742ebafda7a6f0bb0412f24e8b4e7a229c10f46daa11568a45a6a758409b4d08"
+    ],
+    "documents/family-insurance-other-basis/summary": [
+      "acc3a8b71a97b3736e8cf37cdfda9f9ec583d598e949b3e930afa2be6e4dd956"
+    ],
+    "documents/family-insurance-other-basis/details": [
+      "522fed5b5de10c115325b6bbd7593e05631547f5b4bf970129e9e5b75c97cc74"
+    ],
+    "documents/family-insurance-other-basis/authority": [
+      "e88ec09e67f6318751c6b8571a6bf0d23affcd7c6272525a2e0afb73b3160498"
+    ],
+    "documents/family-insurance-partnership/title": [
+      "318c90623bdaf0df279a9e37b5edda42984f745afe3a96a0dfd10017afe7cfe7"
+    ],
+    "documents/family-insurance-partnership/summary": [
+      "4c992d30204ecc724516be80be59ddbaabdb02358bc03e0cd4a84affbf5289ef"
+    ],
+    "documents/family-insurance-partnership/details": [
+      "8ccd93d1035cb100ba157ada4d00e1dcd14f62c21c860bf8ff75399c3681596c"
+    ],
+    "documents/family-insurance-partnership/authority": [
+      "c1a00bd4f4908a2e5ac6378ecc90744e8fc35b7ad3a0bb70cedd1984208ac319"
+    ],
+    "documents/marriage-register-extract/title": [
+      "c7aae16ad9af42ac806941f825915e61b6b1c1d53f705b6b069029c157e8fd05"
+    ],
+    "documents/marriage-register-extract/summary": [
+      "7b054dfee49ad0313d33357aef3b046366cfcbae02fc918b34d2a3e1fb3cabf6"
+    ],
+    "documents/marriage-register-extract/details": [
+      "e2d671db3fa0542c27f4cee6de44da3b1aa41fc3379afdb2a736dec832f720b4"
+    ],
+    "documents/marriage-register-extract/authority": [
+      "f87743fe073108492366b9732a65e06ba577c17e3972542732eaf1c180690f7d"
+    ],
+    "documents/birth-register-extract/title": [
+      "3778ab4bdf726029d6915ff23f475c3dbe49ae281ab7ab7ee2b2b885514d9b75"
+    ],
+    "documents/birth-register-extract/summary": [
+      "03c80f6cea6f45937b8c0024a20438dd109173bc15b62e79700552963634d172"
+    ],
+    "documents/birth-register-extract/details": [
+      "20d1e6a45bb6ff5fd82b77a4f5bf8734a3738f4b89c904f4642e99d7549d9d4e"
+    ],
+    "documents/birth-register-extract/authority": [
+      "f87743fe073108492366b9732a65e06ba577c17e3972542732eaf1c180690f7d"
+    ],
+    "documents/education-abroad-certificate/title": [
+      "d938ec9dbb8308da8df59e497d3078682d10e829ccb41b294f3c74bf1c92bccd"
+    ],
+    "documents/education-abroad-certificate/summary": [
+      "e9e7bac281bc5dbd87c03a7c3ef51cfbc00deff23f185b251621d0d02726ec60"
+    ],
+    "documents/education-abroad-certificate/details": [
+      "bba768e5a9521b1bc786386789f8d04091c010224ac1ff602cbe43a71b327020"
+    ],
+    "documents/education-abroad-certificate/authority": [
+      "caf2eda88c6be43f401f8824939111623c5dbf2e7666592dd157a74c3affe647"
+    ],
+    "documents/court-maintenance-decision/title": [
+      "8d50613b18c6d7981b9a40b29b2505189f8c8009eca1b063b24e81f609361736"
+    ],
+    "documents/court-maintenance-decision/summary": [
+      "eb216404246b270bf389096addde5edf7572cddf0f8b23f16cc2f9f5aa3334c8"
+    ],
+    "documents/court-maintenance-decision/details": [
+      "f170b3bdbcf783790bd45975d352d620b217ab025a8f5d8e77274cb6558b6615"
+    ],
+    "documents/court-maintenance-decision/authority": [
+      "60600c715821e0d468e9fb82f7c97551e41fe54f54b131b743090995e1ec90dd"
+    ],
+    "documents/placement-for-adoption-decision/title": [
+      "d6b149a19c4e6703605de0e5a17e6da7819d6409c7829f4c4bd4d0463fc1811f"
+    ],
+    "documents/placement-for-adoption-decision/summary": [
+      "ea924111e1cdb48445f71a5512ee427fabf3a88b7cddce4d123e236323cc9445"
+    ],
+    "documents/placement-for-adoption-decision/details": [
+      "8a13a83129376577166a4557f05ff247dec60d385e856b9a7585968601bab4bd"
+    ],
+    "documents/placement-for-adoption-decision/authority": [
+      "2f7c3b81e69eee2219b98fffa3d3d8acf603ba30b28b461bb6c43b6ee31b3ff9"
+    ],
+    "documents/permanent-incapacity-evidence/title": [
+      "3fce5caa07e44c47be69af23f3b155d69875b2b7b959206f1fc2e1cea5579087"
+    ],
+    "documents/permanent-incapacity-evidence/summary": [
+      "73b1ce56bdc5e1ddf91fa35d39eceb1bda4185eeb4929461aed863cae61346e6"
+    ],
+    "documents/permanent-incapacity-evidence/details": [
+      "00db99bee0bdfe35b350b77e351450db9df24d8ec3ad920ad7059f72475218ac"
+    ],
+    "documents/permanent-incapacity-evidence/authority": [
+      "8e1ae7442379326e753e35456fcb9675eeae26960f2297b3fc8117c47ad230ff"
+    ],
+    "documents/foreign-coverage-evidence/title": [
+      "6c31f7cc0de40496fdaedc0addbad1af9cde31f2fb4272cce1e37d2b363f22d0"
+    ],
+    "documents/foreign-coverage-evidence/summary": [
+      "c05b036078c5bba97ffee1b87c06df82053c203bc4b6c6c750018b70abd86b2e"
+    ],
+    "documents/foreign-coverage-evidence/details": [
+      "9c4e1c12434acd3797249ef2d58a9d6c037d7f0f3f227d7dbd9a9135628f9d22"
+    ],
+    "documents/foreign-coverage-evidence/authority": [
+      "bd868483ed05ea8db53a948211da579c4d3363e53add8f6ac618a098c43dd91d"
+    ],
+    "documents/mdc-family-insurance-form/title": [
+      "9ed1f1a0970e72637509fbd0ac23d5b8fb5da4b658032bd9f866a6fdebc1e474"
+    ],
+    "documents/mdc-family-insurance-form/summary": [
+      "83a82bdddc812462869877a9b8784e1fe5c343ffd77553b38dc18b94f2c38052"
+    ],
+    "documents/mdc-family-insurance-form/details": [
+      "f9d98be8d7ffc56fdcc7cbc5bdca930072656c7c5304a48d2e68e7edd6c38882"
+    ],
+    "documents/mdc-family-insurance-form/authority": [
+      "6da63cee75bc25566643740d28c36dcf9ceb03d6e37bbc9ac5143aba011bfeda"
+    ],
+    "documents/mdc-enrolment-confirmation/title": [
+      "0485878610754c3af54519b521ef5fc615ae41cd13b07101fa22553395733f07"
+    ],
+    "documents/mdc-enrolment-confirmation/summary": [
+      "13e79a570b03ebe128505c934e859905020bea537bdbb7f96aee8c06f0e22496"
+    ],
+    "documents/mdc-enrolment-confirmation/details": [
+      "394a7b2d6dac91b2e0ed6929f82153e7398747e25006acd50c30755e9514e566"
+    ],
+    "documents/mdc-enrolment-confirmation/authority": [
+      "6da63cee75bc25566643740d28c36dcf9ceb03d6e37bbc9ac5143aba011bfeda"
+    ]
+  },
+  "title": "Zdravstveno zavarovanje družinskega člana",
+  "summary": "Preveri pravico do zavarovanja po družinskem članu, izpolni M-DČ in oddaj prijavo ZZZS.",
+  "steps": {
+    "check-family-eligibility": {
+      "title": "Preveri, koga lahko prijaviš",
+      "summary": "Preveri zavarovalno podlago, družinsko razmerje in kraj prebivanja družinskega člana.",
+      "markdown": "## eligibility | Kdo vloži prijavo?\n\n- Prijavo vloži nosilec zavarovanja.\n- To je oseba, po kateri se lahko družinski član vključi v obvezno zdravstveno zavarovanje.\n- Prijaviš lahko zakonca, zunajzakonskega partnerja, nekdanjega zakonca ali partnerja, ki mu po sodni odločbi plačuješ preživnino, ali otroka.\n- Preveri, ali ima družinski član drugo prednostno zavarovalno podlago, na primer iz zaposlitve.\n\n## eligibility | Kdaj je pomembno prebivališče?\n\n- Za ožjega družinskega člana, ki živi v Sloveniji, ZZZS zahteva stalno prebivališče ali začasno prebivališče, ki velja še najmanj tri mesece.\n- Za širše družinske člane, na primer pastorka ali vnuka, veljajo dodatni pogoji.\n- Pri prijavi v Sloveniji potrebujejo stalno prebivališče v Sloveniji.\n\n## eligibility | Kdaj je otrok lahko zavarovan po staršu?\n\n- Otrok, ki se šola po 18. letu, je lahko zavarovan do konca šolanja.\n- Zavarovanje traja največ do konca šolskega ali študijskega leta, v katerem otrok dopolni 26 let.\n- Posebna podlaga velja za popolno in trajno nezmožnost za delo, nastalo do 18. leta ali konca rednega šolanja.\n- Pri ZZZS preveri podlago, potrebna dokazila in pogoj preživljanja.\n\n## warning | Če družinski član živi v tujini\n\n- Pred oddajo prosi ZZZS, da potrdi podlago za zavarovanje in potrebna dokazila.\n- Navedi državo prebivališča in obstoječe zavarovanje člana.\n- To preveri tudi, če ima član začasno prebivališče v Sloveniji in stalno prebivališče v tujini."
+    },
+    "prepare-family-evidence": {
+      "title": "Pripravi priloge glede na družinsko razmerje",
+      "summary": "Preveri, katera dokazila lahko ZZZS pridobi sam in katere izjave mora podpisati družinski član.",
+      "markdown": "## actions | Izjava o drugi podlagi za zavarovanje\n\n- Izjavo izpolni in podpiše zakonec, zunajzakonski partner ali nekdanji zakonec v ustreznem primeru.\n- Uporabi Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi.\n- Vpiši Ime in priimek ter EMŠO osebe, ki jo prijavljaš.\n- Telefonska številka in Elektronski naslov sta neobvezna.\n- Pri vsakem vprašanju označi DA ali NE.\n- Če obrazec ob odgovoru DA to zahteva, navedi državo ali podlago za pokojnino oziroma zavarovanje.\n- Vpiši Datum in se podpiši v polje Podpis.\n\n## actions | Dokazila o skupnosti, zakonski zvezi ali preživnini\n\n- Za zunajzakonsko skupnost izpolnita Izjava o obstoju zunajzakonske skupnosti.\n- Za oba partnerja vpišita priimek in ime ter datum rojstva.\n- Vpišita Datum in se podpišita vsak v svoje polje.\n- Če zakonska zveza ni vpisana v slovenski matični register, pripravi izpisek iz matičnega registra o sklenjeni zakonski zvezi.\n- Za nekdanjega zakonca priloži sodno odločbo o preživnini.\n\n## actions | Za otroka — rojstvo in šolanje\n\n- Pripravi izpisek iz matičnega registra o rojstvu, če rojstvo ni vpisano v slovenski matični register.\n- Če se otrok po 18. letu šola v tujini, priloži potrdilo za vsako šolsko ali študijsko leto.\n- Če je že zavarovan in dopolni 18 let, predloži potrdilo najpozneje osem dni po rojstnem dnevu.\n- Naslednje potrdilo predloži pred iztekom prejšnjega.\n\n## actions | Za otroka — posvojitev ali nezmožnost za delo\n\n- Za otroka, ki je nameščen v družino z namenom posvojitve, priloži odločbo pristojnega organa.\n- Če prijava temelji na trajni nezmožnosti za delo, pripravi dokazilo o popolni in trajni nezmožnosti ter o tem, kdaj je nastala.\n- Preveri, ali potrebuješ tudi dokazilo o preživljanju otroka.\n\n## warning | Katera dokazila pridobi ZZZS?\n\n- ZZZS po uradni dolžnosti preveri prijavljeno prebivališče in podatke iz slovenskih matičnih evidenc, če so dostopni.\n- Na enak način ZZZS preveri šolanje v Sloveniji, če je podatek dostopen.\n- Pri stalnem prebivališču v tujini vprašaj ZZZS, katero dokazilo o zavarovanju ali nezavarovanju potrebuješ.\n- Za tuje izpiske preveri, kaj ZZZS zahteva, preden plačaš prevod ali overitev.",
+      "conditions": {
+        "family-insurance-other-basis": "Priloži za zakonca, zunajzakonskega partnerja ali nekdanjega zakonca v ustreznem primeru.",
+        "family-insurance-partnership": "Priloži, če prijavljaš zunajzakonskega partnerja.",
+        "marriage-register-extract": "Priloži, če zakonska zveza ni vpisana v slovenski matični register.",
+        "birth-register-extract": "Priloži, če otrokovo rojstvo ni vpisano v slovenski matični register.",
+        "education-abroad-certificate": "Priloži za vsako leto, če se otrok po 18. letu šola v tujini in ostane zavarovan kot družinski član.",
+        "court-maintenance-decision": "Priloži, če prijavljaš nekdanjega zakonca ali partnerja na podlagi sodno določene preživnine.",
+        "placement-for-adoption-decision": "Priloži za otroka, ki je bil nameščen v družino z namenom posvojitve.",
+        "permanent-incapacity-evidence": "Priloži pri prijavi otroka po posebnem pravilu za popolno in trajno nezmožnost za delo.",
+        "foreign-coverage-evidence": "Priloži, če ima član stalno prebivališče v tujini in ZZZS zahteva dokazilo o zavarovanju ali nezavarovanju."
+      }
+    },
+    "complete-mdc-form": {
+      "title": "Izpolni oba dela obrazca M-DČ",
+      "summary": "Izpolni Prijava in Potrdilo o prijavi. Izberi šifre glede na zavarovalno podlago in sorodstvo.",
+      "markdown": "## actions | Kdo izpolni obrazec?\n\n- Prenesi PDF M-DČ in ga pred izpolnjevanjem shrani na računalnik.\n- Nosilec izpolni obe strani, Prijava in Potrdilo o prijavi.\n- Na enem obrazcu lahko prijaviš največ dva družinska člana.\n\n## actions | M-DČ — podatki o nosilcu in članu\n\n- 1 EMŠO, 2 Priimek in 3 Ime se nanašajo na nosilca zavarovanja.\n- Vpiši njegov EMŠO, priimek in ime.\n- 4 EMŠO je enotna matična številka družinskega člana.\n- Pri podlagi 098 ali 109 vpiši datum rojstva v obliki DDMMLLLL, če članu EMŠO še ni dodeljen.\n- 5 Državljanstvo izpolni samo, če član ni slovenski državljan.\n- Vpiši trimestno šifro države iz šifranta SURS ali 999 za osebo brez državljanstva.\n- V 6 Priimek in 7 Ime vpiši priimek in ime člana.\n\n## actions | M-DČ — vrsta in datum prijave\n\n- Pri 8 Vrsta dogodka vpiši šifro 1 za prijavo. Rubriko 9 Vzrok odjave pusti prazno.\n- 10 Datum dogodka je datum začetka zavarovanja.\n- Za novorojenčka vpiši datum rojstva.\n- Če zakonec izpolnjuje pogoje in prehaja iz prejšnjega zavarovanja, navodilo določa prvi dan po prenehanju prejšnjega zavarovanja.\n- Če datum ni jasen, ga preveri pri ZZZS.\n\n## actions | 11 Podlaga za zavarovanje\n\n- Šifra 077 se običajno uporablja za člana, ki živi v Sloveniji in izpolnjuje pogoje.\n- Za BiH, Črno goro, Severno Makedonijo in Srbijo se šifra 098 uporablja v ustreznih primerih po sporazumu.\n- Šifra 109 velja za ustrezne primere v EU, EGP in Švici.\n\n## actions | Primeri za Srbijo in Hrvaško\n\n- Za zakonca iz Srbije, ki živi v Sloveniji in izpolnjuje pogoje, se praviloma uporabi 077.\n- Za zakonca, ki živi v Srbiji, preveri pogoje za 098.\n- Če član živi na Hrvaškem, pri ZZZS preveri, katero šifro uporabiš. Njihovi viri se razlikujejo.\n\n## actions | 12 Sorodstvo / 13 Potrdilo o šolanju do\n\n- Pri 12 Sorodstvo vpiši 1 za zakonca ali partnerja v ustrezni kategoriji oziroma 2 za otroka kot ožjega družinskega člana.\n- Šifra 3 je za starša, 4 pa za otroka kot širšega družinskega člana.\n- Za otroka z invalidnostjo uporabi 5 za ožjega ali 6 za širšega družinskega člana.\n- Pri 098 so dovoljene samo 1, 2 in 5.\n- Rubriko 13 Potrdilo o šolanju do pri običajni prijavi otroka po navodilu ZZZS pusti prazno.\n- Po potrebi priloži potrdilo o šolanju v tujini.\n\n## actions | Stalno prebivališče v tujini\n\n- Za podlago 098 ali 109 izpolni Stalno prebivališče v tujini.\n- V 14 Naselje, ulica, hišna številka vpiši naselje, ulico in hišno številko.\n- V 15 Številka in kraj pošte vpiši poštno številko in kraj.\n- V 16 Država vpiši trimestno šifro države prebivališča.\n- Če imata oba člana isti naslov v tujini, ga vpiši samo pri prvem.\n\n## actions | Kaj izpolniš na koncu?\n\n- V Opombe lahko dodaš pojasnilo.\n- V Datum izpolnitve prijave vpiši datum izpolnitve.\n- Nosilec oba dela podpiše v polju Podpis nosilca zavarovanja.\n- Polji Potrditev prejema prijave in Potrditev vpisa v evidenco izpolni ZZZS.\n- Obrazec vključuje tudi zavarovanje za dolgotrajno oskrbo, kadar so izpolnjeni pogoji.\n- Pri že zavarovanem otroku, ki dopolni 18 let, ZZZS po uradni dolžnosti preveri pogoje in uredi vpis, če so izpolnjeni."
+    },
+    "submit-family-insurance": {
+      "title": "Oddaj prijavo ZZZS",
+      "summary": "Podpisana dela M-DČ in ustrezne priloge oddaj območni enoti ali izpostavi ZZZS.",
+      "markdown": "## deadline | Kdaj oddaš prijavo?\n\n- Prijavo oddaj v osmih dneh od nastanka pogojev za zavarovanje.\n- Novorojenčka prijavi čim prej, najpozneje do starosti 60 dni.\n\n## location | Kako oddaš na papirju?\n\n- Oba dela M-DČ in potrebne priloge oddaj osebno ali po pošti na območni enoti ali izpostavi ZZZS.\n- Nosilec oba dela na papirju lastnoročno podpiše.\n- Družinski član podpiše svojo izjavo, izjavo o zunajzakonski skupnosti pa podpišeta oba partnerja.\n\n## location | Kako oddaš po e-pošti?\n\n- Za oddajo po e-pošti PDF podpiši s kvalificiranim digitalnim podpisom.\n- Vsak podpisnik svoj dokument podpiše s svojim kvalificiranim digitalnim potrdilom.\n- Podpisane datoteke in priloge pošlji na uradni naslov izbrane območne enote ali izpostave.\n- Dodaš lahko telefonsko številko za primer, da ZZZS potrebuje dopolnitev."
+    },
+    "verify-family-insurance": {
+      "title": "Počakaj na potrdilo in preveri zavarovanje",
+      "summary": "Preveri potrdilo in status prijavljenega družinskega člana. Če se okoliščine spremenijo, sporoči spremembo.",
+      "markdown": "## result | Kaj prejmeš po prijavi?\n\n- ZZZS obdrži Prijava, nosilcu pa po pošti vrne potrdilo o urejeni prijavi.\n- Na potrdilu preveri podatke člana in datum vpisa.\n- Na strani Status zavarovanja preveri status s številko ZZZS prijavljenega člana.\n- Če številke ali potrdila še nimaš, se obrni na enoto ZZZS, ki obravnava prijavo.\n\n## fees | Ali je treba plačati prispevek?\n\n- ZZZS zavarovanemu zakoncu ali partnerju praviloma pošlje mesečni plačilni nalog za obvezni zdravstveni prispevek (OZP).\n- Otroci, zavarovani kot družinski člani, so oproščeni OZP.\n- Pri ZZZS preveri, kaj velja zate, in trenutni znesek, če si zavezanec.\n\n## deadline | Kaj storiti ob spremembi okoliščin?\n\n- Nosilec sporoči spremembo ali odjavo ZZZS v osmih dneh od spremembe podatka ali prenehanja pogojev.\n- To velja na primer, če član pridobi prednostno podlago iz zaposlitve ali ne izpolnjuje več pogojev za zavarovanje kot družinski član."
+    }
+  },
+  "documents": {
+    "family-insurance-other-basis": {
+      "title": "Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi",
+      "summary": "Izpolni odgovore o drugih zavarovalnih podlagah in podpiši izjavo.",
+      "details": "Oseba, ki jo prijavljaš, navede druge podlage, tujo pokojnino ali zavarovanje v skladu z vprašanji na obrazcu in izjavo sama podpiše.",
+      "authority": "Oseba, ki jo prijavljaš"
+    },
+    "family-insurance-partnership": {
+      "title": "Izjava o obstoju zunajzakonske skupnosti",
+      "summary": "Vpišita podatke obeh partnerjev in se podpišita vsak v svoje polje.",
+      "details": "Nosilec in partner vpišeta ime, priimek in datum rojstva. Oba podpišeta izjavo o skupnosti.",
+      "authority": "Nosilec zavarovanja in zunajzakonski partner"
+    },
+    "marriage-register-extract": {
+      "title": "Izpisek iz matičnega registra o sklenjeni zakonski zvezi",
+      "summary": "Za izpisek zaprosi pri organu, ki vodi matični register.",
+      "details": "Če je bila zveza sklenjena v tujini, pri ZZZS preveri, ali sprejme tvoj izpisek in ali potrebuješ prevod ali overitev.",
+      "authority": "Pristojni matični organ"
+    },
+    "birth-register-extract": {
+      "title": "Izpisek iz matičnega registra o rojstvu",
+      "summary": "Za izpisek zaprosi pri organu, ki vodi matični register.",
+      "details": "Če se je otrok rodil v tujini, pri ZZZS preveri, ali sprejme tvoj izpisek in ali potrebuješ prevod ali overitev.",
+      "authority": "Pristojni matični organ"
+    },
+    "education-abroad-certificate": {
+      "title": "Potrdilo o šolanju v tujini",
+      "summary": "Od šole ali fakultete zahtevaj potrdilo za ustrezno šolsko ali študijsko leto.",
+      "details": "Uporabi potrdilo za tekoče leto. Če se zavarovanje nadaljuje naslednje leto, predloži novo potrdilo pred iztekom prejšnjega.",
+      "authority": "Šola ali fakulteta v tujini"
+    },
+    "court-maintenance-decision": {
+      "title": "Sodna odločba o preživnini",
+      "summary": "Pripravi odločbo o preživnini, ki jo mora plačevati nosilec zavarovanja.",
+      "details": "Odločba mora potrjevati pravico do preživnine in obveznost nosilca zavarovanja, da jo plačuje.",
+      "authority": "Pristojno sodišče"
+    },
+    "placement-for-adoption-decision": {
+      "title": "Odločba o namestitvi otroka z namenom posvojitve",
+      "summary": "Pripravi odločbo o namestitvi otroka v družino nosilca z namenom posvojitve.",
+      "details": "Predloži odločbo pristojnega organa o namestitvi otroka v zavarovančevo družino z namenom posvojitve.",
+      "authority": "Pristojni organ"
+    },
+    "permanent-incapacity-evidence": {
+      "title": "Dokazilo o popolni in trajni nezmožnosti za delo",
+      "summary": "Pripravi dokazilo o nezmožnosti in začetku nezmožnosti. Pri ZZZS preveri, ali potrebuješ tudi dokazilo o preživljanju.",
+      "details": "Dokazilo mora izkazovati, da je popolna in trajna nezmožnost nastala do 18. leta ali do konca rednega šolanja.",
+      "authority": "Pristojni izdajatelj"
+    },
+    "foreign-coverage-evidence": {
+      "title": "Dokazilo o statusu zavarovanja v tujini",
+      "summary": "Vprašaj ZZZS, katero dokazilo potrebuješ in kdo ga izda.",
+      "details": "Preden pridobiš potrdilo, sporoči ZZZS državo stalnega prebivališča člana in ali je tam zavarovan.",
+      "authority": "Pristojni nosilec zavarovanja"
+    },
+    "mdc-family-insurance-form": {
+      "title": "M-DČ za prijavo družinskega člana",
+      "summary": "Prenesi PDF, izpolni Prijava in Potrdilo o prijavi ter podpiši oba dela.",
+      "details": "Nosilec izpolni in podpiše obe strani. Z enim obrazcem lahko prijavi največ dva družinska člana.",
+      "authority": "ZZZS"
+    },
+    "mdc-enrolment-confirmation": {
+      "title": "Potrdilo o urejeni prijavi družinskega člana",
+      "summary": "Shrani Potrdilo o prijavi, ki ga ZZZS vrne nosilcu po pošti.",
+      "details": "Preveri podatke prijavljenega člana in datum na potrdilu.",
+      "authority": "ZZZS"
+    }
+  }
+}

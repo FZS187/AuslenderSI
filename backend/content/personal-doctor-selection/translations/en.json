@@ -1,0 +1,292 @@
+{
+  "_source": {
+    "title": [
+      "4391f2f81fd614a8f626955daee6af52697a166bbb9491b33afa07aed802cc6d"
+    ],
+    "summary": [
+      "be2fe21c9756c5fd298439df1bdc8949675dd45b687a8e454a189dbbb8e2aab6"
+    ],
+    "steps/check-doctor-eligibility/title": [
+      "8d146c53a75b7d01556a57b820cbb5e473e8da9c5e388ec83b2c58da55bca988"
+    ],
+    "steps/check-doctor-eligibility/summary": [
+      "54f2ba5fa84159e43bdbc4331844e2be1a56fa912f5e92e50d4609321ac7d0ad"
+    ],
+    "steps/check-doctor-eligibility/markdown": [
+      "5ac3dad10ace9b917d1fa0f81fe4df1b0f5f63c1cbda9803bec0677bca32f914",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "8830133ee43095a6bb62f2bdceed3dff141e8d44ba4977d057f8f21918afe1e6",
+      "d8857a92429721f06c4efd63f66b0eb04a358d75275d4cd5188097a9511ca718",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "6c4536663126612136f8947f3bd5822dd76a65006129c3db17685bcece4d3fbb",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "5105b945beab06d460dc7a6137b81518491a105f30296644296c6b1557205ee9",
+      "eacf1ca99e2a7361ae0637942d00f0a320ebbbb24dd7b6b297c81074d484afa9",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "f1c50b81d64ac2487a7760d7443375181a64ccc36f9332ad84d84837f42f8779",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a70ff0eaab59c31cab64c1ef8457dbc9ab4b0b639fd1f603a32c39a1b7e7d1c0",
+      "9c8e0f922f105a8b0c79f9818b05ab4c6168d18660766223f3b301219983bab1"
+    ],
+    "steps/find-available-doctor/title": [
+      "17415e65f7650c161eaa5864416b80fc0adc19da70b3dba2fa4b0a45ab58e0f8"
+    ],
+    "steps/find-available-doctor/summary": [
+      "9df8b3152b4514075f31855c685ac5f0a997a31819320e6d71d810d40c99e696"
+    ],
+    "steps/find-available-doctor/markdown": [
+      "1dc06e3eef7e494d9eb6cbd536846fb5d9c088ac75ca0655352b031e377d2a1d",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "d7d41c818997bfbf499342f34f9379112f477149b5555fc7fc55695add93f899",
+      "875d3a76db06c2259616f75ecc11b62ea63b16d41c03d6bd4b6aab755aacf50e",
+      "af69ff5eb3c1c4c7534f62360d3ea1f636f62562046b3535f3bd6e5b871f720d",
+      "49d355b7a1ea3a9c69ce78348ff6080cabd2aedbdd87752bc898bffddeda418c",
+      "83ff13e66f725b7265c2e7ab4ffcb3e54a52d1a473b4e8c39d15cb491316a94b",
+      "6c76c70ebd6c8ae2a82ce36dd6d8475896d016f7b12d46d217de60c0d1f55e9e",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "173f1404b1358d8b155b9c314cbb05474de59b91e217d33720d518c0b8e4b08e",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "f2d534986bc73a37201e143ee1e69cc7ea35d0da6aa06a08cb353f2ee79d9ee6",
+      "d27c9fa1404cfae14fc5b0bfd0d790e46a711a1100e87c64179bcc6bfd702627",
+      "53a26d474a46223c1385736829a21e5a0de674ee38178a294bfd9349d885ff62",
+      "1c9b5e913becf8a6e5cd45ffc3cbb396f7b4840cfc2abb8d7daab8165e0aab21",
+      "eb550a3e9b41d31c5e5608a688385fe6804afa42e44a0cc2f3f119b804c1cc28",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "8d668c11cc2b447becfa02893e2e13d590266c1a94552d88f5de7cb8e5954838",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "b990e6ecc674d50dd7e82f87ad10c357d92653277d151bd9619a475123da812a",
+      "2c0f475525687d609be014e7e182801c0eb4924a56e6c556c9c0df959263fb8f",
+      "7d59106e388d55169a713d41e66da016751a60e234ee1793c158e0d2671bf112",
+      "987d7f4a1697929d54256ec1cae04e5f3e7d27e391054447ce0701352509fc73"
+    ],
+    "steps/find-available-doctor/conditions/zzzs-doctor-choice-dispute": [
+      "9de22da0283a137acc0b7b4e5c55232da097079de2993f984fd755c9d6ff4543"
+    ],
+    "steps/contact-doctor-practice/title": [
+      "04470bcc95f1e50b84210de6c351268b2a0e429e57fe9eb81108686641b9242e"
+    ],
+    "steps/contact-doctor-practice/summary": [
+      "1dad9f16189d954b2f2bf287ddfa362acc7cf061b9fa13745cad258a23392a83"
+    ],
+    "steps/contact-doctor-practice/markdown": [
+      "4a4e46fd5bde7e8719ae45f9a7409ac1fe1dd41b173814041a4ad3a5c8fd0445",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bdf5f32b0ed84148d1f844182b359ad6fca393828995adc0d3aedb294c5d46b7",
+      "191f2062f0eab18c2d12cb639c9fd6dc2f57b93a468fac7cbb53f009354722eb",
+      "f216899f3a0873576f4d09b521a57a9520f62420b921108c3e88be233110ab76",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "85e33805dd3da9c56198e0d8bbddcf76bd08c58ef8416108e74360b1c69a208e",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "6f91b6ebcb750e0d1898315dc340ce0447fee3b5d7efacbcdab4d60bd50bcdd0",
+      "de2790d1f723c0470b29c81d6cb859f0545fcd1e8b27736ef4224b3e38417d41",
+      "1d1e9d09ee0c8160b8ef53be368dcd01f31a3acb5142314e9aa4bb22184a4439",
+      "f86a8f68fe86031b57a353631d1165fa9a96211c984a2853bd05edd982bd7ba2"
+    ],
+    "steps/sign-doctor-selection/title": [
+      "dc654967642600662abc945b1f13ab70931fc9895cb11006d61bb5d4b4407879"
+    ],
+    "steps/sign-doctor-selection/summary": [
+      "5c8bfdfd4e9e14043a0c86245cac585afaf6e69c969cb4d8d8692b6be03372cd"
+    ],
+    "steps/sign-doctor-selection/markdown": [
+      "fb1d0aa99d5f77f93b3ab4ff6868d5f93ca8ce246d138e655096d5a66152b727",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "46e61d95250563b3340c950df8004ed3f7911f35418044a2d18685df002195ed",
+      "9e4a6a79077f9f5d8f64e15e6a15fa334edcafcb5e7c8ffed6aec020ffa844ff",
+      "3f6c3723705666022b2c5f96ce19252aa3a09e3242f9805221ba33b04ca9a81a",
+      "1887e8310f7b4396f1db40bafca501684b59dca45a382693ca24b1068049c081",
+      "1ac903b97a625849a97dea72b2b3f92ec2141fd69b8dbafcd568de4b06d414ac",
+      "48c070e7c89f7ee326fd5046758a4183f57f54f40f9dfc691946490f42c16b33",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "25276a936c2fa748a54ccf6263ad4c52307870c663bf411835a556cbff2defa5",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "c8ec6438e5f396d0bb00cc0869c002b03414a07a7e69242b40ccd071a8399f9e",
+      "c8038b3c955ac9a12e2316addaabf30983103ae59dfe77d361d9fdb2b20f2982",
+      "cfe923c6eb0eaaab8f93be16fd8fa1ebd6b978a248b77924b48593901fc63ca9",
+      "08769510d752f078d5872b2be0a67f6a6f5c6367e9866fdc3e58afa6312a3717",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "963a10f261f2a265ea7a99428ccc746394e8ec4f7879b7fcb3e7f80bba21b5b1",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "d483672c037a17819ee5a37a23c96722289437e0f542674601bf6943c98b5940",
+      "6182c58c91ec3bbf5e4bec10c5c8957a2fffa56024ac0860720baf38f3619d1d",
+      "82023e5a08407be2dd056507331e452f86354a7e69eaa7e293efc5723ea6215d",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "957c75f8fe9755b10dc4bdc37c6eb7b057de28198804430f84bd9322a767365c",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "d68e5afefd92f3d33ad8ffd109bc6bec51494fbe8b92a2ad027508666231ab2f",
+      "29bab3f93f5a8591c6aeb1425a9c13e8e007f52091a40726d48482656d646e0b",
+      "9354b67fafdafb34c9de72646a0307cd6fde006d6f089e5e11130e1e70df3bac",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "f824502b39ce2a6e7a383fe000a53339ced430ccc72ce7f1cf7de4a4b128d959",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "5ace0d7115673844c3c7e276aa7a9241ccf318cd24fe54c50790867d5fb749af",
+      "baf82ae2028c039c46e83a446897045e94fc40322b4bcd638262a2968f208430",
+      "e2860916701b8feb07b79bbdad29b8b85e1cc74779c2d1b574fefc309c11ae86",
+      "c7ec20b4a241f5b81ce0e923287125766118d7f6006a6911f9405fac75cc6fc7",
+      "17564f91dd6ff518c932d5bbb536ffe8c1d92bbb9428a4f071fdb34058c36545",
+      "8a67f0b77cc5460fb8f8fe5f8fcbda3b9b85ba3eca4a62ded1c9e833080c8527",
+      "5670e0b416efb78c85fe0729955c4ed7d06dbddacfbd4245babf2e8b85b87d8c",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a4e7c2197217479dc54ad8720c4d50c4b639ea1582c3c430c33f2e05ce5a0959",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "c3f2626306f9e8871293e5fcb22bb68ab2cd2697d9c1d3650fb3317bb7f3b3e9",
+      "6047c0ac42a0c85914c23e54fb56f6a59febaa0d407fa7028b5ba15084a54202",
+      "f1d1f779ff4c23016b82cd592471c65db8df0da8b54b968ee65ac141f3b643e6"
+    ],
+    "steps/sign-doctor-selection/conditions/passport": [
+      "c79bf88710005c2978d3b4a969eb174f15e8239145cdbe18b62ab5c129a0e2af"
+    ],
+    "steps/sign-doctor-selection/conditions/national-identity-card": [
+      "6f84fa2a3c3abb42bf40eea03c4f2eca81bf89b03ef2b705714377288eb07a88"
+    ],
+    "steps/verify-doctor-registration/title": [
+      "5ea0e3e2163f53d633bf38549abaaec5cc10a21cecb0060c500b3a641c783247"
+    ],
+    "steps/verify-doctor-registration/summary": [
+      "356fd5979abde83de84804069c74f380416779e5e9e6079cee6e9e42fa815868"
+    ],
+    "steps/verify-doctor-registration/markdown": [
+      "fba22fab71abf6e9340f530f3b1a76879a1da02e2b78127afda1e32f61d09fc5",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "7fc9ab968a1fa86920974249976be18fe84f029c32936f9e144bd11a813520cd",
+      "6b7220be925a4059feee6e20b3b64ccf59486efe1dec1436e43ea41ebe0788cb",
+      "0f959d0ba6deb13fe02d8b63b28ddfac49ab26cd656e69c605bc54a7b60aba0f",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "140316f6b98aa8e9b8e1d28ce14b15cc946afc46266998fab29d743577c17e7f",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "08081a5bda32c37bef5a4e10754f24e005deb5e259c1e784accb2186d0817abe",
+      "2bbbc49b199f6f8ed3db25b46241886652e2cecc33c0969a317896af2832050f",
+      "5bc41e7eebacf363b804bcd516d219946ff02cf791d66327ab2e77d91d858369",
+      "0b84e3f17e2097417609cbc9ff8973ab2d47e7ace04a2e279c2596bcfc12946a",
+      "aeb433a9828584ec723816868e948a7cfc70fffe1a448afb1168269b97d0badd"
+    ],
+    "documents/zzzs-doctor-choice-dispute/title": [
+      "9dab4b1c168e8ce15384cc9842c523139a8024bb215a130bf537730adc4b8afe"
+    ],
+    "documents/zzzs-doctor-choice-dispute/summary": [
+      "38f80837e22dfb90c3b404e5a9cb89f3d7edae4a0e194e4f1b46071ad605fd44"
+    ],
+    "documents/zzzs-doctor-choice-dispute/details": [
+      "96e5d64e7c8883af14618979d96f31196ed10f971ab7031b4225284e35b562a2"
+    ],
+    "documents/zzzs-doctor-choice-dispute/authority": [
+      "be01df00087d4fcaa0ea75459a04ff3264041339da883471a6e75907604aada4"
+    ],
+    "documents/slovenian-health-insurance-card/title": [
+      "bb25d2cb4ff509117d950b552cd267502a089c028483db8a6c26d815904fe163"
+    ],
+    "documents/slovenian-health-insurance-card/summary": [
+      "ced04550ea717dbe3fa2c175b468c97ae59b3e51239f739d55865cc4435aac58"
+    ],
+    "documents/slovenian-health-insurance-card/details": [
+      "5e04a69e2ba27493445e45e0a6058cf94ea46289fa1a928b45b0b15f8f894f12"
+    ],
+    "documents/slovenian-health-insurance-card/authority": [
+      "6da63cee75bc25566643740d28c36dcf9ceb03d6e37bbc9ac5143aba011bfeda"
+    ],
+    "documents/passport/title": [
+      "25ee6fe3181d7e9dc3a46a473eaf038d0c23e8a4f78eb213a2d73bd8e996b9a4"
+    ],
+    "documents/passport/summary": [
+      "6a8d0d22620cd612e4b3ecb1b92ff5d2d29460a0173371d0cab95bd92785d4a7"
+    ],
+    "documents/passport/details": [
+      "ebf47d0f3db3c17387145b2722440840b0750029140185051cf8c86d1e97d4d6"
+    ],
+    "documents/passport/authority": [
+      "d37f60113d90fc825164dd53c62a2b1a8d07853336fbed183774af2ca1b711a7"
+    ],
+    "documents/national-identity-card/title": [
+      "3309410cc2d2b404234d80370ae650a5a77b31a96f69eb46f52dab745b7a47aa"
+    ],
+    "documents/national-identity-card/summary": [
+      "3fc409dcf079edeafdc677a927da4727f20d7ffc2ecb293e0bd95ed118f5b0c9"
+    ],
+    "documents/national-identity-card/details": [
+      "f72814174e815347d0bb8d642a662f25d06188a81405c876b6534146b061cc36"
+    ],
+    "documents/national-identity-card/authority": [
+      "57c0b4764ccec02f071ef6eeb7b823a69c919f032a3fb2d833a11d85f153d9b2"
+    ],
+    "documents/personal-doctor-selection-form/title": [
+      "3a2c59bf147efd88e1991e6afb54aaa9ebc44c79e6d39efc72d5b2fd2889fc0f"
+    ],
+    "documents/personal-doctor-selection-form/summary": [
+      "ab5efc44ace3ad68ff018f8322c1f033ccce4a3772dcbcfb1c634472c517262a"
+    ],
+    "documents/personal-doctor-selection-form/details": [
+      "a1c29cec1a063bd40dbe0ed3e5f60b61cf1534b63c8dc73bd195fbef0cb17ff4"
+    ],
+    "documents/personal-doctor-selection-form/authority": [
+      "5c03bd2ed190f38a9113c6e59c3cfdbd1e51d2bbad90cdbd2a9eeb9d91898dd6"
+    ]
+  },
+  "title": "Choose a personal doctor",
+  "summary": "Check your eligibility, find a practice and sign the declaration there.",
+  "steps": {
+    "check-doctor-eligibility": {
+      "title": "Check whether you can choose a personal doctor",
+      "summary": "Check your health insurance status and whether your coverage lets you choose a personal doctor.",
+      "markdown": "## eligibility | Who can choose a personal doctor?\n\n- If you have active Slovenian compulsory health insurance, for example through employment or as an insured family member, you can choose a personal doctor.\n- If you are insured by an institution in another country, ask ZZZS whether your coverage gives you the right to choose.\n\n## actions | How do you check your insurance?\n\n- Use your ZZZS number from your health insurance card on the Status zavarovanja page.\n- If you have no number or your status does not explain whether you can choose a doctor, call ZZZS on 01 30 77 300.\n\n## warning | If you have a student MedZZ certificate\n\n- Student MedZZ covers emergency care in the public network for students insured in Serbia, Bosnia and Herzegovina, Montenegro or North Macedonia.\n- To choose a personal doctor, check whether you also have a basis of insurance that gives you that right."
+    },
+    "find-available-doctor": {
+      "title": "Find a doctor accepting new patients",
+      "summary": "Use the ZZZS lists to find a suitable doctor or an alternative clinic.",
+      "markdown": "## actions | Which list should you open?\n\n- On the Seznami zdravnikov page, open the Splošni zdravniki list for general and family doctors, paediatricians and school doctors.\n- Dentists and gynaecologists have separate lists.\n- Find a practice near your home.\n- You can choose a doctor at a public health centre or a private doctor with a ZZZS contract.\n- Check whether the practice takes new patients.\n- The lists are updated daily, so confirm current availability with the practice.\n\n## actions | Additional clinics\n\n- If you are insured, over 19 and have no personal general doctor or your doctor is permanently absent, check the Dodatne ambulante družinske medicine list.\n- You sign the same form at the clinic and leave the individual doctor's fields blank.\n- A change in the law extended the additional family medicine clinics until 31 December 2028.\n- From 1 January 2027, additional paediatric clinics are available to insured people under 19 without a chosen paediatrician.\n- Check availability in your area.\n\n## warning | What if the doctor turns you down?\n\n- If a doctor refuses you despite ZZZS records showing they are taking new patients, ask for an explanation.\n- At a public health centre, first contact its management.\n- For a dispute about your right to choose a doctor, contact the competent ZZZS regional unit or branch in writing.\n- ZZZS charges no administrative fee for deciding the dispute.",
+      "conditions": {
+        "zzzs-doctor-choice-dispute": "Submit only if there is a dispute about your right to choose a doctor and you are seeking a ZZZS decision."
+      }
+    },
+    "contact-doctor-practice": {
+      "title": "Contact the practice to arrange registration",
+      "summary": "Ask whether they are taking new patients, when you can visit and what to bring.",
+      "markdown": "## actions | Example email in Slovenian\n\n- Add your name and send the message to the practice if you prefer to get in touch by email first.\n- Zadeva – Izbira osebnega zdravnika\n- Spoštovani, v Sloveniji imam obvezno zdravstveno zavarovanje. Ali sprejemate nove paciente? Kdaj lahko pridem podpisat izjavo o izbiri osebnega zdravnika in kaj naj prinesem? Hvala, [ime in priimek]\n\n## actions | Example phone call in Slovenian\n\n- You can use this example when you call.\n- Ti – Dober dan, zanima me, ali še sprejemate nove paciente. Želim si izbrati osebnega zdravnika.\n- Ambulanta – Da, še sprejemamo. Ali želite termin za podpis izjave?\n- Ti – Da, prosim. Katere dokumente naj prinesem?"
+    },
+    "sign-doctor-selection": {
+      "title": "Sign the declaration at the practice",
+      "summary": "Bring your health insurance card. For identification, bring a valid passport. If you are an EU citizen, ask whether you can show a valid EU national identity card.",
+      "markdown": "## actions | What do you bring to the practice?\n\n- Bring your Kartica zdravstvenega zavarovanja.\n- If you are waiting for the card, ask whether you can use the temporary ZZZS certificate that replaces it.\n- If the practice asks for identification, bring a valid passport.\n- If you are an EU citizen, ask whether they accept a valid EU national identity card as an alternative to a passport.\n- For a child under 15, a parent or guardian makes the choice.\n- Ask the practice what to bring if making the choice for a child or another person.\n\n## actions | IOZ-V5 — provider and insured person\n\n- ŠTEVILKA IZVAJALCA and naziv izvajalca are the provider's official number and name. The practice enters them.\n- Številka zavarovane osebe is the nine-digit ZZZS number.\n- Also check datum roj. (date of birth), priimek (surname) and ime (given name).\n- The practice retrieves these from its records.\n\n## actions | IOZ-V5 — who is the doctor for?\n\n- Under IZJAVLJAM, DA JE, select 01 MOJ ZDRAVNIK if choosing for yourself.\n- Select 02 ZDRAVNIK MOJEGA OTROKA for your child.\n- Select 03 ZDRAVNIK DRUGE OSEBE if acting as someone else’s authorised representative.\n\n## actions | IOZ-V5 — doctor details\n\n- Priimek zdravnika and ime zdravnika identify the chosen doctor.\n- Staff enter the official codes in številka zdravnika and šifra zdravstvene dejavnosti zdravnika.\n- For an additional family medicine clinic, the individual doctor's fields stay blank.\n\n## actions | IOZ-V5 — reason for changing and signature\n\n- RAZLOG ZAMENJAVE applies when changing doctors before one year has passed.\n- For a move, select 01 PRESELITEV ZAVAROVANCA.\n- For loss of trust, select 02 NEZAUPANJE ZAVAROVANCA.\n- For a doctor’s absence, select 03 ODSOTNOST ZDRAVNIKA.\n- For another reason, select 04 DRUGO.\n- Staff enter kraj (place) and datum (date).\n- The insured or authorised person signs by hand in the podpis zavarovane oziroma pooblaščene osebe field.\n\n## result | Who completes the registration?\n\n- Practice staff provide and fill in the form.\n- Use the PDF as a reference.\n- The practice retains the signed declaration and records the choice in the ZZZS system on the same day or, in exceptional cases, within seven days.",
+      "conditions": {
+        "passport": "If the practice asks for identification, bring a valid passport. EU citizens can ask whether the practice accepts a valid EU national identity card as an alternative.",
+        "national-identity-card": "Bring a valid EU national identity card as an alternative to a passport if you are an EU citizen and the practice accepts it."
+      }
+    },
+    "verify-doctor-registration": {
+      "title": "Check that your choice is on record",
+      "summary": "Check your doctor's name in zVEM or ask the practice to confirm your registration.",
+      "markdown": "## result | How do you check your choice?\n\n- Sign in to zVEM and check your chosen doctor's details.\n- If you cannot access zVEM or the record is missing, contact the practice that received your declaration.\n- Once the choice is recorded in the ZZZS system, the practice has completed the process.\n\n## actions | How do you change doctors later?\n\n- Sign a new declaration at the new practice.\n- If you have been with the previous practice for less than one year, give a reason.\n- After one year you do not have to give a reason.\n- When the new choice is recorded, your previous choice in the same area of care ends automatically.\n- The previous practice sends your medical records to the new one."
+    }
+  },
+  "documents": {
+    "zzzs-doctor-choice-dispute": {
+      "title": "Written request to ZZZS in case of a dispute",
+      "summary": "For a dispute about the right to choose, submit a written request to the competent ZZZS regional unit or branch.",
+      "details": "Describe the dispute and ask the ZZZS unit how to submit the request and any supporting documents.",
+      "authority": "Applicant"
+    },
+    "slovenian-health-insurance-card": {
+      "title": "Slovenian health insurance card",
+      "summary": "Bring the card showing your ZZZS number.",
+      "details": "If you are awaiting your card, ask about the temporary ZZZS replacement certificate.",
+      "authority": "ZZZS"
+    },
+    "passport": {
+      "title": "Valid passport",
+      "summary": "Prepare a valid passport.",
+      "details": "If you need a new passport, contact the competent authority in your country. Check the instructions for this step for submission details and any special validity requirements.",
+      "authority": "The authority in your country responsible for issuing passports"
+    },
+    "national-identity-card": {
+      "title": "Identity card",
+      "summary": "You can use an identity card to prove your identity.",
+      "details": "The competent authority of the country issuing your identity card is responsible for issuing it.",
+      "authority": "The authority in your country responsible for issuing identity cards"
+    },
+    "personal-doctor-selection-form": {
+      "title": "Declaration of choice of personal doctor (IOZ-V5)",
+      "summary": "Check the details and sign the declaration prepared by the practice.",
+      "details": "Review the official PDF in advance. Practice staff fill in the declaration and retain the signed form.",
+      "authority": "Chosen practice"
+    }
+  }
+}

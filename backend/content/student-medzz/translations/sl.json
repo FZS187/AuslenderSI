@@ -1,0 +1,619 @@
+{
+  "_source": {
+    "title": [
+      "6a96cafcd06243a64bab922c16e7dd3be002798b250caa082a047c441147e990"
+    ],
+    "summary": [
+      "21b0723329d4c0b22d1aeebe724f810183fded80d690561c52507811456040fb"
+    ],
+    "steps/check-medzz-eligibility/title": [
+      "b53fc4e32dddb8afad53c47c2c4ea533e65b3cea0c30caba5f7b388078f230ae"
+    ],
+    "steps/check-medzz-eligibility/summary": [
+      "b98ec329c0491b56708ef0de3a957cfce5719d7b2bdb84c825b33e439266474e"
+    ],
+    "steps/check-medzz-eligibility/markdown": [
+      "a2efaa2e7d107abd34ad15149ab40f131cc7f45140fec20fa5f2216020963db6",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "cbc63e09712fda8d4dfe03d4665374aacc967fc28cb4410a11c68c9ab2f992f9",
+      "394b387094d496746c806df07e29d7b0861b2195ae4f27add5db7bfed7c94a41",
+      "57bceacf6beb39cbb041942b99904dffe0fa5283a393bbd7fb36a508eb76cdbe",
+      "ae0172db8dd3b500557541a00738c34680f04bfe72d201a1dd9b1705d164e22c",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "c6b8411366f3e075e24ba916cd5620e57711034b49ac17e12b581cc21b19b000",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "114916df99fd8b1e97d7a68d52820fdb315773eccba85284b1ad11bf40dbc4b1",
+      "01423c863ee50f0fe86804eafd0cc31a725ffabbf4fffb173687984a30314a96",
+      "b2c9d09ff479826971ed4b526c4552373718073dc78b4e4581acd94a5272001e",
+      "3a5ca0cd7e6424d6452d0cbbfb7809950a5e9408aef6c3a911faef19487e70d8",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a4a6ebd3f612e9a8a8bbb2927c97c07a1a2bc8d89b18bc05403baff72e9d97b6",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "440723b5f7c8f79b66f71efb1946c2acc5b12875351b044b34f02f503eb8b2f7"
+    ],
+    "steps/prepare-medzz-documents/title": [
+      "ad6dff37e8ddce81b762d0dbbb12ee67b91cdb3d32331e54e0201ca2d4bac7b3"
+    ],
+    "steps/prepare-medzz-documents/summary": [
+      "209293d856ff39f1f5ede386cc8dbbbee465e954739eacdcc57e06afd1fefb70"
+    ],
+    "steps/prepare-medzz-documents/markdown": [
+      "72c792061514b5febd76a814be7bacd15d7a7894c0a60bd60fac3382642a3e2f",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "c3203e2114b07d3f3d95482aacbf7a191288e33549a2e80e12e502c32876b9ef",
+      "f7ed56297903a8d4bf4750c274f29bcf1ebb15aabc278325871b75a00f1cb294",
+      "df367a897e73e2597caef04ed15b5e821183a89505efdad9764603f5f4a7c888",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "9f7aade82b9bbdf7683fe3e663b8a705da7eed5e5c52723bed5f7a575281a00d",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "cb31e5633bc04c37606ce2475add1d515d0c76d65345be936d4f078bec3fefaf",
+      "a87f11bb5a453ff0515a9ea88932455f8b0decba04b11342f8dba1f345c95488",
+      "11d9ff995ca4f22eb7f7dd3e3d7fb5d7a3c2bb69b7d98d3a91ec2ce929cc7d1e",
+      "d23ad0dc0b4abd01c0cf6f3c1c88dbcc12d46f6b3654c7be0223607327ae1762",
+      "96fd0dfb71952bba7fc4550456234734e46a6c9a9f588d6929ceecc5b65f09d3",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ba2b811d42c7b9feac46b6c8096c966b0e115a3ed73a30473d0abfe9a05a6274",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "6f73e0a29ca2ccbd8eae0fc4e84d541675faf835dec9cabbdb836c708e70b74b",
+      "37c6d67398d7a99144e7bb5c22d8ba96224b7972353ef068d431dd492bac37b4",
+      "82f0da910f7280bf4ba30eb4744be153719745b26fcc67963b648fcdb2545ac9",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "3da87657c2be16a1b20bdd099fab6e8723741d0467586df44c9d2aac18231406",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "33a4703460b0e7aa1ab382e73f0d867510245f3dba01abde149f18ed244c5e96",
+      "2fd0bcbf00c3e7f6cf976baaa96377ebcd8f49a7848fb7d6acf3a965dce38d55",
+      "87a6a380124c2c5353a2f9a2791059ec30bbb13990c80bed6b5df5d02f3b19c3",
+      "52e2a075357ae1d5f7098f4f5707b70676a332d0dd4b4773daef1b39dca705e5",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "77be1095fa48fa15a839e7a0107625d46bf9c2f8a167e8cc7d2371a3332925d0",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "e20e5011d8f7ebab1c935673cb78ed58a71b1561e7e9f6bf37337a8f5dca6d6a",
+      "a0a993a00802e6520453f3bcacf3e31e4abc6db5145d8372648a411dd85b4289",
+      "1aa101cd6ef155b0be8a22d85685bfbc5b5772096a36ecf74e5bd74fdcca6255",
+      "2fe01ef7b0bf994ae695b6cc84244bdfe9fddedce9c666209419e9c87056c74b",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "d47fe521f6a9c738c780ba9cad563535f79c3a8381e3adab7d1f2e1386d4cc4d",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "8e07dc013b11c370ec14cab5785a917e8803764c2ac0f8418028937d5206f13f",
+      "36ddd4bef1d0014314e967d8486c10e304ffe1bf85945c8186137237d7b7da1d",
+      "241e13851708fe08a6363e290cc8fb9ddf270c56c525fc3a0fe018a344f01872",
+      "040f30e94d2bbdd0e097c853e0b0b12b158e73d3800aca44a0183be6ae8c74bd",
+      "05d9061204a7a8a8801e3370b78cb29f7b09578d01d9e7166fde1c6692d58f98",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "8622dedae28b81000fcb11fa6d5f9d1ce367c00c902875fc44cc16796b8d49bf",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "d1e548557fe66b015043607e1ac1d7942d35d6ce6386f8d6b90ff0d59e6978fd",
+      "b690b93dee4563a294b31fdd36d4710e7433b7fd5767f4afcd32e96bb50ef4d3",
+      "e77571fe5a7d1bfd8ed1921eda9089eeb568d482fd5be681a99488a7f68b42dc",
+      "315034404efcab65bfbafacfeaf51443b6a2514e484be4014cc52af55f7c67a6",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "0db91f7507927824ceae243d43ddc0c4616850f88a88dfeb3ffc515574c7b5f3",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "711f892797db60aaa0112fea972e5dbabceffe58e22e76262290511e195742e9",
+      "a49056aabc5fa831496ea699e24d32a416c68d6b72219bc916512885dc745e58",
+      "cb44ffa548d69805f8aead6649d87f9f01ce115045fd015f643e46609f4db935",
+      "68d2640ffc0ef6c1835d43dd15b2b07913c990f4c56351bf36b15e2fae77f798",
+      "95bcba0d7619056a54680b2df3bc84f21c06db98f6a6361230c94f5e6ff08138",
+      "36dc15098f8c680b38eaaca70216fe6bf7ddc2e8632b6f32af4ad7208420e236",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "9ccc7b29fb697e71686fcf1534bea816c82ec1a6ccee2648cc4a321115dceb83",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "e61885e94364799e2229ff3082aff5dbe99cc7e790106f7994ee743e765b1c92",
+      "b1bf3c8bf9fcd11cbeecad789ba350f1fbfa9664f9c88bf968a2694dfebe76e5",
+      "7f720c8c8d172f4efba918fa73012071bba8a8a97c69eada1eee09d56eda15d6",
+      "039164c4f6f2c1f675886ca5660c329c66cd76990ed049c6dfdf054479eed39f",
+      "1e180c3f2917a89516e6ccfa69a586707b5a2a99f9e053f889da5a5822add4c1",
+      "bc7fe7f77f984554167b11e842f496cde0644909f89f36f29baafeed15f4b956",
+      "71f7a13465849928395c8da6ea630bb3321a10d50f7a8b7cb23d993a65bf56c2",
+      "40942521479a295179474182cdcd28b97b681c57ab78946e67a8da26104ba728"
+    ],
+    "steps/prepare-medzz-documents/conditions/rfzo-health-insurance-card": [
+      "277c4a5fdbf23b24214a5127f13c5afbd1ab36f15944d0476d1eb30421fb85d9"
+    ],
+    "steps/prepare-medzz-documents/conditions/rfzo-medzz-medical-report": [
+      "277c4a5fdbf23b24214a5127f13c5afbd1ab36f15944d0476d1eb30421fb85d9"
+    ],
+    "steps/prepare-medzz-documents/conditions/rfzo-medzz-dental-report": [
+      "ab9775cedecc0c588fae06995be0b2e0cc2e73fd88b01f7075448c5992b26081"
+    ],
+    "steps/prepare-medzz-documents/conditions/hnzk-bilateral-certificate-request": [
+      "34c8016031405b63755215c4eb6c34be0a05387c39ecade120314c6d7de7ab15"
+    ],
+    "steps/prepare-medzz-documents/conditions/medzz-bih-medical-assessment": [
+      "ead3983949b56a735c7ee8328d76bc5e1b47481d209b422aa22d9b9c84b118c0"
+    ],
+    "steps/prepare-medzz-documents/conditions/medzz-student-exchange-evidence": [
+      "56ccd5a4d58cfe92da39069aa13c62474dfe9b52ffe191f3a595900fb1600406"
+    ],
+    "steps/prepare-medzz-documents/conditions/medzz-local-fund-request": [
+      "68651e7822a6f5f2ac3e72a19ec60a624b6d4f5b1fe9b591cba932f8da79bc6b"
+    ],
+    "steps/prepare-medzz-documents/conditions/medzz-mne-medical-certificate": [
+      "058abc6f9ad1e198068695e2b4e6a52d64439e9d24f426a715e6baced1d53696"
+    ],
+    "steps/prepare-medzz-documents/conditions/medzz-mk-pp1": [
+      "3a9f71d2179d966c3b3aabc137553ac7ade40eddb880debc69109a20c64bb6c3"
+    ],
+    "steps/prepare-medzz-documents/conditions/medzz-mk-medical-certificate": [
+      "9727d2d9da0bfed64ba7a415bf297e0e2e43e5daac7a9d344d0d3cdd3a3c894b"
+    ],
+    "steps/prepare-medzz-documents/conditions/medzz-mk-commission-opinion": [
+      "4dfe324dee6d3f5d141758d5a3523cd91f589f55924430a199abb05daca6f4c6"
+    ],
+    "steps/collect-bilateral-form/title": [
+      "b910e332a3433530c12b722736fbb5e188b53d373ee1d93714362e79f1d68301"
+    ],
+    "steps/collect-bilateral-form/summary": [
+      "defef1f10b139b385964a05fe5631260a391b66edf75c8371e71630eb1594526"
+    ],
+    "steps/collect-bilateral-form/markdown": [
+      "b126f7f139f3e350d76b62d91a6b14ea832d29c84f4ab588dc9d9287297ec60e",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "976deb4a7194cd8a723cde9a550bb9dfd0add0fd5a7d01b49ad6b167012cdf98",
+      "85f3463d4dac9932f49a3ace738bafcb9aab8575de866fb041393744d35af7f0",
+      "6cb4d0cf9c1a12d2ef961b92ea9c89e7f688cea47cfd2a97baa07bb53287fbac",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "cffe5cd34501c07002739beb9d235b3ab2454e721246c6d2349d75ae60391247",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "35f198cf276798e48863adea0bfb20d28c463d76e46bb2905e7c5210d638e0e1",
+      "b939abcef9a10cac98dbfc467a3dbb8462f075f6dc17da2225c8aefc33c7ce02",
+      "db121b85910ccb20765d8cf8157e2b80f6129780694dd5a731450da4d7c8f034",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "52dbd1775bc4bf88d5846ea80a88674324d0703ac1fbfbc71b3080878e56ad28",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "d382ee6aaa789004b4c936ba265988ce47f4a210d9f210aca73f6e0066535941",
+      "e0a037567a9981c4fa5086d5dde96e574a07456ebbe6efc27bb1a18397b01a00"
+    ],
+    "steps/submit-medzz-to-zzzs/title": [
+      "c3d212cc79780ed485a3bfb0537d9e750b7c168ae9fe3ab01407759833fa949e"
+    ],
+    "steps/submit-medzz-to-zzzs/summary": [
+      "dad4fdd84516c8e87101d25e62dd2b55d45e843513f098c0aba8909d41eb11cd"
+    ],
+    "steps/submit-medzz-to-zzzs/markdown": [
+      "f1f364f949d86bf29c3afb8a821d4597b335e31e1a75711ddef7ec98ce22e488",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "4295d5192083b65b69d181e33176c9864fd7357faeaf5c432cd0d3f6a8258dad",
+      "5a8b31929a16b2561db0b14eacbfc4799c2e36a71332cb36b1b47aea3d6c17b1",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "8cc7b84525e2f694781ec8719eb9f05f64532346a51b3d070b26763ed27fc45a",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "5f25a28736bf7619cc7f6e197e1b0c0e83f58b40c47d9138ce44219400e54f3a",
+      "92f61388df1a73625a907aceaf9024814d85bb67a9932b399d10cb2534823189",
+      "af26daae3acef66d452ed47efe7a0b2c4eb27a6b5f549ea808dbc88af15758b4",
+      "01e2c2f6a6bd3c350ac4b2b9a8a4a59819b95443ef7f640989e8fb4f3199e697",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "460db9035335899047ee9a60ee0ac2641e3103d031b11f5970ee3cad6871660f",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "637162e7b324a7253cfe128b5ac7cf54e28846e2cada28caf001066a6fb22c38",
+      "3a8ac960c955c76dfb824351a2d2ca253436d011f004ba39c8ad62f216dcca00",
+      "ebf3b8c177d4cf2c90dc082aefe494b8b41f9073ff13c7eb8dc7b6c4171c1b9c",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "93d46b6cf4d1891f2616576e05a7ec6a4120c93decb5ad1faabfcfe3c9d5b428",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "f71fd26ba6d1b9726b9e827fadc734a9dc44c4ea15cf4359a9815857fe17e0e8",
+      "f68263baa1cc14ca511e55f8211fccaa56cc6d68209924e6833f70a16d7bb1c6",
+      "ff046e8ceacf860337c301fb6774bdc020b085077fdf4055ea8046631ca94572"
+    ],
+    "steps/submit-medzz-to-zzzs/conditions/srb-si-03": [
+      "6e67a170197c4d6b595488c6782e950c4761d11756836081d65627686321eb5f"
+    ],
+    "steps/submit-medzz-to-zzzs/conditions/bih-si-3": [
+      "2505d622ecb94d0093c2af2f92977b18a8dcc558aa7abfed9edcf9aa0720d381"
+    ],
+    "steps/submit-medzz-to-zzzs/conditions/mne-si-03": [
+      "75c0e99bf13f49dfee4559072be5d8e7b04bd1548b904b69a106318300c1e6ec"
+    ],
+    "steps/submit-medzz-to-zzzs/conditions/rm-si-3": [
+      "b52fb7159cf0f4eacf5e9961698609dbd680b43938269be2d8ffea4fa9e99653"
+    ],
+    "steps/use-and-renew-medzz/title": [
+      "66bd01159d0812545d47ed0647ddf4fc4a13b4e8a41b7be44587b07fab45407f"
+    ],
+    "steps/use-and-renew-medzz/summary": [
+      "c01d0e75926b4bfdd5771588d4f6b77921ffa5da8eb10cac05b4c76c22c4745b"
+    ],
+    "steps/use-and-renew-medzz/markdown": [
+      "bd9f588e6b04283f4932506d2ad18a6aa741006970bb8bb72b2404381f64de7e",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "f1141d64619b7274f261b244b1c897bed9f114f3866b61f03987190ca88a229d",
+      "3d266a2f19e10068e0b487f1cfd948fc29cbba0e01252b417cd404f6eaae1458",
+      "f2b7bae7e1fea0e0e4cd0feb1ef4e817d7c98ce9e8fecc612d367211a324847c",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "47262cc5e342c8cddf026215c22ce972edce3c6cf8816538b674f5078133f08f",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "0a0d760ff7a925f97902effd7e94981a395beca498645e413e94274abec4ac8c",
+      "1ff68732c02db29a59caf4c81aecb3f39ba70bfcd94928ac414de381dd2fb96e",
+      "c1d1fef2c7ffbc4c4d91fddd5b7543d20a522d86f3c95e936002820900074e3f",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bcef88aa5e3d2aab70b0e4e169e75752811c688e68dba77bb461ccb294a8f505",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "e35534d8e7ac37fb3b6c4c85739e5e8f1b9f1b9ddaaa53b84a882e8d6fc45767",
+      "544aa9fdbf29a747c7840cc238a4b0519b19d6d4ba0c184f923b8cd95d6690e5",
+      "0098033de259e768c2a745435f1435ff6ab08c241e0e5f59992e54b83618172b",
+      "28ac378dbcb3ad018ed2967a53ab2fa9a77205c6af38657fd6ca5c168ef696d2",
+      "b2c40271ffed4921a511fc29a098341fae2e136a7677ad445775153f92dd3869",
+      "e361e05818f8436e5cebdf72021f7cf92c26cb4316097ad9fbc0ad4376084b13",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "b487efcb7543e90b2a7286ebb59fcd2cc5cd43d0dfed87729cd36d3324fea93f",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "058f732dac7c310a2ac8e4614963370eac9e60a366a484a031bd19c8b8c0acaf",
+      "0930bb94cf3a39f57cf26e233bfe79ded40d176ca11ecce6b9e28b15cf53938b",
+      "d8340cacb0de58adf7fb0fe3b3acda52184d3ed92bc35c5cbf52bb2c6dd34980"
+    ],
+    "documents/study-admission/title": [
+      "7d5249f6c429f7f5e2fb9652141e6dad1b80c591f172f81494810a8571fa8aec"
+    ],
+    "documents/study-admission/summary": [
+      "49eb54f4229696c5c50f5cbfa74c5fe06ede15fd8086f1ecdc9bc9560ce9aa9a"
+    ],
+    "documents/study-admission/details": [
+      "f767cd3b702b8db43cc996706a1f02a890e134f80750a68c82aadb00491f5540"
+    ],
+    "documents/study-admission/authority": [
+      "3a9edfa7dc8da3d76b1d627ff727ecaca545ab0bd21f2794fdac4ccf8431a16b"
+    ],
+    "documents/rfzo-health-insurance-card/title": [
+      "7ae6b47ed070cd7c09c1ef027d5627b1bde7e821aafa2855e66cdcb3449651b9"
+    ],
+    "documents/rfzo-health-insurance-card/summary": [
+      "a27d797533844a91995a247caec3254a9d65094a9d49b138969ac68398b37b48"
+    ],
+    "documents/rfzo-health-insurance-card/details": [
+      "82f730dc3e92d5f9ce70f23484833f0d81cae9d62408252f56300967b54d0558"
+    ],
+    "documents/rfzo-health-insurance-card/authority": [
+      "04cc6fd45f434dace52f18257a5fd0e43fd828cad2c283f4be3fc611ad53bdd4"
+    ],
+    "documents/rfzo-medzz-medical-report/title": [
+      "e1ad76411b7601de73af1d99d7d058b81b601c2c5a66867e142bf0307cf6dad2"
+    ],
+    "documents/rfzo-medzz-medical-report/summary": [
+      "c61836feabfda59953d3c8a9686466691afff31192bf4d2b753d2709488eb684"
+    ],
+    "documents/rfzo-medzz-medical-report/details": [
+      "b88af015509d405949cde05313d8fa530b371012bf3957630025a533d0bf2b35"
+    ],
+    "documents/rfzo-medzz-medical-report/authority": [
+      "087c67deaf41aaf04c4438060e552a3a4e49ae8e0235e6d8de6cf22d9ac05e14"
+    ],
+    "documents/rfzo-medzz-dental-report/title": [
+      "e2eb10f89f3104f2ad86838b086c53f38b5d44e4c8b92506c6a630c1b9650831"
+    ],
+    "documents/rfzo-medzz-dental-report/summary": [
+      "4fda9be1a39360c1d4c0219527c5cb93c877b8eec12b9fd4adc2a65b387719b7"
+    ],
+    "documents/rfzo-medzz-dental-report/details": [
+      "50ae3453d5a86342cd00f85d64fc07ae8e691f18ef24e9072e6f025441863426"
+    ],
+    "documents/rfzo-medzz-dental-report/authority": [
+      "88ed39d8c99dcc655f71c510bfe2883bb019f2cec8ec5d6d5433240911d66ebd"
+    ],
+    "documents/hnzk-bilateral-certificate-request/title": [
+      "5c807ff7797523f63cc3e0d882b213593e73899a24772c4d345296e729b7630e"
+    ],
+    "documents/hnzk-bilateral-certificate-request/summary": [
+      "3dd896b4957460fcaeeadde1b22a4a07df36a96fcdfcb92acfb026b314a9856a"
+    ],
+    "documents/hnzk-bilateral-certificate-request/details": [
+      "db11987af5196e9578a526dc9dde93b905c1b4894b8a9d9c2d5f5426137f3f80"
+    ],
+    "documents/hnzk-bilateral-certificate-request/authority": [
+      "471c35d08c1295cd42db0b55e0f51aef5c60571a24bc87cc170f6e2d07fb9c31"
+    ],
+    "documents/medzz-bih-medical-assessment/title": [
+      "509227af5d4a3f6f448dec9f207921cc1aafa2c569bc841a01461f409fceea1e"
+    ],
+    "documents/medzz-bih-medical-assessment/summary": [
+      "d41639679d0b510b766ea8c0e4e566f67ef80534654c9aea625b28707f71e5d0"
+    ],
+    "documents/medzz-bih-medical-assessment/details": [
+      "a4d3014ab8590ca44decf2ae319c751f3149243c4f9244609a71c578086ea80c"
+    ],
+    "documents/medzz-bih-medical-assessment/authority": [
+      "594a2e2fd08c83d7e7b0ab43cbc5ee4988d30cf65d660c711cc58447b16cc47c"
+    ],
+    "documents/medzz-student-exchange-evidence/title": [
+      "34c84711c54cc2f45626e23c550969e9e008b7509a7c9e2fc4c5b695226305cc"
+    ],
+    "documents/medzz-student-exchange-evidence/summary": [
+      "9a703ded46e95c1f8f06464ff41ea7bf06ecefe850a4d7d406d4da7844b8df55"
+    ],
+    "documents/medzz-student-exchange-evidence/details": [
+      "992637ab4b531a4f57d64c206e3133551fdf9ad2233a3a950711fb4791c227f1"
+    ],
+    "documents/medzz-student-exchange-evidence/authority": [
+      "c27eb188e49addd790c9b4c2d97202b862fcda488dcd8be21308327e689784af"
+    ],
+    "documents/medzz-local-fund-request/title": [
+      "00af987efa6b34183e356e1ba68de811ee22f39e7b94cf26b476186db324b70b"
+    ],
+    "documents/medzz-local-fund-request/summary": [
+      "5230184e65817c66a476d7e1d9b1712c6b55ac8d729e018b50288a47392761ce"
+    ],
+    "documents/medzz-local-fund-request/details": [
+      "e41613ddff150ed9596c592e89568fa17189e5831b7878904e9ff93b83ceb319"
+    ],
+    "documents/medzz-local-fund-request/authority": [
+      "7b0f89a466bed5fe7ac7dc47d2a4c99121ffa54862f7c8439cb6a3e2fd2df55e"
+    ],
+    "documents/medzz-mne-medical-certificate/title": [
+      "9c986155ffea5819c11231466f70050cf9d07400ce76f361890a583023da64dd"
+    ],
+    "documents/medzz-mne-medical-certificate/summary": [
+      "88248b2183e1e2e9ad1c1d52767d3ea32ad733eda6eddd9ad80f0058aabc5f5e"
+    ],
+    "documents/medzz-mne-medical-certificate/details": [
+      "aad17f5d5bdeb05495f2d7daf8de2b6d1e3b859c53cc4ab93542d5d0ac21bafd"
+    ],
+    "documents/medzz-mne-medical-certificate/authority": [
+      "bf99563627ecc9a61a516566382c26f6fb8ea10b3cb34775466445811f1b829f"
+    ],
+    "documents/medzz-mk-pp1/title": [
+      "5ec503c9cf10560fb8cf9259dcaa1e9e754f1d5e3943005ee3f561dd54888fd5"
+    ],
+    "documents/medzz-mk-pp1/summary": [
+      "0d81227a92f0173701115a34e4fd59832391454cda56e866f8cceef43012507b"
+    ],
+    "documents/medzz-mk-pp1/details": [
+      "f340d1cc4e2b05c35286f69b88f36ded3993748ed819b767fd581653afb17b96"
+    ],
+    "documents/medzz-mk-pp1/authority": [
+      "a71a90f79b9e345374c1dad550d0e637a6d2d4e364b1d8441d92aeeb25ce0942"
+    ],
+    "documents/medzz-mk-medical-certificate/title": [
+      "b42e3bb424c6c32019b9e5a0f700a7e7aa73c59af1fe85da59527a89da0c93a6"
+    ],
+    "documents/medzz-mk-medical-certificate/summary": [
+      "5ea41037cc8d796839d587c489dcc5de71d40ddf18c47aea7c62cf10ce1e9d62"
+    ],
+    "documents/medzz-mk-medical-certificate/details": [
+      "c6387aa1ca68b9d92b840fc603fbfd2df41e05d1fae58b9491e6daa4f608f578"
+    ],
+    "documents/medzz-mk-medical-certificate/authority": [
+      "78fdb29bd9a64e330baa098b6e50b9cc420e9c04e7e26c5cca2bc439096c8afb"
+    ],
+    "documents/medzz-mk-commission-opinion/title": [
+      "48e09321c8716340cfb9ec601483815ac3370dbf753fda97c2eb00af22ec2d84"
+    ],
+    "documents/medzz-mk-commission-opinion/summary": [
+      "1a29b10722a145370d5ac3aa27622f7d2f3def92dd2ac4829fd5c0ad21fbe870"
+    ],
+    "documents/medzz-mk-commission-opinion/details": [
+      "bfea46217ef8705b9ccc87efdd4912441695a71f5481b9ebe18609eb204b6c18"
+    ],
+    "documents/medzz-mk-commission-opinion/authority": [
+      "4cce170c951f4b609f48069bb30503be3175ec5a9d33d0c6d81e1a15455b64c5"
+    ],
+    "documents/srb-si-03/title": [
+      "3d7bbe228c75caead8cf7a05f1390076cdeb6ef3d77c72285c663004bde4ff9b"
+    ],
+    "documents/srb-si-03/summary": [
+      "7210af997806699952ea0442cae554510b1b251e0f3c9025ad3c25618413fa90"
+    ],
+    "documents/srb-si-03/details": [
+      "55dafebb5c5ad7fa3950e2aa38f2ffa25666e9d4683970b95339efbbc53591b4"
+    ],
+    "documents/srb-si-03/authority": [
+      "04cc6fd45f434dace52f18257a5fd0e43fd828cad2c283f4be3fc611ad53bdd4"
+    ],
+    "documents/bih-si-3/title": [
+      "fb905fbd5be43bb33bd12c3f375a20ebbe394090da0e4f0c42de9ec8d4b02c46"
+    ],
+    "documents/bih-si-3/summary": [
+      "7210af997806699952ea0442cae554510b1b251e0f3c9025ad3c25618413fa90"
+    ],
+    "documents/bih-si-3/details": [
+      "e9c1f16d0c2ecdc6878abe5d3597fc5aeab116cf0bb82e52936726ba3a0c7a94"
+    ],
+    "documents/bih-si-3/authority": [
+      "4b685044ae605f574c6c767ce373712b10dd2d9803a3f5cbcfcb22f3da1e316c"
+    ],
+    "documents/mne-si-03/title": [
+      "be8d1222454515a0526727e6cbd83d1d2fd309b572f9624d62b38d38573ba5b1"
+    ],
+    "documents/mne-si-03/summary": [
+      "7210af997806699952ea0442cae554510b1b251e0f3c9025ad3c25618413fa90"
+    ],
+    "documents/mne-si-03/details": [
+      "286261842a083cb9e2ba5871b478374fd73df856689b01fd9d989f20321e0f94"
+    ],
+    "documents/mne-si-03/authority": [
+      "d9874fff335db49128d4a00bf5badea4fefce074c31eccde22745c337775fee2"
+    ],
+    "documents/rm-si-3/title": [
+      "53871f375e9d9ab1d16a8a75a0ac01195be0af52b2f1be3bd8957a13c8518267"
+    ],
+    "documents/rm-si-3/summary": [
+      "7210af997806699952ea0442cae554510b1b251e0f3c9025ad3c25618413fa90"
+    ],
+    "documents/rm-si-3/details": [
+      "ecfcb96396d8e682234ba9f7faa4f70e4561efb47cca7063d24ce6c2e60615c8"
+    ],
+    "documents/rm-si-3/authority": [
+      "a71a90f79b9e345374c1dad550d0e637a6d2d4e364b1d8441d92aeeb25ce0942"
+    ],
+    "documents/passport/title": [
+      "25ee6fe3181d7e9dc3a46a473eaf038d0c23e8a4f78eb213a2d73bd8e996b9a4"
+    ],
+    "documents/passport/summary": [
+      "6a8d0d22620cd612e4b3ecb1b92ff5d2d29460a0173371d0cab95bd92785d4a7"
+    ],
+    "documents/passport/details": [
+      "ebf47d0f3db3c17387145b2722440840b0750029140185051cf8c86d1e97d4d6"
+    ],
+    "documents/passport/authority": [
+      "d37f60113d90fc825164dd53c62a2b1a8d07853336fbed183774af2ca1b711a7"
+    ],
+    "documents/student-medzz-certificate/title": [
+      "80cc2908fde164501cf52667548a464c23c6b2cadd21cd89ccd8a34e60a4a46a"
+    ],
+    "documents/student-medzz-certificate/summary": [
+      "b8169314bf62787319ad405dc60e44cbd1aa253656fb5ccc4aa7a082dd533864"
+    ],
+    "documents/student-medzz-certificate/details": [
+      "11fead9a0b84ee94def11843ee98c163a09ddca15f3afaa951ea7225c107275e"
+    ],
+    "documents/student-medzz-certificate/authority": [
+      "6da63cee75bc25566643740d28c36dcf9ceb03d6e37bbc9ac5143aba011bfeda"
+    ]
+  },
+  "title": "Potrdilo MedZZ za tuje študente",
+  "summary": "V državi zavarovanja pridobi dvojezični obrazec in ga predloži ZZZS za nujno zdravstveno oskrbo med študijem.",
+  "steps": {
+    "check-medzz-eligibility": {
+      "title": "Preveri upravičenost do Potrdila MedZZ",
+      "summary": "Preveri veljavnost zavarovanja v svoji državi in poišči ustrezen obrazec za Slovenijo.",
+      "markdown": "## eligibility | Ali je ta postopek zate?\n\n- Postopek velja, če začasno bivaš v Sloveniji zaradi študija.\n- Zavarovan moraš biti v Srbiji, BiH, Črni gori ali Severni Makedoniji.\n- Vprašaj svoj zavod, ali je tvoje zavarovanje veljavno in ali lahko izda obrazec za Slovenijo.\n- Če ti zavod ne more izdati obrazca, pri ZZZS preveri, kako urediti zavarovanje.\n\n## actions | Katero oznako obrazca potrebuješ?\n\n- Srbija — SRB/SI 03.\n- Bosna in Hercegovina — BIH/SI 3.\n- Črna gora — MNE/SI 03.\n- Severna Makedonija — RM/SI 3.\n\n## actions | Kaj potrebuješ od fakultete?\n\n- Zaprosi za potrdilo o vpisu za obdobje, ki ga želiš pokriti."
+    },
+    "prepare-medzz-documents": {
+      "title": "Pripravi dokumente za svoj zavod",
+      "summary": "Preberi razdelek za državo zavarovanja in pripravi zahtevane priloge.",
+      "markdown": "## actions | Srbija — kaj prineseš na RFZO?\n\n- Pripravi veljavno kartico zdravstvenega zavarovanja.\n- Pridobi potrdilo o vpisu v semester ali študijsko leto.\n- Zaprosi za izvid in mnenje izbranega zdravnika.\n\n## actions | Srbija — kdo izpolni zdravniški izvid?\n\n- »Здравствена установа« je naziv ustanove.\n- »Осигурано лице« in »Јединствени матични број грађана (ЈМБГ)« označujeta pacienta in njegov JMBG.\n- Zdravnik vpiše bolezni v »Акутне или хроничне болести у акутној фази у последњих 12 месеци«.\n- Zdravnik izpolni še »Налаз о здравственом стању«, vpiše datum in podpiše izvid.\n- Na seznam držav vpiši Slovenijo.\n\n## actions | Srbija — kdaj potrebuješ zobozdravnika?\n\n- Če imaš pravico do izbranega zobozdravnika, ga prosi, da izpolni svoj del istega obrazca.\n- Zobozdravnik izpolni »Здравствена установа« in »Налаз о стању зуба« ter vpiše datum in se podpiše.\n- RFZO to pravico navaja za študente do konca predpisanega študija, najdlje do dopolnjenega 26. leta.\n\n## location | BiH — kateri zavod pokličeš?\n\n- V Federaciji BiH se obrni na svoj kantonalni zavod.\n- V Republiki Srbski pokliči svojo enoto FZO RS.\n- V okrožju Brčko pokliči FZO Brčko.\n- Vprašaj zavod za priloge in veljavnost BIH/SI 3 za študij. Stiki so med viri.\n\n## actions | BiH — kaj zahtevata HNŽ/K in Tuzlanski kanton?\n\n- Oba zavoda zahtevata vlogo, potrdilo o rednem študiju in oceno zdravstvenega stanja.\n- Za HNŽ/K oceno izda izbrani zdravnik. Ob oddaji je lahko stara največ sedem dni.\n- Tuzlanski kanton zahteva oceno, ki ni starejša od 15 dni.\n- Za izmenjavo oba zavoda zahtevata dokazilo o napotitvi z obdobjem izmenjave.\n\n## actions | BiH — kako izpolniš vlogo HNŽ/K?\n\n- Vpiši ime, telefonsko številko in e-poštni naslov.\n- Navedi Slovenijo ter datuma začetka in konca.\n- Če vlagaš zase, v »osobno za sebe« vpiši ime in JMBG.\n- Če vlagaš za družinskega člana, vpiši njegove podatke in sorodstvo v tabelo.\n- Označi priloge. Vpiši kraj in datum ter se podpiši.\n\n## actions | Črna gora — kaj prineseš na FZO?\n\n- V svoji območni enoti vzemi veljavni obrazec vloge in ga izpolni.\n- Pripravi potrdilo o vpisu v šolsko ali študijsko leto.\n- Prosi izbranega zdravnika za potrdilo, da v zadnjih 12 mesecih nisi imel akutnih bolezni ali kroničnih bolezni v akutni fazi.\n- Pri svoji enoti preveri veljavnost MNE/SI 03 za svoje obdobje študija. Številka je med viri.\n\n## actions | Severna Makedonija — kaj priložiš vlogi ПП1?\n\n- Oddaj ПП1 območni službi, pri kateri si prijavljen.\n- Zaprosi za potrdilo izbranega zdravnika. Obrazec za ženske navaja tudi izbranega ginekologa.\n- Priloži izvirnik potrdila o vpisu v semester ali študijsko leto.\n- Vprašaj, kako pridobiš izvid, oceno in mnenje komisije.\n- Po opombi na obrazcu zavod za zavarovance zunaj Skopja izvid komisije pridobi po uradni dolžnosti.\n- Pri območni službi preveri rok izdaje in veljavnost obrazca za svoje obdobje študija.\n\n## actions | Severna Makedonija — kako izpolniš ПП1?\n\n- Na vrh vpiši ime zavarovanca in ime družinskega člana, če vlagaš zanj.\n- Vpiši kraj, ulico, hišno številko in telefon.\n- V »Број на здравствена легитимација« vpiši številko zdravstvene izkaznice.\n- V »ЕМБГ« ali »Единствен здравствен број« vpiši ustrezno številko nosilca zavarovanja.\n- Številko družinskega člana vpiši v njegovo polje, če vlagaš zanj.\n- V »Работен во/осигурен преку« vpiši delodajalca ali subjekt, prek katerega si zavarovan.\n- Vpiši območno službo, Slovenijo, namen študija ter datuma začetka in konca.\n- Obkroži priloge. Vpiši kraj in datum ter podpiši vlogo.",
+      "conditions": {
+        "rfzo-health-insurance-card": "Če za obrazec zaprosiš pri RFZO v Srbiji.",
+        "rfzo-medzz-medical-report": "Če za obrazec zaprosiš pri RFZO v Srbiji.",
+        "rfzo-medzz-dental-report": "Če si zavarovan pri RFZO in imaš pravico do izbranega zobozdravnika.",
+        "hnzk-bilateral-certificate-request": "Če za BIH/SI 3 zaprosiš pri ZZO HNŽ/K.",
+        "medzz-bih-medical-assessment": "Če tvoj zavod v BiH zahteva oceno zdravstvenega stanja.",
+        "medzz-student-exchange-evidence": "Če greš na izmenjavo in tvoj nosilec zdravstvenega zavarovanja zahteva dokazilo o napotitvi.",
+        "medzz-local-fund-request": "Če vlogo zahteva FZO Črne gore ali zavod v BiH, katerega obrazec v vodiču ni posebej naveden.",
+        "medzz-mne-medical-certificate": "Če zaprosiš za MNE/SI 03 pri FZO Črne gore.",
+        "medzz-mk-pp1": "Če zaprosiš za RM/SI 3 v Severni Makedoniji.",
+        "medzz-mk-medical-certificate": "Če oddajaš ПП1. Obrazec za ženske navaja tudi izbranega ginekologa.",
+        "medzz-mk-commission-opinion": "Če območna služba zahteva, da mnenje komisije sam predložiš skupaj z vlogo ПП1."
+      }
+    },
+    "collect-bilateral-form": {
+      "title": "Prevzemi dvojezični obrazec",
+      "summary": "Oddaj vlogo svojemu nosilcu zavarovanja in preveri podatke ter veljavnost na izdanem obrazcu.",
+      "markdown": "## location | Kje oddaš vlogo?\n\n- Pred odhodom v Slovenijo predloži dokumente svoji enoti.\n- Povej, da greš na študij v Slovenijo.\n- Navedi obdobje s potrdila o vpisu.\n\n## actions | Kaj lahko rečeš na okencu RFZO?\n\n- »Dober dan, študiram v Sloveniji. Za ZZZS potrebujem obrazec SRB/SI 03.«\n- »Za katero obdobje mi lahko izdate obrazec?«\n- Če si zavarovan v drugi državi, navedi oznako svojega obrazca.\n\n## result | Kaj preveriš ob prevzemu?\n\n- Na izdanem obrazcu preveri ime, priimek, državo in datume veljavnosti.\n- Če kaj manjka ali je narobe, pred oddajo na ZZZS prosi za popravek."
+    },
+    "submit-medzz-to-zzzs": {
+      "title": "Predloži obrazec ZZZS",
+      "summary": "Predloži obrazec svoje države. Za osebni obisk vzemi veljaven potni list za identifikacijo.",
+      "markdown": "## location | Kje oddaš obrazec?\n\n- Dvojezični obrazec oddaj območni enoti ZZZS glede na kraj začasnega bivanja.\n- Za obisk na okencu vzemi veljaven potni list za identifikacijo.\n\n## actions | Kaj vprašati pred obiskom?\n\n- Pokliči svojo enoto ali ZZZS na 01 30 77 300.\n- Vprašaj, ali obrazec sprejmejo po e-pošti ali pošti.\n- Preveri, ali zahtevajo izvirnik in dodatne priloge.\n- Če ne potrdijo drugega načina oddaje, obrazec odnesi osebno.\n\n## actions | Kaj lahko rečeš na okencu ZZZS?\n\n- „Dober dan, študiram v Sloveniji in imam obrazec SRB/SI 03.“\n- „Rad bi pridobil Potrdilo MedZZ. Ali potrebujem še kakšen dokument?“\n- Če si zavarovan v drugi državi, zamenjaj oznako obrazca.\n\n## result | Kaj dobiš?\n\n- ZZZS ti izda Potrdilo MedZZ.\n- Preveri podatke in obdobje veljavnosti.\n- Potrdilo shrani za obisk pri zdravniku.",
+      "conditions": {
+        "srb-si-03": "Če si zavarovan v Srbiji in uveljavljaš pravice po tem sporazumu.",
+        "bih-si-3": "Če si zavarovan v Bosni in Hercegovini in uveljavljaš pravice po tem sporazumu.",
+        "mne-si-03": "Če si zavarovan v Črni gori in uveljavljaš pravice po tem sporazumu.",
+        "rm-si-3": "Če si zavarovan v Severni Makedoniji in uveljavljaš pravice po tem sporazumu."
+      }
+    },
+    "use-and-renew-medzz": {
+      "title": "Uporabi potrdilo in preveri veljavnost",
+      "summary": "Pokaži potrdilo pri uveljavljanju nujne zdravstvene oskrbe in se pred iztekom pozanimaj o ponovni izdaji.",
+      "markdown": "## actions | Kdaj uporabiš Potrdilo MedZZ?\n\n- Za nujno pomoč v javni zdravstveni mreži pokaži veljavno potrdilo.\n- Če potrdila še nimaš, lahko v nujnem primeru izjemoma pokažeš dvojezični obrazec.\n- Ista izjema velja zunaj poslovnega časa ZZZS.\n\n## warning | Kaj še preveriš pri ZZZS?\n\n- Potrdilo te ne vključi v slovensko obvezno zdravstveno zavarovanje.\n- Pri ZZZS preveri kritje za redne preglede, načrtovano zdravljenje ali zasebne storitve.\n- Če želiš osebnega zdravnika, pri ZZZS preveri pravico do izbire po svoji osnovi zavarovanja.\n\n## deadline | Kako dolgo velja obrazec?\n\n- Srbija — RFZO lahko izda obrazec za semester ali šolsko leto.\n- BiH — za redne študente HNŽ/K navaja študijsko leto, Tuzlanski kanton pa en semester.\n- Za izmenjavo oba zavoda upoštevata njeno trajanje, največ eno šolsko ali študijsko leto.\n- Če si zavarovan drugje v BiH, preveri rok pri svoji enoti.\n- Črna gora in Severna Makedonija — pri svoji območni enoti preveri rok za študente.\n- Črnogorsko navodilo navaja 90 dni za turistična ali zasebna potovanja.\n\n## actions | Kako obnoviš potrdilo?\n\n- Če nadaljuješ študij, preveri datume na obrazcu in potrdilu.\n- Pred iztekom vprašaj svoj zavod, kaj potrebuješ za nov obrazec in kdaj ga lahko izda.\n- Pri ZZZS preveri, kako oddaš nov obrazec brez prekinitve kritja."
+    }
+  },
+  "documents": {
+    "study-admission": {
+      "title": "Potrdilo o vpisu ali ustrezno dokazilo o sprejemu",
+      "summary": "Pri ustanovi zaprosi za potrdilo o vpisu ali drugo dokazilo o sprejemu, ki ustreza tvojemu programu.",
+      "details": "Pri rednem študiju se obrni na študentski referat ustanove. Za izmenjavo ali usposabljanje zaprosi za dokazilo pri ustanovi ali organizaciji, ki izvaja program. Kjer je ustrezno, lahko potrdilo izda pristojni državni organ ali štipenditor.",
+      "authority": "Izobraževalna ustanova ali drug pristojni izdajatelj za tvoj program"
+    },
+    "rfzo-health-insurance-card": {
+      "title": "Veljavna kartica zdravstvenega zavarovanja RFZO",
+      "summary": "Pripravi veljavno zdravstveno kartico.",
+      "authority": "RFZO",
+      "details": "Kartico predloži matični enoti RFZO z izvidom zdravnika in potrdilom o vpisu."
+    },
+    "rfzo-medzz-medical-report": {
+      "title": "Izvid izbranega zdravnika za RFZO",
+      "summary": "Prosi zdravnika, da izpolni in podpiše svoj del izvida.",
+      "authority": "Izbrani zdravnik v Srbiji",
+      "details": "Isti obrazec vsebuje del, ki ga zobozdravnik izpolni, če imaš pravico do izbranega zobozdravnika."
+    },
+    "rfzo-medzz-dental-report": {
+      "title": "Izvid izbranega zobozdravnika za RFZO",
+      "summary": "Prosi za izvid v zobozdravstvenem delu istega obrazca RFZO.",
+      "authority": "Izbrani zobozdravnik v Srbiji",
+      "details": "Zobozdravnik vpiše stanje zob in datum ter se podpiše na istem obrazcu kot zdravnik."
+    },
+    "hnzk-bilateral-certificate-request": {
+      "title": "Vloga za dvojezično potrdilo pri ZZO HNŽ/K",
+      "summary": "Izpolni vlogo za Slovenijo in označi priloge.",
+      "authority": "ZZO HNŽ/K",
+      "details": "Vlogo predloži pristojni območni enoti svojega zavoda."
+    },
+    "medzz-bih-medical-assessment": {
+      "title": "Ocena zdravstvenega stanja za zavod v BiH",
+      "summary": "Vprašaj zavod, kateri zdravnik izda oceno in koliko časa velja.",
+      "authority": "Pristojni zdravnik po pravilih zavoda v BiH",
+      "details": "HNŽ/K dovoljuje oceno, staro največ sedem dni, Tuzlanski kanton pa največ 15 dni."
+    },
+    "medzz-student-exchange-evidence": {
+      "title": "Dokazilo o napotitvi na študentsko izmenjavo",
+      "summary": "Zaprosi za potrdilo z navedenim trajanjem izmenjave.",
+      "authority": "Ustanova, ki te napoti na izmenjavo",
+      "details": "HNŽ/K in Tuzlanski kanton od svojih zavarovancev na izmenjavi zahtevata dokazilo z obdobjem izmenjave."
+    },
+    "medzz-local-fund-request": {
+      "title": "Vloga pri lokalnem zavodu za dvojezično potrdilo",
+      "summary": "Pridobi veljavno vlogo pri svoji enoti in navedi študij v Sloveniji.",
+      "authority": "Matični nosilec zdravstvenega zavarovanja",
+      "details": "Vprašaj svojo enoto, katero vlogo potrebuješ za začasno bivanje zaradi študija."
+    },
+    "medzz-mne-medical-certificate": {
+      "title": "Potrdilo izbranega zdravnika za FZO Črne gore",
+      "summary": "Zaprosi za potrdilo o zdravstvenem stanju v skladu z navodili FZO.",
+      "authority": "Izbrani zdravnik v Črni gori",
+      "details": "FZO navaja potrdilo, da v preteklih 12 mesecih nisi imel akutnih bolezni ali kroničnih bolezni v akutni fazi."
+    },
+    "medzz-mk-pp1": {
+      "title": "Vloga ПП1",
+      "summary": "Izpolni ПП1 za Slovenijo in označi priloge.",
+      "authority": "FZO Severne Makedonije",
+      "details": "Vlogo predloži območni službi, pri kateri si prijavljen v zavarovanje."
+    },
+    "medzz-mk-medical-certificate": {
+      "title": "Potrdilo o zdravstvenem stanju za ПП1",
+      "summary": "Zaprosi za potrdilo izbranega zdravnika, kot je navedeno na obrazcu.",
+      "authority": "Izbrani zdravnik v Severni Makedoniji",
+      "details": "Uporabi seznam prilog na obrazcu ПП1 in preveri postopek pri svoji območni službi."
+    },
+    "medzz-mk-commission-opinion": {
+      "title": "Izvid, ocena in mnenje zdravniške komisije za ПП1",
+      "summary": "Vprašaj območno službo, kako pridobiš izvid komisije.",
+      "authority": "Zdravniška komisija FZO Severne Makedonije",
+      "details": "Po opombi na obrazcu FZO za zavarovance zunaj Skopja dokument pridobi po uradni dolžnosti."
+    },
+    "srb-si-03": {
+      "title": "SRB/SI 03",
+      "summary": "Predloži dvojezični obrazec, ki ga je izdal tvoj nosilec zavarovanja.",
+      "details": "Za študij v Sloveniji pri svojem nosilcu zavarovanja zaprosi za SRB/SI 03 in preveri vpisane datume veljavnosti.",
+      "authority": "RFZO"
+    },
+    "bih-si-3": {
+      "title": "BIH/SI 3",
+      "summary": "Predloži dvojezični obrazec, ki ga je izdal tvoj nosilec zavarovanja.",
+      "details": "Za študij v Sloveniji pri svojem nosilcu zavarovanja zaprosi za BIH/SI 3 in preveri vpisane datume veljavnosti.",
+      "authority": "Pristojni sklad ali zavod v BiH"
+    },
+    "mne-si-03": {
+      "title": "MNE/SI 03",
+      "summary": "Predloži dvojezični obrazec, ki ga je izdal tvoj nosilec zavarovanja.",
+      "details": "Za študij v Sloveniji pri svojem nosilcu zavarovanja zaprosi za MNE/SI 03 in preveri vpisane datume veljavnosti.",
+      "authority": "FZO Črne gore"
+    },
+    "rm-si-3": {
+      "title": "RM/SI 3",
+      "summary": "Predloži dvojezični obrazec, ki ga je izdal tvoj nosilec zavarovanja.",
+      "details": "Za študij v Sloveniji pri svojem nosilcu zavarovanja zaprosi za RM/SI 3 in preveri vpisane datume veljavnosti.",
+      "authority": "FZO Severne Makedonije"
+    },
+    "passport": {
+      "title": "Veljaven potni list",
+      "summary": "Pripravi veljaven potni list.",
+      "details": "Če potrebuješ nov potni list, se obrni na pristojni organ svoje države. Način oddaje in posebne pogoje veljavnosti preveri v navodilih za korak.",
+      "authority": "Organ tvoje države, pristojen za izdajo potnih listov"
+    },
+    "student-medzz-certificate": {
+      "title": "Potrdilo MedZZ",
+      "summary": "Shrani potrdilo, ki ga izda ZZZS.",
+      "details": "Veljavno potrdilo uporabi za nujno zdravstveno oskrbo v javni zdravstveni mreži.",
+      "authority": "ZZZS"
+    }
+  }
+}

@@ -115,8 +115,11 @@ test('published procedures match Serbian and Croatian profiles in catalog order'
   const bankAccounts = ['bank_account_nlb', 'bank_account_otp']
   const taxGuides = ['vracilo_davka_nerezidenti', 'ugotovitev_rezidentstva_prihod']
   const licenceExchange = 'zamenjava_tujega_vozniskega_dovoljenja'
-  const nonEu = ['prvo_dovoljenje', ...common, 'podaljsanje_dovoljenja', ...bankAccounts, ...taxGuides, 'tecaj_slovenscine_zip', licenceExchange]
-  const eu = [...common, 'eu_residence_registration', ...bankAccounts, ...taxGuides, licenceExchange]
+  const personalDoctor = 'izbira_osebnega_zdravnika'
+  const familyHealthInsurance = 'prijava_druzinskega_clana_v_zavarovanje'
+  const studentMedzz = 'pridobitev_potrdila_medzz'
+  const nonEu = ['prvo_dovoljenje', ...common, 'podaljsanje_dovoljenja', ...bankAccounts, ...taxGuides, 'tecaj_slovenscine_zip', licenceExchange, personalDoctor, familyHealthInsurance, studentMedzz]
+  const eu = [...common, 'eu_residence_registration', ...bankAccounts, ...taxGuides, licenceExchange, personalDoctor, familyHealthInsurance]
   for (const [country, group, expected] of [['RS', 'NON_EU', nonEu], ['HR', 'EU', eu]]) {
     const { token } = await account(t, 'catalog', { puno_ime: 'Test Student', drzavljanstvo: country })
     const profiles = ok(await api(table('uporabniki', {
@@ -131,6 +134,12 @@ test('published procedures match Serbian and Croatian profiles in catalog order'
       method: 'POST', token, body: { drzavljanstvo: country, ustanova: 'furs' },
     }), 'Read FURS catalog')
     assert.deepEqual(furs.map(({ koda }) => koda), ['davcna_stevilka', ...taxGuides])
+    const zzzs = ok(await api('/rest/v1/rpc/katalog_postopkov', {
+      method: 'POST', token, body: { drzavljanstvo: country, ustanova: 'zzzs' },
+    }), 'Read ZZZS catalog')
+    assert.deepEqual(zzzs.map(({ koda }) => koda), [
+      personalDoctor, familyHealthInsurance, ...(group === 'NON_EU' ? [studentMedzz] : []),
+    ])
   }
 })
 

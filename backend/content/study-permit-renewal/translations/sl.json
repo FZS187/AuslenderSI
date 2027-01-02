@@ -1,7 +1,7 @@
 {
   "_source": {
     "title": [
-      "d0112040b012944b9f5410485ef05f4b0749b4f18ef3843976a23c7f407d31b1"
+      "8568d61f8e39e4935469a6f502c15d28cd8b5df94aa9cb0b04d4926406be11ea"
     ],
     "summary": [
       "c05c768ae23a660766f0f4b65541a005132b5b9e8c30c91f69b097e6233d2e26"
@@ -276,7 +276,7 @@
       "6b4ed8c08fc59962b73935e6b5a22f1f0ce13bc1f4e6c7e4c7520aab2fa7c1a5"
     ]
   },
-  "title": "Podaljšanje dovoljenja za začasno prebivanje zaradi študija",
+  "title": "Podaljšanje dovoljenja za prebivanje zaradi študija",
   "summary": "Pred iztekom podaljšaj dovoljenje zaradi študija in po vročitvi nove izkaznice preveri prijavo naslova.",
   "steps": {
     "check-renewal-conditions": {

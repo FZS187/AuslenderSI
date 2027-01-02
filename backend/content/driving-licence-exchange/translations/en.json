@@ -1,7 +1,7 @@
 {
   "_source": {
     "title": [
-      "d3cfcb046915d704e1625f5ab5dc319a4f630d6bd63d0df46a0337ea872370bb"
+      "ac8a77b88b380e8aee54abce563de92c8e85f49dfea018ac4afae2441b98016c"
     ],
     "summary": [
       "0b9c1ef1cc9c63693a5f37ad23691e7ae3d4dd2405026d5ad8a01dcd517bbb9a"
@@ -13,13 +13,23 @@
       "5251276f97b2ea36170b5ec646f5086a792c2511383ecf0552a71fe0b1f8fc4b"
     ],
     "steps/check-exchange-eligibility/markdown": [
-      "f3ca6018754b1533137d7b77192055175a063bbdd689502253cdadb681c1b955",
-      "1f4bdc0c7d355d3713fb8d24e0c2b1608df4e7a9899e9a97fde5924780ad8042",
-      "be3762c44f8f9270b8f8f362d9fef4d74d01ec159423fb903fd458976527d7f2",
-      "85e7d0e9684c6cfd708faca2094870138509309e4f37fdc72173960700db828e",
+      "968d7822d2baf2a36cde6b60033753ff34fb30c1e87e04815759e0736d4a9855",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ddde18bbd0b65b624191c7f5a71405110275ab35a999650035fd5954b8817627",
+      "52bdb1a054225de6884fd4ea7822f2d6350677d4f72a70ba890a25cdf3892c75",
+      "05e58ba1c82f442c7cad5a2d6986785b6a3e9f4a3b37ef457dc48f3501902e5b",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "c23a7772e381621c7c11a9d1c4a3a931f17de7a3d06de10f9a358389480fffbd",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "f6e21eab7ab8e71f7950bad850181fcb3846951212c9aeea584be4bfae365403",
+      "cb3adce4e8e9a8a256b2f742a5621547d5dd68549bf0802e2075975f656426bd",
+      "c79c3ad30fe69e20c4facdb2b028b6eef31e14cdb0d937c5d15d4a07074d8dc6",
+      "c8e17e05f0a4b6b10efff3b9f7e0657f427b47da7f6b486536fd60bd55dd79e5",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "8a38772175870a3714bdf5ce98792f469f19332a06707d6e4c0b6c866474379e",
-      "2262eb76a1cddec211e17c2504c8b8371a5af0b0ea9d85baaafa2e28b0008822",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ae4c267dc7b3bfff5225494ccbef8c027b9b49d27d85ac16a17d99fc7afc03b5",
+      "2598e804b67393b5de783234dc128fdf834cf294f10a438d4e23f8a737d03492",
       "388374355e2a0e696bd49cfcf4e798bfd425e14b19f8ea9ec4144b4481aababb"
     ],
     "steps/check-practical-test/title": [
@@ -30,19 +40,32 @@
     ],
     "steps/check-practical-test/markdown": [
       "438fe49346f5bf9a993a80ab8dee7ffe894791dc1500b363e9b75fdde59e01fa",
-      "70755844ef29e73c523c82315039dd3db16ae7fea2d25a07927323b0c959a6fe",
-      "4a4e23a2720a8e0dc808c46b28a4e3e6f8862f441ea28d0a5f9ffe1501d6a92e",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "56155064728535476f8b661d2a886e945077a42fa00bb26d36e815e7675e13f6",
+      "e09a2cecf1c25c3f255e1098ea6985ec5b8aa3762d307ecb165c15383791fcb9",
+      "e72880a25cc9f53d1b8587ecf3dfb8acec94a04e0df3213684174e456ca19348",
+      "e665a7575c48e03d98d8e39abfef5cad22a6a59b68f6a442efd7b77242ae19f7",
       "01c6a5505630ba2b5aa56236121348878098081e87087300690cb6b98de323c4",
-      "647c5c79c6f18829a370f1934a69f9cb633b28c803d0ae68d170a0797fa88554",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "1d3ecf58d9a2ae072eb64b256d2f7689a75b87a37a151e3ef75344c499f675ba",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a6a7e2cab0e483ee4a826ab42d540c4a883229e53bbe2ceed72a49840c853238",
+      "1fee6a45607b5ce9cd94dc6050a7a220ff8b2db0d71e53db5e8e44f7345d9df4",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "2aecf3c68d8ccb5c7e14ecc379680da5b28abe7a4631ffa6a0c93d86b9c8a7ef",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "ea2959fb229ed2a0bdd1ecdb8dfd00ce94a22ec9aeb4296e2d8bd3b25074da12",
       "01f89992438d5047a88d081e0e02665663c1efe39b1dbbd9de6656f095a39988",
-      "d31ed055838e250c1d3a1af49a1839ee7cb0480b4958c6211382258231cff0e4",
-      "96afb94c6c2b804b4b3de150f078a4667f71ce70569f93e172f5ac07c855f528",
+      "0fa0722700eb444875ae7b07bfbf9614a97e977f87b6958426b5b3e29235829f",
+      "cabf9c744aa51b4e5ffbe50e1b2faf6c30063b8716656de77109b58faf57600e",
+      "fb8b83bb479a53bc547ae9b40da1417ccb5ac0f28b02e64a4f710b37d51744af",
+      "1c26ce086cd26e648eeec4b294ec079a8856b844a3ef0b1fee578d2083b92644",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "ea15820ab0c610438c6db668b923b5a4dc727a783f6066642e2ea6a1e0a47882",
-      "c5288c316914bb2af09dac4588ba25f041e84546a4513ad37faba38244484d3e"
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "d811de73ee78c02d4cba2000e951900b186ec7ff48f360276b517ce79ea27ae6",
+      "d58b0e5390a25fd3d79a2788d569d8a8629315163b92ccfdcdcf5784d4bdd98a",
+      "59602763ba6be2688f3c240d9db179ef1375e3c8f665bd1d5e04606e270a28cb"
     ],
     "steps/prepare-licence-documents/title": [
       "0135a49d9504e07d91c04485820cb14883af5e64d75fa68730ee095f6eacf82d"
@@ -52,17 +75,32 @@
     ],
     "steps/prepare-licence-documents/markdown": [
       "75121a6a7f44cc8b9e7ea123280b404d2f9793d821297fde5ab86f6a729b0b5c",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "ef61f9b59f3e4b25e745eb534905b3391513efbbadf7b0959157bf05681d3718",
-      "4474c3cffe739d19e4ad0025772389f388fe535ba35767b82453872e8f60a25c",
+      "d8599bbcf52f4524be62b4dab85a336c8ec2709b4a4b53e4e8410a06177d093f",
+      "fa8348f6ad41611e8c64d3531d0d2eb939c6463d9e8b2f88b5dd751fb75ffb72",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "d56de60a11c9786100345e2b1c0a07ab18d8f3d91c772e8d8719c06d2dcca42c",
-      "42bb7a4282913a552201d06511ad3fcdd427a76286bf80891136a91da3eb5c57",
-      "d630aae7e503f6e011b0e5d0067cfb61b51f83909305de835142cbc14045de29",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "b607697f623861e7018a92c4a1f498277623200e858dd93b308e2f81efde23da",
-      "76dbb4eaafb46f40e93480a3c5176509fdd98d04b332d361b59fc12fc947522f",
-      "5b24c5e8983e7a65ed730aafbfdcbdec71c213b88443a593515d2f3999bcecff",
-      "4c54d23117d8167e392573c3e5b387ebea1d9abf8197f84109f709c18d4eff57"
+      "6150a54fd373eeac9ea863d8272dc17e49a8a3fd5acd449a5aca45660366e8d0",
+      "3ff40880ae312282315031639f2f6d6d9674e18caa06a584a940940d3d9e0825",
+      "130f367e0b4d43084cc8b771fba35078dd3169152f8bdd6e8a68c79a93f32015",
+      "c1a8f3efd1e5f3099e0d701e0c26017192464380172a4315aeed5e32a387dd28",
+      "b96783336ec2d7c52e9423a7d3988b5ec80099fe9b8700de55dc4cf59420ef91",
+      "66426f1b7048fb58b17eedc31f04393484b772c1b98725cddfb5c806a6a08e89",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "f8e761a13224b72f1a1b1e3fcbd370287e22d59b7372a4bccb7172d9db493fd6",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "069c47a1a32dd8525cfe2454d47d1d5b9520596acba1f91cbf5fef9e1eadd353",
+      "f4f90eda6d983ffb6a6201a2b14a8fb4d1ec8fdeca2499561a4b3aed804037c0",
+      "78a6ebd466121e0aadd029e8da0a9b0d1dcac93beaeb2945c74f54765423dc01",
+      "0798e57d9dfc18b41ee7efdc053fea4db2400f08e2a8e1d2522ce79f336dbe36",
+      "72e5be9e9949519b4547cfac482d7594cebd62fa99290115703172291e9d49d7",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "019f998bd676f5c88e599e8fe8f41f3b3b615abde03eb82c019402719895ba65",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "01951ffb2656fd5848c26f7b071e65ac45929a62d83e6a848b94f5d56c692fc0",
+      "e8200c697735f9c18a7dcb1c2f883b3b0bfa2a97ee4ce339d311ae2af85b7d30"
     ],
     "steps/prepare-licence-documents/conditions/passport": [
       "39fe71b0b122cb260c77c7ca42c5a9341441dce5bfce50ecd1b106fd196f8b36"
@@ -86,16 +124,32 @@
       "8d28e0926c67231c9ba8dbcd45a19244e4cccde5c57611f02fa3a4a1905731da"
     ],
     "steps/get-driving-medical-certificate/markdown": [
+      "29184c2d66dbedfec3304013796b98256fa2c6fcf4d9a8eafe28cbb44547c584",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "7a2a8edbfb70e6f6d19fa64258e2e22e38ff93b4345ffee332858fd05642930a",
+      "825181e20f6ca24f741c46a6230834d26ebf8f2d713ba38aedb8e04e82150b89",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "5e01e3e02fa21adf2f48413140b8f9eb506244c82293452a2abc23038b69dcb3",
-      "dc77c65dd38277e9bdc7f16897598544f2157726e07b65ba6dcf4aab0e5fc70e",
-      "c7e3553e1f64be8c238f9e44f034dc68ac66fd5f68d088b7a2a338274618dae4",
-      "2ca1f02f67bf223fb08af7889c54a7f15b8a9e38be6b70c53c81ac41cf97f890",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "566f1e4da16efe6e642a54096db867fd6ac13d80f5b6057de2556ee1ef7d7b57",
+      "6af7198b6cfea46cdbf2f25e7bc65c0b9f421c0ca9a0a3588fa2381c68c7c13d",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "32fd65f0dc18d50d1333a0170e8006d88c1326202f5b724b4529a5d4f53170d4",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "561e8d3ef2dd0d11263753b5bbd08947499b76a579d112e491562e0b241c2c0e",
+      "67bf2f9656ca67f880a53adde49da389c0150518ef8b5ff48e0f126808aa18fe",
+      "64a2eb78b885f4ab49a103149a62401dcefcfa40f38e7cbf02b402f185903bc6",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "e50bfb4a35731aa3b68a8956de92025cf1625127415bab418558289dc5d78499",
-      "bfb321863d818339b34bdb0a73646e7067c0463168f3f228ae199f2261b88cf4",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "7e37b1d6a66032e7599267d295e91bd87692a26973fafe595b9ca25668911223",
+      "8f34d7f375126a598baa13f155505bbdd5c2ad70ed1a4fb8edb521f273cc0c6a",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "29a568292c8ff02d796dd76c0c56beb7f9f744fb611bfca89a4555572aee1b4e",
-      "2d6e16bcaf91f03a8746fe7e0b851f84e3d07b3b31cf20c58f763628deaa3305"
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "6e5886d7701072b71ef6837693a765681846200f0c8f7c34b2249ac40d05a741",
+      "535e32a408a6379cfd0d50e43f0acd08d97d777f1825c35e831b4971c92d7681",
+      "30e1d5b557dca41369c308fabfcc24d5e42b239d190aab5cec15de776257949e"
     ],
     "steps/get-driving-medical-certificate/conditions/driving-medical-certificate": [
       "e6eb426d2d80449e13f42985bbc1ad806863bdda2c83ca22eed6edcd2cfcfc79"
@@ -108,25 +162,49 @@
     ],
     "steps/submit-licence-exchange/markdown": [
       "00ac3ba4e1060b41dfdfde891ba7bf1f117ad690d159e16f6bc795f944b62f9a",
-      "b37f3550b409eff4f1f3c3476ef4cd1f6f9fc9eb24089e8a0884bd85acaca385",
-      "4755f3c4bd3a2d45058383987bb8f53f6d034c13a43260497e9a410f9f175092",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "8031ec24af83eae68309abf639988feca26281674646744b07e0002ec1835a0f",
-      "752db2a37b24948128ffd4d796fa6e7c949c4aff5c0f99033edb245e5c6c2569",
-      "6120d13685cb442e14e1f2ae679028a3b8e11f1c4102b0b44699bce9b4ee3f25",
-      "d2a2996792afaeb738311254271522512d9c5e5c37f265165bc2edbf858323dd",
+      "dd0d093a42c5cf512865b06d22fca0e3e7281f1c42cbd7be65ac365b8a801483",
+      "1aa8b73c8c237850143a3b7294f7a1c8d580b74a5e33cae116cdad331107d58c",
+      "d0732ccc28d246278ed23bab4d894951822a41deb429522ce4264fc2054a0b26",
+      "11cf8a1eee2d46d2c4ab53a708d6fb6f812606d95d008caf335f0d77252dec91",
+      "876d45de47deac64b28fb5f8bc2938b7043d71c5d7696d46ce7b87f686247267",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "275b7e3455492a84d2f97903d06c7657efcc8cde489b6aeb5cc8560e97dc515e",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "796178f7586acd29bb11882924ff1f20f412f4650a73de9bcdfbfc2e151534c9",
+      "ce88578cf94da77a6994946216b34dd49fa0fecb23d08f1c2b03c5ab4cd9d449",
+      "c9fffe2b40808ddf6ff514555a69c910b1cdace7da7f5f6fc67c5c8b3bd90941",
+      "5e3f1023a0aa7fa8b1d1236c9a5ba1f3d68f0d11340c9ffac17bf4918718301f",
+      "cef696152cc9b365163355d69fbe0f0c64a5c3ea1bae57ac925b46bc500c912a",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a8666b77aa05768aa1b615608cf3c08570b36b40530bd33792a6bf87d1a6105a",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "9b74214589c8685b5f231315727c31cc9cf4d4d1af3ca03641af9a96a40cb183",
+      "2869f90bed4d748d36df715aeadcd32f57f3960fd8f0cb81d197c60a5d5793cd",
+      "009618516aeca34136ce2052d1fa8be5ffc1fd95f0dd925401ad1edba73d8204",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a85b689aec41bf423993cadba473632493121aec364e2f1cf4c2658cef0fe1db",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "58c93b922953cc257c2d6c06f3301826a027371db6f177b1f56501db0792a775",
-      "6f41e22006f84c75fbb14cd4d7be8a435c97efc73f1fa275a555c38e2b19b500",
-      "6119a7a0c385feb65411dcf0aae1d659a656212ecf81ea36793485e0c2751cf4",
+      "e2fb4179cfb6f39f1c44590a342d8e95cdf5543ea8bdf3bc5d97f19829e1627f",
+      "31e8f18f663b240acb7794d1cce811222a5b868f8bdbe9680f13f62c2167a691",
+      "b02640a4e5333a39c63e3fe9d950e5841135c77b7451f24e00aa2bcb67957765",
+      "4df021c34bb22f477960d9cff60544f90c56114f7136e74f3c09db42af0ba0ef",
+      "afbb156a08cfa6613771e29d1f712e27608b117fb5e45dee8032a261968eedfe",
+      "55eeffb481269f1d4566a7a8eaa3b848a9e31d58031685d7ab0ab1ed7a0ea419",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "267f39a0c721c395072d46e4fd5d2ad29c82ccf31418ee6f3b4bd5b3ae9f69f5",
-      "7b6ca9be56090a3783be7a1e8a4215296bf2fd5e9f3186a6b04d9ff9e321f156",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a2505fc77fb6dc741492b3b4cc3a4e63e62874f3b75326292f5a6a44b50c79f4",
+      "28bac5dc850a6b47e51467bb73924ba025ecbcf14741c54966e31cb74b5abb92",
       "cc8086f0389ede563cea9567af0e6f75fa5931e88283104b101c1c397218e448",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "8e58e16bf0c98e36da8c6a790d6ce2953003a752e5c48da958b67e7188971d74",
-      "a85f26e77f1a2362254e80bf6c2789ad7b11286a60a94ab7201c7570db06eedd",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "8e6a7312e3412aaf180eb7321e541bca599f2d847f3244eca3462296643d9d3d",
+      "ccf935e9e48de56a4266e91eff34f91ef706b57ddaa1721c4aaceeffeae60e10",
       "f018f91ab932850b1d75376bf1518c165a87c3e182ad2cff04a65690f16f0ed7",
-      "725b834378dbde9ade51b4a8ec2baa1bda6bc9943827ecf8d4febcab56305c17"
+      "96e7aab8f51dfc7bfb34db2f8c31bdd7c0ff5d1073d89ba652bf8e26aa72a7da"
     ],
     "steps/take-licence-practical-test/title": [
       "ae0adee02352ca75b31235d28dea71a580cd25ddd3b85cdd78be0a3c5d5619c1"
@@ -136,14 +214,23 @@
     ],
     "steps/take-licence-practical-test/markdown": [
       "50985169065f273bafac829b0c448722d2fe400ed66191b8aa4a30c257519b3d",
-      "f7de683ccc96c2d0a31dcbb9deea8b15682fb063660a0d211c53b6aec60a46be",
-      "705c720bb0c0465afe31309d136df49da1adf33400ac9d3958ca652cd1b686ed",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "3d745bb541bcbccf20b752b4fb0d61abaada89eecfafec20050479f18948eb45",
+      "38d4f0342ced365c84eb826958d15d0ae7ccd9db50431ed2bc298796dd9581e9",
+      "f0fefa71784f73d5d2c8cb161695b38d04536598259ea0732fc00788e94edb61",
+      "adafee166e2fdef6f01807e11bc183fcb60290fae34295a69faaff90fc63307c",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "adfdec802d782c1c8cca2be227d43cdb07555731fb0da0a8b02aee8c8ef5fef3",
-      "a5d4a860663b29f736252421600d65683366f801682533a274ada8d436965446",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "0241c2c277c5ab94ae6f88ecee5b1811bdff915208ef96b9701af8a0eaa70271",
+      "f98eeec32287aeb94e5ec220c5b1b0f46e56065c453663ec5ba22145671bb1f1",
+      "0026d633ae18dc43017c13b8142c71795edb4cc6f4e78bbbf9c6373bf54c047d",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "8aee22fb108b76eca8b0bebeac6b879c7fa04399ed823d2731076fbd4b4b31eb",
-      "093e94c64d8ebf1c90fdc19828b54e9a45a510ec807e5eb60e874908fa39816c"
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "f9a4acafd769e921b1a796c321b6afa4ca13a765fa1aa93247ab064f8f58908c",
+      "7ab223d2d8fcc2fd1fe588800d8472a0d69f37f4cb32b64fd2ff9b6b0a6b383a",
+      "3eae06e120a6e5315f499bca2b06f396ead04f6bf75fe7c8101cb3b783af98ac"
     ],
     "steps/take-licence-practical-test/conditions/driving-practical-test-proof": [
       "6608d9cea1e9a4c2c1903cdd6bbfe4cbc8073d4b4656583c88192db5b4cda27a"
@@ -156,11 +243,15 @@
     ],
     "steps/receive-slovenian-driving-licence/markdown": [
       "527786b529983bad5c033c1eb9153d6348a09c680025778129731cef35cb99e3",
-      "4879e3fc03f7b58a820c4c32f7c905b7c78b00ba25c2c78f4819e12ecf2a0cd7",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "104a2a813ddbf4aa6f266d99eedf5ff7233c06a734cf406c963aaa0e14d25926",
+      "9ec65141fce9bf83901c7c087cdb3e654d8c4f00c4a337da87bba57682b89aed",
       "de19adca7a021122ad45abdbae010b9e8451b02ecf532a067a4849ef6922e7c1",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "1049f3309c4c185ee774a67502f17de6dd410f7b05f23f5c258ed87f5e015855",
-      "9c26cd83dfa98b6e625ba06142c649734141e770185aa8a352e96c9c1f22e488"
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "0174a77553904e8b53b5619fb66d626975486be4fbff6279101f02baa87adf5e",
+      "d3de922a86ae2f0b1552e2f6eca3596162cd47d4c0e3f326609e2a92c6b56f10"
     ],
     "documents/foreign-driving-licence/title": [
       "2e8fe8dbf0d66b12fafab13cac62a9e0d0eccef295276cd34c1a5eef6719cc09"
@@ -307,23 +398,23 @@
       "3db4e1181cdd6f046265128c23dff665c61c8e2be215c02e2d9d14eeed99b83d"
     ]
   },
-  "title": "Exchange a foreign driving licence for a Slovenian licence",
+  "title": "Exchange a foreign driving licence",
   "summary": "Check the conditions, deadline and test requirement for the country that issued your licence. Apply in person at an administrative unit.",
   "steps": {
     "check-exchange-eligibility": {
       "title": "Check whether you can exchange your licence",
       "summary": "Check that your foreign licence is valid and that your normal residence is in Slovenia.",
-      "markdown": "## eligibility | What should you check first?\n- You need a valid foreign driving licence. If it has expired, been withdrawn or temporarily suspended, or you are banned from driving or from obtaining a licence, check your case with an administrative unit.\n- Normal residence (običajno prebivališče) is where you live for at least 185 days in a calendar year because of personal or occupational ties. Check this requirement separately from the date you registered your address.\n- If you recently registered a temporary address, Infotujci gives six months from first registration as a starting point. Ask an administrative unit when you meet the normal residence requirement.\n\n## warning | If you are in Slovenia to study\n- Attending school or university by itself does not transfer your normal residence. If you are here solely to study, Infotujci says this basis does not meet the residence requirement for exchange.\n- If you also have other personal or occupational ties to Slovenia, ask the administrative unit how it will determine your normal residence."
+      "markdown": "## eligibility | Is your licence valid?\n\n- You need a valid foreign driving licence.\n- If your licence has expired or was revoked, check with the administrative unit. Do the same if it was taken away temporarily.\n- Check with them too if you are banned from driving or obtaining a licence.\n\n## eligibility | Do you meet the residence requirement?\n\n- Normal residence (običajno prebivališče) is where you live for at least 185 days in a calendar year because of personal or occupational ties.\n- Check this requirement separately from the date you registered your address.\n- If you recently registered a temporary address, Infotujci gives six months from first registration as a starting point.\n- Ask an administrative unit when you meet the normal residence requirement.\n\n## warning | If you are in Slovenia to study\n\n- Attending school or university by itself does not transfer your normal residence.\n- If you are here solely to study, Infotujci says this basis does not meet the residence requirement for exchange.\n- If you also have other personal or occupational ties to Slovenia, ask the administrative unit how it will determine your normal residence."
     },
     "check-practical-test": {
       "title": "Check whether a practical test is required",
       "summary": "Check the issuing country, licence categories and date of residence registration in Slovenia.",
-      "markdown": "## deadline | Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia and Kosovo\n- If you meet the other conditions, you can exchange a valid licence from any of these five countries without taking a practical test no later than one year from the date you registered your residence in Slovenia.\n- After more than one year, the standard exchange under Article 67 applies and requires a practical test. The year runs from residence registration, and the rule took effect on 20 December 2025.\n- Applications started before 20 December 2025 follow the previous rules and require a practical test.\n- For example, if you hold a Serbian licence and registered your residence on 15 February 2026, the one-year period ends on 15 February 2027. Check the conditions and apply early enough for the administrative unit to process the exchange in time.\n\n## eligibility | What about other issuing countries?\n- EU, Iceland, Liechtenstein and Norway – exchanging a valid licence is voluntary and requires no practical test.\n- Switzerland, San Marino, United Kingdom, Isle of Man, Guernsey, Jersey and Gibraltar – no practical test is required for exchange.\n- Japan – the practical test exemption applies to AM, A1, A2, A, B1 and B. South Korea, UAE and Australia – it applies to B1 and B.\n- Other countries and categories generally require a practical test. If your EU/EEA licence was obtained by exchanging a licence from a non-EU/EEA country, ask the administrative unit how it will treat your licence.\n\n## warning | If you hold a Serbian probationary licence\n- The official sources linked here do not confirm whether a Serbian probationary licence (probna vozačka dozvola) can be exchanged. Ask the administrative unit about your licence type before booking an examination or test. Check separately whether you can drive in Slovenia with that licence."
+      "markdown": "## deadline | Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia and Kosovo\n\n- You can exchange a valid licence from these five countries without a practical test if you meet the other requirements.\n- The deadline for exchange without a test is one year from registering residence in Slovenia.\n- After more than one year, the standard exchange under Article 67 applies and requires a practical test.\n- The year runs from residence registration, and the rule took effect on 20 December 2025.\n- Applications started before 20 December 2025 follow the previous rules and require a practical test.\n\n## deadline | Deadline example for a Serbian licence\n\n- If you hold a Serbian licence and registered residence on 15 February 2026, the deadline is 15 February 2027.\n- Check the requirements and apply early enough for the administrative unit to complete the exchange in time.\n\n## eligibility | What about other issuing countries?\n\n- EU, Iceland, Liechtenstein and Norway – exchanging a valid licence is voluntary and requires no practical test.\n- Switzerland, San Marino, United Kingdom, Isle of Man, Guernsey, Jersey and Gibraltar – no practical test is required for exchange.\n- Japan – the practical test exemption applies to AM, A1, A2, A, B1 and B.\n- South Korea, UAE and Australia – it applies to B1 and B.\n- Other countries and categories generally require a practical test.\n- If your EU/EEA licence was obtained by exchanging a licence from a non-EU/EEA country, ask the administrative unit how it will treat your licence.\n\n## warning | If you hold a Serbian probationary licence\n\n- The official sources linked here do not confirm whether a Serbian probationary licence (probna vozačka dozvola) can be exchanged.\n- Ask the administrative unit about your licence type before booking an examination or test.\n- Check separately whether you can drive in Slovenia with that licence."
     },
     "prepare-licence-documents": {
       "title": "Gather your documents",
       "summary": "Gather your foreign licence and photo. If you are a non-EU citizen, bring a valid passport. EU citizens can use a valid EU national identity card or passport.",
-      "markdown": "## actions | What should you bring?\n- Bring the original valid foreign driving licence and a 35 × 45 mm photo or an electronic photo reference from an authorised photographer.\n- If you are a non-EU citizen, bring a valid passport. If you are an EU citizen, bring a valid EU national identity card or passport.\n\n## actions | How do you prove residence in the issuing country?\n- For licences from Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia or Kosovo, prepare proof that you met the minimum six-month residence requirement in the issuing country when you obtained your licence. The regulation exempts licences from the EU, Iceland, Norway and Liechtenstein from this evidence requirement.\n- For Serbia, for example, prepare a residence certificate covering the relevant period. School records, an employment contract or a tenancy agreement can support proof of actual residence. Ask the administrative unit what it accepts for your case.\n\n## warning | Verification, translation and further evidence\n- The administrative unit can obtain some information through official channels. Check whether you need to obtain confirmation of authenticity, categories or any driving ban yourself.\n- For a Serbian licence, if the unit asks for confirmation from the issuing authority, contact the Serbian Ministry of Interior office that issued your licence and explain the request. Ask the Serbian consulate in Ljubljana whether it can help remotely.\n- If the categories or validity are unclear from the licence, the administrative unit may ask for a certified translation or other acceptable evidence. Check which evidence it accepts before paying for it.",
+      "markdown": "## actions | What should you bring?\n\n- Bring the original valid foreign driving licence and a 35 × 45 mm photo or an electronic photo reference from an authorised photographer.\n- If you are a non-EU citizen, bring a valid passport.\n- If you are an EU citizen, bring a valid EU national identity card or passport.\n\n## actions | How do you prove residence in the issuing country?\n\n- For licences from Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia or Kosovo, prepare proof of residence in the issuing country.\n- Show that you met the requirement of at least six months’ residence when you obtained the licence.\n- The regulation exempts licences from the EU, Iceland, Norway and Liechtenstein from this evidence requirement.\n- For Serbia, for example, prepare a residence certificate covering the relevant period.\n- School records, an employment contract or a tenancy agreement can support proof of actual residence.\n- Ask the administrative unit what it accepts for your case.\n\n## warning | Do you need confirmation from the issuer?\n\n- The administrative unit can obtain some information through official channels.\n- Check whether you need to obtain confirmation of authenticity, categories or any driving ban yourself.\n- If you need issuer confirmation for a Serbian licence, contact the MUP unit that issued it.\n- Tell MUP what proof the administrative unit requires.\n- Ask the Serbian consulate in Ljubljana whether it can help remotely.\n\n## warning | When do you need a translation or other evidence?\n\n- If the categories or validity are unclear from the licence, the administrative unit may ask for a certified translation or other acceptable evidence.\n- Check which evidence it accepts before paying for it.",
       "conditions": {
         "passport": "Bring a valid passport if you are a non-EU citizen. EU citizens may bring one in place of a valid EU national identity card.",
         "national-identity-card": "Bring this as an alternative to a passport only if you are an EU citizen with a valid EU national identity card.",
@@ -335,7 +426,7 @@
     "get-driving-medical-certificate": {
       "title": "Get a medical examination if required",
       "summary": "Book an examination covering the categories you want to exchange and prepare the certificate for the administrative unit.",
-      "markdown": "## actions | How do you book an examination?\n- For licences from Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia and Kosovo, prepare a medical certificate even if you are exempt from the practical test.\n- Contact an authorised occupational, traffic and sports medicine provider (medicina dela, prometa in športa). Explain that you are exchanging a foreign licence, name your categories and ask what to bring.\n- You receive a medical fitness certificate (zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo) for the relevant categories. Infotujci gives a validity period of three years. Check what your certificate says.\n\n## eligibility | When can you skip it?\n- The exchange exemption applies to licences from the EU, Iceland, Norway, Liechtenstein, Switzerland, San Marino, the United Kingdom, Isle of Man, Guernsey, Jersey and Gibraltar.\n\n## fees | Example price\n- ZD Logatec lists €60.75 for a group-one candidate examination, which includes category B. This is an example from its price list. Ask for a quote for a foreign licence exchange and whether extra tests cost more.",
+      "markdown": "## eligibility | When do you need a medical certificate?\n\n- For a licence from Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia or Kosovo, you need a medical certificate.\n- You still need the certificate if you are exempt from the practical test.\n\n## actions | How do you book an examination?\n\n- Contact an authorised occupational, traffic and sports medicine provider (medicina dela, prometa in športa).\n- Explain that you are exchanging a foreign licence, name your categories and ask what to bring.\n\n## result | What do you get and how long is it valid?\n\n- You receive a medical fitness certificate (zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo) for the relevant categories.\n- Infotujci gives a validity period of three years.\n- Check what your certificate says.\n\n## eligibility | When can you skip it?\n\n- The exemption covers licence exchanges from the EU, Iceland, Norway and Liechtenstein.\n- The exemption also covers Switzerland, San Marino, the UK, the Isle of Man, Guernsey, Jersey and Gibraltar.\n\n## fees | Example price\n\n- ZD Logatec lists €60.75 for a group-one candidate examination, which includes category B.\n- This is an example from its price list.\n- Ask for a quote for a foreign licence exchange and whether extra tests cost more.",
       "conditions": {
         "driving-medical-certificate": "Required for licences from the five regional countries. For others, check the exemptions in the medical examination step."
       }
@@ -343,12 +434,12 @@
     "submit-licence-exchange": {
       "title": "Apply in person at an administrative unit",
       "summary": "Check the form at the counter, sign the application and pay the issuance charges.",
-      "markdown": "## location | Where and how do you apply?\n- Choose an administrative unit in Slovenia and check appointment availability for licence exchanges. Apply in person as specified by the regulation and eUprava.\n- At the counter, say you are applying for a foreign driving licence exchange (zamenjavo tujega vozniškega dovoljenja). Check the details and sign before the official. You can review the official Priloga 1 form in advance.\n\n## actions | What do you check on the form?\n- EMŠO – check your Slovenian personal identification number. Priimek in ime – check your surname and given name against your ID.\n- Naslov prebivališča – check your residential address. Prosim za – check that the application is for a foreign licence exchange. Datum vloge – check the application date.\n- Obrazec vozniškega dovoljenja velja do – check the card expiry date. Kategorija, Datum izdaje, Velja do and Omejitve (12.) – check the recognised categories, dates and restriction codes, such as a requirement to wear glasses.\n- Priimek in ime ter podpis zakonitega zastopnika and the next Naslov prebivališča field refer to a legal representative if one is involved.\n- Podpis prosilca – sign in front of the official. Upravna enota and Številka registra are official details. Način in datum vročitve (PO / UE) records the delivery method and date, and Podpis prejemnika refers to delivery.\n- The back has spaces for a barcode and photograph. The administrative unit completes the detachable Potrdilo o prejemu vloge section. Ask whether you will receive this receipt and where it is valid if you need it while waiting for the licence.\n\n## fees | What do you pay?\n- The SPOT portal lists €25.85 for a licence exchange. Confirm the amount and payment method with the administrative unit and keep proof of payment.\n- Pay separately for the medical examination, photos, any translation, the test and driving school services when needed.\n\n## actions | Email to check your case\n- Adapt the details in square brackets and send the message to your chosen administrative unit if you hold a Serbian probationary licence or need to confirm the test or additional evidence.\n- Zadeva: Zamenjava tujega vozniškega dovoljenja\n- Pozdravljeni, imam vozniško dovoljenje, izdano v [država izdaje], vrste [redno ali probna vozačka dozvola], za kategorijo [kategorija]. Prebivališče v Sloveniji sem prijavil/-a [datum]. Ali lahko to dovoljenje zamenjam za slovensko in ali potrebujem praktični izpit? Prosim, sporočite tudi, ali podatke preverite sami oziroma katero potrdilo izdajatelja ali prevod moram predložiti. Hvala in lep pozdrav, [ime in priimek]"
+      "markdown": "## location | Where and how do you apply?\n\n- Choose an administrative unit in Slovenia and check appointment availability for licence exchanges.\n- Apply in person as specified by the regulation and eUprava.\n- At the counter, say you are applying for a foreign driving licence exchange (zamenjavo tujega vozniškega dovoljenja).\n- Check the details and sign before the official.\n- You can review the official Priloga 1 form in advance.\n\n## actions | Form — personal details and application\n\n- EMŠO – check your Slovenian personal identification number.\n- Priimek in ime – check your surname and given name against your ID.\n- Naslov prebivališča – check your residential address.\n- Prosim za – check that the application is for a foreign licence exchange.\n- Datum vloge – check the application date.\n\n## actions | Form — validity and categories\n\n- Obrazec vozniškega dovoljenja velja do – check the card expiry date.\n- Check the recognised categories and dates in Kategorija, Datum izdaje and Velja do.\n- In Omejitve (12.), check restriction codes, for example for glasses.\n\n## actions | Form — signature and proof of receipt\n\n- Priimek in ime ter podpis zakonitega zastopnika and the next Naslov prebivališča field refer to a legal representative if one is involved.\n- Podpis prosilca – sign in front of the official.\n- Upravna enota and Številka registra are official details.\n- Način in datum vročitve (PO / UE) records the delivery method and date, and Podpis prejemnika refers to delivery.\n- The back has spaces for a barcode and photograph.\n- The administrative unit completes the detachable Potrdilo o prejemu vloge section.\n- Ask whether you will receive this receipt and where it is valid if you need it while waiting for the licence.\n\n## fees | What do you pay?\n\n- The SPOT portal lists €25.85 for a licence exchange.\n- Confirm the amount and payment method with the administrative unit and keep proof of payment.\n- Pay separately for the medical examination, photos, any translation, the test and driving school services when needed.\n\n## actions | Email to check your case\n\n- Replace the details in square brackets.\n- Send the message if you have a provisional licence or are unsure about the test or additional documents.\n- Zadeva: Zamenjava tujega vozniškega dovoljenja\n- Pozdravljeni, imam dovoljenje iz [država izdaje], vrsta [redno/probno], kategorija [kategorija]. Prebivališče sem prijavil/-a [datum]. Ali je zamenjava mogoča? Ali potrebujem praktični izpit? Ali podatke preverite sami ali potrebujem potrdilo izdajatelja oziroma prevod? Hvala, [ime in priimek]"
     },
     "take-licence-practical-test": {
       "title": "Take the practical test if required",
       "summary": "Follow the request for further evidence, arrange a vehicle with a driving school and register at an administrative unit.",
-      "markdown": "## actions | How do you book and take the test?\n- If the administrative unit decides you need a test, follow its request for further evidence. Arrange the vehicle, preparation and appropriate category with a driving school.\n- Register for the practical test with an administrative unit and check available dates. After passing, submit proof if the administrative unit cannot obtain it from official records.\n\n## deadline | Time limit for further evidence\n- Infotujci gives 180 days to submit proof that you passed. Follow the exact deadline in your notice. If you have a valid reason for needing more time, ask the administrative unit for an extension before the deadline.\n\n## fees | Category B example\n- The AVP published tariff lists €37.50 for the category B practical test. The driving school charges separately for the vehicle and agreed services. Confirm the amount when booking.",
+      "markdown": "## actions | How do you book and take the test?\n\n- If the administrative unit decides you need a test, follow its request for further evidence.\n- Arrange the vehicle, preparation and appropriate category with a driving school.\n- Register for the practical test with an administrative unit and check available dates.\n- After passing, submit proof if the administrative unit cannot obtain it from official records.\n\n## deadline | Time limit for further evidence\n\n- Infotujci gives 180 days to submit proof that you passed.\n- Follow the exact deadline in your notice.\n- If you have a valid reason for needing more time, ask the administrative unit for an extension before the deadline.\n\n## fees | Category B example\n\n- The AVP published tariff lists €37.50 for the category B practical test.\n- The driving school charges separately for the vehicle and agreed services.\n- Confirm the amount when booking.",
       "conditions": {
         "driving-practical-test-proof": "Required if you must take a practical test for the exchange."
       }
@@ -356,7 +447,7 @@
     "receive-slovenian-driving-licence": {
       "title": "Receive and check your Slovenian licence",
       "summary": "Arrange delivery and handover of the foreign licence, then check the details on your new card.",
-      "markdown": "## actions | How do you receive the new licence?\n- When applying, confirm how it will be delivered and when you must surrender your original foreign licence. If you still have it, follow the administrative unit's instructions for handing it over and collecting the new licence in person.\n- When you receive it, check your name, the card expiry date, recognised categories, category expiry dates and restrictions.\n\n## result | What happens to the foreign licence?\n- The administrative unit returns the exchanged licence to the authority that issued it. National categories with no Slovenian equivalent can be omitted."
+      "markdown": "## actions | How do you receive the new licence?\n\n- When applying, confirm how it will be delivered and when you must surrender your original foreign licence.\n- If you still have it, follow the administrative unit's instructions for handing it over and collecting the new licence in person.\n- When you receive it, check your name, the card expiry date, recognised categories, category expiry dates and restrictions.\n\n## result | What happens to the foreign licence?\n\n- The administrative unit returns the exchanged licence to the authority that issued it.\n- National categories with no Slovenian equivalent can be omitted."
     }
   },
   "documents": {

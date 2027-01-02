@@ -1,7 +1,7 @@
 {
   "_source": {
     "title": [
-      "0199f71db8b25c0d86f1cb2b2aa86918db6c358e9248c6e08b7bc80f79a6c266"
+      "68698411b03428d5fa873e5191a6896e2b7e397ace524b522606745e96853b32"
     ],
     "summary": [
       "9588f8e9230ff5f59fce6dc87e6f8f1a1841bce9a46ecec83b307930300577df"
@@ -14,15 +14,29 @@
     ],
     "steps/check-tax-residency/markdown": [
       "90afbfc9955a2148c97d3121c247629ede41940d6f8e1a8f63bab8e87989ecb6",
-      "400e56ea897e389a5787e9f0357a9a8cb66615b38a70afd0ab2ff06df812ffb6",
-      "2b1107c480554364106d41c21ae660bb3256763bed4f798b87a624953ead574b",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a961b8a2a9fba56040aac7f06288bd19795e5296623adb54ce5aa4c5dea928f8",
+      "dd9d53e13d55cfc1c69cf809dfb3be8cea6bfc9db82da7b9ed803755379cd63c",
+      "fe370591ed67692caf6a22f7d9bb4dc3b5254060f3667bfecaf2ef5410b8aaad",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "1f915b797ec486821a650564981c241042f2340666f378ef545000df3f208a22",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "84dc21e82573ba35748f8674b5aadf569fa3c7779be05981b5bf6ac1f5ed54fa",
+      "95e77375493aa92c8a96a3830707ddbb174dd6ac85b3067367d04a77381f4d5d",
+      "8960658c171dc441ff7ad3dc082ee296f3457e42f48d8eedff497a5652ae7407",
+      "2b66d09e0c25ac67d59dac36c5e38fda2585278d3735f24f717b124a39fe2379",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "702d90987d25d3cdae7409011e3148d7f1e0fb2dcde37a79b2204b4b9973a92f",
-      "2133b4398c237bb54dd30076598eb07023c19b34f1b3a5ce5ac123eadc0dc56d",
-      "586eee6cc910fd84cbaccd76191414705f02fa1243ac75c1f8ede5e242e668c0",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a2918ab40903df72319dd1d6d447a6be2aca5686781a2090f529b0986e21441d",
+      "559aa9608561ffeab22257bdad919ffc7e23dd17375838a9d70a93d573fdd5df",
+      "806701876d95fecd5d6e36d042a84ff87e2bdf9aec51b9106d267dbc7d5657e0",
+      "705a154576a128757025c115ed0a92f082dbba76e35f4e5a6f947c304b7cb209",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "64235f6ad3f0eb245cddd9d064742f16cf52c5244a5618652ce1701652bd8102",
-      "df94a8fe285020ecceaad855ef83155d79c7b3441517da124087a7abec841e7e"
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "92f64599c03ace1a1b5a3f9ea5056c4b81a015b36a6b0a3bbad9ed8b4f871fa8",
+      "9bb6fecddbb0e2621352a90cd4b08f3c540f85194454b52b008fc78aafee1aa4"
     ],
     "steps/collect-residency-evidence/title": [
       "257e8f1997a9002bd58907edfa36619fc209c94f66755b1316c27cd8a30254a4"
@@ -32,12 +46,20 @@
     ],
     "steps/collect-residency-evidence/markdown": [
       "a61495ba1c22a63044cceb764e2e0e98ccee43ce8c4c0bee2eaadee064643756",
-      "5d527562c68f2308a0080b40f704ff9faf4cdf5804e3e799fbe8d3a1e14ad2d7",
-      "d20917c22ae2cfb0eccb599aae4303592a143ccd95a904187c99e9b12f7aa81b",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "5abec607d3309e9fc96c663591a514637bd2fe7f0408e5a94a06a964aa3964a8",
+      "6376d0c4add9218483323ebac4e90e15f48e9ebb4f0fc7e6f8eed2eaacdfb881",
+      "367b6f400fa3e8d5dc4afbe94dad6487ddb63f642a880627dacf79945044e36c",
+      "f7eafaaba7b5b339fc43558f34416607aa7e9683525e21ec2d1457c52a71539b",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "c8878e7154ba3967390f843d5d2a3c8eab4b0392c95b1205cbebdbba270784ea",
-      "b89b68beb80b9a9f096ad081145b2c9ff8b03d22fe218870ee5832771fe819d9",
-      "6e51ea3c207ffb7c3a4550389aec5a1d5daeca183c4c0d47069a4e3dcc44b510"
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "49de04b75b50f7d41fe74172e9f34523849948a06c82fbe83c33f95f75733d0d",
+      "b7b60bacbc6fa8d3b1729c78b1d7f09ffb33fe30e0cdd4a51db522f69cc1ce3a",
+      "f6f1690f89c256615dc69dbde3ea639c823fcd20a62187ff323c0373659a2cae",
+      "d4fbafc9e5888bc3165bcd700cd864fe559bfa37838c3f8130084f7b087f17b1",
+      "cf7adde1ebc0fca207b3856c1e13f10468d7f7cf09fb371b033b43d822e27b34",
+      "88abb8b826e6632140cc02f01620ed42de03a44ecf36e54205645c04847cb8a5"
     ],
     "steps/collect-residency-evidence/conditions/single-residence-work-permit": [
       "bda97467cdd2af3c4c2fa8f89e4516475bb2e0252002f38f367929724afd1331"
@@ -65,35 +87,76 @@
     ],
     "steps/complete-arrival-questionnaire/markdown": [
       "c5bbf604a2f69dbf5e0bcf92ca3f319b37f2cd547095aaf032894b20d1d280a6",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "19b8bedec33c2815dbb9d7ac3f530a49446554f0dd054e106d0e1e677a743338",
       "7f3249e74e3b6d0f9d710da6549683d98a117743ca76025bf894b4051ca65ae3",
       "d2bc51fa6dc6e113cf8e507e8ee1280d736f18e04129e9b6776cbf98429dc177",
       "52d9a84738c8dbfd24cd31d829399b0b829fc4a6fd461dc62426200fbeee226c",
       "656ee55a7c983e3f8cbabe5e00263043ddc6344bec4b67e3bca03a1b5804fdc7",
       "706941942cff216a0531f81bccb47841fc7b601d43435a2d743f9558e4109d94",
-      "c1558bc15a81e2dcc00f0770e51017a25bfad690968bd51d9d551f4b0a2be61d",
-      "ed668adaaea47bf52a39cb6679262432654d2abfe979d55719105d70845f7cbb",
-      "217c6e3f59200b586ba38e55f52033ee6bef7a7de2ba97b1958a439620b1aef6",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "7ee19c6a268323a4964ce172b6f129f9b2ab516bf5f2991cfdbf5664d17bbeb7",
-      "6a3d05956a231db6e28646046b27d4e72da3071fb060474e5f54bcb4caf9a97d",
-      "7686f41d411177daffa7af7295b3901ad842dea1515f85b75b472e43067799bb",
-      "5e8e092baf0e3dc7719f7227e74585788f5306a627c957f1e4848d74b61a8783",
+      "b071992df8f567e1dcbf1f1c7dcb5c0531a169eba298b053f25570c98f15ef96",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "c1558bc15a81e2dcc00f0770e51017a25bfad690968bd51d9d551f4b0a2be61d",
+      "27e24a3f4a8809a371fa639fd9e94dc06a060963188f71b81580ad12313c1e1e",
+      "f9c1adc38fe3300d68c307959d0a8c2b3ae43e5b33f979cd409f6c0a9ba7c70e",
+      "340ec85f3464fd20eed6a1b16235368a6f24e18209ac9b61d06c21d462ec8eba",
+      "c0baa09e87d79055d14bcc07690c82b124429aa3bfc92879cb04cdb7d3ace847",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "b891df904b07347b79c4ace9bc47c7f53c2662316563125060e02b2239d34f6b",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "24df76aeabef77013f37034775bd0162c2b01475f45d71bdfb02e8ffda66436f",
+      "f7a14e68fbb6d9177faafe2330e230865b950faaea142113cc0f8949d3fabbaf",
+      "61f9f0a6c9c97a9998bf593d69e8d9eb4317544e2ed9daef48acd23dac06c724",
+      "93feb761fa28faad7b4d6eb9a2eaf9a8f64d9c14f0c5393df8887f41a58cad64",
+      "9a23cb7f0520d64294172ac67155054dcce021416e65e33bc0b20c2d6294c90c",
+      "440f9c384adcde444e4b5c34365e5dc37279b0e7141eb1b456b2676c4f12cd5d",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "663e31ad67f0d2b794c6ea20dde7f64fc4a996b4b2b5806ae877f28929db0722",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "39c1b3178dd889cfa38fb53972cf950199fef28ef53560bb041ff803f41fa48a",
+      "d1895f45208443cfc2859d431111152fa2cf098e21f743f39ae220c8950de1b1",
+      "544b4504d9c8cc98b3678997839e00e8d99cc686a2fc6860cbf9959f7a49672c",
+      "52bf0aedb27fedfc3b9b67c9367919ea06cc4a3f54c2461756bdc03be5790fc5",
+      "71af7bce8ec1997c9a499baa9b5b0ca89aad64fd29ba3a479afe4a4c458c7be8",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "eaba20e7bb4336fed864768a80afd932d30cd25f6baf12cd01ef79db0e021dfd",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "83bfe27511f598288a2b3b5ae2bd1d81bb03b828339606eef1b0ff4ca8d4724a",
+      "7492bf6bc59d506ffa9aba0fbe28028fcc3984c6dc0f240304d20ce3c1a20fc4",
+      "9c24496ab225b5cd509c87fece1cb289e771b55a27f83dc19223e39d7f60704e",
       "a03031241ea7cc0681d9f0743d6fcf17afc814056ad45cb6f6e761a1c7af73cd",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "3739ddcb35bdb45bfa8d4e630a2251e1a5a988eb34c4d1100311600214b17d09",
-      "e8afa356893452d4aabdc129029160171b3182202d1b7d4c13f5d79baaced5df",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a2cf970d26650999da65bf6d73c5c41fa7d21f2dec2a429d77b32bb02b9711a9",
+      "144b192b2daa804c4b0ef7c580f81a3027b7dc62bb3df724e0593db70b36ff19",
+      "6adb48b6e21ca4dbca9b7e6f572481b552f571c2d006ebf220bd865ac2511900",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "6c310c7d5b8f90e4b25569a61ace4ea97f8b78c46bb352ebc075e15db0660356",
-      "15eaedfb3358650c7f2c27c40ff151bebf770932bd9e160434fb6500f80ae7d1",
-      "46a9bd12e2504ed78a19f2a45cea8f42086eac413aef33bd1755f8d831c119aa",
-      "1f8c17b1163768e17d558db682709eb3d74c628677725154c9996909ff5e3d82",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "9330ae39bc01cfcff0603c3a174fd9fae975c65b551fadb62e18005738690f45",
+      "2a2fe7e220da6d3a6fbf6b7fed37d8d98f5a651decc95b7b7c1397271ba35f5c",
+      "4e164efb4cb9729378be4cabf4e9d293da8785e798c3c65abc794c70da9d9502",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "c8b5708f01af292d28c474ffeb0c11118d3ffe18e323415f3c241a264e7f1b2b",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "e0b8c8a26ba984792546b411aec08857b2e52781efc7092d9caa55811ea6a46e",
+      "670916859fcbe8040d1ca3d5cfea549df86b0b50380ac94c81900aec2d912bcf",
+      "d0ac5656e0fe8cf0c00f1bdd931d4b3728146d7973fb40413728037e75dba379",
+      "2a2fe7e220da6d3a6fbf6b7fed37d8d98f5a651decc95b7b7c1397271ba35f5c",
+      "f9ead6710582d8f2cd818b5fd907710b49411c1bba9dee6e095f8198271edd4b",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "a72953238e896a9c40cd9155a6b586af6d37905358abfd62884a070679dc3c20",
-      "ff2134ba7aa76769966e2ab3880010c506c34d60c143b6b82eafbc227cc0b209",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "10b4563b2b3a94c13d3130284c6a504b7ef20349225835f02b2e776c779f4ffe",
+      "cc7c1f35e699404cd21b6962f3738d25b8f4b00f572c42b487087c3d1f02f334",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "ffb7f307960fbb5a6a106f42718cf4d02dd4273103e9b94b0b50057765a0ef1b",
-      "ced20a1815911e29f10856792dae6cb5269c7024a1946c243f84534ae6b857ec"
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ab454a6c41196f8f0c2ba432314e8fe2e7963974bb3815b7bffb22f9775228ec",
+      "f4f9dfc836ff58b408fd1c94e607bcb98fdbd9fbea25672d76fb2afa84f5976c",
+      "fc16f8414a2161723f134591984b26cb2f0be56b4c99012f800ad73f79b8b492"
     ],
     "steps/submit-residency-application/title": [
       "6539fde022056dd1e4b01cc8ef0bf6ce0e977e1c862ee214b028b284a7db035a"
@@ -103,10 +166,13 @@
     ],
     "steps/submit-residency-application/markdown": [
       "f1b7251ed781b6565bfc21381a3e71ae4731e5071e4e2a50b2d7b93f35f104ad",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "aee67d682fa0e404df8bcbe86633cc8c4d6fa651057906cb1f47e797fdedd1fc",
-      "30b61674193094dff496e74b78ab1a3c1c0b2854410df2b3da13a580bbe286c2",
+      "c4c95f5dbce31bab6741e4b959f9500c063d7358b861a83a40cd2e22cd097a7b",
+      "142feabe75e5ab763e83deba52f9c3b78194ca0cf7b56f4e80a659e53d343d51",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "e6a679c5a1120c6ce6aaa74942d004fd96cad522d0bd53a0ae7862995c2f7103",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "0ddfc443aa48ba7234fd2c54e70659f08b2d14be0e2e1163fb565a0e875d73a6"
     ],
     "steps/follow-residency-application/title": [
@@ -117,8 +183,11 @@
     ],
     "steps/follow-residency-application/markdown": [
       "e6410513b37f9023adedde12f00d56739dc47d84afa894d617453bfd1e8be047",
-      "916aeb58a26b6f1d8acd8304262af2ddc61f7516bcc156c7db06c9f5fded75be",
-      "51fd9d0d98f53fa41c16f2ced3295c7b8c09a35e9e02fcf49074959b3c448177"
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "f7536fa439d9523d3001023f1e74d7efb62c3c47e42e74dde98d09bf04bd4d3d",
+      "052e31d5e664e76d5c3889ee31c0283854cba3079c172c042455a76374a01926",
+      "330b2d3832ce9fbcf311b0faf35f355f49b675bb508ec08200c060a47cb2b009",
+      "b4bae875e2cce594effdec950b579b54a06ea7824955afcd02ac46675c801b0d"
     ],
     "steps/follow-residency-application/conditions/family-residence-evidence": [
       "85d829957280cd91a13a5dbe6a73d2e48dd46d5dae5e58355600e40c99e6a409"
@@ -131,11 +200,18 @@
     ],
     "steps/receive-residency-decision/markdown": [
       "4e1ff14b2fe64a64e40296afdad3809e99c8c2c5cdb0e6d611dd4801766a942a",
-      "9734dc6085d458607e458db3c0bc2d2e4486fc10f373ca9027dd21fe4fe9f602",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "0a750bd14a37b76305bc968a2451ca0517699a4c63a8d621425c7507b360f945",
+      "efafc78494361260300578e08582f3e967ce42f95bcf9fad8682762051c3995f",
+      "9e8b188cb672a3590b06f14800ad415bb542f3b0e22882472079b795f755341d",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "c4c1fd80d2fdd963170a56c30cf1dfcba7b8536a86c4b77f416c1832c1b6ed2d",
-      "5f8cbe9f74362f22576a3cf8f9a3f858bb85c9d756049c466da061649c6b4b45",
-      "4e97e85650c440cfed99f5166146b8273ce1012f0116dc983a0f3ff1ba68eb04"
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "d1340c18f50e43cacc69f97407a32d4a14bfac698ef749b297ddcaf9711e9c8f",
+      "bb33be36c8e47360ed66dfee7eeaaa6634301271ff842838cf0300ae6f2e3e90",
+      "2218df03cee2a89532e138a22c0f1f5a51413738ca23a0466f98a73d3b9cbbaa",
+      "f655ab7cdbf54c7a32f9009f84d076bc21cf8d75edde86be93c4d921e899e8b2",
+      "124a37b4f5f420c46671a184b394380e6235f8a6387c78d1fe3698c759a8fe2d"
     ],
     "documents/single-residence-work-permit/title": [
       "113fbe3c673c47f3c0699fb1f9576f6209f030a1a6479b350456bf4bf04f62d7"
@@ -246,18 +322,18 @@
       "0ec7b2fabc6448c666500b478eb894e2c53d8a9cb567ddd3afa10322af74ece4"
     ]
   },
-  "title": "Determining tax residence when moving to Slovenia",
+  "title": "Tax residence on arrival",
   "summary": "Ask FURS to determine your tax residence after moving or returning to Slovenia.",
   "steps": {
     "check-tax-residency": {
       "title": "Check whether you need to establish your tax residence",
       "summary": "Check the FURS criteria and the deadline after a change that affects your tax status.",
-      "markdown": "## eligibility | When should you apply?\n- If you move or return to Slovenia and establish ties that affect tax residence, apply to FURS for a determination. FURS deals with tax status. Address registration and residence permits are handled through the respective administrative unit procedures.\n- FURS considers factors including officially registered permanent residence, habitual residence, the centre of personal and economic interests, and presence in Slovenia for more than 183 days in a calendar year. Other ties may be sufficient before reaching that threshold.\n\n## warning | If you are in Slovenia solely to study\n- FURS states that a person who came solely to study is treated as a non-resident. If you meet residence criteria or your circumstances have changed, you can apply for FURS to determine your status.\n- If two countries treat you as a tax resident, tell FURS. A double taxation treaty may affect your status for that period.\n\n## deadline | What is the deadline?\n- eDavki gives a deadline of 8 days from the change that affects tax residence. Identify the date of that change and gather the supporting evidence."
+      "markdown": "## eligibility | When should you apply?\n\n- If you move or return to Slovenia and establish ties that affect tax residence, apply to FURS for a determination.\n- FURS deals with tax status.\n- Address registration and residence permits are handled through the respective administrative unit procedures.\n\n## eligibility | What does FURS consider?\n\n- FURS considers your registered permanent residence and your habitual home.\n- It also considers where your personal and economic interests are centred.\n- One criterion is presence in Slovenia for more than 183 days in the calendar year.\n- Other ties may be sufficient before reaching that threshold.\n\n## warning | If you are in Slovenia solely to study\n\n- FURS states that a person who came solely to study is treated as a non-resident.\n- If you meet residence criteria or your circumstances have changed, you can apply for FURS to determine your status.\n- If two countries treat you as a tax resident, tell FURS.\n- A double taxation treaty may affect your status for that period.\n\n## deadline | What is the deadline?\n\n- eDavki gives a deadline of 8 days from the change that affects tax residence.\n- Identify the date of that change and gather the supporting evidence."
     },
     "collect-residency-evidence": {
       "title": "Gather your details and evidence",
       "summary": "Gather your tax number, addresses, arrival date and evidence for the circumstances you report.",
-      "markdown": "## actions | Which details should you gather?\n- Find your Slovenian tax number. If you do not have one yet, see the guide to getting a Slovenian tax number and the DR-02 procedure.\n- Write down your Slovenian address, previous address abroad, arrival date, expected length of stay and the period you want the decision to cover. Gather details about where you live and where your job, family or other important ties are.\n\n## actions | Which evidence should you attach?\n- Attach evidence supporting your statements. For example, include a copy of your single permit if you hold one, your lease if you rent, or your employment contract if employment is relevant to the application.\n- Depending on your case, prepare proof of registered residence, a work permit or proof of study. FURS may also request proof of your partner’s or children’s address.",
+      "markdown": "## actions | Which details should you gather?\n\n- Find your Slovenian tax number.\n- If you do not have one yet, see the guide to getting a Slovenian tax number and the DR-02 procedure.\n- Write down your Slovenian address, previous address abroad, arrival date, expected length of stay and the period you want the decision to cover.\n- Gather details about where you live and where your job, family or other important ties are.\n\n## actions | Which evidence should you attach?\n\n- Attach evidence supporting your statements.\n- If you have a single residence and work permit, attach a copy.\n- If you rent your home, attach the tenancy agreement.\n- If you rely on employment, attach your employment contract.\n- Depending on your case, prepare proof of registered residence, a work permit or proof of study.\n- FURS may also request proof of your partner’s or children’s address.",
       "conditions": {
         "single-residence-work-permit": "Attach this if you hold a single permit that supports the circumstances you report.",
         "temporary-address-registration-certificate": "Attach this if temporary address registration supports your statements or FURS requests evidence.",
@@ -270,17 +346,17 @@
     "complete-arrival-questionnaire": {
       "title": "Complete the arrival application",
       "summary": "Fill in the official form for your circumstances, list the evidence and sign it.",
-      "markdown": "## actions | Identifikacija posameznika\n- Ime in priimek — enter your full name.\n- Davčna številka — enter your Slovenian tax number.\n- Naslov v Sloveniji — enter the address where you live in Slovenia.\n- Datum rojstva — enter your date of birth.\n- Naslov v tujini pred prihodom v Republiko Slovenijo — enter the address where you lived before arriving.\n- Kontaktni podatki (e-naslov, telefon) — enter an email address and phone number where you can be reached.\n- Datum prihoda v Republiko Slovenijo — enter your actual arrival date in DD.MM.YYYY format.\n- V Sloveniji boste bivali — select stalno (permanently) or začasno (temporarily). For a temporary stay, enter the expected start and end dates.\n- Vloga se nanaša na — select obdobje od and enter the start date, or choose obdobje, ko so izpolnjeni pogoji to request a decision for the period in which you meet the tax residence conditions.\n\n## actions | Razlog prihoda oziroma bivanja\n- Select the actual reason. The employment options distinguish work in Slovenia for a Slovenian employer, daily commuting from another country, work mainly outside Slovenia for a Slovenian employer (more than 183 days in the calendar year), and an assignment to Slovenia by a foreign employer.\n- If you carry out a business or professional activity in Slovenia, select opravljanje dejavnosti v Sloveniji. If you are coming as a partner, child or other dependant, enter that person’s name in Ime/priimek, tax number in DŠ, your relationship in razmerje and the expected duration in čas bivanja v Sloveniji.\n- 1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 covers special cases, including certain diplomatic or consular statuses and work for international organizations or EU institutions. Check the precise conditions before selecting it.\n- If none of the earlier options applies, select drugi razlogi and specify the reason, such as studying, retirement or medical treatment.\n\n## actions | Izjava o zakonskem stanu\n- Indicate whether you are single, married or in a cohabiting relationship, and whether you have children. Where relevant, mark whether your partner or children live v tujini (abroad) or v Sloveniji (in Slovenia). If they live in different countries, explain in Drugi podatki.\n\n## actions | Vezi v Sloveniji in vezi v tujini\n- Središče vaših osebnih interesov — indicate where your main personal ties are, such as where your partner or children live. If you select TUJINA, enter the country. If you have no personal ties in any country, use OSEBNIH VEZI NIMAM V NOBENI DRŽAVI.\n- Središče vaših ekonomskih interesov — indicate where your main employment, business activity, property or investments are. If abroad, enter the country.\n- Običajno bivališče — indicate the country where you normally live as part of your regular life. If you select TUJINA, enter the country. The form asks where you have habitually lived for more than one year.\n\n## actions | Drugi podatki\n- Explain important circumstances not captured by earlier fields, such as when you returned to Slovenia or why your personal and economic ties are in different countries.\n\n## actions | Priloge and signature\n- Under Priloge, mark the copies you are enclosing and list any other evidence. Enter the place in V/Na and the date in dne, then sign in Podpis davčnega zavezanca/ke. Your signature confirms that the information is true, accurate and complete."
+      "markdown": "## actions | Identifikacija posameznika\n\n- Ime in priimek — enter your full name.\n- Davčna številka — enter your Slovenian tax number.\n- Naslov v Sloveniji — enter the address where you live in Slovenia.\n- Datum rojstva — enter your date of birth.\n- Naslov v tujini pred prihodom v Republiko Slovenijo — enter the address where you lived before arriving.\n- Kontaktni podatki (e-naslov, telefon) — enter an email address and phone number where you can be reached.\n\n## actions | Arrival date and period covered by the application\n\n- Datum prihoda v Republiko Slovenijo — enter your actual arrival date in DD.MM.YYYY format.\n- V Sloveniji boste bivali — select stalno (permanently) or začasno (temporarily).\n- For a temporary stay, enter the expected start and end dates.\n- Under Vloga se nanaša na, select obdobje od and enter the start date.\n- If you want FURS to establish the qualifying period, select obdobje, ko so izpolnjeni pogoji.\n\n## actions | Razlog prihoda oziroma bivanja — work\n\n- Select the actual reason.\n- If you work in Slovenia for a Slovenian employer, select the corresponding option.\n- Use the separate option if you commute to work daily from another country.\n- Select work mainly abroad if you work outside Slovenia for a Slovenian employer for more than 183 days in the calendar year.\n- If a foreign employer posts you to Slovenia, select that option.\n- If you carry out a business or professional activity in Slovenia, select opravljanje dejavnosti v Sloveniji.\n\n## actions | If you are joining a family member\n\n- If you arrive as a dependent partner, child or other family member, enter the details of the person you are joining.\n- In Ime/priimek, enter that person’s first name and surname.\n- In DŠ, enter their tax number.\n- In razmerje, enter your relationship.\n- In čas bivanja v Sloveniji, enter the planned length of stay.\n\n## actions | Special and other reasons for arrival\n\n- The option 1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 covers special statuses.\n- Examples include certain diplomatic and consular statuses and work for international organisations or EU institutions.\n- Check the precise conditions before selecting it.\n- If none of the earlier options applies, select drugi razlogi and specify the reason, such as studying, retirement or medical treatment.\n\n## actions | Izjava o zakonskem stanu\n\n- Indicate whether you are single, married or in a cohabiting relationship, and whether you have children.\n- Where relevant, mark whether your partner or children live v tujini (abroad) or v Sloveniji (in Slovenia).\n- If they live in different countries, explain in Drugi podatki.\n\n## actions | Vezi v Sloveniji in vezi v tujini\n\n- Središče vaših osebnih interesov — indicate where your main personal ties are, such as where your partner or children live.\n- If you select TUJINA, enter the country.\n- If you have no personal ties in any country, use OSEBNIH VEZI NIMAM V NOBENI DRŽAVI.\n\n## actions | Economic interests and habitual residence\n\n- Središče vaših ekonomskih interesov — indicate where your main employment, business activity, property or investments are.\n- If abroad, enter the country.\n- Običajno bivališče — indicate the country where you normally live as part of your regular life.\n- If you select TUJINA, enter the country.\n- The form asks where you have habitually lived for more than one year.\n\n## actions | Drugi podatki\n\n- Explain any important circumstances not covered by the previous fields.\n- For example, say when you returned or why your personal and economic ties are in different countries.\n\n## actions | Priloge and signature\n\n- Under Priloge, mark the copies you are enclosing and list any other evidence.\n- Enter the place in V/Na and the date in dne, then sign in Podpis davčnega zavezanca/ke.\n- Your signature confirms that the information is true, accurate and complete."
     },
     "submit-residency-application": {
       "title": "Submit the application to FURS",
       "summary": "Submit the signed application and evidence through eDavki, by email, by post or in person.",
-      "markdown": "## location | How do you submit the application?\n- In eDavki, select Lastni dokument (NF-LD), attach the completed and signed form and evidence, and keep proof of submission.\n- You can also submit in person, by post or by email as a signed scan with attachments. For contact details, start with the financial office where you are registered for tax, as the FURS notice advises.\n\n## fees | Is there a fee?\n- eDavki states that there is no administrative fee for filing this application."
+      "markdown": "## location | How do you submit the application?\n\n- In eDavki, select Lastni dokument (NF-LD), attach the completed and signed form and evidence, and keep proof of submission.\n- You can also submit in person, by post or by email as a signed scan with attachments.\n- For contact details, start with the financial office where you are registered for tax, as the FURS notice advises.\n\n## fees | Is there a fee?\n\n- eDavki states that there is no administrative fee for filing this application."
     },
     "follow-residency-application": {
       "title": "Track the application and respond if asked",
       "summary": "Watch for notices and respond if FURS asks for evidence or clarification.",
-      "markdown": "## actions | How do you respond to a request for more evidence?\n- Keep a copy of the application and attachments. If FURS asks for additional evidence, check what you must demonstrate, how to respond and the deadline stated in the notice.\n- If FURS asks for evidence of where your family lives or of another tie, submit evidence covering the relevant period or explain the circumstances as directed in the notice.",
+      "markdown": "## actions | How do you respond to a request for more evidence?\n\n- Keep a copy of the application and attachments.\n- If FURS asks for additional evidence, check what you must demonstrate, how to respond and the deadline stated in the notice.\n- If FURS asks for proof of where your family lives or another tie, provide a document for the period requested.\n- You can explain the circumstances as instructed in the notice.",
       "conditions": {
         "family-residence-evidence": "Attach this if you need to substantiate your partner’s or children’s address or FURS asks for it."
       }
@@ -288,7 +364,7 @@
     "receive-residency-decision": {
       "title": "Check the decision and notify your payers",
       "summary": "Check the status and period in the FURS decision, then share it with your Slovenian income payers.",
-      "markdown": "## result | What do you receive from FURS?\n- FURS issues an odločba o ugotovitvi rezidentskega statusa, a decision establishing tax residence. Check the status and the period covered. Keep a copy and read the appeal instructions if you think something is incorrect.\n\n## actions | Who must you notify and what should you check next?\n- Tell your Slovenian income payers, such as your employer or student employment service, about the established or changed status and give them the FURS decision.\n- Check your tax obligations for the period in the decision. Slovenian tax residents generally report taxable income from Slovenia and abroad. Non-residents are taxed in Slovenia on Slovenian-source income, subject to the applicable treaty."
+      "markdown": "## result | What do you receive from FURS?\n\n- FURS issues an odločba o ugotovitvi rezidentskega statusa, a decision establishing tax residence.\n- Check the status and the period covered.\n- Keep a copy and read the appeal instructions if you think something is incorrect.\n\n## actions | Who must you notify and what should you check next?\n\n- Notify Slovenian payers of your confirmed or changed status.\n- Send the FURS decision to your employer, student work agency or other payer.\n- Check your tax obligations for the period in the decision.\n- Slovenian tax residents generally report taxable income from Slovenia and abroad.\n- Non-residents are taxed in Slovenia on Slovenian-source income, subject to the applicable treaty."
     }
   },
   "documents": {
