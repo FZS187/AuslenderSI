@@ -1,7 +1,7 @@
 {
   "_source": {
     "title": [
-      "8394d070ca3f3fb1faad5851bd4813c7539b4617c1e288541b0482810b786743"
+      "803f3d55a0a9bbaddaf9ec40ae050efacf5de47d790a5d2eb16da71aecef5961"
     ],
     "summary": [
       "81098ecbe3f0c1b982e0cbd9972acc1ac1cdf84fd0c6bfd5e9c1f45930842717"
@@ -212,7 +212,7 @@
       "0ec7b2fabc6448c666500b478eb894e2c53d8a9cb567ddd3afa10322af74ece4"
     ]
   },
-  "title": "Get a Slovenian tax number",
+  "title": "Slovenian tax number",
   "summary": "Check whether you already have a Slovenian tax number and find out how to submit form DR-02 for your first entry in the tax register.",
   "steps": {
     "check-tax-registration": {

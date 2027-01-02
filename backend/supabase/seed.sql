@@ -2163,9 +2163,9 @@ declare
     }
   },
   "naziv": {
-    "sr": "Zamena strane vozačke dozvole za slovenačku",
-    "en": "Exchange a foreign driving licence for a Slovenian licence",
-    "sl": "Zamenjava tujega vozniškega dovoljenja za slovensko"
+    "sr": "Zamena strane vozačke dozvole",
+    "en": "Exchange a foreign driving licence",
+    "sl": "Zamenjava tujega vozniškega dovoljenja"
   },
   "opis": {
     "sr": "Proveri uslove, rok i potrebu za ispitom prema državi koja je izdala tvoju dozvolu. Zahtev predaj lično u upravnoj enoti.",
@@ -2187,7 +2187,7 @@ declare
         "sl": "Preveri, ali lahko zamenjaš dovoljenje"
       },
       "opis": {
-        "sr": "## Šta prvo proveravaš?\n\n- Za zamenu ti treba važeća strana vozačka dozvola. Ako je istekla, oduzeta ili privremeno oduzeta, ili imaš zabranu vožnje ili izdavanja dozvole, proveri svoj slučaj s upravnom enotom.\n- Uobičajeno prebivalište (običajno prebivališče) je mesto gde zbog ličnih ili poslovnih veza živiš najmanje 185 dana u kalendarskoj godini. Proveri taj uslov odvojeno od datuma prijave adrese.\n- Ako si tek prijavio privremeno prebivalište, Infotujci kao polaznu tačku navodi šest meseci od prve prijave. Proveri s upravnom enotom kada ispunjavaš uslov uobičajenog prebivališta.\n\n## Ako si u Sloveniji zbog studija\n\n- Pohađanje škole ili fakulteta samo po sebi ne prenosi uobičajeno prebivalište. Ako si ovde samo zbog studija, Infotujci navodi da po tom osnovu ne ispunjavaš uslov za zamenu.\n- Ako imaš i druge lične ili poslovne veze sa Slovenijom, pitaj upravnu enotu kako će utvrditi tvoje uobičajeno prebivalište.",
+        "sr": "## Da li je dozvola važeća?\n\n- Za zamenu ti treba važeća strana vozačka dozvola.\n- Ako je dozvola istekla ili je oduzeta, proveri slučaj s upravnom enotom. Isto važi za privremeno oduzimanje.\n- Proveri i ako imaš zabranu vožnje ili izdavanja dozvole.\n\n## Da li ispunjavaš uslov prebivališta?\n\n- Uobičajeno prebivalište (običajno prebivališče) je mesto gde zbog ličnih ili poslovnih veza živiš najmanje 185 dana u kalendarskoj godini.\n- Proveri taj uslov odvojeno od datuma prijave adrese.\n- Ako si tek prijavio privremeno prebivalište, Infotujci kao polaznu tačku navodi šest meseci od prve prijave.\n- Proveri s upravnom enotom kada ispunjavaš uslov uobičajenog prebivališta.\n\n## Ako si u Sloveniji zbog studija\n\n- Pohađanje škole ili fakulteta samo po sebi ne prenosi uobičajeno prebivalište.\n- Ako si ovde samo zbog studija, Infotujci navodi da po tom osnovu ne ispunjavaš uslov za zamenu.\n- Ako imaš i druge lične ili poslovne veze sa Slovenijom, pitaj upravnu enotu kako će utvrditi tvoje uobičajeno prebivalište.",
         "_meta": {
           "slug": "check-exchange-eligibility",
           "summary": {
@@ -2214,71 +2214,107 @@ declare
           "sections": {
             "sr": [
               {
-                "title": "Šta prvo proveravaš?",
-                "markdown": "- Za zamenu ti treba važeća strana vozačka dozvola. Ako je istekla, oduzeta ili privremeno oduzeta, ili imaš zabranu vožnje ili izdavanja dozvole, proveri svoj slučaj s upravnom enotom.\n- Uobičajeno prebivalište (običajno prebivališče) je mesto gde zbog ličnih ili poslovnih veza živiš najmanje 185 dana u kalendarskoj godini. Proveri taj uslov odvojeno od datuma prijave adrese.\n- Ako si tek prijavio privremeno prebivalište, Infotujci kao polaznu tačku navodi šest meseci od prve prijave. Proveri s upravnom enotom kada ispunjavaš uslov uobičajenog prebivališta.",
+                "title": "Da li je dozvola važeća?",
+                "markdown": "- Za zamenu ti treba važeća strana vozačka dozvola.\n- Ako je dozvola istekla ili je oduzeta, proveri slučaj s upravnom enotom. Isto važi za privremeno oduzimanje.\n- Proveri i ako imaš zabranu vožnje ili izdavanja dozvole.",
                 "type": "eligibility",
                 "items": [
-                  "Za zamenu ti treba važeća strana vozačka dozvola. Ako je istekla, oduzeta ili privremeno oduzeta, ili imaš zabranu vožnje ili izdavanja dozvole, proveri svoj slučaj s upravnom enotom.",
-                  "Uobičajeno prebivalište (običajno prebivališče) je mesto gde zbog ličnih ili poslovnih veza živiš najmanje 185 dana u kalendarskoj godini. Proveri taj uslov odvojeno od datuma prijave adrese.",
-                  "Ako si tek prijavio privremeno prebivalište, Infotujci kao polaznu tačku navodi šest meseci od prve prijave. Proveri s upravnom enotom kada ispunjavaš uslov uobičajenog prebivališta."
+                  "Za zamenu ti treba važeća strana vozačka dozvola.",
+                  "Ako je dozvola istekla ili je oduzeta, proveri slučaj s upravnom enotom. Isto važi za privremeno oduzimanje.",
+                  "Proveri i ako imaš zabranu vožnje ili izdavanja dozvole."
+                ]
+              },
+              {
+                "title": "Da li ispunjavaš uslov prebivališta?",
+                "markdown": "- Uobičajeno prebivalište (običajno prebivališče) je mesto gde zbog ličnih ili poslovnih veza živiš najmanje 185 dana u kalendarskoj godini.\n- Proveri taj uslov odvojeno od datuma prijave adrese.\n- Ako si tek prijavio privremeno prebivalište, Infotujci kao polaznu tačku navodi šest meseci od prve prijave.\n- Proveri s upravnom enotom kada ispunjavaš uslov uobičajenog prebivališta.",
+                "type": "eligibility",
+                "items": [
+                  "Uobičajeno prebivalište (običajno prebivališče) je mesto gde zbog ličnih ili poslovnih veza živiš najmanje 185 dana u kalendarskoj godini.",
+                  "Proveri taj uslov odvojeno od datuma prijave adrese.",
+                  "Ako si tek prijavio privremeno prebivalište, Infotujci kao polaznu tačku navodi šest meseci od prve prijave.",
+                  "Proveri s upravnom enotom kada ispunjavaš uslov uobičajenog prebivališta."
                 ]
               },
               {
                 "title": "Ako si u Sloveniji zbog studija",
-                "markdown": "- Pohađanje škole ili fakulteta samo po sebi ne prenosi uobičajeno prebivalište. Ako si ovde samo zbog studija, Infotujci navodi da po tom osnovu ne ispunjavaš uslov za zamenu.\n- Ako imaš i druge lične ili poslovne veze sa Slovenijom, pitaj upravnu enotu kako će utvrditi tvoje uobičajeno prebivalište.",
+                "markdown": "- Pohađanje škole ili fakulteta samo po sebi ne prenosi uobičajeno prebivalište.\n- Ako si ovde samo zbog studija, Infotujci navodi da po tom osnovu ne ispunjavaš uslov za zamenu.\n- Ako imaš i druge lične ili poslovne veze sa Slovenijom, pitaj upravnu enotu kako će utvrditi tvoje uobičajeno prebivalište.",
                 "type": "warning",
                 "items": [
-                  "Pohađanje škole ili fakulteta samo po sebi ne prenosi uobičajeno prebivalište. Ako si ovde samo zbog studija, Infotujci navodi da po tom osnovu ne ispunjavaš uslov za zamenu.",
+                  "Pohađanje škole ili fakulteta samo po sebi ne prenosi uobičajeno prebivalište.",
+                  "Ako si ovde samo zbog studija, Infotujci navodi da po tom osnovu ne ispunjavaš uslov za zamenu.",
                   "Ako imaš i druge lične ili poslovne veze sa Slovenijom, pitaj upravnu enotu kako će utvrditi tvoje uobičajeno prebivalište."
                 ]
               }
             ],
             "en": [
               {
-                "title": "What should you check first?",
-                "markdown": "- You need a valid foreign driving licence. If it has expired, been withdrawn or temporarily suspended, or you are banned from driving or from obtaining a licence, check your case with an administrative unit.\n- Normal residence (običajno prebivališče) is where you live for at least 185 days in a calendar year because of personal or occupational ties. Check this requirement separately from the date you registered your address.\n- If you recently registered a temporary address, Infotujci gives six months from first registration as a starting point. Ask an administrative unit when you meet the normal residence requirement.",
+                "title": "Is your licence valid?",
+                "markdown": "- You need a valid foreign driving licence.\n- If your licence has expired or was revoked, check with the administrative unit. Do the same if it was taken away temporarily.\n- Check with them too if you are banned from driving or obtaining a licence.",
                 "type": "eligibility",
                 "items": [
-                  "You need a valid foreign driving licence. If it has expired, been withdrawn or temporarily suspended, or you are banned from driving or from obtaining a licence, check your case with an administrative unit.",
-                  "Normal residence (običajno prebivališče) is where you live for at least 185 days in a calendar year because of personal or occupational ties. Check this requirement separately from the date you registered your address.",
-                  "If you recently registered a temporary address, Infotujci gives six months from first registration as a starting point. Ask an administrative unit when you meet the normal residence requirement."
+                  "You need a valid foreign driving licence.",
+                  "If your licence has expired or was revoked, check with the administrative unit. Do the same if it was taken away temporarily.",
+                  "Check with them too if you are banned from driving or obtaining a licence."
+                ]
+              },
+              {
+                "title": "Do you meet the residence requirement?",
+                "markdown": "- Normal residence (običajno prebivališče) is where you live for at least 185 days in a calendar year because of personal or occupational ties.\n- Check this requirement separately from the date you registered your address.\n- If you recently registered a temporary address, Infotujci gives six months from first registration as a starting point.\n- Ask an administrative unit when you meet the normal residence requirement.",
+                "type": "eligibility",
+                "items": [
+                  "Normal residence (običajno prebivališče) is where you live for at least 185 days in a calendar year because of personal or occupational ties.",
+                  "Check this requirement separately from the date you registered your address.",
+                  "If you recently registered a temporary address, Infotujci gives six months from first registration as a starting point.",
+                  "Ask an administrative unit when you meet the normal residence requirement."
                 ]
               },
               {
                 "title": "If you are in Slovenia to study",
-                "markdown": "- Attending school or university by itself does not transfer your normal residence. If you are here solely to study, Infotujci says this basis does not meet the residence requirement for exchange.\n- If you also have other personal or occupational ties to Slovenia, ask the administrative unit how it will determine your normal residence.",
+                "markdown": "- Attending school or university by itself does not transfer your normal residence.\n- If you are here solely to study, Infotujci says this basis does not meet the residence requirement for exchange.\n- If you also have other personal or occupational ties to Slovenia, ask the administrative unit how it will determine your normal residence.",
                 "type": "warning",
                 "items": [
-                  "Attending school or university by itself does not transfer your normal residence. If you are here solely to study, Infotujci says this basis does not meet the residence requirement for exchange.",
+                  "Attending school or university by itself does not transfer your normal residence.",
+                  "If you are here solely to study, Infotujci says this basis does not meet the residence requirement for exchange.",
                   "If you also have other personal or occupational ties to Slovenia, ask the administrative unit how it will determine your normal residence."
                 ]
               }
             ],
             "sl": [
               {
-                "title": "Kaj najprej preveriš?",
-                "markdown": "- Za zamenjavo potrebuješ veljavno tuje vozniško dovoljenje. Če je poteklo, je odvzeto ali začasno odvzeto oziroma imaš prepoved vožnje ali izdaje dovoljenja, svoj primer preveri pri upravni enoti.\n- Običajno prebivališče je kraj, kjer zaradi osebnih ali poklicnih vezi živiš najmanj 185 dni v koledarskem letu. Ta pogoj preveri ločeno od datuma prijave naslova.\n- Če si začasno prebivališče prijavil pred kratkim, Infotujci kot izhodišče navaja šest mesecev od prve prijave. Pri upravni enoti preveri, kdaj izpolnjuješ pogoj običajnega prebivališča.",
+                "title": "Ali je dovoljenje veljavno?",
+                "markdown": "- Za zamenjavo potrebuješ veljavno tuje vozniško dovoljenje.\n- Če je dovoljenje poteklo ali je odvzeto, preveri primer pri upravni enoti. Enako velja za začasni odvzem.\n- Preveri tudi, če imaš prepoved vožnje ali izdaje dovoljenja.",
                 "type": "eligibility",
                 "items": [
-                  "Za zamenjavo potrebuješ veljavno tuje vozniško dovoljenje. Če je poteklo, je odvzeto ali začasno odvzeto oziroma imaš prepoved vožnje ali izdaje dovoljenja, svoj primer preveri pri upravni enoti.",
-                  "Običajno prebivališče je kraj, kjer zaradi osebnih ali poklicnih vezi živiš najmanj 185 dni v koledarskem letu. Ta pogoj preveri ločeno od datuma prijave naslova.",
-                  "Če si začasno prebivališče prijavil pred kratkim, Infotujci kot izhodišče navaja šest mesecev od prve prijave. Pri upravni enoti preveri, kdaj izpolnjuješ pogoj običajnega prebivališča."
+                  "Za zamenjavo potrebuješ veljavno tuje vozniško dovoljenje.",
+                  "Če je dovoljenje poteklo ali je odvzeto, preveri primer pri upravni enoti. Enako velja za začasni odvzem.",
+                  "Preveri tudi, če imaš prepoved vožnje ali izdaje dovoljenja."
+                ]
+              },
+              {
+                "title": "Ali izpolnjuješ pogoj običajnega prebivališča?",
+                "markdown": "- Običajno prebivališče je kraj, kjer zaradi osebnih ali poklicnih vezi živiš najmanj 185 dni v koledarskem letu.\n- Ta pogoj preveri ločeno od datuma prijave naslova.\n- Če si začasno prebivališče prijavil pred kratkim, Infotujci kot izhodišče navaja šest mesecev od prve prijave.\n- Pri upravni enoti preveri, kdaj izpolnjuješ pogoj običajnega prebivališča.",
+                "type": "eligibility",
+                "items": [
+                  "Običajno prebivališče je kraj, kjer zaradi osebnih ali poklicnih vezi živiš najmanj 185 dni v koledarskem letu.",
+                  "Ta pogoj preveri ločeno od datuma prijave naslova.",
+                  "Če si začasno prebivališče prijavil pred kratkim, Infotujci kot izhodišče navaja šest mesecev od prve prijave.",
+                  "Pri upravni enoti preveri, kdaj izpolnjuješ pogoj običajnega prebivališča."
                 ]
               },
               {
                 "title": "Če si v Sloveniji zaradi študija",
-                "markdown": "- Obiskovanje šole ali fakultete samo po sebi ne pomeni prenosa običajnega prebivališča. Če si tukaj samo zaradi študija, Infotujci navaja, da na tej podlagi ne izpolnjuješ pogoja za zamenjavo.\n- Če imaš s Slovenijo tudi druge osebne ali poklicne vezi, vprašaj upravno enoto, kako bo ugotovila tvoje običajno prebivališče.",
+                "markdown": "- Obiskovanje šole ali fakultete samo po sebi ne pomeni prenosa običajnega prebivališča.\n- Če si tukaj samo zaradi študija, Infotujci navaja, da na tej podlagi ne izpolnjuješ pogoja za zamenjavo.\n- Če imaš s Slovenijo tudi druge osebne ali poklicne vezi, vprašaj upravno enoto, kako bo ugotovila tvoje običajno prebivališče.",
                 "type": "warning",
                 "items": [
-                  "Obiskovanje šole ali fakultete samo po sebi ne pomeni prenosa običajnega prebivališča. Če si tukaj samo zaradi študija, Infotujci navaja, da na tej podlagi ne izpolnjuješ pogoja za zamenjavo.",
+                  "Obiskovanje šole ali fakultete samo po sebi ne pomeni prenosa običajnega prebivališča.",
+                  "Če si tukaj samo zaradi študija, Infotujci navaja, da na tej podlagi ne izpolnjuješ pogoja za zamenjavo.",
                   "Če imaš s Slovenijo tudi druge osebne ali poklicne vezi, vprašaj upravno enoto, kako bo ugotovila tvoje običajno prebivališče."
                 ]
               }
             ]
           }
         },
-        "en": "## What should you check first?\n\n- You need a valid foreign driving licence. If it has expired, been withdrawn or temporarily suspended, or you are banned from driving or from obtaining a licence, check your case with an administrative unit.\n- Normal residence (običajno prebivališče) is where you live for at least 185 days in a calendar year because of personal or occupational ties. Check this requirement separately from the date you registered your address.\n- If you recently registered a temporary address, Infotujci gives six months from first registration as a starting point. Ask an administrative unit when you meet the normal residence requirement.\n\n## If you are in Slovenia to study\n\n- Attending school or university by itself does not transfer your normal residence. If you are here solely to study, Infotujci says this basis does not meet the residence requirement for exchange.\n- If you also have other personal or occupational ties to Slovenia, ask the administrative unit how it will determine your normal residence.",
-        "sl": "## Kaj najprej preveriš?\n\n- Za zamenjavo potrebuješ veljavno tuje vozniško dovoljenje. Če je poteklo, je odvzeto ali začasno odvzeto oziroma imaš prepoved vožnje ali izdaje dovoljenja, svoj primer preveri pri upravni enoti.\n- Običajno prebivališče je kraj, kjer zaradi osebnih ali poklicnih vezi živiš najmanj 185 dni v koledarskem letu. Ta pogoj preveri ločeno od datuma prijave naslova.\n- Če si začasno prebivališče prijavil pred kratkim, Infotujci kot izhodišče navaja šest mesecev od prve prijave. Pri upravni enoti preveri, kdaj izpolnjuješ pogoj običajnega prebivališča.\n\n## Če si v Sloveniji zaradi študija\n\n- Obiskovanje šole ali fakultete samo po sebi ne pomeni prenosa običajnega prebivališča. Če si tukaj samo zaradi študija, Infotujci navaja, da na tej podlagi ne izpolnjuješ pogoja za zamenjavo.\n- Če imaš s Slovenijo tudi druge osebne ali poklicne vezi, vprašaj upravno enoto, kako bo ugotovila tvoje običajno prebivališče."
+        "en": "## Is your licence valid?\n\n- You need a valid foreign driving licence.\n- If your licence has expired or was revoked, check with the administrative unit. Do the same if it was taken away temporarily.\n- Check with them too if you are banned from driving or obtaining a licence.\n\n## Do you meet the residence requirement?\n\n- Normal residence (običajno prebivališče) is where you live for at least 185 days in a calendar year because of personal or occupational ties.\n- Check this requirement separately from the date you registered your address.\n- If you recently registered a temporary address, Infotujci gives six months from first registration as a starting point.\n- Ask an administrative unit when you meet the normal residence requirement.\n\n## If you are in Slovenia to study\n\n- Attending school or university by itself does not transfer your normal residence.\n- If you are here solely to study, Infotujci says this basis does not meet the residence requirement for exchange.\n- If you also have other personal or occupational ties to Slovenia, ask the administrative unit how it will determine your normal residence.",
+        "sl": "## Ali je dovoljenje veljavno?\n\n- Za zamenjavo potrebuješ veljavno tuje vozniško dovoljenje.\n- Če je dovoljenje poteklo ali je odvzeto, preveri primer pri upravni enoti. Enako velja za začasni odvzem.\n- Preveri tudi, če imaš prepoved vožnje ali izdaje dovoljenja.\n\n## Ali izpolnjuješ pogoj običajnega prebivališča?\n\n- Običajno prebivališče je kraj, kjer zaradi osebnih ali poklicnih vezi živiš najmanj 185 dni v koledarskem letu.\n- Ta pogoj preveri ločeno od datuma prijave naslova.\n- Če si začasno prebivališče prijavil pred kratkim, Infotujci kot izhodišče navaja šest mesecev od prve prijave.\n- Pri upravni enoti preveri, kdaj izpolnjuješ pogoj običajnega prebivališča.\n\n## Če si v Sloveniji zaradi študija\n\n- Obiskovanje šole ali fakultete samo po sebi ne pomeni prenosa običajnega prebivališča.\n- Če si tukaj samo zaradi študija, Infotujci navaja, da na tej podlagi ne izpolnjuješ pogoja za zamenjavo.\n- Če imaš s Slovenijo tudi druge osebne ali poklicne vezi, vprašaj upravno enoto, kako bo ugotovila tvoje običajno prebivališče."
       },
       "ciljna_skupina": "ALL"
     },
@@ -2291,7 +2327,7 @@ declare
         "sl": "Preveri, ali moraš opraviti praktični izpit"
       },
       "opis": {
-        "sr": "## Srbija, BiH, Crna Gora, Severna Makedonija i Kosovo\n\n- Za važeću dozvolu iz ovih pet zemalja možeš koristiti zamenu bez praktičnog ispita najkasnije godinu dana od dana prijave prebivališta u Sloveniji, ako ispunjavaš ostale uslove.\n- Ako je prošlo više od godinu dana, primenjuje se redovna zamena po članu 67 i potreban je praktični ispit. Rok se računa od prijave prebivališta, a pravilo važi od 20. decembra 2025.\n- Ako je postupak započet pre 20. decembra 2025, završava se po ranijim pravilima uz praktični ispit.\n- Primer za srpsku dozvolu: ako si prijavio prebivalište 15. februara 2026, jednogodišnji rok ističe 15. februara 2027. Proveri uslove i predaj zahtev dovoljno rano da upravna enota obradi zamenu u roku.\n\n## Kako je za druge zemlje?\n\n- EU, Island, Lihtenštajn i Norveška – zamena važeće dozvole je dobrovoljna i praktični ispit nije potreban.\n- Švajcarska, San Marino, Ujedinjeno Kraljevstvo, Ostrvo Man, Gernzi, Džerzi i Gibraltar – nema praktičnog ispita pri zameni.\n- Japan – izuzetak od praktičnog ispita važi za AM, A1, A2, A, B1 i B. Južna Koreja, UAE i Australija – važi za B1 i B.\n- Za ostale zemlje i kategorije praktični ispit je pravilo. Ako si EU/EEP dozvolu dobio prethodnom zamenom dozvole iz treće države, pitaj upravnu enotu kako će tretirati tvoju dozvolu.\n\n## Ako imaš probnu dozvolu iz Srbije\n\n- Zvanični izvori koje navodimo ne potvrđuju da se srpska probna vozačka dozvola prihvata za zamenu. Pitaj upravnu enotu za svoju vrstu dozvole pre zakazivanja pregleda ili ispita. Posebno proveri da li s njom smeš da voziš u Sloveniji.",
+        "sr": "## Srbija, BiH, Crna Gora, Severna Makedonija i Kosovo\n\n- Važeću dozvolu iz ovih pet zemalja možeš zameniti bez praktičnog ispita ako ispunjavaš ostale uslove.\n- Za zamenu bez ispita rok je godinu dana od prijave prebivališta u Sloveniji.\n- Ako je prošlo više od godinu dana, primenjuje se redovna zamena po članu 67 i potreban je praktični ispit.\n- Rok se računa od prijave prebivališta, a pravilo važi od 20. decembra 2025.\n- Ako je postupak započet pre 20. decembra 2025, završava se po ranijim pravilima uz praktični ispit.\n\n## Primer roka za dozvolu iz Srbije\n\n- Ako si sa srpskom dozvolom prijavio prebivalište 15. februara 2026, rok ističe 15. februara 2027.\n- Proveri uslove i predaj zahtev dovoljno rano da upravna enota završi zamenu u roku.\n\n## Kako je za druge zemlje?\n\n- EU, Island, Lihtenštajn i Norveška – zamena važeće dozvole je dobrovoljna i praktični ispit nije potreban.\n- Švajcarska, San Marino, Ujedinjeno Kraljevstvo, Ostrvo Man, Gernzi, Džerzi i Gibraltar – nema praktičnog ispita pri zameni.\n- Japan – izuzetak od praktičnog ispita važi za AM, A1, A2, A, B1 i B.\n- Južna Koreja, UAE i Australija – važi za B1 i B.\n- Za ostale zemlje i kategorije praktični ispit je pravilo.\n- Ako si EU/EEP dozvolu dobio prethodnom zamenom dozvole iz treće države, pitaj upravnu enotu kako će tretirati tvoju dozvolu.\n\n## Ako imaš probnu dozvolu iz Srbije\n\n- Zvanični izvori koje navodimo ne potvrđuju da se srpska probna vozačka dozvola prihvata za zamenu.\n- Pitaj upravnu enotu za svoju vrstu dozvole pre zakazivanja pregleda ili ispita.\n- Posebno proveri da li s njom smeš da voziš u Sloveniji.",
         "_meta": {
           "slug": "check-practical-test",
           "summary": {
@@ -2323,103 +2359,145 @@ declare
             "sr": [
               {
                 "title": "Srbija, BiH, Crna Gora, Severna Makedonija i Kosovo",
-                "markdown": "- Za važeću dozvolu iz ovih pet zemalja možeš koristiti zamenu bez praktičnog ispita najkasnije godinu dana od dana prijave prebivališta u Sloveniji, ako ispunjavaš ostale uslove.\n- Ako je prošlo više od godinu dana, primenjuje se redovna zamena po članu 67 i potreban je praktični ispit. Rok se računa od prijave prebivališta, a pravilo važi od 20. decembra 2025.\n- Ako je postupak započet pre 20. decembra 2025, završava se po ranijim pravilima uz praktični ispit.\n- Primer za srpsku dozvolu: ako si prijavio prebivalište 15. februara 2026, jednogodišnji rok ističe 15. februara 2027. Proveri uslove i predaj zahtev dovoljno rano da upravna enota obradi zamenu u roku.",
+                "markdown": "- Važeću dozvolu iz ovih pet zemalja možeš zameniti bez praktičnog ispita ako ispunjavaš ostale uslove.\n- Za zamenu bez ispita rok je godinu dana od prijave prebivališta u Sloveniji.\n- Ako je prošlo više od godinu dana, primenjuje se redovna zamena po članu 67 i potreban je praktični ispit.\n- Rok se računa od prijave prebivališta, a pravilo važi od 20. decembra 2025.\n- Ako je postupak započet pre 20. decembra 2025, završava se po ranijim pravilima uz praktični ispit.",
                 "type": "deadline",
                 "items": [
-                  "Za važeću dozvolu iz ovih pet zemalja možeš koristiti zamenu bez praktičnog ispita najkasnije godinu dana od dana prijave prebivališta u Sloveniji, ako ispunjavaš ostale uslove.",
-                  "Ako je prošlo više od godinu dana, primenjuje se redovna zamena po članu 67 i potreban je praktični ispit. Rok se računa od prijave prebivališta, a pravilo važi od 20. decembra 2025.",
-                  "Ako je postupak započet pre 20. decembra 2025, završava se po ranijim pravilima uz praktični ispit.",
-                  "Primer za srpsku dozvolu: ako si prijavio prebivalište 15. februara 2026, jednogodišnji rok ističe 15. februara 2027. Proveri uslove i predaj zahtev dovoljno rano da upravna enota obradi zamenu u roku."
+                  "Važeću dozvolu iz ovih pet zemalja možeš zameniti bez praktičnog ispita ako ispunjavaš ostale uslove.",
+                  "Za zamenu bez ispita rok je godinu dana od prijave prebivališta u Sloveniji.",
+                  "Ako je prošlo više od godinu dana, primenjuje se redovna zamena po članu 67 i potreban je praktični ispit.",
+                  "Rok se računa od prijave prebivališta, a pravilo važi od 20. decembra 2025.",
+                  "Ako je postupak započet pre 20. decembra 2025, završava se po ranijim pravilima uz praktični ispit."
+                ]
+              },
+              {
+                "title": "Primer roka za dozvolu iz Srbije",
+                "markdown": "- Ako si sa srpskom dozvolom prijavio prebivalište 15. februara 2026, rok ističe 15. februara 2027.\n- Proveri uslove i predaj zahtev dovoljno rano da upravna enota završi zamenu u roku.",
+                "type": "deadline",
+                "items": [
+                  "Ako si sa srpskom dozvolom prijavio prebivalište 15. februara 2026, rok ističe 15. februara 2027.",
+                  "Proveri uslove i predaj zahtev dovoljno rano da upravna enota završi zamenu u roku."
                 ]
               },
               {
                 "title": "Kako je za druge zemlje?",
-                "markdown": "- EU, Island, Lihtenštajn i Norveška – zamena važeće dozvole je dobrovoljna i praktični ispit nije potreban.\n- Švajcarska, San Marino, Ujedinjeno Kraljevstvo, Ostrvo Man, Gernzi, Džerzi i Gibraltar – nema praktičnog ispita pri zameni.\n- Japan – izuzetak od praktičnog ispita važi za AM, A1, A2, A, B1 i B. Južna Koreja, UAE i Australija – važi za B1 i B.\n- Za ostale zemlje i kategorije praktični ispit je pravilo. Ako si EU/EEP dozvolu dobio prethodnom zamenom dozvole iz treće države, pitaj upravnu enotu kako će tretirati tvoju dozvolu.",
+                "markdown": "- EU, Island, Lihtenštajn i Norveška – zamena važeće dozvole je dobrovoljna i praktični ispit nije potreban.\n- Švajcarska, San Marino, Ujedinjeno Kraljevstvo, Ostrvo Man, Gernzi, Džerzi i Gibraltar – nema praktičnog ispita pri zameni.\n- Japan – izuzetak od praktičnog ispita važi za AM, A1, A2, A, B1 i B.\n- Južna Koreja, UAE i Australija – važi za B1 i B.\n- Za ostale zemlje i kategorije praktični ispit je pravilo.\n- Ako si EU/EEP dozvolu dobio prethodnom zamenom dozvole iz treće države, pitaj upravnu enotu kako će tretirati tvoju dozvolu.",
                 "type": "eligibility",
                 "items": [
                   "EU, Island, Lihtenštajn i Norveška – zamena važeće dozvole je dobrovoljna i praktični ispit nije potreban.",
                   "Švajcarska, San Marino, Ujedinjeno Kraljevstvo, Ostrvo Man, Gernzi, Džerzi i Gibraltar – nema praktičnog ispita pri zameni.",
-                  "Japan – izuzetak od praktičnog ispita važi za AM, A1, A2, A, B1 i B. Južna Koreja, UAE i Australija – važi za B1 i B.",
-                  "Za ostale zemlje i kategorije praktični ispit je pravilo. Ako si EU/EEP dozvolu dobio prethodnom zamenom dozvole iz treće države, pitaj upravnu enotu kako će tretirati tvoju dozvolu."
+                  "Japan – izuzetak od praktičnog ispita važi za AM, A1, A2, A, B1 i B.",
+                  "Južna Koreja, UAE i Australija – važi za B1 i B.",
+                  "Za ostale zemlje i kategorije praktični ispit je pravilo.",
+                  "Ako si EU/EEP dozvolu dobio prethodnom zamenom dozvole iz treće države, pitaj upravnu enotu kako će tretirati tvoju dozvolu."
                 ]
               },
               {
                 "title": "Ako imaš probnu dozvolu iz Srbije",
-                "markdown": "- Zvanični izvori koje navodimo ne potvrđuju da se srpska probna vozačka dozvola prihvata za zamenu. Pitaj upravnu enotu za svoju vrstu dozvole pre zakazivanja pregleda ili ispita. Posebno proveri da li s njom smeš da voziš u Sloveniji.",
+                "markdown": "- Zvanični izvori koje navodimo ne potvrđuju da se srpska probna vozačka dozvola prihvata za zamenu.\n- Pitaj upravnu enotu za svoju vrstu dozvole pre zakazivanja pregleda ili ispita.\n- Posebno proveri da li s njom smeš da voziš u Sloveniji.",
                 "type": "warning",
                 "items": [
-                  "Zvanični izvori koje navodimo ne potvrđuju da se srpska probna vozačka dozvola prihvata za zamenu. Pitaj upravnu enotu za svoju vrstu dozvole pre zakazivanja pregleda ili ispita. Posebno proveri da li s njom smeš da voziš u Sloveniji."
+                  "Zvanični izvori koje navodimo ne potvrđuju da se srpska probna vozačka dozvola prihvata za zamenu.",
+                  "Pitaj upravnu enotu za svoju vrstu dozvole pre zakazivanja pregleda ili ispita.",
+                  "Posebno proveri da li s njom smeš da voziš u Sloveniji."
                 ]
               }
             ],
             "en": [
               {
                 "title": "Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia and Kosovo",
-                "markdown": "- If you meet the other conditions, you can exchange a valid licence from any of these five countries without taking a practical test no later than one year from the date you registered your residence in Slovenia.\n- After more than one year, the standard exchange under Article 67 applies and requires a practical test. The year runs from residence registration, and the rule took effect on 20 December 2025.\n- Applications started before 20 December 2025 follow the previous rules and require a practical test.\n- For example, if you hold a Serbian licence and registered your residence on 15 February 2026, the one-year period ends on 15 February 2027. Check the conditions and apply early enough for the administrative unit to process the exchange in time.",
+                "markdown": "- You can exchange a valid licence from these five countries without a practical test if you meet the other requirements.\n- The deadline for exchange without a test is one year from registering residence in Slovenia.\n- After more than one year, the standard exchange under Article 67 applies and requires a practical test.\n- The year runs from residence registration, and the rule took effect on 20 December 2025.\n- Applications started before 20 December 2025 follow the previous rules and require a practical test.",
                 "type": "deadline",
                 "items": [
-                  "If you meet the other conditions, you can exchange a valid licence from any of these five countries without taking a practical test no later than one year from the date you registered your residence in Slovenia.",
-                  "After more than one year, the standard exchange under Article 67 applies and requires a practical test. The year runs from residence registration, and the rule took effect on 20 December 2025.",
-                  "Applications started before 20 December 2025 follow the previous rules and require a practical test.",
-                  "For example, if you hold a Serbian licence and registered your residence on 15 February 2026, the one-year period ends on 15 February 2027. Check the conditions and apply early enough for the administrative unit to process the exchange in time."
+                  "You can exchange a valid licence from these five countries without a practical test if you meet the other requirements.",
+                  "The deadline for exchange without a test is one year from registering residence in Slovenia.",
+                  "After more than one year, the standard exchange under Article 67 applies and requires a practical test.",
+                  "The year runs from residence registration, and the rule took effect on 20 December 2025.",
+                  "Applications started before 20 December 2025 follow the previous rules and require a practical test."
+                ]
+              },
+              {
+                "title": "Deadline example for a Serbian licence",
+                "markdown": "- If you hold a Serbian licence and registered residence on 15 February 2026, the deadline is 15 February 2027.\n- Check the requirements and apply early enough for the administrative unit to complete the exchange in time.",
+                "type": "deadline",
+                "items": [
+                  "If you hold a Serbian licence and registered residence on 15 February 2026, the deadline is 15 February 2027.",
+                  "Check the requirements and apply early enough for the administrative unit to complete the exchange in time."
                 ]
               },
               {
                 "title": "What about other issuing countries?",
-                "markdown": "- EU, Iceland, Liechtenstein and Norway – exchanging a valid licence is voluntary and requires no practical test.\n- Switzerland, San Marino, United Kingdom, Isle of Man, Guernsey, Jersey and Gibraltar – no practical test is required for exchange.\n- Japan – the practical test exemption applies to AM, A1, A2, A, B1 and B. South Korea, UAE and Australia – it applies to B1 and B.\n- Other countries and categories generally require a practical test. If your EU/EEA licence was obtained by exchanging a licence from a non-EU/EEA country, ask the administrative unit how it will treat your licence.",
+                "markdown": "- EU, Iceland, Liechtenstein and Norway – exchanging a valid licence is voluntary and requires no practical test.\n- Switzerland, San Marino, United Kingdom, Isle of Man, Guernsey, Jersey and Gibraltar – no practical test is required for exchange.\n- Japan – the practical test exemption applies to AM, A1, A2, A, B1 and B.\n- South Korea, UAE and Australia – it applies to B1 and B.\n- Other countries and categories generally require a practical test.\n- If your EU/EEA licence was obtained by exchanging a licence from a non-EU/EEA country, ask the administrative unit how it will treat your licence.",
                 "type": "eligibility",
                 "items": [
                   "EU, Iceland, Liechtenstein and Norway – exchanging a valid licence is voluntary and requires no practical test.",
                   "Switzerland, San Marino, United Kingdom, Isle of Man, Guernsey, Jersey and Gibraltar – no practical test is required for exchange.",
-                  "Japan – the practical test exemption applies to AM, A1, A2, A, B1 and B. South Korea, UAE and Australia – it applies to B1 and B.",
-                  "Other countries and categories generally require a practical test. If your EU/EEA licence was obtained by exchanging a licence from a non-EU/EEA country, ask the administrative unit how it will treat your licence."
+                  "Japan – the practical test exemption applies to AM, A1, A2, A, B1 and B.",
+                  "South Korea, UAE and Australia – it applies to B1 and B.",
+                  "Other countries and categories generally require a practical test.",
+                  "If your EU/EEA licence was obtained by exchanging a licence from a non-EU/EEA country, ask the administrative unit how it will treat your licence."
                 ]
               },
               {
                 "title": "If you hold a Serbian probationary licence",
-                "markdown": "- The official sources linked here do not confirm whether a Serbian probationary licence (probna vozačka dozvola) can be exchanged. Ask the administrative unit about your licence type before booking an examination or test. Check separately whether you can drive in Slovenia with that licence.",
+                "markdown": "- The official sources linked here do not confirm whether a Serbian probationary licence (probna vozačka dozvola) can be exchanged.\n- Ask the administrative unit about your licence type before booking an examination or test.\n- Check separately whether you can drive in Slovenia with that licence.",
                 "type": "warning",
                 "items": [
-                  "The official sources linked here do not confirm whether a Serbian probationary licence (probna vozačka dozvola) can be exchanged. Ask the administrative unit about your licence type before booking an examination or test. Check separately whether you can drive in Slovenia with that licence."
+                  "The official sources linked here do not confirm whether a Serbian probationary licence (probna vozačka dozvola) can be exchanged.",
+                  "Ask the administrative unit about your licence type before booking an examination or test.",
+                  "Check separately whether you can drive in Slovenia with that licence."
                 ]
               }
             ],
             "sl": [
               {
                 "title": "Srbija, BiH, Črna gora, Severna Makedonija in Kosovo",
-                "markdown": "- Veljavno dovoljenje iz teh petih držav lahko zamenjaš brez praktičnega izpita najpozneje eno leto od dneva prijave prebivališča v Sloveniji, če izpolnjuješ tudi druge pogoje.\n- Po več kot enem letu velja redna zamenjava po 67. členu in potrebuješ praktični izpit. Rok teče od prijave prebivališča, pravilo pa velja od 20. decembra 2025.\n- Postopek, začet pred 20. decembrom 2025, se konča po prejšnjih pravilih s praktičnim izpitom.\n- Primer za srbsko dovoljenje: če si prebivališče prijavil 15. februarja 2026, se enoletni rok izteče 15. februarja 2027. Preveri pogoje in pravočasno oddaj vlogo, da lahko upravna enota zamenjavo opravi v roku.",
+                "markdown": "- Veljavno dovoljenje iz teh petih držav lahko zamenjaš brez praktičnega izpita, če izpolnjuješ druge pogoje.\n- Rok za zamenjavo brez izpita je eno leto od prijave prebivališča v Sloveniji.\n- Po več kot enem letu velja redna zamenjava po 67. členu in potrebuješ praktični izpit.\n- Rok teče od prijave prebivališča, pravilo pa velja od 20. decembra 2025.\n- Postopek, začet pred 20. decembrom 2025, se konča po prejšnjih pravilih s praktičnim izpitom.",
                 "type": "deadline",
                 "items": [
-                  "Veljavno dovoljenje iz teh petih držav lahko zamenjaš brez praktičnega izpita najpozneje eno leto od dneva prijave prebivališča v Sloveniji, če izpolnjuješ tudi druge pogoje.",
-                  "Po več kot enem letu velja redna zamenjava po 67. členu in potrebuješ praktični izpit. Rok teče od prijave prebivališča, pravilo pa velja od 20. decembra 2025.",
-                  "Postopek, začet pred 20. decembrom 2025, se konča po prejšnjih pravilih s praktičnim izpitom.",
-                  "Primer za srbsko dovoljenje: če si prebivališče prijavil 15. februarja 2026, se enoletni rok izteče 15. februarja 2027. Preveri pogoje in pravočasno oddaj vlogo, da lahko upravna enota zamenjavo opravi v roku."
+                  "Veljavno dovoljenje iz teh petih držav lahko zamenjaš brez praktičnega izpita, če izpolnjuješ druge pogoje.",
+                  "Rok za zamenjavo brez izpita je eno leto od prijave prebivališča v Sloveniji.",
+                  "Po več kot enem letu velja redna zamenjava po 67. členu in potrebuješ praktični izpit.",
+                  "Rok teče od prijave prebivališča, pravilo pa velja od 20. decembra 2025.",
+                  "Postopek, začet pred 20. decembrom 2025, se konča po prejšnjih pravilih s praktičnim izpitom."
+                ]
+              },
+              {
+                "title": "Primer roka za dovoljenje iz Srbije",
+                "markdown": "- Če si s srbskim dovoljenjem prijavil prebivališče 15. februarja 2026, rok poteče 15. februarja 2027.\n- Preveri pogoje in oddaj vlogo dovolj zgodaj, da upravna enota zamenjavo opravi v roku.",
+                "type": "deadline",
+                "items": [
+                  "Če si s srbskim dovoljenjem prijavil prebivališče 15. februarja 2026, rok poteče 15. februarja 2027.",
+                  "Preveri pogoje in oddaj vlogo dovolj zgodaj, da upravna enota zamenjavo opravi v roku."
                 ]
               },
               {
                 "title": "Kako je z drugimi državami?",
-                "markdown": "- EU, Islandija, Lihtenštajn in Norveška – zamenjava veljavnega dovoljenja je prostovoljna in praktični izpit ni potreben.\n- Švica, San Marino, Združeno kraljestvo, otok Man, Guernsey, Jersey in Gibraltar – pri zamenjavi praktični izpit ni potreben.\n- Japonska – izjema pri praktičnem izpitu velja za AM, A1, A2, A, B1 in B. Južna Koreja, ZAE in Avstralija – izjema velja za B1 in B.\n- Za druge države in kategorije je praktični izpit praviloma potreben. Če si dovoljenje EU/EGP pridobil z zamenjavo dovoljenja tretje države, vprašaj upravno enoto, kako bo obravnavala tvoje dovoljenje.",
+                "markdown": "- EU, Islandija, Lihtenštajn in Norveška – zamenjava veljavnega dovoljenja je prostovoljna in praktični izpit ni potreben.\n- Švica, San Marino, Združeno kraljestvo, otok Man, Guernsey, Jersey in Gibraltar – pri zamenjavi praktični izpit ni potreben.\n- Japonska – izjema pri praktičnem izpitu velja za AM, A1, A2, A, B1 in B.\n- Južna Koreja, ZAE in Avstralija – izjema velja za B1 in B.\n- Za druge države in kategorije je praktični izpit praviloma potreben.\n- Če si dovoljenje EU/EGP pridobil z zamenjavo dovoljenja tretje države, vprašaj upravno enoto, kako bo obravnavala tvoje dovoljenje.",
                 "type": "eligibility",
                 "items": [
                   "EU, Islandija, Lihtenštajn in Norveška – zamenjava veljavnega dovoljenja je prostovoljna in praktični izpit ni potreben.",
                   "Švica, San Marino, Združeno kraljestvo, otok Man, Guernsey, Jersey in Gibraltar – pri zamenjavi praktični izpit ni potreben.",
-                  "Japonska – izjema pri praktičnem izpitu velja za AM, A1, A2, A, B1 in B. Južna Koreja, ZAE in Avstralija – izjema velja za B1 in B.",
-                  "Za druge države in kategorije je praktični izpit praviloma potreben. Če si dovoljenje EU/EGP pridobil z zamenjavo dovoljenja tretje države, vprašaj upravno enoto, kako bo obravnavala tvoje dovoljenje."
+                  "Japonska – izjema pri praktičnem izpitu velja za AM, A1, A2, A, B1 in B.",
+                  "Južna Koreja, ZAE in Avstralija – izjema velja za B1 in B.",
+                  "Za druge države in kategorije je praktični izpit praviloma potreben.",
+                  "Če si dovoljenje EU/EGP pridobil z zamenjavo dovoljenja tretje države, vprašaj upravno enoto, kako bo obravnavala tvoje dovoljenje."
                 ]
               },
               {
                 "title": "Če imaš srbsko dovoljenje vrste probna vozačka dozvola",
-                "markdown": "- Navedeni uradni viri ne potrjujejo, da lahko srbsko dovoljenje vrste probna vozačka dozvola zamenjaš. Pred naročanjem na pregled ali izpit pri upravni enoti preveri svojo vrsto dovoljenja. Posebej preveri, ali smeš s tem dovoljenjem voziti v Sloveniji.",
+                "markdown": "- Navedeni uradni viri ne potrjujejo, da lahko srbsko dovoljenje vrste probna vozačka dozvola zamenjaš.\n- Pred naročanjem na pregled ali izpit pri upravni enoti preveri svojo vrsto dovoljenja.\n- Posebej preveri, ali smeš s tem dovoljenjem voziti v Sloveniji.",
                 "type": "warning",
                 "items": [
-                  "Navedeni uradni viri ne potrjujejo, da lahko srbsko dovoljenje vrste probna vozačka dozvola zamenjaš. Pred naročanjem na pregled ali izpit pri upravni enoti preveri svojo vrsto dovoljenja. Posebej preveri, ali smeš s tem dovoljenjem voziti v Sloveniji."
+                  "Navedeni uradni viri ne potrjujejo, da lahko srbsko dovoljenje vrste probna vozačka dozvola zamenjaš.",
+                  "Pred naročanjem na pregled ali izpit pri upravni enoti preveri svojo vrsto dovoljenja.",
+                  "Posebej preveri, ali smeš s tem dovoljenjem voziti v Sloveniji."
                 ]
               }
             ]
           }
         },
-        "en": "## Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia and Kosovo\n\n- If you meet the other conditions, you can exchange a valid licence from any of these five countries without taking a practical test no later than one year from the date you registered your residence in Slovenia.\n- After more than one year, the standard exchange under Article 67 applies and requires a practical test. The year runs from residence registration, and the rule took effect on 20 December 2025.\n- Applications started before 20 December 2025 follow the previous rules and require a practical test.\n- For example, if you hold a Serbian licence and registered your residence on 15 February 2026, the one-year period ends on 15 February 2027. Check the conditions and apply early enough for the administrative unit to process the exchange in time.\n\n## What about other issuing countries?\n\n- EU, Iceland, Liechtenstein and Norway – exchanging a valid licence is voluntary and requires no practical test.\n- Switzerland, San Marino, United Kingdom, Isle of Man, Guernsey, Jersey and Gibraltar – no practical test is required for exchange.\n- Japan – the practical test exemption applies to AM, A1, A2, A, B1 and B. South Korea, UAE and Australia – it applies to B1 and B.\n- Other countries and categories generally require a practical test. If your EU/EEA licence was obtained by exchanging a licence from a non-EU/EEA country, ask the administrative unit how it will treat your licence.\n\n## If you hold a Serbian probationary licence\n\n- The official sources linked here do not confirm whether a Serbian probationary licence (probna vozačka dozvola) can be exchanged. Ask the administrative unit about your licence type before booking an examination or test. Check separately whether you can drive in Slovenia with that licence.",
-        "sl": "## Srbija, BiH, Črna gora, Severna Makedonija in Kosovo\n\n- Veljavno dovoljenje iz teh petih držav lahko zamenjaš brez praktičnega izpita najpozneje eno leto od dneva prijave prebivališča v Sloveniji, če izpolnjuješ tudi druge pogoje.\n- Po več kot enem letu velja redna zamenjava po 67. členu in potrebuješ praktični izpit. Rok teče od prijave prebivališča, pravilo pa velja od 20. decembra 2025.\n- Postopek, začet pred 20. decembrom 2025, se konča po prejšnjih pravilih s praktičnim izpitom.\n- Primer za srbsko dovoljenje: če si prebivališče prijavil 15. februarja 2026, se enoletni rok izteče 15. februarja 2027. Preveri pogoje in pravočasno oddaj vlogo, da lahko upravna enota zamenjavo opravi v roku.\n\n## Kako je z drugimi državami?\n\n- EU, Islandija, Lihtenštajn in Norveška – zamenjava veljavnega dovoljenja je prostovoljna in praktični izpit ni potreben.\n- Švica, San Marino, Združeno kraljestvo, otok Man, Guernsey, Jersey in Gibraltar – pri zamenjavi praktični izpit ni potreben.\n- Japonska – izjema pri praktičnem izpitu velja za AM, A1, A2, A, B1 in B. Južna Koreja, ZAE in Avstralija – izjema velja za B1 in B.\n- Za druge države in kategorije je praktični izpit praviloma potreben. Če si dovoljenje EU/EGP pridobil z zamenjavo dovoljenja tretje države, vprašaj upravno enoto, kako bo obravnavala tvoje dovoljenje.\n\n## Če imaš srbsko dovoljenje vrste probna vozačka dozvola\n\n- Navedeni uradni viri ne potrjujejo, da lahko srbsko dovoljenje vrste probna vozačka dozvola zamenjaš. Pred naročanjem na pregled ali izpit pri upravni enoti preveri svojo vrsto dovoljenja. Posebej preveri, ali smeš s tem dovoljenjem voziti v Sloveniji."
+        "en": "## Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia and Kosovo\n\n- You can exchange a valid licence from these five countries without a practical test if you meet the other requirements.\n- The deadline for exchange without a test is one year from registering residence in Slovenia.\n- After more than one year, the standard exchange under Article 67 applies and requires a practical test.\n- The year runs from residence registration, and the rule took effect on 20 December 2025.\n- Applications started before 20 December 2025 follow the previous rules and require a practical test.\n\n## Deadline example for a Serbian licence\n\n- If you hold a Serbian licence and registered residence on 15 February 2026, the deadline is 15 February 2027.\n- Check the requirements and apply early enough for the administrative unit to complete the exchange in time.\n\n## What about other issuing countries?\n\n- EU, Iceland, Liechtenstein and Norway – exchanging a valid licence is voluntary and requires no practical test.\n- Switzerland, San Marino, United Kingdom, Isle of Man, Guernsey, Jersey and Gibraltar – no practical test is required for exchange.\n- Japan – the practical test exemption applies to AM, A1, A2, A, B1 and B.\n- South Korea, UAE and Australia – it applies to B1 and B.\n- Other countries and categories generally require a practical test.\n- If your EU/EEA licence was obtained by exchanging a licence from a non-EU/EEA country, ask the administrative unit how it will treat your licence.\n\n## If you hold a Serbian probationary licence\n\n- The official sources linked here do not confirm whether a Serbian probationary licence (probna vozačka dozvola) can be exchanged.\n- Ask the administrative unit about your licence type before booking an examination or test.\n- Check separately whether you can drive in Slovenia with that licence.",
+        "sl": "## Srbija, BiH, Črna gora, Severna Makedonija in Kosovo\n\n- Veljavno dovoljenje iz teh petih držav lahko zamenjaš brez praktičnega izpita, če izpolnjuješ druge pogoje.\n- Rok za zamenjavo brez izpita je eno leto od prijave prebivališča v Sloveniji.\n- Po več kot enem letu velja redna zamenjava po 67. členu in potrebuješ praktični izpit.\n- Rok teče od prijave prebivališča, pravilo pa velja od 20. decembra 2025.\n- Postopek, začet pred 20. decembrom 2025, se konča po prejšnjih pravilih s praktičnim izpitom.\n\n## Primer roka za dovoljenje iz Srbije\n\n- Če si s srbskim dovoljenjem prijavil prebivališče 15. februarja 2026, rok poteče 15. februarja 2027.\n- Preveri pogoje in oddaj vlogo dovolj zgodaj, da upravna enota zamenjavo opravi v roku.\n\n## Kako je z drugimi državami?\n\n- EU, Islandija, Lihtenštajn in Norveška – zamenjava veljavnega dovoljenja je prostovoljna in praktični izpit ni potreben.\n- Švica, San Marino, Združeno kraljestvo, otok Man, Guernsey, Jersey in Gibraltar – pri zamenjavi praktični izpit ni potreben.\n- Japonska – izjema pri praktičnem izpitu velja za AM, A1, A2, A, B1 in B.\n- Južna Koreja, ZAE in Avstralija – izjema velja za B1 in B.\n- Za druge države in kategorije je praktični izpit praviloma potreben.\n- Če si dovoljenje EU/EGP pridobil z zamenjavo dovoljenja tretje države, vprašaj upravno enoto, kako bo obravnavala tvoje dovoljenje.\n\n## Če imaš srbsko dovoljenje vrste probna vozačka dozvola\n\n- Navedeni uradni viri ne potrjujejo, da lahko srbsko dovoljenje vrste probna vozačka dozvola zamenjaš.\n- Pred naročanjem na pregled ali izpit pri upravni enoti preveri svojo vrsto dovoljenja.\n- Posebej preveri, ali smeš s tem dovoljenjem voziti v Sloveniji."
       },
       "ciljna_skupina": "ALL"
     },
@@ -2432,7 +2510,7 @@ declare
         "sl": "Pripravi dokumente"
       },
       "opis": {
-        "sr": "## Šta poneti\n\n- Ponesi original važeće strane vozačke dozvole i fotografiju 35 × 45 mm ili referentni broj e-fotografije ovlašćenog fotografa.\n- Ako nisi državljanin EU, pripremi važeći pasoš. Ako si državljanin EU, pripremi važeću ličnu kartu države EU ili pasoš.\n\n## Kako da dokažeš boravak u državi izdavanja?\n\n- Za dozvole iz Srbije, BiH, Crne Gore, Severne Makedonije i Kosova pripremi dokaz da si pri sticanju dozvole ispunjavao uslov najmanje šest meseci boravka u državi izdavanja. Pravilnik predviđa izuzetak za dozvole iz EU, Islanda, Norveške i Lihtenštajna.\n- Za Srbiju pripremi, na primer, potvrdu o prebivalištu za relevantan period. Školska dokumentacija, ugovor o radu ili zakupu mogu potkrepiti stvarni boravak. Pitaj upravnu enotu koje dokaze prihvata za tvoj slučaj.\n\n## Verifikacija, prevod i dopunska dokumenta\n\n- Upravna enota može neke podatke pribaviti službenim putem. Proveri da li moraš sam da pribaviš potvrdu o autentičnosti, kategorijama ili zabrani vožnje.\n- Za srpsku dozvolu, ako traže potvrdu od izdavaoca, obrati se nadležnoj jedinici MUP-a Srbije koja je izdala dozvolu i prenesi joj šta upravna enota traži. Proveri s konzulatom Srbije u Ljubljani da li može pomoći na daljinu.\n- Ako kategorije ili važenje nisu jasni sa dozvole, upravna enota može tražiti overeni prevod ili drugi prihvatljiv dokaz. Proveri koji dokaz prihvata pre nego što ga platiš.",
+        "sr": "## Šta poneti\n\n- Ponesi original važeće strane vozačke dozvole i fotografiju 35 × 45 mm ili referentni broj e-fotografije ovlašćenog fotografa.\n- Ako nisi državljanin EU, pripremi važeći pasoš.\n- Ako si državljanin EU, pripremi važeću ličnu kartu države EU ili pasoš.\n\n## Kako da dokažeš boravak u državi izdavanja?\n\n- Za dozvolu iz Srbije, BiH, Crne Gore, Severne Makedonije ili Kosova pripremi dokaz o boravku u državi izdavanja.\n- Dokaži da si pri sticanju dozvole ispunjavao uslov od najmanje šest meseci boravka.\n- Pravilnik predviđa izuzetak za dozvole iz EU, Islanda, Norveške i Lihtenštajna.\n- Za Srbiju pripremi, na primer, potvrdu o prebivalištu za relevantan period.\n- Školska dokumentacija, ugovor o radu ili zakupu mogu potkrepiti stvarni boravak.\n- Pitaj upravnu enotu koje dokaze prihvata za tvoj slučaj.\n\n## Da li ti treba potvrda izdavaoca?\n\n- Upravna enota može neke podatke pribaviti službenim putem.\n- Proveri da li moraš sam da pribaviš potvrdu o autentičnosti, kategorijama ili zabrani vožnje.\n- Ako za srpsku dozvolu traže potvrdu izdavaoca, obrati se jedinici MUP-a koja ju je izdala.\n- Reci MUP-u koju potvrdu traži upravna enota.\n- Proveri s konzulatom Srbije u Ljubljani da li može pomoći na daljinu.\n\n## Kada ti treba prevod ili drugi dokaz?\n\n- Ako kategorije ili važenje nisu jasni sa dozvole, upravna enota može tražiti overeni prevod ili drugi prihvatljiv dokaz.\n- Proveri koji dokaz prihvata pre nego što ga platiš.",
         "_meta": {
           "slug": "prepare-licence-documents",
           "summary": {
@@ -2541,97 +2619,145 @@ declare
             "sr": [
               {
                 "title": "Šta poneti",
-                "markdown": "- Ponesi original važeće strane vozačke dozvole i fotografiju 35 × 45 mm ili referentni broj e-fotografije ovlašćenog fotografa.\n- Ako nisi državljanin EU, pripremi važeći pasoš. Ako si državljanin EU, pripremi važeću ličnu kartu države EU ili pasoš.",
+                "markdown": "- Ponesi original važeće strane vozačke dozvole i fotografiju 35 × 45 mm ili referentni broj e-fotografije ovlašćenog fotografa.\n- Ako nisi državljanin EU, pripremi važeći pasoš.\n- Ako si državljanin EU, pripremi važeću ličnu kartu države EU ili pasoš.",
                 "type": "actions",
                 "items": [
                   "Ponesi original važeće strane vozačke dozvole i fotografiju 35 × 45 mm ili referentni broj e-fotografije ovlašćenog fotografa.",
-                  "Ako nisi državljanin EU, pripremi važeći pasoš. Ako si državljanin EU, pripremi važeću ličnu kartu države EU ili pasoš."
+                  "Ako nisi državljanin EU, pripremi važeći pasoš.",
+                  "Ako si državljanin EU, pripremi važeću ličnu kartu države EU ili pasoš."
                 ]
               },
               {
                 "title": "Kako da dokažeš boravak u državi izdavanja?",
-                "markdown": "- Za dozvole iz Srbije, BiH, Crne Gore, Severne Makedonije i Kosova pripremi dokaz da si pri sticanju dozvole ispunjavao uslov najmanje šest meseci boravka u državi izdavanja. Pravilnik predviđa izuzetak za dozvole iz EU, Islanda, Norveške i Lihtenštajna.\n- Za Srbiju pripremi, na primer, potvrdu o prebivalištu za relevantan period. Školska dokumentacija, ugovor o radu ili zakupu mogu potkrepiti stvarni boravak. Pitaj upravnu enotu koje dokaze prihvata za tvoj slučaj.",
+                "markdown": "- Za dozvolu iz Srbije, BiH, Crne Gore, Severne Makedonije ili Kosova pripremi dokaz o boravku u državi izdavanja.\n- Dokaži da si pri sticanju dozvole ispunjavao uslov od najmanje šest meseci boravka.\n- Pravilnik predviđa izuzetak za dozvole iz EU, Islanda, Norveške i Lihtenštajna.\n- Za Srbiju pripremi, na primer, potvrdu o prebivalištu za relevantan period.\n- Školska dokumentacija, ugovor o radu ili zakupu mogu potkrepiti stvarni boravak.\n- Pitaj upravnu enotu koje dokaze prihvata za tvoj slučaj.",
                 "type": "actions",
                 "items": [
-                  "Za dozvole iz Srbije, BiH, Crne Gore, Severne Makedonije i Kosova pripremi dokaz da si pri sticanju dozvole ispunjavao uslov najmanje šest meseci boravka u državi izdavanja. Pravilnik predviđa izuzetak za dozvole iz EU, Islanda, Norveške i Lihtenštajna.",
-                  "Za Srbiju pripremi, na primer, potvrdu o prebivalištu za relevantan period. Školska dokumentacija, ugovor o radu ili zakupu mogu potkrepiti stvarni boravak. Pitaj upravnu enotu koje dokaze prihvata za tvoj slučaj."
+                  "Za dozvolu iz Srbije, BiH, Crne Gore, Severne Makedonije ili Kosova pripremi dokaz o boravku u državi izdavanja.",
+                  "Dokaži da si pri sticanju dozvole ispunjavao uslov od najmanje šest meseci boravka.",
+                  "Pravilnik predviđa izuzetak za dozvole iz EU, Islanda, Norveške i Lihtenštajna.",
+                  "Za Srbiju pripremi, na primer, potvrdu o prebivalištu za relevantan period.",
+                  "Školska dokumentacija, ugovor o radu ili zakupu mogu potkrepiti stvarni boravak.",
+                  "Pitaj upravnu enotu koje dokaze prihvata za tvoj slučaj."
                 ]
               },
               {
-                "title": "Verifikacija, prevod i dopunska dokumenta",
-                "markdown": "- Upravna enota može neke podatke pribaviti službenim putem. Proveri da li moraš sam da pribaviš potvrdu o autentičnosti, kategorijama ili zabrani vožnje.\n- Za srpsku dozvolu, ako traže potvrdu od izdavaoca, obrati se nadležnoj jedinici MUP-a Srbije koja je izdala dozvolu i prenesi joj šta upravna enota traži. Proveri s konzulatom Srbije u Ljubljani da li može pomoći na daljinu.\n- Ako kategorije ili važenje nisu jasni sa dozvole, upravna enota može tražiti overeni prevod ili drugi prihvatljiv dokaz. Proveri koji dokaz prihvata pre nego što ga platiš.",
+                "title": "Da li ti treba potvrda izdavaoca?",
+                "markdown": "- Upravna enota može neke podatke pribaviti službenim putem.\n- Proveri da li moraš sam da pribaviš potvrdu o autentičnosti, kategorijama ili zabrani vožnje.\n- Ako za srpsku dozvolu traže potvrdu izdavaoca, obrati se jedinici MUP-a koja ju je izdala.\n- Reci MUP-u koju potvrdu traži upravna enota.\n- Proveri s konzulatom Srbije u Ljubljani da li može pomoći na daljinu.",
                 "type": "warning",
                 "items": [
-                  "Upravna enota može neke podatke pribaviti službenim putem. Proveri da li moraš sam da pribaviš potvrdu o autentičnosti, kategorijama ili zabrani vožnje.",
-                  "Za srpsku dozvolu, ako traže potvrdu od izdavaoca, obrati se nadležnoj jedinici MUP-a Srbije koja je izdala dozvolu i prenesi joj šta upravna enota traži. Proveri s konzulatom Srbije u Ljubljani da li može pomoći na daljinu.",
-                  "Ako kategorije ili važenje nisu jasni sa dozvole, upravna enota može tražiti overeni prevod ili drugi prihvatljiv dokaz. Proveri koji dokaz prihvata pre nego što ga platiš."
+                  "Upravna enota može neke podatke pribaviti službenim putem.",
+                  "Proveri da li moraš sam da pribaviš potvrdu o autentičnosti, kategorijama ili zabrani vožnje.",
+                  "Ako za srpsku dozvolu traže potvrdu izdavaoca, obrati se jedinici MUP-a koja ju je izdala.",
+                  "Reci MUP-u koju potvrdu traži upravna enota.",
+                  "Proveri s konzulatom Srbije u Ljubljani da li može pomoći na daljinu."
+                ]
+              },
+              {
+                "title": "Kada ti treba prevod ili drugi dokaz?",
+                "markdown": "- Ako kategorije ili važenje nisu jasni sa dozvole, upravna enota može tražiti overeni prevod ili drugi prihvatljiv dokaz.\n- Proveri koji dokaz prihvata pre nego što ga platiš.",
+                "type": "warning",
+                "items": [
+                  "Ako kategorije ili važenje nisu jasni sa dozvole, upravna enota može tražiti overeni prevod ili drugi prihvatljiv dokaz.",
+                  "Proveri koji dokaz prihvata pre nego što ga platiš."
                 ]
               }
             ],
             "en": [
               {
                 "title": "What should you bring?",
-                "markdown": "- Bring the original valid foreign driving licence and a 35 × 45 mm photo or an electronic photo reference from an authorised photographer.\n- If you are a non-EU citizen, bring a valid passport. If you are an EU citizen, bring a valid EU national identity card or passport.",
+                "markdown": "- Bring the original valid foreign driving licence and a 35 × 45 mm photo or an electronic photo reference from an authorised photographer.\n- If you are a non-EU citizen, bring a valid passport.\n- If you are an EU citizen, bring a valid EU national identity card or passport.",
                 "type": "actions",
                 "items": [
                   "Bring the original valid foreign driving licence and a 35 × 45 mm photo or an electronic photo reference from an authorised photographer.",
-                  "If you are a non-EU citizen, bring a valid passport. If you are an EU citizen, bring a valid EU national identity card or passport."
+                  "If you are a non-EU citizen, bring a valid passport.",
+                  "If you are an EU citizen, bring a valid EU national identity card or passport."
                 ]
               },
               {
                 "title": "How do you prove residence in the issuing country?",
-                "markdown": "- For licences from Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia or Kosovo, prepare proof that you met the minimum six-month residence requirement in the issuing country when you obtained your licence. The regulation exempts licences from the EU, Iceland, Norway and Liechtenstein from this evidence requirement.\n- For Serbia, for example, prepare a residence certificate covering the relevant period. School records, an employment contract or a tenancy agreement can support proof of actual residence. Ask the administrative unit what it accepts for your case.",
+                "markdown": "- For licences from Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia or Kosovo, prepare proof of residence in the issuing country.\n- Show that you met the requirement of at least six months’ residence when you obtained the licence.\n- The regulation exempts licences from the EU, Iceland, Norway and Liechtenstein from this evidence requirement.\n- For Serbia, for example, prepare a residence certificate covering the relevant period.\n- School records, an employment contract or a tenancy agreement can support proof of actual residence.\n- Ask the administrative unit what it accepts for your case.",
                 "type": "actions",
                 "items": [
-                  "For licences from Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia or Kosovo, prepare proof that you met the minimum six-month residence requirement in the issuing country when you obtained your licence. The regulation exempts licences from the EU, Iceland, Norway and Liechtenstein from this evidence requirement.",
-                  "For Serbia, for example, prepare a residence certificate covering the relevant period. School records, an employment contract or a tenancy agreement can support proof of actual residence. Ask the administrative unit what it accepts for your case."
+                  "For licences from Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia or Kosovo, prepare proof of residence in the issuing country.",
+                  "Show that you met the requirement of at least six months’ residence when you obtained the licence.",
+                  "The regulation exempts licences from the EU, Iceland, Norway and Liechtenstein from this evidence requirement.",
+                  "For Serbia, for example, prepare a residence certificate covering the relevant period.",
+                  "School records, an employment contract or a tenancy agreement can support proof of actual residence.",
+                  "Ask the administrative unit what it accepts for your case."
                 ]
               },
               {
-                "title": "Verification, translation and further evidence",
-                "markdown": "- The administrative unit can obtain some information through official channels. Check whether you need to obtain confirmation of authenticity, categories or any driving ban yourself.\n- For a Serbian licence, if the unit asks for confirmation from the issuing authority, contact the Serbian Ministry of Interior office that issued your licence and explain the request. Ask the Serbian consulate in Ljubljana whether it can help remotely.\n- If the categories or validity are unclear from the licence, the administrative unit may ask for a certified translation or other acceptable evidence. Check which evidence it accepts before paying for it.",
+                "title": "Do you need confirmation from the issuer?",
+                "markdown": "- The administrative unit can obtain some information through official channels.\n- Check whether you need to obtain confirmation of authenticity, categories or any driving ban yourself.\n- If you need issuer confirmation for a Serbian licence, contact the MUP unit that issued it.\n- Tell MUP what proof the administrative unit requires.\n- Ask the Serbian consulate in Ljubljana whether it can help remotely.",
                 "type": "warning",
                 "items": [
-                  "The administrative unit can obtain some information through official channels. Check whether you need to obtain confirmation of authenticity, categories or any driving ban yourself.",
-                  "For a Serbian licence, if the unit asks for confirmation from the issuing authority, contact the Serbian Ministry of Interior office that issued your licence and explain the request. Ask the Serbian consulate in Ljubljana whether it can help remotely.",
-                  "If the categories or validity are unclear from the licence, the administrative unit may ask for a certified translation or other acceptable evidence. Check which evidence it accepts before paying for it."
+                  "The administrative unit can obtain some information through official channels.",
+                  "Check whether you need to obtain confirmation of authenticity, categories or any driving ban yourself.",
+                  "If you need issuer confirmation for a Serbian licence, contact the MUP unit that issued it.",
+                  "Tell MUP what proof the administrative unit requires.",
+                  "Ask the Serbian consulate in Ljubljana whether it can help remotely."
+                ]
+              },
+              {
+                "title": "When do you need a translation or other evidence?",
+                "markdown": "- If the categories or validity are unclear from the licence, the administrative unit may ask for a certified translation or other acceptable evidence.\n- Check which evidence it accepts before paying for it.",
+                "type": "warning",
+                "items": [
+                  "If the categories or validity are unclear from the licence, the administrative unit may ask for a certified translation or other acceptable evidence.",
+                  "Check which evidence it accepts before paying for it."
                 ]
               }
             ],
             "sl": [
               {
                 "title": "Kaj prineseš",
-                "markdown": "- Prinesi izvirnik veljavnega tujega vozniškega dovoljenja in fotografijo 35 × 45 mm ali referenčno številko e-fotografije pooblaščenega fotografa.\n- Če nisi državljan EU, pripravi veljaven potni list. Če si državljan EU, pripravi veljavno osebno izkaznico države EU ali potni list.",
+                "markdown": "- Prinesi izvirnik veljavnega tujega vozniškega dovoljenja in fotografijo 35 × 45 mm ali referenčno številko e-fotografije pooblaščenega fotografa.\n- Če nisi državljan EU, pripravi veljaven potni list.\n- Če si državljan EU, pripravi veljavno osebno izkaznico države EU ali potni list.",
                 "type": "actions",
                 "items": [
                   "Prinesi izvirnik veljavnega tujega vozniškega dovoljenja in fotografijo 35 × 45 mm ali referenčno številko e-fotografije pooblaščenega fotografa.",
-                  "Če nisi državljan EU, pripravi veljaven potni list. Če si državljan EU, pripravi veljavno osebno izkaznico države EU ali potni list."
+                  "Če nisi državljan EU, pripravi veljaven potni list.",
+                  "Če si državljan EU, pripravi veljavno osebno izkaznico države EU ali potni list."
                 ]
               },
               {
                 "title": "Kako dokažeš prebivanje v državi izdaje?",
-                "markdown": "- Za dovoljenje iz Srbije, BiH, Črne gore, Severne Makedonije ali Kosova pripravi dokaz, da si ob pridobitvi dovoljenja izpolnjeval pogoj najmanj šestmesečnega prebivanja v državi izdaje. Pravilnik določa izjemo za dovoljenja iz EU, Islandije, Norveške in Lihtenštajna.\n- Za Srbijo pripravi na primer potrdilo o prebivališču za ustrezno obdobje. Šolske listine, pogodba o zaposlitvi ali najemna pogodba lahko podprejo dokaz o dejanskem prebivanju. Vprašaj upravno enoto, katera dokazila sprejme v tvojem primeru.",
+                "markdown": "- Za dovoljenje iz Srbije, BiH, Črne gore, Severne Makedonije ali Kosova pripravi dokazilo o bivanju v državi izdaje.\n- Dokaži, da si ob pridobitvi dovoljenja izpolnjeval pogoj najmanj šestih mesecev bivanja.\n- Pravilnik določa izjemo za dovoljenja iz EU, Islandije, Norveške in Lihtenštajna.\n- Za Srbijo pripravi na primer potrdilo o prebivališču za ustrezno obdobje.\n- Šolske listine, pogodba o zaposlitvi ali najemna pogodba lahko podprejo dokaz o dejanskem prebivanju.\n- Vprašaj upravno enoto, katera dokazila sprejme v tvojem primeru.",
                 "type": "actions",
                 "items": [
-                  "Za dovoljenje iz Srbije, BiH, Črne gore, Severne Makedonije ali Kosova pripravi dokaz, da si ob pridobitvi dovoljenja izpolnjeval pogoj najmanj šestmesečnega prebivanja v državi izdaje. Pravilnik določa izjemo za dovoljenja iz EU, Islandije, Norveške in Lihtenštajna.",
-                  "Za Srbijo pripravi na primer potrdilo o prebivališču za ustrezno obdobje. Šolske listine, pogodba o zaposlitvi ali najemna pogodba lahko podprejo dokaz o dejanskem prebivanju. Vprašaj upravno enoto, katera dokazila sprejme v tvojem primeru."
+                  "Za dovoljenje iz Srbije, BiH, Črne gore, Severne Makedonije ali Kosova pripravi dokazilo o bivanju v državi izdaje.",
+                  "Dokaži, da si ob pridobitvi dovoljenja izpolnjeval pogoj najmanj šestih mesecev bivanja.",
+                  "Pravilnik določa izjemo za dovoljenja iz EU, Islandije, Norveške in Lihtenštajna.",
+                  "Za Srbijo pripravi na primer potrdilo o prebivališču za ustrezno obdobje.",
+                  "Šolske listine, pogodba o zaposlitvi ali najemna pogodba lahko podprejo dokaz o dejanskem prebivanju.",
+                  "Vprašaj upravno enoto, katera dokazila sprejme v tvojem primeru."
                 ]
               },
               {
-                "title": "Preverjanje dovoljenja, prevod in dodatna dokazila",
-                "markdown": "- Upravna enota lahko nekatere podatke pridobi po uradni dolžnosti. Preveri, ali moraš sam pridobiti potrdilo o pristnosti, kategorijah ali prepovedi vožnje.\n- Če za srbsko dovoljenje zahtevajo potrdilo izdajatelja, se obrni na pristojno enoto srbskega MUP, ki je dovoljenje izdala, in pojasni zahtevo upravne enote. Pri srbskem konzulatu v Ljubljani preveri, ali ti lahko pomaga na daljavo.\n- Če kategorije ali veljavnost iz dovoljenja niso razvidne, lahko upravna enota zahteva overjen prevod ali drugo sprejemljivo dokazilo. Pred plačilom preveri, katero dokazilo sprejme.",
+                "title": "Ali potrebuješ potrdilo izdajatelja?",
+                "markdown": "- Upravna enota lahko nekatere podatke pridobi po uradni dolžnosti.\n- Preveri, ali moraš sam pridobiti potrdilo o pristnosti, kategorijah ali prepovedi vožnje.\n- Če za srbsko dovoljenje zahtevajo potrdilo izdajatelja, se obrni na enoto MUP, ki ga je izdala.\n- MUP povej, katero dokazilo zahteva upravna enota.\n- Pri srbskem konzulatu v Ljubljani preveri, ali ti lahko pomaga na daljavo.",
                 "type": "warning",
                 "items": [
-                  "Upravna enota lahko nekatere podatke pridobi po uradni dolžnosti. Preveri, ali moraš sam pridobiti potrdilo o pristnosti, kategorijah ali prepovedi vožnje.",
-                  "Če za srbsko dovoljenje zahtevajo potrdilo izdajatelja, se obrni na pristojno enoto srbskega MUP, ki je dovoljenje izdala, in pojasni zahtevo upravne enote. Pri srbskem konzulatu v Ljubljani preveri, ali ti lahko pomaga na daljavo.",
-                  "Če kategorije ali veljavnost iz dovoljenja niso razvidne, lahko upravna enota zahteva overjen prevod ali drugo sprejemljivo dokazilo. Pred plačilom preveri, katero dokazilo sprejme."
+                  "Upravna enota lahko nekatere podatke pridobi po uradni dolžnosti.",
+                  "Preveri, ali moraš sam pridobiti potrdilo o pristnosti, kategorijah ali prepovedi vožnje.",
+                  "Če za srbsko dovoljenje zahtevajo potrdilo izdajatelja, se obrni na enoto MUP, ki ga je izdala.",
+                  "MUP povej, katero dokazilo zahteva upravna enota.",
+                  "Pri srbskem konzulatu v Ljubljani preveri, ali ti lahko pomaga na daljavo."
+                ]
+              },
+              {
+                "title": "Kdaj potrebuješ prevod ali drugo dokazilo?",
+                "markdown": "- Če kategorije ali veljavnost iz dovoljenja niso razvidne, lahko upravna enota zahteva overjen prevod ali drugo sprejemljivo dokazilo.\n- Pred plačilom preveri, katero dokazilo sprejme.",
+                "type": "warning",
+                "items": [
+                  "Če kategorije ali veljavnost iz dovoljenja niso razvidne, lahko upravna enota zahteva overjen prevod ali drugo sprejemljivo dokazilo.",
+                  "Pred plačilom preveri, katero dokazilo sprejme."
                 ]
               }
             ]
           }
         },
-        "en": "## What should you bring?\n\n- Bring the original valid foreign driving licence and a 35 × 45 mm photo or an electronic photo reference from an authorised photographer.\n- If you are a non-EU citizen, bring a valid passport. If you are an EU citizen, bring a valid EU national identity card or passport.\n\n## How do you prove residence in the issuing country?\n\n- For licences from Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia or Kosovo, prepare proof that you met the minimum six-month residence requirement in the issuing country when you obtained your licence. The regulation exempts licences from the EU, Iceland, Norway and Liechtenstein from this evidence requirement.\n- For Serbia, for example, prepare a residence certificate covering the relevant period. School records, an employment contract or a tenancy agreement can support proof of actual residence. Ask the administrative unit what it accepts for your case.\n\n## Verification, translation and further evidence\n\n- The administrative unit can obtain some information through official channels. Check whether you need to obtain confirmation of authenticity, categories or any driving ban yourself.\n- For a Serbian licence, if the unit asks for confirmation from the issuing authority, contact the Serbian Ministry of Interior office that issued your licence and explain the request. Ask the Serbian consulate in Ljubljana whether it can help remotely.\n- If the categories or validity are unclear from the licence, the administrative unit may ask for a certified translation or other acceptable evidence. Check which evidence it accepts before paying for it.",
-        "sl": "## Kaj prineseš\n\n- Prinesi izvirnik veljavnega tujega vozniškega dovoljenja in fotografijo 35 × 45 mm ali referenčno številko e-fotografije pooblaščenega fotografa.\n- Če nisi državljan EU, pripravi veljaven potni list. Če si državljan EU, pripravi veljavno osebno izkaznico države EU ali potni list.\n\n## Kako dokažeš prebivanje v državi izdaje?\n\n- Za dovoljenje iz Srbije, BiH, Črne gore, Severne Makedonije ali Kosova pripravi dokaz, da si ob pridobitvi dovoljenja izpolnjeval pogoj najmanj šestmesečnega prebivanja v državi izdaje. Pravilnik določa izjemo za dovoljenja iz EU, Islandije, Norveške in Lihtenštajna.\n- Za Srbijo pripravi na primer potrdilo o prebivališču za ustrezno obdobje. Šolske listine, pogodba o zaposlitvi ali najemna pogodba lahko podprejo dokaz o dejanskem prebivanju. Vprašaj upravno enoto, katera dokazila sprejme v tvojem primeru.\n\n## Preverjanje dovoljenja, prevod in dodatna dokazila\n\n- Upravna enota lahko nekatere podatke pridobi po uradni dolžnosti. Preveri, ali moraš sam pridobiti potrdilo o pristnosti, kategorijah ali prepovedi vožnje.\n- Če za srbsko dovoljenje zahtevajo potrdilo izdajatelja, se obrni na pristojno enoto srbskega MUP, ki je dovoljenje izdala, in pojasni zahtevo upravne enote. Pri srbskem konzulatu v Ljubljani preveri, ali ti lahko pomaga na daljavo.\n- Če kategorije ali veljavnost iz dovoljenja niso razvidne, lahko upravna enota zahteva overjen prevod ali drugo sprejemljivo dokazilo. Pred plačilom preveri, katero dokazilo sprejme."
+        "en": "## What should you bring?\n\n- Bring the original valid foreign driving licence and a 35 × 45 mm photo or an electronic photo reference from an authorised photographer.\n- If you are a non-EU citizen, bring a valid passport.\n- If you are an EU citizen, bring a valid EU national identity card or passport.\n\n## How do you prove residence in the issuing country?\n\n- For licences from Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia or Kosovo, prepare proof of residence in the issuing country.\n- Show that you met the requirement of at least six months’ residence when you obtained the licence.\n- The regulation exempts licences from the EU, Iceland, Norway and Liechtenstein from this evidence requirement.\n- For Serbia, for example, prepare a residence certificate covering the relevant period.\n- School records, an employment contract or a tenancy agreement can support proof of actual residence.\n- Ask the administrative unit what it accepts for your case.\n\n## Do you need confirmation from the issuer?\n\n- The administrative unit can obtain some information through official channels.\n- Check whether you need to obtain confirmation of authenticity, categories or any driving ban yourself.\n- If you need issuer confirmation for a Serbian licence, contact the MUP unit that issued it.\n- Tell MUP what proof the administrative unit requires.\n- Ask the Serbian consulate in Ljubljana whether it can help remotely.\n\n## When do you need a translation or other evidence?\n\n- If the categories or validity are unclear from the licence, the administrative unit may ask for a certified translation or other acceptable evidence.\n- Check which evidence it accepts before paying for it.",
+        "sl": "## Kaj prineseš\n\n- Prinesi izvirnik veljavnega tujega vozniškega dovoljenja in fotografijo 35 × 45 mm ali referenčno številko e-fotografije pooblaščenega fotografa.\n- Če nisi državljan EU, pripravi veljaven potni list.\n- Če si državljan EU, pripravi veljavno osebno izkaznico države EU ali potni list.\n\n## Kako dokažeš prebivanje v državi izdaje?\n\n- Za dovoljenje iz Srbije, BiH, Črne gore, Severne Makedonije ali Kosova pripravi dokazilo o bivanju v državi izdaje.\n- Dokaži, da si ob pridobitvi dovoljenja izpolnjeval pogoj najmanj šestih mesecev bivanja.\n- Pravilnik določa izjemo za dovoljenja iz EU, Islandije, Norveške in Lihtenštajna.\n- Za Srbijo pripravi na primer potrdilo o prebivališču za ustrezno obdobje.\n- Šolske listine, pogodba o zaposlitvi ali najemna pogodba lahko podprejo dokaz o dejanskem prebivanju.\n- Vprašaj upravno enoto, katera dokazila sprejme v tvojem primeru.\n\n## Ali potrebuješ potrdilo izdajatelja?\n\n- Upravna enota lahko nekatere podatke pridobi po uradni dolžnosti.\n- Preveri, ali moraš sam pridobiti potrdilo o pristnosti, kategorijah ali prepovedi vožnje.\n- Če za srbsko dovoljenje zahtevajo potrdilo izdajatelja, se obrni na enoto MUP, ki ga je izdala.\n- MUP povej, katero dokazilo zahteva upravna enota.\n- Pri srbskem konzulatu v Ljubljani preveri, ali ti lahko pomaga na daljavo.\n\n## Kdaj potrebuješ prevod ali drugo dokazilo?\n\n- Če kategorije ali veljavnost iz dovoljenja niso razvidne, lahko upravna enota zahteva overjen prevod ali drugo sprejemljivo dokazilo.\n- Pred plačilom preveri, katero dokazilo sprejme."
       },
       "ciljna_skupina": "ALL"
     },
@@ -2644,7 +2770,7 @@ declare
         "sl": "Opravi zdravniški pregled, če je potreben"
       },
       "opis": {
-        "sr": "## Kako zakazuješ pregled?\n\n- Za dozvole iz Srbije, BiH, Crne Gore, Severne Makedonije i Kosova pripremi lekarsko uverenje i kad si oslobođen praktičnog ispita.\n- Obrati se ovlašćenom pružaocu medicine rada, saobraćaja i sporta (medicina dela, prometa in športa). Reci da menjaš stranu dozvolu, navedi kategorije i pitaj šta da poneseš.\n- Dobijaš zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo za odgovarajuće kategorije. Infotujci navodi da uverenje važi tri godine. Proveri šta piše na tvom uverenju.\n\n## Kada se preskače?\n\n- Izuzetak pri zameni važi za dozvole iz EU, Islanda, Norveške, Lihtenštajna, Švajcarske, San Marina, Ujedinjenog Kraljevstva, Ostrva Man, Gernzija, Džerzija i Gibraltara.\n\n## Primer cene\n\n- ZD Logatec navodi 60,75 € za pregled kandidata prve grupe, koja uključuje kategoriju B. To je primer iz cenovnika. Traži cenu baš za zamenu strane dozvole i pitaj da li se dodatni pregledi doplaćuju.",
+        "sr": "## Kada ti treba lekarsko uverenje?\n\n- Za dozvolu iz Srbije, BiH, Crne Gore, Severne Makedonije ili Kosova treba ti lekarsko uverenje.\n- Uverenje ti treba i ako si oslobođen praktičnog ispita.\n\n## Kako zakazuješ pregled?\n\n- Obrati se ovlašćenom pružaocu medicine rada, saobraćaja i sporta (medicina dela, prometa in športa).\n- Reci da menjaš stranu dozvolu, navedi kategorije i pitaj šta da poneseš.\n\n## Šta dobijaš i koliko važi?\n\n- Dobijaš zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo za odgovarajuće kategorije.\n- Infotujci navodi da uverenje važi tri godine.\n- Proveri šta piše na tvom uverenju.\n\n## Kada se preskače?\n\n- Pri zameni dozvola iz EU, Islanda, Norveške i Lihtenštajna važi izuzetak.\n- Izuzetak obuhvata i Švajcarsku, San Marino, Ujedinjeno Kraljevstvo, Ostrvo Man, Gernzi, Džerzi i Gibraltar.\n\n## Primer cene\n\n- ZD Logatec navodi 60,75 € za pregled kandidata prve grupe, koja uključuje kategoriju B.\n- To je primer iz cenovnika.\n- Traži cenu baš za zamenu strane dozvole i pitaj da li se dodatni pregledi doplaćuju.",
         "_meta": {
           "slug": "get-driving-medical-certificate",
           "summary": {
@@ -2688,92 +2814,155 @@ declare
           "sections": {
             "sr": [
               {
+                "title": "Kada ti treba lekarsko uverenje?",
+                "markdown": "- Za dozvolu iz Srbije, BiH, Crne Gore, Severne Makedonije ili Kosova treba ti lekarsko uverenje.\n- Uverenje ti treba i ako si oslobođen praktičnog ispita.",
+                "type": "eligibility",
+                "items": [
+                  "Za dozvolu iz Srbije, BiH, Crne Gore, Severne Makedonije ili Kosova treba ti lekarsko uverenje.",
+                  "Uverenje ti treba i ako si oslobođen praktičnog ispita."
+                ]
+              },
+              {
                 "title": "Kako zakazuješ pregled?",
-                "markdown": "- Za dozvole iz Srbije, BiH, Crne Gore, Severne Makedonije i Kosova pripremi lekarsko uverenje i kad si oslobođen praktičnog ispita.\n- Obrati se ovlašćenom pružaocu medicine rada, saobraćaja i sporta (medicina dela, prometa in športa). Reci da menjaš stranu dozvolu, navedi kategorije i pitaj šta da poneseš.\n- Dobijaš zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo za odgovarajuće kategorije. Infotujci navodi da uverenje važi tri godine. Proveri šta piše na tvom uverenju.",
+                "markdown": "- Obrati se ovlašćenom pružaocu medicine rada, saobraćaja i sporta (medicina dela, prometa in športa).\n- Reci da menjaš stranu dozvolu, navedi kategorije i pitaj šta da poneseš.",
                 "type": "actions",
                 "items": [
-                  "Za dozvole iz Srbije, BiH, Crne Gore, Severne Makedonije i Kosova pripremi lekarsko uverenje i kad si oslobođen praktičnog ispita.",
-                  "Obrati se ovlašćenom pružaocu medicine rada, saobraćaja i sporta (medicina dela, prometa in športa). Reci da menjaš stranu dozvolu, navedi kategorije i pitaj šta da poneseš.",
-                  "Dobijaš zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo za odgovarajuće kategorije. Infotujci navodi da uverenje važi tri godine. Proveri šta piše na tvom uverenju."
+                  "Obrati se ovlašćenom pružaocu medicine rada, saobraćaja i sporta (medicina dela, prometa in športa).",
+                  "Reci da menjaš stranu dozvolu, navedi kategorije i pitaj šta da poneseš."
+                ]
+              },
+              {
+                "title": "Šta dobijaš i koliko važi?",
+                "markdown": "- Dobijaš zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo za odgovarajuće kategorije.\n- Infotujci navodi da uverenje važi tri godine.\n- Proveri šta piše na tvom uverenju.",
+                "type": "result",
+                "items": [
+                  "Dobijaš zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo za odgovarajuće kategorije.",
+                  "Infotujci navodi da uverenje važi tri godine.",
+                  "Proveri šta piše na tvom uverenju."
                 ]
               },
               {
                 "title": "Kada se preskače?",
-                "markdown": "- Izuzetak pri zameni važi za dozvole iz EU, Islanda, Norveške, Lihtenštajna, Švajcarske, San Marina, Ujedinjenog Kraljevstva, Ostrva Man, Gernzija, Džerzija i Gibraltara.",
+                "markdown": "- Pri zameni dozvola iz EU, Islanda, Norveške i Lihtenštajna važi izuzetak.\n- Izuzetak obuhvata i Švajcarsku, San Marino, Ujedinjeno Kraljevstvo, Ostrvo Man, Gernzi, Džerzi i Gibraltar.",
                 "type": "eligibility",
                 "items": [
-                  "Izuzetak pri zameni važi za dozvole iz EU, Islanda, Norveške, Lihtenštajna, Švajcarske, San Marina, Ujedinjenog Kraljevstva, Ostrva Man, Gernzija, Džerzija i Gibraltara."
+                  "Pri zameni dozvola iz EU, Islanda, Norveške i Lihtenštajna važi izuzetak.",
+                  "Izuzetak obuhvata i Švajcarsku, San Marino, Ujedinjeno Kraljevstvo, Ostrvo Man, Gernzi, Džerzi i Gibraltar."
                 ]
               },
               {
                 "title": "Primer cene",
-                "markdown": "- ZD Logatec navodi 60,75 € za pregled kandidata prve grupe, koja uključuje kategoriju B. To je primer iz cenovnika. Traži cenu baš za zamenu strane dozvole i pitaj da li se dodatni pregledi doplaćuju.",
+                "markdown": "- ZD Logatec navodi 60,75 € za pregled kandidata prve grupe, koja uključuje kategoriju B.\n- To je primer iz cenovnika.\n- Traži cenu baš za zamenu strane dozvole i pitaj da li se dodatni pregledi doplaćuju.",
                 "type": "fees",
                 "items": [
-                  "ZD Logatec navodi 60,75 € za pregled kandidata prve grupe, koja uključuje kategoriju B. To je primer iz cenovnika. Traži cenu baš za zamenu strane dozvole i pitaj da li se dodatni pregledi doplaćuju."
+                  "ZD Logatec navodi 60,75 € za pregled kandidata prve grupe, koja uključuje kategoriju B.",
+                  "To je primer iz cenovnika.",
+                  "Traži cenu baš za zamenu strane dozvole i pitaj da li se dodatni pregledi doplaćuju."
                 ]
               }
             ],
             "en": [
               {
+                "title": "When do you need a medical certificate?",
+                "markdown": "- For a licence from Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia or Kosovo, you need a medical certificate.\n- You still need the certificate if you are exempt from the practical test.",
+                "type": "eligibility",
+                "items": [
+                  "For a licence from Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia or Kosovo, you need a medical certificate.",
+                  "You still need the certificate if you are exempt from the practical test."
+                ]
+              },
+              {
                 "title": "How do you book an examination?",
-                "markdown": "- For licences from Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia and Kosovo, prepare a medical certificate even if you are exempt from the practical test.\n- Contact an authorised occupational, traffic and sports medicine provider (medicina dela, prometa in športa). Explain that you are exchanging a foreign licence, name your categories and ask what to bring.\n- You receive a medical fitness certificate (zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo) for the relevant categories. Infotujci gives a validity period of three years. Check what your certificate says.",
+                "markdown": "- Contact an authorised occupational, traffic and sports medicine provider (medicina dela, prometa in športa).\n- Explain that you are exchanging a foreign licence, name your categories and ask what to bring.",
                 "type": "actions",
                 "items": [
-                  "For licences from Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia and Kosovo, prepare a medical certificate even if you are exempt from the practical test.",
-                  "Contact an authorised occupational, traffic and sports medicine provider (medicina dela, prometa in športa). Explain that you are exchanging a foreign licence, name your categories and ask what to bring.",
-                  "You receive a medical fitness certificate (zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo) for the relevant categories. Infotujci gives a validity period of three years. Check what your certificate says."
+                  "Contact an authorised occupational, traffic and sports medicine provider (medicina dela, prometa in športa).",
+                  "Explain that you are exchanging a foreign licence, name your categories and ask what to bring."
+                ]
+              },
+              {
+                "title": "What do you get and how long is it valid?",
+                "markdown": "- You receive a medical fitness certificate (zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo) for the relevant categories.\n- Infotujci gives a validity period of three years.\n- Check what your certificate says.",
+                "type": "result",
+                "items": [
+                  "You receive a medical fitness certificate (zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo) for the relevant categories.",
+                  "Infotujci gives a validity period of three years.",
+                  "Check what your certificate says."
                 ]
               },
               {
                 "title": "When can you skip it?",
-                "markdown": "- The exchange exemption applies to licences from the EU, Iceland, Norway, Liechtenstein, Switzerland, San Marino, the United Kingdom, Isle of Man, Guernsey, Jersey and Gibraltar.",
+                "markdown": "- The exemption covers licence exchanges from the EU, Iceland, Norway and Liechtenstein.\n- The exemption also covers Switzerland, San Marino, the UK, the Isle of Man, Guernsey, Jersey and Gibraltar.",
                 "type": "eligibility",
                 "items": [
-                  "The exchange exemption applies to licences from the EU, Iceland, Norway, Liechtenstein, Switzerland, San Marino, the United Kingdom, Isle of Man, Guernsey, Jersey and Gibraltar."
+                  "The exemption covers licence exchanges from the EU, Iceland, Norway and Liechtenstein.",
+                  "The exemption also covers Switzerland, San Marino, the UK, the Isle of Man, Guernsey, Jersey and Gibraltar."
                 ]
               },
               {
                 "title": "Example price",
-                "markdown": "- ZD Logatec lists €60.75 for a group-one candidate examination, which includes category B. This is an example from its price list. Ask for a quote for a foreign licence exchange and whether extra tests cost more.",
+                "markdown": "- ZD Logatec lists €60.75 for a group-one candidate examination, which includes category B.\n- This is an example from its price list.\n- Ask for a quote for a foreign licence exchange and whether extra tests cost more.",
                 "type": "fees",
                 "items": [
-                  "ZD Logatec lists €60.75 for a group-one candidate examination, which includes category B. This is an example from its price list. Ask for a quote for a foreign licence exchange and whether extra tests cost more."
+                  "ZD Logatec lists €60.75 for a group-one candidate examination, which includes category B.",
+                  "This is an example from its price list.",
+                  "Ask for a quote for a foreign licence exchange and whether extra tests cost more."
                 ]
               }
             ],
             "sl": [
               {
+                "title": "Kdaj potrebuješ zdravniško spričevalo?",
+                "markdown": "- Za dovoljenje iz Srbije, BiH, Črne gore, Severne Makedonije ali Kosova potrebuješ zdravniško spričevalo.\n- Spričevalo potrebuješ tudi, če si oproščen praktičnega izpita.",
+                "type": "eligibility",
+                "items": [
+                  "Za dovoljenje iz Srbije, BiH, Črne gore, Severne Makedonije ali Kosova potrebuješ zdravniško spričevalo.",
+                  "Spričevalo potrebuješ tudi, če si oproščen praktičnega izpita."
+                ]
+              },
+              {
                 "title": "Kako se naročiš na pregled?",
-                "markdown": "- Za dovoljenja iz Srbije, BiH, Črne gore, Severne Makedonije in Kosova pripravi zdravniško spričevalo tudi ob oprostitvi praktičnega izpita.\n- Obrni se na pooblaščenega izvajalca medicine dela, prometa in športa. Povej, da menjaš tuje dovoljenje, navedi kategorije in vprašaj, kaj moraš prinesti.\n- Za ustrezne kategorije dobiš zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo. Infotujci navaja triletno veljavnost. Preveri, kaj piše na tvojem spričevalu.",
+                "markdown": "- Obrni se na pooblaščenega izvajalca medicine dela, prometa in športa.\n- Povej, da menjaš tuje dovoljenje, navedi kategorije in vprašaj, kaj moraš prinesti.",
                 "type": "actions",
                 "items": [
-                  "Za dovoljenja iz Srbije, BiH, Črne gore, Severne Makedonije in Kosova pripravi zdravniško spričevalo tudi ob oprostitvi praktičnega izpita.",
-                  "Obrni se na pooblaščenega izvajalca medicine dela, prometa in športa. Povej, da menjaš tuje dovoljenje, navedi kategorije in vprašaj, kaj moraš prinesti.",
-                  "Za ustrezne kategorije dobiš zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo. Infotujci navaja triletno veljavnost. Preveri, kaj piše na tvojem spričevalu."
+                  "Obrni se na pooblaščenega izvajalca medicine dela, prometa in športa.",
+                  "Povej, da menjaš tuje dovoljenje, navedi kategorije in vprašaj, kaj moraš prinesti."
+                ]
+              },
+              {
+                "title": "Kaj dobiš in koliko časa velja?",
+                "markdown": "- Za ustrezne kategorije dobiš zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo.\n- Infotujci navaja triletno veljavnost.\n- Preveri, kaj piše na tvojem spričevalu.",
+                "type": "result",
+                "items": [
+                  "Za ustrezne kategorije dobiš zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo.",
+                  "Infotujci navaja triletno veljavnost.",
+                  "Preveri, kaj piše na tvojem spričevalu."
                 ]
               },
               {
                 "title": "Kdaj ga lahko izpustiš?",
-                "markdown": "- Izjema pri zamenjavi velja za dovoljenja iz EU, Islandije, Norveške, Lihtenštajna, Švice, San Marina, Združenega kraljestva, otoka Man, Guernseyja, Jerseyja in Gibraltarja.",
+                "markdown": "- Pri zamenjavi dovoljenj iz EU, Islandije, Norveške in Lihtenštajna velja izjema.\n- Izjema velja tudi za Švico, San Marino, Združeno kraljestvo, otok Man, Guernsey, Jersey in Gibraltar.",
                 "type": "eligibility",
                 "items": [
-                  "Izjema pri zamenjavi velja za dovoljenja iz EU, Islandije, Norveške, Lihtenštajna, Švice, San Marina, Združenega kraljestva, otoka Man, Guernseyja, Jerseyja in Gibraltarja."
+                  "Pri zamenjavi dovoljenj iz EU, Islandije, Norveške in Lihtenštajna velja izjema.",
+                  "Izjema velja tudi za Švico, San Marino, Združeno kraljestvo, otok Man, Guernsey, Jersey in Gibraltar."
                 ]
               },
               {
                 "title": "Primer cene",
-                "markdown": "- ZD Logatec navaja 60,75 € za pregled kandidata prve skupine, kamor spada kategorija B. To je primer iz cenika. Vprašaj po ceni za zamenjavo tujega dovoljenja in doplačilih za morebitne dodatne preglede.",
+                "markdown": "- ZD Logatec navaja 60,75 € za pregled kandidata prve skupine, kamor spada kategorija B.\n- To je primer iz cenika.\n- Vprašaj po ceni za zamenjavo tujega dovoljenja in doplačilih za morebitne dodatne preglede.",
                 "type": "fees",
                 "items": [
-                  "ZD Logatec navaja 60,75 € za pregled kandidata prve skupine, kamor spada kategorija B. To je primer iz cenika. Vprašaj po ceni za zamenjavo tujega dovoljenja in doplačilih za morebitne dodatne preglede."
+                  "ZD Logatec navaja 60,75 € za pregled kandidata prve skupine, kamor spada kategorija B.",
+                  "To je primer iz cenika.",
+                  "Vprašaj po ceni za zamenjavo tujega dovoljenja in doplačilih za morebitne dodatne preglede."
                 ]
               }
             ]
           }
         },
-        "en": "## How do you book an examination?\n\n- For licences from Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia and Kosovo, prepare a medical certificate even if you are exempt from the practical test.\n- Contact an authorised occupational, traffic and sports medicine provider (medicina dela, prometa in športa). Explain that you are exchanging a foreign licence, name your categories and ask what to bring.\n- You receive a medical fitness certificate (zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo) for the relevant categories. Infotujci gives a validity period of three years. Check what your certificate says.\n\n## When can you skip it?\n\n- The exchange exemption applies to licences from the EU, Iceland, Norway, Liechtenstein, Switzerland, San Marino, the United Kingdom, Isle of Man, Guernsey, Jersey and Gibraltar.\n\n## Example price\n\n- ZD Logatec lists €60.75 for a group-one candidate examination, which includes category B. This is an example from its price list. Ask for a quote for a foreign licence exchange and whether extra tests cost more.",
-        "sl": "## Kako se naročiš na pregled?\n\n- Za dovoljenja iz Srbije, BiH, Črne gore, Severne Makedonije in Kosova pripravi zdravniško spričevalo tudi ob oprostitvi praktičnega izpita.\n- Obrni se na pooblaščenega izvajalca medicine dela, prometa in športa. Povej, da menjaš tuje dovoljenje, navedi kategorije in vprašaj, kaj moraš prinesti.\n- Za ustrezne kategorije dobiš zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo. Infotujci navaja triletno veljavnost. Preveri, kaj piše na tvojem spričevalu.\n\n## Kdaj ga lahko izpustiš?\n\n- Izjema pri zamenjavi velja za dovoljenja iz EU, Islandije, Norveške, Lihtenštajna, Švice, San Marina, Združenega kraljestva, otoka Man, Guernseyja, Jerseyja in Gibraltarja.\n\n## Primer cene\n\n- ZD Logatec navaja 60,75 € za pregled kandidata prve skupine, kamor spada kategorija B. To je primer iz cenika. Vprašaj po ceni za zamenjavo tujega dovoljenja in doplačilih za morebitne dodatne preglede."
+        "en": "## When do you need a medical certificate?\n\n- For a licence from Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia or Kosovo, you need a medical certificate.\n- You still need the certificate if you are exempt from the practical test.\n\n## How do you book an examination?\n\n- Contact an authorised occupational, traffic and sports medicine provider (medicina dela, prometa in športa).\n- Explain that you are exchanging a foreign licence, name your categories and ask what to bring.\n\n## What do you get and how long is it valid?\n\n- You receive a medical fitness certificate (zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo) for the relevant categories.\n- Infotujci gives a validity period of three years.\n- Check what your certificate says.\n\n## When can you skip it?\n\n- The exemption covers licence exchanges from the EU, Iceland, Norway and Liechtenstein.\n- The exemption also covers Switzerland, San Marino, the UK, the Isle of Man, Guernsey, Jersey and Gibraltar.\n\n## Example price\n\n- ZD Logatec lists €60.75 for a group-one candidate examination, which includes category B.\n- This is an example from its price list.\n- Ask for a quote for a foreign licence exchange and whether extra tests cost more.",
+        "sl": "## Kdaj potrebuješ zdravniško spričevalo?\n\n- Za dovoljenje iz Srbije, BiH, Črne gore, Severne Makedonije ali Kosova potrebuješ zdravniško spričevalo.\n- Spričevalo potrebuješ tudi, če si oproščen praktičnega izpita.\n\n## Kako se naročiš na pregled?\n\n- Obrni se na pooblaščenega izvajalca medicine dela, prometa in športa.\n- Povej, da menjaš tuje dovoljenje, navedi kategorije in vprašaj, kaj moraš prinesti.\n\n## Kaj dobiš in koliko časa velja?\n\n- Za ustrezne kategorije dobiš zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo.\n- Infotujci navaja triletno veljavnost.\n- Preveri, kaj piše na tvojem spričevalu.\n\n## Kdaj ga lahko izpustiš?\n\n- Pri zamenjavi dovoljenj iz EU, Islandije, Norveške in Lihtenštajna velja izjema.\n- Izjema velja tudi za Švico, San Marino, Združeno kraljestvo, otok Man, Guernsey, Jersey in Gibraltar.\n\n## Primer cene\n\n- ZD Logatec navaja 60,75 € za pregled kandidata prve skupine, kamor spada kategorija B.\n- To je primer iz cenika.\n- Vprašaj po ceni za zamenjavo tujega dovoljenja in doplačilih za morebitne dodatne preglede."
       },
       "ciljna_skupina": "ALL"
     },
@@ -2786,7 +2975,7 @@ declare
         "sl": "Vlogo oddaj osebno na upravni enoti"
       },
       "opis": {
-        "sr": "## Gde i kako predaješ zahtev?\n\n- Izaberi upravnu enotu u Sloveniji i proveri termin za zamenu dozvole. Idi lično, kako propisuju pravilnik i eUprava.\n- Na šalteru reci da tražiš „zamenjavo tujega vozniškega dovoljenja“. Proveri podatke i potpiši zahtev pred službenim licem. Zvanični PDF Priloga 1 služi da unapred vidiš obrazac.\n\n## Šta proveravaš na obrascu?\n\n- EMŠO – proveri slovenački matični broj. Priimek in ime – proveri prezime i ime prema identifikacionom dokumentu.\n- Naslov prebivališča – proveri svoju adresu. Prosim za – proveri da je označena zamena strane dozvole. Datum vloge – proveri datum predaje.\n- Obrazec vozniškega dovoljenja velja do – proveri rok važenja kartice. Kategorija, Datum izdaje, Velja do i Omejitve (12.) – proveri priznate kategorije, datume i kodove ograničenja, na primer za naočare.\n- Priimek in ime ter podpis zakonitega zastopnika i naredno polje Naslov prebivališča odnose se na zakonskog zastupnika, ako učestvuje u postupku.\n- Podpis prosilca – potpiši se pred službenim licem. Upravna enota i Številka registra su službeni podaci. Način in datum vročitve (PO / UE) beleži način i datum uručenja, a Podpis prejemnika se odnosi na uručenje.\n- Poleđina ima prostor za barkod i fotografiju. Odvojivi deo Potrdilo o prejemu vloge popunjava upravna enota. Pitaj da li ga dobijaš i gde važi ako ti je potreban dok čekaš dozvolu.\n\n## Šta plaćaš?\n\n- Portal SPOT navodi 25,85 € za zamenu dozvole. U upravnoj enoti proveri iznos i način plaćanja i sačuvaj dokaz o uplati.\n- Lekarski pregled, fotografija, eventualni prevod, ispit i usluge auto-škole plaćaju se zasebno kada su potrebni.\n\n## Mejl ako treba da proveriš svoj slučaj\n\n- Prilagodi podatke u uglastim zagradama i pošalji poruku izabranoj upravnoj enoti ako imaš probnu dozvolu ili ti nisu jasni ispit i dodatni dokazi.\n- Zadeva: Zamenjava tujega vozniškega dovoljenja\n- Pozdravljeni, imam vozniško dovoljenje, izdano v [država izdaje], vrste [redno ali probna vozačka dozvola], za kategorijo [kategorija]. Prebivališče v Sloveniji sem prijavil/-a [datum]. Ali lahko to dovoljenje zamenjam za slovensko in ali potrebujem praktični izpit? Prosim, sporočite tudi, ali podatke preverite sami oziroma katero potrdilo izdajatelja ali prevod moram predložiti. Hvala in lep pozdrav, [ime in priimek]",
+        "sr": "## Gde i kako predaješ zahtev?\n\n- Izaberi upravnu enotu u Sloveniji i proveri termin za zamenu dozvole.\n- Idi lično, kako propisuju pravilnik i eUprava.\n- Na šalteru reci da tražiš „zamenjavo tujega vozniškega dovoljenja“.\n- Proveri podatke i potpiši zahtev pred službenim licem.\n- Zvanični PDF Priloga 1 služi da unapred vidiš obrazac.\n\n## Obrazac — lični podaci i zahtev\n\n- EMŠO – proveri slovenački matični broj.\n- Priimek in ime – proveri prezime i ime prema identifikacionom dokumentu.\n- Naslov prebivališča – proveri svoju adresu.\n- Prosim za – proveri da je označena zamena strane dozvole.\n- Datum vloge – proveri datum predaje.\n\n## Obrazac — važenje i kategorije\n\n- Obrazec vozniškega dovoljenja velja do – proveri rok važenja kartice.\n- U Kategorija, Datum izdaje i Velja do proveri priznate kategorije i datume.\n- U Omejitve (12.) proveri kodove ograničenja, na primer za naočare.\n\n## Obrazac — potpis i potvrda o prijemu\n\n- Priimek in ime ter podpis zakonitega zastopnika i naredno polje Naslov prebivališča odnose se na zakonskog zastupnika, ako učestvuje u postupku.\n- Podpis prosilca – potpiši se pred službenim licem.\n- Upravna enota i Številka registra su službeni podaci.\n- Način in datum vročitve (PO / UE) beleži način i datum uručenja, a Podpis prejemnika se odnosi na uručenje.\n- Poleđina ima prostor za barkod i fotografiju.\n- Odvojivi deo Potrdilo o prejemu vloge popunjava upravna enota.\n- Pitaj da li ga dobijaš i gde važi ako ti je potreban dok čekaš dozvolu.\n\n## Šta plaćaš?\n\n- Portal SPOT navodi 25,85 € za zamenu dozvole.\n- U upravnoj enoti proveri iznos i način plaćanja i sačuvaj dokaz o uplati.\n- Lekarski pregled, fotografija, eventualni prevod, ispit i usluge auto-škole plaćaju se zasebno kada su potrebni.\n\n## Mejl ako treba da proveriš svoj slučaj\n\n- Zameni podatke u uglastim zagradama.\n- Pošalji poruku upravnoj enoti ako imaš probnu dozvolu ili nisi siguran oko ispita i dodatnih dokaza.\n- Zadeva: Zamenjava tujega vozniškega dovoljenja\n- Pozdravljeni, imam dovoljenje iz [država izdaje], vrsta [redno/probno], kategorija [kategorija]. Prebivališče sem prijavil/-a [datum]. Ali je zamenjava mogoča? Ali potrebujem praktični izpit? Ali podatke preverite sami ali potrebujem potrdilo izdajatelja oziroma prevod? Hvala, [ime in priimek]",
         "_meta": {
           "slug": "submit-licence-exchange",
           "summary": {
@@ -2843,136 +3032,220 @@ declare
             "sr": [
               {
                 "title": "Gde i kako predaješ zahtev?",
-                "markdown": "- Izaberi upravnu enotu u Sloveniji i proveri termin za zamenu dozvole. Idi lično, kako propisuju pravilnik i eUprava.\n- Na šalteru reci da tražiš „zamenjavo tujega vozniškega dovoljenja“. Proveri podatke i potpiši zahtev pred službenim licem. Zvanični PDF Priloga 1 služi da unapred vidiš obrazac.",
+                "markdown": "- Izaberi upravnu enotu u Sloveniji i proveri termin za zamenu dozvole.\n- Idi lično, kako propisuju pravilnik i eUprava.\n- Na šalteru reci da tražiš „zamenjavo tujega vozniškega dovoljenja“.\n- Proveri podatke i potpiši zahtev pred službenim licem.\n- Zvanični PDF Priloga 1 služi da unapred vidiš obrazac.",
                 "type": "location",
                 "items": [
-                  "Izaberi upravnu enotu u Sloveniji i proveri termin za zamenu dozvole. Idi lično, kako propisuju pravilnik i eUprava.",
-                  "Na šalteru reci da tražiš „zamenjavo tujega vozniškega dovoljenja“. Proveri podatke i potpiši zahtev pred službenim licem. Zvanični PDF Priloga 1 služi da unapred vidiš obrazac."
+                  "Izaberi upravnu enotu u Sloveniji i proveri termin za zamenu dozvole.",
+                  "Idi lično, kako propisuju pravilnik i eUprava.",
+                  "Na šalteru reci da tražiš „zamenjavo tujega vozniškega dovoljenja“.",
+                  "Proveri podatke i potpiši zahtev pred službenim licem.",
+                  "Zvanični PDF Priloga 1 služi da unapred vidiš obrazac."
                 ]
               },
               {
-                "title": "Šta proveravaš na obrascu?",
-                "markdown": "- EMŠO – proveri slovenački matični broj. Priimek in ime – proveri prezime i ime prema identifikacionom dokumentu.\n- Naslov prebivališča – proveri svoju adresu. Prosim za – proveri da je označena zamena strane dozvole. Datum vloge – proveri datum predaje.\n- Obrazec vozniškega dovoljenja velja do – proveri rok važenja kartice. Kategorija, Datum izdaje, Velja do i Omejitve (12.) – proveri priznate kategorije, datume i kodove ograničenja, na primer za naočare.\n- Priimek in ime ter podpis zakonitega zastopnika i naredno polje Naslov prebivališča odnose se na zakonskog zastupnika, ako učestvuje u postupku.\n- Podpis prosilca – potpiši se pred službenim licem. Upravna enota i Številka registra su službeni podaci. Način in datum vročitve (PO / UE) beleži način i datum uručenja, a Podpis prejemnika se odnosi na uručenje.\n- Poleđina ima prostor za barkod i fotografiju. Odvojivi deo Potrdilo o prejemu vloge popunjava upravna enota. Pitaj da li ga dobijaš i gde važi ako ti je potreban dok čekaš dozvolu.",
+                "title": "Obrazac — lični podaci i zahtev",
+                "markdown": "- EMŠO – proveri slovenački matični broj.\n- Priimek in ime – proveri prezime i ime prema identifikacionom dokumentu.\n- Naslov prebivališča – proveri svoju adresu.\n- Prosim za – proveri da je označena zamena strane dozvole.\n- Datum vloge – proveri datum predaje.",
                 "type": "actions",
                 "items": [
-                  "EMŠO – proveri slovenački matični broj. Priimek in ime – proveri prezime i ime prema identifikacionom dokumentu.",
-                  "Naslov prebivališča – proveri svoju adresu. Prosim za – proveri da je označena zamena strane dozvole. Datum vloge – proveri datum predaje.",
-                  "Obrazec vozniškega dovoljenja velja do – proveri rok važenja kartice. Kategorija, Datum izdaje, Velja do i Omejitve (12.) – proveri priznate kategorije, datume i kodove ograničenja, na primer za naočare.",
+                  "EMŠO – proveri slovenački matični broj.",
+                  "Priimek in ime – proveri prezime i ime prema identifikacionom dokumentu.",
+                  "Naslov prebivališča – proveri svoju adresu.",
+                  "Prosim za – proveri da je označena zamena strane dozvole.",
+                  "Datum vloge – proveri datum predaje."
+                ]
+              },
+              {
+                "title": "Obrazac — važenje i kategorije",
+                "markdown": "- Obrazec vozniškega dovoljenja velja do – proveri rok važenja kartice.\n- U Kategorija, Datum izdaje i Velja do proveri priznate kategorije i datume.\n- U Omejitve (12.) proveri kodove ograničenja, na primer za naočare.",
+                "type": "actions",
+                "items": [
+                  "Obrazec vozniškega dovoljenja velja do – proveri rok važenja kartice.",
+                  "U Kategorija, Datum izdaje i Velja do proveri priznate kategorije i datume.",
+                  "U Omejitve (12.) proveri kodove ograničenja, na primer za naočare."
+                ]
+              },
+              {
+                "title": "Obrazac — potpis i potvrda o prijemu",
+                "markdown": "- Priimek in ime ter podpis zakonitega zastopnika i naredno polje Naslov prebivališča odnose se na zakonskog zastupnika, ako učestvuje u postupku.\n- Podpis prosilca – potpiši se pred službenim licem.\n- Upravna enota i Številka registra su službeni podaci.\n- Način in datum vročitve (PO / UE) beleži način i datum uručenja, a Podpis prejemnika se odnosi na uručenje.\n- Poleđina ima prostor za barkod i fotografiju.\n- Odvojivi deo Potrdilo o prejemu vloge popunjava upravna enota.\n- Pitaj da li ga dobijaš i gde važi ako ti je potreban dok čekaš dozvolu.",
+                "type": "actions",
+                "items": [
                   "Priimek in ime ter podpis zakonitega zastopnika i naredno polje Naslov prebivališča odnose se na zakonskog zastupnika, ako učestvuje u postupku.",
-                  "Podpis prosilca – potpiši se pred službenim licem. Upravna enota i Številka registra su službeni podaci. Način in datum vročitve (PO / UE) beleži način i datum uručenja, a Podpis prejemnika se odnosi na uručenje.",
-                  "Poleđina ima prostor za barkod i fotografiju. Odvojivi deo Potrdilo o prejemu vloge popunjava upravna enota. Pitaj da li ga dobijaš i gde važi ako ti je potreban dok čekaš dozvolu."
+                  "Podpis prosilca – potpiši se pred službenim licem.",
+                  "Upravna enota i Številka registra su službeni podaci.",
+                  "Način in datum vročitve (PO / UE) beleži način i datum uručenja, a Podpis prejemnika se odnosi na uručenje.",
+                  "Poleđina ima prostor za barkod i fotografiju.",
+                  "Odvojivi deo Potrdilo o prejemu vloge popunjava upravna enota.",
+                  "Pitaj da li ga dobijaš i gde važi ako ti je potreban dok čekaš dozvolu."
                 ]
               },
               {
                 "title": "Šta plaćaš?",
-                "markdown": "- Portal SPOT navodi 25,85 € za zamenu dozvole. U upravnoj enoti proveri iznos i način plaćanja i sačuvaj dokaz o uplati.\n- Lekarski pregled, fotografija, eventualni prevod, ispit i usluge auto-škole plaćaju se zasebno kada su potrebni.",
+                "markdown": "- Portal SPOT navodi 25,85 € za zamenu dozvole.\n- U upravnoj enoti proveri iznos i način plaćanja i sačuvaj dokaz o uplati.\n- Lekarski pregled, fotografija, eventualni prevod, ispit i usluge auto-škole plaćaju se zasebno kada su potrebni.",
                 "type": "fees",
                 "items": [
-                  "Portal SPOT navodi 25,85 € za zamenu dozvole. U upravnoj enoti proveri iznos i način plaćanja i sačuvaj dokaz o uplati.",
+                  "Portal SPOT navodi 25,85 € za zamenu dozvole.",
+                  "U upravnoj enoti proveri iznos i način plaćanja i sačuvaj dokaz o uplati.",
                   "Lekarski pregled, fotografija, eventualni prevod, ispit i usluge auto-škole plaćaju se zasebno kada su potrebni."
                 ]
               },
               {
                 "title": "Mejl ako treba da proveriš svoj slučaj",
-                "markdown": "- Prilagodi podatke u uglastim zagradama i pošalji poruku izabranoj upravnoj enoti ako imaš probnu dozvolu ili ti nisu jasni ispit i dodatni dokazi.\n- Zadeva: Zamenjava tujega vozniškega dovoljenja\n- Pozdravljeni, imam vozniško dovoljenje, izdano v [država izdaje], vrste [redno ali probna vozačka dozvola], za kategorijo [kategorija]. Prebivališče v Sloveniji sem prijavil/-a [datum]. Ali lahko to dovoljenje zamenjam za slovensko in ali potrebujem praktični izpit? Prosim, sporočite tudi, ali podatke preverite sami oziroma katero potrdilo izdajatelja ali prevod moram predložiti. Hvala in lep pozdrav, [ime in priimek]",
+                "markdown": "- Zameni podatke u uglastim zagradama.\n- Pošalji poruku upravnoj enoti ako imaš probnu dozvolu ili nisi siguran oko ispita i dodatnih dokaza.\n- Zadeva: Zamenjava tujega vozniškega dovoljenja\n- Pozdravljeni, imam dovoljenje iz [država izdaje], vrsta [redno/probno], kategorija [kategorija]. Prebivališče sem prijavil/-a [datum]. Ali je zamenjava mogoča? Ali potrebujem praktični izpit? Ali podatke preverite sami ali potrebujem potrdilo izdajatelja oziroma prevod? Hvala, [ime in priimek]",
                 "type": "actions",
                 "items": [
-                  "Prilagodi podatke u uglastim zagradama i pošalji poruku izabranoj upravnoj enoti ako imaš probnu dozvolu ili ti nisu jasni ispit i dodatni dokazi.",
+                  "Zameni podatke u uglastim zagradama.",
+                  "Pošalji poruku upravnoj enoti ako imaš probnu dozvolu ili nisi siguran oko ispita i dodatnih dokaza.",
                   "Zadeva: Zamenjava tujega vozniškega dovoljenja",
-                  "Pozdravljeni, imam vozniško dovoljenje, izdano v [država izdaje], vrste [redno ali probna vozačka dozvola], za kategorijo [kategorija]. Prebivališče v Sloveniji sem prijavil/-a [datum]. Ali lahko to dovoljenje zamenjam za slovensko in ali potrebujem praktični izpit? Prosim, sporočite tudi, ali podatke preverite sami oziroma katero potrdilo izdajatelja ali prevod moram predložiti. Hvala in lep pozdrav, [ime in priimek]"
+                  "Pozdravljeni, imam dovoljenje iz [država izdaje], vrsta [redno/probno], kategorija [kategorija]. Prebivališče sem prijavil/-a [datum]. Ali je zamenjava mogoča? Ali potrebujem praktični izpit? Ali podatke preverite sami ali potrebujem potrdilo izdajatelja oziroma prevod? Hvala, [ime in priimek]"
                 ]
               }
             ],
             "en": [
               {
                 "title": "Where and how do you apply?",
-                "markdown": "- Choose an administrative unit in Slovenia and check appointment availability for licence exchanges. Apply in person as specified by the regulation and eUprava.\n- At the counter, say you are applying for a foreign driving licence exchange (zamenjavo tujega vozniškega dovoljenja). Check the details and sign before the official. You can review the official Priloga 1 form in advance.",
+                "markdown": "- Choose an administrative unit in Slovenia and check appointment availability for licence exchanges.\n- Apply in person as specified by the regulation and eUprava.\n- At the counter, say you are applying for a foreign driving licence exchange (zamenjavo tujega vozniškega dovoljenja).\n- Check the details and sign before the official.\n- You can review the official Priloga 1 form in advance.",
                 "type": "location",
                 "items": [
-                  "Choose an administrative unit in Slovenia and check appointment availability for licence exchanges. Apply in person as specified by the regulation and eUprava.",
-                  "At the counter, say you are applying for a foreign driving licence exchange (zamenjavo tujega vozniškega dovoljenja). Check the details and sign before the official. You can review the official Priloga 1 form in advance."
+                  "Choose an administrative unit in Slovenia and check appointment availability for licence exchanges.",
+                  "Apply in person as specified by the regulation and eUprava.",
+                  "At the counter, say you are applying for a foreign driving licence exchange (zamenjavo tujega vozniškega dovoljenja).",
+                  "Check the details and sign before the official.",
+                  "You can review the official Priloga 1 form in advance."
                 ]
               },
               {
-                "title": "What do you check on the form?",
-                "markdown": "- EMŠO – check your Slovenian personal identification number. Priimek in ime – check your surname and given name against your ID.\n- Naslov prebivališča – check your residential address. Prosim za – check that the application is for a foreign licence exchange. Datum vloge – check the application date.\n- Obrazec vozniškega dovoljenja velja do – check the card expiry date. Kategorija, Datum izdaje, Velja do and Omejitve (12.) – check the recognised categories, dates and restriction codes, such as a requirement to wear glasses.\n- Priimek in ime ter podpis zakonitega zastopnika and the next Naslov prebivališča field refer to a legal representative if one is involved.\n- Podpis prosilca – sign in front of the official. Upravna enota and Številka registra are official details. Način in datum vročitve (PO / UE) records the delivery method and date, and Podpis prejemnika refers to delivery.\n- The back has spaces for a barcode and photograph. The administrative unit completes the detachable Potrdilo o prejemu vloge section. Ask whether you will receive this receipt and where it is valid if you need it while waiting for the licence.",
+                "title": "Form — personal details and application",
+                "markdown": "- EMŠO – check your Slovenian personal identification number.\n- Priimek in ime – check your surname and given name against your ID.\n- Naslov prebivališča – check your residential address.\n- Prosim za – check that the application is for a foreign licence exchange.\n- Datum vloge – check the application date.",
                 "type": "actions",
                 "items": [
-                  "EMŠO – check your Slovenian personal identification number. Priimek in ime – check your surname and given name against your ID.",
-                  "Naslov prebivališča – check your residential address. Prosim za – check that the application is for a foreign licence exchange. Datum vloge – check the application date.",
-                  "Obrazec vozniškega dovoljenja velja do – check the card expiry date. Kategorija, Datum izdaje, Velja do and Omejitve (12.) – check the recognised categories, dates and restriction codes, such as a requirement to wear glasses.",
+                  "EMŠO – check your Slovenian personal identification number.",
+                  "Priimek in ime – check your surname and given name against your ID.",
+                  "Naslov prebivališča – check your residential address.",
+                  "Prosim za – check that the application is for a foreign licence exchange.",
+                  "Datum vloge – check the application date."
+                ]
+              },
+              {
+                "title": "Form — validity and categories",
+                "markdown": "- Obrazec vozniškega dovoljenja velja do – check the card expiry date.\n- Check the recognised categories and dates in Kategorija, Datum izdaje and Velja do.\n- In Omejitve (12.), check restriction codes, for example for glasses.",
+                "type": "actions",
+                "items": [
+                  "Obrazec vozniškega dovoljenja velja do – check the card expiry date.",
+                  "Check the recognised categories and dates in Kategorija, Datum izdaje and Velja do.",
+                  "In Omejitve (12.), check restriction codes, for example for glasses."
+                ]
+              },
+              {
+                "title": "Form — signature and proof of receipt",
+                "markdown": "- Priimek in ime ter podpis zakonitega zastopnika and the next Naslov prebivališča field refer to a legal representative if one is involved.\n- Podpis prosilca – sign in front of the official.\n- Upravna enota and Številka registra are official details.\n- Način in datum vročitve (PO / UE) records the delivery method and date, and Podpis prejemnika refers to delivery.\n- The back has spaces for a barcode and photograph.\n- The administrative unit completes the detachable Potrdilo o prejemu vloge section.\n- Ask whether you will receive this receipt and where it is valid if you need it while waiting for the licence.",
+                "type": "actions",
+                "items": [
                   "Priimek in ime ter podpis zakonitega zastopnika and the next Naslov prebivališča field refer to a legal representative if one is involved.",
-                  "Podpis prosilca – sign in front of the official. Upravna enota and Številka registra are official details. Način in datum vročitve (PO / UE) records the delivery method and date, and Podpis prejemnika refers to delivery.",
-                  "The back has spaces for a barcode and photograph. The administrative unit completes the detachable Potrdilo o prejemu vloge section. Ask whether you will receive this receipt and where it is valid if you need it while waiting for the licence."
+                  "Podpis prosilca – sign in front of the official.",
+                  "Upravna enota and Številka registra are official details.",
+                  "Način in datum vročitve (PO / UE) records the delivery method and date, and Podpis prejemnika refers to delivery.",
+                  "The back has spaces for a barcode and photograph.",
+                  "The administrative unit completes the detachable Potrdilo o prejemu vloge section.",
+                  "Ask whether you will receive this receipt and where it is valid if you need it while waiting for the licence."
                 ]
               },
               {
                 "title": "What do you pay?",
-                "markdown": "- The SPOT portal lists €25.85 for a licence exchange. Confirm the amount and payment method with the administrative unit and keep proof of payment.\n- Pay separately for the medical examination, photos, any translation, the test and driving school services when needed.",
+                "markdown": "- The SPOT portal lists €25.85 for a licence exchange.\n- Confirm the amount and payment method with the administrative unit and keep proof of payment.\n- Pay separately for the medical examination, photos, any translation, the test and driving school services when needed.",
                 "type": "fees",
                 "items": [
-                  "The SPOT portal lists €25.85 for a licence exchange. Confirm the amount and payment method with the administrative unit and keep proof of payment.",
+                  "The SPOT portal lists €25.85 for a licence exchange.",
+                  "Confirm the amount and payment method with the administrative unit and keep proof of payment.",
                   "Pay separately for the medical examination, photos, any translation, the test and driving school services when needed."
                 ]
               },
               {
                 "title": "Email to check your case",
-                "markdown": "- Adapt the details in square brackets and send the message to your chosen administrative unit if you hold a Serbian probationary licence or need to confirm the test or additional evidence.\n- Zadeva: Zamenjava tujega vozniškega dovoljenja\n- Pozdravljeni, imam vozniško dovoljenje, izdano v [država izdaje], vrste [redno ali probna vozačka dozvola], za kategorijo [kategorija]. Prebivališče v Sloveniji sem prijavil/-a [datum]. Ali lahko to dovoljenje zamenjam za slovensko in ali potrebujem praktični izpit? Prosim, sporočite tudi, ali podatke preverite sami oziroma katero potrdilo izdajatelja ali prevod moram predložiti. Hvala in lep pozdrav, [ime in priimek]",
+                "markdown": "- Replace the details in square brackets.\n- Send the message if you have a provisional licence or are unsure about the test or additional documents.\n- Zadeva: Zamenjava tujega vozniškega dovoljenja\n- Pozdravljeni, imam dovoljenje iz [država izdaje], vrsta [redno/probno], kategorija [kategorija]. Prebivališče sem prijavil/-a [datum]. Ali je zamenjava mogoča? Ali potrebujem praktični izpit? Ali podatke preverite sami ali potrebujem potrdilo izdajatelja oziroma prevod? Hvala, [ime in priimek]",
                 "type": "actions",
                 "items": [
-                  "Adapt the details in square brackets and send the message to your chosen administrative unit if you hold a Serbian probationary licence or need to confirm the test or additional evidence.",
+                  "Replace the details in square brackets.",
+                  "Send the message if you have a provisional licence or are unsure about the test or additional documents.",
                   "Zadeva: Zamenjava tujega vozniškega dovoljenja",
-                  "Pozdravljeni, imam vozniško dovoljenje, izdano v [država izdaje], vrste [redno ali probna vozačka dozvola], za kategorijo [kategorija]. Prebivališče v Sloveniji sem prijavil/-a [datum]. Ali lahko to dovoljenje zamenjam za slovensko in ali potrebujem praktični izpit? Prosim, sporočite tudi, ali podatke preverite sami oziroma katero potrdilo izdajatelja ali prevod moram predložiti. Hvala in lep pozdrav, [ime in priimek]"
+                  "Pozdravljeni, imam dovoljenje iz [država izdaje], vrsta [redno/probno], kategorija [kategorija]. Prebivališče sem prijavil/-a [datum]. Ali je zamenjava mogoča? Ali potrebujem praktični izpit? Ali podatke preverite sami ali potrebujem potrdilo izdajatelja oziroma prevod? Hvala, [ime in priimek]"
                 ]
               }
             ],
             "sl": [
               {
                 "title": "Kje in kako oddaš vlogo?",
-                "markdown": "- Izberi upravno enoto v Sloveniji in preveri termin za zamenjavo dovoljenja. Vlogo oddaj osebno, kot določata pravilnik in eUprava.\n- Na okencu povej, da želiš zamenjavo tujega vozniškega dovoljenja. Preveri podatke in podpiši vlogo pred uradno osebo. V uradnem PDF obrazcu Priloga 1 si lahko obrazec ogledaš vnaprej.",
+                "markdown": "- Izberi upravno enoto v Sloveniji in preveri termin za zamenjavo dovoljenja.\n- Vlogo oddaj osebno, kot določata pravilnik in eUprava.\n- Na okencu povej, da želiš zamenjavo tujega vozniškega dovoljenja.\n- Preveri podatke in podpiši vlogo pred uradno osebo.\n- V uradnem PDF obrazcu Priloga 1 si lahko obrazec ogledaš vnaprej.",
                 "type": "location",
                 "items": [
-                  "Izberi upravno enoto v Sloveniji in preveri termin za zamenjavo dovoljenja. Vlogo oddaj osebno, kot določata pravilnik in eUprava.",
-                  "Na okencu povej, da želiš zamenjavo tujega vozniškega dovoljenja. Preveri podatke in podpiši vlogo pred uradno osebo. V uradnem PDF obrazcu Priloga 1 si lahko obrazec ogledaš vnaprej."
+                  "Izberi upravno enoto v Sloveniji in preveri termin za zamenjavo dovoljenja.",
+                  "Vlogo oddaj osebno, kot določata pravilnik in eUprava.",
+                  "Na okencu povej, da želiš zamenjavo tujega vozniškega dovoljenja.",
+                  "Preveri podatke in podpiši vlogo pred uradno osebo.",
+                  "V uradnem PDF obrazcu Priloga 1 si lahko obrazec ogledaš vnaprej."
                 ]
               },
               {
-                "title": "Kaj preveriš na obrazcu?",
-                "markdown": "- EMŠO – preveri enotno matično številko občana. Priimek in ime – preveri priimek in ime po osebnem dokumentu.\n- Naslov prebivališča – preveri svoj naslov. Prosim za – preveri, ali je navedena zamenjava tujega dovoljenja. Datum vloge – preveri dan oddaje.\n- Obrazec vozniškega dovoljenja velja do – preveri veljavnost kartice. Kategorija, Datum izdaje, Velja do in Omejitve (12.) – preveri priznane kategorije, datume in kode omejitev, na primer za očala.\n- Priimek in ime ter podpis zakonitega zastopnika in naslednje polje Naslov prebivališča se nanašata na zakonitega zastopnika, če sodeluje v postopku.\n- Podpis prosilca – podpiši se pred uradno osebo. Upravna enota in Številka registra sta uradna podatka. Način in datum vročitve (PO / UE) beleži način in datum vročitve, Podpis prejemnika pa se nanaša na vročitev.\n- Na hrbtni strani je prostor za črtno kodo in fotografijo. Odstranljivi del Potrdilo o prejemu vloge izpolni upravna enota. Če ga potrebuješ med čakanjem na dovoljenje, vprašaj, ali ga prejmeš in kje velja.",
+                "title": "Obrazec — osebni podatki in vloga",
+                "markdown": "- EMŠO – preveri enotno matično številko občana.\n- Priimek in ime – preveri priimek in ime po osebnem dokumentu.\n- Naslov prebivališča – preveri svoj naslov.\n- Prosim za – preveri, ali je navedena zamenjava tujega dovoljenja.\n- Datum vloge – preveri dan oddaje.",
                 "type": "actions",
                 "items": [
-                  "EMŠO – preveri enotno matično številko občana. Priimek in ime – preveri priimek in ime po osebnem dokumentu.",
-                  "Naslov prebivališča – preveri svoj naslov. Prosim za – preveri, ali je navedena zamenjava tujega dovoljenja. Datum vloge – preveri dan oddaje.",
-                  "Obrazec vozniškega dovoljenja velja do – preveri veljavnost kartice. Kategorija, Datum izdaje, Velja do in Omejitve (12.) – preveri priznane kategorije, datume in kode omejitev, na primer za očala.",
+                  "EMŠO – preveri enotno matično številko občana.",
+                  "Priimek in ime – preveri priimek in ime po osebnem dokumentu.",
+                  "Naslov prebivališča – preveri svoj naslov.",
+                  "Prosim za – preveri, ali je navedena zamenjava tujega dovoljenja.",
+                  "Datum vloge – preveri dan oddaje."
+                ]
+              },
+              {
+                "title": "Obrazec — veljavnost in kategorije",
+                "markdown": "- Obrazec vozniškega dovoljenja velja do – preveri veljavnost kartice.\n- V Kategorija, Datum izdaje in Velja do preveri priznane kategorije in datume.\n- V Omejitve (12.) preveri kode omejitev, na primer za očala.",
+                "type": "actions",
+                "items": [
+                  "Obrazec vozniškega dovoljenja velja do – preveri veljavnost kartice.",
+                  "V Kategorija, Datum izdaje in Velja do preveri priznane kategorije in datume.",
+                  "V Omejitve (12.) preveri kode omejitev, na primer za očala."
+                ]
+              },
+              {
+                "title": "Obrazec — podpis in potrdilo o prejemu",
+                "markdown": "- Priimek in ime ter podpis zakonitega zastopnika in naslednje polje Naslov prebivališča se nanašata na zakonitega zastopnika, če sodeluje v postopku.\n- Podpis prosilca – podpiši se pred uradno osebo.\n- Upravna enota in Številka registra sta uradna podatka.\n- Način in datum vročitve (PO / UE) beleži način in datum vročitve, Podpis prejemnika pa se nanaša na vročitev.\n- Na hrbtni strani je prostor za črtno kodo in fotografijo.\n- Odstranljivi del Potrdilo o prejemu vloge izpolni upravna enota.\n- Če ga potrebuješ med čakanjem na dovoljenje, vprašaj, ali ga prejmeš in kje velja.",
+                "type": "actions",
+                "items": [
                   "Priimek in ime ter podpis zakonitega zastopnika in naslednje polje Naslov prebivališča se nanašata na zakonitega zastopnika, če sodeluje v postopku.",
-                  "Podpis prosilca – podpiši se pred uradno osebo. Upravna enota in Številka registra sta uradna podatka. Način in datum vročitve (PO / UE) beleži način in datum vročitve, Podpis prejemnika pa se nanaša na vročitev.",
-                  "Na hrbtni strani je prostor za črtno kodo in fotografijo. Odstranljivi del Potrdilo o prejemu vloge izpolni upravna enota. Če ga potrebuješ med čakanjem na dovoljenje, vprašaj, ali ga prejmeš in kje velja."
+                  "Podpis prosilca – podpiši se pred uradno osebo.",
+                  "Upravna enota in Številka registra sta uradna podatka.",
+                  "Način in datum vročitve (PO / UE) beleži način in datum vročitve, Podpis prejemnika pa se nanaša na vročitev.",
+                  "Na hrbtni strani je prostor za črtno kodo in fotografijo.",
+                  "Odstranljivi del Potrdilo o prejemu vloge izpolni upravna enota.",
+                  "Če ga potrebuješ med čakanjem na dovoljenje, vprašaj, ali ga prejmeš in kje velja."
                 ]
               },
               {
                 "title": "Kaj plačaš?",
-                "markdown": "- Portal SPOT za zamenjavo dovoljenja navaja 25,85 €. Pri upravni enoti preveri znesek in način plačila ter shrani dokazilo o plačilu.\n- Zdravniški pregled, fotografijo, morebitni prevod, izpit in storitve šole vožnje plačaš posebej, kadar so potrebni.",
+                "markdown": "- Portal SPOT za zamenjavo dovoljenja navaja 25,85 €.\n- Pri upravni enoti preveri znesek in način plačila ter shrani dokazilo o plačilu.\n- Zdravniški pregled, fotografijo, morebitni prevod, izpit in storitve šole vožnje plačaš posebej, kadar so potrebni.",
                 "type": "fees",
                 "items": [
-                  "Portal SPOT za zamenjavo dovoljenja navaja 25,85 €. Pri upravni enoti preveri znesek in način plačila ter shrani dokazilo o plačilu.",
+                  "Portal SPOT za zamenjavo dovoljenja navaja 25,85 €.",
+                  "Pri upravni enoti preveri znesek in način plačila ter shrani dokazilo o plačilu.",
                   "Zdravniški pregled, fotografijo, morebitni prevod, izpit in storitve šole vožnje plačaš posebej, kadar so potrebni."
                 ]
               },
               {
                 "title": "E-pošta za preverjanje konkretnega primera",
-                "markdown": "- Prilagodi podatke v oglatih oklepajih in pošlji sporočilo izbrani upravni enoti, če imaš srbsko dovoljenje vrste probna vozačka dozvola ali želiš preveriti izpit in dodatna dokazila.\n- Zadeva: Zamenjava tujega vozniškega dovoljenja\n- Pozdravljeni, imam vozniško dovoljenje, izdano v [država izdaje], vrste [redno ali probna vozačka dozvola], za kategorijo [kategorija]. Prebivališče v Sloveniji sem prijavil/-a [datum]. Ali lahko to dovoljenje zamenjam za slovensko in ali potrebujem praktični izpit? Prosim, sporočite tudi, ali podatke preverite sami oziroma katero potrdilo izdajatelja ali prevod moram predložiti. Hvala in lep pozdrav, [ime in priimek]",
+                "markdown": "- Zamenjaj podatke v oglatih oklepajih.\n- Piši upravni enoti, če imaš poskusno dovoljenje ali nisi prepričan glede izpita in dodatnih dokazil.\n- Zadeva: Zamenjava tujega vozniškega dovoljenja\n- Pozdravljeni, imam dovoljenje iz [država izdaje], vrsta [redno/probno], kategorija [kategorija]. Prebivališče sem prijavil/-a [datum]. Ali je zamenjava mogoča? Ali potrebujem praktični izpit? Ali podatke preverite sami ali potrebujem potrdilo izdajatelja oziroma prevod? Hvala, [ime in priimek]",
                 "type": "actions",
                 "items": [
-                  "Prilagodi podatke v oglatih oklepajih in pošlji sporočilo izbrani upravni enoti, če imaš srbsko dovoljenje vrste probna vozačka dozvola ali želiš preveriti izpit in dodatna dokazila.",
+                  "Zamenjaj podatke v oglatih oklepajih.",
+                  "Piši upravni enoti, če imaš poskusno dovoljenje ali nisi prepričan glede izpita in dodatnih dokazil.",
                   "Zadeva: Zamenjava tujega vozniškega dovoljenja",
-                  "Pozdravljeni, imam vozniško dovoljenje, izdano v [država izdaje], vrste [redno ali probna vozačka dozvola], za kategorijo [kategorija]. Prebivališče v Sloveniji sem prijavil/-a [datum]. Ali lahko to dovoljenje zamenjam za slovensko in ali potrebujem praktični izpit? Prosim, sporočite tudi, ali podatke preverite sami oziroma katero potrdilo izdajatelja ali prevod moram predložiti. Hvala in lep pozdrav, [ime in priimek]"
+                  "Pozdravljeni, imam dovoljenje iz [država izdaje], vrsta [redno/probno], kategorija [kategorija]. Prebivališče sem prijavil/-a [datum]. Ali je zamenjava mogoča? Ali potrebujem praktični izpit? Ali podatke preverite sami ali potrebujem potrdilo izdajatelja oziroma prevod? Hvala, [ime in priimek]"
                 ]
               }
             ]
           }
         },
-        "en": "## Where and how do you apply?\n\n- Choose an administrative unit in Slovenia and check appointment availability for licence exchanges. Apply in person as specified by the regulation and eUprava.\n- At the counter, say you are applying for a foreign driving licence exchange (zamenjavo tujega vozniškega dovoljenja). Check the details and sign before the official. You can review the official Priloga 1 form in advance.\n\n## What do you check on the form?\n\n- EMŠO – check your Slovenian personal identification number. Priimek in ime – check your surname and given name against your ID.\n- Naslov prebivališča – check your residential address. Prosim za – check that the application is for a foreign licence exchange. Datum vloge – check the application date.\n- Obrazec vozniškega dovoljenja velja do – check the card expiry date. Kategorija, Datum izdaje, Velja do and Omejitve (12.) – check the recognised categories, dates and restriction codes, such as a requirement to wear glasses.\n- Priimek in ime ter podpis zakonitega zastopnika and the next Naslov prebivališča field refer to a legal representative if one is involved.\n- Podpis prosilca – sign in front of the official. Upravna enota and Številka registra are official details. Način in datum vročitve (PO / UE) records the delivery method and date, and Podpis prejemnika refers to delivery.\n- The back has spaces for a barcode and photograph. The administrative unit completes the detachable Potrdilo o prejemu vloge section. Ask whether you will receive this receipt and where it is valid if you need it while waiting for the licence.\n\n## What do you pay?\n\n- The SPOT portal lists €25.85 for a licence exchange. Confirm the amount and payment method with the administrative unit and keep proof of payment.\n- Pay separately for the medical examination, photos, any translation, the test and driving school services when needed.\n\n## Email to check your case\n\n- Adapt the details in square brackets and send the message to your chosen administrative unit if you hold a Serbian probationary licence or need to confirm the test or additional evidence.\n- Zadeva: Zamenjava tujega vozniškega dovoljenja\n- Pozdravljeni, imam vozniško dovoljenje, izdano v [država izdaje], vrste [redno ali probna vozačka dozvola], za kategorijo [kategorija]. Prebivališče v Sloveniji sem prijavil/-a [datum]. Ali lahko to dovoljenje zamenjam za slovensko in ali potrebujem praktični izpit? Prosim, sporočite tudi, ali podatke preverite sami oziroma katero potrdilo izdajatelja ali prevod moram predložiti. Hvala in lep pozdrav, [ime in priimek]",
-        "sl": "## Kje in kako oddaš vlogo?\n\n- Izberi upravno enoto v Sloveniji in preveri termin za zamenjavo dovoljenja. Vlogo oddaj osebno, kot določata pravilnik in eUprava.\n- Na okencu povej, da želiš zamenjavo tujega vozniškega dovoljenja. Preveri podatke in podpiši vlogo pred uradno osebo. V uradnem PDF obrazcu Priloga 1 si lahko obrazec ogledaš vnaprej.\n\n## Kaj preveriš na obrazcu?\n\n- EMŠO – preveri enotno matično številko občana. Priimek in ime – preveri priimek in ime po osebnem dokumentu.\n- Naslov prebivališča – preveri svoj naslov. Prosim za – preveri, ali je navedena zamenjava tujega dovoljenja. Datum vloge – preveri dan oddaje.\n- Obrazec vozniškega dovoljenja velja do – preveri veljavnost kartice. Kategorija, Datum izdaje, Velja do in Omejitve (12.) – preveri priznane kategorije, datume in kode omejitev, na primer za očala.\n- Priimek in ime ter podpis zakonitega zastopnika in naslednje polje Naslov prebivališča se nanašata na zakonitega zastopnika, če sodeluje v postopku.\n- Podpis prosilca – podpiši se pred uradno osebo. Upravna enota in Številka registra sta uradna podatka. Način in datum vročitve (PO / UE) beleži način in datum vročitve, Podpis prejemnika pa se nanaša na vročitev.\n- Na hrbtni strani je prostor za črtno kodo in fotografijo. Odstranljivi del Potrdilo o prejemu vloge izpolni upravna enota. Če ga potrebuješ med čakanjem na dovoljenje, vprašaj, ali ga prejmeš in kje velja.\n\n## Kaj plačaš?\n\n- Portal SPOT za zamenjavo dovoljenja navaja 25,85 €. Pri upravni enoti preveri znesek in način plačila ter shrani dokazilo o plačilu.\n- Zdravniški pregled, fotografijo, morebitni prevod, izpit in storitve šole vožnje plačaš posebej, kadar so potrebni.\n\n## E-pošta za preverjanje konkretnega primera\n\n- Prilagodi podatke v oglatih oklepajih in pošlji sporočilo izbrani upravni enoti, če imaš srbsko dovoljenje vrste probna vozačka dozvola ali želiš preveriti izpit in dodatna dokazila.\n- Zadeva: Zamenjava tujega vozniškega dovoljenja\n- Pozdravljeni, imam vozniško dovoljenje, izdano v [država izdaje], vrste [redno ali probna vozačka dozvola], za kategorijo [kategorija]. Prebivališče v Sloveniji sem prijavil/-a [datum]. Ali lahko to dovoljenje zamenjam za slovensko in ali potrebujem praktični izpit? Prosim, sporočite tudi, ali podatke preverite sami oziroma katero potrdilo izdajatelja ali prevod moram predložiti. Hvala in lep pozdrav, [ime in priimek]"
+        "en": "## Where and how do you apply?\n\n- Choose an administrative unit in Slovenia and check appointment availability for licence exchanges.\n- Apply in person as specified by the regulation and eUprava.\n- At the counter, say you are applying for a foreign driving licence exchange (zamenjavo tujega vozniškega dovoljenja).\n- Check the details and sign before the official.\n- You can review the official Priloga 1 form in advance.\n\n## Form — personal details and application\n\n- EMŠO – check your Slovenian personal identification number.\n- Priimek in ime – check your surname and given name against your ID.\n- Naslov prebivališča – check your residential address.\n- Prosim za – check that the application is for a foreign licence exchange.\n- Datum vloge – check the application date.\n\n## Form — validity and categories\n\n- Obrazec vozniškega dovoljenja velja do – check the card expiry date.\n- Check the recognised categories and dates in Kategorija, Datum izdaje and Velja do.\n- In Omejitve (12.), check restriction codes, for example for glasses.\n\n## Form — signature and proof of receipt\n\n- Priimek in ime ter podpis zakonitega zastopnika and the next Naslov prebivališča field refer to a legal representative if one is involved.\n- Podpis prosilca – sign in front of the official.\n- Upravna enota and Številka registra are official details.\n- Način in datum vročitve (PO / UE) records the delivery method and date, and Podpis prejemnika refers to delivery.\n- The back has spaces for a barcode and photograph.\n- The administrative unit completes the detachable Potrdilo o prejemu vloge section.\n- Ask whether you will receive this receipt and where it is valid if you need it while waiting for the licence.\n\n## What do you pay?\n\n- The SPOT portal lists €25.85 for a licence exchange.\n- Confirm the amount and payment method with the administrative unit and keep proof of payment.\n- Pay separately for the medical examination, photos, any translation, the test and driving school services when needed.\n\n## Email to check your case\n\n- Replace the details in square brackets.\n- Send the message if you have a provisional licence or are unsure about the test or additional documents.\n- Zadeva: Zamenjava tujega vozniškega dovoljenja\n- Pozdravljeni, imam dovoljenje iz [država izdaje], vrsta [redno/probno], kategorija [kategorija]. Prebivališče sem prijavil/-a [datum]. Ali je zamenjava mogoča? Ali potrebujem praktični izpit? Ali podatke preverite sami ali potrebujem potrdilo izdajatelja oziroma prevod? Hvala, [ime in priimek]",
+        "sl": "## Kje in kako oddaš vlogo?\n\n- Izberi upravno enoto v Sloveniji in preveri termin za zamenjavo dovoljenja.\n- Vlogo oddaj osebno, kot določata pravilnik in eUprava.\n- Na okencu povej, da želiš zamenjavo tujega vozniškega dovoljenja.\n- Preveri podatke in podpiši vlogo pred uradno osebo.\n- V uradnem PDF obrazcu Priloga 1 si lahko obrazec ogledaš vnaprej.\n\n## Obrazec — osebni podatki in vloga\n\n- EMŠO – preveri enotno matično številko občana.\n- Priimek in ime – preveri priimek in ime po osebnem dokumentu.\n- Naslov prebivališča – preveri svoj naslov.\n- Prosim za – preveri, ali je navedena zamenjava tujega dovoljenja.\n- Datum vloge – preveri dan oddaje.\n\n## Obrazec — veljavnost in kategorije\n\n- Obrazec vozniškega dovoljenja velja do – preveri veljavnost kartice.\n- V Kategorija, Datum izdaje in Velja do preveri priznane kategorije in datume.\n- V Omejitve (12.) preveri kode omejitev, na primer za očala.\n\n## Obrazec — podpis in potrdilo o prejemu\n\n- Priimek in ime ter podpis zakonitega zastopnika in naslednje polje Naslov prebivališča se nanašata na zakonitega zastopnika, če sodeluje v postopku.\n- Podpis prosilca – podpiši se pred uradno osebo.\n- Upravna enota in Številka registra sta uradna podatka.\n- Način in datum vročitve (PO / UE) beleži način in datum vročitve, Podpis prejemnika pa se nanaša na vročitev.\n- Na hrbtni strani je prostor za črtno kodo in fotografijo.\n- Odstranljivi del Potrdilo o prejemu vloge izpolni upravna enota.\n- Če ga potrebuješ med čakanjem na dovoljenje, vprašaj, ali ga prejmeš in kje velja.\n\n## Kaj plačaš?\n\n- Portal SPOT za zamenjavo dovoljenja navaja 25,85 €.\n- Pri upravni enoti preveri znesek in način plačila ter shrani dokazilo o plačilu.\n- Zdravniški pregled, fotografijo, morebitni prevod, izpit in storitve šole vožnje plačaš posebej, kadar so potrebni.\n\n## E-pošta za preverjanje konkretnega primera\n\n- Zamenjaj podatke v oglatih oklepajih.\n- Piši upravni enoti, če imaš poskusno dovoljenje ali nisi prepričan glede izpita in dodatnih dokazil.\n- Zadeva: Zamenjava tujega vozniškega dovoljenja\n- Pozdravljeni, imam dovoljenje iz [država izdaje], vrsta [redno/probno], kategorija [kategorija]. Prebivališče sem prijavil/-a [datum]. Ali je zamenjava mogoča? Ali potrebujem praktični izpit? Ali podatke preverite sami ali potrebujem potrdilo izdajatelja oziroma prevod? Hvala, [ime in priimek]"
       },
       "ciljna_skupina": "ALL"
     },
@@ -2985,7 +3258,7 @@ declare
         "sl": "Opravi praktični izpit, če je potreben"
       },
       "opis": {
-        "sr": "## Kako da zakažeš i polažeš?\n\n- Ako upravna enota utvrdi da treba da polažeš, prati njen poziv za dopunu. Sa auto-školom dogovori vozilo, pripremu i kategoriju koja ti je potrebna.\n- Prijavi praktični ispit kod upravne enote i proveri slobodne termine. Kad položiš, dostavi dokaz ako ga enota ne može pribaviti iz službene evidencije.\n\n## Rok za dopunu\n\n- Infotujci navodi rok od 180 dana za dokaz o položenom ispitu. Prati tačan rok iz svog poziva. Ako iz opravdanog razloga ne možeš da ga ispuniš, traži produženje od upravne enote pre isteka.\n\n## Primer za kategoriju B\n\n- AVP navodi 37,50 € za praktični ispit kategorije B prema objavljenoj tarifi. Auto-škola posebno naplaćuje vozilo i dogovorene usluge. Proveri iznos prilikom prijave.",
+        "sr": "## Kako da zakažeš i polažeš?\n\n- Ako upravna enota utvrdi da treba da polažeš, prati njen poziv za dopunu.\n- Sa auto-školom dogovori vozilo, pripremu i kategoriju koja ti je potrebna.\n- Prijavi praktični ispit kod upravne enote i proveri slobodne termine.\n- Kad položiš, dostavi dokaz ako ga enota ne može pribaviti iz službene evidencije.\n\n## Rok za dopunu\n\n- Infotujci navodi rok od 180 dana za dokaz o položenom ispitu.\n- Prati tačan rok iz svog poziva.\n- Ako iz opravdanog razloga ne možeš da ga ispuniš, traži produženje od upravne enote pre isteka.\n\n## Primer za kategoriju B\n\n- AVP navodi 37,50 € za praktični ispit kategorije B prema objavljenoj tarifi.\n- Auto-škola posebno naplaćuje vozilo i dogovorene usluge.\n- Proveri iznos prilikom prijave.",
         "_meta": {
           "slug": "take-licence-practical-test",
           "summary": {
@@ -3034,88 +3307,106 @@ declare
             "sr": [
               {
                 "title": "Kako da zakažeš i polažeš?",
-                "markdown": "- Ako upravna enota utvrdi da treba da polažeš, prati njen poziv za dopunu. Sa auto-školom dogovori vozilo, pripremu i kategoriju koja ti je potrebna.\n- Prijavi praktični ispit kod upravne enote i proveri slobodne termine. Kad položiš, dostavi dokaz ako ga enota ne može pribaviti iz službene evidencije.",
+                "markdown": "- Ako upravna enota utvrdi da treba da polažeš, prati njen poziv za dopunu.\n- Sa auto-školom dogovori vozilo, pripremu i kategoriju koja ti je potrebna.\n- Prijavi praktični ispit kod upravne enote i proveri slobodne termine.\n- Kad položiš, dostavi dokaz ako ga enota ne može pribaviti iz službene evidencije.",
                 "type": "actions",
                 "items": [
-                  "Ako upravna enota utvrdi da treba da polažeš, prati njen poziv za dopunu. Sa auto-školom dogovori vozilo, pripremu i kategoriju koja ti je potrebna.",
-                  "Prijavi praktični ispit kod upravne enote i proveri slobodne termine. Kad položiš, dostavi dokaz ako ga enota ne može pribaviti iz službene evidencije."
+                  "Ako upravna enota utvrdi da treba da polažeš, prati njen poziv za dopunu.",
+                  "Sa auto-školom dogovori vozilo, pripremu i kategoriju koja ti je potrebna.",
+                  "Prijavi praktični ispit kod upravne enote i proveri slobodne termine.",
+                  "Kad položiš, dostavi dokaz ako ga enota ne može pribaviti iz službene evidencije."
                 ]
               },
               {
                 "title": "Rok za dopunu",
-                "markdown": "- Infotujci navodi rok od 180 dana za dokaz o položenom ispitu. Prati tačan rok iz svog poziva. Ako iz opravdanog razloga ne možeš da ga ispuniš, traži produženje od upravne enote pre isteka.",
+                "markdown": "- Infotujci navodi rok od 180 dana za dokaz o položenom ispitu.\n- Prati tačan rok iz svog poziva.\n- Ako iz opravdanog razloga ne možeš da ga ispuniš, traži produženje od upravne enote pre isteka.",
                 "type": "deadline",
                 "items": [
-                  "Infotujci navodi rok od 180 dana za dokaz o položenom ispitu. Prati tačan rok iz svog poziva. Ako iz opravdanog razloga ne možeš da ga ispuniš, traži produženje od upravne enote pre isteka."
+                  "Infotujci navodi rok od 180 dana za dokaz o položenom ispitu.",
+                  "Prati tačan rok iz svog poziva.",
+                  "Ako iz opravdanog razloga ne možeš da ga ispuniš, traži produženje od upravne enote pre isteka."
                 ]
               },
               {
                 "title": "Primer za kategoriju B",
-                "markdown": "- AVP navodi 37,50 € za praktični ispit kategorije B prema objavljenoj tarifi. Auto-škola posebno naplaćuje vozilo i dogovorene usluge. Proveri iznos prilikom prijave.",
+                "markdown": "- AVP navodi 37,50 € za praktični ispit kategorije B prema objavljenoj tarifi.\n- Auto-škola posebno naplaćuje vozilo i dogovorene usluge.\n- Proveri iznos prilikom prijave.",
                 "type": "fees",
                 "items": [
-                  "AVP navodi 37,50 € za praktični ispit kategorije B prema objavljenoj tarifi. Auto-škola posebno naplaćuje vozilo i dogovorene usluge. Proveri iznos prilikom prijave."
+                  "AVP navodi 37,50 € za praktični ispit kategorije B prema objavljenoj tarifi.",
+                  "Auto-škola posebno naplaćuje vozilo i dogovorene usluge.",
+                  "Proveri iznos prilikom prijave."
                 ]
               }
             ],
             "en": [
               {
                 "title": "How do you book and take the test?",
-                "markdown": "- If the administrative unit decides you need a test, follow its request for further evidence. Arrange the vehicle, preparation and appropriate category with a driving school.\n- Register for the practical test with an administrative unit and check available dates. After passing, submit proof if the administrative unit cannot obtain it from official records.",
+                "markdown": "- If the administrative unit decides you need a test, follow its request for further evidence.\n- Arrange the vehicle, preparation and appropriate category with a driving school.\n- Register for the practical test with an administrative unit and check available dates.\n- After passing, submit proof if the administrative unit cannot obtain it from official records.",
                 "type": "actions",
                 "items": [
-                  "If the administrative unit decides you need a test, follow its request for further evidence. Arrange the vehicle, preparation and appropriate category with a driving school.",
-                  "Register for the practical test with an administrative unit and check available dates. After passing, submit proof if the administrative unit cannot obtain it from official records."
+                  "If the administrative unit decides you need a test, follow its request for further evidence.",
+                  "Arrange the vehicle, preparation and appropriate category with a driving school.",
+                  "Register for the practical test with an administrative unit and check available dates.",
+                  "After passing, submit proof if the administrative unit cannot obtain it from official records."
                 ]
               },
               {
                 "title": "Time limit for further evidence",
-                "markdown": "- Infotujci gives 180 days to submit proof that you passed. Follow the exact deadline in your notice. If you have a valid reason for needing more time, ask the administrative unit for an extension before the deadline.",
+                "markdown": "- Infotujci gives 180 days to submit proof that you passed.\n- Follow the exact deadline in your notice.\n- If you have a valid reason for needing more time, ask the administrative unit for an extension before the deadline.",
                 "type": "deadline",
                 "items": [
-                  "Infotujci gives 180 days to submit proof that you passed. Follow the exact deadline in your notice. If you have a valid reason for needing more time, ask the administrative unit for an extension before the deadline."
+                  "Infotujci gives 180 days to submit proof that you passed.",
+                  "Follow the exact deadline in your notice.",
+                  "If you have a valid reason for needing more time, ask the administrative unit for an extension before the deadline."
                 ]
               },
               {
                 "title": "Category B example",
-                "markdown": "- The AVP published tariff lists €37.50 for the category B practical test. The driving school charges separately for the vehicle and agreed services. Confirm the amount when booking.",
+                "markdown": "- The AVP published tariff lists €37.50 for the category B practical test.\n- The driving school charges separately for the vehicle and agreed services.\n- Confirm the amount when booking.",
                 "type": "fees",
                 "items": [
-                  "The AVP published tariff lists €37.50 for the category B practical test. The driving school charges separately for the vehicle and agreed services. Confirm the amount when booking."
+                  "The AVP published tariff lists €37.50 for the category B practical test.",
+                  "The driving school charges separately for the vehicle and agreed services.",
+                  "Confirm the amount when booking."
                 ]
               }
             ],
             "sl": [
               {
                 "title": "Kako se prijaviš in opravljaš izpit?",
-                "markdown": "- Če upravna enota ugotovi, da potrebuješ izpit, upoštevaj njen poziv za dopolnitev. S šolo vožnje se dogovori za vozilo, pripravo in kategorijo, ki jo potrebuješ.\n- Na praktični izpit se prijavi pri upravni enoti in preveri proste termine. Ko izpit opraviš, predloži dokazilo, če ga enota ne more pridobiti iz uradne evidence.",
+                "markdown": "- Če upravna enota ugotovi, da potrebuješ izpit, upoštevaj njen poziv za dopolnitev.\n- S šolo vožnje se dogovori za vozilo, pripravo in kategorijo, ki jo potrebuješ.\n- Na praktični izpit se prijavi pri upravni enoti in preveri proste termine.\n- Ko izpit opraviš, predloži dokazilo, če ga enota ne more pridobiti iz uradne evidence.",
                 "type": "actions",
                 "items": [
-                  "Če upravna enota ugotovi, da potrebuješ izpit, upoštevaj njen poziv za dopolnitev. S šolo vožnje se dogovori za vozilo, pripravo in kategorijo, ki jo potrebuješ.",
-                  "Na praktični izpit se prijavi pri upravni enoti in preveri proste termine. Ko izpit opraviš, predloži dokazilo, če ga enota ne more pridobiti iz uradne evidence."
+                  "Če upravna enota ugotovi, da potrebuješ izpit, upoštevaj njen poziv za dopolnitev.",
+                  "S šolo vožnje se dogovori za vozilo, pripravo in kategorijo, ki jo potrebuješ.",
+                  "Na praktični izpit se prijavi pri upravni enoti in preveri proste termine.",
+                  "Ko izpit opraviš, predloži dokazilo, če ga enota ne more pridobiti iz uradne evidence."
                 ]
               },
               {
                 "title": "Rok za dopolnitev",
-                "markdown": "- Infotujci navaja 180 dni za predložitev dokazila o opravljenem izpitu. Upoštevaj rok iz svojega poziva. Če ga iz upravičenega razloga ne moreš spoštovati, pred iztekom zaprosi upravno enoto za podaljšanje.",
+                "markdown": "- Infotujci navaja 180 dni za predložitev dokazila o opravljenem izpitu.\n- Upoštevaj rok iz svojega poziva.\n- Če ga iz upravičenega razloga ne moreš spoštovati, pred iztekom zaprosi upravno enoto za podaljšanje.",
                 "type": "deadline",
                 "items": [
-                  "Infotujci navaja 180 dni za predložitev dokazila o opravljenem izpitu. Upoštevaj rok iz svojega poziva. Če ga iz upravičenega razloga ne moreš spoštovati, pred iztekom zaprosi upravno enoto za podaljšanje."
+                  "Infotujci navaja 180 dni za predložitev dokazila o opravljenem izpitu.",
+                  "Upoštevaj rok iz svojega poziva.",
+                  "Če ga iz upravičenega razloga ne moreš spoštovati, pred iztekom zaprosi upravno enoto za podaljšanje."
                 ]
               },
               {
                 "title": "Primer za kategorijo B",
-                "markdown": "- AVP po objavljeni tarifi navaja 37,50 € za praktični izpit kategorije B. Šola vožnje posebej zaračuna vozilo in dogovorjene storitve. Ob prijavi preveri znesek.",
+                "markdown": "- AVP po objavljeni tarifi navaja 37,50 € za praktični izpit kategorije B.\n- Šola vožnje posebej zaračuna vozilo in dogovorjene storitve.\n- Ob prijavi preveri znesek.",
                 "type": "fees",
                 "items": [
-                  "AVP po objavljeni tarifi navaja 37,50 € za praktični izpit kategorije B. Šola vožnje posebej zaračuna vozilo in dogovorjene storitve. Ob prijavi preveri znesek."
+                  "AVP po objavljeni tarifi navaja 37,50 € za praktični izpit kategorije B.",
+                  "Šola vožnje posebej zaračuna vozilo in dogovorjene storitve.",
+                  "Ob prijavi preveri znesek."
                 ]
               }
             ]
           }
         },
-        "en": "## How do you book and take the test?\n\n- If the administrative unit decides you need a test, follow its request for further evidence. Arrange the vehicle, preparation and appropriate category with a driving school.\n- Register for the practical test with an administrative unit and check available dates. After passing, submit proof if the administrative unit cannot obtain it from official records.\n\n## Time limit for further evidence\n\n- Infotujci gives 180 days to submit proof that you passed. Follow the exact deadline in your notice. If you have a valid reason for needing more time, ask the administrative unit for an extension before the deadline.\n\n## Category B example\n\n- The AVP published tariff lists €37.50 for the category B practical test. The driving school charges separately for the vehicle and agreed services. Confirm the amount when booking.",
-        "sl": "## Kako se prijaviš in opravljaš izpit?\n\n- Če upravna enota ugotovi, da potrebuješ izpit, upoštevaj njen poziv za dopolnitev. S šolo vožnje se dogovori za vozilo, pripravo in kategorijo, ki jo potrebuješ.\n- Na praktični izpit se prijavi pri upravni enoti in preveri proste termine. Ko izpit opraviš, predloži dokazilo, če ga enota ne more pridobiti iz uradne evidence.\n\n## Rok za dopolnitev\n\n- Infotujci navaja 180 dni za predložitev dokazila o opravljenem izpitu. Upoštevaj rok iz svojega poziva. Če ga iz upravičenega razloga ne moreš spoštovati, pred iztekom zaprosi upravno enoto za podaljšanje.\n\n## Primer za kategorijo B\n\n- AVP po objavljeni tarifi navaja 37,50 € za praktični izpit kategorije B. Šola vožnje posebej zaračuna vozilo in dogovorjene storitve. Ob prijavi preveri znesek."
+        "en": "## How do you book and take the test?\n\n- If the administrative unit decides you need a test, follow its request for further evidence.\n- Arrange the vehicle, preparation and appropriate category with a driving school.\n- Register for the practical test with an administrative unit and check available dates.\n- After passing, submit proof if the administrative unit cannot obtain it from official records.\n\n## Time limit for further evidence\n\n- Infotujci gives 180 days to submit proof that you passed.\n- Follow the exact deadline in your notice.\n- If you have a valid reason for needing more time, ask the administrative unit for an extension before the deadline.\n\n## Category B example\n\n- The AVP published tariff lists €37.50 for the category B practical test.\n- The driving school charges separately for the vehicle and agreed services.\n- Confirm the amount when booking.",
+        "sl": "## Kako se prijaviš in opravljaš izpit?\n\n- Če upravna enota ugotovi, da potrebuješ izpit, upoštevaj njen poziv za dopolnitev.\n- S šolo vožnje se dogovori za vozilo, pripravo in kategorijo, ki jo potrebuješ.\n- Na praktični izpit se prijavi pri upravni enoti in preveri proste termine.\n- Ko izpit opraviš, predloži dokazilo, če ga enota ne more pridobiti iz uradne evidence.\n\n## Rok za dopolnitev\n\n- Infotujci navaja 180 dni za predložitev dokazila o opravljenem izpitu.\n- Upoštevaj rok iz svojega poziva.\n- Če ga iz upravičenega razloga ne moreš spoštovati, pred iztekom zaprosi upravno enoto za podaljšanje.\n\n## Primer za kategorijo B\n\n- AVP po objavljeni tarifi navaja 37,50 € za praktični izpit kategorije B.\n- Šola vožnje posebej zaračuna vozilo in dogovorjene storitve.\n- Ob prijavi preveri znesek."
       },
       "ciljna_skupina": "ALL"
     },
@@ -3128,7 +3419,7 @@ declare
         "sl": "Prevzemi in preveri slovensko dovoljenje"
       },
       "opis": {
-        "sr": "## Kako dobijaš novu dozvolu?\n\n- Pri predaji zahteva dogovori način uručenja i kada ostavljaš original strane dozvole. Ako je još kod tebe, postupi po uputstvu upravne enote za predaju originala i lično preuzimanje.\n- Po preuzimanju proveri ime i prezime, datum važenja kartice, priznate kategorije, datume važenja kategorija i ograničenja.\n\n## Šta se dešava sa starom dozvolom?\n\n- Upravna enota vraća zamenjenu dozvolu nadležnom organu koji ju je izdao. Nacionalne kategorije za koje ne postoji slovenačka kategorija mogu biti izostavljene.",
+        "sr": "## Kako dobijaš novu dozvolu?\n\n- Pri predaji zahteva dogovori način uručenja i kada ostavljaš original strane dozvole.\n- Ako je još kod tebe, postupi po uputstvu upravne enote za predaju originala i lično preuzimanje.\n- Po preuzimanju proveri ime i prezime, datum važenja kartice, priznate kategorije, datume važenja kategorija i ograničenja.\n\n## Šta se dešava sa starom dozvolom?\n\n- Upravna enota vraća zamenjenu dozvolu nadležnom organu koji ju je izdao.\n- Nacionalne kategorije za koje ne postoji slovenačka kategorija mogu biti izostavljene.",
         "_meta": {
           "slug": "receive-slovenian-driving-licence",
           "summary": {
@@ -3165,64 +3456,70 @@ declare
             "sr": [
               {
                 "title": "Kako dobijaš novu dozvolu?",
-                "markdown": "- Pri predaji zahteva dogovori način uručenja i kada ostavljaš original strane dozvole. Ako je još kod tebe, postupi po uputstvu upravne enote za predaju originala i lično preuzimanje.\n- Po preuzimanju proveri ime i prezime, datum važenja kartice, priznate kategorije, datume važenja kategorija i ograničenja.",
+                "markdown": "- Pri predaji zahteva dogovori način uručenja i kada ostavljaš original strane dozvole.\n- Ako je još kod tebe, postupi po uputstvu upravne enote za predaju originala i lično preuzimanje.\n- Po preuzimanju proveri ime i prezime, datum važenja kartice, priznate kategorije, datume važenja kategorija i ograničenja.",
                 "type": "actions",
                 "items": [
-                  "Pri predaji zahteva dogovori način uručenja i kada ostavljaš original strane dozvole. Ako je još kod tebe, postupi po uputstvu upravne enote za predaju originala i lično preuzimanje.",
+                  "Pri predaji zahteva dogovori način uručenja i kada ostavljaš original strane dozvole.",
+                  "Ako je još kod tebe, postupi po uputstvu upravne enote za predaju originala i lično preuzimanje.",
                   "Po preuzimanju proveri ime i prezime, datum važenja kartice, priznate kategorije, datume važenja kategorija i ograničenja."
                 ]
               },
               {
                 "title": "Šta se dešava sa starom dozvolom?",
-                "markdown": "- Upravna enota vraća zamenjenu dozvolu nadležnom organu koji ju je izdao. Nacionalne kategorije za koje ne postoji slovenačka kategorija mogu biti izostavljene.",
+                "markdown": "- Upravna enota vraća zamenjenu dozvolu nadležnom organu koji ju je izdao.\n- Nacionalne kategorije za koje ne postoji slovenačka kategorija mogu biti izostavljene.",
                 "type": "result",
                 "items": [
-                  "Upravna enota vraća zamenjenu dozvolu nadležnom organu koji ju je izdao. Nacionalne kategorije za koje ne postoji slovenačka kategorija mogu biti izostavljene."
+                  "Upravna enota vraća zamenjenu dozvolu nadležnom organu koji ju je izdao.",
+                  "Nacionalne kategorije za koje ne postoji slovenačka kategorija mogu biti izostavljene."
                 ]
               }
             ],
             "en": [
               {
                 "title": "How do you receive the new licence?",
-                "markdown": "- When applying, confirm how it will be delivered and when you must surrender your original foreign licence. If you still have it, follow the administrative unit''s instructions for handing it over and collecting the new licence in person.\n- When you receive it, check your name, the card expiry date, recognised categories, category expiry dates and restrictions.",
+                "markdown": "- When applying, confirm how it will be delivered and when you must surrender your original foreign licence.\n- If you still have it, follow the administrative unit''s instructions for handing it over and collecting the new licence in person.\n- When you receive it, check your name, the card expiry date, recognised categories, category expiry dates and restrictions.",
                 "type": "actions",
                 "items": [
-                  "When applying, confirm how it will be delivered and when you must surrender your original foreign licence. If you still have it, follow the administrative unit''s instructions for handing it over and collecting the new licence in person.",
+                  "When applying, confirm how it will be delivered and when you must surrender your original foreign licence.",
+                  "If you still have it, follow the administrative unit''s instructions for handing it over and collecting the new licence in person.",
                   "When you receive it, check your name, the card expiry date, recognised categories, category expiry dates and restrictions."
                 ]
               },
               {
                 "title": "What happens to the foreign licence?",
-                "markdown": "- The administrative unit returns the exchanged licence to the authority that issued it. National categories with no Slovenian equivalent can be omitted.",
+                "markdown": "- The administrative unit returns the exchanged licence to the authority that issued it.\n- National categories with no Slovenian equivalent can be omitted.",
                 "type": "result",
                 "items": [
-                  "The administrative unit returns the exchanged licence to the authority that issued it. National categories with no Slovenian equivalent can be omitted."
+                  "The administrative unit returns the exchanged licence to the authority that issued it.",
+                  "National categories with no Slovenian equivalent can be omitted."
                 ]
               }
             ],
             "sl": [
               {
                 "title": "Kako dobiš novo dovoljenje?",
-                "markdown": "- Ob oddaji vloge se dogovori o načinu vročitve in kdaj oddaš izvirnik tujega dovoljenja. Če ga še imaš, glede oddaje izvirnika in osebnega prevzema upoštevaj navodila upravne enote.\n- Po prevzemu preveri ime in priimek, veljavnost kartice, priznane kategorije, njihovo veljavnost in omejitve.",
+                "markdown": "- Ob oddaji vloge se dogovori o načinu vročitve in kdaj oddaš izvirnik tujega dovoljenja.\n- Če ga še imaš, glede oddaje izvirnika in osebnega prevzema upoštevaj navodila upravne enote.\n- Po prevzemu preveri ime in priimek, veljavnost kartice, priznane kategorije, njihovo veljavnost in omejitve.",
                 "type": "actions",
                 "items": [
-                  "Ob oddaji vloge se dogovori o načinu vročitve in kdaj oddaš izvirnik tujega dovoljenja. Če ga še imaš, glede oddaje izvirnika in osebnega prevzema upoštevaj navodila upravne enote.",
+                  "Ob oddaji vloge se dogovori o načinu vročitve in kdaj oddaš izvirnik tujega dovoljenja.",
+                  "Če ga še imaš, glede oddaje izvirnika in osebnega prevzema upoštevaj navodila upravne enote.",
                   "Po prevzemu preveri ime in priimek, veljavnost kartice, priznane kategorije, njihovo veljavnost in omejitve."
                 ]
               },
               {
                 "title": "Kaj se zgodi s starim dovoljenjem?",
-                "markdown": "- Upravna enota zamenjano dovoljenje vrne pristojnemu organu, ki ga je izdal. Nacionalne kategorije brez slovenske ustreznice se lahko opustijo.",
+                "markdown": "- Upravna enota zamenjano dovoljenje vrne pristojnemu organu, ki ga je izdal.\n- Nacionalne kategorije brez slovenske ustreznice se lahko opustijo.",
                 "type": "result",
                 "items": [
-                  "Upravna enota zamenjano dovoljenje vrne pristojnemu organu, ki ga je izdal. Nacionalne kategorije brez slovenske ustreznice se lahko opustijo."
+                  "Upravna enota zamenjano dovoljenje vrne pristojnemu organu, ki ga je izdal.",
+                  "Nacionalne kategorije brez slovenske ustreznice se lahko opustijo."
                 ]
               }
             ]
           }
         },
-        "en": "## How do you receive the new licence?\n\n- When applying, confirm how it will be delivered and when you must surrender your original foreign licence. If you still have it, follow the administrative unit''s instructions for handing it over and collecting the new licence in person.\n- When you receive it, check your name, the card expiry date, recognised categories, category expiry dates and restrictions.\n\n## What happens to the foreign licence?\n\n- The administrative unit returns the exchanged licence to the authority that issued it. National categories with no Slovenian equivalent can be omitted.",
-        "sl": "## Kako dobiš novo dovoljenje?\n\n- Ob oddaji vloge se dogovori o načinu vročitve in kdaj oddaš izvirnik tujega dovoljenja. Če ga še imaš, glede oddaje izvirnika in osebnega prevzema upoštevaj navodila upravne enote.\n- Po prevzemu preveri ime in priimek, veljavnost kartice, priznane kategorije, njihovo veljavnost in omejitve.\n\n## Kaj se zgodi s starim dovoljenjem?\n\n- Upravna enota zamenjano dovoljenje vrne pristojnemu organu, ki ga je izdal. Nacionalne kategorije brez slovenske ustreznice se lahko opustijo."
+        "en": "## How do you receive the new licence?\n\n- When applying, confirm how it will be delivered and when you must surrender your original foreign licence.\n- If you still have it, follow the administrative unit''s instructions for handing it over and collecting the new licence in person.\n- When you receive it, check your name, the card expiry date, recognised categories, category expiry dates and restrictions.\n\n## What happens to the foreign licence?\n\n- The administrative unit returns the exchanged licence to the authority that issued it.\n- National categories with no Slovenian equivalent can be omitted.",
+        "sl": "## Kako dobiš novo dovoljenje?\n\n- Ob oddaji vloge se dogovori o načinu vročitve in kdaj oddaš izvirnik tujega dovoljenja.\n- Če ga še imaš, glede oddaje izvirnika in osebnega prevzema upoštevaj navodila upravne enote.\n- Po prevzemu preveri ime in priimek, veljavnost kartice, priznane kategorije, njihovo veljavnost in omejitve.\n\n## Kaj se zgodi s starim dovoljenjem?\n\n- Upravna enota zamenjano dovoljenje vrne pristojnemu organu, ki ga je izdal.\n- Nacionalne kategorije brez slovenske ustreznice se lahko opustijo."
       },
       "ciljna_skupina": "ALL"
     }
@@ -3660,9 +3957,9 @@ declare
     }
   },
   "naziv": {
-    "sr": "Potvrda o prijavi boravka za studente iz EU",
-    "en": "Residence registration certificate for EU students",
-    "sl": "Potrdilo o prijavi prebivanja za študente iz EU"
+    "sr": "Prijava boravka za studente iz EU",
+    "en": "Residence registration for EU students",
+    "sl": "Prijava prebivanja za študente iz EU"
   },
   "opis": {
     "sr": "Podnesi zahtev za Potrdilo o prijavi prebivanja ako studiraš u Sloveniji i planiraš da ostaneš duže od 90 dana.",
@@ -5010,9 +5307,9 @@ declare
     }
   },
   "naziv": {
-    "sr": "Prijava člana porodice na obavezno zdravstveno osiguranje",
-    "en": "Enrol a family member in compulsory health insurance",
-    "sl": "Prijava družinskega člana v obvezno zdravstveno zavarovanje"
+    "sr": "Zdravstveno osiguranje člana porodice",
+    "en": "Health insurance for a family member",
+    "sl": "Zdravstveno zavarovanje družinskega člana"
   },
   "opis": {
     "sr": "Proveri pravo na osiguranje preko člana porodice, popuni M-DČ i predaj prijavu ZZZS-u.",
@@ -5034,7 +5331,7 @@ declare
         "sl": "Preveri, koga lahko prijaviš"
       },
       "opis": {
-        "sr": "## Ko podnosi prijavu?\n\n- Prijavu podnosi nosilac osiguranja (nosilec zavarovanja). To je osoba čije obavezno osiguranje omogućava da se osigura član porodice.\n- Prijaviti možeš supružnika, vanbračnog partnera, bivšeg supružnika ili partnera kome je sud dosudio izdržavanje koje plaćaš, ili dete. Proveri da li član ima drugi, prvenstveni osnov osiguranja, na primer preko zaposlenja.\n- Za užeg člana koji živi u Sloveniji ZZZS traži stalno prebivalište ili privremeno prebivalište koje važi još najmanje tri meseca. Za šire članove, na primer pastorče ili unuka, važe dodatni uslovi i za domaću prijavu traži se stalno prebivalište u Sloveniji.\n\n## Kada dete može biti osigurano preko roditelja?\n\n- Za dete koje se školuje nakon 18. godine osiguranje po ovom osnovu može trajati do kraja školovanja, najduže do kraja školske ili studijske godine u kojoj navrši 26 godina.\n- Za dete koje je do 18. godine ili do kraja redovnog školovanja postalo potpuno i trajno nesposobno za rad, pitaj ZZZS o posebnom osnovu, dokazima i uslovu izdržavanja.\n\n## Ako član porodice živi u inostranstvu\n\n- Pre predaje pitaj ZZZS da potvrdi osnov osiguranja i potrebne dokaze prema državi prebivališta i postojećem osiguranju člana. Proveri to i ako član ima privremeno prebivalište u Sloveniji i stalno prebivalište u inostranstvu.",
+        "sr": "## Ko podnosi prijavu?\n\n- Prijavu podnosi nosilac osiguranja (nosilec zavarovanja).\n- To je osoba čije obavezno osiguranje omogućava da se osigura član porodice.\n- Prijaviti možeš supružnika, vanbračnog partnera, bivšeg supružnika ili partnera kome je sud dosudio izdržavanje koje plaćaš, ili dete.\n- Proveri da li član ima drugi, prvenstveni osnov osiguranja, na primer preko zaposlenja.\n\n## Kada je bitno prebivalište?\n\n- Za užeg člana koji živi u Sloveniji ZZZS traži stalno prebivalište ili privremeno prebivalište koje važi još najmanje tri meseca.\n- Za šire članove, na primer pastorče ili unuka, važe dodatni uslovi.\n- Za njih se kod domaće prijave traži stalno prebivalište u Sloveniji.\n\n## Kada dete može biti osigurano preko roditelja?\n\n- Dete koje se školuje posle 18. godine može ostati osigurano do kraja školovanja.\n- Osiguranje traje najduže do kraja školske ili studijske godine u kojoj dete navrši 26 godina.\n- Poseban osnov postoji za potpunu i trajnu nesposobnost za rad nastalu do 18. godine ili do kraja redovnog školovanja.\n- Pitaj ZZZS da potvrdi osnov i kaže koji dokazi i uslov izdržavanja važe.\n\n## Ako član porodice živi u inostranstvu\n\n- Pre predaje zatraži od ZZZS-a da potvrdi osnov osiguranja i potrebne dokaze.\n- Navedi državu prebivališta i postojeće osiguranje člana.\n- Proveri to i ako član ima privremeno prebivalište u Sloveniji i stalno prebivalište u inostranstvu.",
         "_meta": {
           "slug": "check-family-eligibility",
           "summary": {
@@ -5058,94 +5355,139 @@ declare
             "sr": [
               {
                 "title": "Ko podnosi prijavu?",
-                "markdown": "- Prijavu podnosi nosilac osiguranja (nosilec zavarovanja). To je osoba čije obavezno osiguranje omogućava da se osigura član porodice.\n- Prijaviti možeš supružnika, vanbračnog partnera, bivšeg supružnika ili partnera kome je sud dosudio izdržavanje koje plaćaš, ili dete. Proveri da li član ima drugi, prvenstveni osnov osiguranja, na primer preko zaposlenja.\n- Za užeg člana koji živi u Sloveniji ZZZS traži stalno prebivalište ili privremeno prebivalište koje važi još najmanje tri meseca. Za šire članove, na primer pastorče ili unuka, važe dodatni uslovi i za domaću prijavu traži se stalno prebivalište u Sloveniji.",
+                "markdown": "- Prijavu podnosi nosilac osiguranja (nosilec zavarovanja).\n- To je osoba čije obavezno osiguranje omogućava da se osigura član porodice.\n- Prijaviti možeš supružnika, vanbračnog partnera, bivšeg supružnika ili partnera kome je sud dosudio izdržavanje koje plaćaš, ili dete.\n- Proveri da li član ima drugi, prvenstveni osnov osiguranja, na primer preko zaposlenja.",
                 "type": "eligibility",
                 "items": [
-                  "Prijavu podnosi nosilac osiguranja (nosilec zavarovanja). To je osoba čije obavezno osiguranje omogućava da se osigura član porodice.",
-                  "Prijaviti možeš supružnika, vanbračnog partnera, bivšeg supružnika ili partnera kome je sud dosudio izdržavanje koje plaćaš, ili dete. Proveri da li član ima drugi, prvenstveni osnov osiguranja, na primer preko zaposlenja.",
-                  "Za užeg člana koji živi u Sloveniji ZZZS traži stalno prebivalište ili privremeno prebivalište koje važi još najmanje tri meseca. Za šire članove, na primer pastorče ili unuka, važe dodatni uslovi i za domaću prijavu traži se stalno prebivalište u Sloveniji."
+                  "Prijavu podnosi nosilac osiguranja (nosilec zavarovanja).",
+                  "To je osoba čije obavezno osiguranje omogućava da se osigura član porodice.",
+                  "Prijaviti možeš supružnika, vanbračnog partnera, bivšeg supružnika ili partnera kome je sud dosudio izdržavanje koje plaćaš, ili dete.",
+                  "Proveri da li član ima drugi, prvenstveni osnov osiguranja, na primer preko zaposlenja."
+                ]
+              },
+              {
+                "title": "Kada je bitno prebivalište?",
+                "markdown": "- Za užeg člana koji živi u Sloveniji ZZZS traži stalno prebivalište ili privremeno prebivalište koje važi još najmanje tri meseca.\n- Za šire članove, na primer pastorče ili unuka, važe dodatni uslovi.\n- Za njih se kod domaće prijave traži stalno prebivalište u Sloveniji.",
+                "type": "eligibility",
+                "items": [
+                  "Za užeg člana koji živi u Sloveniji ZZZS traži stalno prebivalište ili privremeno prebivalište koje važi još najmanje tri meseca.",
+                  "Za šire članove, na primer pastorče ili unuka, važe dodatni uslovi.",
+                  "Za njih se kod domaće prijave traži stalno prebivalište u Sloveniji."
                 ]
               },
               {
                 "title": "Kada dete može biti osigurano preko roditelja?",
-                "markdown": "- Za dete koje se školuje nakon 18. godine osiguranje po ovom osnovu može trajati do kraja školovanja, najduže do kraja školske ili studijske godine u kojoj navrši 26 godina.\n- Za dete koje je do 18. godine ili do kraja redovnog školovanja postalo potpuno i trajno nesposobno za rad, pitaj ZZZS o posebnom osnovu, dokazima i uslovu izdržavanja.",
+                "markdown": "- Dete koje se školuje posle 18. godine može ostati osigurano do kraja školovanja.\n- Osiguranje traje najduže do kraja školske ili studijske godine u kojoj dete navrši 26 godina.\n- Poseban osnov postoji za potpunu i trajnu nesposobnost za rad nastalu do 18. godine ili do kraja redovnog školovanja.\n- Pitaj ZZZS da potvrdi osnov i kaže koji dokazi i uslov izdržavanja važe.",
                 "type": "eligibility",
                 "items": [
-                  "Za dete koje se školuje nakon 18. godine osiguranje po ovom osnovu može trajati do kraja školovanja, najduže do kraja školske ili studijske godine u kojoj navrši 26 godina.",
-                  "Za dete koje je do 18. godine ili do kraja redovnog školovanja postalo potpuno i trajno nesposobno za rad, pitaj ZZZS o posebnom osnovu, dokazima i uslovu izdržavanja."
+                  "Dete koje se školuje posle 18. godine može ostati osigurano do kraja školovanja.",
+                  "Osiguranje traje najduže do kraja školske ili studijske godine u kojoj dete navrši 26 godina.",
+                  "Poseban osnov postoji za potpunu i trajnu nesposobnost za rad nastalu do 18. godine ili do kraja redovnog školovanja.",
+                  "Pitaj ZZZS da potvrdi osnov i kaže koji dokazi i uslov izdržavanja važe."
                 ]
               },
               {
                 "title": "Ako član porodice živi u inostranstvu",
-                "markdown": "- Pre predaje pitaj ZZZS da potvrdi osnov osiguranja i potrebne dokaze prema državi prebivališta i postojećem osiguranju člana. Proveri to i ako član ima privremeno prebivalište u Sloveniji i stalno prebivalište u inostranstvu.",
+                "markdown": "- Pre predaje zatraži od ZZZS-a da potvrdi osnov osiguranja i potrebne dokaze.\n- Navedi državu prebivališta i postojeće osiguranje člana.\n- Proveri to i ako član ima privremeno prebivalište u Sloveniji i stalno prebivalište u inostranstvu.",
                 "type": "warning",
                 "items": [
-                  "Pre predaje pitaj ZZZS da potvrdi osnov osiguranja i potrebne dokaze prema državi prebivališta i postojećem osiguranju člana. Proveri to i ako član ima privremeno prebivalište u Sloveniji i stalno prebivalište u inostranstvu."
+                  "Pre predaje zatraži od ZZZS-a da potvrdi osnov osiguranja i potrebne dokaze.",
+                  "Navedi državu prebivališta i postojeće osiguranje člana.",
+                  "Proveri to i ako član ima privremeno prebivalište u Sloveniji i stalno prebivalište u inostranstvu."
                 ]
               }
             ],
             "en": [
               {
                 "title": "Who submits the application?",
-                "markdown": "- The insurance holder (nosilec zavarovanja) submits the application. This is the insured person whose compulsory health insurance allows a family member to be covered.\n- You can enrol your spouse, unmarried partner, former spouse or partner receiving court-ordered maintenance from you, or your child. Check whether the family member has a basis for insurance that takes priority, such as employment.\n- For an immediate family member living in Slovenia, ZZZS requires permanent residence or temporary residence valid for at least three more months. Extended family members, such as a stepchild or grandchild, have additional conditions and need permanent residence in Slovenia for enrolment on the domestic basis.",
+                "markdown": "- The insurance holder (nosilec zavarovanja) submits the application.\n- This is the insured person whose compulsory health insurance allows a family member to be covered.\n- You can enrol your spouse, unmarried partner, former spouse or partner receiving court-ordered maintenance from you, or your child.\n- Check whether the family member has a basis for insurance that takes priority, such as employment.",
                 "type": "eligibility",
                 "items": [
-                  "The insurance holder (nosilec zavarovanja) submits the application. This is the insured person whose compulsory health insurance allows a family member to be covered.",
-                  "You can enrol your spouse, unmarried partner, former spouse or partner receiving court-ordered maintenance from you, or your child. Check whether the family member has a basis for insurance that takes priority, such as employment.",
-                  "For an immediate family member living in Slovenia, ZZZS requires permanent residence or temporary residence valid for at least three more months. Extended family members, such as a stepchild or grandchild, have additional conditions and need permanent residence in Slovenia for enrolment on the domestic basis."
+                  "The insurance holder (nosilec zavarovanja) submits the application.",
+                  "This is the insured person whose compulsory health insurance allows a family member to be covered.",
+                  "You can enrol your spouse, unmarried partner, former spouse or partner receiving court-ordered maintenance from you, or your child.",
+                  "Check whether the family member has a basis for insurance that takes priority, such as employment."
+                ]
+              },
+              {
+                "title": "When does residence matter?",
+                "markdown": "- For an immediate family member living in Slovenia, ZZZS requires permanent residence or temporary residence valid for at least three more months.\n- Wider family members, such as stepchildren or grandchildren, must meet additional conditions.\n- For domestic registration, they must have permanent residence in Slovenia.",
+                "type": "eligibility",
+                "items": [
+                  "For an immediate family member living in Slovenia, ZZZS requires permanent residence or temporary residence valid for at least three more months.",
+                  "Wider family members, such as stepchildren or grandchildren, must meet additional conditions.",
+                  "For domestic registration, they must have permanent residence in Slovenia."
                 ]
               },
               {
                 "title": "When can a child be insured through a parent?",
-                "markdown": "- If a child continues education after turning 18, cover on this basis may continue until the end of their education, up to the end of the school or academic year in which they turn 26.\n- If a child became completely and permanently unable to work by age 18 or by the end of regular education, ask ZZZS about the special basis, required evidence and whether the insurance holder needs to support the child financially.",
+                "markdown": "- A child who continues education after turning 18 can stay insured until the end of their studies.\n- Cover ends at the latest at the end of the school or academic year in which the child turns 26.\n- A separate basis applies to total and permanent incapacity for work arising by age 18 or the end of regular education.\n- Ask ZZZS to confirm the basis, required evidence and maintenance condition.",
                 "type": "eligibility",
                 "items": [
-                  "If a child continues education after turning 18, cover on this basis may continue until the end of their education, up to the end of the school or academic year in which they turn 26.",
-                  "If a child became completely and permanently unable to work by age 18 or by the end of regular education, ask ZZZS about the special basis, required evidence and whether the insurance holder needs to support the child financially."
+                  "A child who continues education after turning 18 can stay insured until the end of their studies.",
+                  "Cover ends at the latest at the end of the school or academic year in which the child turns 26.",
+                  "A separate basis applies to total and permanent incapacity for work arising by age 18 or the end of regular education.",
+                  "Ask ZZZS to confirm the basis, required evidence and maintenance condition."
                 ]
               },
               {
                 "title": "If the family member lives abroad",
-                "markdown": "- Before submitting the application, ask ZZZS to confirm the correct basis and evidence given the family member''s country of residence and existing insurance. Also check if the member has temporary residence in Slovenia and permanent residence abroad.",
+                "markdown": "- Before filing, ask ZZZS to confirm the insurance basis and evidence needed.\n- Give the family member’s country of residence and existing coverage.\n- Also check if the member has temporary residence in Slovenia and permanent residence abroad.",
                 "type": "warning",
                 "items": [
-                  "Before submitting the application, ask ZZZS to confirm the correct basis and evidence given the family member''s country of residence and existing insurance. Also check if the member has temporary residence in Slovenia and permanent residence abroad."
+                  "Before filing, ask ZZZS to confirm the insurance basis and evidence needed.",
+                  "Give the family member’s country of residence and existing coverage.",
+                  "Also check if the member has temporary residence in Slovenia and permanent residence abroad."
                 ]
               }
             ],
             "sl": [
               {
                 "title": "Kdo vloži prijavo?",
-                "markdown": "- Prijavo vloži nosilec zavarovanja. To je oseba, po kateri se lahko družinski član vključi v obvezno zdravstveno zavarovanje.\n- Prijaviš lahko zakonca, zunajzakonskega partnerja, nekdanjega zakonca ali partnerja, ki mu po sodni odločbi plačuješ preživnino, ali otroka. Preveri, ali ima družinski član drugo prednostno zavarovalno podlago, na primer iz zaposlitve.\n- Za ožjega družinskega člana, ki živi v Sloveniji, ZZZS zahteva stalno prebivališče ali začasno prebivališče, ki velja še najmanj tri mesece. Za širše družinske člane, na primer pastorka ali vnuka, veljajo dodatni pogoji, pri prijavi na domači podlagi pa se zahteva stalno prebivališče v Sloveniji.",
+                "markdown": "- Prijavo vloži nosilec zavarovanja.\n- To je oseba, po kateri se lahko družinski član vključi v obvezno zdravstveno zavarovanje.\n- Prijaviš lahko zakonca, zunajzakonskega partnerja, nekdanjega zakonca ali partnerja, ki mu po sodni odločbi plačuješ preživnino, ali otroka.\n- Preveri, ali ima družinski član drugo prednostno zavarovalno podlago, na primer iz zaposlitve.",
                 "type": "eligibility",
                 "items": [
-                  "Prijavo vloži nosilec zavarovanja. To je oseba, po kateri se lahko družinski član vključi v obvezno zdravstveno zavarovanje.",
-                  "Prijaviš lahko zakonca, zunajzakonskega partnerja, nekdanjega zakonca ali partnerja, ki mu po sodni odločbi plačuješ preživnino, ali otroka. Preveri, ali ima družinski član drugo prednostno zavarovalno podlago, na primer iz zaposlitve.",
-                  "Za ožjega družinskega člana, ki živi v Sloveniji, ZZZS zahteva stalno prebivališče ali začasno prebivališče, ki velja še najmanj tri mesece. Za širše družinske člane, na primer pastorka ali vnuka, veljajo dodatni pogoji, pri prijavi na domači podlagi pa se zahteva stalno prebivališče v Sloveniji."
+                  "Prijavo vloži nosilec zavarovanja.",
+                  "To je oseba, po kateri se lahko družinski član vključi v obvezno zdravstveno zavarovanje.",
+                  "Prijaviš lahko zakonca, zunajzakonskega partnerja, nekdanjega zakonca ali partnerja, ki mu po sodni odločbi plačuješ preživnino, ali otroka.",
+                  "Preveri, ali ima družinski član drugo prednostno zavarovalno podlago, na primer iz zaposlitve."
+                ]
+              },
+              {
+                "title": "Kdaj je pomembno prebivališče?",
+                "markdown": "- Za ožjega družinskega člana, ki živi v Sloveniji, ZZZS zahteva stalno prebivališče ali začasno prebivališče, ki velja še najmanj tri mesece.\n- Za širše družinske člane, na primer pastorka ali vnuka, veljajo dodatni pogoji.\n- Pri prijavi v Sloveniji potrebujejo stalno prebivališče v Sloveniji.",
+                "type": "eligibility",
+                "items": [
+                  "Za ožjega družinskega člana, ki živi v Sloveniji, ZZZS zahteva stalno prebivališče ali začasno prebivališče, ki velja še najmanj tri mesece.",
+                  "Za širše družinske člane, na primer pastorka ali vnuka, veljajo dodatni pogoji.",
+                  "Pri prijavi v Sloveniji potrebujejo stalno prebivališče v Sloveniji."
                 ]
               },
               {
                 "title": "Kdaj je otrok lahko zavarovan po staršu?",
-                "markdown": "- Če se otrok po 18. letu še šola, lahko zavarovanje na tej podlagi traja do konca šolanja, najdlje do konca šolskega ali študijskega leta, v katerem dopolni 26 let.\n- Če je otrok do 18. leta ali do konca rednega šolanja postal popolnoma in trajno nezmožen za delo, pri ZZZS preveri posebno podlago, dokazila in pogoj preživljanja.",
+                "markdown": "- Otrok, ki se šola po 18. letu, je lahko zavarovan do konca šolanja.\n- Zavarovanje traja največ do konca šolskega ali študijskega leta, v katerem otrok dopolni 26 let.\n- Posebna podlaga velja za popolno in trajno nezmožnost za delo, nastalo do 18. leta ali konca rednega šolanja.\n- Pri ZZZS preveri podlago, potrebna dokazila in pogoj preživljanja.",
                 "type": "eligibility",
                 "items": [
-                  "Če se otrok po 18. letu še šola, lahko zavarovanje na tej podlagi traja do konca šolanja, najdlje do konca šolskega ali študijskega leta, v katerem dopolni 26 let.",
-                  "Če je otrok do 18. leta ali do konca rednega šolanja postal popolnoma in trajno nezmožen za delo, pri ZZZS preveri posebno podlago, dokazila in pogoj preživljanja."
+                  "Otrok, ki se šola po 18. letu, je lahko zavarovan do konca šolanja.",
+                  "Zavarovanje traja največ do konca šolskega ali študijskega leta, v katerem otrok dopolni 26 let.",
+                  "Posebna podlaga velja za popolno in trajno nezmožnost za delo, nastalo do 18. leta ali konca rednega šolanja.",
+                  "Pri ZZZS preveri podlago, potrebna dokazila in pogoj preživljanja."
                 ]
               },
               {
                 "title": "Če družinski član živi v tujini",
-                "markdown": "- Pred oddajo pri ZZZS preveri zavarovalno podlago in potrebna dokazila glede na državo prebivališča in obstoječe zavarovanje člana. To preveri tudi, če ima član začasno prebivališče v Sloveniji in stalno prebivališče v tujini.",
+                "markdown": "- Pred oddajo prosi ZZZS, da potrdi podlago za zavarovanje in potrebna dokazila.\n- Navedi državo prebivališča in obstoječe zavarovanje člana.\n- To preveri tudi, če ima član začasno prebivališče v Sloveniji in stalno prebivališče v tujini.",
                 "type": "warning",
                 "items": [
-                  "Pred oddajo pri ZZZS preveri zavarovalno podlago in potrebna dokazila glede na državo prebivališča in obstoječe zavarovanje člana. To preveri tudi, če ima član začasno prebivališče v Sloveniji in stalno prebivališče v tujini."
+                  "Pred oddajo prosi ZZZS, da potrdi podlago za zavarovanje in potrebna dokazila.",
+                  "Navedi državo prebivališča in obstoječe zavarovanje člana.",
+                  "To preveri tudi, če ima član začasno prebivališče v Sloveniji in stalno prebivališče v tujini."
                 ]
               }
             ]
           }
         },
-        "en": "## Who submits the application?\n\n- The insurance holder (nosilec zavarovanja) submits the application. This is the insured person whose compulsory health insurance allows a family member to be covered.\n- You can enrol your spouse, unmarried partner, former spouse or partner receiving court-ordered maintenance from you, or your child. Check whether the family member has a basis for insurance that takes priority, such as employment.\n- For an immediate family member living in Slovenia, ZZZS requires permanent residence or temporary residence valid for at least three more months. Extended family members, such as a stepchild or grandchild, have additional conditions and need permanent residence in Slovenia for enrolment on the domestic basis.\n\n## When can a child be insured through a parent?\n\n- If a child continues education after turning 18, cover on this basis may continue until the end of their education, up to the end of the school or academic year in which they turn 26.\n- If a child became completely and permanently unable to work by age 18 or by the end of regular education, ask ZZZS about the special basis, required evidence and whether the insurance holder needs to support the child financially.\n\n## If the family member lives abroad\n\n- Before submitting the application, ask ZZZS to confirm the correct basis and evidence given the family member''s country of residence and existing insurance. Also check if the member has temporary residence in Slovenia and permanent residence abroad.",
-        "sl": "## Kdo vloži prijavo?\n\n- Prijavo vloži nosilec zavarovanja. To je oseba, po kateri se lahko družinski član vključi v obvezno zdravstveno zavarovanje.\n- Prijaviš lahko zakonca, zunajzakonskega partnerja, nekdanjega zakonca ali partnerja, ki mu po sodni odločbi plačuješ preživnino, ali otroka. Preveri, ali ima družinski član drugo prednostno zavarovalno podlago, na primer iz zaposlitve.\n- Za ožjega družinskega člana, ki živi v Sloveniji, ZZZS zahteva stalno prebivališče ali začasno prebivališče, ki velja še najmanj tri mesece. Za širše družinske člane, na primer pastorka ali vnuka, veljajo dodatni pogoji, pri prijavi na domači podlagi pa se zahteva stalno prebivališče v Sloveniji.\n\n## Kdaj je otrok lahko zavarovan po staršu?\n\n- Če se otrok po 18. letu še šola, lahko zavarovanje na tej podlagi traja do konca šolanja, najdlje do konca šolskega ali študijskega leta, v katerem dopolni 26 let.\n- Če je otrok do 18. leta ali do konca rednega šolanja postal popolnoma in trajno nezmožen za delo, pri ZZZS preveri posebno podlago, dokazila in pogoj preživljanja.\n\n## Če družinski član živi v tujini\n\n- Pred oddajo pri ZZZS preveri zavarovalno podlago in potrebna dokazila glede na državo prebivališča in obstoječe zavarovanje člana. To preveri tudi, če ima član začasno prebivališče v Sloveniji in stalno prebivališče v tujini."
+        "en": "## Who submits the application?\n\n- The insurance holder (nosilec zavarovanja) submits the application.\n- This is the insured person whose compulsory health insurance allows a family member to be covered.\n- You can enrol your spouse, unmarried partner, former spouse or partner receiving court-ordered maintenance from you, or your child.\n- Check whether the family member has a basis for insurance that takes priority, such as employment.\n\n## When does residence matter?\n\n- For an immediate family member living in Slovenia, ZZZS requires permanent residence or temporary residence valid for at least three more months.\n- Wider family members, such as stepchildren or grandchildren, must meet additional conditions.\n- For domestic registration, they must have permanent residence in Slovenia.\n\n## When can a child be insured through a parent?\n\n- A child who continues education after turning 18 can stay insured until the end of their studies.\n- Cover ends at the latest at the end of the school or academic year in which the child turns 26.\n- A separate basis applies to total and permanent incapacity for work arising by age 18 or the end of regular education.\n- Ask ZZZS to confirm the basis, required evidence and maintenance condition.\n\n## If the family member lives abroad\n\n- Before filing, ask ZZZS to confirm the insurance basis and evidence needed.\n- Give the family member’s country of residence and existing coverage.\n- Also check if the member has temporary residence in Slovenia and permanent residence abroad.",
+        "sl": "## Kdo vloži prijavo?\n\n- Prijavo vloži nosilec zavarovanja.\n- To je oseba, po kateri se lahko družinski član vključi v obvezno zdravstveno zavarovanje.\n- Prijaviš lahko zakonca, zunajzakonskega partnerja, nekdanjega zakonca ali partnerja, ki mu po sodni odločbi plačuješ preživnino, ali otroka.\n- Preveri, ali ima družinski član drugo prednostno zavarovalno podlago, na primer iz zaposlitve.\n\n## Kdaj je pomembno prebivališče?\n\n- Za ožjega družinskega člana, ki živi v Sloveniji, ZZZS zahteva stalno prebivališče ali začasno prebivališče, ki velja še najmanj tri mesece.\n- Za širše družinske člane, na primer pastorka ali vnuka, veljajo dodatni pogoji.\n- Pri prijavi v Sloveniji potrebujejo stalno prebivališče v Sloveniji.\n\n## Kdaj je otrok lahko zavarovan po staršu?\n\n- Otrok, ki se šola po 18. letu, je lahko zavarovan do konca šolanja.\n- Zavarovanje traja največ do konca šolskega ali študijskega leta, v katerem otrok dopolni 26 let.\n- Posebna podlaga velja za popolno in trajno nezmožnost za delo, nastalo do 18. leta ali konca rednega šolanja.\n- Pri ZZZS preveri podlago, potrebna dokazila in pogoj preživljanja.\n\n## Če družinski član živi v tujini\n\n- Pred oddajo prosi ZZZS, da potrdi podlago za zavarovanje in potrebna dokazila.\n- Navedi državo prebivališča in obstoječe zavarovanje člana.\n- To preveri tudi, če ima član začasno prebivališče v Sloveniji in stalno prebivališče v tujini."
       },
       "ciljna_skupina": "ALL"
     },
@@ -5158,7 +5500,7 @@ declare
         "sl": "Pripravi priloge glede na družinsko razmerje"
       },
       "opis": {
-        "sr": "## Za supružnika ili partnera\n\n- Supružnik, vanbračni partner ili bivši supružnik u obuhvaćenom slučaju popunjava i potpisuje Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi.\n- Na izjavi upiši Ime in priimek i EMŠO osobe koja se prijavljuje. Telefonska številka i Elektronski naslov su opcioni. Označi DA ili NE za svako pitanje. Kada obrazac to traži uz odgovor DA, navedi državu ili osnov penzije odnosno osiguranja. Na kraju upiši Datum i potpiši polje Podpis.\n- Za vanbračnu zajednicu oboje popunjavate Izjava o obstoju zunajzakonske skupnosti. Za svakog upišite priimek in ime i datum rojstva. Upišite Datum i potpišite svako svoje polje. Za brak koji nije upisan u slovenački matični registar pripremi izvod iz registra venčanih. Za bivšeg supružnika priloži sudsku odluku o izdržavanju.\n\n## Za dete\n\n- Pripremi izvod iz registra rođenih ako rođenje nije upisano u slovenački matični registar.\n- Ako se dete posle 18. godine školuje u inostranstvu, priloži potvrdu za svaku školsku ili studijsku godinu. Ako je već osigurano i puni 18 godina, dostavi potvrdu najkasnije osam dana nakon rođendana. Sledeću potvrdu dostavi pre isteka prethodne.\n- Ako je dete smešteno u porodicu radi usvojenja, priloži odluku nadležnog organa. Ako se prijava zasniva na trajnoj nesposobnosti za rad, pripremi dokaz o potpunoj i trajnoj nesposobnosti i o tome kada je nastala. Proveri treba li i dokaz da izdržavaš dete.\n\n## Šta ZZZS proverava i kada su potrebni dodatni dokazi?\n\n- ZZZS po službenoj dužnosti proverava prijavljeno prebivalište, podatke u slovenačkim matičnim evidencijama i školovanje u Sloveniji kad su podaci u dostupnoj evidenciji.\n- Za stalno prebivalište u inostranstvu pitaj ZZZS koji dokaz o osiguranju ili neosiguranosti treba da dostaviš. Za strane izvode pre plaćanja prevoda ili overe proveri šta ZZZS traži za tvoj dokument.",
+        "sr": "## Izjava o drugom osnovu osiguranja\n\n- Izjavu popunjava i potpisuje supružnik, vanbračni partner ili bivši supružnik u obuhvaćenom slučaju.\n- Koristi Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi.\n- Na izjavi upiši Ime in priimek i EMŠO osobe koja se prijavljuje.\n- Telefonska številka i Elektronski naslov su opcioni.\n- Označi DA ili NE za svako pitanje.\n- Kada obrazac to traži uz odgovor DA, navedi državu ili osnov penzije odnosno osiguranja.\n- Na kraju upiši Datum i potpiši polje Podpis.\n\n## Dokazi za partnerstvo, brak ili izdržavanje\n\n- Za vanbračnu zajednicu popunite Izjava o obstoju zunajzakonske skupnosti.\n- Za oba partnera upišite priimek in ime i datum rojstva.\n- Upišite Datum i potpišite svako svoje polje.\n- Ako brak nije upisan u slovenački matični registar, pripremi izvod iz registra venčanih.\n- Za bivšeg supružnika priloži sudsku odluku o izdržavanju.\n\n## Za dete — rođenje i školovanje\n\n- Pripremi izvod iz registra rođenih ako rođenje nije upisano u slovenački matični registar.\n- Ako se dete posle 18. godine školuje u inostranstvu, priloži potvrdu za svaku školsku ili studijsku godinu.\n- Ako je već osigurano i puni 18 godina, dostavi potvrdu najkasnije osam dana nakon rođendana.\n- Sledeću potvrdu dostavi pre isteka prethodne.\n\n## Za dete — usvojenje ili nesposobnost za rad\n\n- Ako je dete smešteno u porodicu radi usvojenja, priloži odluku nadležnog organa.\n- Ako se prijava zasniva na trajnoj nesposobnosti za rad, pripremi dokaz o potpunoj i trajnoj nesposobnosti i o tome kada je nastala.\n- Proveri treba li i dokaz da izdržavaš dete.\n\n## Šta ZZZS proverava i kada su potrebni dodatni dokazi?\n\n- ZZZS službeno proverava prijavljeno prebivalište i podatke iz slovenačkih matičnih evidencija ako su dostupni.\n- ZZZS na isti način proverava školovanje u Sloveniji kad je podatak dostupan.\n- Za stalno prebivalište u inostranstvu pitaj ZZZS koji dokaz o osiguranju ili neosiguranosti treba da dostaviš.\n- Za strane izvode pre plaćanja prevoda ili overe proveri šta ZZZS traži za tvoj dokument.",
         "_meta": {
           "slug": "prepare-family-evidence",
           "summary": {
@@ -5304,101 +5646,188 @@ declare
           "sections": {
             "sr": [
               {
-                "title": "Za supružnika ili partnera",
-                "markdown": "- Supružnik, vanbračni partner ili bivši supružnik u obuhvaćenom slučaju popunjava i potpisuje Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi.\n- Na izjavi upiši Ime in priimek i EMŠO osobe koja se prijavljuje. Telefonska številka i Elektronski naslov su opcioni. Označi DA ili NE za svako pitanje. Kada obrazac to traži uz odgovor DA, navedi državu ili osnov penzije odnosno osiguranja. Na kraju upiši Datum i potpiši polje Podpis.\n- Za vanbračnu zajednicu oboje popunjavate Izjava o obstoju zunajzakonske skupnosti. Za svakog upišite priimek in ime i datum rojstva. Upišite Datum i potpišite svako svoje polje. Za brak koji nije upisan u slovenački matični registar pripremi izvod iz registra venčanih. Za bivšeg supružnika priloži sudsku odluku o izdržavanju.",
+                "title": "Izjava o drugom osnovu osiguranja",
+                "markdown": "- Izjavu popunjava i potpisuje supružnik, vanbračni partner ili bivši supružnik u obuhvaćenom slučaju.\n- Koristi Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi.\n- Na izjavi upiši Ime in priimek i EMŠO osobe koja se prijavljuje.\n- Telefonska številka i Elektronski naslov su opcioni.\n- Označi DA ili NE za svako pitanje.\n- Kada obrazac to traži uz odgovor DA, navedi državu ili osnov penzije odnosno osiguranja.\n- Na kraju upiši Datum i potpiši polje Podpis.",
                 "type": "actions",
                 "items": [
-                  "Supružnik, vanbračni partner ili bivši supružnik u obuhvaćenom slučaju popunjava i potpisuje Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi.",
-                  "Na izjavi upiši Ime in priimek i EMŠO osobe koja se prijavljuje. Telefonska številka i Elektronski naslov su opcioni. Označi DA ili NE za svako pitanje. Kada obrazac to traži uz odgovor DA, navedi državu ili osnov penzije odnosno osiguranja. Na kraju upiši Datum i potpiši polje Podpis.",
-                  "Za vanbračnu zajednicu oboje popunjavate Izjava o obstoju zunajzakonske skupnosti. Za svakog upišite priimek in ime i datum rojstva. Upišite Datum i potpišite svako svoje polje. Za brak koji nije upisan u slovenački matični registar pripremi izvod iz registra venčanih. Za bivšeg supružnika priloži sudsku odluku o izdržavanju."
+                  "Izjavu popunjava i potpisuje supružnik, vanbračni partner ili bivši supružnik u obuhvaćenom slučaju.",
+                  "Koristi Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi.",
+                  "Na izjavi upiši Ime in priimek i EMŠO osobe koja se prijavljuje.",
+                  "Telefonska številka i Elektronski naslov su opcioni.",
+                  "Označi DA ili NE za svako pitanje.",
+                  "Kada obrazac to traži uz odgovor DA, navedi državu ili osnov penzije odnosno osiguranja.",
+                  "Na kraju upiši Datum i potpiši polje Podpis."
                 ]
               },
               {
-                "title": "Za dete",
-                "markdown": "- Pripremi izvod iz registra rođenih ako rođenje nije upisano u slovenački matični registar.\n- Ako se dete posle 18. godine školuje u inostranstvu, priloži potvrdu za svaku školsku ili studijsku godinu. Ako je već osigurano i puni 18 godina, dostavi potvrdu najkasnije osam dana nakon rođendana. Sledeću potvrdu dostavi pre isteka prethodne.\n- Ako je dete smešteno u porodicu radi usvojenja, priloži odluku nadležnog organa. Ako se prijava zasniva na trajnoj nesposobnosti za rad, pripremi dokaz o potpunoj i trajnoj nesposobnosti i o tome kada je nastala. Proveri treba li i dokaz da izdržavaš dete.",
+                "title": "Dokazi za partnerstvo, brak ili izdržavanje",
+                "markdown": "- Za vanbračnu zajednicu popunite Izjava o obstoju zunajzakonske skupnosti.\n- Za oba partnera upišite priimek in ime i datum rojstva.\n- Upišite Datum i potpišite svako svoje polje.\n- Ako brak nije upisan u slovenački matični registar, pripremi izvod iz registra venčanih.\n- Za bivšeg supružnika priloži sudsku odluku o izdržavanju.",
+                "type": "actions",
+                "items": [
+                  "Za vanbračnu zajednicu popunite Izjava o obstoju zunajzakonske skupnosti.",
+                  "Za oba partnera upišite priimek in ime i datum rojstva.",
+                  "Upišite Datum i potpišite svako svoje polje.",
+                  "Ako brak nije upisan u slovenački matični registar, pripremi izvod iz registra venčanih.",
+                  "Za bivšeg supružnika priloži sudsku odluku o izdržavanju."
+                ]
+              },
+              {
+                "title": "Za dete — rođenje i školovanje",
+                "markdown": "- Pripremi izvod iz registra rođenih ako rođenje nije upisano u slovenački matični registar.\n- Ako se dete posle 18. godine školuje u inostranstvu, priloži potvrdu za svaku školsku ili studijsku godinu.\n- Ako je već osigurano i puni 18 godina, dostavi potvrdu najkasnije osam dana nakon rođendana.\n- Sledeću potvrdu dostavi pre isteka prethodne.",
                 "type": "actions",
                 "items": [
                   "Pripremi izvod iz registra rođenih ako rođenje nije upisano u slovenački matični registar.",
-                  "Ako se dete posle 18. godine školuje u inostranstvu, priloži potvrdu za svaku školsku ili studijsku godinu. Ako je već osigurano i puni 18 godina, dostavi potvrdu najkasnije osam dana nakon rođendana. Sledeću potvrdu dostavi pre isteka prethodne.",
-                  "Ako je dete smešteno u porodicu radi usvojenja, priloži odluku nadležnog organa. Ako se prijava zasniva na trajnoj nesposobnosti za rad, pripremi dokaz o potpunoj i trajnoj nesposobnosti i o tome kada je nastala. Proveri treba li i dokaz da izdržavaš dete."
+                  "Ako se dete posle 18. godine školuje u inostranstvu, priloži potvrdu za svaku školsku ili studijsku godinu.",
+                  "Ako je već osigurano i puni 18 godina, dostavi potvrdu najkasnije osam dana nakon rođendana.",
+                  "Sledeću potvrdu dostavi pre isteka prethodne."
+                ]
+              },
+              {
+                "title": "Za dete — usvojenje ili nesposobnost za rad",
+                "markdown": "- Ako je dete smešteno u porodicu radi usvojenja, priloži odluku nadležnog organa.\n- Ako se prijava zasniva na trajnoj nesposobnosti za rad, pripremi dokaz o potpunoj i trajnoj nesposobnosti i o tome kada je nastala.\n- Proveri treba li i dokaz da izdržavaš dete.",
+                "type": "actions",
+                "items": [
+                  "Ako je dete smešteno u porodicu radi usvojenja, priloži odluku nadležnog organa.",
+                  "Ako se prijava zasniva na trajnoj nesposobnosti za rad, pripremi dokaz o potpunoj i trajnoj nesposobnosti i o tome kada je nastala.",
+                  "Proveri treba li i dokaz da izdržavaš dete."
                 ]
               },
               {
                 "title": "Šta ZZZS proverava i kada su potrebni dodatni dokazi?",
-                "markdown": "- ZZZS po službenoj dužnosti proverava prijavljeno prebivalište, podatke u slovenačkim matičnim evidencijama i školovanje u Sloveniji kad su podaci u dostupnoj evidenciji.\n- Za stalno prebivalište u inostranstvu pitaj ZZZS koji dokaz o osiguranju ili neosiguranosti treba da dostaviš. Za strane izvode pre plaćanja prevoda ili overe proveri šta ZZZS traži za tvoj dokument.",
+                "markdown": "- ZZZS službeno proverava prijavljeno prebivalište i podatke iz slovenačkih matičnih evidencija ako su dostupni.\n- ZZZS na isti način proverava školovanje u Sloveniji kad je podatak dostupan.\n- Za stalno prebivalište u inostranstvu pitaj ZZZS koji dokaz o osiguranju ili neosiguranosti treba da dostaviš.\n- Za strane izvode pre plaćanja prevoda ili overe proveri šta ZZZS traži za tvoj dokument.",
                 "type": "warning",
                 "items": [
-                  "ZZZS po službenoj dužnosti proverava prijavljeno prebivalište, podatke u slovenačkim matičnim evidencijama i školovanje u Sloveniji kad su podaci u dostupnoj evidenciji.",
-                  "Za stalno prebivalište u inostranstvu pitaj ZZZS koji dokaz o osiguranju ili neosiguranosti treba da dostaviš. Za strane izvode pre plaćanja prevoda ili overe proveri šta ZZZS traži za tvoj dokument."
+                  "ZZZS službeno proverava prijavljeno prebivalište i podatke iz slovenačkih matičnih evidencija ako su dostupni.",
+                  "ZZZS na isti način proverava školovanje u Sloveniji kad je podatak dostupan.",
+                  "Za stalno prebivalište u inostranstvu pitaj ZZZS koji dokaz o osiguranju ili neosiguranosti treba da dostaviš.",
+                  "Za strane izvode pre plaćanja prevoda ili overe proveri šta ZZZS traži za tvoj dokument."
                 ]
               }
             ],
             "en": [
               {
-                "title": "For a spouse or partner",
-                "markdown": "- The spouse, unmarried partner or former spouse in the applicable category completes and signs Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi, the declaration about other grounds for insurance.\n- Enter Ime in priimek (given name and surname) and EMŠO (Slovenian personal identification number) of the person being enrolled. Telefonska številka and Elektronski naslov are optional. Tick DA or NE for each question. If the form asks for more information after a DA answer, enter the country or basis of the pension or insurance as requested. Enter Datum and sign in Podpis.\n- For an unmarried partnership, both partners complete Izjava o obstoju zunajzakonske skupnosti. Enter each partner''s priimek in ime (surname and given name) and datum rojstva (date of birth). Add the Datum and sign in your respective fields. If the marriage is missing from the Slovenian civil register, prepare a marriage register extract. For a former spouse, attach the court decision awarding maintenance.",
+                "title": "Declaration on other insurance grounds",
+                "markdown": "- The spouse, cohabiting partner or eligible former spouse completes and signs the declaration.\n- Use Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi.\n- Enter Ime in priimek (given name and surname) and EMŠO (Slovenian personal identification number) of the person being enrolled.\n- Telefonska številka and Elektronski naslov are optional.\n- Tick DA or NE for each question.\n- If the form asks for more information after a DA answer, enter the country or basis of the pension or insurance as requested.\n- Enter Datum and sign in Podpis.",
                 "type": "actions",
                 "items": [
-                  "The spouse, unmarried partner or former spouse in the applicable category completes and signs Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi, the declaration about other grounds for insurance.",
-                  "Enter Ime in priimek (given name and surname) and EMŠO (Slovenian personal identification number) of the person being enrolled. Telefonska številka and Elektronski naslov are optional. Tick DA or NE for each question. If the form asks for more information after a DA answer, enter the country or basis of the pension or insurance as requested. Enter Datum and sign in Podpis.",
-                  "For an unmarried partnership, both partners complete Izjava o obstoju zunajzakonske skupnosti. Enter each partner''s priimek in ime (surname and given name) and datum rojstva (date of birth). Add the Datum and sign in your respective fields. If the marriage is missing from the Slovenian civil register, prepare a marriage register extract. For a former spouse, attach the court decision awarding maintenance."
+                  "The spouse, cohabiting partner or eligible former spouse completes and signs the declaration.",
+                  "Use Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi.",
+                  "Enter Ime in priimek (given name and surname) and EMŠO (Slovenian personal identification number) of the person being enrolled.",
+                  "Telefonska številka and Elektronski naslov are optional.",
+                  "Tick DA or NE for each question.",
+                  "If the form asks for more information after a DA answer, enter the country or basis of the pension or insurance as requested.",
+                  "Enter Datum and sign in Podpis."
                 ]
               },
               {
-                "title": "For a child",
-                "markdown": "- Prepare a birth register extract if the birth is missing from the Slovenian civil register.\n- If the child attends school or university abroad after turning 18, attach a certificate for each school or academic year. If the child is already covered and turns 18, submit it within eight days of their birthday. Provide the next certificate before the previous one expires.\n- For a child placed with a family for adoption, attach the decision of the competent authority. If the application rests on permanent incapacity for work, prepare proof of total and permanent incapacity and when it arose. Check whether proof of financial support is required as well.",
+                "title": "Evidence of partnership, marriage or maintenance",
+                "markdown": "- For a cohabiting partnership, complete Izjava o obstoju zunajzakonske skupnosti.\n- Enter priimek in ime and datum rojstva for both partners.\n- Enter the Datum and each sign your own field.\n- If the marriage is not recorded in the Slovenian civil register, prepare a marriage register extract.\n- For a former spouse, attach the court decision on maintenance.",
+                "type": "actions",
+                "items": [
+                  "For a cohabiting partnership, complete Izjava o obstoju zunajzakonske skupnosti.",
+                  "Enter priimek in ime and datum rojstva for both partners.",
+                  "Enter the Datum and each sign your own field.",
+                  "If the marriage is not recorded in the Slovenian civil register, prepare a marriage register extract.",
+                  "For a former spouse, attach the court decision on maintenance."
+                ]
+              },
+              {
+                "title": "For a child — birth and education",
+                "markdown": "- Prepare a birth register extract if the birth is missing from the Slovenian civil register.\n- If the child attends school or university abroad after turning 18, attach a certificate for each school or academic year.\n- If the child is already covered and turns 18, submit it within eight days of their birthday.\n- Provide the next certificate before the previous one expires.",
                 "type": "actions",
                 "items": [
                   "Prepare a birth register extract if the birth is missing from the Slovenian civil register.",
-                  "If the child attends school or university abroad after turning 18, attach a certificate for each school or academic year. If the child is already covered and turns 18, submit it within eight days of their birthday. Provide the next certificate before the previous one expires.",
-                  "For a child placed with a family for adoption, attach the decision of the competent authority. If the application rests on permanent incapacity for work, prepare proof of total and permanent incapacity and when it arose. Check whether proof of financial support is required as well."
+                  "If the child attends school or university abroad after turning 18, attach a certificate for each school or academic year.",
+                  "If the child is already covered and turns 18, submit it within eight days of their birthday.",
+                  "Provide the next certificate before the previous one expires."
+                ]
+              },
+              {
+                "title": "For a child — adoption or incapacity for work",
+                "markdown": "- For a child placed with a family for adoption, attach the decision of the competent authority.\n- If the application rests on permanent incapacity for work, prepare proof of total and permanent incapacity and when it arose.\n- Check whether proof of financial support is required as well.",
+                "type": "actions",
+                "items": [
+                  "For a child placed with a family for adoption, attach the decision of the competent authority.",
+                  "If the application rests on permanent incapacity for work, prepare proof of total and permanent incapacity and when it arose.",
+                  "Check whether proof of financial support is required as well."
                 ]
               },
               {
                 "title": "What does ZZZS check and when is more evidence needed?",
-                "markdown": "- ZZZS checks registered residence, Slovenian civil records and schooling in Slovenia through official records when the data is available.\n- For permanent residence abroad, ask ZZZS which proof of insurance or lack of insurance to provide. Before paying to translate or legalise a foreign extract, ask what ZZZS requires for your document.",
+                "markdown": "- ZZZS checks registered residence and Slovenian civil records directly if those records are available.\n- ZZZS also checks schooling in Slovenia directly when the record is available.\n- For permanent residence abroad, ask ZZZS which proof of insurance or lack of insurance to provide.\n- Before paying to translate or legalise a foreign extract, ask what ZZZS requires for your document.",
                 "type": "warning",
                 "items": [
-                  "ZZZS checks registered residence, Slovenian civil records and schooling in Slovenia through official records when the data is available.",
-                  "For permanent residence abroad, ask ZZZS which proof of insurance or lack of insurance to provide. Before paying to translate or legalise a foreign extract, ask what ZZZS requires for your document."
+                  "ZZZS checks registered residence and Slovenian civil records directly if those records are available.",
+                  "ZZZS also checks schooling in Slovenia directly when the record is available.",
+                  "For permanent residence abroad, ask ZZZS which proof of insurance or lack of insurance to provide.",
+                  "Before paying to translate or legalise a foreign extract, ask what ZZZS requires for your document."
                 ]
               }
             ],
             "sl": [
               {
-                "title": "Za zakonca ali partnerja",
-                "markdown": "- Zakonec, zunajzakonski partner ali nekdanji zakonec v ustreznem primeru izpolni in podpiše obrazec Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi.\n- Vpiši Ime in priimek ter EMŠO osebe, ki jo prijavljaš. Telefonska številka in Elektronski naslov sta neobvezna. Pri vsakem vprašanju označi DA ali NE. Če obrazec ob odgovoru DA to zahteva, navedi državo ali podlago za pokojnino oziroma zavarovanje. Vpiši Datum in se podpiši v polje Podpis.\n- Z zunajzakonskim partnerjem izpolnita obrazec Izjava o obstoju zunajzakonske skupnosti. Vpišita priimek in ime ter datum rojstva za vsakega partnerja, dodajta Datum in se podpišita vsak v svoje polje. Če zakonska zveza ni vpisana v slovenski matični register, pripravi izpisek o sklenjeni zakonski zvezi. Za nekdanjega zakonca priloži sodno odločbo o preživnini.",
+                "title": "Izjava o drugi podlagi za zavarovanje",
+                "markdown": "- Izjavo izpolni in podpiše zakonec, zunajzakonski partner ali nekdanji zakonec v ustreznem primeru.\n- Uporabi Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi.\n- Vpiši Ime in priimek ter EMŠO osebe, ki jo prijavljaš.\n- Telefonska številka in Elektronski naslov sta neobvezna.\n- Pri vsakem vprašanju označi DA ali NE.\n- Če obrazec ob odgovoru DA to zahteva, navedi državo ali podlago za pokojnino oziroma zavarovanje.\n- Vpiši Datum in se podpiši v polje Podpis.",
                 "type": "actions",
                 "items": [
-                  "Zakonec, zunajzakonski partner ali nekdanji zakonec v ustreznem primeru izpolni in podpiše obrazec Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi.",
-                  "Vpiši Ime in priimek ter EMŠO osebe, ki jo prijavljaš. Telefonska številka in Elektronski naslov sta neobvezna. Pri vsakem vprašanju označi DA ali NE. Če obrazec ob odgovoru DA to zahteva, navedi državo ali podlago za pokojnino oziroma zavarovanje. Vpiši Datum in se podpiši v polje Podpis.",
-                  "Z zunajzakonskim partnerjem izpolnita obrazec Izjava o obstoju zunajzakonske skupnosti. Vpišita priimek in ime ter datum rojstva za vsakega partnerja, dodajta Datum in se podpišita vsak v svoje polje. Če zakonska zveza ni vpisana v slovenski matični register, pripravi izpisek o sklenjeni zakonski zvezi. Za nekdanjega zakonca priloži sodno odločbo o preživnini."
+                  "Izjavo izpolni in podpiše zakonec, zunajzakonski partner ali nekdanji zakonec v ustreznem primeru.",
+                  "Uporabi Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi.",
+                  "Vpiši Ime in priimek ter EMŠO osebe, ki jo prijavljaš.",
+                  "Telefonska številka in Elektronski naslov sta neobvezna.",
+                  "Pri vsakem vprašanju označi DA ali NE.",
+                  "Če obrazec ob odgovoru DA to zahteva, navedi državo ali podlago za pokojnino oziroma zavarovanje.",
+                  "Vpiši Datum in se podpiši v polje Podpis."
                 ]
               },
               {
-                "title": "Za otroka",
-                "markdown": "- Pripravi izpisek iz matičnega registra o rojstvu, če rojstvo ni vpisano v slovenski matični register.\n- Če se otrok po 18. letu šola v tujini, priloži potrdilo za vsako šolsko ali študijsko leto. Če je že zavarovan in dopolni 18 let, predloži potrdilo najpozneje osem dni po rojstnem dnevu. Naslednje potrdilo predloži pred iztekom prejšnjega.\n- Za otroka, ki je nameščen v družino z namenom posvojitve, priloži odločbo pristojnega organa. Če prijava temelji na trajni nezmožnosti za delo, pripravi dokazilo o popolni in trajni nezmožnosti ter o tem, kdaj je nastala. Preveri, ali potrebuješ tudi dokazilo o preživljanju otroka.",
+                "title": "Dokazila o skupnosti, zakonski zvezi ali preživnini",
+                "markdown": "- Za zunajzakonsko skupnost izpolnita Izjava o obstoju zunajzakonske skupnosti.\n- Za oba partnerja vpišita priimek in ime ter datum rojstva.\n- Vpišita Datum in se podpišita vsak v svoje polje.\n- Če zakonska zveza ni vpisana v slovenski matični register, pripravi izpisek iz matičnega registra o sklenjeni zakonski zvezi.\n- Za nekdanjega zakonca priloži sodno odločbo o preživnini.",
+                "type": "actions",
+                "items": [
+                  "Za zunajzakonsko skupnost izpolnita Izjava o obstoju zunajzakonske skupnosti.",
+                  "Za oba partnerja vpišita priimek in ime ter datum rojstva.",
+                  "Vpišita Datum in se podpišita vsak v svoje polje.",
+                  "Če zakonska zveza ni vpisana v slovenski matični register, pripravi izpisek iz matičnega registra o sklenjeni zakonski zvezi.",
+                  "Za nekdanjega zakonca priloži sodno odločbo o preživnini."
+                ]
+              },
+              {
+                "title": "Za otroka — rojstvo in šolanje",
+                "markdown": "- Pripravi izpisek iz matičnega registra o rojstvu, če rojstvo ni vpisano v slovenski matični register.\n- Če se otrok po 18. letu šola v tujini, priloži potrdilo za vsako šolsko ali študijsko leto.\n- Če je že zavarovan in dopolni 18 let, predloži potrdilo najpozneje osem dni po rojstnem dnevu.\n- Naslednje potrdilo predloži pred iztekom prejšnjega.",
                 "type": "actions",
                 "items": [
                   "Pripravi izpisek iz matičnega registra o rojstvu, če rojstvo ni vpisano v slovenski matični register.",
-                  "Če se otrok po 18. letu šola v tujini, priloži potrdilo za vsako šolsko ali študijsko leto. Če je že zavarovan in dopolni 18 let, predloži potrdilo najpozneje osem dni po rojstnem dnevu. Naslednje potrdilo predloži pred iztekom prejšnjega.",
-                  "Za otroka, ki je nameščen v družino z namenom posvojitve, priloži odločbo pristojnega organa. Če prijava temelji na trajni nezmožnosti za delo, pripravi dokazilo o popolni in trajni nezmožnosti ter o tem, kdaj je nastala. Preveri, ali potrebuješ tudi dokazilo o preživljanju otroka."
+                  "Če se otrok po 18. letu šola v tujini, priloži potrdilo za vsako šolsko ali študijsko leto.",
+                  "Če je že zavarovan in dopolni 18 let, predloži potrdilo najpozneje osem dni po rojstnem dnevu.",
+                  "Naslednje potrdilo predloži pred iztekom prejšnjega."
+                ]
+              },
+              {
+                "title": "Za otroka — posvojitev ali nezmožnost za delo",
+                "markdown": "- Za otroka, ki je nameščen v družino z namenom posvojitve, priloži odločbo pristojnega organa.\n- Če prijava temelji na trajni nezmožnosti za delo, pripravi dokazilo o popolni in trajni nezmožnosti ter o tem, kdaj je nastala.\n- Preveri, ali potrebuješ tudi dokazilo o preživljanju otroka.",
+                "type": "actions",
+                "items": [
+                  "Za otroka, ki je nameščen v družino z namenom posvojitve, priloži odločbo pristojnega organa.",
+                  "Če prijava temelji na trajni nezmožnosti za delo, pripravi dokazilo o popolni in trajni nezmožnosti ter o tem, kdaj je nastala.",
+                  "Preveri, ali potrebuješ tudi dokazilo o preživljanju otroka."
                 ]
               },
               {
                 "title": "Katera dokazila pridobi ZZZS?",
-                "markdown": "- ZZZS po uradni dolžnosti preveri prijavljeno prebivališče, podatke v slovenskih matičnih evidencah in šolanje v Sloveniji, kadar so podatki v dostopnih evidencah.\n- Pri stalnem prebivališču v tujini vprašaj ZZZS, katero dokazilo o zavarovanju ali nezavarovanju potrebuješ. Za tuje izpiske preveri, kaj ZZZS zahteva, preden plačaš prevod ali overitev.",
+                "markdown": "- ZZZS po uradni dolžnosti preveri prijavljeno prebivališče in podatke iz slovenskih matičnih evidenc, če so dostopni.\n- Na enak način ZZZS preveri šolanje v Sloveniji, če je podatek dostopen.\n- Pri stalnem prebivališču v tujini vprašaj ZZZS, katero dokazilo o zavarovanju ali nezavarovanju potrebuješ.\n- Za tuje izpiske preveri, kaj ZZZS zahteva, preden plačaš prevod ali overitev.",
                 "type": "warning",
                 "items": [
-                  "ZZZS po uradni dolžnosti preveri prijavljeno prebivališče, podatke v slovenskih matičnih evidencah in šolanje v Sloveniji, kadar so podatki v dostopnih evidencah.",
-                  "Pri stalnem prebivališču v tujini vprašaj ZZZS, katero dokazilo o zavarovanju ali nezavarovanju potrebuješ. Za tuje izpiske preveri, kaj ZZZS zahteva, preden plačaš prevod ali overitev."
+                  "ZZZS po uradni dolžnosti preveri prijavljeno prebivališče in podatke iz slovenskih matičnih evidenc, če so dostopni.",
+                  "Na enak način ZZZS preveri šolanje v Sloveniji, če je podatek dostopen.",
+                  "Pri stalnem prebivališču v tujini vprašaj ZZZS, katero dokazilo o zavarovanju ali nezavarovanju potrebuješ.",
+                  "Za tuje izpiske preveri, kaj ZZZS zahteva, preden plačaš prevod ali overitev."
                 ]
               }
             ]
           }
         },
-        "en": "## For a spouse or partner\n\n- The spouse, unmarried partner or former spouse in the applicable category completes and signs Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi, the declaration about other grounds for insurance.\n- Enter Ime in priimek (given name and surname) and EMŠO (Slovenian personal identification number) of the person being enrolled. Telefonska številka and Elektronski naslov are optional. Tick DA or NE for each question. If the form asks for more information after a DA answer, enter the country or basis of the pension or insurance as requested. Enter Datum and sign in Podpis.\n- For an unmarried partnership, both partners complete Izjava o obstoju zunajzakonske skupnosti. Enter each partner''s priimek in ime (surname and given name) and datum rojstva (date of birth). Add the Datum and sign in your respective fields. If the marriage is missing from the Slovenian civil register, prepare a marriage register extract. For a former spouse, attach the court decision awarding maintenance.\n\n## For a child\n\n- Prepare a birth register extract if the birth is missing from the Slovenian civil register.\n- If the child attends school or university abroad after turning 18, attach a certificate for each school or academic year. If the child is already covered and turns 18, submit it within eight days of their birthday. Provide the next certificate before the previous one expires.\n- For a child placed with a family for adoption, attach the decision of the competent authority. If the application rests on permanent incapacity for work, prepare proof of total and permanent incapacity and when it arose. Check whether proof of financial support is required as well.\n\n## What does ZZZS check and when is more evidence needed?\n\n- ZZZS checks registered residence, Slovenian civil records and schooling in Slovenia through official records when the data is available.\n- For permanent residence abroad, ask ZZZS which proof of insurance or lack of insurance to provide. Before paying to translate or legalise a foreign extract, ask what ZZZS requires for your document.",
-        "sl": "## Za zakonca ali partnerja\n\n- Zakonec, zunajzakonski partner ali nekdanji zakonec v ustreznem primeru izpolni in podpiše obrazec Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi.\n- Vpiši Ime in priimek ter EMŠO osebe, ki jo prijavljaš. Telefonska številka in Elektronski naslov sta neobvezna. Pri vsakem vprašanju označi DA ali NE. Če obrazec ob odgovoru DA to zahteva, navedi državo ali podlago za pokojnino oziroma zavarovanje. Vpiši Datum in se podpiši v polje Podpis.\n- Z zunajzakonskim partnerjem izpolnita obrazec Izjava o obstoju zunajzakonske skupnosti. Vpišita priimek in ime ter datum rojstva za vsakega partnerja, dodajta Datum in se podpišita vsak v svoje polje. Če zakonska zveza ni vpisana v slovenski matični register, pripravi izpisek o sklenjeni zakonski zvezi. Za nekdanjega zakonca priloži sodno odločbo o preživnini.\n\n## Za otroka\n\n- Pripravi izpisek iz matičnega registra o rojstvu, če rojstvo ni vpisano v slovenski matični register.\n- Če se otrok po 18. letu šola v tujini, priloži potrdilo za vsako šolsko ali študijsko leto. Če je že zavarovan in dopolni 18 let, predloži potrdilo najpozneje osem dni po rojstnem dnevu. Naslednje potrdilo predloži pred iztekom prejšnjega.\n- Za otroka, ki je nameščen v družino z namenom posvojitve, priloži odločbo pristojnega organa. Če prijava temelji na trajni nezmožnosti za delo, pripravi dokazilo o popolni in trajni nezmožnosti ter o tem, kdaj je nastala. Preveri, ali potrebuješ tudi dokazilo o preživljanju otroka.\n\n## Katera dokazila pridobi ZZZS?\n\n- ZZZS po uradni dolžnosti preveri prijavljeno prebivališče, podatke v slovenskih matičnih evidencah in šolanje v Sloveniji, kadar so podatki v dostopnih evidencah.\n- Pri stalnem prebivališču v tujini vprašaj ZZZS, katero dokazilo o zavarovanju ali nezavarovanju potrebuješ. Za tuje izpiske preveri, kaj ZZZS zahteva, preden plačaš prevod ali overitev."
+        "en": "## Declaration on other insurance grounds\n\n- The spouse, cohabiting partner or eligible former spouse completes and signs the declaration.\n- Use Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi.\n- Enter Ime in priimek (given name and surname) and EMŠO (Slovenian personal identification number) of the person being enrolled.\n- Telefonska številka and Elektronski naslov are optional.\n- Tick DA or NE for each question.\n- If the form asks for more information after a DA answer, enter the country or basis of the pension or insurance as requested.\n- Enter Datum and sign in Podpis.\n\n## Evidence of partnership, marriage or maintenance\n\n- For a cohabiting partnership, complete Izjava o obstoju zunajzakonske skupnosti.\n- Enter priimek in ime and datum rojstva for both partners.\n- Enter the Datum and each sign your own field.\n- If the marriage is not recorded in the Slovenian civil register, prepare a marriage register extract.\n- For a former spouse, attach the court decision on maintenance.\n\n## For a child — birth and education\n\n- Prepare a birth register extract if the birth is missing from the Slovenian civil register.\n- If the child attends school or university abroad after turning 18, attach a certificate for each school or academic year.\n- If the child is already covered and turns 18, submit it within eight days of their birthday.\n- Provide the next certificate before the previous one expires.\n\n## For a child — adoption or incapacity for work\n\n- For a child placed with a family for adoption, attach the decision of the competent authority.\n- If the application rests on permanent incapacity for work, prepare proof of total and permanent incapacity and when it arose.\n- Check whether proof of financial support is required as well.\n\n## What does ZZZS check and when is more evidence needed?\n\n- ZZZS checks registered residence and Slovenian civil records directly if those records are available.\n- ZZZS also checks schooling in Slovenia directly when the record is available.\n- For permanent residence abroad, ask ZZZS which proof of insurance or lack of insurance to provide.\n- Before paying to translate or legalise a foreign extract, ask what ZZZS requires for your document.",
+        "sl": "## Izjava o drugi podlagi za zavarovanje\n\n- Izjavo izpolni in podpiše zakonec, zunajzakonski partner ali nekdanji zakonec v ustreznem primeru.\n- Uporabi Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi.\n- Vpiši Ime in priimek ter EMŠO osebe, ki jo prijavljaš.\n- Telefonska številka in Elektronski naslov sta neobvezna.\n- Pri vsakem vprašanju označi DA ali NE.\n- Če obrazec ob odgovoru DA to zahteva, navedi državo ali podlago za pokojnino oziroma zavarovanje.\n- Vpiši Datum in se podpiši v polje Podpis.\n\n## Dokazila o skupnosti, zakonski zvezi ali preživnini\n\n- Za zunajzakonsko skupnost izpolnita Izjava o obstoju zunajzakonske skupnosti.\n- Za oba partnerja vpišita priimek in ime ter datum rojstva.\n- Vpišita Datum in se podpišita vsak v svoje polje.\n- Če zakonska zveza ni vpisana v slovenski matični register, pripravi izpisek iz matičnega registra o sklenjeni zakonski zvezi.\n- Za nekdanjega zakonca priloži sodno odločbo o preživnini.\n\n## Za otroka — rojstvo in šolanje\n\n- Pripravi izpisek iz matičnega registra o rojstvu, če rojstvo ni vpisano v slovenski matični register.\n- Če se otrok po 18. letu šola v tujini, priloži potrdilo za vsako šolsko ali študijsko leto.\n- Če je že zavarovan in dopolni 18 let, predloži potrdilo najpozneje osem dni po rojstnem dnevu.\n- Naslednje potrdilo predloži pred iztekom prejšnjega.\n\n## Za otroka — posvojitev ali nezmožnost za delo\n\n- Za otroka, ki je nameščen v družino z namenom posvojitve, priloži odločbo pristojnega organa.\n- Če prijava temelji na trajni nezmožnosti za delo, pripravi dokazilo o popolni in trajni nezmožnosti ter o tem, kdaj je nastala.\n- Preveri, ali potrebuješ tudi dokazilo o preživljanju otroka.\n\n## Katera dokazila pridobi ZZZS?\n\n- ZZZS po uradni dolžnosti preveri prijavljeno prebivališče in podatke iz slovenskih matičnih evidenc, če so dostopni.\n- Na enak način ZZZS preveri šolanje v Sloveniji, če je podatek dostopen.\n- Pri stalnem prebivališču v tujini vprašaj ZZZS, katero dokazilo o zavarovanju ali nezavarovanju potrebuješ.\n- Za tuje izpiske preveri, kaj ZZZS zahteva, preden plačaš prevod ali overitev."
       },
       "ciljna_skupina": "ALL"
     },
@@ -5411,7 +5840,7 @@ declare
         "sl": "Izpolni oba dela obrazca M-DČ"
       },
       "opis": {
-        "sr": "## Ko popunjava obrazac?\n\n- Preuzmi PDF M-DČ i sačuvaj ga na računaru pre popunjavanja. Nosilac popunjava obe strane, Prijava i Potrdilo o prijavi. Na jednom obrascu možeš prijaviti najviše dva člana porodice.\n- 1 EMŠO, 2 Priimek i 3 Ime odnose se na nosioca osiguranja. Upiši njegov slovenački matični broj, prezime i ime.\n- 4 EMŠO je slovenački matični broj člana porodice. Za osnov 098 ili 109, ako član nema dodeljen EMŠO, upiši datum rođenja u formatu DDMMGGGG.\n- 5 Državljanstvo popuni samo ako član nije slovenački državljanin. Upiši trocifrenu šifru države iz SURS šifrarnika ili 999 za osobu bez državljanstva. U 6 Priimek i 7 Ime upiši prezime i ime člana.\n- 8 Vrsta dogodka označi šifrom 1 za prijavu. 9 Vzrok odjave ostavi prazno.\n- 10 Datum dogodka je datum početka osiguranja. Za novorođenče upiši datum rođenja. Ako supružnik prelazi sa prethodnog osiguranja i ispunjava uslove, uputstvo navodi prvi dan nakon prestanka prethodnog osiguranja. Ako datum nije jasan, proveri ga sa ZZZS-om.\n\n## Kako biraš šifre i kada upisuješ stranu adresu?\n\n- 11 Podlaga za zavarovanje. Šifra 077 je uobičajena za člana koji živi u Sloveniji i ispunjava uslove. Za BiH, Crnu Goru, Severnu Makedoniju i Srbiju šifra 098 važi u odgovarajućim slučajevima po sporazumu. Šifra 109 je za odgovarajuće slučajeve u EU, EEP i Švajcarskoj.\n- Primer. Supružnik iz Srbije koji živi u Sloveniji i ispunjava uslove obično ide po osnovu 077. Za supružnika koji živi u Srbiji proveri uslove za 098. Ako član živi u Hrvatskoj, potvrdi šifru sa ZZZS-om jer se njihovi izvori razlikuju.\n- 12 Sorodstvo označi šifrom 1 za supružnika ili partnera u obuhvaćenoj kategoriji, odnosno 2 za dete kao užeg člana porodice. Posebne šifre su 3 za roditelja, 4 za dete kao šireg člana, 5 za dete sa invaliditetom kao užeg i 6 kao šireg člana. Za 098 dozvoljene su samo 1, 2 i 5.\n- 13 Potrdilo o šolanju do ostavi prazno pri redovnoj prijavi deteta prema uputstvu ZZZS-a. Priloži dokaz o školovanju u inostranstvu kada je potreban.\n- Za 098 ili 109 popuni Stalno prebivališče v tujini. U 14 Naselje, ulica, hišna številka upiši naselje, ulicu i kućni broj. U 15 Številka in kraj pošte upiši poštanski broj i mesto, a u 16 Država trocifrenu šifru države prebivališta. Ako oba člana imaju istu stranu adresu, dovoljno je upisati je kod prvog.\n\n## Šta popunjavaš na kraju?\n\n- U Opombe možeš dodati potrebno objašnjenje. U Datum izpolnitve prijave upiši datum popunjavanja. Nosilac potpisuje oba dela u Podpis nosilca zavarovanja. Polja Potrditev prejema prijave i Potrditev vpisa v evidenco popunjava ZZZS.\n- Obrazac obuhvata i osiguranje za dugotrajnu negu (zavarovanje za dolgotrajno oskrbo) kad su ispunjeni uslovi. Za već osigurano dete koje navrši 18 godina ZZZS po službenoj dužnosti proverava i uređuje ovaj upis kada su uslovi ispunjeni.",
+        "sr": "## Ko popunjava obrazac?\n\n- Preuzmi PDF M-DČ i sačuvaj ga na računaru pre popunjavanja.\n- Nosilac popunjava obe strane, Prijava i Potrdilo o prijavi.\n- Na jednom obrascu možeš prijaviti najviše dva člana porodice.\n\n## M-DČ — podaci o nosiocu i članu\n\n- 1 EMŠO, 2 Priimek i 3 Ime odnose se na nosioca osiguranja.\n- Upiši njegov slovenački matični broj, prezime i ime.\n- 4 EMŠO je slovenački matični broj člana porodice.\n- Za osnov 098 ili 109, ako član nema dodeljen EMŠO, upiši datum rođenja u formatu DDMMGGGG.\n- 5 Državljanstvo popuni samo ako član nije slovenački državljanin.\n- Upiši trocifrenu šifru države iz SURS šifrarnika ili 999 za osobu bez državljanstva.\n- U 6 Priimek i 7 Ime upiši prezime i ime člana.\n\n## M-DČ — vrsta i datum prijave\n\n- 8 Vrsta dogodka označi šifrom 1 za prijavu. 9 Vzrok odjave ostavi prazno.\n- 10 Datum dogodka je datum početka osiguranja.\n- Za novorođenče upiši datum rođenja.\n- Ako supružnik prelazi sa prethodnog osiguranja i ispunjava uslove, uputstvo navodi prvi dan nakon prestanka prethodnog osiguranja.\n- Ako datum nije jasan, proveri ga sa ZZZS-om.\n\n## 11 Podlaga za zavarovanje\n\n- Šifra 077 je uobičajena za člana koji živi u Sloveniji i ispunjava uslove.\n- Za BiH, Crnu Goru, Severnu Makedoniju i Srbiju šifra 098 važi u odgovarajućim slučajevima po sporazumu.\n- Šifra 109 je za odgovarajuće slučajeve u EU, EEP i Švajcarskoj.\n\n## Primeri za Srbiju i Hrvatsku\n\n- Za supružnika iz Srbije koji živi u Sloveniji i ispunjava uslove obično se koristi 077.\n- Za supružnika koji živi u Srbiji proveri uslove za 098.\n- Ako član živi u Hrvatskoj, pitaj ZZZS koju šifru da koristiš. Njihovi izvori se razlikuju.\n\n## 12 Sorodstvo / 13 Potrdilo o šolanju do\n\n- 12 Sorodstvo označi šifrom 1 za supružnika ili partnera u obuhvaćenoj kategoriji, odnosno 2 za dete kao užeg člana porodice.\n- Šifra 3 je za roditelja, a 4 za dete kao šireg člana porodice.\n- Za dete sa invaliditetom koristi 5 za užeg ili 6 za šireg člana porodice.\n- Za 098 dozvoljene su samo 1, 2 i 5.\n- 13 Potrdilo o šolanju do ostavi prazno pri redovnoj prijavi deteta prema uputstvu ZZZS-a.\n- Priloži dokaz o školovanju u inostranstvu kada je potreban.\n\n## Stalno prebivališče v tujini\n\n- Za osnov 098 ili 109 popuni Stalno prebivališče v tujini.\n- U 14 Naselje, ulica, hišna številka upiši naselje, ulicu i kućni broj.\n- U 15 Številka in kraj pošte upiši poštanski broj i mesto.\n- U 16 Država upiši trocifrenu šifru države prebivališta.\n- Ako oba člana imaju istu adresu u inostranstvu, upiši je samo kod prvog.\n\n## Šta popunjavaš na kraju?\n\n- U Opombe možeš dodati potrebno objašnjenje.\n- U Datum izpolnitve prijave upiši datum popunjavanja.\n- Nosilac potpisuje oba dela u Podpis nosilca zavarovanja.\n- Polja Potrditev prejema prijave i Potrditev vpisa v evidenco popunjava ZZZS.\n- Obrazac obuhvata i osiguranje za dugotrajnu negu (zavarovanje za dolgotrajno oskrbo) kad su ispunjeni uslovi.\n- Za već osigurano dete koje navrši 18 godina ZZZS po službenoj dužnosti proverava i uređuje ovaj upis kada su uslovi ispunjeni.",
         "_meta": {
           "slug": "complete-mdc-form",
           "summary": {
@@ -5457,115 +5886,295 @@ declare
             "sr": [
               {
                 "title": "Ko popunjava obrazac?",
-                "markdown": "- Preuzmi PDF M-DČ i sačuvaj ga na računaru pre popunjavanja. Nosilac popunjava obe strane, Prijava i Potrdilo o prijavi. Na jednom obrascu možeš prijaviti najviše dva člana porodice.\n- 1 EMŠO, 2 Priimek i 3 Ime odnose se na nosioca osiguranja. Upiši njegov slovenački matični broj, prezime i ime.\n- 4 EMŠO je slovenački matični broj člana porodice. Za osnov 098 ili 109, ako član nema dodeljen EMŠO, upiši datum rođenja u formatu DDMMGGGG.\n- 5 Državljanstvo popuni samo ako član nije slovenački državljanin. Upiši trocifrenu šifru države iz SURS šifrarnika ili 999 za osobu bez državljanstva. U 6 Priimek i 7 Ime upiši prezime i ime člana.\n- 8 Vrsta dogodka označi šifrom 1 za prijavu. 9 Vzrok odjave ostavi prazno.\n- 10 Datum dogodka je datum početka osiguranja. Za novorođenče upiši datum rođenja. Ako supružnik prelazi sa prethodnog osiguranja i ispunjava uslove, uputstvo navodi prvi dan nakon prestanka prethodnog osiguranja. Ako datum nije jasan, proveri ga sa ZZZS-om.",
+                "markdown": "- Preuzmi PDF M-DČ i sačuvaj ga na računaru pre popunjavanja.\n- Nosilac popunjava obe strane, Prijava i Potrdilo o prijavi.\n- Na jednom obrascu možeš prijaviti najviše dva člana porodice.",
                 "type": "actions",
                 "items": [
-                  "Preuzmi PDF M-DČ i sačuvaj ga na računaru pre popunjavanja. Nosilac popunjava obe strane, Prijava i Potrdilo o prijavi. Na jednom obrascu možeš prijaviti najviše dva člana porodice.",
-                  "1 EMŠO, 2 Priimek i 3 Ime odnose se na nosioca osiguranja. Upiši njegov slovenački matični broj, prezime i ime.",
-                  "4 EMŠO je slovenački matični broj člana porodice. Za osnov 098 ili 109, ako član nema dodeljen EMŠO, upiši datum rođenja u formatu DDMMGGGG.",
-                  "5 Državljanstvo popuni samo ako član nije slovenački državljanin. Upiši trocifrenu šifru države iz SURS šifrarnika ili 999 za osobu bez državljanstva. U 6 Priimek i 7 Ime upiši prezime i ime člana.",
-                  "8 Vrsta dogodka označi šifrom 1 za prijavu. 9 Vzrok odjave ostavi prazno.",
-                  "10 Datum dogodka je datum početka osiguranja. Za novorođenče upiši datum rođenja. Ako supružnik prelazi sa prethodnog osiguranja i ispunjava uslove, uputstvo navodi prvi dan nakon prestanka prethodnog osiguranja. Ako datum nije jasan, proveri ga sa ZZZS-om."
+                  "Preuzmi PDF M-DČ i sačuvaj ga na računaru pre popunjavanja.",
+                  "Nosilac popunjava obe strane, Prijava i Potrdilo o prijavi.",
+                  "Na jednom obrascu možeš prijaviti najviše dva člana porodice."
                 ]
               },
               {
-                "title": "Kako biraš šifre i kada upisuješ stranu adresu?",
-                "markdown": "- 11 Podlaga za zavarovanje. Šifra 077 je uobičajena za člana koji živi u Sloveniji i ispunjava uslove. Za BiH, Crnu Goru, Severnu Makedoniju i Srbiju šifra 098 važi u odgovarajućim slučajevima po sporazumu. Šifra 109 je za odgovarajuće slučajeve u EU, EEP i Švajcarskoj.\n- Primer. Supružnik iz Srbije koji živi u Sloveniji i ispunjava uslove obično ide po osnovu 077. Za supružnika koji živi u Srbiji proveri uslove za 098. Ako član živi u Hrvatskoj, potvrdi šifru sa ZZZS-om jer se njihovi izvori razlikuju.\n- 12 Sorodstvo označi šifrom 1 za supružnika ili partnera u obuhvaćenoj kategoriji, odnosno 2 za dete kao užeg člana porodice. Posebne šifre su 3 za roditelja, 4 za dete kao šireg člana, 5 za dete sa invaliditetom kao užeg i 6 kao šireg člana. Za 098 dozvoljene su samo 1, 2 i 5.\n- 13 Potrdilo o šolanju do ostavi prazno pri redovnoj prijavi deteta prema uputstvu ZZZS-a. Priloži dokaz o školovanju u inostranstvu kada je potreban.\n- Za 098 ili 109 popuni Stalno prebivališče v tujini. U 14 Naselje, ulica, hišna številka upiši naselje, ulicu i kućni broj. U 15 Številka in kraj pošte upiši poštanski broj i mesto, a u 16 Država trocifrenu šifru države prebivališta. Ako oba člana imaju istu stranu adresu, dovoljno je upisati je kod prvog.",
+                "title": "M-DČ — podaci o nosiocu i članu",
+                "markdown": "- 1 EMŠO, 2 Priimek i 3 Ime odnose se na nosioca osiguranja.\n- Upiši njegov slovenački matični broj, prezime i ime.\n- 4 EMŠO je slovenački matični broj člana porodice.\n- Za osnov 098 ili 109, ako član nema dodeljen EMŠO, upiši datum rođenja u formatu DDMMGGGG.\n- 5 Državljanstvo popuni samo ako član nije slovenački državljanin.\n- Upiši trocifrenu šifru države iz SURS šifrarnika ili 999 za osobu bez državljanstva.\n- U 6 Priimek i 7 Ime upiši prezime i ime člana.",
                 "type": "actions",
                 "items": [
-                  "11 Podlaga za zavarovanje. Šifra 077 je uobičajena za člana koji živi u Sloveniji i ispunjava uslove. Za BiH, Crnu Goru, Severnu Makedoniju i Srbiju šifra 098 važi u odgovarajućim slučajevima po sporazumu. Šifra 109 je za odgovarajuće slučajeve u EU, EEP i Švajcarskoj.",
-                  "Primer. Supružnik iz Srbije koji živi u Sloveniji i ispunjava uslove obično ide po osnovu 077. Za supružnika koji živi u Srbiji proveri uslove za 098. Ako član živi u Hrvatskoj, potvrdi šifru sa ZZZS-om jer se njihovi izvori razlikuju.",
-                  "12 Sorodstvo označi šifrom 1 za supružnika ili partnera u obuhvaćenoj kategoriji, odnosno 2 za dete kao užeg člana porodice. Posebne šifre su 3 za roditelja, 4 za dete kao šireg člana, 5 za dete sa invaliditetom kao užeg i 6 kao šireg člana. Za 098 dozvoljene su samo 1, 2 i 5.",
-                  "13 Potrdilo o šolanju do ostavi prazno pri redovnoj prijavi deteta prema uputstvu ZZZS-a. Priloži dokaz o školovanju u inostranstvu kada je potreban.",
-                  "Za 098 ili 109 popuni Stalno prebivališče v tujini. U 14 Naselje, ulica, hišna številka upiši naselje, ulicu i kućni broj. U 15 Številka in kraj pošte upiši poštanski broj i mesto, a u 16 Država trocifrenu šifru države prebivališta. Ako oba člana imaju istu stranu adresu, dovoljno je upisati je kod prvog."
+                  "1 EMŠO, 2 Priimek i 3 Ime odnose se na nosioca osiguranja.",
+                  "Upiši njegov slovenački matični broj, prezime i ime.",
+                  "4 EMŠO je slovenački matični broj člana porodice.",
+                  "Za osnov 098 ili 109, ako član nema dodeljen EMŠO, upiši datum rođenja u formatu DDMMGGGG.",
+                  "5 Državljanstvo popuni samo ako član nije slovenački državljanin.",
+                  "Upiši trocifrenu šifru države iz SURS šifrarnika ili 999 za osobu bez državljanstva.",
+                  "U 6 Priimek i 7 Ime upiši prezime i ime člana."
+                ]
+              },
+              {
+                "title": "M-DČ — vrsta i datum prijave",
+                "markdown": "- 8 Vrsta dogodka označi šifrom 1 za prijavu. 9 Vzrok odjave ostavi prazno.\n- 10 Datum dogodka je datum početka osiguranja.\n- Za novorođenče upiši datum rođenja.\n- Ako supružnik prelazi sa prethodnog osiguranja i ispunjava uslove, uputstvo navodi prvi dan nakon prestanka prethodnog osiguranja.\n- Ako datum nije jasan, proveri ga sa ZZZS-om.",
+                "type": "actions",
+                "items": [
+                  "8 Vrsta dogodka označi šifrom 1 za prijavu. 9 Vzrok odjave ostavi prazno.",
+                  "10 Datum dogodka je datum početka osiguranja.",
+                  "Za novorođenče upiši datum rođenja.",
+                  "Ako supružnik prelazi sa prethodnog osiguranja i ispunjava uslove, uputstvo navodi prvi dan nakon prestanka prethodnog osiguranja.",
+                  "Ako datum nije jasan, proveri ga sa ZZZS-om."
+                ]
+              },
+              {
+                "title": "11 Podlaga za zavarovanje",
+                "markdown": "- Šifra 077 je uobičajena za člana koji živi u Sloveniji i ispunjava uslove.\n- Za BiH, Crnu Goru, Severnu Makedoniju i Srbiju šifra 098 važi u odgovarajućim slučajevima po sporazumu.\n- Šifra 109 je za odgovarajuće slučajeve u EU, EEP i Švajcarskoj.",
+                "type": "actions",
+                "items": [
+                  "Šifra 077 je uobičajena za člana koji živi u Sloveniji i ispunjava uslove.",
+                  "Za BiH, Crnu Goru, Severnu Makedoniju i Srbiju šifra 098 važi u odgovarajućim slučajevima po sporazumu.",
+                  "Šifra 109 je za odgovarajuće slučajeve u EU, EEP i Švajcarskoj."
+                ]
+              },
+              {
+                "title": "Primeri za Srbiju i Hrvatsku",
+                "markdown": "- Za supružnika iz Srbije koji živi u Sloveniji i ispunjava uslove obično se koristi 077.\n- Za supružnika koji živi u Srbiji proveri uslove za 098.\n- Ako član živi u Hrvatskoj, pitaj ZZZS koju šifru da koristiš. Njihovi izvori se razlikuju.",
+                "type": "actions",
+                "items": [
+                  "Za supružnika iz Srbije koji živi u Sloveniji i ispunjava uslove obično se koristi 077.",
+                  "Za supružnika koji živi u Srbiji proveri uslove za 098.",
+                  "Ako član živi u Hrvatskoj, pitaj ZZZS koju šifru da koristiš. Njihovi izvori se razlikuju."
+                ]
+              },
+              {
+                "title": "12 Sorodstvo / 13 Potrdilo o šolanju do",
+                "markdown": "- 12 Sorodstvo označi šifrom 1 za supružnika ili partnera u obuhvaćenoj kategoriji, odnosno 2 za dete kao užeg člana porodice.\n- Šifra 3 je za roditelja, a 4 za dete kao šireg člana porodice.\n- Za dete sa invaliditetom koristi 5 za užeg ili 6 za šireg člana porodice.\n- Za 098 dozvoljene su samo 1, 2 i 5.\n- 13 Potrdilo o šolanju do ostavi prazno pri redovnoj prijavi deteta prema uputstvu ZZZS-a.\n- Priloži dokaz o školovanju u inostranstvu kada je potreban.",
+                "type": "actions",
+                "items": [
+                  "12 Sorodstvo označi šifrom 1 za supružnika ili partnera u obuhvaćenoj kategoriji, odnosno 2 za dete kao užeg člana porodice.",
+                  "Šifra 3 je za roditelja, a 4 za dete kao šireg člana porodice.",
+                  "Za dete sa invaliditetom koristi 5 za užeg ili 6 za šireg člana porodice.",
+                  "Za 098 dozvoljene su samo 1, 2 i 5.",
+                  "13 Potrdilo o šolanju do ostavi prazno pri redovnoj prijavi deteta prema uputstvu ZZZS-a.",
+                  "Priloži dokaz o školovanju u inostranstvu kada je potreban."
+                ]
+              },
+              {
+                "title": "Stalno prebivališče v tujini",
+                "markdown": "- Za osnov 098 ili 109 popuni Stalno prebivališče v tujini.\n- U 14 Naselje, ulica, hišna številka upiši naselje, ulicu i kućni broj.\n- U 15 Številka in kraj pošte upiši poštanski broj i mesto.\n- U 16 Država upiši trocifrenu šifru države prebivališta.\n- Ako oba člana imaju istu adresu u inostranstvu, upiši je samo kod prvog.",
+                "type": "actions",
+                "items": [
+                  "Za osnov 098 ili 109 popuni Stalno prebivališče v tujini.",
+                  "U 14 Naselje, ulica, hišna številka upiši naselje, ulicu i kućni broj.",
+                  "U 15 Številka in kraj pošte upiši poštanski broj i mesto.",
+                  "U 16 Država upiši trocifrenu šifru države prebivališta.",
+                  "Ako oba člana imaju istu adresu u inostranstvu, upiši je samo kod prvog."
                 ]
               },
               {
                 "title": "Šta popunjavaš na kraju?",
-                "markdown": "- U Opombe možeš dodati potrebno objašnjenje. U Datum izpolnitve prijave upiši datum popunjavanja. Nosilac potpisuje oba dela u Podpis nosilca zavarovanja. Polja Potrditev prejema prijave i Potrditev vpisa v evidenco popunjava ZZZS.\n- Obrazac obuhvata i osiguranje za dugotrajnu negu (zavarovanje za dolgotrajno oskrbo) kad su ispunjeni uslovi. Za već osigurano dete koje navrši 18 godina ZZZS po službenoj dužnosti proverava i uređuje ovaj upis kada su uslovi ispunjeni.",
+                "markdown": "- U Opombe možeš dodati potrebno objašnjenje.\n- U Datum izpolnitve prijave upiši datum popunjavanja.\n- Nosilac potpisuje oba dela u Podpis nosilca zavarovanja.\n- Polja Potrditev prejema prijave i Potrditev vpisa v evidenco popunjava ZZZS.\n- Obrazac obuhvata i osiguranje za dugotrajnu negu (zavarovanje za dolgotrajno oskrbo) kad su ispunjeni uslovi.\n- Za već osigurano dete koje navrši 18 godina ZZZS po službenoj dužnosti proverava i uređuje ovaj upis kada su uslovi ispunjeni.",
                 "type": "actions",
                 "items": [
-                  "U Opombe možeš dodati potrebno objašnjenje. U Datum izpolnitve prijave upiši datum popunjavanja. Nosilac potpisuje oba dela u Podpis nosilca zavarovanja. Polja Potrditev prejema prijave i Potrditev vpisa v evidenco popunjava ZZZS.",
-                  "Obrazac obuhvata i osiguranje za dugotrajnu negu (zavarovanje za dolgotrajno oskrbo) kad su ispunjeni uslovi. Za već osigurano dete koje navrši 18 godina ZZZS po službenoj dužnosti proverava i uređuje ovaj upis kada su uslovi ispunjeni."
+                  "U Opombe možeš dodati potrebno objašnjenje.",
+                  "U Datum izpolnitve prijave upiši datum popunjavanja.",
+                  "Nosilac potpisuje oba dela u Podpis nosilca zavarovanja.",
+                  "Polja Potrditev prejema prijave i Potrditev vpisa v evidenco popunjava ZZZS.",
+                  "Obrazac obuhvata i osiguranje za dugotrajnu negu (zavarovanje za dolgotrajno oskrbo) kad su ispunjeni uslovi.",
+                  "Za već osigurano dete koje navrši 18 godina ZZZS po službenoj dužnosti proverava i uređuje ovaj upis kada su uslovi ispunjeni."
                 ]
               }
             ],
             "en": [
               {
                 "title": "Who fills in the form?",
-                "markdown": "- Download the M-DČ PDF and save it to your computer before filling it in. The insurance holder completes both pages, Prijava (application) and Potrdilo o prijavi (confirmation of enrolment). A single form can cover up to two family members.\n- 1 EMŠO, 2 Priimek and 3 Ime refer to the insurance holder. Enter their Slovenian personal identification number, surname and given name.\n- 4 EMŠO is the family member''s Slovenian personal identification number. For basis 098 or 109, if the family member does not have an EMŠO, enter their date of birth in DDMMYYYY format.\n- Fill in 5 Državljanstvo only if the family member is not a Slovenian citizen. Enter the three-digit country code from the SURS classification or 999 for a stateless person. In 6 Priimek and 7 Ime, enter the family member''s surname and given name.\n- For 8 Vrsta dogodka, enter 1 for registration. Leave 9 Vzrok odjave (reason for deregistration) blank.\n- 10 Datum dogodka is the start date of insurance. For a newborn, enter the date of birth. For an eligible spouse transferring from previous insurance, the instructions give the first day after the previous cover ends. If the date is unclear, check with ZZZS.",
+                "markdown": "- Download the M-DČ PDF and save it to your computer before filling it in.\n- The insurance holder completes both pages, Prijava (application) and Potrdilo o prijavi (confirmation of enrolment).\n- A single form can cover up to two family members.",
                 "type": "actions",
                 "items": [
-                  "Download the M-DČ PDF and save it to your computer before filling it in. The insurance holder completes both pages, Prijava (application) and Potrdilo o prijavi (confirmation of enrolment). A single form can cover up to two family members.",
-                  "1 EMŠO, 2 Priimek and 3 Ime refer to the insurance holder. Enter their Slovenian personal identification number, surname and given name.",
-                  "4 EMŠO is the family member''s Slovenian personal identification number. For basis 098 or 109, if the family member does not have an EMŠO, enter their date of birth in DDMMYYYY format.",
-                  "Fill in 5 Državljanstvo only if the family member is not a Slovenian citizen. Enter the three-digit country code from the SURS classification or 999 for a stateless person. In 6 Priimek and 7 Ime, enter the family member''s surname and given name.",
-                  "For 8 Vrsta dogodka, enter 1 for registration. Leave 9 Vzrok odjave (reason for deregistration) blank.",
-                  "10 Datum dogodka is the start date of insurance. For a newborn, enter the date of birth. For an eligible spouse transferring from previous insurance, the instructions give the first day after the previous cover ends. If the date is unclear, check with ZZZS."
+                  "Download the M-DČ PDF and save it to your computer before filling it in.",
+                  "The insurance holder completes both pages, Prijava (application) and Potrdilo o prijavi (confirmation of enrolment).",
+                  "A single form can cover up to two family members."
                 ]
               },
               {
-                "title": "How do you choose the codes and enter a foreign address?",
-                "markdown": "- 11 Podlaga za zavarovanje. Code 077 usually applies to a family member who lives in Slovenia and meets the conditions. Code 098 applies in eligible cases under the agreements with Bosnia and Herzegovina, Montenegro, North Macedonia and Serbia. Code 109 applies in eligible cases involving the EU, EEA or Switzerland.\n- For example, a spouse from Serbia living in Slovenia who meets the conditions usually enrols on basis 077. For a spouse living in Serbia, check whether they qualify for 098. If the member lives in Croatia, confirm the code with ZZZS, as its sources differ.\n- For 12 Sorodstvo, enter 1 for a spouse or partner in an eligible category or 2 for a child who is an immediate family member. Special codes are 3 for a parent, 4 for a child in the extended family, 5 for a child with a disability in the immediate family and 6 for a child with a disability in the extended family. Only 1, 2 and 5 are allowed under 098.\n- Leave 13 Potrdilo o šolanju do blank for a regular child enrolment, as shown in the ZZZS instructions. Attach the certificate of education abroad when required.\n- For 098 or 109, complete Stalno prebivališče v tujini (permanent residence abroad). For 14 Naselje, ulica, hišna številka, enter the locality, street and house number. For 15 Številka in kraj pošte, enter the postcode and postal town. For 16 Država, enter the three-digit country code. If both members have the same foreign address, enter it for the first member only.",
+                "title": "M-DČ — insurance holder and family member",
+                "markdown": "- 1 EMŠO, 2 Priimek and 3 Ime refer to the insurance holder.\n- Enter their Slovenian personal identification number, surname and given name.\n- 4 EMŠO is the family member''s Slovenian personal identification number.\n- For basis 098 or 109, if the family member does not have an EMŠO, enter their date of birth in DDMMYYYY format.\n- Fill in 5 Državljanstvo only if the family member is not a Slovenian citizen.\n- Enter the three-digit country code from the SURS classification or 999 for a stateless person.\n- In 6 Priimek and 7 Ime, enter the family member''s surname and given name.",
                 "type": "actions",
                 "items": [
-                  "11 Podlaga za zavarovanje. Code 077 usually applies to a family member who lives in Slovenia and meets the conditions. Code 098 applies in eligible cases under the agreements with Bosnia and Herzegovina, Montenegro, North Macedonia and Serbia. Code 109 applies in eligible cases involving the EU, EEA or Switzerland.",
-                  "For example, a spouse from Serbia living in Slovenia who meets the conditions usually enrols on basis 077. For a spouse living in Serbia, check whether they qualify for 098. If the member lives in Croatia, confirm the code with ZZZS, as its sources differ.",
-                  "For 12 Sorodstvo, enter 1 for a spouse or partner in an eligible category or 2 for a child who is an immediate family member. Special codes are 3 for a parent, 4 for a child in the extended family, 5 for a child with a disability in the immediate family and 6 for a child with a disability in the extended family. Only 1, 2 and 5 are allowed under 098.",
-                  "Leave 13 Potrdilo o šolanju do blank for a regular child enrolment, as shown in the ZZZS instructions. Attach the certificate of education abroad when required.",
-                  "For 098 or 109, complete Stalno prebivališče v tujini (permanent residence abroad). For 14 Naselje, ulica, hišna številka, enter the locality, street and house number. For 15 Številka in kraj pošte, enter the postcode and postal town. For 16 Država, enter the three-digit country code. If both members have the same foreign address, enter it for the first member only."
+                  "1 EMŠO, 2 Priimek and 3 Ime refer to the insurance holder.",
+                  "Enter their Slovenian personal identification number, surname and given name.",
+                  "4 EMŠO is the family member''s Slovenian personal identification number.",
+                  "For basis 098 or 109, if the family member does not have an EMŠO, enter their date of birth in DDMMYYYY format.",
+                  "Fill in 5 Državljanstvo only if the family member is not a Slovenian citizen.",
+                  "Enter the three-digit country code from the SURS classification or 999 for a stateless person.",
+                  "In 6 Priimek and 7 Ime, enter the family member''s surname and given name."
+                ]
+              },
+              {
+                "title": "M-DČ — type and date of registration",
+                "markdown": "- For 8 Vrsta dogodka, enter 1 for registration. Leave 9 Vzrok odjave (reason for deregistration) blank.\n- 10 Datum dogodka is the start date of insurance.\n- For a newborn, enter the date of birth.\n- For an eligible spouse transferring from previous insurance, the instructions give the first day after the previous cover ends.\n- If the date is unclear, check with ZZZS.",
+                "type": "actions",
+                "items": [
+                  "For 8 Vrsta dogodka, enter 1 for registration. Leave 9 Vzrok odjave (reason for deregistration) blank.",
+                  "10 Datum dogodka is the start date of insurance.",
+                  "For a newborn, enter the date of birth.",
+                  "For an eligible spouse transferring from previous insurance, the instructions give the first day after the previous cover ends.",
+                  "If the date is unclear, check with ZZZS."
+                ]
+              },
+              {
+                "title": "11 Podlaga za zavarovanje",
+                "markdown": "- Code 077 usually applies to a family member who lives in Slovenia and meets the conditions.\n- Code 098 applies in eligible cases under the agreements with Bosnia and Herzegovina, Montenegro, North Macedonia and Serbia.\n- Code 109 applies in eligible cases involving the EU, EEA or Switzerland.",
+                "type": "actions",
+                "items": [
+                  "Code 077 usually applies to a family member who lives in Slovenia and meets the conditions.",
+                  "Code 098 applies in eligible cases under the agreements with Bosnia and Herzegovina, Montenegro, North Macedonia and Serbia.",
+                  "Code 109 applies in eligible cases involving the EU, EEA or Switzerland."
+                ]
+              },
+              {
+                "title": "Examples for Serbia and Croatia",
+                "markdown": "- Code 077 usually applies to a spouse from Serbia who lives in Slovenia and meets the requirements.\n- For a spouse living in Serbia, check the conditions for code 098.\n- If the family member lives in Croatia, ask ZZZS which code to use. Its guidance differs between sources.",
+                "type": "actions",
+                "items": [
+                  "Code 077 usually applies to a spouse from Serbia who lives in Slovenia and meets the requirements.",
+                  "For a spouse living in Serbia, check the conditions for code 098.",
+                  "If the family member lives in Croatia, ask ZZZS which code to use. Its guidance differs between sources."
+                ]
+              },
+              {
+                "title": "12 Sorodstvo / 13 Potrdilo o šolanju do",
+                "markdown": "- For 12 Sorodstvo, enter 1 for a spouse or partner in an eligible category or 2 for a child who is an immediate family member.\n- Code 3 is for a parent and 4 for a child in the wider family category.\n- For a child with a disability, use 5 for immediate family or 6 for wider family.\n- Only 1, 2 and 5 are allowed under 098.\n- Leave 13 Potrdilo o šolanju do blank for a regular child enrolment, as shown in the ZZZS instructions.\n- Attach the certificate of education abroad when required.",
+                "type": "actions",
+                "items": [
+                  "For 12 Sorodstvo, enter 1 for a spouse or partner in an eligible category or 2 for a child who is an immediate family member.",
+                  "Code 3 is for a parent and 4 for a child in the wider family category.",
+                  "For a child with a disability, use 5 for immediate family or 6 for wider family.",
+                  "Only 1, 2 and 5 are allowed under 098.",
+                  "Leave 13 Potrdilo o šolanju do blank for a regular child enrolment, as shown in the ZZZS instructions.",
+                  "Attach the certificate of education abroad when required."
+                ]
+              },
+              {
+                "title": "Stalno prebivališče v tujini",
+                "markdown": "- For code 098 or 109, complete Stalno prebivališče v tujini.\n- In 14 Naselje, ulica, hišna številka, enter the locality, street and house number.\n- In 15 Številka in kraj pošte, enter the postcode and town.\n- In 16 Država, enter the three-digit code of the country of residence.\n- If both family members have the same address abroad, enter it only for the first.",
+                "type": "actions",
+                "items": [
+                  "For code 098 or 109, complete Stalno prebivališče v tujini.",
+                  "In 14 Naselje, ulica, hišna številka, enter the locality, street and house number.",
+                  "In 15 Številka in kraj pošte, enter the postcode and town.",
+                  "In 16 Država, enter the three-digit code of the country of residence.",
+                  "If both family members have the same address abroad, enter it only for the first."
                 ]
               },
               {
                 "title": "What do you fill in at the end?",
-                "markdown": "- Use Opombe for additional information. Enter the date you filled out the form in Datum izpolnitve prijave. The insurance holder signs both parts in Podpis nosilca zavarovanja. ZZZS completes Potrditev prejema prijave and Potrditev vpisa v evidenco.\n- The form also covers long-term care insurance (zavarovanje za dolgotrajno oskrbo) when the conditions are met. When an already insured child turns 18, ZZZS checks eligibility and enrols them on its own initiative if they qualify.",
+                "markdown": "- Use Opombe for additional information.\n- Enter the date you filled out the form in Datum izpolnitve prijave.\n- The insurance holder signs both parts in Podpis nosilca zavarovanja.\n- ZZZS completes Potrditev prejema prijave and Potrditev vpisa v evidenco.\n- The form also covers long-term care insurance (zavarovanje za dolgotrajno oskrbo) when the conditions are met.\n- When an already insured child turns 18, ZZZS checks eligibility and enrols them on its own initiative if they qualify.",
                 "type": "actions",
                 "items": [
-                  "Use Opombe for additional information. Enter the date you filled out the form in Datum izpolnitve prijave. The insurance holder signs both parts in Podpis nosilca zavarovanja. ZZZS completes Potrditev prejema prijave and Potrditev vpisa v evidenco.",
-                  "The form also covers long-term care insurance (zavarovanje za dolgotrajno oskrbo) when the conditions are met. When an already insured child turns 18, ZZZS checks eligibility and enrols them on its own initiative if they qualify."
+                  "Use Opombe for additional information.",
+                  "Enter the date you filled out the form in Datum izpolnitve prijave.",
+                  "The insurance holder signs both parts in Podpis nosilca zavarovanja.",
+                  "ZZZS completes Potrditev prejema prijave and Potrditev vpisa v evidenco.",
+                  "The form also covers long-term care insurance (zavarovanje za dolgotrajno oskrbo) when the conditions are met.",
+                  "When an already insured child turns 18, ZZZS checks eligibility and enrols them on its own initiative if they qualify."
                 ]
               }
             ],
             "sl": [
               {
                 "title": "Kdo izpolni obrazec?",
-                "markdown": "- Prenesi PDF M-DČ in ga pred izpolnjevanjem shrani na računalnik. Nosilec izpolni obe strani, Prijava in Potrdilo o prijavi. Na enem obrazcu lahko prijaviš največ dva družinska člana.\n- 1 EMŠO, 2 Priimek in 3 Ime se nanašajo na nosilca zavarovanja. Vpiši njegov EMŠO, priimek in ime.\n- 4 EMŠO je enotna matična številka družinskega člana. Pri podlagi 098 ali 109 vpiši datum rojstva v obliki DDMMLLLL, če članu EMŠO še ni dodeljen.\n- 5 Državljanstvo izpolni samo, če član ni slovenski državljan. Vpiši trimestno šifro države iz šifranta SURS ali 999 za osebo brez državljanstva. V 6 Priimek in 7 Ime vpiši priimek in ime člana.\n- Pri 8 Vrsta dogodka vpiši šifro 1 za prijavo. Rubriko 9 Vzrok odjave pusti prazno.\n- 10 Datum dogodka je datum začetka zavarovanja. Za novorojenčka vpiši datum rojstva. Če zakonec izpolnjuje pogoje in prehaja iz prejšnjega zavarovanja, navodilo določa prvi dan po prenehanju prejšnjega zavarovanja. Če datum ni jasen, ga preveri pri ZZZS.",
+                "markdown": "- Prenesi PDF M-DČ in ga pred izpolnjevanjem shrani na računalnik.\n- Nosilec izpolni obe strani, Prijava in Potrdilo o prijavi.\n- Na enem obrazcu lahko prijaviš največ dva družinska člana.",
                 "type": "actions",
                 "items": [
-                  "Prenesi PDF M-DČ in ga pred izpolnjevanjem shrani na računalnik. Nosilec izpolni obe strani, Prijava in Potrdilo o prijavi. Na enem obrazcu lahko prijaviš največ dva družinska člana.",
-                  "1 EMŠO, 2 Priimek in 3 Ime se nanašajo na nosilca zavarovanja. Vpiši njegov EMŠO, priimek in ime.",
-                  "4 EMŠO je enotna matična številka družinskega člana. Pri podlagi 098 ali 109 vpiši datum rojstva v obliki DDMMLLLL, če članu EMŠO še ni dodeljen.",
-                  "5 Državljanstvo izpolni samo, če član ni slovenski državljan. Vpiši trimestno šifro države iz šifranta SURS ali 999 za osebo brez državljanstva. V 6 Priimek in 7 Ime vpiši priimek in ime člana.",
-                  "Pri 8 Vrsta dogodka vpiši šifro 1 za prijavo. Rubriko 9 Vzrok odjave pusti prazno.",
-                  "10 Datum dogodka je datum začetka zavarovanja. Za novorojenčka vpiši datum rojstva. Če zakonec izpolnjuje pogoje in prehaja iz prejšnjega zavarovanja, navodilo določa prvi dan po prenehanju prejšnjega zavarovanja. Če datum ni jasen, ga preveri pri ZZZS."
+                  "Prenesi PDF M-DČ in ga pred izpolnjevanjem shrani na računalnik.",
+                  "Nosilec izpolni obe strani, Prijava in Potrdilo o prijavi.",
+                  "Na enem obrazcu lahko prijaviš največ dva družinska člana."
                 ]
               },
               {
-                "title": "Kako izbereš šifre in kdaj vpišeš naslov v tujini?",
-                "markdown": "- 11 Podlaga za zavarovanje. Šifra 077 se običajno uporablja za člana, ki živi v Sloveniji in izpolnjuje pogoje. Za BiH, Črno goro, Severno Makedonijo in Srbijo se šifra 098 uporablja v ustreznih primerih po sporazumu. Šifra 109 velja za ustrezne primere v EU, EGP in Švici.\n- Primer. Zakonec iz Srbije, ki živi v Sloveniji in izpolnjuje pogoje, se običajno prijavi po podlagi 077. Za zakonca, ki živi v Srbiji, preveri pogoje za 098. Če član živi na Hrvaškem, šifro preveri pri ZZZS, saj se njihovi viri razlikujejo.\n- Pri 12 Sorodstvo vpiši 1 za zakonca ali partnerja v ustrezni kategoriji oziroma 2 za otroka kot ožjega družinskega člana. Posebne šifre so 3 za starša, 4 za otroka kot širšega člana, 5 za otroka z invalidnostjo kot ožjega in 6 za otroka z invalidnostjo kot širšega člana. Pri 098 so dovoljene samo 1, 2 in 5.\n- Rubriko 13 Potrdilo o šolanju do pri običajni prijavi otroka po navodilu ZZZS pusti prazno. Po potrebi priloži potrdilo o šolanju v tujini.\n- Za 098 ali 109 izpolni Stalno prebivališče v tujini. V 14 Naselje, ulica, hišna številka vpiši naselje, ulico in hišno številko. V 15 Številka in kraj pošte vpiši poštno številko in kraj, v 16 Država pa trimestno šifro države prebivališča. Če imata oba člana isti naslov v tujini, zadostuje vpis pri prvem.",
+                "title": "M-DČ — podatki o nosilcu in članu",
+                "markdown": "- 1 EMŠO, 2 Priimek in 3 Ime se nanašajo na nosilca zavarovanja.\n- Vpiši njegov EMŠO, priimek in ime.\n- 4 EMŠO je enotna matična številka družinskega člana.\n- Pri podlagi 098 ali 109 vpiši datum rojstva v obliki DDMMLLLL, če članu EMŠO še ni dodeljen.\n- 5 Državljanstvo izpolni samo, če član ni slovenski državljan.\n- Vpiši trimestno šifro države iz šifranta SURS ali 999 za osebo brez državljanstva.\n- V 6 Priimek in 7 Ime vpiši priimek in ime člana.",
                 "type": "actions",
                 "items": [
-                  "11 Podlaga za zavarovanje. Šifra 077 se običajno uporablja za člana, ki živi v Sloveniji in izpolnjuje pogoje. Za BiH, Črno goro, Severno Makedonijo in Srbijo se šifra 098 uporablja v ustreznih primerih po sporazumu. Šifra 109 velja za ustrezne primere v EU, EGP in Švici.",
-                  "Primer. Zakonec iz Srbije, ki živi v Sloveniji in izpolnjuje pogoje, se običajno prijavi po podlagi 077. Za zakonca, ki živi v Srbiji, preveri pogoje za 098. Če član živi na Hrvaškem, šifro preveri pri ZZZS, saj se njihovi viri razlikujejo.",
-                  "Pri 12 Sorodstvo vpiši 1 za zakonca ali partnerja v ustrezni kategoriji oziroma 2 za otroka kot ožjega družinskega člana. Posebne šifre so 3 za starša, 4 za otroka kot širšega člana, 5 za otroka z invalidnostjo kot ožjega in 6 za otroka z invalidnostjo kot širšega člana. Pri 098 so dovoljene samo 1, 2 in 5.",
-                  "Rubriko 13 Potrdilo o šolanju do pri običajni prijavi otroka po navodilu ZZZS pusti prazno. Po potrebi priloži potrdilo o šolanju v tujini.",
-                  "Za 098 ali 109 izpolni Stalno prebivališče v tujini. V 14 Naselje, ulica, hišna številka vpiši naselje, ulico in hišno številko. V 15 Številka in kraj pošte vpiši poštno številko in kraj, v 16 Država pa trimestno šifro države prebivališča. Če imata oba člana isti naslov v tujini, zadostuje vpis pri prvem."
+                  "1 EMŠO, 2 Priimek in 3 Ime se nanašajo na nosilca zavarovanja.",
+                  "Vpiši njegov EMŠO, priimek in ime.",
+                  "4 EMŠO je enotna matična številka družinskega člana.",
+                  "Pri podlagi 098 ali 109 vpiši datum rojstva v obliki DDMMLLLL, če članu EMŠO še ni dodeljen.",
+                  "5 Državljanstvo izpolni samo, če član ni slovenski državljan.",
+                  "Vpiši trimestno šifro države iz šifranta SURS ali 999 za osebo brez državljanstva.",
+                  "V 6 Priimek in 7 Ime vpiši priimek in ime člana."
+                ]
+              },
+              {
+                "title": "M-DČ — vrsta in datum prijave",
+                "markdown": "- Pri 8 Vrsta dogodka vpiši šifro 1 za prijavo. Rubriko 9 Vzrok odjave pusti prazno.\n- 10 Datum dogodka je datum začetka zavarovanja.\n- Za novorojenčka vpiši datum rojstva.\n- Če zakonec izpolnjuje pogoje in prehaja iz prejšnjega zavarovanja, navodilo določa prvi dan po prenehanju prejšnjega zavarovanja.\n- Če datum ni jasen, ga preveri pri ZZZS.",
+                "type": "actions",
+                "items": [
+                  "Pri 8 Vrsta dogodka vpiši šifro 1 za prijavo. Rubriko 9 Vzrok odjave pusti prazno.",
+                  "10 Datum dogodka je datum začetka zavarovanja.",
+                  "Za novorojenčka vpiši datum rojstva.",
+                  "Če zakonec izpolnjuje pogoje in prehaja iz prejšnjega zavarovanja, navodilo določa prvi dan po prenehanju prejšnjega zavarovanja.",
+                  "Če datum ni jasen, ga preveri pri ZZZS."
+                ]
+              },
+              {
+                "title": "11 Podlaga za zavarovanje",
+                "markdown": "- Šifra 077 se običajno uporablja za člana, ki živi v Sloveniji in izpolnjuje pogoje.\n- Za BiH, Črno goro, Severno Makedonijo in Srbijo se šifra 098 uporablja v ustreznih primerih po sporazumu.\n- Šifra 109 velja za ustrezne primere v EU, EGP in Švici.",
+                "type": "actions",
+                "items": [
+                  "Šifra 077 se običajno uporablja za člana, ki živi v Sloveniji in izpolnjuje pogoje.",
+                  "Za BiH, Črno goro, Severno Makedonijo in Srbijo se šifra 098 uporablja v ustreznih primerih po sporazumu.",
+                  "Šifra 109 velja za ustrezne primere v EU, EGP in Švici."
+                ]
+              },
+              {
+                "title": "Primeri za Srbijo in Hrvaško",
+                "markdown": "- Za zakonca iz Srbije, ki živi v Sloveniji in izpolnjuje pogoje, se praviloma uporabi 077.\n- Za zakonca, ki živi v Srbiji, preveri pogoje za 098.\n- Če član živi na Hrvaškem, pri ZZZS preveri, katero šifro uporabiš. Njihovi viri se razlikujejo.",
+                "type": "actions",
+                "items": [
+                  "Za zakonca iz Srbije, ki živi v Sloveniji in izpolnjuje pogoje, se praviloma uporabi 077.",
+                  "Za zakonca, ki živi v Srbiji, preveri pogoje za 098.",
+                  "Če član živi na Hrvaškem, pri ZZZS preveri, katero šifro uporabiš. Njihovi viri se razlikujejo."
+                ]
+              },
+              {
+                "title": "12 Sorodstvo / 13 Potrdilo o šolanju do",
+                "markdown": "- Pri 12 Sorodstvo vpiši 1 za zakonca ali partnerja v ustrezni kategoriji oziroma 2 za otroka kot ožjega družinskega člana.\n- Šifra 3 je za starša, 4 pa za otroka kot širšega družinskega člana.\n- Za otroka z invalidnostjo uporabi 5 za ožjega ali 6 za širšega družinskega člana.\n- Pri 098 so dovoljene samo 1, 2 in 5.\n- Rubriko 13 Potrdilo o šolanju do pri običajni prijavi otroka po navodilu ZZZS pusti prazno.\n- Po potrebi priloži potrdilo o šolanju v tujini.",
+                "type": "actions",
+                "items": [
+                  "Pri 12 Sorodstvo vpiši 1 za zakonca ali partnerja v ustrezni kategoriji oziroma 2 za otroka kot ožjega družinskega člana.",
+                  "Šifra 3 je za starša, 4 pa za otroka kot širšega družinskega člana.",
+                  "Za otroka z invalidnostjo uporabi 5 za ožjega ali 6 za širšega družinskega člana.",
+                  "Pri 098 so dovoljene samo 1, 2 in 5.",
+                  "Rubriko 13 Potrdilo o šolanju do pri običajni prijavi otroka po navodilu ZZZS pusti prazno.",
+                  "Po potrebi priloži potrdilo o šolanju v tujini."
+                ]
+              },
+              {
+                "title": "Stalno prebivališče v tujini",
+                "markdown": "- Za podlago 098 ali 109 izpolni Stalno prebivališče v tujini.\n- V 14 Naselje, ulica, hišna številka vpiši naselje, ulico in hišno številko.\n- V 15 Številka in kraj pošte vpiši poštno številko in kraj.\n- V 16 Država vpiši trimestno šifro države prebivališča.\n- Če imata oba člana isti naslov v tujini, ga vpiši samo pri prvem.",
+                "type": "actions",
+                "items": [
+                  "Za podlago 098 ali 109 izpolni Stalno prebivališče v tujini.",
+                  "V 14 Naselje, ulica, hišna številka vpiši naselje, ulico in hišno številko.",
+                  "V 15 Številka in kraj pošte vpiši poštno številko in kraj.",
+                  "V 16 Država vpiši trimestno šifro države prebivališča.",
+                  "Če imata oba člana isti naslov v tujini, ga vpiši samo pri prvem."
                 ]
               },
               {
                 "title": "Kaj izpolniš na koncu?",
-                "markdown": "- V Opombe lahko dodaš pojasnilo. V Datum izpolnitve prijave vpiši datum izpolnitve. Nosilec oba dela podpiše v polju Podpis nosilca zavarovanja. Polji Potrditev prejema prijave in Potrditev vpisa v evidenco izpolni ZZZS.\n- Obrazec vključuje tudi zavarovanje za dolgotrajno oskrbo, kadar so izpolnjeni pogoji. Pri že zavarovanem otroku, ki dopolni 18 let, ZZZS po uradni dolžnosti preveri pogoje in uredi vpis, če so izpolnjeni.",
+                "markdown": "- V Opombe lahko dodaš pojasnilo.\n- V Datum izpolnitve prijave vpiši datum izpolnitve.\n- Nosilec oba dela podpiše v polju Podpis nosilca zavarovanja.\n- Polji Potrditev prejema prijave in Potrditev vpisa v evidenco izpolni ZZZS.\n- Obrazec vključuje tudi zavarovanje za dolgotrajno oskrbo, kadar so izpolnjeni pogoji.\n- Pri že zavarovanem otroku, ki dopolni 18 let, ZZZS po uradni dolžnosti preveri pogoje in uredi vpis, če so izpolnjeni.",
                 "type": "actions",
                 "items": [
-                  "V Opombe lahko dodaš pojasnilo. V Datum izpolnitve prijave vpiši datum izpolnitve. Nosilec oba dela podpiše v polju Podpis nosilca zavarovanja. Polji Potrditev prejema prijave in Potrditev vpisa v evidenco izpolni ZZZS.",
-                  "Obrazec vključuje tudi zavarovanje za dolgotrajno oskrbo, kadar so izpolnjeni pogoji. Pri že zavarovanem otroku, ki dopolni 18 let, ZZZS po uradni dolžnosti preveri pogoje in uredi vpis, če so izpolnjeni."
+                  "V Opombe lahko dodaš pojasnilo.",
+                  "V Datum izpolnitve prijave vpiši datum izpolnitve.",
+                  "Nosilec oba dela podpiše v polju Podpis nosilca zavarovanja.",
+                  "Polji Potrditev prejema prijave in Potrditev vpisa v evidenco izpolni ZZZS.",
+                  "Obrazec vključuje tudi zavarovanje za dolgotrajno oskrbo, kadar so izpolnjeni pogoji.",
+                  "Pri že zavarovanem otroku, ki dopolni 18 let, ZZZS po uradni dolžnosti preveri pogoje in uredi vpis, če so izpolnjeni."
                 ]
               }
             ]
           }
         },
-        "en": "## Who fills in the form?\n\n- Download the M-DČ PDF and save it to your computer before filling it in. The insurance holder completes both pages, Prijava (application) and Potrdilo o prijavi (confirmation of enrolment). A single form can cover up to two family members.\n- 1 EMŠO, 2 Priimek and 3 Ime refer to the insurance holder. Enter their Slovenian personal identification number, surname and given name.\n- 4 EMŠO is the family member''s Slovenian personal identification number. For basis 098 or 109, if the family member does not have an EMŠO, enter their date of birth in DDMMYYYY format.\n- Fill in 5 Državljanstvo only if the family member is not a Slovenian citizen. Enter the three-digit country code from the SURS classification or 999 for a stateless person. In 6 Priimek and 7 Ime, enter the family member''s surname and given name.\n- For 8 Vrsta dogodka, enter 1 for registration. Leave 9 Vzrok odjave (reason for deregistration) blank.\n- 10 Datum dogodka is the start date of insurance. For a newborn, enter the date of birth. For an eligible spouse transferring from previous insurance, the instructions give the first day after the previous cover ends. If the date is unclear, check with ZZZS.\n\n## How do you choose the codes and enter a foreign address?\n\n- 11 Podlaga za zavarovanje. Code 077 usually applies to a family member who lives in Slovenia and meets the conditions. Code 098 applies in eligible cases under the agreements with Bosnia and Herzegovina, Montenegro, North Macedonia and Serbia. Code 109 applies in eligible cases involving the EU, EEA or Switzerland.\n- For example, a spouse from Serbia living in Slovenia who meets the conditions usually enrols on basis 077. For a spouse living in Serbia, check whether they qualify for 098. If the member lives in Croatia, confirm the code with ZZZS, as its sources differ.\n- For 12 Sorodstvo, enter 1 for a spouse or partner in an eligible category or 2 for a child who is an immediate family member. Special codes are 3 for a parent, 4 for a child in the extended family, 5 for a child with a disability in the immediate family and 6 for a child with a disability in the extended family. Only 1, 2 and 5 are allowed under 098.\n- Leave 13 Potrdilo o šolanju do blank for a regular child enrolment, as shown in the ZZZS instructions. Attach the certificate of education abroad when required.\n- For 098 or 109, complete Stalno prebivališče v tujini (permanent residence abroad). For 14 Naselje, ulica, hišna številka, enter the locality, street and house number. For 15 Številka in kraj pošte, enter the postcode and postal town. For 16 Država, enter the three-digit country code. If both members have the same foreign address, enter it for the first member only.\n\n## What do you fill in at the end?\n\n- Use Opombe for additional information. Enter the date you filled out the form in Datum izpolnitve prijave. The insurance holder signs both parts in Podpis nosilca zavarovanja. ZZZS completes Potrditev prejema prijave and Potrditev vpisa v evidenco.\n- The form also covers long-term care insurance (zavarovanje za dolgotrajno oskrbo) when the conditions are met. When an already insured child turns 18, ZZZS checks eligibility and enrols them on its own initiative if they qualify.",
-        "sl": "## Kdo izpolni obrazec?\n\n- Prenesi PDF M-DČ in ga pred izpolnjevanjem shrani na računalnik. Nosilec izpolni obe strani, Prijava in Potrdilo o prijavi. Na enem obrazcu lahko prijaviš največ dva družinska člana.\n- 1 EMŠO, 2 Priimek in 3 Ime se nanašajo na nosilca zavarovanja. Vpiši njegov EMŠO, priimek in ime.\n- 4 EMŠO je enotna matična številka družinskega člana. Pri podlagi 098 ali 109 vpiši datum rojstva v obliki DDMMLLLL, če članu EMŠO še ni dodeljen.\n- 5 Državljanstvo izpolni samo, če član ni slovenski državljan. Vpiši trimestno šifro države iz šifranta SURS ali 999 za osebo brez državljanstva. V 6 Priimek in 7 Ime vpiši priimek in ime člana.\n- Pri 8 Vrsta dogodka vpiši šifro 1 za prijavo. Rubriko 9 Vzrok odjave pusti prazno.\n- 10 Datum dogodka je datum začetka zavarovanja. Za novorojenčka vpiši datum rojstva. Če zakonec izpolnjuje pogoje in prehaja iz prejšnjega zavarovanja, navodilo določa prvi dan po prenehanju prejšnjega zavarovanja. Če datum ni jasen, ga preveri pri ZZZS.\n\n## Kako izbereš šifre in kdaj vpišeš naslov v tujini?\n\n- 11 Podlaga za zavarovanje. Šifra 077 se običajno uporablja za člana, ki živi v Sloveniji in izpolnjuje pogoje. Za BiH, Črno goro, Severno Makedonijo in Srbijo se šifra 098 uporablja v ustreznih primerih po sporazumu. Šifra 109 velja za ustrezne primere v EU, EGP in Švici.\n- Primer. Zakonec iz Srbije, ki živi v Sloveniji in izpolnjuje pogoje, se običajno prijavi po podlagi 077. Za zakonca, ki živi v Srbiji, preveri pogoje za 098. Če član živi na Hrvaškem, šifro preveri pri ZZZS, saj se njihovi viri razlikujejo.\n- Pri 12 Sorodstvo vpiši 1 za zakonca ali partnerja v ustrezni kategoriji oziroma 2 za otroka kot ožjega družinskega člana. Posebne šifre so 3 za starša, 4 za otroka kot širšega člana, 5 za otroka z invalidnostjo kot ožjega in 6 za otroka z invalidnostjo kot širšega člana. Pri 098 so dovoljene samo 1, 2 in 5.\n- Rubriko 13 Potrdilo o šolanju do pri običajni prijavi otroka po navodilu ZZZS pusti prazno. Po potrebi priloži potrdilo o šolanju v tujini.\n- Za 098 ali 109 izpolni Stalno prebivališče v tujini. V 14 Naselje, ulica, hišna številka vpiši naselje, ulico in hišno številko. V 15 Številka in kraj pošte vpiši poštno številko in kraj, v 16 Država pa trimestno šifro države prebivališča. Če imata oba člana isti naslov v tujini, zadostuje vpis pri prvem.\n\n## Kaj izpolniš na koncu?\n\n- V Opombe lahko dodaš pojasnilo. V Datum izpolnitve prijave vpiši datum izpolnitve. Nosilec oba dela podpiše v polju Podpis nosilca zavarovanja. Polji Potrditev prejema prijave in Potrditev vpisa v evidenco izpolni ZZZS.\n- Obrazec vključuje tudi zavarovanje za dolgotrajno oskrbo, kadar so izpolnjeni pogoji. Pri že zavarovanem otroku, ki dopolni 18 let, ZZZS po uradni dolžnosti preveri pogoje in uredi vpis, če so izpolnjeni."
+        "en": "## Who fills in the form?\n\n- Download the M-DČ PDF and save it to your computer before filling it in.\n- The insurance holder completes both pages, Prijava (application) and Potrdilo o prijavi (confirmation of enrolment).\n- A single form can cover up to two family members.\n\n## M-DČ — insurance holder and family member\n\n- 1 EMŠO, 2 Priimek and 3 Ime refer to the insurance holder.\n- Enter their Slovenian personal identification number, surname and given name.\n- 4 EMŠO is the family member''s Slovenian personal identification number.\n- For basis 098 or 109, if the family member does not have an EMŠO, enter their date of birth in DDMMYYYY format.\n- Fill in 5 Državljanstvo only if the family member is not a Slovenian citizen.\n- Enter the three-digit country code from the SURS classification or 999 for a stateless person.\n- In 6 Priimek and 7 Ime, enter the family member''s surname and given name.\n\n## M-DČ — type and date of registration\n\n- For 8 Vrsta dogodka, enter 1 for registration. Leave 9 Vzrok odjave (reason for deregistration) blank.\n- 10 Datum dogodka is the start date of insurance.\n- For a newborn, enter the date of birth.\n- For an eligible spouse transferring from previous insurance, the instructions give the first day after the previous cover ends.\n- If the date is unclear, check with ZZZS.\n\n## 11 Podlaga za zavarovanje\n\n- Code 077 usually applies to a family member who lives in Slovenia and meets the conditions.\n- Code 098 applies in eligible cases under the agreements with Bosnia and Herzegovina, Montenegro, North Macedonia and Serbia.\n- Code 109 applies in eligible cases involving the EU, EEA or Switzerland.\n\n## Examples for Serbia and Croatia\n\n- Code 077 usually applies to a spouse from Serbia who lives in Slovenia and meets the requirements.\n- For a spouse living in Serbia, check the conditions for code 098.\n- If the family member lives in Croatia, ask ZZZS which code to use. Its guidance differs between sources.\n\n## 12 Sorodstvo / 13 Potrdilo o šolanju do\n\n- For 12 Sorodstvo, enter 1 for a spouse or partner in an eligible category or 2 for a child who is an immediate family member.\n- Code 3 is for a parent and 4 for a child in the wider family category.\n- For a child with a disability, use 5 for immediate family or 6 for wider family.\n- Only 1, 2 and 5 are allowed under 098.\n- Leave 13 Potrdilo o šolanju do blank for a regular child enrolment, as shown in the ZZZS instructions.\n- Attach the certificate of education abroad when required.\n\n## Stalno prebivališče v tujini\n\n- For code 098 or 109, complete Stalno prebivališče v tujini.\n- In 14 Naselje, ulica, hišna številka, enter the locality, street and house number.\n- In 15 Številka in kraj pošte, enter the postcode and town.\n- In 16 Država, enter the three-digit code of the country of residence.\n- If both family members have the same address abroad, enter it only for the first.\n\n## What do you fill in at the end?\n\n- Use Opombe for additional information.\n- Enter the date you filled out the form in Datum izpolnitve prijave.\n- The insurance holder signs both parts in Podpis nosilca zavarovanja.\n- ZZZS completes Potrditev prejema prijave and Potrditev vpisa v evidenco.\n- The form also covers long-term care insurance (zavarovanje za dolgotrajno oskrbo) when the conditions are met.\n- When an already insured child turns 18, ZZZS checks eligibility and enrols them on its own initiative if they qualify.",
+        "sl": "## Kdo izpolni obrazec?\n\n- Prenesi PDF M-DČ in ga pred izpolnjevanjem shrani na računalnik.\n- Nosilec izpolni obe strani, Prijava in Potrdilo o prijavi.\n- Na enem obrazcu lahko prijaviš največ dva družinska člana.\n\n## M-DČ — podatki o nosilcu in članu\n\n- 1 EMŠO, 2 Priimek in 3 Ime se nanašajo na nosilca zavarovanja.\n- Vpiši njegov EMŠO, priimek in ime.\n- 4 EMŠO je enotna matična številka družinskega člana.\n- Pri podlagi 098 ali 109 vpiši datum rojstva v obliki DDMMLLLL, če članu EMŠO še ni dodeljen.\n- 5 Državljanstvo izpolni samo, če član ni slovenski državljan.\n- Vpiši trimestno šifro države iz šifranta SURS ali 999 za osebo brez državljanstva.\n- V 6 Priimek in 7 Ime vpiši priimek in ime člana.\n\n## M-DČ — vrsta in datum prijave\n\n- Pri 8 Vrsta dogodka vpiši šifro 1 za prijavo. Rubriko 9 Vzrok odjave pusti prazno.\n- 10 Datum dogodka je datum začetka zavarovanja.\n- Za novorojenčka vpiši datum rojstva.\n- Če zakonec izpolnjuje pogoje in prehaja iz prejšnjega zavarovanja, navodilo določa prvi dan po prenehanju prejšnjega zavarovanja.\n- Če datum ni jasen, ga preveri pri ZZZS.\n\n## 11 Podlaga za zavarovanje\n\n- Šifra 077 se običajno uporablja za člana, ki živi v Sloveniji in izpolnjuje pogoje.\n- Za BiH, Črno goro, Severno Makedonijo in Srbijo se šifra 098 uporablja v ustreznih primerih po sporazumu.\n- Šifra 109 velja za ustrezne primere v EU, EGP in Švici.\n\n## Primeri za Srbijo in Hrvaško\n\n- Za zakonca iz Srbije, ki živi v Sloveniji in izpolnjuje pogoje, se praviloma uporabi 077.\n- Za zakonca, ki živi v Srbiji, preveri pogoje za 098.\n- Če član živi na Hrvaškem, pri ZZZS preveri, katero šifro uporabiš. Njihovi viri se razlikujejo.\n\n## 12 Sorodstvo / 13 Potrdilo o šolanju do\n\n- Pri 12 Sorodstvo vpiši 1 za zakonca ali partnerja v ustrezni kategoriji oziroma 2 za otroka kot ožjega družinskega člana.\n- Šifra 3 je za starša, 4 pa za otroka kot širšega družinskega člana.\n- Za otroka z invalidnostjo uporabi 5 za ožjega ali 6 za širšega družinskega člana.\n- Pri 098 so dovoljene samo 1, 2 in 5.\n- Rubriko 13 Potrdilo o šolanju do pri običajni prijavi otroka po navodilu ZZZS pusti prazno.\n- Po potrebi priloži potrdilo o šolanju v tujini.\n\n## Stalno prebivališče v tujini\n\n- Za podlago 098 ali 109 izpolni Stalno prebivališče v tujini.\n- V 14 Naselje, ulica, hišna številka vpiši naselje, ulico in hišno številko.\n- V 15 Številka in kraj pošte vpiši poštno številko in kraj.\n- V 16 Država vpiši trimestno šifro države prebivališča.\n- Če imata oba člana isti naslov v tujini, ga vpiši samo pri prvem.\n\n## Kaj izpolniš na koncu?\n\n- V Opombe lahko dodaš pojasnilo.\n- V Datum izpolnitve prijave vpiši datum izpolnitve.\n- Nosilec oba dela podpiše v polju Podpis nosilca zavarovanja.\n- Polji Potrditev prejema prijave in Potrditev vpisa v evidenco izpolni ZZZS.\n- Obrazec vključuje tudi zavarovanje za dolgotrajno oskrbo, kadar so izpolnjeni pogoji.\n- Pri že zavarovanem otroku, ki dopolni 18 let, ZZZS po uradni dolžnosti preveri pogoje in uredi vpis, če so izpolnjeni."
       },
       "ciljna_skupina": "ALL"
     },
@@ -5578,7 +6187,7 @@ declare
         "sl": "Oddaj prijavo ZZZS"
       },
       "opis": {
-        "sr": "## Kada da predaš prijavu?\n\n- Predaj prijavu u roku od osam dana od nastanka uslova za osiguranje. Novorođenče prijavi što pre, najkasnije do navršenih 60 dana života.\n\n## Kako da predaš prijavu?\n\n- Podnesi oba dela M-DČ i primenljive priloge lično ili poštom regionalnoj jedinici (območna enota) ili ispostavi ZZZS-a. Na papiru nosilac svojeručno potpisuje oba dela. Član porodice potpisuje svoju izjavu, a izjavu o vanbračnoj zajednici potpisuju oba partnera.\n- Za predaju mejlom prvo potpiši PDF kvalifikovanim digitalnim potpisom. Svaki potpisnik potpisuje dokument za koji je odgovoran svojim kvalifikovanim digitalnim sertifikatom. Pošalji potpisane fajlove i priloge na zvaničnu adresu odabrane jedinice ili ispostave.\n- Možeš dodati broj telefona za kontakt ako ZZZS-u zatreba dopuna.",
+        "sr": "## Kada da predaš prijavu?\n\n- Predaj prijavu u roku od osam dana od nastanka uslova za osiguranje.\n- Novorođenče prijavi što pre, najkasnije do navršenih 60 dana života.\n\n## Kako predaješ na papiru?\n\n- Podnesi oba dela M-DČ i primenljive priloge lično ili poštom regionalnoj jedinici (območna enota) ili ispostavi ZZZS-a.\n- Na papiru nosilac svojeručno potpisuje oba dela.\n- Član porodice potpisuje svoju izjavu, a izjavu o vanbračnoj zajednici potpisuju oba partnera.\n\n## Kako predaješ mejlom?\n\n- Za predaju mejlom prvo potpiši PDF kvalifikovanim digitalnim potpisom.\n- Svaki potpisnik potpisuje dokument za koji je odgovoran svojim kvalifikovanim digitalnim sertifikatom.\n- Pošalji potpisane fajlove i priloge na zvaničnu adresu odabrane jedinice ili ispostave.\n- Možeš dodati broj telefona za kontakt ako ZZZS-u zatreba dopuna.",
         "_meta": {
           "slug": "submit-family-insurance",
           "summary": {
@@ -5610,19 +6219,31 @@ declare
             "sr": [
               {
                 "title": "Kada da predaš prijavu?",
-                "markdown": "- Predaj prijavu u roku od osam dana od nastanka uslova za osiguranje. Novorođenče prijavi što pre, najkasnije do navršenih 60 dana života.",
+                "markdown": "- Predaj prijavu u roku od osam dana od nastanka uslova za osiguranje.\n- Novorođenče prijavi što pre, najkasnije do navršenih 60 dana života.",
                 "type": "deadline",
                 "items": [
-                  "Predaj prijavu u roku od osam dana od nastanka uslova za osiguranje. Novorođenče prijavi što pre, najkasnije do navršenih 60 dana života."
+                  "Predaj prijavu u roku od osam dana od nastanka uslova za osiguranje.",
+                  "Novorođenče prijavi što pre, najkasnije do navršenih 60 dana života."
                 ]
               },
               {
-                "title": "Kako da predaš prijavu?",
-                "markdown": "- Podnesi oba dela M-DČ i primenljive priloge lično ili poštom regionalnoj jedinici (območna enota) ili ispostavi ZZZS-a. Na papiru nosilac svojeručno potpisuje oba dela. Član porodice potpisuje svoju izjavu, a izjavu o vanbračnoj zajednici potpisuju oba partnera.\n- Za predaju mejlom prvo potpiši PDF kvalifikovanim digitalnim potpisom. Svaki potpisnik potpisuje dokument za koji je odgovoran svojim kvalifikovanim digitalnim sertifikatom. Pošalji potpisane fajlove i priloge na zvaničnu adresu odabrane jedinice ili ispostave.\n- Možeš dodati broj telefona za kontakt ako ZZZS-u zatreba dopuna.",
+                "title": "Kako predaješ na papiru?",
+                "markdown": "- Podnesi oba dela M-DČ i primenljive priloge lično ili poštom regionalnoj jedinici (območna enota) ili ispostavi ZZZS-a.\n- Na papiru nosilac svojeručno potpisuje oba dela.\n- Član porodice potpisuje svoju izjavu, a izjavu o vanbračnoj zajednici potpisuju oba partnera.",
                 "type": "location",
                 "items": [
-                  "Podnesi oba dela M-DČ i primenljive priloge lično ili poštom regionalnoj jedinici (območna enota) ili ispostavi ZZZS-a. Na papiru nosilac svojeručno potpisuje oba dela. Član porodice potpisuje svoju izjavu, a izjavu o vanbračnoj zajednici potpisuju oba partnera.",
-                  "Za predaju mejlom prvo potpiši PDF kvalifikovanim digitalnim potpisom. Svaki potpisnik potpisuje dokument za koji je odgovoran svojim kvalifikovanim digitalnim sertifikatom. Pošalji potpisane fajlove i priloge na zvaničnu adresu odabrane jedinice ili ispostave.",
+                  "Podnesi oba dela M-DČ i primenljive priloge lično ili poštom regionalnoj jedinici (območna enota) ili ispostavi ZZZS-a.",
+                  "Na papiru nosilac svojeručno potpisuje oba dela.",
+                  "Član porodice potpisuje svoju izjavu, a izjavu o vanbračnoj zajednici potpisuju oba partnera."
+                ]
+              },
+              {
+                "title": "Kako predaješ mejlom?",
+                "markdown": "- Za predaju mejlom prvo potpiši PDF kvalifikovanim digitalnim potpisom.\n- Svaki potpisnik potpisuje dokument za koji je odgovoran svojim kvalifikovanim digitalnim sertifikatom.\n- Pošalji potpisane fajlove i priloge na zvaničnu adresu odabrane jedinice ili ispostave.\n- Možeš dodati broj telefona za kontakt ako ZZZS-u zatreba dopuna.",
+                "type": "location",
+                "items": [
+                  "Za predaju mejlom prvo potpiši PDF kvalifikovanim digitalnim potpisom.",
+                  "Svaki potpisnik potpisuje dokument za koji je odgovoran svojim kvalifikovanim digitalnim sertifikatom.",
+                  "Pošalji potpisane fajlove i priloge na zvaničnu adresu odabrane jedinice ili ispostave.",
                   "Možeš dodati broj telefona za kontakt ako ZZZS-u zatreba dopuna."
                 ]
               }
@@ -5630,19 +6251,31 @@ declare
             "en": [
               {
                 "title": "When should you apply?",
-                "markdown": "- Apply within eight days of meeting the conditions for insurance. Register a newborn as soon as possible and no later than 60 days after birth.",
+                "markdown": "- Apply within eight days of meeting the conditions for insurance.\n- Register a newborn as soon as possible and no later than 60 days after birth.",
                 "type": "deadline",
                 "items": [
-                  "Apply within eight days of meeting the conditions for insurance. Register a newborn as soon as possible and no later than 60 days after birth."
+                  "Apply within eight days of meeting the conditions for insurance.",
+                  "Register a newborn as soon as possible and no later than 60 days after birth."
                 ]
               },
               {
-                "title": "How do you submit the application?",
-                "markdown": "- Submit both parts of M-DČ and the applicable attachments in person or by post to a ZZZS regional unit (območna enota) or branch (izpostava). The insurance holder signs both paper pages by hand. The family member signs their own declaration, and both partners sign the unmarried partnership declaration.\n- To submit by email, sign the PDF with a qualified digital signature. Each signatory uses their own qualified digital certificate to sign the document they are responsible for. Email the signed files and attachments to the official address of the chosen unit or branch.\n- Optionally include a phone number in case ZZZS needs further information.",
+                "title": "How do you submit on paper?",
+                "markdown": "- Submit both parts of M-DČ and the applicable attachments in person or by post to a ZZZS regional unit (območna enota) or branch (izpostava).\n- The insurance holder signs both paper pages by hand.\n- The family member signs their own declaration, and both partners sign the unmarried partnership declaration.",
                 "type": "location",
                 "items": [
-                  "Submit both parts of M-DČ and the applicable attachments in person or by post to a ZZZS regional unit (območna enota) or branch (izpostava). The insurance holder signs both paper pages by hand. The family member signs their own declaration, and both partners sign the unmarried partnership declaration.",
-                  "To submit by email, sign the PDF with a qualified digital signature. Each signatory uses their own qualified digital certificate to sign the document they are responsible for. Email the signed files and attachments to the official address of the chosen unit or branch.",
+                  "Submit both parts of M-DČ and the applicable attachments in person or by post to a ZZZS regional unit (območna enota) or branch (izpostava).",
+                  "The insurance holder signs both paper pages by hand.",
+                  "The family member signs their own declaration, and both partners sign the unmarried partnership declaration."
+                ]
+              },
+              {
+                "title": "How do you submit by email?",
+                "markdown": "- To submit by email, sign the PDF with a qualified digital signature.\n- Each signatory uses their own qualified digital certificate to sign the document they are responsible for.\n- Email the signed files and attachments to the official address of the chosen unit or branch.\n- Optionally include a phone number in case ZZZS needs further information.",
+                "type": "location",
+                "items": [
+                  "To submit by email, sign the PDF with a qualified digital signature.",
+                  "Each signatory uses their own qualified digital certificate to sign the document they are responsible for.",
+                  "Email the signed files and attachments to the official address of the chosen unit or branch.",
                   "Optionally include a phone number in case ZZZS needs further information."
                 ]
               }
@@ -5650,27 +6283,39 @@ declare
             "sl": [
               {
                 "title": "Kdaj oddaš prijavo?",
-                "markdown": "- Prijavo oddaj v osmih dneh od nastanka pogojev za zavarovanje. Novorojenčka prijavi čim prej, najpozneje do starosti 60 dni.",
+                "markdown": "- Prijavo oddaj v osmih dneh od nastanka pogojev za zavarovanje.\n- Novorojenčka prijavi čim prej, najpozneje do starosti 60 dni.",
                 "type": "deadline",
                 "items": [
-                  "Prijavo oddaj v osmih dneh od nastanka pogojev za zavarovanje. Novorojenčka prijavi čim prej, najpozneje do starosti 60 dni."
+                  "Prijavo oddaj v osmih dneh od nastanka pogojev za zavarovanje.",
+                  "Novorojenčka prijavi čim prej, najpozneje do starosti 60 dni."
                 ]
               },
               {
-                "title": "Kako oddaš prijavo?",
-                "markdown": "- Oba dela M-DČ in potrebne priloge oddaj osebno ali po pošti na območni enoti ali izpostavi ZZZS. Nosilec oba dela na papirju lastnoročno podpiše. Družinski član podpiše svojo izjavo, izjavo o zunajzakonski skupnosti pa podpišeta oba partnerja.\n- Za oddajo po e-pošti PDF podpiši s kvalificiranim digitalnim podpisom. Vsak podpisnik svoj dokument podpiše s svojim kvalificiranim digitalnim potrdilom. Podpisane datoteke in priloge pošlji na uradni naslov izbrane območne enote ali izpostave.\n- Dodaš lahko telefonsko številko za primer, da ZZZS potrebuje dopolnitev.",
+                "title": "Kako oddaš na papirju?",
+                "markdown": "- Oba dela M-DČ in potrebne priloge oddaj osebno ali po pošti na območni enoti ali izpostavi ZZZS.\n- Nosilec oba dela na papirju lastnoročno podpiše.\n- Družinski član podpiše svojo izjavo, izjavo o zunajzakonski skupnosti pa podpišeta oba partnerja.",
                 "type": "location",
                 "items": [
-                  "Oba dela M-DČ in potrebne priloge oddaj osebno ali po pošti na območni enoti ali izpostavi ZZZS. Nosilec oba dela na papirju lastnoročno podpiše. Družinski član podpiše svojo izjavo, izjavo o zunajzakonski skupnosti pa podpišeta oba partnerja.",
-                  "Za oddajo po e-pošti PDF podpiši s kvalificiranim digitalnim podpisom. Vsak podpisnik svoj dokument podpiše s svojim kvalificiranim digitalnim potrdilom. Podpisane datoteke in priloge pošlji na uradni naslov izbrane območne enote ali izpostave.",
+                  "Oba dela M-DČ in potrebne priloge oddaj osebno ali po pošti na območni enoti ali izpostavi ZZZS.",
+                  "Nosilec oba dela na papirju lastnoročno podpiše.",
+                  "Družinski član podpiše svojo izjavo, izjavo o zunajzakonski skupnosti pa podpišeta oba partnerja."
+                ]
+              },
+              {
+                "title": "Kako oddaš po e-pošti?",
+                "markdown": "- Za oddajo po e-pošti PDF podpiši s kvalificiranim digitalnim podpisom.\n- Vsak podpisnik svoj dokument podpiše s svojim kvalificiranim digitalnim potrdilom.\n- Podpisane datoteke in priloge pošlji na uradni naslov izbrane območne enote ali izpostave.\n- Dodaš lahko telefonsko številko za primer, da ZZZS potrebuje dopolnitev.",
+                "type": "location",
+                "items": [
+                  "Za oddajo po e-pošti PDF podpiši s kvalificiranim digitalnim podpisom.",
+                  "Vsak podpisnik svoj dokument podpiše s svojim kvalificiranim digitalnim potrdilom.",
+                  "Podpisane datoteke in priloge pošlji na uradni naslov izbrane območne enote ali izpostave.",
                   "Dodaš lahko telefonsko številko za primer, da ZZZS potrebuje dopolnitev."
                 ]
               }
             ]
           }
         },
-        "en": "## When should you apply?\n\n- Apply within eight days of meeting the conditions for insurance. Register a newborn as soon as possible and no later than 60 days after birth.\n\n## How do you submit the application?\n\n- Submit both parts of M-DČ and the applicable attachments in person or by post to a ZZZS regional unit (območna enota) or branch (izpostava). The insurance holder signs both paper pages by hand. The family member signs their own declaration, and both partners sign the unmarried partnership declaration.\n- To submit by email, sign the PDF with a qualified digital signature. Each signatory uses their own qualified digital certificate to sign the document they are responsible for. Email the signed files and attachments to the official address of the chosen unit or branch.\n- Optionally include a phone number in case ZZZS needs further information.",
-        "sl": "## Kdaj oddaš prijavo?\n\n- Prijavo oddaj v osmih dneh od nastanka pogojev za zavarovanje. Novorojenčka prijavi čim prej, najpozneje do starosti 60 dni.\n\n## Kako oddaš prijavo?\n\n- Oba dela M-DČ in potrebne priloge oddaj osebno ali po pošti na območni enoti ali izpostavi ZZZS. Nosilec oba dela na papirju lastnoročno podpiše. Družinski član podpiše svojo izjavo, izjavo o zunajzakonski skupnosti pa podpišeta oba partnerja.\n- Za oddajo po e-pošti PDF podpiši s kvalificiranim digitalnim podpisom. Vsak podpisnik svoj dokument podpiše s svojim kvalificiranim digitalnim potrdilom. Podpisane datoteke in priloge pošlji na uradni naslov izbrane območne enote ali izpostave.\n- Dodaš lahko telefonsko številko za primer, da ZZZS potrebuje dopolnitev."
+        "en": "## When should you apply?\n\n- Apply within eight days of meeting the conditions for insurance.\n- Register a newborn as soon as possible and no later than 60 days after birth.\n\n## How do you submit on paper?\n\n- Submit both parts of M-DČ and the applicable attachments in person or by post to a ZZZS regional unit (območna enota) or branch (izpostava).\n- The insurance holder signs both paper pages by hand.\n- The family member signs their own declaration, and both partners sign the unmarried partnership declaration.\n\n## How do you submit by email?\n\n- To submit by email, sign the PDF with a qualified digital signature.\n- Each signatory uses their own qualified digital certificate to sign the document they are responsible for.\n- Email the signed files and attachments to the official address of the chosen unit or branch.\n- Optionally include a phone number in case ZZZS needs further information.",
+        "sl": "## Kdaj oddaš prijavo?\n\n- Prijavo oddaj v osmih dneh od nastanka pogojev za zavarovanje.\n- Novorojenčka prijavi čim prej, najpozneje do starosti 60 dni.\n\n## Kako oddaš na papirju?\n\n- Oba dela M-DČ in potrebne priloge oddaj osebno ali po pošti na območni enoti ali izpostavi ZZZS.\n- Nosilec oba dela na papirju lastnoročno podpiše.\n- Družinski član podpiše svojo izjavo, izjavo o zunajzakonski skupnosti pa podpišeta oba partnerja.\n\n## Kako oddaš po e-pošti?\n\n- Za oddajo po e-pošti PDF podpiši s kvalificiranim digitalnim podpisom.\n- Vsak podpisnik svoj dokument podpiše s svojim kvalificiranim digitalnim potrdilom.\n- Podpisane datoteke in priloge pošlji na uradni naslov izbrane območne enote ali izpostave.\n- Dodaš lahko telefonsko številko za primer, da ZZZS potrebuje dopolnitev."
       },
       "ciljna_skupina": "ALL"
     },
@@ -5683,7 +6328,7 @@ declare
         "sl": "Počakaj na potrdilo in preveri zavarovanje"
       },
       "opis": {
-        "sr": "## Šta dobijaš posle prijave?\n\n- ZZZS zadržava deo Prijava, a nosiocu poštom vraća potvrdu o uređenoj prijavi. Proveri podatke člana i datum upisa na potvrdi.\n- Pomoću ZZZS broja prijavljenog člana proveri status na stranici Status zavarovanja. Ako broj ili potvrda još nisu dostupni, pitaj jedinicu ZZZS-a koja obrađuje prijavu.\n\n## Da li se plaća doprinos?\n\n- Za osiguranog supružnika ili partnera ZZZS po pravilu šalje mesečni nalog za obavezni zdravstveni doprinos (OZP). Deca osigurana kao članovi porodice oslobođena su OZP-a. Proveri sa ZZZS-om šta važi za tvoj slučaj i aktuelni iznos ako si obveznik.\n\n## Šta ako se okolnosti promene?\n\n- Nosilac prijavljuje promenu ili odjavu ZZZS-u u roku od osam dana od promene podatka ili prestanka uslova. To je važno, na primer, ako član stekne prvenstveni osnov preko zaposlenja ili prestane da ispunjava uslove kao član porodice.",
+        "sr": "## Šta dobijaš posle prijave?\n\n- ZZZS zadržava deo Prijava, a nosiocu poštom vraća potvrdu o uređenoj prijavi.\n- Proveri podatke člana i datum upisa na potvrdi.\n- Pomoću ZZZS broja prijavljenog člana proveri status na stranici Status zavarovanja.\n- Ako broj ili potvrda još nisu dostupni, pitaj jedinicu ZZZS-a koja obrađuje prijavu.\n\n## Da li se plaća doprinos?\n\n- Za osiguranog supružnika ili partnera ZZZS po pravilu šalje mesečni nalog za obavezni zdravstveni doprinos (OZP).\n- Deca osigurana kao članovi porodice oslobođena su OZP-a.\n- Proveri sa ZZZS-om šta važi za tvoj slučaj i aktuelni iznos ako si obveznik.\n\n## Šta ako se okolnosti promene?\n\n- Nosilac prijavljuje promenu ili odjavu ZZZS-u u roku od osam dana od promene podatka ili prestanka uslova.\n- To je važno, na primer, ako član stekne prvenstveni osnov preko zaposlenja ili prestane da ispunjava uslove kao član porodice.",
         "_meta": {
           "slug": "verify-family-insurance",
           "summary": {
@@ -5724,88 +6369,103 @@ declare
             "sr": [
               {
                 "title": "Šta dobijaš posle prijave?",
-                "markdown": "- ZZZS zadržava deo Prijava, a nosiocu poštom vraća potvrdu o uređenoj prijavi. Proveri podatke člana i datum upisa na potvrdi.\n- Pomoću ZZZS broja prijavljenog člana proveri status na stranici Status zavarovanja. Ako broj ili potvrda još nisu dostupni, pitaj jedinicu ZZZS-a koja obrađuje prijavu.",
+                "markdown": "- ZZZS zadržava deo Prijava, a nosiocu poštom vraća potvrdu o uređenoj prijavi.\n- Proveri podatke člana i datum upisa na potvrdi.\n- Pomoću ZZZS broja prijavljenog člana proveri status na stranici Status zavarovanja.\n- Ako broj ili potvrda još nisu dostupni, pitaj jedinicu ZZZS-a koja obrađuje prijavu.",
                 "type": "result",
                 "items": [
-                  "ZZZS zadržava deo Prijava, a nosiocu poštom vraća potvrdu o uređenoj prijavi. Proveri podatke člana i datum upisa na potvrdi.",
-                  "Pomoću ZZZS broja prijavljenog člana proveri status na stranici Status zavarovanja. Ako broj ili potvrda još nisu dostupni, pitaj jedinicu ZZZS-a koja obrađuje prijavu."
+                  "ZZZS zadržava deo Prijava, a nosiocu poštom vraća potvrdu o uređenoj prijavi.",
+                  "Proveri podatke člana i datum upisa na potvrdi.",
+                  "Pomoću ZZZS broja prijavljenog člana proveri status na stranici Status zavarovanja.",
+                  "Ako broj ili potvrda još nisu dostupni, pitaj jedinicu ZZZS-a koja obrađuje prijavu."
                 ]
               },
               {
                 "title": "Da li se plaća doprinos?",
-                "markdown": "- Za osiguranog supružnika ili partnera ZZZS po pravilu šalje mesečni nalog za obavezni zdravstveni doprinos (OZP). Deca osigurana kao članovi porodice oslobođena su OZP-a. Proveri sa ZZZS-om šta važi za tvoj slučaj i aktuelni iznos ako si obveznik.",
+                "markdown": "- Za osiguranog supružnika ili partnera ZZZS po pravilu šalje mesečni nalog za obavezni zdravstveni doprinos (OZP).\n- Deca osigurana kao članovi porodice oslobođena su OZP-a.\n- Proveri sa ZZZS-om šta važi za tvoj slučaj i aktuelni iznos ako si obveznik.",
                 "type": "fees",
                 "items": [
-                  "Za osiguranog supružnika ili partnera ZZZS po pravilu šalje mesečni nalog za obavezni zdravstveni doprinos (OZP). Deca osigurana kao članovi porodice oslobođena su OZP-a. Proveri sa ZZZS-om šta važi za tvoj slučaj i aktuelni iznos ako si obveznik."
+                  "Za osiguranog supružnika ili partnera ZZZS po pravilu šalje mesečni nalog za obavezni zdravstveni doprinos (OZP).",
+                  "Deca osigurana kao članovi porodice oslobođena su OZP-a.",
+                  "Proveri sa ZZZS-om šta važi za tvoj slučaj i aktuelni iznos ako si obveznik."
                 ]
               },
               {
                 "title": "Šta ako se okolnosti promene?",
-                "markdown": "- Nosilac prijavljuje promenu ili odjavu ZZZS-u u roku od osam dana od promene podatka ili prestanka uslova. To je važno, na primer, ako član stekne prvenstveni osnov preko zaposlenja ili prestane da ispunjava uslove kao član porodice.",
+                "markdown": "- Nosilac prijavljuje promenu ili odjavu ZZZS-u u roku od osam dana od promene podatka ili prestanka uslova.\n- To je važno, na primer, ako član stekne prvenstveni osnov preko zaposlenja ili prestane da ispunjava uslove kao član porodice.",
                 "type": "deadline",
                 "items": [
-                  "Nosilac prijavljuje promenu ili odjavu ZZZS-u u roku od osam dana od promene podatka ili prestanka uslova. To je važno, na primer, ako član stekne prvenstveni osnov preko zaposlenja ili prestane da ispunjava uslove kao član porodice."
+                  "Nosilac prijavljuje promenu ili odjavu ZZZS-u u roku od osam dana od promene podatka ili prestanka uslova.",
+                  "To je važno, na primer, ako član stekne prvenstveni osnov preko zaposlenja ili prestane da ispunjava uslove kao član porodice."
                 ]
               }
             ],
             "en": [
               {
                 "title": "What do you receive after applying?",
-                "markdown": "- ZZZS keeps Prijava and posts confirmation of enrolment to the insurance holder. Check the family member''s details and the enrolment date on the confirmation.\n- Use the registered member''s ZZZS number on the Status zavarovanja page to check their insurance status. If you do not yet have the number or the confirmation, ask the ZZZS unit processing the application.",
+                "markdown": "- ZZZS keeps Prijava and posts confirmation of enrolment to the insurance holder.\n- Check the family member''s details and the enrolment date on the confirmation.\n- Use the registered member''s ZZZS number on the Status zavarovanja page to check their insurance status.\n- If you do not yet have the number or the confirmation, ask the ZZZS unit processing the application.",
                 "type": "result",
                 "items": [
-                  "ZZZS keeps Prijava and posts confirmation of enrolment to the insurance holder. Check the family member''s details and the enrolment date on the confirmation.",
-                  "Use the registered member''s ZZZS number on the Status zavarovanja page to check their insurance status. If you do not yet have the number or the confirmation, ask the ZZZS unit processing the application."
+                  "ZZZS keeps Prijava and posts confirmation of enrolment to the insurance holder.",
+                  "Check the family member''s details and the enrolment date on the confirmation.",
+                  "Use the registered member''s ZZZS number on the Status zavarovanja page to check their insurance status.",
+                  "If you do not yet have the number or the confirmation, ask the ZZZS unit processing the application."
                 ]
               },
               {
                 "title": "Is there a contribution to pay?",
-                "markdown": "- ZZZS usually sends the insured spouse or partner a monthly payment slip for the compulsory health contribution (OZP). Children covered as family members are exempt from OZP. Ask ZZZS what applies in your case and check the current amount if you are liable to pay.",
+                "markdown": "- ZZZS usually sends the insured spouse or partner a monthly payment slip for the compulsory health contribution (OZP).\n- Children covered as family members are exempt from OZP.\n- Ask ZZZS what applies in your case and check the current amount if you are liable to pay.",
                 "type": "fees",
                 "items": [
-                  "ZZZS usually sends the insured spouse or partner a monthly payment slip for the compulsory health contribution (OZP). Children covered as family members are exempt from OZP. Ask ZZZS what applies in your case and check the current amount if you are liable to pay."
+                  "ZZZS usually sends the insured spouse or partner a monthly payment slip for the compulsory health contribution (OZP).",
+                  "Children covered as family members are exempt from OZP.",
+                  "Ask ZZZS what applies in your case and check the current amount if you are liable to pay."
                 ]
               },
               {
                 "title": "What if circumstances change?",
-                "markdown": "- The insurance holder reports a change or deregistration to ZZZS within eight days of the change in details or the end of eligibility. For example, report it if the member gains a basis of insurance that takes priority through employment or no longer qualifies as a family member.",
+                "markdown": "- The insurance holder reports a change or deregistration to ZZZS within eight days of the change in details or the end of eligibility.\n- For example, report it if the member gains a basis of insurance that takes priority through employment or no longer qualifies as a family member.",
                 "type": "deadline",
                 "items": [
-                  "The insurance holder reports a change or deregistration to ZZZS within eight days of the change in details or the end of eligibility. For example, report it if the member gains a basis of insurance that takes priority through employment or no longer qualifies as a family member."
+                  "The insurance holder reports a change or deregistration to ZZZS within eight days of the change in details or the end of eligibility.",
+                  "For example, report it if the member gains a basis of insurance that takes priority through employment or no longer qualifies as a family member."
                 ]
               }
             ],
             "sl": [
               {
                 "title": "Kaj prejmeš po prijavi?",
-                "markdown": "- ZZZS obdrži Prijava, nosilcu pa po pošti vrne potrdilo o urejeni prijavi. Na potrdilu preveri podatke člana in datum vpisa.\n- Na strani Status zavarovanja preveri status s številko ZZZS prijavljenega člana. Če številke ali potrdila še nimaš, se obrni na enoto ZZZS, ki obravnava prijavo.",
+                "markdown": "- ZZZS obdrži Prijava, nosilcu pa po pošti vrne potrdilo o urejeni prijavi.\n- Na potrdilu preveri podatke člana in datum vpisa.\n- Na strani Status zavarovanja preveri status s številko ZZZS prijavljenega člana.\n- Če številke ali potrdila še nimaš, se obrni na enoto ZZZS, ki obravnava prijavo.",
                 "type": "result",
                 "items": [
-                  "ZZZS obdrži Prijava, nosilcu pa po pošti vrne potrdilo o urejeni prijavi. Na potrdilu preveri podatke člana in datum vpisa.",
-                  "Na strani Status zavarovanja preveri status s številko ZZZS prijavljenega člana. Če številke ali potrdila še nimaš, se obrni na enoto ZZZS, ki obravnava prijavo."
+                  "ZZZS obdrži Prijava, nosilcu pa po pošti vrne potrdilo o urejeni prijavi.",
+                  "Na potrdilu preveri podatke člana in datum vpisa.",
+                  "Na strani Status zavarovanja preveri status s številko ZZZS prijavljenega člana.",
+                  "Če številke ali potrdila še nimaš, se obrni na enoto ZZZS, ki obravnava prijavo."
                 ]
               },
               {
                 "title": "Ali je treba plačati prispevek?",
-                "markdown": "- ZZZS zavarovanemu zakoncu ali partnerju praviloma pošlje mesečni plačilni nalog za obvezni zdravstveni prispevek (OZP). Otroci, zavarovani kot družinski člani, so oproščeni OZP. Pri ZZZS preveri, kaj velja zate, in trenutni znesek, če si zavezanec.",
+                "markdown": "- ZZZS zavarovanemu zakoncu ali partnerju praviloma pošlje mesečni plačilni nalog za obvezni zdravstveni prispevek (OZP).\n- Otroci, zavarovani kot družinski člani, so oproščeni OZP.\n- Pri ZZZS preveri, kaj velja zate, in trenutni znesek, če si zavezanec.",
                 "type": "fees",
                 "items": [
-                  "ZZZS zavarovanemu zakoncu ali partnerju praviloma pošlje mesečni plačilni nalog za obvezni zdravstveni prispevek (OZP). Otroci, zavarovani kot družinski člani, so oproščeni OZP. Pri ZZZS preveri, kaj velja zate, in trenutni znesek, če si zavezanec."
+                  "ZZZS zavarovanemu zakoncu ali partnerju praviloma pošlje mesečni plačilni nalog za obvezni zdravstveni prispevek (OZP).",
+                  "Otroci, zavarovani kot družinski člani, so oproščeni OZP.",
+                  "Pri ZZZS preveri, kaj velja zate, in trenutni znesek, če si zavezanec."
                 ]
               },
               {
                 "title": "Kaj storiti ob spremembi okoliščin?",
-                "markdown": "- Nosilec sporoči spremembo ali odjavo ZZZS v osmih dneh od spremembe podatka ali prenehanja pogojev. To velja na primer, če član pridobi prednostno podlago iz zaposlitve ali ne izpolnjuje več pogojev za zavarovanje kot družinski član.",
+                "markdown": "- Nosilec sporoči spremembo ali odjavo ZZZS v osmih dneh od spremembe podatka ali prenehanja pogojev.\n- To velja na primer, če član pridobi prednostno podlago iz zaposlitve ali ne izpolnjuje več pogojev za zavarovanje kot družinski član.",
                 "type": "deadline",
                 "items": [
-                  "Nosilec sporoči spremembo ali odjavo ZZZS v osmih dneh od spremembe podatka ali prenehanja pogojev. To velja na primer, če član pridobi prednostno podlago iz zaposlitve ali ne izpolnjuje več pogojev za zavarovanje kot družinski član."
+                  "Nosilec sporoči spremembo ali odjavo ZZZS v osmih dneh od spremembe podatka ali prenehanja pogojev.",
+                  "To velja na primer, če član pridobi prednostno podlago iz zaposlitve ali ne izpolnjuje več pogojev za zavarovanje kot družinski član."
                 ]
               }
             ]
           }
         },
-        "en": "## What do you receive after applying?\n\n- ZZZS keeps Prijava and posts confirmation of enrolment to the insurance holder. Check the family member''s details and the enrolment date on the confirmation.\n- Use the registered member''s ZZZS number on the Status zavarovanja page to check their insurance status. If you do not yet have the number or the confirmation, ask the ZZZS unit processing the application.\n\n## Is there a contribution to pay?\n\n- ZZZS usually sends the insured spouse or partner a monthly payment slip for the compulsory health contribution (OZP). Children covered as family members are exempt from OZP. Ask ZZZS what applies in your case and check the current amount if you are liable to pay.\n\n## What if circumstances change?\n\n- The insurance holder reports a change or deregistration to ZZZS within eight days of the change in details or the end of eligibility. For example, report it if the member gains a basis of insurance that takes priority through employment or no longer qualifies as a family member.",
-        "sl": "## Kaj prejmeš po prijavi?\n\n- ZZZS obdrži Prijava, nosilcu pa po pošti vrne potrdilo o urejeni prijavi. Na potrdilu preveri podatke člana in datum vpisa.\n- Na strani Status zavarovanja preveri status s številko ZZZS prijavljenega člana. Če številke ali potrdila še nimaš, se obrni na enoto ZZZS, ki obravnava prijavo.\n\n## Ali je treba plačati prispevek?\n\n- ZZZS zavarovanemu zakoncu ali partnerju praviloma pošlje mesečni plačilni nalog za obvezni zdravstveni prispevek (OZP). Otroci, zavarovani kot družinski člani, so oproščeni OZP. Pri ZZZS preveri, kaj velja zate, in trenutni znesek, če si zavezanec.\n\n## Kaj storiti ob spremembi okoliščin?\n\n- Nosilec sporoči spremembo ali odjavo ZZZS v osmih dneh od spremembe podatka ali prenehanja pogojev. To velja na primer, če član pridobi prednostno podlago iz zaposlitve ali ne izpolnjuje več pogojev za zavarovanje kot družinski član."
+        "en": "## What do you receive after applying?\n\n- ZZZS keeps Prijava and posts confirmation of enrolment to the insurance holder.\n- Check the family member''s details and the enrolment date on the confirmation.\n- Use the registered member''s ZZZS number on the Status zavarovanja page to check their insurance status.\n- If you do not yet have the number or the confirmation, ask the ZZZS unit processing the application.\n\n## Is there a contribution to pay?\n\n- ZZZS usually sends the insured spouse or partner a monthly payment slip for the compulsory health contribution (OZP).\n- Children covered as family members are exempt from OZP.\n- Ask ZZZS what applies in your case and check the current amount if you are liable to pay.\n\n## What if circumstances change?\n\n- The insurance holder reports a change or deregistration to ZZZS within eight days of the change in details or the end of eligibility.\n- For example, report it if the member gains a basis of insurance that takes priority through employment or no longer qualifies as a family member.",
+        "sl": "## Kaj prejmeš po prijavi?\n\n- ZZZS obdrži Prijava, nosilcu pa po pošti vrne potrdilo o urejeni prijavi.\n- Na potrdilu preveri podatke člana in datum vpisa.\n- Na strani Status zavarovanja preveri status s številko ZZZS prijavljenega člana.\n- Če številke ali potrdila še nimaš, se obrni na enoto ZZZS, ki obravnava prijavo.\n\n## Ali je treba plačati prispevek?\n\n- ZZZS zavarovanemu zakoncu ali partnerju praviloma pošlje mesečni plačilni nalog za obvezni zdravstveni prispevek (OZP).\n- Otroci, zavarovani kot družinski člani, so oproščeni OZP.\n- Pri ZZZS preveri, kaj velja zate, in trenutni znesek, če si zavezanec.\n\n## Kaj storiti ob spremembi okoliščin?\n\n- Nosilec sporoči spremembo ali odjavo ZZZS v osmih dneh od spremembe podatka ali prenehanja pogojev.\n- To velja na primer, če član pridobi prednostno podlago iz zaposlitve ali ne izpolnjuje več pogojev za zavarovanje kot družinski član."
       },
       "ciljna_skupina": "ALL"
     }
@@ -6181,7 +6841,7 @@ declare
         "sl": "Preveri, ali lahko zahtevaš vračilo"
       },
       "opis": {
-        "sr": "## Kada možeš da koristiš KIDO 12?\n\n- Koristi KIDO 12 ako si u vreme isplate bio poreski rezident druge države, slovenački isplatilac je već odbio i uplatio porez, a sporazum sa tom državom predviđa oslobođenje ili niži porez za taj prihod.\n- Odaberi sporazum prema državi poreskog rezidentstva. Za povrat poreza na dividende, kamate i naknade za korišćenje imovinskih prava eDavki navodi posebne obrasce KIDO 9, KIDO 10 i KIDO 11.\n\n## Ako radiš preko studentskog servisa\n\n- Proveri da li član o studentima daje pravo na domaće olakšice i da li ispunjavaš uslove u godini isplate, uključujući status i starost. Ako je porez već plaćen, zahtev podnosiš FURS-u. Za oslobođenje pre isplate proveri KIDO 4 kod studentskog servisa.\n- Za 2026. godinu FURS navodi posebnu studentsku olakšicu od 3.886,35 EUR poreske osnovice. Za isplate u drugoj godini proveri iznos koji je važio tada.\n\n## Ako radiš po ugovoru o radu\n\n- Proveri član o zaposlenju i gde se rad obavlja. Za rad u Sloveniji, član 15 sporazuma sa Srbijom dopušta oporezivanje u Sloveniji. Za izuzetak iz stava 2. moraju zajedno biti ispunjeni uslovi o trajanju boravka, rezidentstvu poslodavca i tome da zaradu ne snosi njegova stalna poslovna jedinica ili baza u Sloveniji.",
+        "sr": "## Kada možeš da koristiš KIDO 12?\n\n- KIDO 12 možeš koristiti ako su ispunjena sva tri uslova.\n- U vreme isplate si bio poreski rezident druge države.\n- Slovenački isplatilac je već odbio i uplatio porez.\n- Sporazum s državom rezidentstva predviđa oslobođenje ili nižu stopu za taj prihod.\n- Odaberi sporazum prema državi poreskog rezidentstva.\n- Za dividende, kamate i naknade za imovinska prava eDavki navodi KIDO 9, KIDO 10 i KIDO 11.\n\n## Ako radiš preko studentskog servisa\n\n- Proveri da li član o studentima daje pravo na domaće olakšice i da li ispunjavaš uslove u godini isplate, uključujući status i starost.\n- Ako je porez već plaćen, zahtev podnosiš FURS-u.\n- Za oslobođenje pre isplate proveri KIDO 4 kod studentskog servisa.\n- Za 2026. godinu FURS navodi posebnu studentsku olakšicu od 3.886,35 EUR poreske osnovice.\n- Za isplate u drugoj godini proveri iznos koji je važio tada.\n\n## Ako radiš po ugovoru o radu\n\n- Proveri član o zaposlenju i gde se rad obavlja.\n- Za rad u Sloveniji, član 15 sporazuma sa Srbijom dopušta oporezivanje u Sloveniji.\n- Za izuzetak iz stava 2 proveri trajanje boravka i rezidentstvo poslodavca.\n- Proveri i da zarade ne snosi stalna poslovna jedinica ili baza poslodavca u Sloveniji. Svi uslovi važe zajedno.",
         "_meta": {
           "slug": "check-kido-eligibility",
           "summary": {
@@ -6217,91 +6877,121 @@ declare
             "sr": [
               {
                 "title": "Kada možeš da koristiš KIDO 12?",
-                "markdown": "- Koristi KIDO 12 ako si u vreme isplate bio poreski rezident druge države, slovenački isplatilac je već odbio i uplatio porez, a sporazum sa tom državom predviđa oslobođenje ili niži porez za taj prihod.\n- Odaberi sporazum prema državi poreskog rezidentstva. Za povrat poreza na dividende, kamate i naknade za korišćenje imovinskih prava eDavki navodi posebne obrasce KIDO 9, KIDO 10 i KIDO 11.",
+                "markdown": "- KIDO 12 možeš koristiti ako su ispunjena sva tri uslova.\n- U vreme isplate si bio poreski rezident druge države.\n- Slovenački isplatilac je već odbio i uplatio porez.\n- Sporazum s državom rezidentstva predviđa oslobođenje ili nižu stopu za taj prihod.\n- Odaberi sporazum prema državi poreskog rezidentstva.\n- Za dividende, kamate i naknade za imovinska prava eDavki navodi KIDO 9, KIDO 10 i KIDO 11.",
                 "type": "eligibility",
                 "items": [
-                  "Koristi KIDO 12 ako si u vreme isplate bio poreski rezident druge države, slovenački isplatilac je već odbio i uplatio porez, a sporazum sa tom državom predviđa oslobođenje ili niži porez za taj prihod.",
-                  "Odaberi sporazum prema državi poreskog rezidentstva. Za povrat poreza na dividende, kamate i naknade za korišćenje imovinskih prava eDavki navodi posebne obrasce KIDO 9, KIDO 10 i KIDO 11."
+                  "KIDO 12 možeš koristiti ako su ispunjena sva tri uslova.",
+                  "U vreme isplate si bio poreski rezident druge države.",
+                  "Slovenački isplatilac je već odbio i uplatio porez.",
+                  "Sporazum s državom rezidentstva predviđa oslobođenje ili nižu stopu za taj prihod.",
+                  "Odaberi sporazum prema državi poreskog rezidentstva.",
+                  "Za dividende, kamate i naknade za imovinska prava eDavki navodi KIDO 9, KIDO 10 i KIDO 11."
                 ]
               },
               {
                 "title": "Ako radiš preko studentskog servisa",
-                "markdown": "- Proveri da li član o studentima daje pravo na domaće olakšice i da li ispunjavaš uslove u godini isplate, uključujući status i starost. Ako je porez već plaćen, zahtev podnosiš FURS-u. Za oslobođenje pre isplate proveri KIDO 4 kod studentskog servisa.\n- Za 2026. godinu FURS navodi posebnu studentsku olakšicu od 3.886,35 EUR poreske osnovice. Za isplate u drugoj godini proveri iznos koji je važio tada.",
+                "markdown": "- Proveri da li član o studentima daje pravo na domaće olakšice i da li ispunjavaš uslove u godini isplate, uključujući status i starost.\n- Ako je porez već plaćen, zahtev podnosiš FURS-u.\n- Za oslobođenje pre isplate proveri KIDO 4 kod studentskog servisa.\n- Za 2026. godinu FURS navodi posebnu studentsku olakšicu od 3.886,35 EUR poreske osnovice.\n- Za isplate u drugoj godini proveri iznos koji je važio tada.",
                 "type": "actions",
                 "items": [
-                  "Proveri da li član o studentima daje pravo na domaće olakšice i da li ispunjavaš uslove u godini isplate, uključujući status i starost. Ako je porez već plaćen, zahtev podnosiš FURS-u. Za oslobođenje pre isplate proveri KIDO 4 kod studentskog servisa.",
-                  "Za 2026. godinu FURS navodi posebnu studentsku olakšicu od 3.886,35 EUR poreske osnovice. Za isplate u drugoj godini proveri iznos koji je važio tada."
+                  "Proveri da li član o studentima daje pravo na domaće olakšice i da li ispunjavaš uslove u godini isplate, uključujući status i starost.",
+                  "Ako je porez već plaćen, zahtev podnosiš FURS-u.",
+                  "Za oslobođenje pre isplate proveri KIDO 4 kod studentskog servisa.",
+                  "Za 2026. godinu FURS navodi posebnu studentsku olakšicu od 3.886,35 EUR poreske osnovice.",
+                  "Za isplate u drugoj godini proveri iznos koji je važio tada."
                 ]
               },
               {
                 "title": "Ako radiš po ugovoru o radu",
-                "markdown": "- Proveri član o zaposlenju i gde se rad obavlja. Za rad u Sloveniji, član 15 sporazuma sa Srbijom dopušta oporezivanje u Sloveniji. Za izuzetak iz stava 2. moraju zajedno biti ispunjeni uslovi o trajanju boravka, rezidentstvu poslodavca i tome da zaradu ne snosi njegova stalna poslovna jedinica ili baza u Sloveniji.",
+                "markdown": "- Proveri član o zaposlenju i gde se rad obavlja.\n- Za rad u Sloveniji, član 15 sporazuma sa Srbijom dopušta oporezivanje u Sloveniji.\n- Za izuzetak iz stava 2 proveri trajanje boravka i rezidentstvo poslodavca.\n- Proveri i da zarade ne snosi stalna poslovna jedinica ili baza poslodavca u Sloveniji. Svi uslovi važe zajedno.",
                 "type": "warning",
                 "items": [
-                  "Proveri član o zaposlenju i gde se rad obavlja. Za rad u Sloveniji, član 15 sporazuma sa Srbijom dopušta oporezivanje u Sloveniji. Za izuzetak iz stava 2. moraju zajedno biti ispunjeni uslovi o trajanju boravka, rezidentstvu poslodavca i tome da zaradu ne snosi njegova stalna poslovna jedinica ili baza u Sloveniji."
+                  "Proveri član o zaposlenju i gde se rad obavlja.",
+                  "Za rad u Sloveniji, član 15 sporazuma sa Srbijom dopušta oporezivanje u Sloveniji.",
+                  "Za izuzetak iz stava 2 proveri trajanje boravka i rezidentstvo poslodavca.",
+                  "Proveri i da zarade ne snosi stalna poslovna jedinica ili baza poslodavca u Sloveniji. Svi uslovi važe zajedno."
                 ]
               }
             ],
             "en": [
               {
                 "title": "When can you use KIDO 12?",
-                "markdown": "- Use KIDO 12 if you were tax resident in another country when paid, the Slovenian payer already withheld and paid the tax, and the treaty with that country exempts the income or provides for a lower tax.\n- Choose the treaty that applies to your country of tax residence. eDavki lists separate forms for refunds on dividends, interest and royalties, KIDO 9, KIDO 10 and KIDO 11.",
+                "markdown": "- Use KIDO 12 if all three conditions are met.\n- You were a tax resident of another country when the payment was made.\n- The Slovenian payer has already withheld and paid the tax.\n- The treaty with your country of residence grants an exemption or a lower rate for that income.\n- Use the treaty for your country of tax residence.\n- For dividends, interest and royalties, eDavki lists KIDO 9, KIDO 10 and KIDO 11.",
                 "type": "eligibility",
                 "items": [
-                  "Use KIDO 12 if you were tax resident in another country when paid, the Slovenian payer already withheld and paid the tax, and the treaty with that country exempts the income or provides for a lower tax.",
-                  "Choose the treaty that applies to your country of tax residence. eDavki lists separate forms for refunds on dividends, interest and royalties, KIDO 9, KIDO 10 and KIDO 11."
+                  "Use KIDO 12 if all three conditions are met.",
+                  "You were a tax resident of another country when the payment was made.",
+                  "The Slovenian payer has already withheld and paid the tax.",
+                  "The treaty with your country of residence grants an exemption or a lower rate for that income.",
+                  "Use the treaty for your country of tax residence.",
+                  "For dividends, interest and royalties, eDavki lists KIDO 9, KIDO 10 and KIDO 11."
                 ]
               },
               {
                 "title": "If you work through a student employment service",
-                "markdown": "- Check that the student article grants domestic relief and that you meet the conditions for the year of payment, including student status and age. If tax has already been paid, submit the claim to FURS. For relief before payment, ask your student employment service about KIDO 4.\n- For 2026, FURS lists a special student allowance covering EUR 3,886.35 of the tax base. For payments in another year, check the figure that applied at the time.",
+                "markdown": "- Check that the student article grants domestic relief and that you meet the conditions for the year of payment, including student status and age.\n- If tax has already been paid, submit the claim to FURS.\n- For relief before payment, ask your student employment service about KIDO 4.\n- For 2026, FURS lists a special student allowance covering EUR 3,886.35 of the tax base.\n- For payments in another year, check the figure that applied at the time.",
                 "type": "actions",
                 "items": [
-                  "Check that the student article grants domestic relief and that you meet the conditions for the year of payment, including student status and age. If tax has already been paid, submit the claim to FURS. For relief before payment, ask your student employment service about KIDO 4.",
-                  "For 2026, FURS lists a special student allowance covering EUR 3,886.35 of the tax base. For payments in another year, check the figure that applied at the time."
+                  "Check that the student article grants domestic relief and that you meet the conditions for the year of payment, including student status and age.",
+                  "If tax has already been paid, submit the claim to FURS.",
+                  "For relief before payment, ask your student employment service about KIDO 4.",
+                  "For 2026, FURS lists a special student allowance covering EUR 3,886.35 of the tax base.",
+                  "For payments in another year, check the figure that applied at the time."
                 ]
               },
               {
                 "title": "If you work under an employment contract",
-                "markdown": "- Check the employment article and where the work is carried out. Article 15 of the treaty with Serbia allows Slovenia to tax work carried out in Slovenia. The paragraph 2 exception requires all conditions to be met, including length of presence, employer residence and that the pay is not borne by the employer’s permanent establishment or fixed base in Slovenia.",
+                "markdown": "- Check the employment article and where the work is carried out.\n- Article 15 of the treaty with Serbia allows Slovenia to tax work carried out in Slovenia.\n- For the exception in paragraph 2, check your length of stay and the employer’s residence.\n- Also check that the pay is not borne by the employer’s permanent establishment or fixed base in Slovenia. All conditions apply together.",
                 "type": "warning",
                 "items": [
-                  "Check the employment article and where the work is carried out. Article 15 of the treaty with Serbia allows Slovenia to tax work carried out in Slovenia. The paragraph 2 exception requires all conditions to be met, including length of presence, employer residence and that the pay is not borne by the employer’s permanent establishment or fixed base in Slovenia."
+                  "Check the employment article and where the work is carried out.",
+                  "Article 15 of the treaty with Serbia allows Slovenia to tax work carried out in Slovenia.",
+                  "For the exception in paragraph 2, check your length of stay and the employer’s residence.",
+                  "Also check that the pay is not borne by the employer’s permanent establishment or fixed base in Slovenia. All conditions apply together."
                 ]
               }
             ],
             "sl": [
               {
                 "title": "Kdaj lahko uporabiš KIDO 12?",
-                "markdown": "- KIDO 12 uporabi, če si bil ob izplačilu davčni rezident druge države, je slovenski plačnik davek že odtegnil in plačal, sporazum s to državo pa za ta dohodek določa oprostitev ali nižji davek.\n- Sporazum izberi glede na državo davčnega rezidentstva. Za vračilo davka od dividend, obresti in plačil za uporabo premoženjskih pravic eDavki navaja ločene obrazce KIDO 9, KIDO 10 in KIDO 11.",
+                "markdown": "- KIDO 12 lahko uporabiš, če so izpolnjeni vsi trije pogoji.\n- Ob izplačilu si bil davčni rezident druge države.\n- Slovenski izplačevalec je davek že odtegnil in plačal.\n- Sporazum z državo rezidentstva za ta dohodek določa oprostitev ali nižjo stopnjo.\n- Izberi sporazum glede na državo davčnega rezidentstva.\n- Za dividende, obresti in nadomestila za premoženjske pravice eDavki navaja KIDO 9, KIDO 10 in KIDO 11.",
                 "type": "eligibility",
                 "items": [
-                  "KIDO 12 uporabi, če si bil ob izplačilu davčni rezident druge države, je slovenski plačnik davek že odtegnil in plačal, sporazum s to državo pa za ta dohodek določa oprostitev ali nižji davek.",
-                  "Sporazum izberi glede na državo davčnega rezidentstva. Za vračilo davka od dividend, obresti in plačil za uporabo premoženjskih pravic eDavki navaja ločene obrazce KIDO 9, KIDO 10 in KIDO 11."
+                  "KIDO 12 lahko uporabiš, če so izpolnjeni vsi trije pogoji.",
+                  "Ob izplačilu si bil davčni rezident druge države.",
+                  "Slovenski izplačevalec je davek že odtegnil in plačal.",
+                  "Sporazum z državo rezidentstva za ta dohodek določa oprostitev ali nižjo stopnjo.",
+                  "Izberi sporazum glede na državo davčnega rezidentstva.",
+                  "Za dividende, obresti in nadomestila za premoženjske pravice eDavki navaja KIDO 9, KIDO 10 in KIDO 11."
                 ]
               },
               {
                 "title": "Če delaš prek študentskega servisa",
-                "markdown": "- Preveri, ali člen o študentih omogoča domače olajšave in ali v letu izplačila izpolnjuješ pogoje glede statusa in starosti. Če je davek že plačan, zahtevek vložiš pri FURS-u. Za oprostitev pred izplačilom se pri študentskem servisu pozanimaj o KIDO 4.\n- Za leto 2026 FURS navaja posebno študentsko olajšavo v višini 3.886,35 EUR davčne osnove. Za izplačila v drugem letu preveri takrat veljavni znesek.",
+                "markdown": "- Preveri, ali člen o študentih omogoča domače olajšave in ali v letu izplačila izpolnjuješ pogoje glede statusa in starosti.\n- Če je davek že plačan, zahtevek vložiš pri FURS-u.\n- Za oprostitev pred izplačilom se pri študentskem servisu pozanimaj o KIDO 4.\n- Za leto 2026 FURS navaja posebno študentsko olajšavo v višini 3.886,35 EUR davčne osnove.\n- Za izplačila v drugem letu preveri takrat veljavni znesek.",
                 "type": "actions",
                 "items": [
-                  "Preveri, ali člen o študentih omogoča domače olajšave in ali v letu izplačila izpolnjuješ pogoje glede statusa in starosti. Če je davek že plačan, zahtevek vložiš pri FURS-u. Za oprostitev pred izplačilom se pri študentskem servisu pozanimaj o KIDO 4.",
-                  "Za leto 2026 FURS navaja posebno študentsko olajšavo v višini 3.886,35 EUR davčne osnove. Za izplačila v drugem letu preveri takrat veljavni znesek."
+                  "Preveri, ali člen o študentih omogoča domače olajšave in ali v letu izplačila izpolnjuješ pogoje glede statusa in starosti.",
+                  "Če je davek že plačan, zahtevek vložiš pri FURS-u.",
+                  "Za oprostitev pred izplačilom se pri študentskem servisu pozanimaj o KIDO 4.",
+                  "Za leto 2026 FURS navaja posebno študentsko olajšavo v višini 3.886,35 EUR davčne osnove.",
+                  "Za izplačila v drugem letu preveri takrat veljavni znesek."
                 ]
               },
               {
                 "title": "Če delaš po pogodbi o zaposlitvi",
-                "markdown": "- Preveri člen o zaposlitvi in kraj opravljanja dela. Pri delu v Sloveniji člen 15 sporazuma s Srbijo dopušča obdavčitev v Sloveniji. Za izjemo iz drugega odstavka morajo biti hkrati izpolnjeni pogoji glede trajanja navzočnosti, rezidentstva delodajalca in tega, da plačila ne krije njegova stalna poslovna enota ali stalna baza v Sloveniji.",
+                "markdown": "- Preveri člen o zaposlitvi in kraj opravljanja dela.\n- Pri delu v Sloveniji člen 15 sporazuma s Srbijo dopušča obdavčitev v Sloveniji.\n- Za izjemo po drugem odstavku preveri trajanje bivanja in rezidentstvo delodajalca.\n- Preveri še, da plačila ne krije delodajalčeva stalna poslovna enota ali baza v Sloveniji. Veljajo vsi pogoji skupaj.",
                 "type": "warning",
                 "items": [
-                  "Preveri člen o zaposlitvi in kraj opravljanja dela. Pri delu v Sloveniji člen 15 sporazuma s Srbijo dopušča obdavčitev v Sloveniji. Za izjemo iz drugega odstavka morajo biti hkrati izpolnjeni pogoji glede trajanja navzočnosti, rezidentstva delodajalca in tega, da plačila ne krije njegova stalna poslovna enota ali stalna baza v Sloveniji."
+                  "Preveri člen o zaposlitvi in kraj opravljanja dela.",
+                  "Pri delu v Sloveniji člen 15 sporazuma s Srbijo dopušča obdavčitev v Sloveniji.",
+                  "Za izjemo po drugem odstavku preveri trajanje bivanja in rezidentstvo delodajalca.",
+                  "Preveri še, da plačila ne krije delodajalčeva stalna poslovna enota ali baza v Sloveniji. Veljajo vsi pogoji skupaj."
                 ]
               }
             ]
           }
         },
-        "en": "## When can you use KIDO 12?\n\n- Use KIDO 12 if you were tax resident in another country when paid, the Slovenian payer already withheld and paid the tax, and the treaty with that country exempts the income or provides for a lower tax.\n- Choose the treaty that applies to your country of tax residence. eDavki lists separate forms for refunds on dividends, interest and royalties, KIDO 9, KIDO 10 and KIDO 11.\n\n## If you work through a student employment service\n\n- Check that the student article grants domestic relief and that you meet the conditions for the year of payment, including student status and age. If tax has already been paid, submit the claim to FURS. For relief before payment, ask your student employment service about KIDO 4.\n- For 2026, FURS lists a special student allowance covering EUR 3,886.35 of the tax base. For payments in another year, check the figure that applied at the time.\n\n## If you work under an employment contract\n\n- Check the employment article and where the work is carried out. Article 15 of the treaty with Serbia allows Slovenia to tax work carried out in Slovenia. The paragraph 2 exception requires all conditions to be met, including length of presence, employer residence and that the pay is not borne by the employer’s permanent establishment or fixed base in Slovenia.",
-        "sl": "## Kdaj lahko uporabiš KIDO 12?\n\n- KIDO 12 uporabi, če si bil ob izplačilu davčni rezident druge države, je slovenski plačnik davek že odtegnil in plačal, sporazum s to državo pa za ta dohodek določa oprostitev ali nižji davek.\n- Sporazum izberi glede na državo davčnega rezidentstva. Za vračilo davka od dividend, obresti in plačil za uporabo premoženjskih pravic eDavki navaja ločene obrazce KIDO 9, KIDO 10 in KIDO 11.\n\n## Če delaš prek študentskega servisa\n\n- Preveri, ali člen o študentih omogoča domače olajšave in ali v letu izplačila izpolnjuješ pogoje glede statusa in starosti. Če je davek že plačan, zahtevek vložiš pri FURS-u. Za oprostitev pred izplačilom se pri študentskem servisu pozanimaj o KIDO 4.\n- Za leto 2026 FURS navaja posebno študentsko olajšavo v višini 3.886,35 EUR davčne osnove. Za izplačila v drugem letu preveri takrat veljavni znesek.\n\n## Če delaš po pogodbi o zaposlitvi\n\n- Preveri člen o zaposlitvi in kraj opravljanja dela. Pri delu v Sloveniji člen 15 sporazuma s Srbijo dopušča obdavčitev v Sloveniji. Za izjemo iz drugega odstavka morajo biti hkrati izpolnjeni pogoji glede trajanja navzočnosti, rezidentstva delodajalca in tega, da plačila ne krije njegova stalna poslovna enota ali stalna baza v Sloveniji."
+        "en": "## When can you use KIDO 12?\n\n- Use KIDO 12 if all three conditions are met.\n- You were a tax resident of another country when the payment was made.\n- The Slovenian payer has already withheld and paid the tax.\n- The treaty with your country of residence grants an exemption or a lower rate for that income.\n- Use the treaty for your country of tax residence.\n- For dividends, interest and royalties, eDavki lists KIDO 9, KIDO 10 and KIDO 11.\n\n## If you work through a student employment service\n\n- Check that the student article grants domestic relief and that you meet the conditions for the year of payment, including student status and age.\n- If tax has already been paid, submit the claim to FURS.\n- For relief before payment, ask your student employment service about KIDO 4.\n- For 2026, FURS lists a special student allowance covering EUR 3,886.35 of the tax base.\n- For payments in another year, check the figure that applied at the time.\n\n## If you work under an employment contract\n\n- Check the employment article and where the work is carried out.\n- Article 15 of the treaty with Serbia allows Slovenia to tax work carried out in Slovenia.\n- For the exception in paragraph 2, check your length of stay and the employer’s residence.\n- Also check that the pay is not borne by the employer’s permanent establishment or fixed base in Slovenia. All conditions apply together.",
+        "sl": "## Kdaj lahko uporabiš KIDO 12?\n\n- KIDO 12 lahko uporabiš, če so izpolnjeni vsi trije pogoji.\n- Ob izplačilu si bil davčni rezident druge države.\n- Slovenski izplačevalec je davek že odtegnil in plačal.\n- Sporazum z državo rezidentstva za ta dohodek določa oprostitev ali nižjo stopnjo.\n- Izberi sporazum glede na državo davčnega rezidentstva.\n- Za dividende, obresti in nadomestila za premoženjske pravice eDavki navaja KIDO 9, KIDO 10 in KIDO 11.\n\n## Če delaš prek študentskega servisa\n\n- Preveri, ali člen o študentih omogoča domače olajšave in ali v letu izplačila izpolnjuješ pogoje glede statusa in starosti.\n- Če je davek že plačan, zahtevek vložiš pri FURS-u.\n- Za oprostitev pred izplačilom se pri študentskem servisu pozanimaj o KIDO 4.\n- Za leto 2026 FURS navaja posebno študentsko olajšavo v višini 3.886,35 EUR davčne osnove.\n- Za izplačila v drugem letu preveri takrat veljavni znesek.\n\n## Če delaš po pogodbi o zaposlitvi\n\n- Preveri člen o zaposlitvi in kraj opravljanja dela.\n- Pri delu v Sloveniji člen 15 sporazuma s Srbijo dopušča obdavčitev v Sloveniji.\n- Za izjemo po drugem odstavku preveri trajanje bivanja in rezidentstvo delodajalca.\n- Preveri še, da plačila ne krije delodajalčeva stalna poslovna enota ali baza v Sloveniji. Veljajo vsi pogoji skupaj."
       },
       "ciljna_skupina": "ALL"
     },
@@ -6314,7 +7004,7 @@ declare
         "sl": "Pridobi dokazilo o davčnem rezidentstvu"
       },
       "opis": {
-        "sr": "## Kako potvrđuješ rezidentstvo?\n\n- U rubrici 7 obrasca KIDO 12 rezidentstvo u vreme primitka prihoda potvrđuje nadležni strani poreski organ. Pripremi datume isplata i zatraži potvrdu koja ih pokriva.\n- Ako imaš zasebnu poresku potvrdu, pitaj FURS da li je prihvata umesto overe rubrike 7 za tvoje isplate. Potvrda o prijavljenoj adresi može biti prilog za dobijanje poreske potvrde i sama ne potvrđuje poreski status za KIDO 12.\n\n## Ako si poreski rezident Srbije\n\n- Podnesi potpisan zahtev nadležnoj filijali Poreske uprave Srbije prema mestu prebivališta ili boravišta. Možeš ga predati na pisarnici, poštom ili na objavljenu adresu za elektronske podneske. Navedi lične podatke, adresu, Sloveniju kao državu za primenu sporazuma, godinu isplate i datum zahteva.\n- Za POR-1 domaće fizičko lice po uputstvu filijale prilaže potvrdu MUP-a o prebivalištu sa datumom prijave i dokaz o uplati srpske administrativne takse. Proveri važeći iznos i podatke za uplatu. Ako FURS traži overu rubrike 7, dostavi filijali dvojezični KIDO 12 i zatraži potvrdu na tom obrascu.",
+        "sr": "## Kako potvrđuješ rezidentstvo?\n\n- U rubrici 7 obrasca KIDO 12 strani poreski organ potvrđuje rezidentstvo u vreme isplate.\n- Zapiši datume isplata i traži potvrdu koja ih pokriva.\n- Ako već imaš poresku potvrdu, pitaj FURS da li je prihvata umesto overe rubrike 7 za te isplate.\n- Potvrda o adresi može biti prilog za poresku potvrdu. Sama ne dokazuje poreski status za KIDO 12.\n\n## Ako si poreski rezident Srbije\n\n- Podnesi potpisan zahtev nadležnoj filijali Poreske uprave Srbije prema mestu prebivališta ili boravišta.\n- Možeš ga predati na pisarnici, poštom ili na objavljenu adresu za elektronske podneske.\n- Navedi lične podatke, adresu, Sloveniju kao državu za primenu sporazuma, godinu isplate i datum zahteva.\n\n## Šta prilažeš u Srbiji?\n\n- Ako kao domaće fizičko lice tražiš POR-1, proveri uputstvo filijale.\n- Za POR-1 priloži potvrdu MUP-a o prebivalištu sa datumom prijave.\n- Za POR-1 priloži i dokaz o uplati srpske administrativne takse.\n- Proveri važeći iznos i podatke za uplatu.\n- Ako FURS traži overu rubrike 7, odnesi dvojezični KIDO 12 u filijalu i traži potvrdu na obrascu.",
         "_meta": {
           "slug": "get-tax-residence-certificate",
           "summary": {
@@ -6363,67 +7053,112 @@ declare
             "sr": [
               {
                 "title": "Kako potvrđuješ rezidentstvo?",
-                "markdown": "- U rubrici 7 obrasca KIDO 12 rezidentstvo u vreme primitka prihoda potvrđuje nadležni strani poreski organ. Pripremi datume isplata i zatraži potvrdu koja ih pokriva.\n- Ako imaš zasebnu poresku potvrdu, pitaj FURS da li je prihvata umesto overe rubrike 7 za tvoje isplate. Potvrda o prijavljenoj adresi može biti prilog za dobijanje poreske potvrde i sama ne potvrđuje poreski status za KIDO 12.",
+                "markdown": "- U rubrici 7 obrasca KIDO 12 strani poreski organ potvrđuje rezidentstvo u vreme isplate.\n- Zapiši datume isplata i traži potvrdu koja ih pokriva.\n- Ako već imaš poresku potvrdu, pitaj FURS da li je prihvata umesto overe rubrike 7 za te isplate.\n- Potvrda o adresi može biti prilog za poresku potvrdu. Sama ne dokazuje poreski status za KIDO 12.",
                 "type": "actions",
                 "items": [
-                  "U rubrici 7 obrasca KIDO 12 rezidentstvo u vreme primitka prihoda potvrđuje nadležni strani poreski organ. Pripremi datume isplata i zatraži potvrdu koja ih pokriva.",
-                  "Ako imaš zasebnu poresku potvrdu, pitaj FURS da li je prihvata umesto overe rubrike 7 za tvoje isplate. Potvrda o prijavljenoj adresi može biti prilog za dobijanje poreske potvrde i sama ne potvrđuje poreski status za KIDO 12."
+                  "U rubrici 7 obrasca KIDO 12 strani poreski organ potvrđuje rezidentstvo u vreme isplate.",
+                  "Zapiši datume isplata i traži potvrdu koja ih pokriva.",
+                  "Ako već imaš poresku potvrdu, pitaj FURS da li je prihvata umesto overe rubrike 7 za te isplate.",
+                  "Potvrda o adresi može biti prilog za poresku potvrdu. Sama ne dokazuje poreski status za KIDO 12."
                 ]
               },
               {
                 "title": "Ako si poreski rezident Srbije",
-                "markdown": "- Podnesi potpisan zahtev nadležnoj filijali Poreske uprave Srbije prema mestu prebivališta ili boravišta. Možeš ga predati na pisarnici, poštom ili na objavljenu adresu za elektronske podneske. Navedi lične podatke, adresu, Sloveniju kao državu za primenu sporazuma, godinu isplate i datum zahteva.\n- Za POR-1 domaće fizičko lice po uputstvu filijale prilaže potvrdu MUP-a o prebivalištu sa datumom prijave i dokaz o uplati srpske administrativne takse. Proveri važeći iznos i podatke za uplatu. Ako FURS traži overu rubrike 7, dostavi filijali dvojezični KIDO 12 i zatraži potvrdu na tom obrascu.",
+                "markdown": "- Podnesi potpisan zahtev nadležnoj filijali Poreske uprave Srbije prema mestu prebivališta ili boravišta.\n- Možeš ga predati na pisarnici, poštom ili na objavljenu adresu za elektronske podneske.\n- Navedi lične podatke, adresu, Sloveniju kao državu za primenu sporazuma, godinu isplate i datum zahteva.",
                 "type": "location",
                 "items": [
-                  "Podnesi potpisan zahtev nadležnoj filijali Poreske uprave Srbije prema mestu prebivališta ili boravišta. Možeš ga predati na pisarnici, poštom ili na objavljenu adresu za elektronske podneske. Navedi lične podatke, adresu, Sloveniju kao državu za primenu sporazuma, godinu isplate i datum zahteva.",
-                  "Za POR-1 domaće fizičko lice po uputstvu filijale prilaže potvrdu MUP-a o prebivalištu sa datumom prijave i dokaz o uplati srpske administrativne takse. Proveri važeći iznos i podatke za uplatu. Ako FURS traži overu rubrike 7, dostavi filijali dvojezični KIDO 12 i zatraži potvrdu na tom obrascu."
+                  "Podnesi potpisan zahtev nadležnoj filijali Poreske uprave Srbije prema mestu prebivališta ili boravišta.",
+                  "Možeš ga predati na pisarnici, poštom ili na objavljenu adresu za elektronske podneske.",
+                  "Navedi lične podatke, adresu, Sloveniju kao državu za primenu sporazuma, godinu isplate i datum zahteva."
+                ]
+              },
+              {
+                "title": "Šta prilažeš u Srbiji?",
+                "markdown": "- Ako kao domaće fizičko lice tražiš POR-1, proveri uputstvo filijale.\n- Za POR-1 priloži potvrdu MUP-a o prebivalištu sa datumom prijave.\n- Za POR-1 priloži i dokaz o uplati srpske administrativne takse.\n- Proveri važeći iznos i podatke za uplatu.\n- Ako FURS traži overu rubrike 7, odnesi dvojezični KIDO 12 u filijalu i traži potvrdu na obrascu.",
+                "type": "actions",
+                "items": [
+                  "Ako kao domaće fizičko lice tražiš POR-1, proveri uputstvo filijale.",
+                  "Za POR-1 priloži potvrdu MUP-a o prebivalištu sa datumom prijave.",
+                  "Za POR-1 priloži i dokaz o uplati srpske administrativne takse.",
+                  "Proveri važeći iznos i podatke za uplatu.",
+                  "Ako FURS traži overu rubrike 7, odnesi dvojezični KIDO 12 u filijalu i traži potvrdu na obrascu."
                 ]
               }
             ],
             "en": [
               {
                 "title": "How do you prove tax residence?",
-                "markdown": "- The competent foreign tax authority certifies your residence at the time of payment in section 7 of KIDO 12. Gather the payment dates and request certification that covers them.\n- If you have a separate tax residence certificate, ask FURS whether it accepts it in place of certification in section 7 for your payments. Proof of a registered address may support a request for a tax certificate and does not by itself prove tax residence for KIDO 12.",
+                "markdown": "- In section 7 of KIDO 12, the foreign tax authority certifies residence at the time of payment.\n- Note your payment dates and request a certificate covering them.\n- If you have a separate tax certificate, ask FURS if it accepts it in place of certifying section 7 for those payments.\n- Proof of address can support the request for a tax certificate. On its own it does not prove tax status for KIDO 12.",
                 "type": "actions",
                 "items": [
-                  "The competent foreign tax authority certifies your residence at the time of payment in section 7 of KIDO 12. Gather the payment dates and request certification that covers them.",
-                  "If you have a separate tax residence certificate, ask FURS whether it accepts it in place of certification in section 7 for your payments. Proof of a registered address may support a request for a tax certificate and does not by itself prove tax residence for KIDO 12."
+                  "In section 7 of KIDO 12, the foreign tax authority certifies residence at the time of payment.",
+                  "Note your payment dates and request a certificate covering them.",
+                  "If you have a separate tax certificate, ask FURS if it accepts it in place of certifying section 7 for those payments.",
+                  "Proof of address can support the request for a tax certificate. On its own it does not prove tax status for KIDO 12."
                 ]
               },
               {
                 "title": "If you are tax resident in Serbia",
-                "markdown": "- Submit a signed request to the Serbian Tax Administration office responsible for your permanent or temporary address. You can submit it at the registry desk, by post or to the published address for electronic submissions. Include your personal details, address, Slovenia as the treaty country, the payment year and the date of your request.\n- For POR-1, follow the branch’s instructions for resident individuals. Attach the Serbian Interior Ministry’s proof of registered residence showing the registration date and proof of payment of the Serbian administrative fee. Check the current amount and payment details. If FURS requires section 7 to be certified, give the branch the bilingual KIDO 12 and request certification on that form.",
+                "markdown": "- Submit a signed request to the Serbian Tax Administration office responsible for your permanent or temporary address.\n- You can submit it at the registry desk, by post or to the published address for electronic submissions.\n- Include your personal details, address, Slovenia as the treaty country, the payment year and the date of your request.",
                 "type": "location",
                 "items": [
-                  "Submit a signed request to the Serbian Tax Administration office responsible for your permanent or temporary address. You can submit it at the registry desk, by post or to the published address for electronic submissions. Include your personal details, address, Slovenia as the treaty country, the payment year and the date of your request.",
-                  "For POR-1, follow the branch’s instructions for resident individuals. Attach the Serbian Interior Ministry’s proof of registered residence showing the registration date and proof of payment of the Serbian administrative fee. Check the current amount and payment details. If FURS requires section 7 to be certified, give the branch the bilingual KIDO 12 and request certification on that form."
+                  "Submit a signed request to the Serbian Tax Administration office responsible for your permanent or temporary address.",
+                  "You can submit it at the registry desk, by post or to the published address for electronic submissions.",
+                  "Include your personal details, address, Slovenia as the treaty country, the payment year and the date of your request."
+                ]
+              },
+              {
+                "title": "What should you attach in Serbia?",
+                "markdown": "- If you are applying for POR-1 as a domestic individual, check the branch instructions.\n- For POR-1, attach the MUP residence certificate showing the registration date.\n- For POR-1, also attach proof of payment of the Serbian administrative fee.\n- Check the current amount and payment details.\n- If FURS requires certification in section 7, take the bilingual KIDO 12 to your branch and ask it to certify the form.",
+                "type": "actions",
+                "items": [
+                  "If you are applying for POR-1 as a domestic individual, check the branch instructions.",
+                  "For POR-1, attach the MUP residence certificate showing the registration date.",
+                  "For POR-1, also attach proof of payment of the Serbian administrative fee.",
+                  "Check the current amount and payment details.",
+                  "If FURS requires certification in section 7, take the bilingual KIDO 12 to your branch and ask it to certify the form."
                 ]
               }
             ],
             "sl": [
               {
                 "title": "Kako dokažeš rezidentstvo?",
-                "markdown": "- V točki 7 obrazca KIDO 12 rezidentstvo v času prejema dohodka potrdi pristojni tuji davčni organ. Pripravi datume izplačil in zaprosi za potrditev, ki jih zajema.\n- Če imaš ločeno davčno potrdilo, pri FURS-u preveri, ali ga za tvoja izplačila sprejme namesto potrditve točke 7. Potrdilo o prijavljenem prebivališču je lahko priloga k zahtevi za davčno potrdilo in samo po sebi ne dokazuje davčnega rezidentstva za KIDO 12.",
+                "markdown": "- V rubriki 7 obrazca KIDO 12 tuji davčni organ potrdi rezidentstvo ob izplačilu.\n- Zapiši datume izplačil in zaprosi za potrdilo, ki jih zajema.\n- Če že imaš davčno potrdilo, vprašaj FURS, ali ga za ta izplačila sprejme namesto overitve rubrike 7.\n- Potrdilo o naslovu je lahko priloga za davčno potrdilo. Samo po sebi ne dokazuje statusa za KIDO 12.",
                 "type": "actions",
                 "items": [
-                  "V točki 7 obrazca KIDO 12 rezidentstvo v času prejema dohodka potrdi pristojni tuji davčni organ. Pripravi datume izplačil in zaprosi za potrditev, ki jih zajema.",
-                  "Če imaš ločeno davčno potrdilo, pri FURS-u preveri, ali ga za tvoja izplačila sprejme namesto potrditve točke 7. Potrdilo o prijavljenem prebivališču je lahko priloga k zahtevi za davčno potrdilo in samo po sebi ne dokazuje davčnega rezidentstva za KIDO 12."
+                  "V rubriki 7 obrazca KIDO 12 tuji davčni organ potrdi rezidentstvo ob izplačilu.",
+                  "Zapiši datume izplačil in zaprosi za potrdilo, ki jih zajema.",
+                  "Če že imaš davčno potrdilo, vprašaj FURS, ali ga za ta izplačila sprejme namesto overitve rubrike 7.",
+                  "Potrdilo o naslovu je lahko priloga za davčno potrdilo. Samo po sebi ne dokazuje statusa za KIDO 12."
                 ]
               },
               {
                 "title": "Če si davčni rezident Srbije",
-                "markdown": "- Podpisano zahtevo vloži pri pristojni izpostavi srbske davčne uprave glede na prebivališče ali bivališče. Oddaš jo lahko v vložišču, po pošti ali na objavljeni naslov za elektronske vloge. Navedi osebne podatke, naslov, Slovenijo kot državo za uporabo sporazuma, leto izplačila in datum vloge.\n- Po navodilih izpostave domača fizična oseba za POR-1 priloži potrdilo srbskega notranjega ministrstva o prebivališču z datumom prijave in dokazilo o plačilu srbske upravne takse. Preveri veljavni znesek in podatke za plačilo. Če FURS zahteva potrditev točke 7, izpostavi predloži dvojezični KIDO 12 in zaprosi za potrditev na tem obrazcu.",
+                "markdown": "- Podpisano zahtevo vloži pri pristojni izpostavi srbske davčne uprave glede na prebivališče ali bivališče.\n- Oddaš jo lahko v vložišču, po pošti ali na objavljeni naslov za elektronske vloge.\n- Navedi osebne podatke, naslov, Slovenijo kot državo za uporabo sporazuma, leto izplačila in datum vloge.",
                 "type": "location",
                 "items": [
-                  "Podpisano zahtevo vloži pri pristojni izpostavi srbske davčne uprave glede na prebivališče ali bivališče. Oddaš jo lahko v vložišču, po pošti ali na objavljeni naslov za elektronske vloge. Navedi osebne podatke, naslov, Slovenijo kot državo za uporabo sporazuma, leto izplačila in datum vloge.",
-                  "Po navodilih izpostave domača fizična oseba za POR-1 priloži potrdilo srbskega notranjega ministrstva o prebivališču z datumom prijave in dokazilo o plačilu srbske upravne takse. Preveri veljavni znesek in podatke za plačilo. Če FURS zahteva potrditev točke 7, izpostavi predloži dvojezični KIDO 12 in zaprosi za potrditev na tem obrazcu."
+                  "Podpisano zahtevo vloži pri pristojni izpostavi srbske davčne uprave glede na prebivališče ali bivališče.",
+                  "Oddaš jo lahko v vložišču, po pošti ali na objavljeni naslov za elektronske vloge.",
+                  "Navedi osebne podatke, naslov, Slovenijo kot državo za uporabo sporazuma, leto izplačila in datum vloge."
+                ]
+              },
+              {
+                "title": "Kaj priložiš v Srbiji?",
+                "markdown": "- Če kot domača fizična oseba zahtevaš POR-1, preveri navodila izpostave.\n- Za POR-1 priloži potrdilo MUP o prebivališču z datumom prijave.\n- Za POR-1 priloži tudi dokazilo o plačilu srbske upravne takse.\n- Preveri veljavni znesek in podatke za plačilo.\n- Če FURS zahteva overitev rubrike 7, predloži dvojezični KIDO 12 izpostavi in zaprosi za potrditev na obrazcu.",
+                "type": "actions",
+                "items": [
+                  "Če kot domača fizična oseba zahtevaš POR-1, preveri navodila izpostave.",
+                  "Za POR-1 priloži potrdilo MUP o prebivališču z datumom prijave.",
+                  "Za POR-1 priloži tudi dokazilo o plačilu srbske upravne takse.",
+                  "Preveri veljavni znesek in podatke za plačilo.",
+                  "Če FURS zahteva overitev rubrike 7, predloži dvojezični KIDO 12 izpostavi in zaprosi za potrditev na obrazcu."
                 ]
               }
             ]
           }
         },
-        "en": "## How do you prove tax residence?\n\n- The competent foreign tax authority certifies your residence at the time of payment in section 7 of KIDO 12. Gather the payment dates and request certification that covers them.\n- If you have a separate tax residence certificate, ask FURS whether it accepts it in place of certification in section 7 for your payments. Proof of a registered address may support a request for a tax certificate and does not by itself prove tax residence for KIDO 12.\n\n## If you are tax resident in Serbia\n\n- Submit a signed request to the Serbian Tax Administration office responsible for your permanent or temporary address. You can submit it at the registry desk, by post or to the published address for electronic submissions. Include your personal details, address, Slovenia as the treaty country, the payment year and the date of your request.\n- For POR-1, follow the branch’s instructions for resident individuals. Attach the Serbian Interior Ministry’s proof of registered residence showing the registration date and proof of payment of the Serbian administrative fee. Check the current amount and payment details. If FURS requires section 7 to be certified, give the branch the bilingual KIDO 12 and request certification on that form.",
-        "sl": "## Kako dokažeš rezidentstvo?\n\n- V točki 7 obrazca KIDO 12 rezidentstvo v času prejema dohodka potrdi pristojni tuji davčni organ. Pripravi datume izplačil in zaprosi za potrditev, ki jih zajema.\n- Če imaš ločeno davčno potrdilo, pri FURS-u preveri, ali ga za tvoja izplačila sprejme namesto potrditve točke 7. Potrdilo o prijavljenem prebivališču je lahko priloga k zahtevi za davčno potrdilo in samo po sebi ne dokazuje davčnega rezidentstva za KIDO 12.\n\n## Če si davčni rezident Srbije\n\n- Podpisano zahtevo vloži pri pristojni izpostavi srbske davčne uprave glede na prebivališče ali bivališče. Oddaš jo lahko v vložišču, po pošti ali na objavljeni naslov za elektronske vloge. Navedi osebne podatke, naslov, Slovenijo kot državo za uporabo sporazuma, leto izplačila in datum vloge.\n- Po navodilih izpostave domača fizična oseba za POR-1 priloži potrdilo srbskega notranjega ministrstva o prebivališču z datumom prijave in dokazilo o plačilu srbske upravne takse. Preveri veljavni znesek in podatke za plačilo. Če FURS zahteva potrditev točke 7, izpostavi predloži dvojezični KIDO 12 in zaprosi za potrditev na tem obrazcu."
+        "en": "## How do you prove tax residence?\n\n- In section 7 of KIDO 12, the foreign tax authority certifies residence at the time of payment.\n- Note your payment dates and request a certificate covering them.\n- If you have a separate tax certificate, ask FURS if it accepts it in place of certifying section 7 for those payments.\n- Proof of address can support the request for a tax certificate. On its own it does not prove tax status for KIDO 12.\n\n## If you are tax resident in Serbia\n\n- Submit a signed request to the Serbian Tax Administration office responsible for your permanent or temporary address.\n- You can submit it at the registry desk, by post or to the published address for electronic submissions.\n- Include your personal details, address, Slovenia as the treaty country, the payment year and the date of your request.\n\n## What should you attach in Serbia?\n\n- If you are applying for POR-1 as a domestic individual, check the branch instructions.\n- For POR-1, attach the MUP residence certificate showing the registration date.\n- For POR-1, also attach proof of payment of the Serbian administrative fee.\n- Check the current amount and payment details.\n- If FURS requires certification in section 7, take the bilingual KIDO 12 to your branch and ask it to certify the form.",
+        "sl": "## Kako dokažeš rezidentstvo?\n\n- V rubriki 7 obrazca KIDO 12 tuji davčni organ potrdi rezidentstvo ob izplačilu.\n- Zapiši datume izplačil in zaprosi za potrdilo, ki jih zajema.\n- Če že imaš davčno potrdilo, vprašaj FURS, ali ga za ta izplačila sprejme namesto overitve rubrike 7.\n- Potrdilo o naslovu je lahko priloga za davčno potrdilo. Samo po sebi ne dokazuje statusa za KIDO 12.\n\n## Če si davčni rezident Srbije\n\n- Podpisano zahtevo vloži pri pristojni izpostavi srbske davčne uprave glede na prebivališče ali bivališče.\n- Oddaš jo lahko v vložišču, po pošti ali na objavljeni naslov za elektronske vloge.\n- Navedi osebne podatke, naslov, Slovenijo kot državo za uporabo sporazuma, leto izplačila in datum vloge.\n\n## Kaj priložiš v Srbiji?\n\n- Če kot domača fizična oseba zahtevaš POR-1, preveri navodila izpostave.\n- Za POR-1 priloži potrdilo MUP o prebivališču z datumom prijave.\n- Za POR-1 priloži tudi dokazilo o plačilu srbske upravne takse.\n- Preveri veljavni znesek in podatke za plačilo.\n- Če FURS zahteva overitev rubrike 7, predloži dvojezični KIDO 12 izpostavi in zaprosi za potrditev na obrazcu."
       },
       "ciljna_skupina": "ALL"
     },
@@ -6436,7 +7171,7 @@ declare
         "sl": "Zberi podatke o izplačilih in davku"
       },
       "opis": {
-        "sr": "## Studentski rad\n\n- Zatraži od svog studentskog servisa specifikaciju po isplatama za godinu za koju tražiš povrat. Trebaju ti podaci o isplatiocu, datumi isplata, iznosi prihoda i odbijene akontacije.\n- Ako si radio preko e-Študentskog Servisa, zatraži dokumenta preko kontakta na njihovoj stranici za KIDO 12. Nakon uplate na račun servis ti na zahtev šalje pripremljeni obrazac i specifikaciju mejlom.\n- Od škole ili fakulteta zatraži potvrdu o statusu za period isplata. Ako pravo zasnivaš na izuzetku od starosnog uslova, pripremi i dokaz o prvom upisu.\n\n## Mejl koji možeš poslati servisu\n\n- Zameni datume i ime u uglastim zagradama. Pošalji poruku svom studentskom servisu.\n- Zadeva: Prošnja za KIDO 12 in specifikacijo izplačil\n- Pozdravljeni, prosim, da mi za zahtevek KIDO 12 pošljete pripravljen obrazec in specifikacijo izplačil za obdobje od [datum] do [datum], z datumi izplačil, zneski dohodka in odtegnjeno akontacijo dohodnine. Hvala in lep pozdrav, [ime in priimek]\n\n## Zarada ili druga isplata\n\n- Od isplatioca zatraži obračun ili potvrdu sa iznosom prihoda i porezom koji je odbijen i plaćen. Pripremi dodatne dokaze koji potkrepljuju član sporazuma na koji se pozivaš, na primer ugovor o radu ako je bitan za taj slučaj.\n\n## Jedna ili više isplata\n\n- Opšte uputstvo KIDO 12 traži poseban zahtev za svaku isplatu. FURS za studentski rad dopušta da u jednom zahtevu obuhvatiš više isplata uz njihovu specifikaciju. Ako imaš više servisa ili godina, prikupi podatke razvrstane po isplatiocu i godini i proveri sa FURS-om kako da ih priložiš.",
+        "sr": "## Studentski rad\n\n- Zatraži od svog studentskog servisa specifikaciju po isplatama za godinu za koju tražiš povrat.\n- Trebaju ti podaci o isplatiocu, datumi isplata, iznosi prihoda i odbijene akontacije.\n- Ako si radio preko e-Študentskog Servisa, koristi kontakt na njihovoj stranici za KIDO 12.\n- Posle uplate na račun servis ti na zahtev šalje pripremljeni obrazac i specifikaciju mejlom.\n- Od škole ili fakulteta zatraži potvrdu o statusu za period isplata.\n- Ako pravo zasnivaš na izuzetku od starosnog uslova, pripremi i dokaz o prvom upisu.\n\n## Mejl koji možeš poslati servisu\n\n- Zameni datume i ime u uglastim zagradama. Pošalji poruku svom studentskom servisu.\n- Zadeva: Prošnja za KIDO 12 in specifikacijo izplačil\n- Pozdravljeni, za KIDO 12 prosim za pripravljen obrazec in specifikacijo izplačil od [datum] do [datum]. Potrebujem datume, zneske in odtegnjeno akontacijo. Hvala, [ime in priimek]\n\n## Zarada ili druga isplata\n\n- Od isplatioca zatraži obračun ili potvrdu sa iznosom prihoda i porezom koji je odbijen i plaćen.\n- Pripremi dodatne dokaze koji potkrepljuju član sporazuma na koji se pozivaš, na primer ugovor o radu ako je bitan za taj slučaj.\n\n## Jedna ili više isplata\n\n- Opšte uputstvo KIDO 12 traži poseban zahtev za svaku isplatu.\n- FURS za studentski rad dopušta da u jednom zahtevu obuhvatiš više isplata uz njihovu specifikaciju.\n- Ako imaš više servisa ili godina, prikupi podatke razvrstane po isplatiocu i godini i proveri sa FURS-om kako da ih priložiš.",
         "_meta": {
           "slug": "collect-payment-records",
           "summary": {
@@ -6505,121 +7240,139 @@ declare
             "sr": [
               {
                 "title": "Studentski rad",
-                "markdown": "- Zatraži od svog studentskog servisa specifikaciju po isplatama za godinu za koju tražiš povrat. Trebaju ti podaci o isplatiocu, datumi isplata, iznosi prihoda i odbijene akontacije.\n- Ako si radio preko e-Študentskog Servisa, zatraži dokumenta preko kontakta na njihovoj stranici za KIDO 12. Nakon uplate na račun servis ti na zahtev šalje pripremljeni obrazac i specifikaciju mejlom.\n- Od škole ili fakulteta zatraži potvrdu o statusu za period isplata. Ako pravo zasnivaš na izuzetku od starosnog uslova, pripremi i dokaz o prvom upisu.",
+                "markdown": "- Zatraži od svog studentskog servisa specifikaciju po isplatama za godinu za koju tražiš povrat.\n- Trebaju ti podaci o isplatiocu, datumi isplata, iznosi prihoda i odbijene akontacije.\n- Ako si radio preko e-Študentskog Servisa, koristi kontakt na njihovoj stranici za KIDO 12.\n- Posle uplate na račun servis ti na zahtev šalje pripremljeni obrazac i specifikaciju mejlom.\n- Od škole ili fakulteta zatraži potvrdu o statusu za period isplata.\n- Ako pravo zasnivaš na izuzetku od starosnog uslova, pripremi i dokaz o prvom upisu.",
                 "type": "actions",
                 "items": [
-                  "Zatraži od svog studentskog servisa specifikaciju po isplatama za godinu za koju tražiš povrat. Trebaju ti podaci o isplatiocu, datumi isplata, iznosi prihoda i odbijene akontacije.",
-                  "Ako si radio preko e-Študentskog Servisa, zatraži dokumenta preko kontakta na njihovoj stranici za KIDO 12. Nakon uplate na račun servis ti na zahtev šalje pripremljeni obrazac i specifikaciju mejlom.",
-                  "Od škole ili fakulteta zatraži potvrdu o statusu za period isplata. Ako pravo zasnivaš na izuzetku od starosnog uslova, pripremi i dokaz o prvom upisu."
+                  "Zatraži od svog studentskog servisa specifikaciju po isplatama za godinu za koju tražiš povrat.",
+                  "Trebaju ti podaci o isplatiocu, datumi isplata, iznosi prihoda i odbijene akontacije.",
+                  "Ako si radio preko e-Študentskog Servisa, koristi kontakt na njihovoj stranici za KIDO 12.",
+                  "Posle uplate na račun servis ti na zahtev šalje pripremljeni obrazac i specifikaciju mejlom.",
+                  "Od škole ili fakulteta zatraži potvrdu o statusu za period isplata.",
+                  "Ako pravo zasnivaš na izuzetku od starosnog uslova, pripremi i dokaz o prvom upisu."
                 ]
               },
               {
                 "title": "Mejl koji možeš poslati servisu",
-                "markdown": "- Zameni datume i ime u uglastim zagradama. Pošalji poruku svom studentskom servisu.\n- Zadeva: Prošnja za KIDO 12 in specifikacijo izplačil\n- Pozdravljeni, prosim, da mi za zahtevek KIDO 12 pošljete pripravljen obrazec in specifikacijo izplačil za obdobje od [datum] do [datum], z datumi izplačil, zneski dohodka in odtegnjeno akontacijo dohodnine. Hvala in lep pozdrav, [ime in priimek]",
+                "markdown": "- Zameni datume i ime u uglastim zagradama. Pošalji poruku svom studentskom servisu.\n- Zadeva: Prošnja za KIDO 12 in specifikacijo izplačil\n- Pozdravljeni, za KIDO 12 prosim za pripravljen obrazec in specifikacijo izplačil od [datum] do [datum]. Potrebujem datume, zneske in odtegnjeno akontacijo. Hvala, [ime in priimek]",
                 "type": "actions",
                 "items": [
                   "Zameni datume i ime u uglastim zagradama. Pošalji poruku svom studentskom servisu.",
                   "Zadeva: Prošnja za KIDO 12 in specifikacijo izplačil",
-                  "Pozdravljeni, prosim, da mi za zahtevek KIDO 12 pošljete pripravljen obrazec in specifikacijo izplačil za obdobje od [datum] do [datum], z datumi izplačil, zneski dohodka in odtegnjeno akontacijo dohodnine. Hvala in lep pozdrav, [ime in priimek]"
+                  "Pozdravljeni, za KIDO 12 prosim za pripravljen obrazec in specifikacijo izplačil od [datum] do [datum]. Potrebujem datume, zneske in odtegnjeno akontacijo. Hvala, [ime in priimek]"
                 ]
               },
               {
                 "title": "Zarada ili druga isplata",
-                "markdown": "- Od isplatioca zatraži obračun ili potvrdu sa iznosom prihoda i porezom koji je odbijen i plaćen. Pripremi dodatne dokaze koji potkrepljuju član sporazuma na koji se pozivaš, na primer ugovor o radu ako je bitan za taj slučaj.",
+                "markdown": "- Od isplatioca zatraži obračun ili potvrdu sa iznosom prihoda i porezom koji je odbijen i plaćen.\n- Pripremi dodatne dokaze koji potkrepljuju član sporazuma na koji se pozivaš, na primer ugovor o radu ako je bitan za taj slučaj.",
                 "type": "actions",
                 "items": [
-                  "Od isplatioca zatraži obračun ili potvrdu sa iznosom prihoda i porezom koji je odbijen i plaćen. Pripremi dodatne dokaze koji potkrepljuju član sporazuma na koji se pozivaš, na primer ugovor o radu ako je bitan za taj slučaj."
+                  "Od isplatioca zatraži obračun ili potvrdu sa iznosom prihoda i porezom koji je odbijen i plaćen.",
+                  "Pripremi dodatne dokaze koji potkrepljuju član sporazuma na koji se pozivaš, na primer ugovor o radu ako je bitan za taj slučaj."
                 ]
               },
               {
                 "title": "Jedna ili više isplata",
-                "markdown": "- Opšte uputstvo KIDO 12 traži poseban zahtev za svaku isplatu. FURS za studentski rad dopušta da u jednom zahtevu obuhvatiš više isplata uz njihovu specifikaciju. Ako imaš više servisa ili godina, prikupi podatke razvrstane po isplatiocu i godini i proveri sa FURS-om kako da ih priložiš.",
+                "markdown": "- Opšte uputstvo KIDO 12 traži poseban zahtev za svaku isplatu.\n- FURS za studentski rad dopušta da u jednom zahtevu obuhvatiš više isplata uz njihovu specifikaciju.\n- Ako imaš više servisa ili godina, prikupi podatke razvrstane po isplatiocu i godini i proveri sa FURS-om kako da ih priložiš.",
                 "type": "warning",
                 "items": [
-                  "Opšte uputstvo KIDO 12 traži poseban zahtev za svaku isplatu. FURS za studentski rad dopušta da u jednom zahtevu obuhvatiš više isplata uz njihovu specifikaciju. Ako imaš više servisa ili godina, prikupi podatke razvrstane po isplatiocu i godini i proveri sa FURS-om kako da ih priložiš."
+                  "Opšte uputstvo KIDO 12 traži poseban zahtev za svaku isplatu.",
+                  "FURS za studentski rad dopušta da u jednom zahtevu obuhvatiš više isplata uz njihovu specifikaciju.",
+                  "Ako imaš više servisa ili godina, prikupi podatke razvrstane po isplatiocu i godini i proveri sa FURS-om kako da ih priložiš."
                 ]
               }
             ],
             "en": [
               {
                 "title": "Student work",
-                "markdown": "- Ask your student employment service for an itemized statement for the year you are claiming. You need the payer’s details, payment dates, income amounts and tax withheld.\n- If you worked through e-Študentski Servis, request the documents using the contact on its KIDO 12 page. After the payment reaches your account, the service will email you the prepared form and statement on request.\n- Ask your school or university for proof of student status covering the payment period. If you rely on an exception to the age condition, prepare evidence of your first enrollment as well.",
+                "markdown": "- Ask your student employment service for an itemized statement for the year you are claiming.\n- You need the payer’s details, payment dates, income amounts and tax withheld.\n- If you worked through e-Študentski Servis, use the contact on its KIDO 12 page.\n- After you pay by bank transfer, the agency emails the prepared form and payment breakdown on request.\n- Ask your school or university for proof of student status covering the payment period.\n- If you rely on an exception to the age condition, prepare evidence of your first enrollment as well.",
                 "type": "actions",
                 "items": [
-                  "Ask your student employment service for an itemized statement for the year you are claiming. You need the payer’s details, payment dates, income amounts and tax withheld.",
-                  "If you worked through e-Študentski Servis, request the documents using the contact on its KIDO 12 page. After the payment reaches your account, the service will email you the prepared form and statement on request.",
-                  "Ask your school or university for proof of student status covering the payment period. If you rely on an exception to the age condition, prepare evidence of your first enrollment as well."
+                  "Ask your student employment service for an itemized statement for the year you are claiming.",
+                  "You need the payer’s details, payment dates, income amounts and tax withheld.",
+                  "If you worked through e-Študentski Servis, use the contact on its KIDO 12 page.",
+                  "After you pay by bank transfer, the agency emails the prepared form and payment breakdown on request.",
+                  "Ask your school or university for proof of student status covering the payment period.",
+                  "If you rely on an exception to the age condition, prepare evidence of your first enrollment as well."
                 ]
               },
               {
                 "title": "Email template for your student employment service",
-                "markdown": "- Replace the dates and name in square brackets. Send the message to your student employment service.\n- Zadeva: Prošnja za KIDO 12 in specifikacijo izplačil\n- Pozdravljeni, prosim, da mi za zahtevek KIDO 12 pošljete pripravljen obrazec in specifikacijo izplačil za obdobje od [datum] do [datum], z datumi izplačil, zneski dohodka in odtegnjeno akontacijo dohodnine. Hvala in lep pozdrav, [ime in priimek]",
+                "markdown": "- Replace the dates and name in square brackets. Send the message to your student employment service.\n- Zadeva: Prošnja za KIDO 12 in specifikacijo izplačil\n- Pozdravljeni, za KIDO 12 prosim za pripravljen obrazec in specifikacijo izplačil od [datum] do [datum]. Potrebujem datume, zneske in odtegnjeno akontacijo. Hvala, [ime in priimek]",
                 "type": "actions",
                 "items": [
                   "Replace the dates and name in square brackets. Send the message to your student employment service.",
                   "Zadeva: Prošnja za KIDO 12 in specifikacijo izplačil",
-                  "Pozdravljeni, prosim, da mi za zahtevek KIDO 12 pošljete pripravljen obrazec in specifikacijo izplačil za obdobje od [datum] do [datum], z datumi izplačil, zneski dohodka in odtegnjeno akontacijo dohodnine. Hvala in lep pozdrav, [ime in priimek]"
+                  "Pozdravljeni, za KIDO 12 prosim za pripravljen obrazec in specifikacijo izplačil od [datum] do [datum]. Potrebujem datume, zneske in odtegnjeno akontacijo. Hvala, [ime in priimek]"
                 ]
               },
               {
                 "title": "Salary or another payment",
-                "markdown": "- Ask the payer for a statement or payslip showing the income and tax withheld and paid. Prepare evidence supporting the treaty article you rely on, such as an employment contract if relevant to your case.",
+                "markdown": "- Ask the payer for a statement or payslip showing the income and tax withheld and paid.\n- Prepare evidence supporting the treaty article you rely on, such as an employment contract if relevant to your case.",
                 "type": "actions",
                 "items": [
-                  "Ask the payer for a statement or payslip showing the income and tax withheld and paid. Prepare evidence supporting the treaty article you rely on, such as an employment contract if relevant to your case."
+                  "Ask the payer for a statement or payslip showing the income and tax withheld and paid.",
+                  "Prepare evidence supporting the treaty article you rely on, such as an employment contract if relevant to your case."
                 ]
               },
               {
                 "title": "One or more payments",
-                "markdown": "- The general KIDO 12 instructions require a separate claim for each payment. FURS allows one student-work claim to cover several payments if you attach an itemized statement. If you have several services or years, separate the records by payer and year and check with FURS how to submit them.",
+                "markdown": "- The general KIDO 12 instructions require a separate claim for each payment.\n- FURS allows one student-work claim to cover several payments if you attach an itemized statement.\n- If you have several services or years, separate the records by payer and year and check with FURS how to submit them.",
                 "type": "warning",
                 "items": [
-                  "The general KIDO 12 instructions require a separate claim for each payment. FURS allows one student-work claim to cover several payments if you attach an itemized statement. If you have several services or years, separate the records by payer and year and check with FURS how to submit them."
+                  "The general KIDO 12 instructions require a separate claim for each payment.",
+                  "FURS allows one student-work claim to cover several payments if you attach an itemized statement.",
+                  "If you have several services or years, separate the records by payer and year and check with FURS how to submit them."
                 ]
               }
             ],
             "sl": [
               {
                 "title": "Študentsko delo",
-                "markdown": "- Svoj študentski servis prosi za specifikacijo posameznih izplačil za leto, za katero zahtevaš vračilo. Potrebuješ podatke o plačniku, datume izplačil, zneske dohodkov in odtegnjene akontacije.\n- Če si delal prek e-Študentskega Servisa, zaprosi za dokumente prek kontakta na njihovi strani za KIDO 12. Po nakazilu na račun ti servis na zahtevo po e-pošti pošlje pripravljen obrazec in specifikacijo.\n- Šolo ali fakulteto prosi za potrdilo o statusu za obdobje izplačil. Če uveljavljaš izjemo od starostnega pogoja, pripravi tudi dokazilo o prvem vpisu.",
+                "markdown": "- Svoj študentski servis prosi za specifikacijo posameznih izplačil za leto, za katero zahtevaš vračilo.\n- Potrebuješ podatke o plačniku, datume izplačil, zneske dohodkov in odtegnjene akontacije.\n- Če si delal prek e-Študentskega Servisa, uporabi stik na njihovi strani za KIDO 12.\n- Po nakazilu ti servis na zahtevo po e-pošti pošlje pripravljen obrazec in specifikacijo izplačil.\n- Šolo ali fakulteto prosi za potrdilo o statusu za obdobje izplačil.\n- Če uveljavljaš izjemo od starostnega pogoja, pripravi tudi dokazilo o prvem vpisu.",
                 "type": "actions",
                 "items": [
-                  "Svoj študentski servis prosi za specifikacijo posameznih izplačil za leto, za katero zahtevaš vračilo. Potrebuješ podatke o plačniku, datume izplačil, zneske dohodkov in odtegnjene akontacije.",
-                  "Če si delal prek e-Študentskega Servisa, zaprosi za dokumente prek kontakta na njihovi strani za KIDO 12. Po nakazilu na račun ti servis na zahtevo po e-pošti pošlje pripravljen obrazec in specifikacijo.",
-                  "Šolo ali fakulteto prosi za potrdilo o statusu za obdobje izplačil. Če uveljavljaš izjemo od starostnega pogoja, pripravi tudi dokazilo o prvem vpisu."
+                  "Svoj študentski servis prosi za specifikacijo posameznih izplačil za leto, za katero zahtevaš vračilo.",
+                  "Potrebuješ podatke o plačniku, datume izplačil, zneske dohodkov in odtegnjene akontacije.",
+                  "Če si delal prek e-Študentskega Servisa, uporabi stik na njihovi strani za KIDO 12.",
+                  "Po nakazilu ti servis na zahtevo po e-pošti pošlje pripravljen obrazec in specifikacijo izplačil.",
+                  "Šolo ali fakulteto prosi za potrdilo o statusu za obdobje izplačil.",
+                  "Če uveljavljaš izjemo od starostnega pogoja, pripravi tudi dokazilo o prvem vpisu."
                 ]
               },
               {
                 "title": "Predloga e-pošte za študentski servis",
-                "markdown": "- Zamenjaj datume in ime v oglatih oklepajih. Sporočilo pošlji svojemu študentskemu servisu.\n- Zadeva: Prošnja za KIDO 12 in specifikacijo izplačil\n- Pozdravljeni, prosim, da mi za zahtevek KIDO 12 pošljete pripravljen obrazec in specifikacijo izplačil za obdobje od [datum] do [datum], z datumi izplačil, zneski dohodka in odtegnjeno akontacijo dohodnine. Hvala in lep pozdrav, [ime in priimek]",
+                "markdown": "- Zamenjaj datume in ime v oglatih oklepajih. Sporočilo pošlji svojemu študentskemu servisu.\n- Zadeva: Prošnja za KIDO 12 in specifikacijo izplačil\n- Pozdravljeni, za KIDO 12 prosim za pripravljen obrazec in specifikacijo izplačil od [datum] do [datum]. Potrebujem datume, zneske in odtegnjeno akontacijo. Hvala, [ime in priimek]",
                 "type": "actions",
                 "items": [
                   "Zamenjaj datume in ime v oglatih oklepajih. Sporočilo pošlji svojemu študentskemu servisu.",
                   "Zadeva: Prošnja za KIDO 12 in specifikacijo izplačil",
-                  "Pozdravljeni, prosim, da mi za zahtevek KIDO 12 pošljete pripravljen obrazec in specifikacijo izplačil za obdobje od [datum] do [datum], z datumi izplačil, zneski dohodka in odtegnjeno akontacijo dohodnine. Hvala in lep pozdrav, [ime in priimek]"
+                  "Pozdravljeni, za KIDO 12 prosim za pripravljen obrazec in specifikacijo izplačil od [datum] do [datum]. Potrebujem datume, zneske in odtegnjeno akontacijo. Hvala, [ime in priimek]"
                 ]
               },
               {
                 "title": "Plača ali drugo izplačilo",
-                "markdown": "- Plačnika prosi za obračun ali potrdilo z zneskom dohodka ter odtegnjenim in plačanim davkom. Pripravi dodatna dokazila za člen sporazuma, na katerega se sklicuješ, na primer pogodbo o zaposlitvi, če je pomembna za tvoj primer.",
+                "markdown": "- Plačnika prosi za obračun ali potrdilo z zneskom dohodka ter odtegnjenim in plačanim davkom.\n- Pripravi dodatna dokazila za člen sporazuma, na katerega se sklicuješ, na primer pogodbo o zaposlitvi, če je pomembna za tvoj primer.",
                 "type": "actions",
                 "items": [
-                  "Plačnika prosi za obračun ali potrdilo z zneskom dohodka ter odtegnjenim in plačanim davkom. Pripravi dodatna dokazila za člen sporazuma, na katerega se sklicuješ, na primer pogodbo o zaposlitvi, če je pomembna za tvoj primer."
+                  "Plačnika prosi za obračun ali potrdilo z zneskom dohodka ter odtegnjenim in plačanim davkom.",
+                  "Pripravi dodatna dokazila za člen sporazuma, na katerega se sklicuješ, na primer pogodbo o zaposlitvi, če je pomembna za tvoj primer."
                 ]
               },
               {
                 "title": "Eno ali več izplačil",
-                "markdown": "- Splošna navodila za KIDO 12 zahtevajo ločen zahtevek za vsako izplačilo. FURS pri študentskem delu dopušča en zahtevek za več izplačil, če priložiš njihovo specifikacijo. Če imaš več servisov ali let, zberi podatke po plačniku in letu ter pri FURS-u preveri, kako jih priložiti.",
+                "markdown": "- Splošna navodila za KIDO 12 zahtevajo ločen zahtevek za vsako izplačilo.\n- FURS pri študentskem delu dopušča en zahtevek za več izplačil, če priložiš njihovo specifikacijo.\n- Če imaš več servisov ali let, zberi podatke po plačniku in letu ter pri FURS-u preveri, kako jih priložiti.",
                 "type": "warning",
                 "items": [
-                  "Splošna navodila za KIDO 12 zahtevajo ločen zahtevek za vsako izplačilo. FURS pri študentskem delu dopušča en zahtevek za več izplačil, če priložiš njihovo specifikacijo. Če imaš več servisov ali let, zberi podatke po plačniku in letu ter pri FURS-u preveri, kako jih priložiti."
+                  "Splošna navodila za KIDO 12 zahtevajo ločen zahtevek za vsako izplačilo.",
+                  "FURS pri študentskem delu dopušča en zahtevek za več izplačil, če priložiš njihovo specifikacijo.",
+                  "Če imaš več servisov ali let, zberi podatke po plačniku in letu ter pri FURS-u preveri, kako jih priložiti."
                 ]
               }
             ]
           }
         },
-        "en": "## Student work\n\n- Ask your student employment service for an itemized statement for the year you are claiming. You need the payer’s details, payment dates, income amounts and tax withheld.\n- If you worked through e-Študentski Servis, request the documents using the contact on its KIDO 12 page. After the payment reaches your account, the service will email you the prepared form and statement on request.\n- Ask your school or university for proof of student status covering the payment period. If you rely on an exception to the age condition, prepare evidence of your first enrollment as well.\n\n## Email template for your student employment service\n\n- Replace the dates and name in square brackets. Send the message to your student employment service.\n- Zadeva: Prošnja za KIDO 12 in specifikacijo izplačil\n- Pozdravljeni, prosim, da mi za zahtevek KIDO 12 pošljete pripravljen obrazec in specifikacijo izplačil za obdobje od [datum] do [datum], z datumi izplačil, zneski dohodka in odtegnjeno akontacijo dohodnine. Hvala in lep pozdrav, [ime in priimek]\n\n## Salary or another payment\n\n- Ask the payer for a statement or payslip showing the income and tax withheld and paid. Prepare evidence supporting the treaty article you rely on, such as an employment contract if relevant to your case.\n\n## One or more payments\n\n- The general KIDO 12 instructions require a separate claim for each payment. FURS allows one student-work claim to cover several payments if you attach an itemized statement. If you have several services or years, separate the records by payer and year and check with FURS how to submit them.",
-        "sl": "## Študentsko delo\n\n- Svoj študentski servis prosi za specifikacijo posameznih izplačil za leto, za katero zahtevaš vračilo. Potrebuješ podatke o plačniku, datume izplačil, zneske dohodkov in odtegnjene akontacije.\n- Če si delal prek e-Študentskega Servisa, zaprosi za dokumente prek kontakta na njihovi strani za KIDO 12. Po nakazilu na račun ti servis na zahtevo po e-pošti pošlje pripravljen obrazec in specifikacijo.\n- Šolo ali fakulteto prosi za potrdilo o statusu za obdobje izplačil. Če uveljavljaš izjemo od starostnega pogoja, pripravi tudi dokazilo o prvem vpisu.\n\n## Predloga e-pošte za študentski servis\n\n- Zamenjaj datume in ime v oglatih oklepajih. Sporočilo pošlji svojemu študentskemu servisu.\n- Zadeva: Prošnja za KIDO 12 in specifikacijo izplačil\n- Pozdravljeni, prosim, da mi za zahtevek KIDO 12 pošljete pripravljen obrazec in specifikacijo izplačil za obdobje od [datum] do [datum], z datumi izplačil, zneski dohodka in odtegnjeno akontacijo dohodnine. Hvala in lep pozdrav, [ime in priimek]\n\n## Plača ali drugo izplačilo\n\n- Plačnika prosi za obračun ali potrdilo z zneskom dohodka ter odtegnjenim in plačanim davkom. Pripravi dodatna dokazila za člen sporazuma, na katerega se sklicuješ, na primer pogodbo o zaposlitvi, če je pomembna za tvoj primer.\n\n## Eno ali več izplačil\n\n- Splošna navodila za KIDO 12 zahtevajo ločen zahtevek za vsako izplačilo. FURS pri študentskem delu dopušča en zahtevek za več izplačil, če priložiš njihovo specifikacijo. Če imaš več servisov ali let, zberi podatke po plačniku in letu ter pri FURS-u preveri, kako jih priložiti."
+        "en": "## Student work\n\n- Ask your student employment service for an itemized statement for the year you are claiming.\n- You need the payer’s details, payment dates, income amounts and tax withheld.\n- If you worked through e-Študentski Servis, use the contact on its KIDO 12 page.\n- After you pay by bank transfer, the agency emails the prepared form and payment breakdown on request.\n- Ask your school or university for proof of student status covering the payment period.\n- If you rely on an exception to the age condition, prepare evidence of your first enrollment as well.\n\n## Email template for your student employment service\n\n- Replace the dates and name in square brackets. Send the message to your student employment service.\n- Zadeva: Prošnja za KIDO 12 in specifikacijo izplačil\n- Pozdravljeni, za KIDO 12 prosim za pripravljen obrazec in specifikacijo izplačil od [datum] do [datum]. Potrebujem datume, zneske in odtegnjeno akontacijo. Hvala, [ime in priimek]\n\n## Salary or another payment\n\n- Ask the payer for a statement or payslip showing the income and tax withheld and paid.\n- Prepare evidence supporting the treaty article you rely on, such as an employment contract if relevant to your case.\n\n## One or more payments\n\n- The general KIDO 12 instructions require a separate claim for each payment.\n- FURS allows one student-work claim to cover several payments if you attach an itemized statement.\n- If you have several services or years, separate the records by payer and year and check with FURS how to submit them.",
+        "sl": "## Študentsko delo\n\n- Svoj študentski servis prosi za specifikacijo posameznih izplačil za leto, za katero zahtevaš vračilo.\n- Potrebuješ podatke o plačniku, datume izplačil, zneske dohodkov in odtegnjene akontacije.\n- Če si delal prek e-Študentskega Servisa, uporabi stik na njihovi strani za KIDO 12.\n- Po nakazilu ti servis na zahtevo po e-pošti pošlje pripravljen obrazec in specifikacijo izplačil.\n- Šolo ali fakulteto prosi za potrdilo o statusu za obdobje izplačil.\n- Če uveljavljaš izjemo od starostnega pogoja, pripravi tudi dokazilo o prvem vpisu.\n\n## Predloga e-pošte za študentski servis\n\n- Zamenjaj datume in ime v oglatih oklepajih. Sporočilo pošlji svojemu študentskemu servisu.\n- Zadeva: Prošnja za KIDO 12 in specifikacijo izplačil\n- Pozdravljeni, za KIDO 12 prosim za pripravljen obrazec in specifikacijo izplačil od [datum] do [datum]. Potrebujem datume, zneske in odtegnjeno akontacijo. Hvala, [ime in priimek]\n\n## Plača ali drugo izplačilo\n\n- Plačnika prosi za obračun ali potrdilo z zneskom dohodka ter odtegnjenim in plačanim davkom.\n- Pripravi dodatna dokazila za člen sporazuma, na katerega se sklicuješ, na primer pogodbo o zaposlitvi, če je pomembna za tvoj primer.\n\n## Eno ali več izplačil\n\n- Splošna navodila za KIDO 12 zahtevajo ločen zahtevek za vsako izplačilo.\n- FURS pri študentskem delu dopušča en zahtevek za več izplačil, če priložiš njihovo specifikacijo.\n- Če imaš več servisov ali let, zberi podatke po plačniku in letu ter pri FURS-u preveri, kako jih priložiti."
       },
       "ciljna_skupina": "ALL"
     },
@@ -6632,7 +7385,7 @@ declare
         "sl": "Izpolni obrazec KIDO 12"
       },
       "opis": {
-        "sr": "## 1. Mednarodna pogodba\n\n- Upiši državu poreskog rezidentstva, član i stav sporazuma koji daju pravo na olakšicu. Ako verzija obrasca prikazuje izbor, označi oslobođenje ili upiši primenljivu nižu stopu.\n\n## 2. Podatki o prejemniku dohodka\n\n- Pod Ime in priimek/firma upiši ime i prezime. U Podatki o prebivališču unesi mesto, ulicu, kućni broj i poštu. U Telefon upiši kontakt, a u Državljanstvo svoju državu državljanstva.\n- Država rezidentstva prejemnika označava poresko rezidentstvo u vreme isplate. Za Davčna številka uputstvo dopušta poreski ili drugi identifikacioni broj i navodi da ovaj podatak na papirnom obrascu nije obavezan.\n- Polja Sedež i Kraj dejanskega upravljanja namenjena su pravnim licima. Kod Poslovna enota v Republiki Sloveniji označi Ne ako se to na tebe ne odnosi. Naziv, Sedež/kraj, Telefon i Opis dejavnosti te jedinice popunjavaju se samo uz Da.\n\n## 3. Podatki o plačniku dohodka\n\n- Iz specifikacije ili obračuna prepiši Naziv in pravno-organizacijska oblika, Naslov, Telefon i Davčna številka isplatioca. Kod studentskog rada koristi podatke servisa koji je isplatio prihod.\n- Kod Poslovna enota v Republiki Sloveniji označi Da samo ako je isplatilac slovenačka poslovna jedinica nerezidenta. Tada iz podataka isplatioca popuni Naziv, Opis dejavnosti, Sedež/kraj, Telefon i Davčna številka jedinice. U suprotnom označi Ne.\n\n## 4. Podatki o dohodku\n\n- Vrsta dohodka — opiši prihod dovoljno precizno za primenu sporazuma, na primer študentsko delo.\n- Datum plačila — prepiši stvarni datum isplate iz specifikacije ili obračuna.\n- Znesek dohodka — unesi iznos prihoda iz obračuna. Iznose unesi u EUR na dve decimale.\n- Znesek odtegnjenega davka — upiši iznos poreza koji je isplatilac već odbio i uplatio.\n- Znesek davka po pogodbi — upiši porez koji za tu isplatu proizlazi iz sporazuma i primenljive olakšice.\n- Znesek zahtevanega vračila — upiši razliku između plaćenog poreza i poreza po sporazumu.\n- Primer iz Srbije — ako si poreski rezident Srbije i ispunjavaš uslove iz člana 20, stav 2 za studentski rad, u tački 1 navedi Srbiju i tu odredbu. Ako je servis na jednoj isplati odbio i platio 50,00 EUR, a olakšica pokriva celu isplatu tako da po sporazumu duguješ 0,00 EUR, tražiš 50,00 EUR. Iznosi su ilustrativni.\n\n## 5. Drugo\n\n- Navedi dodatno objašnjenje ako pomaže obradi, na primer da uz studentski zahtev prilažeš specifikaciju više isplata.\n\n## 6. Izjavljam\n\n- Proveri izjave o stvarnom primaocu prihoda, pravu na olakšicu i tačnosti podataka. U V/Na upiši mesto, u dne datum, a zahtev potpisuješ ti ili punomoćnik.\n\n## 7. Potrdilo pristojnega organa\n\n- Ovu rubriku prepusti nadležnom organu države rezidentstva. Organ potvrđuje državu rezidentstva u vreme isplate prema odredbi o rezidentstvu, upisuje mesto i datum, pečatira i potpisuje. Član i stav o rezidentstvu u ovoj rubrici imaju drugu svrhu od osnova olakšice iz tačke 1.\n\n## 8. Podatki o pooblaščencu\n\n- Ako te zastupa punomoćnik, upiši njegovo Ime in priimek, Naslov i Telefon i uz zahtev priloži Pooblastilo. Polje označeno Izpolni davčni organ ostavi FURS-u.\n\n## 9. Podatki o bančnem računu\n\n- Upiši broj računa i naziv banke za uplatu povrata. Prepiši podatke iz svoje banke i proveri svaku cifru.",
+        "sr": "## 1. Mednarodna pogodba\n\n- Upiši državu poreskog rezidentstva, član i stav sporazuma koji daju pravo na olakšicu.\n- Ako verzija obrasca prikazuje izbor, označi oslobođenje ili upiši primenljivu nižu stopu.\n\n## 2. Podatki o prejemniku dohodka\n\n- Pod Ime in priimek/firma upiši ime i prezime.\n- U Podatki o prebivališču unesi mesto, ulicu, kućni broj i poštu.\n- U Telefon upiši kontakt, a u Državljanstvo svoju državu državljanstva.\n- Država rezidentstva prejemnika označava poresko rezidentstvo u vreme isplate.\n- Za Davčna številka uputstvo dopušta poreski ili drugi identifikacioni broj i navodi da ovaj podatak na papirnom obrascu nije obavezan.\n\n## Pravno lice ili poslovna jedinica\n\n- Polja Sedež i Kraj dejanskega upravljanja namenjena su pravnim licima.\n- Kod Poslovna enota v Republiki Sloveniji označi Ne ako se to na tebe ne odnosi.\n- Naziv, Sedež/kraj, Telefon i Opis dejavnosti te jedinice popunjavaju se samo uz Da.\n\n## 3. Podatki o plačniku dohodka\n\n- Iz specifikacije ili obračuna prepiši Naziv in pravno-organizacijska oblika, Naslov, Telefon i Davčna številka isplatioca.\n- Kod studentskog rada koristi podatke servisa koji je isplatio prihod.\n- Kod Poslovna enota v Republiki Sloveniji označi Da samo ako je isplatilac slovenačka poslovna jedinica nerezidenta.\n- Tada iz podataka isplatioca popuni Naziv, Opis dejavnosti, Sedež/kraj, Telefon i Davčna številka jedinice.\n- U suprotnom označi Ne.\n\n## 4. Podatki o dohodku\n\n- Vrsta dohodka — opiši prihod dovoljno precizno za primenu sporazuma, na primer študentsko delo.\n- Datum plačila — prepiši stvarni datum isplate iz specifikacije ili obračuna.\n- Znesek dohodka — unesi iznos prihoda iz obračuna. Iznose unesi u EUR na dve decimale.\n- Znesek odtegnjenega davka — upiši iznos poreza koji je isplatilac već odbio i uplatio.\n- Znesek davka po pogodbi — upiši porez koji za tu isplatu proizlazi iz sporazuma i primenljive olakšice.\n- Znesek zahtevanega vračila — upiši razliku između plaćenog poreza i poreza po sporazumu.\n\n## Primer povrata za studenta iz Srbije\n\n- Ako si rezident Srbije i ispunjavaš uslove za studentski rad iz člana 20, stav 2, navedi Srbiju i tu odredbu u tački 1.\n- U primeru je servis za jednu isplatu odbio i platio 50,00 EUR poreza.\n- Ako olakšica pokriva celu isplatu i po sporazumu duguješ 0,00 EUR, tražiš povrat od 50,00 EUR.\n- Iznosi su ilustrativni.\n\n## 5. Drugo\n\n- Navedi dodatno objašnjenje ako pomaže obradi, na primer da uz studentski zahtev prilažeš specifikaciju više isplata.\n\n## 6. Izjavljam\n\n- Proveri izjave o stvarnom primaocu prihoda, pravu na olakšicu i tačnosti podataka.\n- U V/Na upiši mesto, u dne datum, a zahtev potpisuješ ti ili punomoćnik.\n\n## 7. Potrdilo pristojnega organa\n\n- Ovu rubriku prepusti nadležnom organu države rezidentstva.\n- Organ potvrđuje državu rezidentstva u vreme isplate prema odredbi o rezidentstvu, upisuje mesto i datum, pečatira i potpisuje.\n- Član i stav o rezidentstvu u ovoj rubrici imaju drugu svrhu od osnova olakšice iz tačke 1.\n\n## 8. Podatki o pooblaščencu\n\n- Ako te zastupa punomoćnik, upiši njegovo Ime in priimek, Naslov i Telefon i uz zahtev priloži Pooblastilo.\n- Polje označeno Izpolni davčni organ ostavi FURS-u.\n\n## 9. Podatki o bančnem računu\n\n- Upiši broj računa i naziv banke za uplatu povrata.\n- Prepiši podatke iz svoje banke i proveri svaku cifru.",
         "_meta": {
           "slug": "fill-kido-12",
           "summary": {
@@ -6686,34 +7439,50 @@ declare
             "sr": [
               {
                 "title": "1. Mednarodna pogodba",
-                "markdown": "- Upiši državu poreskog rezidentstva, član i stav sporazuma koji daju pravo na olakšicu. Ako verzija obrasca prikazuje izbor, označi oslobođenje ili upiši primenljivu nižu stopu.",
+                "markdown": "- Upiši državu poreskog rezidentstva, član i stav sporazuma koji daju pravo na olakšicu.\n- Ako verzija obrasca prikazuje izbor, označi oslobođenje ili upiši primenljivu nižu stopu.",
                 "type": "actions",
                 "items": [
-                  "Upiši državu poreskog rezidentstva, član i stav sporazuma koji daju pravo na olakšicu. Ako verzija obrasca prikazuje izbor, označi oslobođenje ili upiši primenljivu nižu stopu."
+                  "Upiši državu poreskog rezidentstva, član i stav sporazuma koji daju pravo na olakšicu.",
+                  "Ako verzija obrasca prikazuje izbor, označi oslobođenje ili upiši primenljivu nižu stopu."
                 ]
               },
               {
                 "title": "2. Podatki o prejemniku dohodka",
-                "markdown": "- Pod Ime in priimek/firma upiši ime i prezime. U Podatki o prebivališču unesi mesto, ulicu, kućni broj i poštu. U Telefon upiši kontakt, a u Državljanstvo svoju državu državljanstva.\n- Država rezidentstva prejemnika označava poresko rezidentstvo u vreme isplate. Za Davčna številka uputstvo dopušta poreski ili drugi identifikacioni broj i navodi da ovaj podatak na papirnom obrascu nije obavezan.\n- Polja Sedež i Kraj dejanskega upravljanja namenjena su pravnim licima. Kod Poslovna enota v Republiki Sloveniji označi Ne ako se to na tebe ne odnosi. Naziv, Sedež/kraj, Telefon i Opis dejavnosti te jedinice popunjavaju se samo uz Da.",
+                "markdown": "- Pod Ime in priimek/firma upiši ime i prezime.\n- U Podatki o prebivališču unesi mesto, ulicu, kućni broj i poštu.\n- U Telefon upiši kontakt, a u Državljanstvo svoju državu državljanstva.\n- Država rezidentstva prejemnika označava poresko rezidentstvo u vreme isplate.\n- Za Davčna številka uputstvo dopušta poreski ili drugi identifikacioni broj i navodi da ovaj podatak na papirnom obrascu nije obavezan.",
                 "type": "actions",
                 "items": [
-                  "Pod Ime in priimek/firma upiši ime i prezime. U Podatki o prebivališču unesi mesto, ulicu, kućni broj i poštu. U Telefon upiši kontakt, a u Državljanstvo svoju državu državljanstva.",
-                  "Država rezidentstva prejemnika označava poresko rezidentstvo u vreme isplate. Za Davčna številka uputstvo dopušta poreski ili drugi identifikacioni broj i navodi da ovaj podatak na papirnom obrascu nije obavezan.",
-                  "Polja Sedež i Kraj dejanskega upravljanja namenjena su pravnim licima. Kod Poslovna enota v Republiki Sloveniji označi Ne ako se to na tebe ne odnosi. Naziv, Sedež/kraj, Telefon i Opis dejavnosti te jedinice popunjavaju se samo uz Da."
+                  "Pod Ime in priimek/firma upiši ime i prezime.",
+                  "U Podatki o prebivališču unesi mesto, ulicu, kućni broj i poštu.",
+                  "U Telefon upiši kontakt, a u Državljanstvo svoju državu državljanstva.",
+                  "Država rezidentstva prejemnika označava poresko rezidentstvo u vreme isplate.",
+                  "Za Davčna številka uputstvo dopušta poreski ili drugi identifikacioni broj i navodi da ovaj podatak na papirnom obrascu nije obavezan."
+                ]
+              },
+              {
+                "title": "Pravno lice ili poslovna jedinica",
+                "markdown": "- Polja Sedež i Kraj dejanskega upravljanja namenjena su pravnim licima.\n- Kod Poslovna enota v Republiki Sloveniji označi Ne ako se to na tebe ne odnosi.\n- Naziv, Sedež/kraj, Telefon i Opis dejavnosti te jedinice popunjavaju se samo uz Da.",
+                "type": "actions",
+                "items": [
+                  "Polja Sedež i Kraj dejanskega upravljanja namenjena su pravnim licima.",
+                  "Kod Poslovna enota v Republiki Sloveniji označi Ne ako se to na tebe ne odnosi.",
+                  "Naziv, Sedež/kraj, Telefon i Opis dejavnosti te jedinice popunjavaju se samo uz Da."
                 ]
               },
               {
                 "title": "3. Podatki o plačniku dohodka",
-                "markdown": "- Iz specifikacije ili obračuna prepiši Naziv in pravno-organizacijska oblika, Naslov, Telefon i Davčna številka isplatioca. Kod studentskog rada koristi podatke servisa koji je isplatio prihod.\n- Kod Poslovna enota v Republiki Sloveniji označi Da samo ako je isplatilac slovenačka poslovna jedinica nerezidenta. Tada iz podataka isplatioca popuni Naziv, Opis dejavnosti, Sedež/kraj, Telefon i Davčna številka jedinice. U suprotnom označi Ne.",
+                "markdown": "- Iz specifikacije ili obračuna prepiši Naziv in pravno-organizacijska oblika, Naslov, Telefon i Davčna številka isplatioca.\n- Kod studentskog rada koristi podatke servisa koji je isplatio prihod.\n- Kod Poslovna enota v Republiki Sloveniji označi Da samo ako je isplatilac slovenačka poslovna jedinica nerezidenta.\n- Tada iz podataka isplatioca popuni Naziv, Opis dejavnosti, Sedež/kraj, Telefon i Davčna številka jedinice.\n- U suprotnom označi Ne.",
                 "type": "actions",
                 "items": [
-                  "Iz specifikacije ili obračuna prepiši Naziv in pravno-organizacijska oblika, Naslov, Telefon i Davčna številka isplatioca. Kod studentskog rada koristi podatke servisa koji je isplatio prihod.",
-                  "Kod Poslovna enota v Republiki Sloveniji označi Da samo ako je isplatilac slovenačka poslovna jedinica nerezidenta. Tada iz podataka isplatioca popuni Naziv, Opis dejavnosti, Sedež/kraj, Telefon i Davčna številka jedinice. U suprotnom označi Ne."
+                  "Iz specifikacije ili obračuna prepiši Naziv in pravno-organizacijska oblika, Naslov, Telefon i Davčna številka isplatioca.",
+                  "Kod studentskog rada koristi podatke servisa koji je isplatio prihod.",
+                  "Kod Poslovna enota v Republiki Sloveniji označi Da samo ako je isplatilac slovenačka poslovna jedinica nerezidenta.",
+                  "Tada iz podataka isplatioca popuni Naziv, Opis dejavnosti, Sedež/kraj, Telefon i Davčna številka jedinice.",
+                  "U suprotnom označi Ne."
                 ]
               },
               {
                 "title": "4. Podatki o dohodku",
-                "markdown": "- Vrsta dohodka — opiši prihod dovoljno precizno za primenu sporazuma, na primer študentsko delo.\n- Datum plačila — prepiši stvarni datum isplate iz specifikacije ili obračuna.\n- Znesek dohodka — unesi iznos prihoda iz obračuna. Iznose unesi u EUR na dve decimale.\n- Znesek odtegnjenega davka — upiši iznos poreza koji je isplatilac već odbio i uplatio.\n- Znesek davka po pogodbi — upiši porez koji za tu isplatu proizlazi iz sporazuma i primenljive olakšice.\n- Znesek zahtevanega vračila — upiši razliku između plaćenog poreza i poreza po sporazumu.\n- Primer iz Srbije — ako si poreski rezident Srbije i ispunjavaš uslove iz člana 20, stav 2 za studentski rad, u tački 1 navedi Srbiju i tu odredbu. Ako je servis na jednoj isplati odbio i platio 50,00 EUR, a olakšica pokriva celu isplatu tako da po sporazumu duguješ 0,00 EUR, tražiš 50,00 EUR. Iznosi su ilustrativni.",
+                "markdown": "- Vrsta dohodka — opiši prihod dovoljno precizno za primenu sporazuma, na primer študentsko delo.\n- Datum plačila — prepiši stvarni datum isplate iz specifikacije ili obračuna.\n- Znesek dohodka — unesi iznos prihoda iz obračuna. Iznose unesi u EUR na dve decimale.\n- Znesek odtegnjenega davka — upiši iznos poreza koji je isplatilac već odbio i uplatio.\n- Znesek davka po pogodbi — upiši porez koji za tu isplatu proizlazi iz sporazuma i primenljive olakšice.\n- Znesek zahtevanega vračila — upiši razliku između plaćenog poreza i poreza po sporazumu.",
                 "type": "actions",
                 "items": [
                   "Vrsta dohodka — opiši prihod dovoljno precizno za primenu sporazuma, na primer študentsko delo.",
@@ -6721,8 +7490,18 @@ declare
                   "Znesek dohodka — unesi iznos prihoda iz obračuna. Iznose unesi u EUR na dve decimale.",
                   "Znesek odtegnjenega davka — upiši iznos poreza koji je isplatilac već odbio i uplatio.",
                   "Znesek davka po pogodbi — upiši porez koji za tu isplatu proizlazi iz sporazuma i primenljive olakšice.",
-                  "Znesek zahtevanega vračila — upiši razliku između plaćenog poreza i poreza po sporazumu.",
-                  "Primer iz Srbije — ako si poreski rezident Srbije i ispunjavaš uslove iz člana 20, stav 2 za studentski rad, u tački 1 navedi Srbiju i tu odredbu. Ako je servis na jednoj isplati odbio i platio 50,00 EUR, a olakšica pokriva celu isplatu tako da po sporazumu duguješ 0,00 EUR, tražiš 50,00 EUR. Iznosi su ilustrativni."
+                  "Znesek zahtevanega vračila — upiši razliku između plaćenog poreza i poreza po sporazumu."
+                ]
+              },
+              {
+                "title": "Primer povrata za studenta iz Srbije",
+                "markdown": "- Ako si rezident Srbije i ispunjavaš uslove za studentski rad iz člana 20, stav 2, navedi Srbiju i tu odredbu u tački 1.\n- U primeru je servis za jednu isplatu odbio i platio 50,00 EUR poreza.\n- Ako olakšica pokriva celu isplatu i po sporazumu duguješ 0,00 EUR, tražiš povrat od 50,00 EUR.\n- Iznosi su ilustrativni.",
+                "type": "actions",
+                "items": [
+                  "Ako si rezident Srbije i ispunjavaš uslove za studentski rad iz člana 20, stav 2, navedi Srbiju i tu odredbu u tački 1.",
+                  "U primeru je servis za jednu isplatu odbio i platio 50,00 EUR poreza.",
+                  "Ako olakšica pokriva celu isplatu i po sporazumu duguješ 0,00 EUR, tražiš povrat od 50,00 EUR.",
+                  "Iznosi su ilustrativni."
                 ]
               },
               {
@@ -6735,68 +7514,89 @@ declare
               },
               {
                 "title": "6. Izjavljam",
-                "markdown": "- Proveri izjave o stvarnom primaocu prihoda, pravu na olakšicu i tačnosti podataka. U V/Na upiši mesto, u dne datum, a zahtev potpisuješ ti ili punomoćnik.",
+                "markdown": "- Proveri izjave o stvarnom primaocu prihoda, pravu na olakšicu i tačnosti podataka.\n- U V/Na upiši mesto, u dne datum, a zahtev potpisuješ ti ili punomoćnik.",
                 "type": "actions",
                 "items": [
-                  "Proveri izjave o stvarnom primaocu prihoda, pravu na olakšicu i tačnosti podataka. U V/Na upiši mesto, u dne datum, a zahtev potpisuješ ti ili punomoćnik."
+                  "Proveri izjave o stvarnom primaocu prihoda, pravu na olakšicu i tačnosti podataka.",
+                  "U V/Na upiši mesto, u dne datum, a zahtev potpisuješ ti ili punomoćnik."
                 ]
               },
               {
                 "title": "7. Potrdilo pristojnega organa",
-                "markdown": "- Ovu rubriku prepusti nadležnom organu države rezidentstva. Organ potvrđuje državu rezidentstva u vreme isplate prema odredbi o rezidentstvu, upisuje mesto i datum, pečatira i potpisuje. Član i stav o rezidentstvu u ovoj rubrici imaju drugu svrhu od osnova olakšice iz tačke 1.",
+                "markdown": "- Ovu rubriku prepusti nadležnom organu države rezidentstva.\n- Organ potvrđuje državu rezidentstva u vreme isplate prema odredbi o rezidentstvu, upisuje mesto i datum, pečatira i potpisuje.\n- Član i stav o rezidentstvu u ovoj rubrici imaju drugu svrhu od osnova olakšice iz tačke 1.",
                 "type": "actions",
                 "items": [
-                  "Ovu rubriku prepusti nadležnom organu države rezidentstva. Organ potvrđuje državu rezidentstva u vreme isplate prema odredbi o rezidentstvu, upisuje mesto i datum, pečatira i potpisuje. Član i stav o rezidentstvu u ovoj rubrici imaju drugu svrhu od osnova olakšice iz tačke 1."
+                  "Ovu rubriku prepusti nadležnom organu države rezidentstva.",
+                  "Organ potvrđuje državu rezidentstva u vreme isplate prema odredbi o rezidentstvu, upisuje mesto i datum, pečatira i potpisuje.",
+                  "Član i stav o rezidentstvu u ovoj rubrici imaju drugu svrhu od osnova olakšice iz tačke 1."
                 ]
               },
               {
                 "title": "8. Podatki o pooblaščencu",
-                "markdown": "- Ako te zastupa punomoćnik, upiši njegovo Ime in priimek, Naslov i Telefon i uz zahtev priloži Pooblastilo. Polje označeno Izpolni davčni organ ostavi FURS-u.",
+                "markdown": "- Ako te zastupa punomoćnik, upiši njegovo Ime in priimek, Naslov i Telefon i uz zahtev priloži Pooblastilo.\n- Polje označeno Izpolni davčni organ ostavi FURS-u.",
                 "type": "actions",
                 "items": [
-                  "Ako te zastupa punomoćnik, upiši njegovo Ime in priimek, Naslov i Telefon i uz zahtev priloži Pooblastilo. Polje označeno Izpolni davčni organ ostavi FURS-u."
+                  "Ako te zastupa punomoćnik, upiši njegovo Ime in priimek, Naslov i Telefon i uz zahtev priloži Pooblastilo.",
+                  "Polje označeno Izpolni davčni organ ostavi FURS-u."
                 ]
               },
               {
                 "title": "9. Podatki o bančnem računu",
-                "markdown": "- Upiši broj računa i naziv banke za uplatu povrata. Prepiši podatke iz svoje banke i proveri svaku cifru.",
+                "markdown": "- Upiši broj računa i naziv banke za uplatu povrata.\n- Prepiši podatke iz svoje banke i proveri svaku cifru.",
                 "type": "actions",
                 "items": [
-                  "Upiši broj računa i naziv banke za uplatu povrata. Prepiši podatke iz svoje banke i proveri svaku cifru."
+                  "Upiši broj računa i naziv banke za uplatu povrata.",
+                  "Prepiši podatke iz svoje banke i proveri svaku cifru."
                 ]
               }
             ],
             "en": [
               {
                 "title": "1. Mednarodna pogodba",
-                "markdown": "- Enter your country of tax residence and the treaty article and paragraph granting relief. If your version shows this option, select exemption or enter the applicable lower rate.",
+                "markdown": "- Enter your country of tax residence and the treaty article and paragraph granting relief.\n- If your version shows this option, select exemption or enter the applicable lower rate.",
                 "type": "actions",
                 "items": [
-                  "Enter your country of tax residence and the treaty article and paragraph granting relief. If your version shows this option, select exemption or enter the applicable lower rate."
+                  "Enter your country of tax residence and the treaty article and paragraph granting relief.",
+                  "If your version shows this option, select exemption or enter the applicable lower rate."
                 ]
               },
               {
                 "title": "2. Podatki o prejemniku dohodka",
-                "markdown": "- Enter your full name in Ime in priimek/firma. Under Podatki o prebivališču, enter your town, street, house number and postal details. Enter your contact number in Telefon and your country of citizenship in Državljanstvo.\n- Država rezidentstva prejemnika means your country of tax residence at the time of payment. The instructions allow a tax or other identification number in Davčna številka and say it is optional on the paper form.\n- Sedež and Kraj dejanskega upravljanja apply to entities. Select Ne under Poslovna enota v Republiki Sloveniji if this does not apply to you. Complete the establishment’s Naziv, Sedež/kraj, Telefon and Opis dejavnosti only if you select Da.",
+                "markdown": "- Enter your full name in Ime in priimek/firma.\n- Under Podatki o prebivališču, enter your town, street, house number and postal details.\n- Enter your contact number in Telefon and your country of citizenship in Državljanstvo.\n- Država rezidentstva prejemnika means your country of tax residence at the time of payment.\n- The instructions allow a tax or other identification number in Davčna številka and say it is optional on the paper form.",
                 "type": "actions",
                 "items": [
-                  "Enter your full name in Ime in priimek/firma. Under Podatki o prebivališču, enter your town, street, house number and postal details. Enter your contact number in Telefon and your country of citizenship in Državljanstvo.",
-                  "Država rezidentstva prejemnika means your country of tax residence at the time of payment. The instructions allow a tax or other identification number in Davčna številka and say it is optional on the paper form.",
-                  "Sedež and Kraj dejanskega upravljanja apply to entities. Select Ne under Poslovna enota v Republiki Sloveniji if this does not apply to you. Complete the establishment’s Naziv, Sedež/kraj, Telefon and Opis dejavnosti only if you select Da."
+                  "Enter your full name in Ime in priimek/firma.",
+                  "Under Podatki o prebivališču, enter your town, street, house number and postal details.",
+                  "Enter your contact number in Telefon and your country of citizenship in Državljanstvo.",
+                  "Država rezidentstva prejemnika means your country of tax residence at the time of payment.",
+                  "The instructions allow a tax or other identification number in Davčna številka and say it is optional on the paper form."
+                ]
+              },
+              {
+                "title": "Legal entity or establishment",
+                "markdown": "- Sedež and Kraj dejanskega upravljanja apply to entities.\n- Select Ne under Poslovna enota v Republiki Sloveniji if this does not apply to you.\n- Complete the establishment’s Naziv, Sedež/kraj, Telefon and Opis dejavnosti only if you select Da.",
+                "type": "actions",
+                "items": [
+                  "Sedež and Kraj dejanskega upravljanja apply to entities.",
+                  "Select Ne under Poslovna enota v Republiki Sloveniji if this does not apply to you.",
+                  "Complete the establishment’s Naziv, Sedež/kraj, Telefon and Opis dejavnosti only if you select Da."
                 ]
               },
               {
                 "title": "3. Podatki o plačniku dohodka",
-                "markdown": "- Use the payment statement to enter the payer’s Naziv in pravno-organizacijska oblika, Naslov, Telefon and Davčna številka. For student work, use the details of the service that paid the income.\n- Select Da under Poslovna enota v Republiki Sloveniji only if the payer is a Slovenian permanent establishment of a non-resident. Use the payer’s records for the establishment’s Naziv, Opis dejavnosti, Sedež/kraj, Telefon and Davčna številka. Otherwise select Ne.",
+                "markdown": "- Use the payment statement to enter the payer’s Naziv in pravno-organizacijska oblika, Naslov, Telefon and Davčna številka.\n- For student work, use the details of the service that paid the income.\n- Select Da under Poslovna enota v Republiki Sloveniji only if the payer is a Slovenian permanent establishment of a non-resident.\n- Use the payer’s records for the establishment’s Naziv, Opis dejavnosti, Sedež/kraj, Telefon and Davčna številka.\n- Otherwise select Ne.",
                 "type": "actions",
                 "items": [
-                  "Use the payment statement to enter the payer’s Naziv in pravno-organizacijska oblika, Naslov, Telefon and Davčna številka. For student work, use the details of the service that paid the income.",
-                  "Select Da under Poslovna enota v Republiki Sloveniji only if the payer is a Slovenian permanent establishment of a non-resident. Use the payer’s records for the establishment’s Naziv, Opis dejavnosti, Sedež/kraj, Telefon and Davčna številka. Otherwise select Ne."
+                  "Use the payment statement to enter the payer’s Naziv in pravno-organizacijska oblika, Naslov, Telefon and Davčna številka.",
+                  "For student work, use the details of the service that paid the income.",
+                  "Select Da under Poslovna enota v Republiki Sloveniji only if the payer is a Slovenian permanent establishment of a non-resident.",
+                  "Use the payer’s records for the establishment’s Naziv, Opis dejavnosti, Sedež/kraj, Telefon and Davčna številka.",
+                  "Otherwise select Ne."
                 ]
               },
               {
                 "title": "4. Podatki o dohodku",
-                "markdown": "- Vrsta dohodka — describe the income precisely enough to apply the treaty, for example študentsko delo (student work).\n- Datum plačila — copy the actual payment date from your statement or payslip.\n- Znesek dohodka — enter the income amount shown on the statement. Use EUR to two decimal places.\n- Znesek odtegnjenega davka — enter the tax the payer has already withheld and paid.\n- Znesek davka po pogodbi — enter the tax due for this payment under the treaty and applicable relief.\n- Znesek zahtevanega vračila — enter the difference between the tax paid and the tax due under the treaty.\n- Example for Serbia — if you are a Serbian tax resident and qualify for student-work relief under Article 20(2), enter Serbia and that provision in section 1. If the service withheld and paid EUR 50.00 on one payment and the allowance covers that payment in full so the treaty tax is EUR 0.00, claim EUR 50.00. The amounts are illustrative.",
+                "markdown": "- Vrsta dohodka — describe the income precisely enough to apply the treaty, for example študentsko delo (student work).\n- Datum plačila — copy the actual payment date from your statement or payslip.\n- Znesek dohodka — enter the income amount shown on the statement. Use EUR to two decimal places.\n- Znesek odtegnjenega davka — enter the tax the payer has already withheld and paid.\n- Znesek davka po pogodbi — enter the tax due for this payment under the treaty and applicable relief.\n- Znesek zahtevanega vračila — enter the difference between the tax paid and the tax due under the treaty.",
                 "type": "actions",
                 "items": [
                   "Vrsta dohodka — describe the income precisely enough to apply the treaty, for example študentsko delo (student work).",
@@ -6804,8 +7604,18 @@ declare
                   "Znesek dohodka — enter the income amount shown on the statement. Use EUR to two decimal places.",
                   "Znesek odtegnjenega davka — enter the tax the payer has already withheld and paid.",
                   "Znesek davka po pogodbi — enter the tax due for this payment under the treaty and applicable relief.",
-                  "Znesek zahtevanega vračila — enter the difference between the tax paid and the tax due under the treaty.",
-                  "Example for Serbia — if you are a Serbian tax resident and qualify for student-work relief under Article 20(2), enter Serbia and that provision in section 1. If the service withheld and paid EUR 50.00 on one payment and the allowance covers that payment in full so the treaty tax is EUR 0.00, claim EUR 50.00. The amounts are illustrative."
+                  "Znesek zahtevanega vračila — enter the difference between the tax paid and the tax due under the treaty."
+                ]
+              },
+              {
+                "title": "Refund example for a student from Serbia",
+                "markdown": "- If you are a Serbian tax resident who qualifies under Article 20(2) for student work, enter Serbia and that provision in section 1.\n- In this example, the student agency withheld and paid EUR 50.00 in tax on one payment.\n- If relief covers the entire payment and you owe EUR 0.00 under the treaty, claim back EUR 50.00.\n- The amounts are illustrative.",
+                "type": "actions",
+                "items": [
+                  "If you are a Serbian tax resident who qualifies under Article 20(2) for student work, enter Serbia and that provision in section 1.",
+                  "In this example, the student agency withheld and paid EUR 50.00 in tax on one payment.",
+                  "If relief covers the entire payment and you owe EUR 0.00 under the treaty, claim back EUR 50.00.",
+                  "The amounts are illustrative."
                 ]
               },
               {
@@ -6818,68 +7628,89 @@ declare
               },
               {
                 "title": "6. Izjavljam",
-                "markdown": "- Check the declarations on beneficial ownership, entitlement to relief and accuracy. Enter the place in V/Na and the date in dne, then sign the claim yourself or have your authorized representative sign.",
+                "markdown": "- Check the declarations on beneficial ownership, entitlement to relief and accuracy.\n- Enter the place in V/Na and the date in dne, then sign the claim yourself or have your authorized representative sign.",
                 "type": "actions",
                 "items": [
-                  "Check the declarations on beneficial ownership, entitlement to relief and accuracy. Enter the place in V/Na and the date in dne, then sign the claim yourself or have your authorized representative sign."
+                  "Check the declarations on beneficial ownership, entitlement to relief and accuracy.",
+                  "Enter the place in V/Na and the date in dne, then sign the claim yourself or have your authorized representative sign."
                 ]
               },
               {
                 "title": "7. Potrdilo pristojnega organa",
-                "markdown": "- Leave this section to your country’s competent authority. It certifies your country of residence at the time of payment under the residence provision, enters the place and date, then stamps and signs. The residence article and paragraph serve a different purpose from the relief provision in section 1.",
+                "markdown": "- Leave this section to your country’s competent authority.\n- It certifies your country of residence at the time of payment under the residence provision, enters the place and date, then stamps and signs.\n- The residence article and paragraph serve a different purpose from the relief provision in section 1.",
                 "type": "actions",
                 "items": [
-                  "Leave this section to your country’s competent authority. It certifies your country of residence at the time of payment under the residence provision, enters the place and date, then stamps and signs. The residence article and paragraph serve a different purpose from the relief provision in section 1."
+                  "Leave this section to your country’s competent authority.",
+                  "It certifies your country of residence at the time of payment under the residence provision, enters the place and date, then stamps and signs.",
+                  "The residence article and paragraph serve a different purpose from the relief provision in section 1."
                 ]
               },
               {
                 "title": "8. Podatki o pooblaščencu",
-                "markdown": "- If a representative is acting for you, enter their Ime in priimek, Naslov and Telefon and attach the Pooblastilo. Leave the area marked Izpolni davčni organ for FURS.",
+                "markdown": "- If a representative is acting for you, enter their Ime in priimek, Naslov and Telefon and attach the Pooblastilo.\n- Leave the area marked Izpolni davčni organ for FURS.",
                 "type": "actions",
                 "items": [
-                  "If a representative is acting for you, enter their Ime in priimek, Naslov and Telefon and attach the Pooblastilo. Leave the area marked Izpolni davčni organ for FURS."
+                  "If a representative is acting for you, enter their Ime in priimek, Naslov and Telefon and attach the Pooblastilo.",
+                  "Leave the area marked Izpolni davčni organ for FURS."
                 ]
               },
               {
                 "title": "9. Podatki o bančnem računu",
-                "markdown": "- Enter the account number and bank name for payment of the refund. Copy the details from your bank and check every digit.",
+                "markdown": "- Enter the account number and bank name for payment of the refund.\n- Copy the details from your bank and check every digit.",
                 "type": "actions",
                 "items": [
-                  "Enter the account number and bank name for payment of the refund. Copy the details from your bank and check every digit."
+                  "Enter the account number and bank name for payment of the refund.",
+                  "Copy the details from your bank and check every digit."
                 ]
               }
             ],
             "sl": [
               {
                 "title": "1. Mednarodna pogodba",
-                "markdown": "- Vpiši državo davčnega rezidentstva ter člen in odstavek sporazuma, ki omogočata olajšavo. Če različica obrazca ponuja izbiro, označi oprostitev ali vpiši veljavno nižjo stopnjo.",
+                "markdown": "- Vpiši državo davčnega rezidentstva ter člen in odstavek sporazuma, ki omogočata olajšavo.\n- Če različica obrazca ponuja izbiro, označi oprostitev ali vpiši veljavno nižjo stopnjo.",
                 "type": "actions",
                 "items": [
-                  "Vpiši državo davčnega rezidentstva ter člen in odstavek sporazuma, ki omogočata olajšavo. Če različica obrazca ponuja izbiro, označi oprostitev ali vpiši veljavno nižjo stopnjo."
+                  "Vpiši državo davčnega rezidentstva ter člen in odstavek sporazuma, ki omogočata olajšavo.",
+                  "Če različica obrazca ponuja izbiro, označi oprostitev ali vpiši veljavno nižjo stopnjo."
                 ]
               },
               {
                 "title": "2. Podatki o prejemniku dohodka",
-                "markdown": "- V Ime in priimek/firma vpiši ime in priimek. V Podatki o prebivališču vpiši naselje, ulico, hišno številko in pošto. V Telefon vpiši kontaktno številko, v Državljanstvo pa državo državljanstva.\n- Država rezidentstva prejemnika pomeni državo davčnega rezidentstva ob izplačilu. Navodila pri Davčna številka dopuščajo davčno ali drugo identifikacijsko številko in določajo, da ta podatek na papirnem obrazcu ni obvezen.\n- Polji Sedež in Kraj dejanskega upravljanja sta namenjeni pravnim osebam. Pri Poslovna enota v Republiki Sloveniji označi Ne, če ne velja zate. Naziv, Sedež/kraj, Telefon in Opis dejavnosti enote izpolniš le ob odgovoru Da.",
+                "markdown": "- V Ime in priimek/firma vpiši ime in priimek.\n- V Podatki o prebivališču vpiši naselje, ulico, hišno številko in pošto.\n- V Telefon vpiši kontaktno številko, v Državljanstvo pa državo državljanstva.\n- Država rezidentstva prejemnika pomeni državo davčnega rezidentstva ob izplačilu.\n- Navodila pri Davčna številka dopuščajo davčno ali drugo identifikacijsko številko in določajo, da ta podatek na papirnem obrazcu ni obvezen.",
                 "type": "actions",
                 "items": [
-                  "V Ime in priimek/firma vpiši ime in priimek. V Podatki o prebivališču vpiši naselje, ulico, hišno številko in pošto. V Telefon vpiši kontaktno številko, v Državljanstvo pa državo državljanstva.",
-                  "Država rezidentstva prejemnika pomeni državo davčnega rezidentstva ob izplačilu. Navodila pri Davčna številka dopuščajo davčno ali drugo identifikacijsko številko in določajo, da ta podatek na papirnem obrazcu ni obvezen.",
-                  "Polji Sedež in Kraj dejanskega upravljanja sta namenjeni pravnim osebam. Pri Poslovna enota v Republiki Sloveniji označi Ne, če ne velja zate. Naziv, Sedež/kraj, Telefon in Opis dejavnosti enote izpolniš le ob odgovoru Da."
+                  "V Ime in priimek/firma vpiši ime in priimek.",
+                  "V Podatki o prebivališču vpiši naselje, ulico, hišno številko in pošto.",
+                  "V Telefon vpiši kontaktno številko, v Državljanstvo pa državo državljanstva.",
+                  "Država rezidentstva prejemnika pomeni državo davčnega rezidentstva ob izplačilu.",
+                  "Navodila pri Davčna številka dopuščajo davčno ali drugo identifikacijsko številko in določajo, da ta podatek na papirnem obrazcu ni obvezen."
+                ]
+              },
+              {
+                "title": "Pravna oseba ali poslovna enota",
+                "markdown": "- Polji Sedež in Kraj dejanskega upravljanja sta namenjeni pravnim osebam.\n- Pri Poslovna enota v Republiki Sloveniji označi Ne, če ne velja zate.\n- Naziv, Sedež/kraj, Telefon in Opis dejavnosti enote izpolniš le ob odgovoru Da.",
+                "type": "actions",
+                "items": [
+                  "Polji Sedež in Kraj dejanskega upravljanja sta namenjeni pravnim osebam.",
+                  "Pri Poslovna enota v Republiki Sloveniji označi Ne, če ne velja zate.",
+                  "Naziv, Sedež/kraj, Telefon in Opis dejavnosti enote izpolniš le ob odgovoru Da."
                 ]
               },
               {
                 "title": "3. Podatki o plačniku dohodka",
-                "markdown": "- Iz specifikacije ali obračuna prepiši Naziv in pravno-organizacijska oblika, Naslov, Telefon in Davčna številka plačnika. Pri študentskem delu uporabi podatke servisa, ki je izplačal dohodek.\n- Pri Poslovna enota v Republiki Sloveniji označi Da le, če je plačnik slovenska poslovna enota nerezidenta. Nato iz podatkov plačnika izpolni Naziv, Opis dejavnosti, Sedež/kraj, Telefon in Davčna številka enote. Sicer označi Ne.",
+                "markdown": "- Iz specifikacije ali obračuna prepiši Naziv in pravno-organizacijska oblika, Naslov, Telefon in Davčna številka plačnika.\n- Pri študentskem delu uporabi podatke servisa, ki je izplačal dohodek.\n- Pri Poslovna enota v Republiki Sloveniji označi Da le, če je plačnik slovenska poslovna enota nerezidenta.\n- Nato iz podatkov plačnika izpolni Naziv, Opis dejavnosti, Sedež/kraj, Telefon in Davčna številka enote.\n- Sicer označi Ne.",
                 "type": "actions",
                 "items": [
-                  "Iz specifikacije ali obračuna prepiši Naziv in pravno-organizacijska oblika, Naslov, Telefon in Davčna številka plačnika. Pri študentskem delu uporabi podatke servisa, ki je izplačal dohodek.",
-                  "Pri Poslovna enota v Republiki Sloveniji označi Da le, če je plačnik slovenska poslovna enota nerezidenta. Nato iz podatkov plačnika izpolni Naziv, Opis dejavnosti, Sedež/kraj, Telefon in Davčna številka enote. Sicer označi Ne."
+                  "Iz specifikacije ali obračuna prepiši Naziv in pravno-organizacijska oblika, Naslov, Telefon in Davčna številka plačnika.",
+                  "Pri študentskem delu uporabi podatke servisa, ki je izplačal dohodek.",
+                  "Pri Poslovna enota v Republiki Sloveniji označi Da le, če je plačnik slovenska poslovna enota nerezidenta.",
+                  "Nato iz podatkov plačnika izpolni Naziv, Opis dejavnosti, Sedež/kraj, Telefon in Davčna številka enote.",
+                  "Sicer označi Ne."
                 ]
               },
               {
                 "title": "4. Podatki o dohodku",
-                "markdown": "- Vrsta dohodka — dohodek opiši dovolj natančno za uporabo sporazuma, na primer študentsko delo.\n- Datum plačila — prepiši dejanski datum izplačila iz specifikacije ali obračuna.\n- Znesek dohodka — vpiši znesek dohodka iz obračuna. Zneske vpiši v EUR na dve decimalni mesti.\n- Znesek odtegnjenega davka — vpiši znesek davka, ki ga je plačnik že odtegnil in plačal.\n- Znesek davka po pogodbi — vpiši davek, ki za to izplačilo izhaja iz sporazuma in veljavne olajšave.\n- Znesek zahtevanega vračila — vpiši razliko med plačanim davkom in davkom po sporazumu.\n- Primer iz Srbije — če si davčni rezident Srbije in pri študentskem delu izpolnjuješ pogoje iz drugega odstavka 20. člena, v točki 1 navedi Srbijo in to določbo. Če je servis ob enem izplačilu odtegnil in plačal 50,00 EUR, olajšava pa pokriva celotno izplačilo tako, da po sporazumu dolguješ 0,00 EUR, zahtevaš 50,00 EUR. Zneski so ponazoritveni.",
+                "markdown": "- Vrsta dohodka — dohodek opiši dovolj natančno za uporabo sporazuma, na primer študentsko delo.\n- Datum plačila — prepiši dejanski datum izplačila iz specifikacije ali obračuna.\n- Znesek dohodka — vpiši znesek dohodka iz obračuna. Zneske vpiši v EUR na dve decimalni mesti.\n- Znesek odtegnjenega davka — vpiši znesek davka, ki ga je plačnik že odtegnil in plačal.\n- Znesek davka po pogodbi — vpiši davek, ki za to izplačilo izhaja iz sporazuma in veljavne olajšave.\n- Znesek zahtevanega vračila — vpiši razliko med plačanim davkom in davkom po sporazumu.",
                 "type": "actions",
                 "items": [
                   "Vrsta dohodka — dohodek opiši dovolj natančno za uporabo sporazuma, na primer študentsko delo.",
@@ -6887,8 +7718,18 @@ declare
                   "Znesek dohodka — vpiši znesek dohodka iz obračuna. Zneske vpiši v EUR na dve decimalni mesti.",
                   "Znesek odtegnjenega davka — vpiši znesek davka, ki ga je plačnik že odtegnil in plačal.",
                   "Znesek davka po pogodbi — vpiši davek, ki za to izplačilo izhaja iz sporazuma in veljavne olajšave.",
-                  "Znesek zahtevanega vračila — vpiši razliko med plačanim davkom in davkom po sporazumu.",
-                  "Primer iz Srbije — če si davčni rezident Srbije in pri študentskem delu izpolnjuješ pogoje iz drugega odstavka 20. člena, v točki 1 navedi Srbijo in to določbo. Če je servis ob enem izplačilu odtegnil in plačal 50,00 EUR, olajšava pa pokriva celotno izplačilo tako, da po sporazumu dolguješ 0,00 EUR, zahtevaš 50,00 EUR. Zneski so ponazoritveni."
+                  "Znesek zahtevanega vračila — vpiši razliko med plačanim davkom in davkom po sporazumu."
+                ]
+              },
+              {
+                "title": "Primer vračila za študenta iz Srbije",
+                "markdown": "- Če si rezident Srbije in izpolnjuješ pogoje za študentsko delo po drugem odstavku 20. člena, v točki 1 navedi Srbijo in to določbo.\n- V primeru je servis pri enem izplačilu odtegnil in plačal 50,00 EUR davka.\n- Če olajšava pokriva celotno izplačilo in po sporazumu dolguješ 0,00 EUR, zahtevaš vračilo 50,00 EUR.\n- Zneski so ponazoritveni.",
+                "type": "actions",
+                "items": [
+                  "Če si rezident Srbije in izpolnjuješ pogoje za študentsko delo po drugem odstavku 20. člena, v točki 1 navedi Srbijo in to določbo.",
+                  "V primeru je servis pri enem izplačilu odtegnil in plačal 50,00 EUR davka.",
+                  "Če olajšava pokriva celotno izplačilo in po sporazumu dolguješ 0,00 EUR, zahtevaš vračilo 50,00 EUR.",
+                  "Zneski so ponazoritveni."
                 ]
               },
               {
@@ -6901,41 +7742,46 @@ declare
               },
               {
                 "title": "6. Izjavljam",
-                "markdown": "- Preveri izjave o upravičenem lastniku dohodka, pravici do ugodnosti in točnosti podatkov. V V/Na vpiši kraj, v dne datum, zahtevek pa podpišeš ti ali pooblaščenec.",
+                "markdown": "- Preveri izjave o upravičenem lastniku dohodka, pravici do ugodnosti in točnosti podatkov.\n- V V/Na vpiši kraj, v dne datum, zahtevek pa podpišeš ti ali pooblaščenec.",
                 "type": "actions",
                 "items": [
-                  "Preveri izjave o upravičenem lastniku dohodka, pravici do ugodnosti in točnosti podatkov. V V/Na vpiši kraj, v dne datum, zahtevek pa podpišeš ti ali pooblaščenec."
+                  "Preveri izjave o upravičenem lastniku dohodka, pravici do ugodnosti in točnosti podatkov.",
+                  "V V/Na vpiši kraj, v dne datum, zahtevek pa podpišeš ti ali pooblaščenec."
                 ]
               },
               {
                 "title": "7. Potrdilo pristojnega organa",
-                "markdown": "- To rubriko prepusti pristojnemu organu države rezidentstva. Organ potrdi državo rezidentstva ob izplačilu po določbi o rezidentstvu, vpiše kraj in datum ter obrazec žigosa in podpiše. Člen in odstavek o rezidentstvu imata drug namen kot podlaga za olajšavo v točki 1.",
+                "markdown": "- To rubriko prepusti pristojnemu organu države rezidentstva.\n- Organ potrdi državo rezidentstva ob izplačilu po določbi o rezidentstvu, vpiše kraj in datum ter obrazec žigosa in podpiše.\n- Člen in odstavek o rezidentstvu imata drug namen kot podlaga za olajšavo v točki 1.",
                 "type": "actions",
                 "items": [
-                  "To rubriko prepusti pristojnemu organu države rezidentstva. Organ potrdi državo rezidentstva ob izplačilu po določbi o rezidentstvu, vpiše kraj in datum ter obrazec žigosa in podpiše. Člen in odstavek o rezidentstvu imata drug namen kot podlaga za olajšavo v točki 1."
+                  "To rubriko prepusti pristojnemu organu države rezidentstva.",
+                  "Organ potrdi državo rezidentstva ob izplačilu po določbi o rezidentstvu, vpiše kraj in datum ter obrazec žigosa in podpiše.",
+                  "Člen in odstavek o rezidentstvu imata drug namen kot podlaga za olajšavo v točki 1."
                 ]
               },
               {
                 "title": "8. Podatki o pooblaščencu",
-                "markdown": "- Če te zastopa pooblaščenec, vpiši njegovo Ime in priimek, Naslov in Telefon ter zahtevku priloži Pooblastilo. Polje z oznako Izpolni davčni organ prepusti FURS-u.",
+                "markdown": "- Če te zastopa pooblaščenec, vpiši njegovo Ime in priimek, Naslov in Telefon ter zahtevku priloži Pooblastilo.\n- Polje z oznako Izpolni davčni organ prepusti FURS-u.",
                 "type": "actions",
                 "items": [
-                  "Če te zastopa pooblaščenec, vpiši njegovo Ime in priimek, Naslov in Telefon ter zahtevku priloži Pooblastilo. Polje z oznako Izpolni davčni organ prepusti FURS-u."
+                  "Če te zastopa pooblaščenec, vpiši njegovo Ime in priimek, Naslov in Telefon ter zahtevku priloži Pooblastilo.",
+                  "Polje z oznako Izpolni davčni organ prepusti FURS-u."
                 ]
               },
               {
                 "title": "9. Podatki o bančnem računu",
-                "markdown": "- Vpiši številko računa in naziv banke za nakazilo vračila. Podatke prepiši iz podatkov banke in preveri vsako številko.",
+                "markdown": "- Vpiši številko računa in naziv banke za nakazilo vračila.\n- Podatke prepiši iz podatkov banke in preveri vsako številko.",
                 "type": "actions",
                 "items": [
-                  "Vpiši številko računa in naziv banke za nakazilo vračila. Podatke prepiši iz podatkov banke in preveri vsako številko."
+                  "Vpiši številko računa in naziv banke za nakazilo vračila.",
+                  "Podatke prepiši iz podatkov banke in preveri vsako številko."
                 ]
               }
             ]
           }
         },
-        "en": "## 1. Mednarodna pogodba\n\n- Enter your country of tax residence and the treaty article and paragraph granting relief. If your version shows this option, select exemption or enter the applicable lower rate.\n\n## 2. Podatki o prejemniku dohodka\n\n- Enter your full name in Ime in priimek/firma. Under Podatki o prebivališču, enter your town, street, house number and postal details. Enter your contact number in Telefon and your country of citizenship in Državljanstvo.\n- Država rezidentstva prejemnika means your country of tax residence at the time of payment. The instructions allow a tax or other identification number in Davčna številka and say it is optional on the paper form.\n- Sedež and Kraj dejanskega upravljanja apply to entities. Select Ne under Poslovna enota v Republiki Sloveniji if this does not apply to you. Complete the establishment’s Naziv, Sedež/kraj, Telefon and Opis dejavnosti only if you select Da.\n\n## 3. Podatki o plačniku dohodka\n\n- Use the payment statement to enter the payer’s Naziv in pravno-organizacijska oblika, Naslov, Telefon and Davčna številka. For student work, use the details of the service that paid the income.\n- Select Da under Poslovna enota v Republiki Sloveniji only if the payer is a Slovenian permanent establishment of a non-resident. Use the payer’s records for the establishment’s Naziv, Opis dejavnosti, Sedež/kraj, Telefon and Davčna številka. Otherwise select Ne.\n\n## 4. Podatki o dohodku\n\n- Vrsta dohodka — describe the income precisely enough to apply the treaty, for example študentsko delo (student work).\n- Datum plačila — copy the actual payment date from your statement or payslip.\n- Znesek dohodka — enter the income amount shown on the statement. Use EUR to two decimal places.\n- Znesek odtegnjenega davka — enter the tax the payer has already withheld and paid.\n- Znesek davka po pogodbi — enter the tax due for this payment under the treaty and applicable relief.\n- Znesek zahtevanega vračila — enter the difference between the tax paid and the tax due under the treaty.\n- Example for Serbia — if you are a Serbian tax resident and qualify for student-work relief under Article 20(2), enter Serbia and that provision in section 1. If the service withheld and paid EUR 50.00 on one payment and the allowance covers that payment in full so the treaty tax is EUR 0.00, claim EUR 50.00. The amounts are illustrative.\n\n## 5. Drugo\n\n- Add an explanation if it helps, for example that your student claim includes an itemized statement for multiple payments.\n\n## 6. Izjavljam\n\n- Check the declarations on beneficial ownership, entitlement to relief and accuracy. Enter the place in V/Na and the date in dne, then sign the claim yourself or have your authorized representative sign.\n\n## 7. Potrdilo pristojnega organa\n\n- Leave this section to your country’s competent authority. It certifies your country of residence at the time of payment under the residence provision, enters the place and date, then stamps and signs. The residence article and paragraph serve a different purpose from the relief provision in section 1.\n\n## 8. Podatki o pooblaščencu\n\n- If a representative is acting for you, enter their Ime in priimek, Naslov and Telefon and attach the Pooblastilo. Leave the area marked Izpolni davčni organ for FURS.\n\n## 9. Podatki o bančnem računu\n\n- Enter the account number and bank name for payment of the refund. Copy the details from your bank and check every digit.",
-        "sl": "## 1. Mednarodna pogodba\n\n- Vpiši državo davčnega rezidentstva ter člen in odstavek sporazuma, ki omogočata olajšavo. Če različica obrazca ponuja izbiro, označi oprostitev ali vpiši veljavno nižjo stopnjo.\n\n## 2. Podatki o prejemniku dohodka\n\n- V Ime in priimek/firma vpiši ime in priimek. V Podatki o prebivališču vpiši naselje, ulico, hišno številko in pošto. V Telefon vpiši kontaktno številko, v Državljanstvo pa državo državljanstva.\n- Država rezidentstva prejemnika pomeni državo davčnega rezidentstva ob izplačilu. Navodila pri Davčna številka dopuščajo davčno ali drugo identifikacijsko številko in določajo, da ta podatek na papirnem obrazcu ni obvezen.\n- Polji Sedež in Kraj dejanskega upravljanja sta namenjeni pravnim osebam. Pri Poslovna enota v Republiki Sloveniji označi Ne, če ne velja zate. Naziv, Sedež/kraj, Telefon in Opis dejavnosti enote izpolniš le ob odgovoru Da.\n\n## 3. Podatki o plačniku dohodka\n\n- Iz specifikacije ali obračuna prepiši Naziv in pravno-organizacijska oblika, Naslov, Telefon in Davčna številka plačnika. Pri študentskem delu uporabi podatke servisa, ki je izplačal dohodek.\n- Pri Poslovna enota v Republiki Sloveniji označi Da le, če je plačnik slovenska poslovna enota nerezidenta. Nato iz podatkov plačnika izpolni Naziv, Opis dejavnosti, Sedež/kraj, Telefon in Davčna številka enote. Sicer označi Ne.\n\n## 4. Podatki o dohodku\n\n- Vrsta dohodka — dohodek opiši dovolj natančno za uporabo sporazuma, na primer študentsko delo.\n- Datum plačila — prepiši dejanski datum izplačila iz specifikacije ali obračuna.\n- Znesek dohodka — vpiši znesek dohodka iz obračuna. Zneske vpiši v EUR na dve decimalni mesti.\n- Znesek odtegnjenega davka — vpiši znesek davka, ki ga je plačnik že odtegnil in plačal.\n- Znesek davka po pogodbi — vpiši davek, ki za to izplačilo izhaja iz sporazuma in veljavne olajšave.\n- Znesek zahtevanega vračila — vpiši razliko med plačanim davkom in davkom po sporazumu.\n- Primer iz Srbije — če si davčni rezident Srbije in pri študentskem delu izpolnjuješ pogoje iz drugega odstavka 20. člena, v točki 1 navedi Srbijo in to določbo. Če je servis ob enem izplačilu odtegnil in plačal 50,00 EUR, olajšava pa pokriva celotno izplačilo tako, da po sporazumu dolguješ 0,00 EUR, zahtevaš 50,00 EUR. Zneski so ponazoritveni.\n\n## 5. Drugo\n\n- Po potrebi dodaj pojasnilo, na primer da k študentskemu zahtevku prilagaš specifikacijo več izplačil.\n\n## 6. Izjavljam\n\n- Preveri izjave o upravičenem lastniku dohodka, pravici do ugodnosti in točnosti podatkov. V V/Na vpiši kraj, v dne datum, zahtevek pa podpišeš ti ali pooblaščenec.\n\n## 7. Potrdilo pristojnega organa\n\n- To rubriko prepusti pristojnemu organu države rezidentstva. Organ potrdi državo rezidentstva ob izplačilu po določbi o rezidentstvu, vpiše kraj in datum ter obrazec žigosa in podpiše. Člen in odstavek o rezidentstvu imata drug namen kot podlaga za olajšavo v točki 1.\n\n## 8. Podatki o pooblaščencu\n\n- Če te zastopa pooblaščenec, vpiši njegovo Ime in priimek, Naslov in Telefon ter zahtevku priloži Pooblastilo. Polje z oznako Izpolni davčni organ prepusti FURS-u.\n\n## 9. Podatki o bančnem računu\n\n- Vpiši številko računa in naziv banke za nakazilo vračila. Podatke prepiši iz podatkov banke in preveri vsako številko."
+        "en": "## 1. Mednarodna pogodba\n\n- Enter your country of tax residence and the treaty article and paragraph granting relief.\n- If your version shows this option, select exemption or enter the applicable lower rate.\n\n## 2. Podatki o prejemniku dohodka\n\n- Enter your full name in Ime in priimek/firma.\n- Under Podatki o prebivališču, enter your town, street, house number and postal details.\n- Enter your contact number in Telefon and your country of citizenship in Državljanstvo.\n- Država rezidentstva prejemnika means your country of tax residence at the time of payment.\n- The instructions allow a tax or other identification number in Davčna številka and say it is optional on the paper form.\n\n## Legal entity or establishment\n\n- Sedež and Kraj dejanskega upravljanja apply to entities.\n- Select Ne under Poslovna enota v Republiki Sloveniji if this does not apply to you.\n- Complete the establishment’s Naziv, Sedež/kraj, Telefon and Opis dejavnosti only if you select Da.\n\n## 3. Podatki o plačniku dohodka\n\n- Use the payment statement to enter the payer’s Naziv in pravno-organizacijska oblika, Naslov, Telefon and Davčna številka.\n- For student work, use the details of the service that paid the income.\n- Select Da under Poslovna enota v Republiki Sloveniji only if the payer is a Slovenian permanent establishment of a non-resident.\n- Use the payer’s records for the establishment’s Naziv, Opis dejavnosti, Sedež/kraj, Telefon and Davčna številka.\n- Otherwise select Ne.\n\n## 4. Podatki o dohodku\n\n- Vrsta dohodka — describe the income precisely enough to apply the treaty, for example študentsko delo (student work).\n- Datum plačila — copy the actual payment date from your statement or payslip.\n- Znesek dohodka — enter the income amount shown on the statement. Use EUR to two decimal places.\n- Znesek odtegnjenega davka — enter the tax the payer has already withheld and paid.\n- Znesek davka po pogodbi — enter the tax due for this payment under the treaty and applicable relief.\n- Znesek zahtevanega vračila — enter the difference between the tax paid and the tax due under the treaty.\n\n## Refund example for a student from Serbia\n\n- If you are a Serbian tax resident who qualifies under Article 20(2) for student work, enter Serbia and that provision in section 1.\n- In this example, the student agency withheld and paid EUR 50.00 in tax on one payment.\n- If relief covers the entire payment and you owe EUR 0.00 under the treaty, claim back EUR 50.00.\n- The amounts are illustrative.\n\n## 5. Drugo\n\n- Add an explanation if it helps, for example that your student claim includes an itemized statement for multiple payments.\n\n## 6. Izjavljam\n\n- Check the declarations on beneficial ownership, entitlement to relief and accuracy.\n- Enter the place in V/Na and the date in dne, then sign the claim yourself or have your authorized representative sign.\n\n## 7. Potrdilo pristojnega organa\n\n- Leave this section to your country’s competent authority.\n- It certifies your country of residence at the time of payment under the residence provision, enters the place and date, then stamps and signs.\n- The residence article and paragraph serve a different purpose from the relief provision in section 1.\n\n## 8. Podatki o pooblaščencu\n\n- If a representative is acting for you, enter their Ime in priimek, Naslov and Telefon and attach the Pooblastilo.\n- Leave the area marked Izpolni davčni organ for FURS.\n\n## 9. Podatki o bančnem računu\n\n- Enter the account number and bank name for payment of the refund.\n- Copy the details from your bank and check every digit.",
+        "sl": "## 1. Mednarodna pogodba\n\n- Vpiši državo davčnega rezidentstva ter člen in odstavek sporazuma, ki omogočata olajšavo.\n- Če različica obrazca ponuja izbiro, označi oprostitev ali vpiši veljavno nižjo stopnjo.\n\n## 2. Podatki o prejemniku dohodka\n\n- V Ime in priimek/firma vpiši ime in priimek.\n- V Podatki o prebivališču vpiši naselje, ulico, hišno številko in pošto.\n- V Telefon vpiši kontaktno številko, v Državljanstvo pa državo državljanstva.\n- Država rezidentstva prejemnika pomeni državo davčnega rezidentstva ob izplačilu.\n- Navodila pri Davčna številka dopuščajo davčno ali drugo identifikacijsko številko in določajo, da ta podatek na papirnem obrazcu ni obvezen.\n\n## Pravna oseba ali poslovna enota\n\n- Polji Sedež in Kraj dejanskega upravljanja sta namenjeni pravnim osebam.\n- Pri Poslovna enota v Republiki Sloveniji označi Ne, če ne velja zate.\n- Naziv, Sedež/kraj, Telefon in Opis dejavnosti enote izpolniš le ob odgovoru Da.\n\n## 3. Podatki o plačniku dohodka\n\n- Iz specifikacije ali obračuna prepiši Naziv in pravno-organizacijska oblika, Naslov, Telefon in Davčna številka plačnika.\n- Pri študentskem delu uporabi podatke servisa, ki je izplačal dohodek.\n- Pri Poslovna enota v Republiki Sloveniji označi Da le, če je plačnik slovenska poslovna enota nerezidenta.\n- Nato iz podatkov plačnika izpolni Naziv, Opis dejavnosti, Sedež/kraj, Telefon in Davčna številka enote.\n- Sicer označi Ne.\n\n## 4. Podatki o dohodku\n\n- Vrsta dohodka — dohodek opiši dovolj natančno za uporabo sporazuma, na primer študentsko delo.\n- Datum plačila — prepiši dejanski datum izplačila iz specifikacije ali obračuna.\n- Znesek dohodka — vpiši znesek dohodka iz obračuna. Zneske vpiši v EUR na dve decimalni mesti.\n- Znesek odtegnjenega davka — vpiši znesek davka, ki ga je plačnik že odtegnil in plačal.\n- Znesek davka po pogodbi — vpiši davek, ki za to izplačilo izhaja iz sporazuma in veljavne olajšave.\n- Znesek zahtevanega vračila — vpiši razliko med plačanim davkom in davkom po sporazumu.\n\n## Primer vračila za študenta iz Srbije\n\n- Če si rezident Srbije in izpolnjuješ pogoje za študentsko delo po drugem odstavku 20. člena, v točki 1 navedi Srbijo in to določbo.\n- V primeru je servis pri enem izplačilu odtegnil in plačal 50,00 EUR davka.\n- Če olajšava pokriva celotno izplačilo in po sporazumu dolguješ 0,00 EUR, zahtevaš vračilo 50,00 EUR.\n- Zneski so ponazoritveni.\n\n## 5. Drugo\n\n- Po potrebi dodaj pojasnilo, na primer da k študentskemu zahtevku prilagaš specifikacijo več izplačil.\n\n## 6. Izjavljam\n\n- Preveri izjave o upravičenem lastniku dohodka, pravici do ugodnosti in točnosti podatkov.\n- V V/Na vpiši kraj, v dne datum, zahtevek pa podpišeš ti ali pooblaščenec.\n\n## 7. Potrdilo pristojnega organa\n\n- To rubriko prepusti pristojnemu organu države rezidentstva.\n- Organ potrdi državo rezidentstva ob izplačilu po določbi o rezidentstvu, vpiše kraj in datum ter obrazec žigosa in podpiše.\n- Člen in odstavek o rezidentstvu imata drug namen kot podlaga za olajšavo v točki 1.\n\n## 8. Podatki o pooblaščencu\n\n- Če te zastopa pooblaščenec, vpiši njegovo Ime in priimek, Naslov in Telefon ter zahtevku priloži Pooblastilo.\n- Polje z oznako Izpolni davčni organ prepusti FURS-u.\n\n## 9. Podatki o bančnem računu\n\n- Vpiši številko računa in naziv banke za nakazilo vračila.\n- Podatke prepiši iz podatkov banke in preveri vsako številko."
       },
       "ciljna_skupina": "ALL"
     },
@@ -6948,7 +7794,7 @@ declare
         "sl": "Oddaj zahtevek FURS-u"
       },
       "opis": {
-        "sr": "## Gde i kako predaješ zahtev?\n\n- U eDavki otvori elektronsku predaju uz KIDO 12 u grupi KIDO 9–12. Možeš ga predati i poštom ili lično u finansijskom uredu. Priloži dokaze za scenario koji se odnosi na tebe.\n- Ako za fizičko lice zahtev podnosi punomoćnik koji obavlja delatnost, eDavki navodi obaveznu elektronsku predaju.\n\n## Na koji rok da paziš?\n\n- Po članu 125, stav 4 ZDavP-2, opšti rok za povrat poreza koji nisi bio dužan da platiš je pet godina od plaćanja ili od sticanja pravnog osnova kojim je utvrđeno da porez nije bio dugovan. Za starije isplate zatraži od FURS-a da potvrdi početak roka za konkretan slučaj.\n\n## Koliko košta?\n\n- FURS ne naplaćuje taksu za podnošenje KIDO 12. Strani organ može naplatiti izdavanje potvrde o rezidentstvu.",
+        "sr": "## Gde i kako predaješ zahtev?\n\n- U eDavki otvori elektronsku predaju uz KIDO 12 u grupi KIDO 9–12.\n- Zahtev možeš poslati poštom ili ga lično predati u finansijskom uredu.\n- Priloži dokaze za svoj slučaj.\n- Ako za fizičko lice zahtev podnosi punomoćnik koji obavlja delatnost, eDavki navodi obaveznu elektronsku predaju.\n\n## Na koji rok da paziš?\n\n- Opšti rok za povrat poreza koji nisi dugovao je pet godina prema članu 125, stav 4 ZDavP-2.\n- Rok teče od uplate ili od sticanja pravnog osnova kojim je utvrđeno da porez nije bio dugovan.\n- Za starije isplate pitaj FURS od kog datuma računa rok u tvom slučaju.\n\n## Koliko košta?\n\n- FURS ne naplaćuje taksu za podnošenje KIDO 12. Strani organ može naplatiti izdavanje potvrde o rezidentstvu.",
         "_meta": {
           "slug": "submit-kido-12",
           "summary": {
@@ -6976,19 +7822,23 @@ declare
             "sr": [
               {
                 "title": "Gde i kako predaješ zahtev?",
-                "markdown": "- U eDavki otvori elektronsku predaju uz KIDO 12 u grupi KIDO 9–12. Možeš ga predati i poštom ili lično u finansijskom uredu. Priloži dokaze za scenario koji se odnosi na tebe.\n- Ako za fizičko lice zahtev podnosi punomoćnik koji obavlja delatnost, eDavki navodi obaveznu elektronsku predaju.",
+                "markdown": "- U eDavki otvori elektronsku predaju uz KIDO 12 u grupi KIDO 9–12.\n- Zahtev možeš poslati poštom ili ga lično predati u finansijskom uredu.\n- Priloži dokaze za svoj slučaj.\n- Ako za fizičko lice zahtev podnosi punomoćnik koji obavlja delatnost, eDavki navodi obaveznu elektronsku predaju.",
                 "type": "location",
                 "items": [
-                  "U eDavki otvori elektronsku predaju uz KIDO 12 u grupi KIDO 9–12. Možeš ga predati i poštom ili lično u finansijskom uredu. Priloži dokaze za scenario koji se odnosi na tebe.",
+                  "U eDavki otvori elektronsku predaju uz KIDO 12 u grupi KIDO 9–12.",
+                  "Zahtev možeš poslati poštom ili ga lično predati u finansijskom uredu.",
+                  "Priloži dokaze za svoj slučaj.",
                   "Ako za fizičko lice zahtev podnosi punomoćnik koji obavlja delatnost, eDavki navodi obaveznu elektronsku predaju."
                 ]
               },
               {
                 "title": "Na koji rok da paziš?",
-                "markdown": "- Po članu 125, stav 4 ZDavP-2, opšti rok za povrat poreza koji nisi bio dužan da platiš je pet godina od plaćanja ili od sticanja pravnog osnova kojim je utvrđeno da porez nije bio dugovan. Za starije isplate zatraži od FURS-a da potvrdi početak roka za konkretan slučaj.",
+                "markdown": "- Opšti rok za povrat poreza koji nisi dugovao je pet godina prema članu 125, stav 4 ZDavP-2.\n- Rok teče od uplate ili od sticanja pravnog osnova kojim je utvrđeno da porez nije bio dugovan.\n- Za starije isplate pitaj FURS od kog datuma računa rok u tvom slučaju.",
                 "type": "deadline",
                 "items": [
-                  "Po članu 125, stav 4 ZDavP-2, opšti rok za povrat poreza koji nisi bio dužan da platiš je pet godina od plaćanja ili od sticanja pravnog osnova kojim je utvrđeno da porez nije bio dugovan. Za starije isplate zatraži od FURS-a da potvrdi početak roka za konkretan slučaj."
+                  "Opšti rok za povrat poreza koji nisi dugovao je pet godina prema članu 125, stav 4 ZDavP-2.",
+                  "Rok teče od uplate ili od sticanja pravnog osnova kojim je utvrđeno da porez nije bio dugovan.",
+                  "Za starije isplate pitaj FURS od kog datuma računa rok u tvom slučaju."
                 ]
               },
               {
@@ -7003,19 +7853,23 @@ declare
             "en": [
               {
                 "title": "Where and how do you submit the claim?",
-                "markdown": "- In eDavki, open electronic submission for KIDO 12 in the KIDO 9–12 group. You can also submit by post or in person at a financial office. Attach the evidence relevant to your case.\n- If a representative acting for an individual is a business or carries out a professional activity, eDavki requires electronic submission.",
+                "markdown": "- In eDavki, open the online submission for KIDO 12 under KIDO 9–12.\n- You can also post it or take it to a financial office in person.\n- Attach the evidence for your case.\n- If a representative acting for an individual is a business or carries out a professional activity, eDavki requires electronic submission.",
                 "type": "location",
                 "items": [
-                  "In eDavki, open electronic submission for KIDO 12 in the KIDO 9–12 group. You can also submit by post or in person at a financial office. Attach the evidence relevant to your case.",
+                  "In eDavki, open the online submission for KIDO 12 under KIDO 9–12.",
+                  "You can also post it or take it to a financial office in person.",
+                  "Attach the evidence for your case.",
                   "If a representative acting for an individual is a business or carries out a professional activity, eDavki requires electronic submission."
                 ]
               },
               {
                 "title": "Which time limit applies?",
-                "markdown": "- Article 125(4) of ZDavP-2 sets a general five-year limitation period for recovering tax you did not owe. It runs from payment or from obtaining the legal basis establishing that the tax was not due. For older payments, ask FURS to confirm when the period started in your case.",
+                "markdown": "- Under Article 125(4) of ZDavP-2, the general deadline for reclaiming tax you did not owe is five years.\n- The period starts on payment or when a legal basis establishes that the tax was not owed.\n- For older payments, ask FURS which date starts the period in your case.",
                 "type": "deadline",
                 "items": [
-                  "Article 125(4) of ZDavP-2 sets a general five-year limitation period for recovering tax you did not owe. It runs from payment or from obtaining the legal basis establishing that the tax was not due. For older payments, ask FURS to confirm when the period started in your case."
+                  "Under Article 125(4) of ZDavP-2, the general deadline for reclaiming tax you did not owe is five years.",
+                  "The period starts on payment or when a legal basis establishes that the tax was not owed.",
+                  "For older payments, ask FURS which date starts the period in your case."
                 ]
               },
               {
@@ -7030,19 +7884,23 @@ declare
             "sl": [
               {
                 "title": "Kje in kako oddaš zahtevek?",
-                "markdown": "- V eDavkih odpri elektronsko oddajo pri KIDO 12 v skupini KIDO 9–12. Zahtevek lahko oddaš tudi po pošti ali osebno na finančnem uradu. Priloži dokazila za svoj primer.\n- Če vlogo za fizično osebo oddaja pooblaščenec, ki opravlja dejavnost, je po navodilih eDavkov obvezna elektronska oddaja.",
+                "markdown": "- V eDavkih odpri elektronsko oddajo pri KIDO 12 v skupini KIDO 9–12.\n- Zahtevek lahko pošlješ po pošti ali ga oddaš osebno na finančnem uradu.\n- Priloži dokazila za svoj primer.\n- Če vlogo za fizično osebo oddaja pooblaščenec, ki opravlja dejavnost, je po navodilih eDavkov obvezna elektronska oddaja.",
                 "type": "location",
                 "items": [
-                  "V eDavkih odpri elektronsko oddajo pri KIDO 12 v skupini KIDO 9–12. Zahtevek lahko oddaš tudi po pošti ali osebno na finančnem uradu. Priloži dokazila za svoj primer.",
+                  "V eDavkih odpri elektronsko oddajo pri KIDO 12 v skupini KIDO 9–12.",
+                  "Zahtevek lahko pošlješ po pošti ali ga oddaš osebno na finančnem uradu.",
+                  "Priloži dokazila za svoj primer.",
                   "Če vlogo za fizično osebo oddaja pooblaščenec, ki opravlja dejavnost, je po navodilih eDavkov obvezna elektronska oddaja."
                 ]
               },
               {
                 "title": "Na kateri rok moraš paziti?",
-                "markdown": "- Po četrtem odstavku 125. člena ZDavP-2 je splošni zastaralni rok za vračilo davka, ki ga nisi bil dolžan plačati, pet let od plačila ali pridobitve pravnega naslova, s katerim je bilo ugotovljeno, da davek ni bil dolgovan. Pri starejših izplačilih naj FURS potrdi začetek roka za tvoj primer.",
+                "markdown": "- Splošni rok za vračilo davka, ki ga nisi dolgoval, je pet let po četrtem odstavku 125. člena ZDavP-2.\n- Rok teče od plačila ali pridobitve pravne podlage, ki je ugotovila, da davek ni bil dolgovan.\n- Za starejša izplačila vprašaj FURS, od katerega datuma teče rok v tvojem primeru.",
                 "type": "deadline",
                 "items": [
-                  "Po četrtem odstavku 125. člena ZDavP-2 je splošni zastaralni rok za vračilo davka, ki ga nisi bil dolžan plačati, pet let od plačila ali pridobitve pravnega naslova, s katerim je bilo ugotovljeno, da davek ni bil dolgovan. Pri starejših izplačilih naj FURS potrdi začetek roka za tvoj primer."
+                  "Splošni rok za vračilo davka, ki ga nisi dolgoval, je pet let po četrtem odstavku 125. člena ZDavP-2.",
+                  "Rok teče od plačila ali pridobitve pravne podlage, ki je ugotovila, da davek ni bil dolgovan.",
+                  "Za starejša izplačila vprašaj FURS, od katerega datuma teče rok v tvojem primeru."
                 ]
               },
               {
@@ -7056,8 +7914,8 @@ declare
             ]
           }
         },
-        "en": "## Where and how do you submit the claim?\n\n- In eDavki, open electronic submission for KIDO 12 in the KIDO 9–12 group. You can also submit by post or in person at a financial office. Attach the evidence relevant to your case.\n- If a representative acting for an individual is a business or carries out a professional activity, eDavki requires electronic submission.\n\n## Which time limit applies?\n\n- Article 125(4) of ZDavP-2 sets a general five-year limitation period for recovering tax you did not owe. It runs from payment or from obtaining the legal basis establishing that the tax was not due. For older payments, ask FURS to confirm when the period started in your case.\n\n## What does it cost?\n\n- FURS charges no filing fee for KIDO 12. The foreign authority may charge for issuing the residence certificate.",
-        "sl": "## Kje in kako oddaš zahtevek?\n\n- V eDavkih odpri elektronsko oddajo pri KIDO 12 v skupini KIDO 9–12. Zahtevek lahko oddaš tudi po pošti ali osebno na finančnem uradu. Priloži dokazila za svoj primer.\n- Če vlogo za fizično osebo oddaja pooblaščenec, ki opravlja dejavnost, je po navodilih eDavkov obvezna elektronska oddaja.\n\n## Na kateri rok moraš paziti?\n\n- Po četrtem odstavku 125. člena ZDavP-2 je splošni zastaralni rok za vračilo davka, ki ga nisi bil dolžan plačati, pet let od plačila ali pridobitve pravnega naslova, s katerim je bilo ugotovljeno, da davek ni bil dolgovan. Pri starejših izplačilih naj FURS potrdi začetek roka za tvoj primer.\n\n## Koliko stane?\n\n- FURS za vložitev KIDO 12 ne zaračuna takse. Tuji organ lahko zaračuna izdajo potrdila o rezidentstvu."
+        "en": "## Where and how do you submit the claim?\n\n- In eDavki, open the online submission for KIDO 12 under KIDO 9–12.\n- You can also post it or take it to a financial office in person.\n- Attach the evidence for your case.\n- If a representative acting for an individual is a business or carries out a professional activity, eDavki requires electronic submission.\n\n## Which time limit applies?\n\n- Under Article 125(4) of ZDavP-2, the general deadline for reclaiming tax you did not owe is five years.\n- The period starts on payment or when a legal basis establishes that the tax was not owed.\n- For older payments, ask FURS which date starts the period in your case.\n\n## What does it cost?\n\n- FURS charges no filing fee for KIDO 12. The foreign authority may charge for issuing the residence certificate.",
+        "sl": "## Kje in kako oddaš zahtevek?\n\n- V eDavkih odpri elektronsko oddajo pri KIDO 12 v skupini KIDO 9–12.\n- Zahtevek lahko pošlješ po pošti ali ga oddaš osebno na finančnem uradu.\n- Priloži dokazila za svoj primer.\n- Če vlogo za fizično osebo oddaja pooblaščenec, ki opravlja dejavnost, je po navodilih eDavkov obvezna elektronska oddaja.\n\n## Na kateri rok moraš paziti?\n\n- Splošni rok za vračilo davka, ki ga nisi dolgoval, je pet let po četrtem odstavku 125. člena ZDavP-2.\n- Rok teče od plačila ali pridobitve pravne podlage, ki je ugotovila, da davek ni bil dolgovan.\n- Za starejša izplačila vprašaj FURS, od katerega datuma teče rok v tvojem primeru.\n\n## Koliko stane?\n\n- FURS za vložitev KIDO 12 ne zaračuna takse. Tuji organ lahko zaračuna izdajo potrdila o rezidentstvu."
       },
       "ciljna_skupina": "ALL"
     },
@@ -7070,7 +7928,7 @@ declare
         "sl": "Spremljaj obravnavo in po potrebi dopolni zahtevek"
       },
       "opis": {
-        "sr": "## Šta radiš dok FURS obrađuje zahtev?\n\n- Sačuvaj kopiju zahteva i dokaz o predaji. Prati eDavki ili poštu, zavisno od načina dostave.\n- Ako te FURS pozove da dopuniš zahtev, predaj tražene dokaze ili pojašnjenja do roka iz poziva. Na primer, može tražiti dodatne dokaze da ispunjavaš uslove sporazuma.",
+        "sr": "## Šta radiš dok FURS obrađuje zahtev?\n\n- Sačuvaj kopiju zahteva i dokaz o predaji.\n- Prati eDavki ili poštu, zavisno od načina dostave.\n- Ako te FURS pozove da dopuniš zahtev, predaj tražene dokaze ili pojašnjenja do roka iz poziva.\n- Na primer, može tražiti dodatne dokaze da ispunjavaš uslove sporazuma.",
         "_meta": {
           "slug": "follow-kido-claim",
           "summary": {
@@ -7107,40 +7965,46 @@ declare
             "sr": [
               {
                 "title": "Šta radiš dok FURS obrađuje zahtev?",
-                "markdown": "- Sačuvaj kopiju zahteva i dokaz o predaji. Prati eDavki ili poštu, zavisno od načina dostave.\n- Ako te FURS pozove da dopuniš zahtev, predaj tražene dokaze ili pojašnjenja do roka iz poziva. Na primer, može tražiti dodatne dokaze da ispunjavaš uslove sporazuma.",
+                "markdown": "- Sačuvaj kopiju zahteva i dokaz o predaji.\n- Prati eDavki ili poštu, zavisno od načina dostave.\n- Ako te FURS pozove da dopuniš zahtev, predaj tražene dokaze ili pojašnjenja do roka iz poziva.\n- Na primer, može tražiti dodatne dokaze da ispunjavaš uslove sporazuma.",
                 "type": "actions",
                 "items": [
-                  "Sačuvaj kopiju zahteva i dokaz o predaji. Prati eDavki ili poštu, zavisno od načina dostave.",
-                  "Ako te FURS pozove da dopuniš zahtev, predaj tražene dokaze ili pojašnjenja do roka iz poziva. Na primer, može tražiti dodatne dokaze da ispunjavaš uslove sporazuma."
+                  "Sačuvaj kopiju zahteva i dokaz o predaji.",
+                  "Prati eDavki ili poštu, zavisno od načina dostave.",
+                  "Ako te FURS pozove da dopuniš zahtev, predaj tražene dokaze ili pojašnjenja do roka iz poziva.",
+                  "Na primer, može tražiti dodatne dokaze da ispunjavaš uslove sporazuma."
                 ]
               }
             ],
             "en": [
               {
                 "title": "What should you do while FURS reviews the claim?",
-                "markdown": "- Keep a copy of your claim and proof of submission. Check eDavki or post, depending on how notices are delivered.\n- If FURS requests more information, submit the requested evidence or explanation by the deadline in the notice. It may, for example, ask for more proof that you qualify under the treaty.",
+                "markdown": "- Keep a copy of your claim and proof of submission.\n- Check eDavki or post, depending on how notices are delivered.\n- If FURS requests more information, submit the requested evidence or explanation by the deadline in the notice.\n- It may, for example, ask for more proof that you qualify under the treaty.",
                 "type": "actions",
                 "items": [
-                  "Keep a copy of your claim and proof of submission. Check eDavki or post, depending on how notices are delivered.",
-                  "If FURS requests more information, submit the requested evidence or explanation by the deadline in the notice. It may, for example, ask for more proof that you qualify under the treaty."
+                  "Keep a copy of your claim and proof of submission.",
+                  "Check eDavki or post, depending on how notices are delivered.",
+                  "If FURS requests more information, submit the requested evidence or explanation by the deadline in the notice.",
+                  "It may, for example, ask for more proof that you qualify under the treaty."
                 ]
               }
             ],
             "sl": [
               {
                 "title": "Kaj storiš med obravnavo zahtevka?",
-                "markdown": "- Shrani kopijo zahtevka in dokazilo o oddaji. Spremljaj eDavke ali pošto glede na način vročanja.\n- Če te FURS pozove k dopolnitvi, predloži zahtevana dokazila ali pojasnila do roka v pozivu. Zahteva lahko na primer dodatna dokazila o izpolnjevanju pogojev iz sporazuma.",
+                "markdown": "- Shrani kopijo zahtevka in dokazilo o oddaji.\n- Spremljaj eDavke ali pošto glede na način vročanja.\n- Če te FURS pozove k dopolnitvi, predloži zahtevana dokazila ali pojasnila do roka v pozivu.\n- Zahteva lahko na primer dodatna dokazila o izpolnjevanju pogojev iz sporazuma.",
                 "type": "actions",
                 "items": [
-                  "Shrani kopijo zahtevka in dokazilo o oddaji. Spremljaj eDavke ali pošto glede na način vročanja.",
-                  "Če te FURS pozove k dopolnitvi, predloži zahtevana dokazila ali pojasnila do roka v pozivu. Zahteva lahko na primer dodatna dokazila o izpolnjevanju pogojev iz sporazuma."
+                  "Shrani kopijo zahtevka in dokazilo o oddaji.",
+                  "Spremljaj eDavke ali pošto glede na način vročanja.",
+                  "Če te FURS pozove k dopolnitvi, predloži zahtevana dokazila ali pojasnila do roka v pozivu.",
+                  "Zahteva lahko na primer dodatna dokazila o izpolnjevanju pogojev iz sporazuma."
                 ]
               }
             ]
           }
         },
-        "en": "## What should you do while FURS reviews the claim?\n\n- Keep a copy of your claim and proof of submission. Check eDavki or post, depending on how notices are delivered.\n- If FURS requests more information, submit the requested evidence or explanation by the deadline in the notice. It may, for example, ask for more proof that you qualify under the treaty.",
-        "sl": "## Kaj storiš med obravnavo zahtevka?\n\n- Shrani kopijo zahtevka in dokazilo o oddaji. Spremljaj eDavke ali pošto glede na način vročanja.\n- Če te FURS pozove k dopolnitvi, predloži zahtevana dokazila ali pojasnila do roka v pozivu. Zahteva lahko na primer dodatna dokazila o izpolnjevanju pogojev iz sporazuma."
+        "en": "## What should you do while FURS reviews the claim?\n\n- Keep a copy of your claim and proof of submission.\n- Check eDavki or post, depending on how notices are delivered.\n- If FURS requests more information, submit the requested evidence or explanation by the deadline in the notice.\n- It may, for example, ask for more proof that you qualify under the treaty.",
+        "sl": "## Kaj storiš med obravnavo zahtevka?\n\n- Shrani kopijo zahtevka in dokazilo o oddaji.\n- Spremljaj eDavke ali pošto glede na način vročanja.\n- Če te FURS pozove k dopolnitvi, predloži zahtevana dokazila ali pojasnila do roka v pozivu.\n- Zahteva lahko na primer dodatna dokazila o izpolnjevanju pogojev iz sporazuma."
       },
       "ciljna_skupina": "ALL"
     },
@@ -7153,7 +8017,7 @@ declare
         "sl": "Preveri odločbo in nakazilo"
       },
       "opis": {
-        "sr": "## Šta dobijaš?\n\n- Pročitaj odluku FURS-a, proveri na koje se isplate odnosi i koliki je povrat odobren. Ako je odobren, proveri uplatu na račun koji si naveo.\n- Ako je zahtev odbijen ili delimično odobren, pročitaj razloge i pouku o pravnom leku. U odluci proveri rok i način podnošenja pravnog leka.",
+        "sr": "## Šta dobijaš?\n\n- Pročitaj odluku FURS-a, proveri na koje se isplate odnosi i koliki je povrat odobren.\n- Ako je odobren, proveri uplatu na račun koji si naveo.\n- Ako je zahtev odbijen ili delimično odobren, pročitaj razloge i pouku o pravnom leku.\n- U odluci proveri rok i način podnošenja pravnog leka.",
         "_meta": {
           "slug": "review-kido-decision",
           "summary": {
@@ -7177,40 +8041,46 @@ declare
             "sr": [
               {
                 "title": "Šta dobijaš?",
-                "markdown": "- Pročitaj odluku FURS-a, proveri na koje se isplate odnosi i koliki je povrat odobren. Ako je odobren, proveri uplatu na račun koji si naveo.\n- Ako je zahtev odbijen ili delimično odobren, pročitaj razloge i pouku o pravnom leku. U odluci proveri rok i način podnošenja pravnog leka.",
+                "markdown": "- Pročitaj odluku FURS-a, proveri na koje se isplate odnosi i koliki je povrat odobren.\n- Ako je odobren, proveri uplatu na račun koji si naveo.\n- Ako je zahtev odbijen ili delimično odobren, pročitaj razloge i pouku o pravnom leku.\n- U odluci proveri rok i način podnošenja pravnog leka.",
                 "type": "result",
                 "items": [
-                  "Pročitaj odluku FURS-a, proveri na koje se isplate odnosi i koliki je povrat odobren. Ako je odobren, proveri uplatu na račun koji si naveo.",
-                  "Ako je zahtev odbijen ili delimično odobren, pročitaj razloge i pouku o pravnom leku. U odluci proveri rok i način podnošenja pravnog leka."
+                  "Pročitaj odluku FURS-a, proveri na koje se isplate odnosi i koliki je povrat odobren.",
+                  "Ako je odobren, proveri uplatu na račun koji si naveo.",
+                  "Ako je zahtev odbijen ili delimično odobren, pročitaj razloge i pouku o pravnom leku.",
+                  "U odluci proveri rok i način podnošenja pravnog leka."
                 ]
               }
             ],
             "en": [
               {
                 "title": "What do you receive?",
-                "markdown": "- Read the FURS decision, check which payments it covers and what refund was approved. If approved, check the payment to the account you supplied.\n- If the claim is refused or only partly approved, read the reasons and the appeal instructions. Check the decision for the deadline and method for filing an appeal.",
+                "markdown": "- Read the FURS decision, check which payments it covers and what refund was approved.\n- If approved, check the payment to the account you supplied.\n- If the claim is refused or only partly approved, read the reasons and the appeal instructions.\n- Check the decision for the deadline and method for filing an appeal.",
                 "type": "result",
                 "items": [
-                  "Read the FURS decision, check which payments it covers and what refund was approved. If approved, check the payment to the account you supplied.",
-                  "If the claim is refused or only partly approved, read the reasons and the appeal instructions. Check the decision for the deadline and method for filing an appeal."
+                  "Read the FURS decision, check which payments it covers and what refund was approved.",
+                  "If approved, check the payment to the account you supplied.",
+                  "If the claim is refused or only partly approved, read the reasons and the appeal instructions.",
+                  "Check the decision for the deadline and method for filing an appeal."
                 ]
               }
             ],
             "sl": [
               {
                 "title": "Kaj prejmeš?",
-                "markdown": "- Preberi odločbo FURS-a, preveri, na katera izplačila se nanaša, in višino odobrenega vračila. Če je vračilo odobreno, preveri nakazilo na račun, ki si ga navedel.\n- Če je zahtevek zavrnjen ali je vračilo odobreno le delno, preberi obrazložitev in pravni pouk. V odločbi preveri rok in način vložitve pravnega sredstva.",
+                "markdown": "- Preberi odločbo FURS-a, preveri, na katera izplačila se nanaša, in višino odobrenega vračila.\n- Če je vračilo odobreno, preveri nakazilo na račun, ki si ga navedel.\n- Če je zahtevek zavrnjen ali je vračilo odobreno le delno, preberi obrazložitev in pravni pouk.\n- V odločbi preveri rok in način vložitve pravnega sredstva.",
                 "type": "result",
                 "items": [
-                  "Preberi odločbo FURS-a, preveri, na katera izplačila se nanaša, in višino odobrenega vračila. Če je vračilo odobreno, preveri nakazilo na račun, ki si ga navedel.",
-                  "Če je zahtevek zavrnjen ali je vračilo odobreno le delno, preberi obrazložitev in pravni pouk. V odločbi preveri rok in način vložitve pravnega sredstva."
+                  "Preberi odločbo FURS-a, preveri, na katera izplačila se nanaša, in višino odobrenega vračila.",
+                  "Če je vračilo odobreno, preveri nakazilo na račun, ki si ga navedel.",
+                  "Če je zahtevek zavrnjen ali je vračilo odobreno le delno, preberi obrazložitev in pravni pouk.",
+                  "V odločbi preveri rok in način vložitve pravnega sredstva."
                 ]
               }
             ]
           }
         },
-        "en": "## What do you receive?\n\n- Read the FURS decision, check which payments it covers and what refund was approved. If approved, check the payment to the account you supplied.\n- If the claim is refused or only partly approved, read the reasons and the appeal instructions. Check the decision for the deadline and method for filing an appeal.",
-        "sl": "## Kaj prejmeš?\n\n- Preberi odločbo FURS-a, preveri, na katera izplačila se nanaša, in višino odobrenega vračila. Če je vračilo odobreno, preveri nakazilo na račun, ki si ga navedel.\n- Če je zahtevek zavrnjen ali je vračilo odobreno le delno, preberi obrazložitev in pravni pouk. V odločbi preveri rok in način vložitve pravnega sredstva."
+        "en": "## What do you receive?\n\n- Read the FURS decision, check which payments it covers and what refund was approved.\n- If approved, check the payment to the account you supplied.\n- If the claim is refused or only partly approved, read the reasons and the appeal instructions.\n- Check the decision for the deadline and method for filing an appeal.",
+        "sl": "## Kaj prejmeš?\n\n- Preberi odločbo FURS-a, preveri, na katera izplačila se nanaša, in višino odobrenega vračila.\n- Če je vračilo odobreno, preveri nakazilo na račun, ki si ga navedel.\n- Če je zahtevek zavrnjen ali je vračilo odobreno le delno, preberi obrazložitev in pravni pouk.\n- V odločbi preveri rok in način vložitve pravnega sredstva."
       },
       "ciljna_skupina": "ALL"
     }
@@ -7504,9 +8374,9 @@ declare
     }
   },
   "naziv": {
-    "sr": "Izbor ličnog lekara u Sloveniji",
-    "en": "Choose a personal doctor in Slovenia",
-    "sl": "Izbira osebnega zdravnika v Sloveniji"
+    "sr": "Izbor ličnog lekara",
+    "en": "Choose a personal doctor",
+    "sl": "Izbira osebnega zdravnika"
   },
   "opis": {
     "sr": "Proveri pravo na izbor, pronađi ambulantu i u njoj potpiši izjavu o izboru lekara.",
@@ -7528,7 +8398,7 @@ declare
         "sl": "Preveri pravico do izbire osebnega zdravnika"
       },
       "opis": {
-        "sr": "## Ko može da izabere ličnog lekara?\n\n- Ako imaš uređeno slovenačko obavezno zdravstveno osiguranje, na primer preko zaposlenja ili kao osigurani član porodice, možeš da biraš ličnog lekara. Ako si osiguran preko ustanove iz druge države, proveri kod ZZZS-a da li tvoj osnov osiguranja daje pravo na izbor.\n\n## Kako proveravaš osiguranje?\n\n- Na stranici Status zavarovanja proveri osiguranje pomoću ZZZS broja sa zdravstvene kartice. Ako nemaš broj ili status ne razjašnjava tvoje pravo na izbor lekara, pozovi ZZZS na 01 30 77 300.\n\n## Ako imaš studentsku potvrdu MedZZ\n\n- Potrdilo MedZZ za studente osigurane u Srbiji, BiH, Crnoj Gori ili Severnoj Makedoniji služi za hitne zdravstvene usluge u okviru javnog sistema. Za izbor ličnog lekara proveri da li imaš i osnov osiguranja koji ti daje to pravo.",
+        "sr": "## Ko može da izabere ličnog lekara?\n\n- Ako imaš uređeno slovenačko obavezno zdravstveno osiguranje, na primer preko zaposlenja ili kao osigurani član porodice, možeš da biraš ličnog lekara.\n- Ako si osiguran preko ustanove iz druge države, proveri kod ZZZS-a da li tvoj osnov osiguranja daje pravo na izbor.\n\n## Kako proveravaš osiguranje?\n\n- Na stranici Status zavarovanja proveri osiguranje pomoću ZZZS broja sa zdravstvene kartice.\n- Ako nemaš broj ili status ne razjašnjava tvoje pravo na izbor lekara, pozovi ZZZS na 01 30 77 300.\n\n## Ako imaš studentsku potvrdu MedZZ\n\n- Studentski MedZZ za osigurane u Srbiji, BiH, Crnoj Gori ili Severnoj Makedoniji pokriva hitnu pomoć u javnoj mreži.\n- Za izbor ličnog lekara proveri da li imaš i osnov osiguranja koji ti daje to pravo.",
         "_meta": {
           "slug": "check-doctor-eligibility",
           "summary": {
@@ -7564,85 +8434,94 @@ declare
             "sr": [
               {
                 "title": "Ko može da izabere ličnog lekara?",
-                "markdown": "- Ako imaš uređeno slovenačko obavezno zdravstveno osiguranje, na primer preko zaposlenja ili kao osigurani član porodice, možeš da biraš ličnog lekara. Ako si osiguran preko ustanove iz druge države, proveri kod ZZZS-a da li tvoj osnov osiguranja daje pravo na izbor.",
+                "markdown": "- Ako imaš uređeno slovenačko obavezno zdravstveno osiguranje, na primer preko zaposlenja ili kao osigurani član porodice, možeš da biraš ličnog lekara.\n- Ako si osiguran preko ustanove iz druge države, proveri kod ZZZS-a da li tvoj osnov osiguranja daje pravo na izbor.",
                 "type": "eligibility",
                 "items": [
-                  "Ako imaš uređeno slovenačko obavezno zdravstveno osiguranje, na primer preko zaposlenja ili kao osigurani član porodice, možeš da biraš ličnog lekara. Ako si osiguran preko ustanove iz druge države, proveri kod ZZZS-a da li tvoj osnov osiguranja daje pravo na izbor."
+                  "Ako imaš uređeno slovenačko obavezno zdravstveno osiguranje, na primer preko zaposlenja ili kao osigurani član porodice, možeš da biraš ličnog lekara.",
+                  "Ako si osiguran preko ustanove iz druge države, proveri kod ZZZS-a da li tvoj osnov osiguranja daje pravo na izbor."
                 ]
               },
               {
                 "title": "Kako proveravaš osiguranje?",
-                "markdown": "- Na stranici Status zavarovanja proveri osiguranje pomoću ZZZS broja sa zdravstvene kartice. Ako nemaš broj ili status ne razjašnjava tvoje pravo na izbor lekara, pozovi ZZZS na 01 30 77 300.",
+                "markdown": "- Na stranici Status zavarovanja proveri osiguranje pomoću ZZZS broja sa zdravstvene kartice.\n- Ako nemaš broj ili status ne razjašnjava tvoje pravo na izbor lekara, pozovi ZZZS na 01 30 77 300.",
                 "type": "actions",
                 "items": [
-                  "Na stranici Status zavarovanja proveri osiguranje pomoću ZZZS broja sa zdravstvene kartice. Ako nemaš broj ili status ne razjašnjava tvoje pravo na izbor lekara, pozovi ZZZS na 01 30 77 300."
+                  "Na stranici Status zavarovanja proveri osiguranje pomoću ZZZS broja sa zdravstvene kartice.",
+                  "Ako nemaš broj ili status ne razjašnjava tvoje pravo na izbor lekara, pozovi ZZZS na 01 30 77 300."
                 ]
               },
               {
                 "title": "Ako imaš studentsku potvrdu MedZZ",
-                "markdown": "- Potrdilo MedZZ za studente osigurane u Srbiji, BiH, Crnoj Gori ili Severnoj Makedoniji služi za hitne zdravstvene usluge u okviru javnog sistema. Za izbor ličnog lekara proveri da li imaš i osnov osiguranja koji ti daje to pravo.",
+                "markdown": "- Studentski MedZZ za osigurane u Srbiji, BiH, Crnoj Gori ili Severnoj Makedoniji pokriva hitnu pomoć u javnoj mreži.\n- Za izbor ličnog lekara proveri da li imaš i osnov osiguranja koji ti daje to pravo.",
                 "type": "warning",
                 "items": [
-                  "Potrdilo MedZZ za studente osigurane u Srbiji, BiH, Crnoj Gori ili Severnoj Makedoniji služi za hitne zdravstvene usluge u okviru javnog sistema. Za izbor ličnog lekara proveri da li imaš i osnov osiguranja koji ti daje to pravo."
+                  "Studentski MedZZ za osigurane u Srbiji, BiH, Crnoj Gori ili Severnoj Makedoniji pokriva hitnu pomoć u javnoj mreži.",
+                  "Za izbor ličnog lekara proveri da li imaš i osnov osiguranja koji ti daje to pravo."
                 ]
               }
             ],
             "en": [
               {
                 "title": "Who can choose a personal doctor?",
-                "markdown": "- If you have active Slovenian compulsory health insurance, for example through employment or as an insured family member, you can choose a personal doctor. If you are insured by an institution in another country, ask ZZZS whether your coverage gives you the right to choose.",
+                "markdown": "- If you have active Slovenian compulsory health insurance, for example through employment or as an insured family member, you can choose a personal doctor.\n- If you are insured by an institution in another country, ask ZZZS whether your coverage gives you the right to choose.",
                 "type": "eligibility",
                 "items": [
-                  "If you have active Slovenian compulsory health insurance, for example through employment or as an insured family member, you can choose a personal doctor. If you are insured by an institution in another country, ask ZZZS whether your coverage gives you the right to choose."
+                  "If you have active Slovenian compulsory health insurance, for example through employment or as an insured family member, you can choose a personal doctor.",
+                  "If you are insured by an institution in another country, ask ZZZS whether your coverage gives you the right to choose."
                 ]
               },
               {
                 "title": "How do you check your insurance?",
-                "markdown": "- Use your ZZZS number from your health insurance card on the Status zavarovanja page. If you have no number or your status does not explain whether you can choose a doctor, call ZZZS on 01 30 77 300.",
+                "markdown": "- Use your ZZZS number from your health insurance card on the Status zavarovanja page.\n- If you have no number or your status does not explain whether you can choose a doctor, call ZZZS on 01 30 77 300.",
                 "type": "actions",
                 "items": [
-                  "Use your ZZZS number from your health insurance card on the Status zavarovanja page. If you have no number or your status does not explain whether you can choose a doctor, call ZZZS on 01 30 77 300."
+                  "Use your ZZZS number from your health insurance card on the Status zavarovanja page.",
+                  "If you have no number or your status does not explain whether you can choose a doctor, call ZZZS on 01 30 77 300."
                 ]
               },
               {
                 "title": "If you have a student MedZZ certificate",
-                "markdown": "- Potrdilo MedZZ gives students insured in Serbia, Bosnia and Herzegovina, Montenegro or North Macedonia access to emergency healthcare within the public system. To choose a personal doctor, check whether you also have a basis of insurance that gives you that right.",
+                "markdown": "- Student MedZZ covers emergency care in the public network for students insured in Serbia, Bosnia and Herzegovina, Montenegro or North Macedonia.\n- To choose a personal doctor, check whether you also have a basis of insurance that gives you that right.",
                 "type": "warning",
                 "items": [
-                  "Potrdilo MedZZ gives students insured in Serbia, Bosnia and Herzegovina, Montenegro or North Macedonia access to emergency healthcare within the public system. To choose a personal doctor, check whether you also have a basis of insurance that gives you that right."
+                  "Student MedZZ covers emergency care in the public network for students insured in Serbia, Bosnia and Herzegovina, Montenegro or North Macedonia.",
+                  "To choose a personal doctor, check whether you also have a basis of insurance that gives you that right."
                 ]
               }
             ],
             "sl": [
               {
                 "title": "Kdo lahko izbere osebnega zdravnika?",
-                "markdown": "- Če imaš urejeno slovensko obvezno zdravstveno zavarovanje, na primer iz zaposlitve ali kot zavarovani družinski član, lahko izbereš osebnega zdravnika. Če si zavarovan pri nosilcu iz druge države, pri ZZZS preveri, ali ti tvoja zavarovalna podlaga daje pravico do izbire.",
+                "markdown": "- Če imaš urejeno slovensko obvezno zdravstveno zavarovanje, na primer iz zaposlitve ali kot zavarovani družinski član, lahko izbereš osebnega zdravnika.\n- Če si zavarovan pri nosilcu iz druge države, pri ZZZS preveri, ali ti tvoja zavarovalna podlaga daje pravico do izbire.",
                 "type": "eligibility",
                 "items": [
-                  "Če imaš urejeno slovensko obvezno zdravstveno zavarovanje, na primer iz zaposlitve ali kot zavarovani družinski član, lahko izbereš osebnega zdravnika. Če si zavarovan pri nosilcu iz druge države, pri ZZZS preveri, ali ti tvoja zavarovalna podlaga daje pravico do izbire."
+                  "Če imaš urejeno slovensko obvezno zdravstveno zavarovanje, na primer iz zaposlitve ali kot zavarovani družinski član, lahko izbereš osebnega zdravnika.",
+                  "Če si zavarovan pri nosilcu iz druge države, pri ZZZS preveri, ali ti tvoja zavarovalna podlaga daje pravico do izbire."
                 ]
               },
               {
                 "title": "Kako preveriš zavarovanje?",
-                "markdown": "- Na strani Status zavarovanja preveri zavarovanje s številko ZZZS s kartice zdravstvenega zavarovanja. Če številke nimaš ali status ne pojasni pravice do izbire zdravnika, pokliči ZZZS na 01 30 77 300.",
+                "markdown": "- Na strani Status zavarovanja preveri zavarovanje s številko ZZZS s kartice zdravstvenega zavarovanja.\n- Če številke nimaš ali status ne pojasni pravice do izbire zdravnika, pokliči ZZZS na 01 30 77 300.",
                 "type": "actions",
                 "items": [
-                  "Na strani Status zavarovanja preveri zavarovanje s številko ZZZS s kartice zdravstvenega zavarovanja. Če številke nimaš ali status ne pojasni pravice do izbire zdravnika, pokliči ZZZS na 01 30 77 300."
+                  "Na strani Status zavarovanja preveri zavarovanje s številko ZZZS s kartice zdravstvenega zavarovanja.",
+                  "Če številke nimaš ali status ne pojasni pravice do izbire zdravnika, pokliči ZZZS na 01 30 77 300."
                 ]
               },
               {
                 "title": "Če imaš študentsko potrdilo MedZZ",
-                "markdown": "- Potrdilo MedZZ za študente, zavarovane v Srbiji, BiH, Črni gori ali Severni Makedoniji, je namenjeno nujnim zdravstvenim storitvam v javni mreži. Za izbiro osebnega zdravnika preveri, ali imaš tudi zavarovalno podlago, ki ti daje to pravico.",
+                "markdown": "- MedZZ za študente, zavarovane v Srbiji, BiH, Črni gori ali Severni Makedoniji, krije nujno pomoč v javni mreži.\n- Za izbiro osebnega zdravnika preveri, ali imaš tudi zavarovalno podlago, ki ti daje to pravico.",
                 "type": "warning",
                 "items": [
-                  "Potrdilo MedZZ za študente, zavarovane v Srbiji, BiH, Črni gori ali Severni Makedoniji, je namenjeno nujnim zdravstvenim storitvam v javni mreži. Za izbiro osebnega zdravnika preveri, ali imaš tudi zavarovalno podlago, ki ti daje to pravico."
+                  "MedZZ za študente, zavarovane v Srbiji, BiH, Črni gori ali Severni Makedoniji, krije nujno pomoč v javni mreži.",
+                  "Za izbiro osebnega zdravnika preveri, ali imaš tudi zavarovalno podlago, ki ti daje to pravico."
                 ]
               }
             ]
           }
         },
-        "en": "## Who can choose a personal doctor?\n\n- If you have active Slovenian compulsory health insurance, for example through employment or as an insured family member, you can choose a personal doctor. If you are insured by an institution in another country, ask ZZZS whether your coverage gives you the right to choose.\n\n## How do you check your insurance?\n\n- Use your ZZZS number from your health insurance card on the Status zavarovanja page. If you have no number or your status does not explain whether you can choose a doctor, call ZZZS on 01 30 77 300.\n\n## If you have a student MedZZ certificate\n\n- Potrdilo MedZZ gives students insured in Serbia, Bosnia and Herzegovina, Montenegro or North Macedonia access to emergency healthcare within the public system. To choose a personal doctor, check whether you also have a basis of insurance that gives you that right.",
-        "sl": "## Kdo lahko izbere osebnega zdravnika?\n\n- Če imaš urejeno slovensko obvezno zdravstveno zavarovanje, na primer iz zaposlitve ali kot zavarovani družinski član, lahko izbereš osebnega zdravnika. Če si zavarovan pri nosilcu iz druge države, pri ZZZS preveri, ali ti tvoja zavarovalna podlaga daje pravico do izbire.\n\n## Kako preveriš zavarovanje?\n\n- Na strani Status zavarovanja preveri zavarovanje s številko ZZZS s kartice zdravstvenega zavarovanja. Če številke nimaš ali status ne pojasni pravice do izbire zdravnika, pokliči ZZZS na 01 30 77 300.\n\n## Če imaš študentsko potrdilo MedZZ\n\n- Potrdilo MedZZ za študente, zavarovane v Srbiji, BiH, Črni gori ali Severni Makedoniji, je namenjeno nujnim zdravstvenim storitvam v javni mreži. Za izbiro osebnega zdravnika preveri, ali imaš tudi zavarovalno podlago, ki ti daje to pravico."
+        "en": "## Who can choose a personal doctor?\n\n- If you have active Slovenian compulsory health insurance, for example through employment or as an insured family member, you can choose a personal doctor.\n- If you are insured by an institution in another country, ask ZZZS whether your coverage gives you the right to choose.\n\n## How do you check your insurance?\n\n- Use your ZZZS number from your health insurance card on the Status zavarovanja page.\n- If you have no number or your status does not explain whether you can choose a doctor, call ZZZS on 01 30 77 300.\n\n## If you have a student MedZZ certificate\n\n- Student MedZZ covers emergency care in the public network for students insured in Serbia, Bosnia and Herzegovina, Montenegro or North Macedonia.\n- To choose a personal doctor, check whether you also have a basis of insurance that gives you that right.",
+        "sl": "## Kdo lahko izbere osebnega zdravnika?\n\n- Če imaš urejeno slovensko obvezno zdravstveno zavarovanje, na primer iz zaposlitve ali kot zavarovani družinski član, lahko izbereš osebnega zdravnika.\n- Če si zavarovan pri nosilcu iz druge države, pri ZZZS preveri, ali ti tvoja zavarovalna podlaga daje pravico do izbire.\n\n## Kako preveriš zavarovanje?\n\n- Na strani Status zavarovanja preveri zavarovanje s številko ZZZS s kartice zdravstvenega zavarovanja.\n- Če številke nimaš ali status ne pojasni pravice do izbire zdravnika, pokliči ZZZS na 01 30 77 300.\n\n## Če imaš študentsko potrdilo MedZZ\n\n- MedZZ za študente, zavarovane v Srbiji, BiH, Črni gori ali Severni Makedoniji, krije nujno pomoč v javni mreži.\n- Za izbiro osebnega zdravnika preveri, ali imaš tudi zavarovalno podlago, ki ti daje to pravico."
       },
       "ciljna_skupina": "ALL"
     },
@@ -7655,7 +8534,7 @@ declare
         "sl": "Poišči zdravnika, ki sprejema nove paciente"
       },
       "opis": {
-        "sr": "## Koji spisak da otvoriš?\n\n- Na ZZZS stranici Seznami zdravnikov otvori spisak Splošni zdravniki za lekare opšte i porodične medicine, pedijatre i školske lekare. Za stomatologa ili ginekologa postoje zasebni spiskovi.\n- Pronađi ambulantu blizu mesta stanovanja. Možeš birati u domu zdravlja ili kod privatnog lekara koji ima ugovor sa ZZZS-om.\n- Proveri da li prima nove pacijente. Spiskovi se ažuriraju svakodnevno, pa proveri trenutnu dostupnost direktno s ambulantom.\n\n## Ako ne možeš da pronađeš lekara\n\n- Ako si osiguran, imaš više od 19 godina i nemaš ličnog lekara opšte prakse ili je trajno odsutan, proveri spisak Dodatne ambulante družinske medicine. U toj ambulanti potpisuješ isti obrazac, a rubrike o konkretnom lekaru ostaju prazne.\n- Ova mera je zakonskom izmenom produžena do 31. decembra 2028. Od 1. januara 2027. postoje i dodatne pedijatrijske ambulante za osigurane osobe mlađe od 19 godina bez izabranog pedijatra. Proveri dostupnost u svom kraju.\n- Ako te lekar odbije iako prema ZZZS podacima prima nove pacijente, traži obrazloženje. Za javni dom zdravlja obrati se najpre rukovodstvu ustanove. Ako postoji spor oko prava na izbor, obrati se pisanim putem nadležnoj jedinici ili ispostavi ZZZS-a. Za odlučivanje ZZZS-a o sporu nema upravne takse.",
+        "sr": "## Koji spisak da otvoriš?\n\n- Na ZZZS stranici Seznami zdravnikov otvori spisak Splošni zdravniki za lekare opšte i porodične medicine, pedijatre i školske lekare.\n- Za stomatologa ili ginekologa postoje zasebni spiskovi.\n- Pronađi ambulantu blizu mesta stanovanja.\n- Možeš birati u domu zdravlja ili kod privatnog lekara koji ima ugovor sa ZZZS-om.\n- Proveri da li prima nove pacijente.\n- Spiskovi se ažuriraju svakodnevno, pa proveri trenutnu dostupnost direktno s ambulantom.\n\n## Dodatne ambulante\n\n- Ako si osiguran, imaš više od 19 godina i nemaš ličnog lekara opšte prakse ili je trajno odsutan, proveri spisak Dodatne ambulante družinske medicine.\n- U toj ambulanti potpisuješ isti obrazac, a rubrike o konkretnom lekaru ostaju prazne.\n- Dodatne ambulante družinske medicine su zakonskom izmenom produžene do 31. decembra 2028.\n- Od 1. januara 2027. postoje dodatne pedijatrijske ambulante za osigurane mlađe od 19 godina bez pedijatra.\n- Proveri dostupnost u svom kraju.\n\n## Šta ako te lekar odbije?\n\n- Ako te lekar odbije iako prema ZZZS podacima prima nove pacijente, traži obrazloženje.\n- Za javni dom zdravlja obrati se najpre rukovodstvu ustanove.\n- Ako postoji spor oko prava na izbor, obrati se pisanim putem nadležnoj jedinici ili ispostavi ZZZS-a.\n- Za odlučivanje ZZZS-a o sporu nema upravne takse.",
         "_meta": {
           "slug": "find-available-doctor",
           "summary": {
@@ -7704,73 +8583,121 @@ declare
             "sr": [
               {
                 "title": "Koji spisak da otvoriš?",
-                "markdown": "- Na ZZZS stranici Seznami zdravnikov otvori spisak Splošni zdravniki za lekare opšte i porodične medicine, pedijatre i školske lekare. Za stomatologa ili ginekologa postoje zasebni spiskovi.\n- Pronađi ambulantu blizu mesta stanovanja. Možeš birati u domu zdravlja ili kod privatnog lekara koji ima ugovor sa ZZZS-om.\n- Proveri da li prima nove pacijente. Spiskovi se ažuriraju svakodnevno, pa proveri trenutnu dostupnost direktno s ambulantom.",
+                "markdown": "- Na ZZZS stranici Seznami zdravnikov otvori spisak Splošni zdravniki za lekare opšte i porodične medicine, pedijatre i školske lekare.\n- Za stomatologa ili ginekologa postoje zasebni spiskovi.\n- Pronađi ambulantu blizu mesta stanovanja.\n- Možeš birati u domu zdravlja ili kod privatnog lekara koji ima ugovor sa ZZZS-om.\n- Proveri da li prima nove pacijente.\n- Spiskovi se ažuriraju svakodnevno, pa proveri trenutnu dostupnost direktno s ambulantom.",
                 "type": "actions",
                 "items": [
-                  "Na ZZZS stranici Seznami zdravnikov otvori spisak Splošni zdravniki za lekare opšte i porodične medicine, pedijatre i školske lekare. Za stomatologa ili ginekologa postoje zasebni spiskovi.",
-                  "Pronađi ambulantu blizu mesta stanovanja. Možeš birati u domu zdravlja ili kod privatnog lekara koji ima ugovor sa ZZZS-om.",
-                  "Proveri da li prima nove pacijente. Spiskovi se ažuriraju svakodnevno, pa proveri trenutnu dostupnost direktno s ambulantom."
+                  "Na ZZZS stranici Seznami zdravnikov otvori spisak Splošni zdravniki za lekare opšte i porodične medicine, pedijatre i školske lekare.",
+                  "Za stomatologa ili ginekologa postoje zasebni spiskovi.",
+                  "Pronađi ambulantu blizu mesta stanovanja.",
+                  "Možeš birati u domu zdravlja ili kod privatnog lekara koji ima ugovor sa ZZZS-om.",
+                  "Proveri da li prima nove pacijente.",
+                  "Spiskovi se ažuriraju svakodnevno, pa proveri trenutnu dostupnost direktno s ambulantom."
                 ]
               },
               {
-                "title": "Ako ne možeš da pronađeš lekara",
-                "markdown": "- Ako si osiguran, imaš više od 19 godina i nemaš ličnog lekara opšte prakse ili je trajno odsutan, proveri spisak Dodatne ambulante družinske medicine. U toj ambulanti potpisuješ isti obrazac, a rubrike o konkretnom lekaru ostaju prazne.\n- Ova mera je zakonskom izmenom produžena do 31. decembra 2028. Od 1. januara 2027. postoje i dodatne pedijatrijske ambulante za osigurane osobe mlađe od 19 godina bez izabranog pedijatra. Proveri dostupnost u svom kraju.\n- Ako te lekar odbije iako prema ZZZS podacima prima nove pacijente, traži obrazloženje. Za javni dom zdravlja obrati se najpre rukovodstvu ustanove. Ako postoji spor oko prava na izbor, obrati se pisanim putem nadležnoj jedinici ili ispostavi ZZZS-a. Za odlučivanje ZZZS-a o sporu nema upravne takse.",
+                "title": "Dodatne ambulante",
+                "markdown": "- Ako si osiguran, imaš više od 19 godina i nemaš ličnog lekara opšte prakse ili je trajno odsutan, proveri spisak Dodatne ambulante družinske medicine.\n- U toj ambulanti potpisuješ isti obrazac, a rubrike o konkretnom lekaru ostaju prazne.\n- Dodatne ambulante družinske medicine su zakonskom izmenom produžene do 31. decembra 2028.\n- Od 1. januara 2027. postoje dodatne pedijatrijske ambulante za osigurane mlađe od 19 godina bez pedijatra.\n- Proveri dostupnost u svom kraju.",
+                "type": "actions",
+                "items": [
+                  "Ako si osiguran, imaš više od 19 godina i nemaš ličnog lekara opšte prakse ili je trajno odsutan, proveri spisak Dodatne ambulante družinske medicine.",
+                  "U toj ambulanti potpisuješ isti obrazac, a rubrike o konkretnom lekaru ostaju prazne.",
+                  "Dodatne ambulante družinske medicine su zakonskom izmenom produžene do 31. decembra 2028.",
+                  "Od 1. januara 2027. postoje dodatne pedijatrijske ambulante za osigurane mlađe od 19 godina bez pedijatra.",
+                  "Proveri dostupnost u svom kraju."
+                ]
+              },
+              {
+                "title": "Šta ako te lekar odbije?",
+                "markdown": "- Ako te lekar odbije iako prema ZZZS podacima prima nove pacijente, traži obrazloženje.\n- Za javni dom zdravlja obrati se najpre rukovodstvu ustanove.\n- Ako postoji spor oko prava na izbor, obrati se pisanim putem nadležnoj jedinici ili ispostavi ZZZS-a.\n- Za odlučivanje ZZZS-a o sporu nema upravne takse.",
                 "type": "warning",
                 "items": [
-                  "Ako si osiguran, imaš više od 19 godina i nemaš ličnog lekara opšte prakse ili je trajno odsutan, proveri spisak Dodatne ambulante družinske medicine. U toj ambulanti potpisuješ isti obrazac, a rubrike o konkretnom lekaru ostaju prazne.",
-                  "Ova mera je zakonskom izmenom produžena do 31. decembra 2028. Od 1. januara 2027. postoje i dodatne pedijatrijske ambulante za osigurane osobe mlađe od 19 godina bez izabranog pedijatra. Proveri dostupnost u svom kraju.",
-                  "Ako te lekar odbije iako prema ZZZS podacima prima nove pacijente, traži obrazloženje. Za javni dom zdravlja obrati se najpre rukovodstvu ustanove. Ako postoji spor oko prava na izbor, obrati se pisanim putem nadležnoj jedinici ili ispostavi ZZZS-a. Za odlučivanje ZZZS-a o sporu nema upravne takse."
+                  "Ako te lekar odbije iako prema ZZZS podacima prima nove pacijente, traži obrazloženje.",
+                  "Za javni dom zdravlja obrati se najpre rukovodstvu ustanove.",
+                  "Ako postoji spor oko prava na izbor, obrati se pisanim putem nadležnoj jedinici ili ispostavi ZZZS-a.",
+                  "Za odlučivanje ZZZS-a o sporu nema upravne takse."
                 ]
               }
             ],
             "en": [
               {
                 "title": "Which list should you open?",
-                "markdown": "- On the Seznami zdravnikov page, open the Splošni zdravniki list for general and family doctors, paediatricians and school doctors. Dentists and gynaecologists have separate lists.\n- Find a practice near your home. You can choose a doctor at a public health centre or a private doctor with a ZZZS contract.\n- Check whether the practice takes new patients. The lists are updated daily, so confirm current availability with the practice.",
+                "markdown": "- On the Seznami zdravnikov page, open the Splošni zdravniki list for general and family doctors, paediatricians and school doctors.\n- Dentists and gynaecologists have separate lists.\n- Find a practice near your home.\n- You can choose a doctor at a public health centre or a private doctor with a ZZZS contract.\n- Check whether the practice takes new patients.\n- The lists are updated daily, so confirm current availability with the practice.",
                 "type": "actions",
                 "items": [
-                  "On the Seznami zdravnikov page, open the Splošni zdravniki list for general and family doctors, paediatricians and school doctors. Dentists and gynaecologists have separate lists.",
-                  "Find a practice near your home. You can choose a doctor at a public health centre or a private doctor with a ZZZS contract.",
-                  "Check whether the practice takes new patients. The lists are updated daily, so confirm current availability with the practice."
+                  "On the Seznami zdravnikov page, open the Splošni zdravniki list for general and family doctors, paediatricians and school doctors.",
+                  "Dentists and gynaecologists have separate lists.",
+                  "Find a practice near your home.",
+                  "You can choose a doctor at a public health centre or a private doctor with a ZZZS contract.",
+                  "Check whether the practice takes new patients.",
+                  "The lists are updated daily, so confirm current availability with the practice."
                 ]
               },
               {
-                "title": "If you cannot find a doctor",
-                "markdown": "- If you are insured, over 19 and have no personal general doctor or your doctor is permanently absent, check the Dodatne ambulante družinske medicine list. You sign the same form at the clinic and leave the individual doctor''s fields blank.\n- A legislative amendment extended the scheme through 31 December 2028. From 1 January 2027 it also provides for additional paediatric clinics for insured people under 19 without a chosen paediatrician. Check availability in your area.\n- If a doctor refuses you despite ZZZS records showing they are taking new patients, ask for an explanation. At a public health centre, first contact its management. For a dispute about your right to choose a doctor, contact the competent ZZZS regional unit or branch in writing. ZZZS charges no administrative fee for deciding the dispute.",
+                "title": "Additional clinics",
+                "markdown": "- If you are insured, over 19 and have no personal general doctor or your doctor is permanently absent, check the Dodatne ambulante družinske medicine list.\n- You sign the same form at the clinic and leave the individual doctor''s fields blank.\n- A change in the law extended the additional family medicine clinics until 31 December 2028.\n- From 1 January 2027, additional paediatric clinics are available to insured people under 19 without a chosen paediatrician.\n- Check availability in your area.",
+                "type": "actions",
+                "items": [
+                  "If you are insured, over 19 and have no personal general doctor or your doctor is permanently absent, check the Dodatne ambulante družinske medicine list.",
+                  "You sign the same form at the clinic and leave the individual doctor''s fields blank.",
+                  "A change in the law extended the additional family medicine clinics until 31 December 2028.",
+                  "From 1 January 2027, additional paediatric clinics are available to insured people under 19 without a chosen paediatrician.",
+                  "Check availability in your area."
+                ]
+              },
+              {
+                "title": "What if the doctor turns you down?",
+                "markdown": "- If a doctor refuses you despite ZZZS records showing they are taking new patients, ask for an explanation.\n- At a public health centre, first contact its management.\n- For a dispute about your right to choose a doctor, contact the competent ZZZS regional unit or branch in writing.\n- ZZZS charges no administrative fee for deciding the dispute.",
                 "type": "warning",
                 "items": [
-                  "If you are insured, over 19 and have no personal general doctor or your doctor is permanently absent, check the Dodatne ambulante družinske medicine list. You sign the same form at the clinic and leave the individual doctor''s fields blank.",
-                  "A legislative amendment extended the scheme through 31 December 2028. From 1 January 2027 it also provides for additional paediatric clinics for insured people under 19 without a chosen paediatrician. Check availability in your area.",
-                  "If a doctor refuses you despite ZZZS records showing they are taking new patients, ask for an explanation. At a public health centre, first contact its management. For a dispute about your right to choose a doctor, contact the competent ZZZS regional unit or branch in writing. ZZZS charges no administrative fee for deciding the dispute."
+                  "If a doctor refuses you despite ZZZS records showing they are taking new patients, ask for an explanation.",
+                  "At a public health centre, first contact its management.",
+                  "For a dispute about your right to choose a doctor, contact the competent ZZZS regional unit or branch in writing.",
+                  "ZZZS charges no administrative fee for deciding the dispute."
                 ]
               }
             ],
             "sl": [
               {
                 "title": "Kateri seznam odpreš?",
-                "markdown": "- Na strani Seznami zdravnikov odpri seznam Splošni zdravniki za zdravnike splošne in družinske medicine, pediatre in šolske zdravnike. Za zobozdravnike in ginekologe so ločeni seznami.\n- Poišči ambulanto blizu prebivališča. Izbiraš lahko v zdravstvenem domu ali pri zasebnem zdravniku s pogodbo z ZZZS.\n- Preveri, ali sprejema nove paciente. Seznami se osvežujejo vsak dan, trenutno dostopnost pa preveri neposredno pri ambulanti.",
+                "markdown": "- Na strani Seznami zdravnikov odpri seznam Splošni zdravniki za zdravnike splošne in družinske medicine, pediatre in šolske zdravnike.\n- Za zobozdravnike in ginekologe so ločeni seznami.\n- Poišči ambulanto blizu prebivališča.\n- Izbiraš lahko v zdravstvenem domu ali pri zasebnem zdravniku s pogodbo z ZZZS.\n- Preveri, ali sprejema nove paciente.\n- Seznami se osvežujejo vsak dan, trenutno dostopnost pa preveri neposredno pri ambulanti.",
                 "type": "actions",
                 "items": [
-                  "Na strani Seznami zdravnikov odpri seznam Splošni zdravniki za zdravnike splošne in družinske medicine, pediatre in šolske zdravnike. Za zobozdravnike in ginekologe so ločeni seznami.",
-                  "Poišči ambulanto blizu prebivališča. Izbiraš lahko v zdravstvenem domu ali pri zasebnem zdravniku s pogodbo z ZZZS.",
-                  "Preveri, ali sprejema nove paciente. Seznami se osvežujejo vsak dan, trenutno dostopnost pa preveri neposredno pri ambulanti."
+                  "Na strani Seznami zdravnikov odpri seznam Splošni zdravniki za zdravnike splošne in družinske medicine, pediatre in šolske zdravnike.",
+                  "Za zobozdravnike in ginekologe so ločeni seznami.",
+                  "Poišči ambulanto blizu prebivališča.",
+                  "Izbiraš lahko v zdravstvenem domu ali pri zasebnem zdravniku s pogodbo z ZZZS.",
+                  "Preveri, ali sprejema nove paciente.",
+                  "Seznami se osvežujejo vsak dan, trenutno dostopnost pa preveri neposredno pri ambulanti."
                 ]
               },
               {
-                "title": "Če ne najdeš zdravnika",
-                "markdown": "- Če si zavarovan, starejši od 19 let in nimaš splošnega osebnega zdravnika ali je trajno odsoten, preveri seznam Dodatne ambulante družinske medicine. V tej ambulanti podpišeš isti obrazec, rubrike za konkretnega zdravnika pa ostanejo prazne.\n- Zakonska sprememba je ukrep podaljšala do 31. decembra 2028. Od 1. januarja 2027 so predvidene tudi dodatne pediatrične ambulante za zavarovane osebe, mlajše od 19 let, brez izbranega pediatra. Preveri dostopnost v svojem kraju.\n- Če zdravnik odkloni izbiro, čeprav po podatkih ZZZS še sprejema nove paciente, prosi za pojasnilo. Pri javnem zdravstvenem domu se najprej obrni na vodstvo zavoda. Če gre za spor o pravici do izbire, se pisno obrni na pristojno območno enoto ali izpostavo ZZZS. Za odločanje ZZZS o sporu se upravna taksa ne plača.",
+                "title": "Dodatne ambulante",
+                "markdown": "- Če si zavarovan, starejši od 19 let in nimaš splošnega osebnega zdravnika ali je trajno odsoten, preveri seznam Dodatne ambulante družinske medicine.\n- V tej ambulanti podpišeš isti obrazec, rubrike za konkretnega zdravnika pa ostanejo prazne.\n- Dodatne ambulante družinske medicine so z zakonsko spremembo podaljšane do 31. decembra 2028.\n- Od 1. januarja 2027 so na voljo dodatne pediatrične ambulante za zavarovane, mlajše od 19 let, brez izbranega pediatra.\n- Preveri dostopnost v svojem kraju.",
+                "type": "actions",
+                "items": [
+                  "Če si zavarovan, starejši od 19 let in nimaš splošnega osebnega zdravnika ali je trajno odsoten, preveri seznam Dodatne ambulante družinske medicine.",
+                  "V tej ambulanti podpišeš isti obrazec, rubrike za konkretnega zdravnika pa ostanejo prazne.",
+                  "Dodatne ambulante družinske medicine so z zakonsko spremembo podaljšane do 31. decembra 2028.",
+                  "Od 1. januarja 2027 so na voljo dodatne pediatrične ambulante za zavarovane, mlajše od 19 let, brez izbranega pediatra.",
+                  "Preveri dostopnost v svojem kraju."
+                ]
+              },
+              {
+                "title": "Kaj, če te zdravnik zavrne?",
+                "markdown": "- Če zdravnik odkloni izbiro, čeprav po podatkih ZZZS še sprejema nove paciente, prosi za pojasnilo.\n- Pri javnem zdravstvenem domu se najprej obrni na vodstvo zavoda.\n- Če gre za spor o pravici do izbire, se pisno obrni na pristojno območno enoto ali izpostavo ZZZS.\n- Za odločanje ZZZS o sporu se upravna taksa ne plača.",
                 "type": "warning",
                 "items": [
-                  "Če si zavarovan, starejši od 19 let in nimaš splošnega osebnega zdravnika ali je trajno odsoten, preveri seznam Dodatne ambulante družinske medicine. V tej ambulanti podpišeš isti obrazec, rubrike za konkretnega zdravnika pa ostanejo prazne.",
-                  "Zakonska sprememba je ukrep podaljšala do 31. decembra 2028. Od 1. januarja 2027 so predvidene tudi dodatne pediatrične ambulante za zavarovane osebe, mlajše od 19 let, brez izbranega pediatra. Preveri dostopnost v svojem kraju.",
-                  "Če zdravnik odkloni izbiro, čeprav po podatkih ZZZS še sprejema nove paciente, prosi za pojasnilo. Pri javnem zdravstvenem domu se najprej obrni na vodstvo zavoda. Če gre za spor o pravici do izbire, se pisno obrni na pristojno območno enoto ali izpostavo ZZZS. Za odločanje ZZZS o sporu se upravna taksa ne plača."
+                  "Če zdravnik odkloni izbiro, čeprav po podatkih ZZZS še sprejema nove paciente, prosi za pojasnilo.",
+                  "Pri javnem zdravstvenem domu se najprej obrni na vodstvo zavoda.",
+                  "Če gre za spor o pravici do izbire, se pisno obrni na pristojno območno enoto ali izpostavo ZZZS.",
+                  "Za odločanje ZZZS o sporu se upravna taksa ne plača."
                 ]
               }
             ]
           }
         },
-        "en": "## Which list should you open?\n\n- On the Seznami zdravnikov page, open the Splošni zdravniki list for general and family doctors, paediatricians and school doctors. Dentists and gynaecologists have separate lists.\n- Find a practice near your home. You can choose a doctor at a public health centre or a private doctor with a ZZZS contract.\n- Check whether the practice takes new patients. The lists are updated daily, so confirm current availability with the practice.\n\n## If you cannot find a doctor\n\n- If you are insured, over 19 and have no personal general doctor or your doctor is permanently absent, check the Dodatne ambulante družinske medicine list. You sign the same form at the clinic and leave the individual doctor''s fields blank.\n- A legislative amendment extended the scheme through 31 December 2028. From 1 January 2027 it also provides for additional paediatric clinics for insured people under 19 without a chosen paediatrician. Check availability in your area.\n- If a doctor refuses you despite ZZZS records showing they are taking new patients, ask for an explanation. At a public health centre, first contact its management. For a dispute about your right to choose a doctor, contact the competent ZZZS regional unit or branch in writing. ZZZS charges no administrative fee for deciding the dispute.",
-        "sl": "## Kateri seznam odpreš?\n\n- Na strani Seznami zdravnikov odpri seznam Splošni zdravniki za zdravnike splošne in družinske medicine, pediatre in šolske zdravnike. Za zobozdravnike in ginekologe so ločeni seznami.\n- Poišči ambulanto blizu prebivališča. Izbiraš lahko v zdravstvenem domu ali pri zasebnem zdravniku s pogodbo z ZZZS.\n- Preveri, ali sprejema nove paciente. Seznami se osvežujejo vsak dan, trenutno dostopnost pa preveri neposredno pri ambulanti.\n\n## Če ne najdeš zdravnika\n\n- Če si zavarovan, starejši od 19 let in nimaš splošnega osebnega zdravnika ali je trajno odsoten, preveri seznam Dodatne ambulante družinske medicine. V tej ambulanti podpišeš isti obrazec, rubrike za konkretnega zdravnika pa ostanejo prazne.\n- Zakonska sprememba je ukrep podaljšala do 31. decembra 2028. Od 1. januarja 2027 so predvidene tudi dodatne pediatrične ambulante za zavarovane osebe, mlajše od 19 let, brez izbranega pediatra. Preveri dostopnost v svojem kraju.\n- Če zdravnik odkloni izbiro, čeprav po podatkih ZZZS še sprejema nove paciente, prosi za pojasnilo. Pri javnem zdravstvenem domu se najprej obrni na vodstvo zavoda. Če gre za spor o pravici do izbire, se pisno obrni na pristojno območno enoto ali izpostavo ZZZS. Za odločanje ZZZS o sporu se upravna taksa ne plača."
+        "en": "## Which list should you open?\n\n- On the Seznami zdravnikov page, open the Splošni zdravniki list for general and family doctors, paediatricians and school doctors.\n- Dentists and gynaecologists have separate lists.\n- Find a practice near your home.\n- You can choose a doctor at a public health centre or a private doctor with a ZZZS contract.\n- Check whether the practice takes new patients.\n- The lists are updated daily, so confirm current availability with the practice.\n\n## Additional clinics\n\n- If you are insured, over 19 and have no personal general doctor or your doctor is permanently absent, check the Dodatne ambulante družinske medicine list.\n- You sign the same form at the clinic and leave the individual doctor''s fields blank.\n- A change in the law extended the additional family medicine clinics until 31 December 2028.\n- From 1 January 2027, additional paediatric clinics are available to insured people under 19 without a chosen paediatrician.\n- Check availability in your area.\n\n## What if the doctor turns you down?\n\n- If a doctor refuses you despite ZZZS records showing they are taking new patients, ask for an explanation.\n- At a public health centre, first contact its management.\n- For a dispute about your right to choose a doctor, contact the competent ZZZS regional unit or branch in writing.\n- ZZZS charges no administrative fee for deciding the dispute.",
+        "sl": "## Kateri seznam odpreš?\n\n- Na strani Seznami zdravnikov odpri seznam Splošni zdravniki za zdravnike splošne in družinske medicine, pediatre in šolske zdravnike.\n- Za zobozdravnike in ginekologe so ločeni seznami.\n- Poišči ambulanto blizu prebivališča.\n- Izbiraš lahko v zdravstvenem domu ali pri zasebnem zdravniku s pogodbo z ZZZS.\n- Preveri, ali sprejema nove paciente.\n- Seznami se osvežujejo vsak dan, trenutno dostopnost pa preveri neposredno pri ambulanti.\n\n## Dodatne ambulante\n\n- Če si zavarovan, starejši od 19 let in nimaš splošnega osebnega zdravnika ali je trajno odsoten, preveri seznam Dodatne ambulante družinske medicine.\n- V tej ambulanti podpišeš isti obrazec, rubrike za konkretnega zdravnika pa ostanejo prazne.\n- Dodatne ambulante družinske medicine so z zakonsko spremembo podaljšane do 31. decembra 2028.\n- Od 1. januarja 2027 so na voljo dodatne pediatrične ambulante za zavarovane, mlajše od 19 let, brez izbranega pediatra.\n- Preveri dostopnost v svojem kraju.\n\n## Kaj, če te zdravnik zavrne?\n\n- Če zdravnik odkloni izbiro, čeprav po podatkih ZZZS še sprejema nove paciente, prosi za pojasnilo.\n- Pri javnem zdravstvenem domu se najprej obrni na vodstvo zavoda.\n- Če gre za spor o pravici do izbire, se pisno obrni na pristojno območno enoto ali izpostavo ZZZS.\n- Za odločanje ZZZS o sporu se upravna taksa ne plača."
       },
       "ciljna_skupina": "ALL"
     },
@@ -7783,7 +8710,7 @@ declare
         "sl": "Pokliči ambulanto ali ji piši in se dogovori za vpis"
       },
       "opis": {
-        "sr": "## Mejl na slovenačkom\n\n- Prilagodi ime i pošalji poruku ambulanti ako ti odgovara da se prvo javiš mejlom.\n- Zadeva – Izbira osebnega zdravnika\n- Spoštovani, v Sloveniji imam urejeno obvezno zdravstveno zavarovanje in iščem osebnega zdravnika. Ali v vaši ambulanti še sprejemate nove paciente? Prosim, sporočite mi, kdaj lahko pridem podpisat izjavo o izbiri osebnega zdravnika in katere dokumente naj prinesem. Hvala in lep pozdrav, [ime in priimek]\n\n## Telefonski razgovor na slovenačkom\n\n- Ako zoveš telefonom, možeš da koristiš ovaj primer.\n- Ti – Dober dan, zanima me, ali še sprejemate nove paciente. Želim si izbrati osebnega zdravnika.\n- Ambulanta – Da, še sprejemamo. Ali želite termin za podpis izjave?\n- Ti – Da, prosim. Katere dokumente naj prinesem?",
+        "sr": "## Mejl na slovenačkom\n\n- Prilagodi ime i pošalji poruku ambulanti ako ti odgovara da se prvo javiš mejlom.\n- Zadeva – Izbira osebnega zdravnika\n- Spoštovani, v Sloveniji imam obvezno zdravstveno zavarovanje. Ali sprejemate nove paciente? Kdaj lahko pridem podpisat izjavo o izbiri osebnega zdravnika in kaj naj prinesem? Hvala, [ime in priimek]\n\n## Telefonski razgovor na slovenačkom\n\n- Ako zoveš telefonom, možeš da koristiš ovaj primer.\n- Ti – Dober dan, zanima me, ali še sprejemate nove paciente. Želim si izbrati osebnega zdravnika.\n- Ambulanta – Da, še sprejemamo. Ali želite termin za podpis izjave?\n- Ti – Da, prosim. Katere dokumente naj prinesem?",
         "_meta": {
           "slug": "contact-doctor-practice",
           "summary": {
@@ -7807,12 +8734,12 @@ declare
             "sr": [
               {
                 "title": "Mejl na slovenačkom",
-                "markdown": "- Prilagodi ime i pošalji poruku ambulanti ako ti odgovara da se prvo javiš mejlom.\n- Zadeva – Izbira osebnega zdravnika\n- Spoštovani, v Sloveniji imam urejeno obvezno zdravstveno zavarovanje in iščem osebnega zdravnika. Ali v vaši ambulanti še sprejemate nove paciente? Prosim, sporočite mi, kdaj lahko pridem podpisat izjavo o izbiri osebnega zdravnika in katere dokumente naj prinesem. Hvala in lep pozdrav, [ime in priimek]",
+                "markdown": "- Prilagodi ime i pošalji poruku ambulanti ako ti odgovara da se prvo javiš mejlom.\n- Zadeva – Izbira osebnega zdravnika\n- Spoštovani, v Sloveniji imam obvezno zdravstveno zavarovanje. Ali sprejemate nove paciente? Kdaj lahko pridem podpisat izjavo o izbiri osebnega zdravnika in kaj naj prinesem? Hvala, [ime in priimek]",
                 "type": "actions",
                 "items": [
                   "Prilagodi ime i pošalji poruku ambulanti ako ti odgovara da se prvo javiš mejlom.",
                   "Zadeva – Izbira osebnega zdravnika",
-                  "Spoštovani, v Sloveniji imam urejeno obvezno zdravstveno zavarovanje in iščem osebnega zdravnika. Ali v vaši ambulanti še sprejemate nove paciente? Prosim, sporočite mi, kdaj lahko pridem podpisat izjavo o izbiri osebnega zdravnika in katere dokumente naj prinesem. Hvala in lep pozdrav, [ime in priimek]"
+                  "Spoštovani, v Sloveniji imam obvezno zdravstveno zavarovanje. Ali sprejemate nove paciente? Kdaj lahko pridem podpisat izjavo o izbiri osebnega zdravnika in kaj naj prinesem? Hvala, [ime in priimek]"
                 ]
               },
               {
@@ -7830,12 +8757,12 @@ declare
             "en": [
               {
                 "title": "Example email in Slovenian",
-                "markdown": "- Add your name and send the message to the practice if you prefer to get in touch by email first.\n- Zadeva – Izbira osebnega zdravnika\n- Spoštovani, v Sloveniji imam urejeno obvezno zdravstveno zavarovanje in iščem osebnega zdravnika. Ali v vaši ambulanti še sprejemate nove paciente? Prosim, sporočite mi, kdaj lahko pridem podpisat izjavo o izbiri osebnega zdravnika in katere dokumente naj prinesem. Hvala in lep pozdrav, [ime in priimek]",
+                "markdown": "- Add your name and send the message to the practice if you prefer to get in touch by email first.\n- Zadeva – Izbira osebnega zdravnika\n- Spoštovani, v Sloveniji imam obvezno zdravstveno zavarovanje. Ali sprejemate nove paciente? Kdaj lahko pridem podpisat izjavo o izbiri osebnega zdravnika in kaj naj prinesem? Hvala, [ime in priimek]",
                 "type": "actions",
                 "items": [
                   "Add your name and send the message to the practice if you prefer to get in touch by email first.",
                   "Zadeva – Izbira osebnega zdravnika",
-                  "Spoštovani, v Sloveniji imam urejeno obvezno zdravstveno zavarovanje in iščem osebnega zdravnika. Ali v vaši ambulanti še sprejemate nove paciente? Prosim, sporočite mi, kdaj lahko pridem podpisat izjavo o izbiri osebnega zdravnika in katere dokumente naj prinesem. Hvala in lep pozdrav, [ime in priimek]"
+                  "Spoštovani, v Sloveniji imam obvezno zdravstveno zavarovanje. Ali sprejemate nove paciente? Kdaj lahko pridem podpisat izjavo o izbiri osebnega zdravnika in kaj naj prinesem? Hvala, [ime in priimek]"
                 ]
               },
               {
@@ -7853,12 +8780,12 @@ declare
             "sl": [
               {
                 "title": "Primer e-pošte",
-                "markdown": "- Dodaj svoje ime in pošlji sporočilo ambulanti, če ti ustreza prvi stik po e-pošti.\n- Zadeva – Izbira osebnega zdravnika\n- Spoštovani, v Sloveniji imam urejeno obvezno zdravstveno zavarovanje in iščem osebnega zdravnika. Ali v vaši ambulanti še sprejemate nove paciente? Prosim, sporočite mi, kdaj lahko pridem podpisat izjavo o izbiri osebnega zdravnika in katere dokumente naj prinesem. Hvala in lep pozdrav, [ime in priimek]",
+                "markdown": "- Dodaj svoje ime in pošlji sporočilo ambulanti, če ti ustreza prvi stik po e-pošti.\n- Zadeva – Izbira osebnega zdravnika\n- Spoštovani, v Sloveniji imam obvezno zdravstveno zavarovanje. Ali sprejemate nove paciente? Kdaj lahko pridem podpisat izjavo o izbiri osebnega zdravnika in kaj naj prinesem? Hvala, [ime in priimek]",
                 "type": "actions",
                 "items": [
                   "Dodaj svoje ime in pošlji sporočilo ambulanti, če ti ustreza prvi stik po e-pošti.",
                   "Zadeva – Izbira osebnega zdravnika",
-                  "Spoštovani, v Sloveniji imam urejeno obvezno zdravstveno zavarovanje in iščem osebnega zdravnika. Ali v vaši ambulanti še sprejemate nove paciente? Prosim, sporočite mi, kdaj lahko pridem podpisat izjavo o izbiri osebnega zdravnika in katere dokumente naj prinesem. Hvala in lep pozdrav, [ime in priimek]"
+                  "Spoštovani, v Sloveniji imam obvezno zdravstveno zavarovanje. Ali sprejemate nove paciente? Kdaj lahko pridem podpisat izjavo o izbiri osebnega zdravnika in kaj naj prinesem? Hvala, [ime in priimek]"
                 ]
               },
               {
@@ -7875,8 +8802,8 @@ declare
             ]
           }
         },
-        "en": "## Example email in Slovenian\n\n- Add your name and send the message to the practice if you prefer to get in touch by email first.\n- Zadeva – Izbira osebnega zdravnika\n- Spoštovani, v Sloveniji imam urejeno obvezno zdravstveno zavarovanje in iščem osebnega zdravnika. Ali v vaši ambulanti še sprejemate nove paciente? Prosim, sporočite mi, kdaj lahko pridem podpisat izjavo o izbiri osebnega zdravnika in katere dokumente naj prinesem. Hvala in lep pozdrav, [ime in priimek]\n\n## Example phone call in Slovenian\n\n- You can use this example when you call.\n- Ti – Dober dan, zanima me, ali še sprejemate nove paciente. Želim si izbrati osebnega zdravnika.\n- Ambulanta – Da, še sprejemamo. Ali želite termin za podpis izjave?\n- Ti – Da, prosim. Katere dokumente naj prinesem?",
-        "sl": "## Primer e-pošte\n\n- Dodaj svoje ime in pošlji sporočilo ambulanti, če ti ustreza prvi stik po e-pošti.\n- Zadeva – Izbira osebnega zdravnika\n- Spoštovani, v Sloveniji imam urejeno obvezno zdravstveno zavarovanje in iščem osebnega zdravnika. Ali v vaši ambulanti še sprejemate nove paciente? Prosim, sporočite mi, kdaj lahko pridem podpisat izjavo o izbiri osebnega zdravnika in katere dokumente naj prinesem. Hvala in lep pozdrav, [ime in priimek]\n\n## Primer telefonskega pogovora\n\n- Pri klicu si lahko pomagaš s tem primerom.\n- Ti – Dober dan, zanima me, ali še sprejemate nove paciente. Želim si izbrati osebnega zdravnika.\n- Ambulanta – Da, še sprejemamo. Ali želite termin za podpis izjave?\n- Ti – Da, prosim. Katere dokumente naj prinesem?"
+        "en": "## Example email in Slovenian\n\n- Add your name and send the message to the practice if you prefer to get in touch by email first.\n- Zadeva – Izbira osebnega zdravnika\n- Spoštovani, v Sloveniji imam obvezno zdravstveno zavarovanje. Ali sprejemate nove paciente? Kdaj lahko pridem podpisat izjavo o izbiri osebnega zdravnika in kaj naj prinesem? Hvala, [ime in priimek]\n\n## Example phone call in Slovenian\n\n- You can use this example when you call.\n- Ti – Dober dan, zanima me, ali še sprejemate nove paciente. Želim si izbrati osebnega zdravnika.\n- Ambulanta – Da, še sprejemamo. Ali želite termin za podpis izjave?\n- Ti – Da, prosim. Katere dokumente naj prinesem?",
+        "sl": "## Primer e-pošte\n\n- Dodaj svoje ime in pošlji sporočilo ambulanti, če ti ustreza prvi stik po e-pošti.\n- Zadeva – Izbira osebnega zdravnika\n- Spoštovani, v Sloveniji imam obvezno zdravstveno zavarovanje. Ali sprejemate nove paciente? Kdaj lahko pridem podpisat izjavo o izbiri osebnega zdravnika in kaj naj prinesem? Hvala, [ime in priimek]\n\n## Primer telefonskega pogovora\n\n- Pri klicu si lahko pomagaš s tem primerom.\n- Ti – Dober dan, zanima me, ali še sprejemate nove paciente. Želim si izbrati osebnega zdravnika.\n- Ambulanta – Da, še sprejemamo. Ali želite termin za podpis izjave?\n- Ti – Da, prosim. Katere dokumente naj prinesem?"
       },
       "ciljna_skupina": "ALL"
     },
@@ -7889,7 +8816,7 @@ declare
         "sl": "Podpiši izjavo v ambulanti"
       },
       "opis": {
-        "sr": "## Šta nosiš u ambulantu?\n\n- Ponesi Kartica zdravstvenega zavarovanja. Ako čekaš karticu, proveri da li možeš koristiti privremenu potvrdu ZZZS-a koja je zamenjuje.\n- Ako ambulanta traži identifikaciju, ponesi važeći pasoš. Ako si državljanin EU, proveri da li prihvata važeću ličnu kartu države EU kao alternativu pasošu.\n- Za dete mlađe od 15 godina izbor obavlja roditelj ili staratelj. Pitaj ambulantu šta da poneseš ako biraš za dete ili drugu osobu.\n\n## Šta proveravaš na IOZ-V5?\n\n- ŠTEVILKA IZVAJALCA i naziv izvajalca su službeni broj i naziv ustanove. Unosi ih ambulanta.\n- Številka zavarovane osebe je devetocifreni broj ZZZS. Proveri i datum roj. (datum rođenja), priimek (prezime) i ime. Ambulanta preuzima ove podatke iz evidencije.\n- IZJAVLJAM, DA JE – 01 MOJ ZDRAVNIK za izbor za sebe, 02 ZDRAVNIK MOJEGA OTROKA za dete ili 03 ZDRAVNIK DRUGE OSEBE ako biraš kao ovlašćena osoba.\n- Priimek zdravnika i ime zdravnika označavaju izabranog lekara. Številka zdravnika i šifra zdravstvene dejavnosti zdravnika su službeni kodovi koje unosi osoblje. Pri upisu u dodatnu ambulantu podaci o konkretnom lekaru ostaju prazni.\n- RAZLOG ZAMENJAVE popunjava se pri promeni pre isteka jedne godine. Opcije su 01 PRESELITEV ZAVAROVANCA (preseljenje), 02 NEZAUPANJE ZAVAROVANCA (gubitak poverenja), 03 ODSOTNOST ZDRAVNIKA (odsustvo lekara) i 04 DRUGO (drugi razlog).\n- Kraj i datum unosi osoblje. U polju podpis zavarovane oziroma pooblaščene osebe svojeručno se potpisuje osigurana ili ovlašćena osoba.\n\n## Ko završava upis?\n\n- Osoblje obezbeđuje i popunjava obrazac. PDF služi za pregled. Ambulanta čuva potpisanu izjavu i evidentira izbor u sistemu ZZZS-a istog dana, izuzetno u roku od sedam dana.",
+        "sr": "## Šta nosiš u ambulantu?\n\n- Ponesi Kartica zdravstvenega zavarovanja.\n- Ako čekaš karticu, proveri da li možeš koristiti privremenu potvrdu ZZZS-a koja je zamenjuje.\n- Ako ambulanta traži identifikaciju, ponesi važeći pasoš.\n- Ako si državljanin EU, proveri da li prihvata važeću ličnu kartu države EU kao alternativu pasošu.\n- Za dete mlađe od 15 godina izbor obavlja roditelj ili staratelj.\n- Pitaj ambulantu šta da poneseš ako biraš za dete ili drugu osobu.\n\n## IOZ-V5 — podaci o ustanovi i osiguraniku\n\n- ŠTEVILKA IZVAJALCA i naziv izvajalca su službeni broj i naziv ustanove. Unosi ih ambulanta.\n- Številka zavarovane osebe je devetocifreni broj ZZZS.\n- Proveri i datum roj. (datum rođenja), priimek (prezime) i ime.\n- Ambulanta preuzima ove podatke iz evidencije.\n\n## IOZ-V5 — za koga biraš lekara?\n\n- U IZJAVLJAM, DA JE izaberi 01 MOJ ZDRAVNIK ako biraš lekara za sebe.\n- Za dete izaberi 02 ZDRAVNIK MOJEGA OTROKA.\n- Ako biraš u ime druge osobe kao ovlašćeno lice, izaberi 03 ZDRAVNIK DRUGE OSEBE.\n\n## IOZ-V5 — podaci o lekaru\n\n- Priimek zdravnika i ime zdravnika označavaju izabranog lekara.\n- Številka zdravnika i šifra zdravstvene dejavnosti zdravnika su službeni kodovi koje unosi osoblje.\n- Pri upisu u dodatnu ambulantu podaci o konkretnom lekaru ostaju prazni.\n\n## IOZ-V5 — razlog promene i potpis\n\n- RAZLOG ZAMENJAVE popunjava se pri promeni pre isteka jedne godine.\n- Za preseljenje izaberi 01 PRESELITEV ZAVAROVANCA.\n- Za gubitak poverenja izaberi 02 NEZAUPANJE ZAVAROVANCA.\n- Za odsustvo lekara izaberi 03 ODSOTNOST ZDRAVNIKA.\n- Za drugi razlog izaberi 04 DRUGO.\n- Kraj i datum unosi osoblje.\n- U polju podpis zavarovane oziroma pooblaščene osebe svojeručno se potpisuje osigurana ili ovlašćena osoba.\n\n## Ko završava upis?\n\n- Osoblje obezbeđuje i popunjava obrazac.\n- PDF služi za pregled.\n- Ambulanta čuva potpisanu izjavu i evidentira izbor u sistemu ZZZS-a istog dana, izuzetno u roku od sedam dana.",
         "_meta": {
           "slug": "sign-doctor-selection",
           "summary": {
@@ -7963,106 +8890,217 @@ declare
             "sr": [
               {
                 "title": "Šta nosiš u ambulantu?",
-                "markdown": "- Ponesi Kartica zdravstvenega zavarovanja. Ako čekaš karticu, proveri da li možeš koristiti privremenu potvrdu ZZZS-a koja je zamenjuje.\n- Ako ambulanta traži identifikaciju, ponesi važeći pasoš. Ako si državljanin EU, proveri da li prihvata važeću ličnu kartu države EU kao alternativu pasošu.\n- Za dete mlađe od 15 godina izbor obavlja roditelj ili staratelj. Pitaj ambulantu šta da poneseš ako biraš za dete ili drugu osobu.",
+                "markdown": "- Ponesi Kartica zdravstvenega zavarovanja.\n- Ako čekaš karticu, proveri da li možeš koristiti privremenu potvrdu ZZZS-a koja je zamenjuje.\n- Ako ambulanta traži identifikaciju, ponesi važeći pasoš.\n- Ako si državljanin EU, proveri da li prihvata važeću ličnu kartu države EU kao alternativu pasošu.\n- Za dete mlađe od 15 godina izbor obavlja roditelj ili staratelj.\n- Pitaj ambulantu šta da poneseš ako biraš za dete ili drugu osobu.",
                 "type": "actions",
                 "items": [
-                  "Ponesi Kartica zdravstvenega zavarovanja. Ako čekaš karticu, proveri da li možeš koristiti privremenu potvrdu ZZZS-a koja je zamenjuje.",
-                  "Ako ambulanta traži identifikaciju, ponesi važeći pasoš. Ako si državljanin EU, proveri da li prihvata važeću ličnu kartu države EU kao alternativu pasošu.",
-                  "Za dete mlađe od 15 godina izbor obavlja roditelj ili staratelj. Pitaj ambulantu šta da poneseš ako biraš za dete ili drugu osobu."
+                  "Ponesi Kartica zdravstvenega zavarovanja.",
+                  "Ako čekaš karticu, proveri da li možeš koristiti privremenu potvrdu ZZZS-a koja je zamenjuje.",
+                  "Ako ambulanta traži identifikaciju, ponesi važeći pasoš.",
+                  "Ako si državljanin EU, proveri da li prihvata važeću ličnu kartu države EU kao alternativu pasošu.",
+                  "Za dete mlađe od 15 godina izbor obavlja roditelj ili staratelj.",
+                  "Pitaj ambulantu šta da poneseš ako biraš za dete ili drugu osobu."
                 ]
               },
               {
-                "title": "Šta proveravaš na IOZ-V5?",
-                "markdown": "- ŠTEVILKA IZVAJALCA i naziv izvajalca su službeni broj i naziv ustanove. Unosi ih ambulanta.\n- Številka zavarovane osebe je devetocifreni broj ZZZS. Proveri i datum roj. (datum rođenja), priimek (prezime) i ime. Ambulanta preuzima ove podatke iz evidencije.\n- IZJAVLJAM, DA JE – 01 MOJ ZDRAVNIK za izbor za sebe, 02 ZDRAVNIK MOJEGA OTROKA za dete ili 03 ZDRAVNIK DRUGE OSEBE ako biraš kao ovlašćena osoba.\n- Priimek zdravnika i ime zdravnika označavaju izabranog lekara. Številka zdravnika i šifra zdravstvene dejavnosti zdravnika su službeni kodovi koje unosi osoblje. Pri upisu u dodatnu ambulantu podaci o konkretnom lekaru ostaju prazni.\n- RAZLOG ZAMENJAVE popunjava se pri promeni pre isteka jedne godine. Opcije su 01 PRESELITEV ZAVAROVANCA (preseljenje), 02 NEZAUPANJE ZAVAROVANCA (gubitak poverenja), 03 ODSOTNOST ZDRAVNIKA (odsustvo lekara) i 04 DRUGO (drugi razlog).\n- Kraj i datum unosi osoblje. U polju podpis zavarovane oziroma pooblaščene osebe svojeručno se potpisuje osigurana ili ovlašćena osoba.",
+                "title": "IOZ-V5 — podaci o ustanovi i osiguraniku",
+                "markdown": "- ŠTEVILKA IZVAJALCA i naziv izvajalca su službeni broj i naziv ustanove. Unosi ih ambulanta.\n- Številka zavarovane osebe je devetocifreni broj ZZZS.\n- Proveri i datum roj. (datum rođenja), priimek (prezime) i ime.\n- Ambulanta preuzima ove podatke iz evidencije.",
                 "type": "actions",
                 "items": [
                   "ŠTEVILKA IZVAJALCA i naziv izvajalca su službeni broj i naziv ustanove. Unosi ih ambulanta.",
-                  "Številka zavarovane osebe je devetocifreni broj ZZZS. Proveri i datum roj. (datum rođenja), priimek (prezime) i ime. Ambulanta preuzima ove podatke iz evidencije.",
-                  "IZJAVLJAM, DA JE – 01 MOJ ZDRAVNIK za izbor za sebe, 02 ZDRAVNIK MOJEGA OTROKA za dete ili 03 ZDRAVNIK DRUGE OSEBE ako biraš kao ovlašćena osoba.",
-                  "Priimek zdravnika i ime zdravnika označavaju izabranog lekara. Številka zdravnika i šifra zdravstvene dejavnosti zdravnika su službeni kodovi koje unosi osoblje. Pri upisu u dodatnu ambulantu podaci o konkretnom lekaru ostaju prazni.",
-                  "RAZLOG ZAMENJAVE popunjava se pri promeni pre isteka jedne godine. Opcije su 01 PRESELITEV ZAVAROVANCA (preseljenje), 02 NEZAUPANJE ZAVAROVANCA (gubitak poverenja), 03 ODSOTNOST ZDRAVNIKA (odsustvo lekara) i 04 DRUGO (drugi razlog).",
-                  "Kraj i datum unosi osoblje. U polju podpis zavarovane oziroma pooblaščene osebe svojeručno se potpisuje osigurana ili ovlašćena osoba."
+                  "Številka zavarovane osebe je devetocifreni broj ZZZS.",
+                  "Proveri i datum roj. (datum rođenja), priimek (prezime) i ime.",
+                  "Ambulanta preuzima ove podatke iz evidencije."
+                ]
+              },
+              {
+                "title": "IOZ-V5 — za koga biraš lekara?",
+                "markdown": "- U IZJAVLJAM, DA JE izaberi 01 MOJ ZDRAVNIK ako biraš lekara za sebe.\n- Za dete izaberi 02 ZDRAVNIK MOJEGA OTROKA.\n- Ako biraš u ime druge osobe kao ovlašćeno lice, izaberi 03 ZDRAVNIK DRUGE OSEBE.",
+                "type": "actions",
+                "items": [
+                  "U IZJAVLJAM, DA JE izaberi 01 MOJ ZDRAVNIK ako biraš lekara za sebe.",
+                  "Za dete izaberi 02 ZDRAVNIK MOJEGA OTROKA.",
+                  "Ako biraš u ime druge osobe kao ovlašćeno lice, izaberi 03 ZDRAVNIK DRUGE OSEBE."
+                ]
+              },
+              {
+                "title": "IOZ-V5 — podaci o lekaru",
+                "markdown": "- Priimek zdravnika i ime zdravnika označavaju izabranog lekara.\n- Številka zdravnika i šifra zdravstvene dejavnosti zdravnika su službeni kodovi koje unosi osoblje.\n- Pri upisu u dodatnu ambulantu podaci o konkretnom lekaru ostaju prazni.",
+                "type": "actions",
+                "items": [
+                  "Priimek zdravnika i ime zdravnika označavaju izabranog lekara.",
+                  "Številka zdravnika i šifra zdravstvene dejavnosti zdravnika su službeni kodovi koje unosi osoblje.",
+                  "Pri upisu u dodatnu ambulantu podaci o konkretnom lekaru ostaju prazni."
+                ]
+              },
+              {
+                "title": "IOZ-V5 — razlog promene i potpis",
+                "markdown": "- RAZLOG ZAMENJAVE popunjava se pri promeni pre isteka jedne godine.\n- Za preseljenje izaberi 01 PRESELITEV ZAVAROVANCA.\n- Za gubitak poverenja izaberi 02 NEZAUPANJE ZAVAROVANCA.\n- Za odsustvo lekara izaberi 03 ODSOTNOST ZDRAVNIKA.\n- Za drugi razlog izaberi 04 DRUGO.\n- Kraj i datum unosi osoblje.\n- U polju podpis zavarovane oziroma pooblaščene osebe svojeručno se potpisuje osigurana ili ovlašćena osoba.",
+                "type": "actions",
+                "items": [
+                  "RAZLOG ZAMENJAVE popunjava se pri promeni pre isteka jedne godine.",
+                  "Za preseljenje izaberi 01 PRESELITEV ZAVAROVANCA.",
+                  "Za gubitak poverenja izaberi 02 NEZAUPANJE ZAVAROVANCA.",
+                  "Za odsustvo lekara izaberi 03 ODSOTNOST ZDRAVNIKA.",
+                  "Za drugi razlog izaberi 04 DRUGO.",
+                  "Kraj i datum unosi osoblje.",
+                  "U polju podpis zavarovane oziroma pooblaščene osebe svojeručno se potpisuje osigurana ili ovlašćena osoba."
                 ]
               },
               {
                 "title": "Ko završava upis?",
-                "markdown": "- Osoblje obezbeđuje i popunjava obrazac. PDF služi za pregled. Ambulanta čuva potpisanu izjavu i evidentira izbor u sistemu ZZZS-a istog dana, izuzetno u roku od sedam dana.",
+                "markdown": "- Osoblje obezbeđuje i popunjava obrazac.\n- PDF služi za pregled.\n- Ambulanta čuva potpisanu izjavu i evidentira izbor u sistemu ZZZS-a istog dana, izuzetno u roku od sedam dana.",
                 "type": "result",
                 "items": [
-                  "Osoblje obezbeđuje i popunjava obrazac. PDF služi za pregled. Ambulanta čuva potpisanu izjavu i evidentira izbor u sistemu ZZZS-a istog dana, izuzetno u roku od sedam dana."
+                  "Osoblje obezbeđuje i popunjava obrazac.",
+                  "PDF služi za pregled.",
+                  "Ambulanta čuva potpisanu izjavu i evidentira izbor u sistemu ZZZS-a istog dana, izuzetno u roku od sedam dana."
                 ]
               }
             ],
             "en": [
               {
                 "title": "What do you bring to the practice?",
-                "markdown": "- Bring your Kartica zdravstvenega zavarovanja. If you are waiting for the card, ask whether you can use the temporary ZZZS certificate that replaces it.\n- If the practice asks for identification, bring a valid passport. If you are an EU citizen, ask whether they accept a valid EU national identity card as an alternative to a passport.\n- For a child under 15, a parent or guardian makes the choice. Ask the practice what to bring if making the choice for a child or another person.",
+                "markdown": "- Bring your Kartica zdravstvenega zavarovanja.\n- If you are waiting for the card, ask whether you can use the temporary ZZZS certificate that replaces it.\n- If the practice asks for identification, bring a valid passport.\n- If you are an EU citizen, ask whether they accept a valid EU national identity card as an alternative to a passport.\n- For a child under 15, a parent or guardian makes the choice.\n- Ask the practice what to bring if making the choice for a child or another person.",
                 "type": "actions",
                 "items": [
-                  "Bring your Kartica zdravstvenega zavarovanja. If you are waiting for the card, ask whether you can use the temporary ZZZS certificate that replaces it.",
-                  "If the practice asks for identification, bring a valid passport. If you are an EU citizen, ask whether they accept a valid EU national identity card as an alternative to a passport.",
-                  "For a child under 15, a parent or guardian makes the choice. Ask the practice what to bring if making the choice for a child or another person."
+                  "Bring your Kartica zdravstvenega zavarovanja.",
+                  "If you are waiting for the card, ask whether you can use the temporary ZZZS certificate that replaces it.",
+                  "If the practice asks for identification, bring a valid passport.",
+                  "If you are an EU citizen, ask whether they accept a valid EU national identity card as an alternative to a passport.",
+                  "For a child under 15, a parent or guardian makes the choice.",
+                  "Ask the practice what to bring if making the choice for a child or another person."
                 ]
               },
               {
-                "title": "What should you check on the IOZ-V5?",
-                "markdown": "- ŠTEVILKA IZVAJALCA and naziv izvajalca are the provider''s official number and name. The practice enters them.\n- Številka zavarovane osebe is the nine-digit ZZZS number. Also check datum roj. (date of birth), priimek (surname) and ime (given name). The practice retrieves these from its records.\n- IZJAVLJAM, DA JE – 01 MOJ ZDRAVNIK when choosing for yourself, 02 ZDRAVNIK MOJEGA OTROKA for your child, or 03 ZDRAVNIK DRUGE OSEBE if choosing as an authorised person.\n- Priimek zdravnika and ime zdravnika identify the chosen doctor. Staff enter the official codes in številka zdravnika and šifra zdravstvene dejavnosti zdravnika. For an additional family medicine clinic, the individual doctor''s fields stay blank.\n- RAZLOG ZAMENJAVE applies when changing doctors before one year has passed. The options are 01 PRESELITEV ZAVAROVANCA (moving), 02 NEZAUPANJE ZAVAROVANCA (loss of trust), 03 ODSOTNOST ZDRAVNIKA (doctor''s absence) and 04 DRUGO (other).\n- Staff enter kraj (place) and datum (date). The insured or authorised person signs by hand in the podpis zavarovane oziroma pooblaščene osebe field.",
+                "title": "IOZ-V5 — provider and insured person",
+                "markdown": "- ŠTEVILKA IZVAJALCA and naziv izvajalca are the provider''s official number and name. The practice enters them.\n- Številka zavarovane osebe is the nine-digit ZZZS number.\n- Also check datum roj. (date of birth), priimek (surname) and ime (given name).\n- The practice retrieves these from its records.",
                 "type": "actions",
                 "items": [
                   "ŠTEVILKA IZVAJALCA and naziv izvajalca are the provider''s official number and name. The practice enters them.",
-                  "Številka zavarovane osebe is the nine-digit ZZZS number. Also check datum roj. (date of birth), priimek (surname) and ime (given name). The practice retrieves these from its records.",
-                  "IZJAVLJAM, DA JE – 01 MOJ ZDRAVNIK when choosing for yourself, 02 ZDRAVNIK MOJEGA OTROKA for your child, or 03 ZDRAVNIK DRUGE OSEBE if choosing as an authorised person.",
-                  "Priimek zdravnika and ime zdravnika identify the chosen doctor. Staff enter the official codes in številka zdravnika and šifra zdravstvene dejavnosti zdravnika. For an additional family medicine clinic, the individual doctor''s fields stay blank.",
-                  "RAZLOG ZAMENJAVE applies when changing doctors before one year has passed. The options are 01 PRESELITEV ZAVAROVANCA (moving), 02 NEZAUPANJE ZAVAROVANCA (loss of trust), 03 ODSOTNOST ZDRAVNIKA (doctor''s absence) and 04 DRUGO (other).",
-                  "Staff enter kraj (place) and datum (date). The insured or authorised person signs by hand in the podpis zavarovane oziroma pooblaščene osebe field."
+                  "Številka zavarovane osebe is the nine-digit ZZZS number.",
+                  "Also check datum roj. (date of birth), priimek (surname) and ime (given name).",
+                  "The practice retrieves these from its records."
+                ]
+              },
+              {
+                "title": "IOZ-V5 — who is the doctor for?",
+                "markdown": "- Under IZJAVLJAM, DA JE, select 01 MOJ ZDRAVNIK if choosing for yourself.\n- Select 02 ZDRAVNIK MOJEGA OTROKA for your child.\n- Select 03 ZDRAVNIK DRUGE OSEBE if acting as someone else’s authorised representative.",
+                "type": "actions",
+                "items": [
+                  "Under IZJAVLJAM, DA JE, select 01 MOJ ZDRAVNIK if choosing for yourself.",
+                  "Select 02 ZDRAVNIK MOJEGA OTROKA for your child.",
+                  "Select 03 ZDRAVNIK DRUGE OSEBE if acting as someone else’s authorised representative."
+                ]
+              },
+              {
+                "title": "IOZ-V5 — doctor details",
+                "markdown": "- Priimek zdravnika and ime zdravnika identify the chosen doctor.\n- Staff enter the official codes in številka zdravnika and šifra zdravstvene dejavnosti zdravnika.\n- For an additional family medicine clinic, the individual doctor''s fields stay blank.",
+                "type": "actions",
+                "items": [
+                  "Priimek zdravnika and ime zdravnika identify the chosen doctor.",
+                  "Staff enter the official codes in številka zdravnika and šifra zdravstvene dejavnosti zdravnika.",
+                  "For an additional family medicine clinic, the individual doctor''s fields stay blank."
+                ]
+              },
+              {
+                "title": "IOZ-V5 — reason for changing and signature",
+                "markdown": "- RAZLOG ZAMENJAVE applies when changing doctors before one year has passed.\n- For a move, select 01 PRESELITEV ZAVAROVANCA.\n- For loss of trust, select 02 NEZAUPANJE ZAVAROVANCA.\n- For a doctor’s absence, select 03 ODSOTNOST ZDRAVNIKA.\n- For another reason, select 04 DRUGO.\n- Staff enter kraj (place) and datum (date).\n- The insured or authorised person signs by hand in the podpis zavarovane oziroma pooblaščene osebe field.",
+                "type": "actions",
+                "items": [
+                  "RAZLOG ZAMENJAVE applies when changing doctors before one year has passed.",
+                  "For a move, select 01 PRESELITEV ZAVAROVANCA.",
+                  "For loss of trust, select 02 NEZAUPANJE ZAVAROVANCA.",
+                  "For a doctor’s absence, select 03 ODSOTNOST ZDRAVNIKA.",
+                  "For another reason, select 04 DRUGO.",
+                  "Staff enter kraj (place) and datum (date).",
+                  "The insured or authorised person signs by hand in the podpis zavarovane oziroma pooblaščene osebe field."
                 ]
               },
               {
                 "title": "Who completes the registration?",
-                "markdown": "- Practice staff provide and fill in the form. Use the PDF as a reference. The practice retains the signed declaration and records the choice in the ZZZS system on the same day or, in exceptional cases, within seven days.",
+                "markdown": "- Practice staff provide and fill in the form.\n- Use the PDF as a reference.\n- The practice retains the signed declaration and records the choice in the ZZZS system on the same day or, in exceptional cases, within seven days.",
                 "type": "result",
                 "items": [
-                  "Practice staff provide and fill in the form. Use the PDF as a reference. The practice retains the signed declaration and records the choice in the ZZZS system on the same day or, in exceptional cases, within seven days."
+                  "Practice staff provide and fill in the form.",
+                  "Use the PDF as a reference.",
+                  "The practice retains the signed declaration and records the choice in the ZZZS system on the same day or, in exceptional cases, within seven days."
                 ]
               }
             ],
             "sl": [
               {
                 "title": "Kaj prineseš v ambulanto?",
-                "markdown": "- Prinesi Kartico zdravstvenega zavarovanja. Če še čakaš nanjo, preveri, ali lahko uporabiš začasno potrdilo ZZZS, ki jo nadomešča.\n- Če ambulanta zahteva identifikacijo, prinesi veljaven potni list. Če si državljan EU, preveri, ali sprejema veljavno osebno izkaznico države EU kot alternativo potnemu listu.\n- Za otroka, mlajšega od 15 let, izbiro opravi eden od staršev ali skrbnik. Vprašaj ambulanto, kaj moraš prinesti pri izbiri za otroka ali drugo osebo.",
+                "markdown": "- Prinesi Kartico zdravstvenega zavarovanja.\n- Če še čakaš nanjo, preveri, ali lahko uporabiš začasno potrdilo ZZZS, ki jo nadomešča.\n- Če ambulanta zahteva identifikacijo, prinesi veljaven potni list.\n- Če si državljan EU, preveri, ali sprejema veljavno osebno izkaznico države EU kot alternativo potnemu listu.\n- Za otroka, mlajšega od 15 let, izbiro opravi eden od staršev ali skrbnik.\n- Vprašaj ambulanto, kaj moraš prinesti pri izbiri za otroka ali drugo osebo.",
                 "type": "actions",
                 "items": [
-                  "Prinesi Kartico zdravstvenega zavarovanja. Če še čakaš nanjo, preveri, ali lahko uporabiš začasno potrdilo ZZZS, ki jo nadomešča.",
-                  "Če ambulanta zahteva identifikacijo, prinesi veljaven potni list. Če si državljan EU, preveri, ali sprejema veljavno osebno izkaznico države EU kot alternativo potnemu listu.",
-                  "Za otroka, mlajšega od 15 let, izbiro opravi eden od staršev ali skrbnik. Vprašaj ambulanto, kaj moraš prinesti pri izbiri za otroka ali drugo osebo."
+                  "Prinesi Kartico zdravstvenega zavarovanja.",
+                  "Če še čakaš nanjo, preveri, ali lahko uporabiš začasno potrdilo ZZZS, ki jo nadomešča.",
+                  "Če ambulanta zahteva identifikacijo, prinesi veljaven potni list.",
+                  "Če si državljan EU, preveri, ali sprejema veljavno osebno izkaznico države EU kot alternativo potnemu listu.",
+                  "Za otroka, mlajšega od 15 let, izbiro opravi eden od staršev ali skrbnik.",
+                  "Vprašaj ambulanto, kaj moraš prinesti pri izbiri za otroka ali drugo osebo."
                 ]
               },
               {
-                "title": "Kaj preveriš na obrazcu IOZ-V5?",
-                "markdown": "- ŠTEVILKA IZVAJALCA in naziv izvajalca sta uradna številka in naziv ustanove. Vpiše ju ambulanta.\n- Številka zavarovane osebe je devetmestna številka ZZZS. Preveri tudi datum roj. (datum rojstva), priimek in ime. Ambulanta pridobi podatke iz evidence.\n- IZJAVLJAM, DA JE – 01 MOJ ZDRAVNIK pri izbiri zase, 02 ZDRAVNIK MOJEGA OTROKA za otroka ali 03 ZDRAVNIK DRUGE OSEBE, če izbiraš kot pooblaščena oseba.\n- Priimek zdravnika in ime zdravnika označujeta izbranega zdravnika. Številka zdravnika in šifra zdravstvene dejavnosti zdravnika sta uradni šifri, ki ju vpiše osebje. Pri opredelitvi na dodatno ambulanto ostanejo podatki o konkretnem zdravniku prazni.\n- RAZLOG ZAMENJAVE se navede pri menjavi pred iztekom enega leta. Možnosti so 01 PRESELITEV ZAVAROVANCA, 02 NEZAUPANJE ZAVAROVANCA, 03 ODSOTNOST ZDRAVNIKA in 04 DRUGO.\n- Kraj in datum vpiše osebje. Na mestu podpis zavarovane oziroma pooblaščene osebe se zavarovana ali pooblaščena oseba lastnoročno podpiše.",
+                "title": "IOZ-V5 — podatki o izvajalcu in zavarovani osebi",
+                "markdown": "- ŠTEVILKA IZVAJALCA in naziv izvajalca sta uradna številka in naziv ustanove. Vpiše ju ambulanta.\n- Številka zavarovane osebe je devetmestna številka ZZZS.\n- Preveri tudi datum roj. (datum rojstva), priimek in ime.\n- Ambulanta pridobi podatke iz evidence.",
                 "type": "actions",
                 "items": [
                   "ŠTEVILKA IZVAJALCA in naziv izvajalca sta uradna številka in naziv ustanove. Vpiše ju ambulanta.",
-                  "Številka zavarovane osebe je devetmestna številka ZZZS. Preveri tudi datum roj. (datum rojstva), priimek in ime. Ambulanta pridobi podatke iz evidence.",
-                  "IZJAVLJAM, DA JE – 01 MOJ ZDRAVNIK pri izbiri zase, 02 ZDRAVNIK MOJEGA OTROKA za otroka ali 03 ZDRAVNIK DRUGE OSEBE, če izbiraš kot pooblaščena oseba.",
-                  "Priimek zdravnika in ime zdravnika označujeta izbranega zdravnika. Številka zdravnika in šifra zdravstvene dejavnosti zdravnika sta uradni šifri, ki ju vpiše osebje. Pri opredelitvi na dodatno ambulanto ostanejo podatki o konkretnem zdravniku prazni.",
-                  "RAZLOG ZAMENJAVE se navede pri menjavi pred iztekom enega leta. Možnosti so 01 PRESELITEV ZAVAROVANCA, 02 NEZAUPANJE ZAVAROVANCA, 03 ODSOTNOST ZDRAVNIKA in 04 DRUGO.",
-                  "Kraj in datum vpiše osebje. Na mestu podpis zavarovane oziroma pooblaščene osebe se zavarovana ali pooblaščena oseba lastnoročno podpiše."
+                  "Številka zavarovane osebe je devetmestna številka ZZZS.",
+                  "Preveri tudi datum roj. (datum rojstva), priimek in ime.",
+                  "Ambulanta pridobi podatke iz evidence."
+                ]
+              },
+              {
+                "title": "IOZ-V5 — za koga izbiraš zdravnika?",
+                "markdown": "- V IZJAVLJAM, DA JE izberi 01 MOJ ZDRAVNIK, če zdravnika izbiraš zase.\n- Za otroka izberi 02 ZDRAVNIK MOJEGA OTROKA.\n- Če izbiraš za drugo osebo kot pooblaščenec, izberi 03 ZDRAVNIK DRUGE OSEBE.",
+                "type": "actions",
+                "items": [
+                  "V IZJAVLJAM, DA JE izberi 01 MOJ ZDRAVNIK, če zdravnika izbiraš zase.",
+                  "Za otroka izberi 02 ZDRAVNIK MOJEGA OTROKA.",
+                  "Če izbiraš za drugo osebo kot pooblaščenec, izberi 03 ZDRAVNIK DRUGE OSEBE."
+                ]
+              },
+              {
+                "title": "IOZ-V5 — podatki o zdravniku",
+                "markdown": "- Priimek zdravnika in ime zdravnika označujeta izbranega zdravnika.\n- Številka zdravnika in šifra zdravstvene dejavnosti zdravnika sta uradni šifri, ki ju vpiše osebje.\n- Pri opredelitvi na dodatno ambulanto ostanejo podatki o konkretnem zdravniku prazni.",
+                "type": "actions",
+                "items": [
+                  "Priimek zdravnika in ime zdravnika označujeta izbranega zdravnika.",
+                  "Številka zdravnika in šifra zdravstvene dejavnosti zdravnika sta uradni šifri, ki ju vpiše osebje.",
+                  "Pri opredelitvi na dodatno ambulanto ostanejo podatki o konkretnem zdravniku prazni."
+                ]
+              },
+              {
+                "title": "IOZ-V5 — razlog zamenjave in podpis",
+                "markdown": "- RAZLOG ZAMENJAVE se navede pri menjavi pred iztekom enega leta.\n- Ob selitvi izberi 01 PRESELITEV ZAVAROVANCA.\n- Ob izgubi zaupanja izberi 02 NEZAUPANJE ZAVAROVANCA.\n- Ob odsotnosti zdravnika izberi 03 ODSOTNOST ZDRAVNIKA.\n- Za drug razlog izberi 04 DRUGO.\n- Kraj in datum vpiše osebje.\n- Na mestu podpis zavarovane oziroma pooblaščene osebe se zavarovana ali pooblaščena oseba lastnoročno podpiše.",
+                "type": "actions",
+                "items": [
+                  "RAZLOG ZAMENJAVE se navede pri menjavi pred iztekom enega leta.",
+                  "Ob selitvi izberi 01 PRESELITEV ZAVAROVANCA.",
+                  "Ob izgubi zaupanja izberi 02 NEZAUPANJE ZAVAROVANCA.",
+                  "Ob odsotnosti zdravnika izberi 03 ODSOTNOST ZDRAVNIKA.",
+                  "Za drug razlog izberi 04 DRUGO.",
+                  "Kraj in datum vpiše osebje.",
+                  "Na mestu podpis zavarovane oziroma pooblaščene osebe se zavarovana ali pooblaščena oseba lastnoročno podpiše."
                 ]
               },
               {
                 "title": "Kdo dokonča vpis?",
-                "markdown": "- Osebje zagotovi in izpolni obrazec. PDF je namenjen ogledu. Ambulanta hrani podpisano izjavo in izbiro zabeleži v sistem ZZZS isti dan, izjemoma v sedmih dneh.",
+                "markdown": "- Osebje zagotovi in izpolni obrazec.\n- PDF je namenjen ogledu.\n- Ambulanta hrani podpisano izjavo in izbiro zabeleži v sistem ZZZS isti dan, izjemoma v sedmih dneh.",
                 "type": "result",
                 "items": [
-                  "Osebje zagotovi in izpolni obrazec. PDF je namenjen ogledu. Ambulanta hrani podpisano izjavo in izbiro zabeleži v sistem ZZZS isti dan, izjemoma v sedmih dneh."
+                  "Osebje zagotovi in izpolni obrazec.",
+                  "PDF je namenjen ogledu.",
+                  "Ambulanta hrani podpisano izjavo in izbiro zabeleži v sistem ZZZS isti dan, izjemoma v sedmih dneh."
                 ]
               }
             ]
           }
         },
-        "en": "## What do you bring to the practice?\n\n- Bring your Kartica zdravstvenega zavarovanja. If you are waiting for the card, ask whether you can use the temporary ZZZS certificate that replaces it.\n- If the practice asks for identification, bring a valid passport. If you are an EU citizen, ask whether they accept a valid EU national identity card as an alternative to a passport.\n- For a child under 15, a parent or guardian makes the choice. Ask the practice what to bring if making the choice for a child or another person.\n\n## What should you check on the IOZ-V5?\n\n- ŠTEVILKA IZVAJALCA and naziv izvajalca are the provider''s official number and name. The practice enters them.\n- Številka zavarovane osebe is the nine-digit ZZZS number. Also check datum roj. (date of birth), priimek (surname) and ime (given name). The practice retrieves these from its records.\n- IZJAVLJAM, DA JE – 01 MOJ ZDRAVNIK when choosing for yourself, 02 ZDRAVNIK MOJEGA OTROKA for your child, or 03 ZDRAVNIK DRUGE OSEBE if choosing as an authorised person.\n- Priimek zdravnika and ime zdravnika identify the chosen doctor. Staff enter the official codes in številka zdravnika and šifra zdravstvene dejavnosti zdravnika. For an additional family medicine clinic, the individual doctor''s fields stay blank.\n- RAZLOG ZAMENJAVE applies when changing doctors before one year has passed. The options are 01 PRESELITEV ZAVAROVANCA (moving), 02 NEZAUPANJE ZAVAROVANCA (loss of trust), 03 ODSOTNOST ZDRAVNIKA (doctor''s absence) and 04 DRUGO (other).\n- Staff enter kraj (place) and datum (date). The insured or authorised person signs by hand in the podpis zavarovane oziroma pooblaščene osebe field.\n\n## Who completes the registration?\n\n- Practice staff provide and fill in the form. Use the PDF as a reference. The practice retains the signed declaration and records the choice in the ZZZS system on the same day or, in exceptional cases, within seven days.",
-        "sl": "## Kaj prineseš v ambulanto?\n\n- Prinesi Kartico zdravstvenega zavarovanja. Če še čakaš nanjo, preveri, ali lahko uporabiš začasno potrdilo ZZZS, ki jo nadomešča.\n- Če ambulanta zahteva identifikacijo, prinesi veljaven potni list. Če si državljan EU, preveri, ali sprejema veljavno osebno izkaznico države EU kot alternativo potnemu listu.\n- Za otroka, mlajšega od 15 let, izbiro opravi eden od staršev ali skrbnik. Vprašaj ambulanto, kaj moraš prinesti pri izbiri za otroka ali drugo osebo.\n\n## Kaj preveriš na obrazcu IOZ-V5?\n\n- ŠTEVILKA IZVAJALCA in naziv izvajalca sta uradna številka in naziv ustanove. Vpiše ju ambulanta.\n- Številka zavarovane osebe je devetmestna številka ZZZS. Preveri tudi datum roj. (datum rojstva), priimek in ime. Ambulanta pridobi podatke iz evidence.\n- IZJAVLJAM, DA JE – 01 MOJ ZDRAVNIK pri izbiri zase, 02 ZDRAVNIK MOJEGA OTROKA za otroka ali 03 ZDRAVNIK DRUGE OSEBE, če izbiraš kot pooblaščena oseba.\n- Priimek zdravnika in ime zdravnika označujeta izbranega zdravnika. Številka zdravnika in šifra zdravstvene dejavnosti zdravnika sta uradni šifri, ki ju vpiše osebje. Pri opredelitvi na dodatno ambulanto ostanejo podatki o konkretnem zdravniku prazni.\n- RAZLOG ZAMENJAVE se navede pri menjavi pred iztekom enega leta. Možnosti so 01 PRESELITEV ZAVAROVANCA, 02 NEZAUPANJE ZAVAROVANCA, 03 ODSOTNOST ZDRAVNIKA in 04 DRUGO.\n- Kraj in datum vpiše osebje. Na mestu podpis zavarovane oziroma pooblaščene osebe se zavarovana ali pooblaščena oseba lastnoročno podpiše.\n\n## Kdo dokonča vpis?\n\n- Osebje zagotovi in izpolni obrazec. PDF je namenjen ogledu. Ambulanta hrani podpisano izjavo in izbiro zabeleži v sistem ZZZS isti dan, izjemoma v sedmih dneh."
+        "en": "## What do you bring to the practice?\n\n- Bring your Kartica zdravstvenega zavarovanja.\n- If you are waiting for the card, ask whether you can use the temporary ZZZS certificate that replaces it.\n- If the practice asks for identification, bring a valid passport.\n- If you are an EU citizen, ask whether they accept a valid EU national identity card as an alternative to a passport.\n- For a child under 15, a parent or guardian makes the choice.\n- Ask the practice what to bring if making the choice for a child or another person.\n\n## IOZ-V5 — provider and insured person\n\n- ŠTEVILKA IZVAJALCA and naziv izvajalca are the provider''s official number and name. The practice enters them.\n- Številka zavarovane osebe is the nine-digit ZZZS number.\n- Also check datum roj. (date of birth), priimek (surname) and ime (given name).\n- The practice retrieves these from its records.\n\n## IOZ-V5 — who is the doctor for?\n\n- Under IZJAVLJAM, DA JE, select 01 MOJ ZDRAVNIK if choosing for yourself.\n- Select 02 ZDRAVNIK MOJEGA OTROKA for your child.\n- Select 03 ZDRAVNIK DRUGE OSEBE if acting as someone else’s authorised representative.\n\n## IOZ-V5 — doctor details\n\n- Priimek zdravnika and ime zdravnika identify the chosen doctor.\n- Staff enter the official codes in številka zdravnika and šifra zdravstvene dejavnosti zdravnika.\n- For an additional family medicine clinic, the individual doctor''s fields stay blank.\n\n## IOZ-V5 — reason for changing and signature\n\n- RAZLOG ZAMENJAVE applies when changing doctors before one year has passed.\n- For a move, select 01 PRESELITEV ZAVAROVANCA.\n- For loss of trust, select 02 NEZAUPANJE ZAVAROVANCA.\n- For a doctor’s absence, select 03 ODSOTNOST ZDRAVNIKA.\n- For another reason, select 04 DRUGO.\n- Staff enter kraj (place) and datum (date).\n- The insured or authorised person signs by hand in the podpis zavarovane oziroma pooblaščene osebe field.\n\n## Who completes the registration?\n\n- Practice staff provide and fill in the form.\n- Use the PDF as a reference.\n- The practice retains the signed declaration and records the choice in the ZZZS system on the same day or, in exceptional cases, within seven days.",
+        "sl": "## Kaj prineseš v ambulanto?\n\n- Prinesi Kartico zdravstvenega zavarovanja.\n- Če še čakaš nanjo, preveri, ali lahko uporabiš začasno potrdilo ZZZS, ki jo nadomešča.\n- Če ambulanta zahteva identifikacijo, prinesi veljaven potni list.\n- Če si državljan EU, preveri, ali sprejema veljavno osebno izkaznico države EU kot alternativo potnemu listu.\n- Za otroka, mlajšega od 15 let, izbiro opravi eden od staršev ali skrbnik.\n- Vprašaj ambulanto, kaj moraš prinesti pri izbiri za otroka ali drugo osebo.\n\n## IOZ-V5 — podatki o izvajalcu in zavarovani osebi\n\n- ŠTEVILKA IZVAJALCA in naziv izvajalca sta uradna številka in naziv ustanove. Vpiše ju ambulanta.\n- Številka zavarovane osebe je devetmestna številka ZZZS.\n- Preveri tudi datum roj. (datum rojstva), priimek in ime.\n- Ambulanta pridobi podatke iz evidence.\n\n## IOZ-V5 — za koga izbiraš zdravnika?\n\n- V IZJAVLJAM, DA JE izberi 01 MOJ ZDRAVNIK, če zdravnika izbiraš zase.\n- Za otroka izberi 02 ZDRAVNIK MOJEGA OTROKA.\n- Če izbiraš za drugo osebo kot pooblaščenec, izberi 03 ZDRAVNIK DRUGE OSEBE.\n\n## IOZ-V5 — podatki o zdravniku\n\n- Priimek zdravnika in ime zdravnika označujeta izbranega zdravnika.\n- Številka zdravnika in šifra zdravstvene dejavnosti zdravnika sta uradni šifri, ki ju vpiše osebje.\n- Pri opredelitvi na dodatno ambulanto ostanejo podatki o konkretnem zdravniku prazni.\n\n## IOZ-V5 — razlog zamenjave in podpis\n\n- RAZLOG ZAMENJAVE se navede pri menjavi pred iztekom enega leta.\n- Ob selitvi izberi 01 PRESELITEV ZAVAROVANCA.\n- Ob izgubi zaupanja izberi 02 NEZAUPANJE ZAVAROVANCA.\n- Ob odsotnosti zdravnika izberi 03 ODSOTNOST ZDRAVNIKA.\n- Za drug razlog izberi 04 DRUGO.\n- Kraj in datum vpiše osebje.\n- Na mestu podpis zavarovane oziroma pooblaščene osebe se zavarovana ali pooblaščena oseba lastnoročno podpiše.\n\n## Kdo dokonča vpis?\n\n- Osebje zagotovi in izpolni obrazec.\n- PDF je namenjen ogledu.\n- Ambulanta hrani podpisano izjavo in izbiro zabeleži v sistem ZZZS isti dan, izjemoma v sedmih dneh."
       },
       "ciljna_skupina": "ALL"
     },
@@ -8075,7 +9113,7 @@ declare
         "sl": "Preveri, ali je izbira evidentirana"
       },
       "opis": {
-        "sr": "## Kako proveravaš izbor?\n\n- Prijavi se u zVEM i proveri podatke o izabranom lekaru. Ako nemaš pristup ili podaci nedostaju, kontaktiraj ambulantu koja je primila tvoju izjavu.\n- Kada je izbor evidentiran u sistemu ZZZS-a, postupak je završen u ambulanti.\n\n## Kako kasnije menjaš lekara?\n\n- Kod novog lekara potpiši novu izjavu. Ako prethodni izbor traje kraće od godinu dana, navedi razlog. Nakon godinu dana razlog se ne navodi.\n- Kada se novi izbor evidentira, prethodni izbor u istoj delatnosti automatski prestaje. Prethodna ambulanta šalje medicinsku dokumentaciju novoj.",
+        "sr": "## Kako proveravaš izbor?\n\n- Prijavi se u zVEM i proveri podatke o izabranom lekaru.\n- Ako nemaš pristup ili podaci nedostaju, kontaktiraj ambulantu koja je primila tvoju izjavu.\n- Kada je izbor evidentiran u sistemu ZZZS-a, postupak je završen u ambulanti.\n\n## Kako kasnije menjaš lekara?\n\n- Kod novog lekara potpiši novu izjavu.\n- Ako prethodni izbor traje kraće od godinu dana, navedi razlog.\n- Nakon godinu dana razlog se ne navodi.\n- Kada se novi izbor evidentira, prethodni izbor u istoj delatnosti automatski prestaje.\n- Prethodna ambulanta šalje medicinsku dokumentaciju novoj.",
         "_meta": {
           "slug": "verify-doctor-registration",
           "summary": {
@@ -8103,69 +9141,2028 @@ declare
             "sr": [
               {
                 "title": "Kako proveravaš izbor?",
-                "markdown": "- Prijavi se u zVEM i proveri podatke o izabranom lekaru. Ako nemaš pristup ili podaci nedostaju, kontaktiraj ambulantu koja je primila tvoju izjavu.\n- Kada je izbor evidentiran u sistemu ZZZS-a, postupak je završen u ambulanti.",
+                "markdown": "- Prijavi se u zVEM i proveri podatke o izabranom lekaru.\n- Ako nemaš pristup ili podaci nedostaju, kontaktiraj ambulantu koja je primila tvoju izjavu.\n- Kada je izbor evidentiran u sistemu ZZZS-a, postupak je završen u ambulanti.",
                 "type": "result",
                 "items": [
-                  "Prijavi se u zVEM i proveri podatke o izabranom lekaru. Ako nemaš pristup ili podaci nedostaju, kontaktiraj ambulantu koja je primila tvoju izjavu.",
+                  "Prijavi se u zVEM i proveri podatke o izabranom lekaru.",
+                  "Ako nemaš pristup ili podaci nedostaju, kontaktiraj ambulantu koja je primila tvoju izjavu.",
                   "Kada je izbor evidentiran u sistemu ZZZS-a, postupak je završen u ambulanti."
                 ]
               },
               {
                 "title": "Kako kasnije menjaš lekara?",
-                "markdown": "- Kod novog lekara potpiši novu izjavu. Ako prethodni izbor traje kraće od godinu dana, navedi razlog. Nakon godinu dana razlog se ne navodi.\n- Kada se novi izbor evidentira, prethodni izbor u istoj delatnosti automatski prestaje. Prethodna ambulanta šalje medicinsku dokumentaciju novoj.",
+                "markdown": "- Kod novog lekara potpiši novu izjavu.\n- Ako prethodni izbor traje kraće od godinu dana, navedi razlog.\n- Nakon godinu dana razlog se ne navodi.\n- Kada se novi izbor evidentira, prethodni izbor u istoj delatnosti automatski prestaje.\n- Prethodna ambulanta šalje medicinsku dokumentaciju novoj.",
                 "type": "actions",
                 "items": [
-                  "Kod novog lekara potpiši novu izjavu. Ako prethodni izbor traje kraće od godinu dana, navedi razlog. Nakon godinu dana razlog se ne navodi.",
-                  "Kada se novi izbor evidentira, prethodni izbor u istoj delatnosti automatski prestaje. Prethodna ambulanta šalje medicinsku dokumentaciju novoj."
+                  "Kod novog lekara potpiši novu izjavu.",
+                  "Ako prethodni izbor traje kraće od godinu dana, navedi razlog.",
+                  "Nakon godinu dana razlog se ne navodi.",
+                  "Kada se novi izbor evidentira, prethodni izbor u istoj delatnosti automatski prestaje.",
+                  "Prethodna ambulanta šalje medicinsku dokumentaciju novoj."
                 ]
               }
             ],
             "en": [
               {
                 "title": "How do you check your choice?",
-                "markdown": "- Sign in to zVEM and check your chosen doctor''s details. If you cannot access zVEM or the record is missing, contact the practice that received your declaration.\n- Once the choice is recorded in the ZZZS system, the practice has completed the process.",
+                "markdown": "- Sign in to zVEM and check your chosen doctor''s details.\n- If you cannot access zVEM or the record is missing, contact the practice that received your declaration.\n- Once the choice is recorded in the ZZZS system, the practice has completed the process.",
                 "type": "result",
                 "items": [
-                  "Sign in to zVEM and check your chosen doctor''s details. If you cannot access zVEM or the record is missing, contact the practice that received your declaration.",
+                  "Sign in to zVEM and check your chosen doctor''s details.",
+                  "If you cannot access zVEM or the record is missing, contact the practice that received your declaration.",
                   "Once the choice is recorded in the ZZZS system, the practice has completed the process."
                 ]
               },
               {
                 "title": "How do you change doctors later?",
-                "markdown": "- Sign a new declaration at the new practice. If you have been with the previous practice for less than one year, give a reason. After one year you do not have to give a reason.\n- When the new choice is recorded, your previous choice in the same area of care ends automatically. The previous practice sends your medical records to the new one.",
+                "markdown": "- Sign a new declaration at the new practice.\n- If you have been with the previous practice for less than one year, give a reason.\n- After one year you do not have to give a reason.\n- When the new choice is recorded, your previous choice in the same area of care ends automatically.\n- The previous practice sends your medical records to the new one.",
                 "type": "actions",
                 "items": [
-                  "Sign a new declaration at the new practice. If you have been with the previous practice for less than one year, give a reason. After one year you do not have to give a reason.",
-                  "When the new choice is recorded, your previous choice in the same area of care ends automatically. The previous practice sends your medical records to the new one."
+                  "Sign a new declaration at the new practice.",
+                  "If you have been with the previous practice for less than one year, give a reason.",
+                  "After one year you do not have to give a reason.",
+                  "When the new choice is recorded, your previous choice in the same area of care ends automatically.",
+                  "The previous practice sends your medical records to the new one."
                 ]
               }
             ],
             "sl": [
               {
                 "title": "Kako preveriš izbiro?",
-                "markdown": "- Prijavi se v zVEM in preveri podatke o izbranem zdravniku. Če nimaš dostopa ali podatki manjkajo, se obrni na ambulanto, ki je prejela tvojo izjavo.\n- Ko je izbira evidentirana v sistemu ZZZS, je postopek v ambulanti končan.",
+                "markdown": "- Prijavi se v zVEM in preveri podatke o izbranem zdravniku.\n- Če nimaš dostopa ali podatki manjkajo, se obrni na ambulanto, ki je prejela tvojo izjavo.\n- Ko je izbira evidentirana v sistemu ZZZS, je postopek v ambulanti končan.",
                 "type": "result",
                 "items": [
-                  "Prijavi se v zVEM in preveri podatke o izbranem zdravniku. Če nimaš dostopa ali podatki manjkajo, se obrni na ambulanto, ki je prejela tvojo izjavo.",
+                  "Prijavi se v zVEM in preveri podatke o izbranem zdravniku.",
+                  "Če nimaš dostopa ali podatki manjkajo, se obrni na ambulanto, ki je prejela tvojo izjavo.",
                   "Ko je izbira evidentirana v sistemu ZZZS, je postopek v ambulanti končan."
                 ]
               },
               {
                 "title": "Kako pozneje zamenjaš zdravnika?",
-                "markdown": "- Pri novem zdravniku podpiši novo izjavo. Če je od prejšnje izbire minilo manj kot eno leto, navedi razlog. Po enem letu razloga ni treba navesti.\n- Ko je nova izbira evidentirana, prejšnja izbira v isti dejavnosti samodejno preneha. Prejšnja ambulanta pošlje zdravstveno dokumentacijo novi.",
+                "markdown": "- Pri novem zdravniku podpiši novo izjavo.\n- Če je od prejšnje izbire minilo manj kot eno leto, navedi razlog.\n- Po enem letu razloga ni treba navesti.\n- Ko je nova izbira evidentirana, prejšnja izbira v isti dejavnosti samodejno preneha.\n- Prejšnja ambulanta pošlje zdravstveno dokumentacijo novi.",
                 "type": "actions",
                 "items": [
-                  "Pri novem zdravniku podpiši novo izjavo. Če je od prejšnje izbire minilo manj kot eno leto, navedi razlog. Po enem letu razloga ni treba navesti.",
-                  "Ko je nova izbira evidentirana, prejšnja izbira v isti dejavnosti samodejno preneha. Prejšnja ambulanta pošlje zdravstveno dokumentacijo novi."
+                  "Pri novem zdravniku podpiši novo izjavo.",
+                  "Če je od prejšnje izbire minilo manj kot eno leto, navedi razlog.",
+                  "Po enem letu razloga ni treba navesti.",
+                  "Ko je nova izbira evidentirana, prejšnja izbira v isti dejavnosti samodejno preneha.",
+                  "Prejšnja ambulanta pošlje zdravstveno dokumentacijo novi."
                 ]
               }
             ]
           }
         },
-        "en": "## How do you check your choice?\n\n- Sign in to zVEM and check your chosen doctor''s details. If you cannot access zVEM or the record is missing, contact the practice that received your declaration.\n- Once the choice is recorded in the ZZZS system, the practice has completed the process.\n\n## How do you change doctors later?\n\n- Sign a new declaration at the new practice. If you have been with the previous practice for less than one year, give a reason. After one year you do not have to give a reason.\n- When the new choice is recorded, your previous choice in the same area of care ends automatically. The previous practice sends your medical records to the new one.",
-        "sl": "## Kako preveriš izbiro?\n\n- Prijavi se v zVEM in preveri podatke o izbranem zdravniku. Če nimaš dostopa ali podatki manjkajo, se obrni na ambulanto, ki je prejela tvojo izjavo.\n- Ko je izbira evidentirana v sistemu ZZZS, je postopek v ambulanti končan.\n\n## Kako pozneje zamenjaš zdravnika?\n\n- Pri novem zdravniku podpiši novo izjavo. Če je od prejšnje izbire minilo manj kot eno leto, navedi razlog. Po enem letu razloga ni treba navesti.\n- Ko je nova izbira evidentirana, prejšnja izbira v isti dejavnosti samodejno preneha. Prejšnja ambulanta pošlje zdravstveno dokumentacijo novi."
+        "en": "## How do you check your choice?\n\n- Sign in to zVEM and check your chosen doctor''s details.\n- If you cannot access zVEM or the record is missing, contact the practice that received your declaration.\n- Once the choice is recorded in the ZZZS system, the practice has completed the process.\n\n## How do you change doctors later?\n\n- Sign a new declaration at the new practice.\n- If you have been with the previous practice for less than one year, give a reason.\n- After one year you do not have to give a reason.\n- When the new choice is recorded, your previous choice in the same area of care ends automatically.\n- The previous practice sends your medical records to the new one.",
+        "sl": "## Kako preveriš izbiro?\n\n- Prijavi se v zVEM in preveri podatke o izbranem zdravniku.\n- Če nimaš dostopa ali podatki manjkajo, se obrni na ambulanto, ki je prejela tvojo izjavo.\n- Ko je izbira evidentirana v sistemu ZZZS, je postopek v ambulanti končan.\n\n## Kako pozneje zamenjaš zdravnika?\n\n- Pri novem zdravniku podpiši novo izjavo.\n- Če je od prejšnje izbire minilo manj kot eno leto, navedi razlog.\n- Po enem letu razloga ni treba navesti.\n- Ko je nova izbira evidentirana, prejšnja izbira v isti dejavnosti samodejno preneha.\n- Prejšnja ambulanta pošlje zdravstveno dokumentacijo novi."
       },
       "ciljna_skupina": "ALL"
+    }
+  ],
+  "institutions": [
+    "zzzs"
+  ]
+}'::jsonb;
+    process_id uuid;
+    step record;
+    doc record;
+    doc_id uuid;
+    link jsonb;
+    document_ids jsonb := '{}';
+    institution_ids jsonb;
+    missing_institution text;
+begin
+    insert into public.postopki as p (koda, naziv, opis, vrstni_red, ciljna_skupina, drzava_koda, aktiven)
+    values (content->>'koda', content->'naziv', content->'opis', (content->>'vrstni_red')::integer,
+            content->>'ciljna_skupina', content->>'drzava_koda', true)
+    on conflict (koda) do update
+        set naziv = p.naziv || excluded.naziv, opis = p.opis || excluded.opis,
+            vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina,
+            drzava_koda = excluded.drzava_koda, aktiven = true
+    returning id into process_id;
+
+    -- Never mix an unrelated demo or a renamed step with an existing user's guide.
+    if exists (
+        select 1 from public.koraki k where k.postopek_id = process_id
+        and not exists (select 1 from jsonb_array_elements(content->'steps') s
+                        where (s->>'id')::uuid = k.id)
+    ) then
+        raise exception 'Unmanaged steps in %. Review existing data before importing.', content->>'koda';
+    end if;
+
+    -- An explicit list manages links only for this guide. Legacy manifests leave them as they are.
+    if content ? 'institutions' then
+        select coalesce(jsonb_object_agg(i.koda, i.id), '{}'::jsonb)
+        into institution_ids
+        from public.ustanove i
+        where (content->'institutions') ? i.koda;
+
+        select code into missing_institution
+        from jsonb_array_elements_text(content->'institutions') as institutions(code)
+        where not (institution_ids ? code)
+        limit 1;
+        if found then
+            raise exception 'Unknown institution % in %. Use a code from public.ustanove.',
+                missing_institution, content->>'koda';
+        end if;
+
+        delete from public.postopek_ustanove
+        where postopek_id = process_id
+          and not exists (
+              select 1 from jsonb_each_text(institution_ids) as i(code, id)
+              where i.id::uuid = ustanova_id
+          );
+        insert into public.postopek_ustanove (postopek_id, ustanova_id, vrstni_red)
+        select process_id, (institution_ids->>code)::uuid, position::smallint
+        from jsonb_array_elements_text(content->'institutions') with ordinality as institutions(code, position)
+        on conflict (postopek_id, ustanova_id) do update set vrstni_red = excluded.vrstni_red;
+    end if;
+
+    -- Resolve old step-scoped UUIDs by slug. New documents have a shared, step-independent UUID.
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := coalesce(
+            (select d.id from public.dokumenti d where d.podroben_opis#>>'{_meta,slug}' = doc.key),
+            (doc.value->>'id')::uuid
+        );
+        document_ids := document_ids || jsonb_build_object(doc.key, doc_id);
+    end loop;
+    if exists (
+        select 1 from public.postopek_dokumenti pd
+        where pd.postopek_id = process_id
+          and not exists (select 1 from jsonb_each_text(document_ids) item where item.value::uuid = pd.dokument_id)
+    ) then
+        raise exception 'Unmanaged documents in %. Review existing links before importing.', content->>'koda';
+    end if;
+
+    -- Clear positions first so checklist items can swap places without a uniqueness conflict.
+    update public.postopek_dokumenti set polozaj_na_seznamu = null where postopek_id = process_id;
+    for doc in select key, value from jsonb_each(content->'documents')
+    loop
+        doc_id := (document_ids->>doc.key)::uuid;
+        insert into public.dokumenti as d
+            (id, naziv, kratek_opis, podroben_opis, pristojna_ustanova, obrazec_url)
+        values (doc_id, doc.value->'naziv', doc.value->'kratek_opis', doc.value->'podroben_opis',
+                doc.value->'pristojna_ustanova', doc.value->>'obrazec_url')
+        on conflict (id) do update
+            set naziv = d.naziv || excluded.naziv, kratek_opis = d.kratek_opis || excluded.kratek_opis,
+                podroben_opis = d.podroben_opis || excluded.podroben_opis,
+                pristojna_ustanova = d.pristojna_ustanova || excluded.pristojna_ustanova,
+                obrazec_url = excluded.obrazec_url
+            where d.podroben_opis#>>'{_meta,slug}' = doc.key;
+        if not found then
+            raise exception 'Conflicting document ID for %', doc.key;
+        end if;
+        insert into public.postopek_dokumenti (postopek_id, dokument_id, polozaj_na_seznamu)
+        values (process_id, doc_id, (doc.value->>'polozaj_na_seznamu')::smallint)
+        on conflict (postopek_id, dokument_id) do update
+            set polozaj_na_seznamu = excluded.polozaj_na_seznamu;
+    end loop;
+
+    for step in select * from jsonb_to_recordset(content->'steps')
+        as data(id uuid, naziv jsonb, opis jsonb, vrstni_red integer, ciljna_skupina text)
+    loop
+        -- The validated opis contains localized Markdown and one metadata object.
+        insert into public.koraki as k (id, postopek_id, naziv, opis, podroben_opis, vrstni_red, ciljna_skupina)
+        values (step.id, process_id, step.naziv, step.opis, step.opis - '_meta', step.vrstni_red, step.ciljna_skupina)
+        on conflict (id) do update
+            set naziv = k.naziv || excluded.naziv,
+                -- A shallow merge would lose summaries and sections in languages omitted by this import.
+                opis = k.opis || excluded.opis || jsonb_build_object('_meta',
+                    coalesce(k.opis->'_meta', '{}') || (excluded.opis->'_meta') || jsonb_build_object(
+                        'summary', coalesce(k.opis#>'{_meta,summary}', '{}') || (excluded.opis#>'{_meta,summary}'),
+                        'sections', coalesce(k.opis#>'{_meta,sections}', '{}') || (excluded.opis#>'{_meta,sections}')
+                    )),
+                podroben_opis = k.podroben_opis || excluded.podroben_opis,
+                vrstni_red = excluded.vrstni_red, ciljna_skupina = excluded.ciljna_skupina
+            where k.postopek_id = process_id;
+        if not found then
+            raise exception 'Step % belongs to another process', step.id;
+        end if;
+
+        -- Replace only this step's role links, including placeholder roles from the catalog migration.
+        delete from public.korak_dokumenti where postopek_id = process_id and korak_id = step.id;
+        for link in select value from jsonb_array_elements(step.opis#>'{_meta,documents}')
+        loop
+            insert into public.korak_dokumenti (postopek_id, korak_id, dokument_id, vloga, obvezen)
+            select process_id, step.id, (document_ids->>(link->>'slug'))::uuid, role, link->>'requirement' = 'required'
+            from jsonb_array_elements_text(link->'roles') as roles(role);
+        end loop;
+    end loop;
+end
+$import$;
+
+-- Guide: pridobitev_potrdila_medzz
+-- Imports one validated guide atomically. Generated seed data comes from process.json and Markdown.
+-- Used by the AuslenderSI Python importer and local Supabase initialization.
+do $import$
+declare
+    content jsonb := '{
+  "koda": "pridobitev_potrdila_medzz",
+  "ciljna_skupina": "NON_EU",
+  "drzava_koda": null,
+  "documents": {
+    "study-admission": {
+      "id": "00562d55-4fc6-538d-b842-54352189c8f0",
+      "naziv": {
+        "sr": "Potvrda o upisu ili odgovarajući dokaz o prijemu",
+        "en": "Certificate of enrolment or other suitable proof of admission",
+        "sl": "Potrdilo o vpisu ali ustrezno dokazilo o sprejemu"
+      },
+      "kratek_opis": {
+        "sr": "Od ustanove traži potrdilo o vpisu ili drugi dokaz o prijemu koji odgovara tvom programu.",
+        "en": "Ask the institution for a potrdilo o vpisu or other proof of admission that fits your programme.",
+        "sl": "Pri ustanovi zaprosi za potrdilo o vpisu ali drugo dokazilo o sprejemu, ki ustreza tvojemu programu."
+      },
+      "podroben_opis": {
+        "sr": "Za redovne studije obrati se studentskoj službi ustanove. Za razmenu ili obuku traži dokaz od ustanove ili organizacije koja vodi program. U odgovarajućim slučajevima potvrdu može izdati nadležni državni organ ili davalac stipendije.",
+        "_meta": {
+          "slug": "study-admission",
+          "type": "potvrda"
+        },
+        "en": "For regular studies, contact the institution’s student services. For an exchange or training programme, ask the institution or organisation that runs it. Where applicable, the relevant public authority or scholarship provider can issue the certificate.",
+        "sl": "Pri rednem študiju se obrni na študentski referat ustanove. Za izmenjavo ali usposabljanje zaprosi za dokazilo pri ustanovi ali organizaciji, ki izvaja program. Kjer je ustrezno, lahko potrdilo izda pristojni državni organ ali štipenditor."
+      },
+      "pristojna_ustanova": {
+        "sr": "Obrazovna ustanova ili drugi nadležni izdavalac za tvoj program",
+        "en": "The educational institution or another competent issuer for your programme",
+        "sl": "Izobraževalna ustanova ali drug pristojni izdajatelj za tvoj program"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 1
+    },
+    "rfzo-health-insurance-card": {
+      "id": "2ceca7c7-51bf-5579-959d-547b0ede16a2",
+      "naziv": {
+        "sr": "Važeća kartica zdravstvenog osiguranja RFZO",
+        "en": "Valid RFZO health insurance card",
+        "sl": "Veljavna kartica zdravstvenega zavarovanja RFZO"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi svoju važeću zdravstvenu karticu.",
+        "en": "Have your valid health insurance card ready.",
+        "sl": "Pripravi veljavno zdravstveno kartico."
+      },
+      "podroben_opis": {
+        "sr": "Karticu podnosiš matičnoj filijali RFZO uz nalaz lekara i potvrdu o upisu.",
+        "_meta": {
+          "slug": "rfzo-health-insurance-card",
+          "type": "licni_dokument"
+        },
+        "en": "Submit the card to your RFZO branch with the medical report and enrolment certificate.",
+        "sl": "Kartico predloži matični enoti RFZO z izvidom zdravnika in potrdilom o vpisu."
+      },
+      "pristojna_ustanova": {
+        "sr": "RFZO",
+        "en": "RFZO",
+        "sl": "RFZO"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 2
+    },
+    "rfzo-medzz-medical-report": {
+      "id": "b165f6c3-cc70-5cb4-8a17-e7455307ab3b",
+      "naziv": {
+        "sr": "Nalaz izabranog lekara za RFZO",
+        "en": "Report from your chosen doctor for RFZO",
+        "sl": "Izvid izbranega zdravnika za RFZO"
+      },
+      "kratek_opis": {
+        "sr": "Zatraži da lekar popuni i potpiše svoj deo nalaza.",
+        "en": "Ask your doctor to complete and sign their part of the report.",
+        "sl": "Prosi zdravnika, da izpolni in podpiše svoj del izvida."
+      },
+      "podroben_opis": {
+        "sr": "U istom obrascu je deo za stomatologa. Popunjava se ako imaš pravo na izabranog stomatologa.",
+        "_meta": {
+          "slug": "rfzo-medzz-medical-report",
+          "type": "potvrda"
+        },
+        "en": "The same form has a section for the dentist. The dentist completes it if you are entitled to a chosen dentist.",
+        "sl": "Isti obrazec vsebuje del, ki ga zobozdravnik izpolni, če imaš pravico do izbranega zobozdravnika."
+      },
+      "pristojna_ustanova": {
+        "sr": "Izabrani lekar u Srbiji",
+        "en": "Chosen doctor in Serbia",
+        "sl": "Izbrani zdravnik v Srbiji"
+      },
+      "obrazec_url": "https://www.rfzo.rs/download/ino/Nalaz%20i%20misljenje%20izabranog%20lekara1.pdf",
+      "polozaj_na_seznamu": 3
+    },
+    "rfzo-medzz-dental-report": {
+      "id": "1d7e240b-268c-53e1-9be9-9328cd108286",
+      "naziv": {
+        "sr": "Nalaz izabranog stomatologa za RFZO",
+        "en": "Report from your chosen dentist for RFZO",
+        "sl": "Izvid izbranega zobozdravnika za RFZO"
+      },
+      "kratek_opis": {
+        "sr": "Zatraži nalaz u stomatološkom delu istog obrasca RFZO.",
+        "en": "Ask for a report in the dental section of the same RFZO form.",
+        "sl": "Prosi za izvid v zobozdravstvenem delu istega obrazca RFZO."
+      },
+      "podroben_opis": {
+        "sr": "Stomatolog navodi stanje zuba, datum i potpis na istom obrascu na kojem je nalaz izabranog lekara.",
+        "_meta": {
+          "slug": "rfzo-medzz-dental-report",
+          "type": "potvrda"
+        },
+        "en": "The dentist records the condition of your teeth, dates and signs the same form used by your chosen doctor.",
+        "sl": "Zobozdravnik vpiše stanje zob in datum ter se podpiše na istem obrazcu kot zdravnik."
+      },
+      "pristojna_ustanova": {
+        "sr": "Izabrani stomatolog u Srbiji",
+        "en": "Chosen dentist in Serbia",
+        "sl": "Izbrani zobozdravnik v Srbiji"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 4
+    },
+    "hnzk-bilateral-certificate-request": {
+      "id": "4a09be7f-805d-5c3d-a08d-a56432a8055b",
+      "naziv": {
+        "sr": "Zahtev za dvojezičnu potvrdu ZZO HNŽ/K",
+        "en": "Application for a bilingual certificate from ZZO HNŽ/K",
+        "sl": "Vloga za dvojezično potrdilo pri ZZO HNŽ/K"
+      },
+      "kratek_opis": {
+        "sr": "Popuni zahtev za Sloveniju i označi priloge.",
+        "en": "Fill in the application for Slovenia and tick the attachments.",
+        "sl": "Izpolni vlogo za Slovenijo in označi priloge."
+      },
+      "podroben_opis": {
+        "sr": "Podnesi zahtev u nadležnom područnom uredu svog zavoda.",
+        "_meta": {
+          "slug": "hnzk-bilateral-certificate-request",
+          "type": "obrazac"
+        },
+        "en": "Submit the application to the responsible local office.",
+        "sl": "Vlogo predloži pristojni območni enoti svojega zavoda."
+      },
+      "pristojna_ustanova": {
+        "sr": "ZZO HNŽ/K",
+        "en": "ZZO HNŽ/K",
+        "sl": "ZZO HNŽ/K"
+      },
+      "obrazec_url": "https://www.zzo.ba/assets/media/novi-zahtjev-za-izdavanje-potvrde-o-pravu-na-davanje-u-naravi-za-vrijeme-privremenog-boravka-u-inozemstvu.docx",
+      "polozaj_na_seznamu": 5
+    },
+    "medzz-bih-medical-assessment": {
+      "id": "4df3b0dd-19f6-5606-9e05-297c236494ea",
+      "naziv": {
+        "sr": "Ocena zdravstvenog stanja za matični fond u BiH",
+        "en": "Health assessment for your insurance fund in Bosnia and Herzegovina",
+        "sl": "Ocena zdravstvenega stanja za zavod v BiH"
+      },
+      "kratek_opis": {
+        "sr": "Pitaj fond koji lekar izdaje ocenu i koliko dugo važi.",
+        "en": "Ask your fund which doctor issues the assessment and how long it is valid.",
+        "sl": "Vprašaj zavod, kateri zdravnik izda oceno in koliko časa velja."
+      },
+      "podroben_opis": {
+        "sr": "HNŽ/K navodi najviše sedam dana starosti nalaza, a Tuzlanski kanton najviše 15 dana.",
+        "_meta": {
+          "slug": "medzz-bih-medical-assessment",
+          "type": "potvrda"
+        },
+        "en": "HNŽ/K accepts an assessment no more than seven days old. Tuzla Canton accepts an assessment no more than 15 days old.",
+        "sl": "HNŽ/K dovoljuje oceno, staro največ sedem dni, Tuzlanski kanton pa največ 15 dni."
+      },
+      "pristojna_ustanova": {
+        "sr": "Nadležni lekar prema pravilima fonda u BiH",
+        "en": "Doctor authorised under the rules of your fund in Bosnia and Herzegovina",
+        "sl": "Pristojni zdravnik po pravilih zavoda v BiH"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 6
+    },
+    "medzz-student-exchange-evidence": {
+      "id": "6ea9d4dc-b3af-50bb-81fb-de4d5e05853f",
+      "naziv": {
+        "sr": "Dokaz o upućivanju na studentsku razmenu",
+        "en": "Evidence of a student exchange placement",
+        "sl": "Dokazilo o napotitvi na študentsko izmenjavo"
+      },
+      "kratek_opis": {
+        "sr": "Traži potvrdu sa navedenim trajanjem razmene.",
+        "en": "Ask for a certificate stating the duration of your exchange.",
+        "sl": "Zaprosi za potrdilo z navedenim trajanjem izmenjave."
+      },
+      "podroben_opis": {
+        "sr": "HNŽ/K i Tuzlanski kanton navode dokaz sa periodom razmene za svoje osiguranike koji idu na razmenu.",
+        "_meta": {
+          "slug": "medzz-student-exchange-evidence",
+          "type": "potvrda"
+        },
+        "en": "HNŽ/K and Tuzla Canton require evidence stating the exchange period for their insured exchange students.",
+        "sl": "HNŽ/K in Tuzlanski kanton od svojih zavarovancev na izmenjavi zahtevata dokazilo z obdobjem izmenjave."
+      },
+      "pristojna_ustanova": {
+        "sr": "Ustanova koja te upućuje na razmenu",
+        "en": "Institution sending you on the exchange",
+        "sl": "Ustanova, ki te napoti na izmenjavo"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 7
+    },
+    "medzz-local-fund-request": {
+      "id": "85c3d815-a997-5e6b-ba62-af2c84a3680c",
+      "naziv": {
+        "sr": "Zahtev lokalnog fonda za dvojezičnu potvrdu",
+        "en": "Application to your local fund for a bilingual certificate",
+        "sl": "Vloga pri lokalnem zavodu za dvojezično potrdilo"
+      },
+      "kratek_opis": {
+        "sr": "Uzmi važeći zahtev u svojoj filijali i navedi studiranje u Sloveniji.",
+        "en": "Get the current application from your branch and state that you are studying in Slovenia.",
+        "sl": "Pridobi veljavno vlogo pri svoji enoti in navedi študij v Sloveniji."
+      },
+      "podroben_opis": {
+        "sr": "Pitaj filijalu koji se zahtev koristi za privremeni boravak radi studiranja.",
+        "_meta": {
+          "slug": "medzz-local-fund-request",
+          "type": "obrazac"
+        },
+        "en": "Ask your branch which application to use for a temporary stay for study.",
+        "sl": "Vprašaj svojo enoto, katero vlogo potrebuješ za začasno bivanje zaradi študija."
+      },
+      "pristojna_ustanova": {
+        "sr": "Matični fond zdravstvenog osiguranja",
+        "en": "Home health insurance fund",
+        "sl": "Matični nosilec zdravstvenega zavarovanja"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 8
+    },
+    "medzz-mne-medical-certificate": {
+      "id": "29f1f9e6-e3b9-57b6-8b70-ac2e3aa498e1",
+      "naziv": {
+        "sr": "Potvrda izabranog lekara za FZO Crne Gore",
+        "en": "Certificate from your chosen doctor for FZO Montenegro",
+        "sl": "Potrdilo izbranega zdravnika za FZO Črne gore"
+      },
+      "kratek_opis": {
+        "sr": "Zatraži potvrdu o zdravstvenom stanju prema uputstvu fonda.",
+        "en": "Request a medical certificate under the fund’s guidance.",
+        "sl": "Zaprosi za potrdilo o zdravstvenem stanju v skladu z navodili FZO."
+      },
+      "podroben_opis": {
+        "sr": "FZO navodi potvrdu da u prethodnih 12 meseci nisi bolovao od akutnih bolesti ili hroničnih bolesti u akutnoj fazi.",
+        "_meta": {
+          "slug": "medzz-mne-medical-certificate",
+          "type": "potvrda"
+        },
+        "en": "FZO lists a certificate confirming that you have not had an acute illness or a chronic illness in an acute phase in the previous 12 months.",
+        "sl": "FZO navaja potrdilo, da v preteklih 12 mesecih nisi imel akutnih bolezni ali kroničnih bolezni v akutni fazi."
+      },
+      "pristojna_ustanova": {
+        "sr": "Izabrani lekar u Crnoj Gori",
+        "en": "Chosen doctor in Montenegro",
+        "sl": "Izbrani zdravnik v Črni gori"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 9
+    },
+    "medzz-mk-pp1": {
+      "id": "1f6a0934-d937-5057-abce-8550230bd431",
+      "naziv": {
+        "sr": "Zahtev ПП1",
+        "en": "Application ПП1",
+        "sl": "Vloga ПП1"
+      },
+      "kratek_opis": {
+        "sr": "Popuni ПП1 za Sloveniju i označi koje priloge prilažeš.",
+        "en": "Complete ПП1 for Slovenia and mark the attachments.",
+        "sl": "Izpolni ПП1 za Slovenijo in označi priloge."
+      },
+      "podroben_opis": {
+        "sr": "Predaj zahtev područnoj službi kod koje si prijavljen na osiguranje.",
+        "_meta": {
+          "slug": "medzz-mk-pp1",
+          "type": "obrazac"
+        },
+        "en": "Submit the application to the regional office where you are registered for health insurance.",
+        "sl": "Vlogo predloži območni službi, pri kateri si prijavljen v zavarovanje."
+      },
+      "pristojna_ustanova": {
+        "sr": "FZO Severne Makedonije",
+        "en": "Health Insurance Fund of North Macedonia",
+        "sl": "FZO Severne Makedonije"
+      },
+      "obrazec_url": "https://fzo.org.mk/WBStorage/Files/PP1%20Elektronski%20Obrazec.pdf",
+      "polozaj_na_seznamu": 10
+    },
+    "medzz-mk-medical-certificate": {
+      "id": "335b6f5d-6b2b-5ffb-8cdf-cdd60f276cc2",
+      "naziv": {
+        "sr": "Potvrda o zdravstvenom stanju za ПП1",
+        "en": "Health certificate for ПП1",
+        "sl": "Potrdilo o zdravstvenem stanju za ПП1"
+      },
+      "kratek_opis": {
+        "sr": "Zatraži potvrdu izabranog lekara prema spisku na obrascu.",
+        "en": "Ask your chosen doctor for the certificate listed on the form.",
+        "sl": "Zaprosi za potrdilo izbranega zdravnika, kot je navedeno na obrazcu."
+      },
+      "podroben_opis": {
+        "sr": "Koristi spisak priloga u obrascu ПП1 i proveri postupak sa svojom područnom službom.",
+        "_meta": {
+          "slug": "medzz-mk-medical-certificate",
+          "type": "potvrda"
+        },
+        "en": "Check the list of attachments on ПП1 and confirm the procedure with your regional office.",
+        "sl": "Uporabi seznam prilog na obrazcu ПП1 in preveri postopek pri svoji območni službi."
+      },
+      "pristojna_ustanova": {
+        "sr": "Izabrani lekar u Severnoj Makedoniji",
+        "en": "Chosen doctor in North Macedonia",
+        "sl": "Izbrani zdravnik v Severni Makedoniji"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 11
+    },
+    "medzz-mk-commission-opinion": {
+      "id": "105cc917-8e67-5453-98dd-236e46d11d95",
+      "naziv": {
+        "sr": "Nalaz, ocena i mišljenje lekarske komisije za ПП1",
+        "en": "Medical commission’s findings, assessment and opinion for ПП1",
+        "sl": "Izvid, ocena in mnenje zdravniške komisije za ПП1"
+      },
+      "kratek_opis": {
+        "sr": "Pitaj područnu službu kako se pribavlja nalaz komisije.",
+        "en": "Ask your regional office how to obtain the commission’s report.",
+        "sl": "Vprašaj območno službo, kako pridobiš izvid komisije."
+      },
+      "podroben_opis": {
+        "sr": "Prema napomeni na obrascu, za osiguranike izvan Skoplja dokument službeno pribavlja FZO.",
+        "_meta": {
+          "slug": "medzz-mk-commission-opinion",
+          "type": "potvrda"
+        },
+        "en": "The note on the form says the fund obtains the document itself for people insured outside Skopje.",
+        "sl": "Po opombi na obrazcu FZO za zavarovance zunaj Skopja dokument pridobi po uradni dolžnosti."
+      },
+      "pristojna_ustanova": {
+        "sr": "Lekarska komisija FZO Severne Makedonije",
+        "en": "Medical commission of the Health Insurance Fund of North Macedonia",
+        "sl": "Zdravniška komisija FZO Severne Makedonije"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 12
+    },
+    "srb-si-03": {
+      "id": "7fad1b16-b33e-5cd7-bc8f-5aa35924cc71",
+      "naziv": {
+        "sr": "SRB/SI 03",
+        "en": "SRB/SI 03",
+        "sl": "SRB/SI 03"
+      },
+      "kratek_opis": {
+        "sr": "Predaj dvojezični obrazac koji je izdao tvoj fond.",
+        "en": "Submit the bilingual form issued by your health insurance fund.",
+        "sl": "Predloži dvojezični obrazec, ki ga je izdal tvoj nosilec zavarovanja."
+      },
+      "podroben_opis": {
+        "sr": "Traži SRB/SI 03 od svog fonda za studiranje u Sloveniji i proveri upisani period važenja.",
+        "_meta": {
+          "slug": "srb-si-03",
+          "type": "potvrda"
+        },
+        "en": "Ask your health insurance fund for SRB/SI 03 for studies in Slovenia and check the validity dates on the form.",
+        "sl": "Za študij v Sloveniji pri svojem nosilcu zavarovanja zaprosi za SRB/SI 03 in preveri vpisane datume veljavnosti."
+      },
+      "pristojna_ustanova": {
+        "sr": "RFZO",
+        "en": "RFZO",
+        "sl": "RFZO"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 13
+    },
+    "bih-si-3": {
+      "id": "308ba22e-4861-5769-b964-fd932b20f4f8",
+      "naziv": {
+        "sr": "BIH/SI 3",
+        "en": "BIH/SI 3",
+        "sl": "BIH/SI 3"
+      },
+      "kratek_opis": {
+        "sr": "Predaj dvojezični obrazac koji je izdao tvoj fond.",
+        "en": "Submit the bilingual form issued by your health insurance fund.",
+        "sl": "Predloži dvojezični obrazec, ki ga je izdal tvoj nosilec zavarovanja."
+      },
+      "podroben_opis": {
+        "sr": "Traži BIH/SI 3 od svog fonda za studiranje u Sloveniji i proveri upisani period važenja.",
+        "_meta": {
+          "slug": "bih-si-3",
+          "type": "potvrda"
+        },
+        "en": "Ask your health insurance fund for BIH/SI 3 for studies in Slovenia and check the validity dates on the form.",
+        "sl": "Za študij v Sloveniji pri svojem nosilcu zavarovanja zaprosi za BIH/SI 3 in preveri vpisane datume veljavnosti."
+      },
+      "pristojna_ustanova": {
+        "sr": "Nadležni fond ili zavod u BiH",
+        "en": "Competent health insurance fund or institute in Bosnia and Herzegovina",
+        "sl": "Pristojni sklad ali zavod v BiH"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 14
+    },
+    "mne-si-03": {
+      "id": "ca3eb6b7-fd0c-58b9-bc69-d6a3d65537db",
+      "naziv": {
+        "sr": "MNE/SI 03",
+        "en": "MNE/SI 03",
+        "sl": "MNE/SI 03"
+      },
+      "kratek_opis": {
+        "sr": "Predaj dvojezični obrazac koji je izdao tvoj fond.",
+        "en": "Submit the bilingual form issued by your health insurance fund.",
+        "sl": "Predloži dvojezični obrazec, ki ga je izdal tvoj nosilec zavarovanja."
+      },
+      "podroben_opis": {
+        "sr": "Traži MNE/SI 03 od svog fonda za studiranje u Sloveniji i proveri upisani period važenja.",
+        "_meta": {
+          "slug": "mne-si-03",
+          "type": "potvrda"
+        },
+        "en": "Ask your health insurance fund for MNE/SI 03 for studies in Slovenia and check the validity dates on the form.",
+        "sl": "Za študij v Sloveniji pri svojem nosilcu zavarovanja zaprosi za MNE/SI 03 in preveri vpisane datume veljavnosti."
+      },
+      "pristojna_ustanova": {
+        "sr": "FZO Crne Gore",
+        "en": "Health Insurance Fund of Montenegro",
+        "sl": "FZO Črne gore"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 15
+    },
+    "rm-si-3": {
+      "id": "c6b2907b-74ea-51b6-8647-afc94bd61f8d",
+      "naziv": {
+        "sr": "RM/SI 3",
+        "en": "RM/SI 3",
+        "sl": "RM/SI 3"
+      },
+      "kratek_opis": {
+        "sr": "Predaj dvojezični obrazac koji je izdao tvoj fond.",
+        "en": "Submit the bilingual form issued by your health insurance fund.",
+        "sl": "Predloži dvojezični obrazec, ki ga je izdal tvoj nosilec zavarovanja."
+      },
+      "podroben_opis": {
+        "sr": "Traži RM/SI 3 od svog fonda za studiranje u Sloveniji i proveri upisani period važenja.",
+        "_meta": {
+          "slug": "rm-si-3",
+          "type": "potvrda"
+        },
+        "en": "Ask your health insurance fund for RM/SI 3 for studies in Slovenia and check the validity dates on the form.",
+        "sl": "Za študij v Sloveniji pri svojem nosilcu zavarovanja zaprosi za RM/SI 3 in preveri vpisane datume veljavnosti."
+      },
+      "pristojna_ustanova": {
+        "sr": "FZO Severne Makedonije",
+        "en": "Health Insurance Fund of North Macedonia",
+        "sl": "FZO Severne Makedonije"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 16
+    },
+    "passport": {
+      "id": "3a80059b-4c17-5be4-b9e4-cfdba6774d6d",
+      "naziv": {
+        "sr": "Važeći pasoš",
+        "en": "Valid passport",
+        "sl": "Veljaven potni list"
+      },
+      "kratek_opis": {
+        "sr": "Pripremi važeći pasoš.",
+        "en": "Prepare a valid passport.",
+        "sl": "Pripravi veljaven potni list."
+      },
+      "podroben_opis": {
+        "sr": "Ako ti treba novi pasoš, obrati se nadležnom organu svoje države. Način predaje i posebne uslove važenja proveri u uputstvu za korak.",
+        "_meta": {
+          "slug": "passport",
+          "type": "licni_dokument"
+        },
+        "en": "If you need a new passport, contact the competent authority in your country. Check the instructions for this step for submission details and any special validity requirements.",
+        "sl": "Če potrebuješ nov potni list, se obrni na pristojni organ svoje države. Način oddaje in posebne pogoje veljavnosti preveri v navodilih za korak."
+      },
+      "pristojna_ustanova": {
+        "sr": "Organ tvoje države zadužen za izdavanje pasoša",
+        "en": "The authority in your country responsible for issuing passports",
+        "sl": "Organ tvoje države, pristojen za izdajo potnih listov"
+      },
+      "obrazec_url": null,
+      "polozaj_na_seznamu": 17
+    },
+    "student-medzz-certificate": {
+      "id": "b784dc18-f830-5b73-ac64-9b4c8a9f5b51",
+      "naziv": {
+        "sr": "Potrdilo MedZZ",
+        "en": "Potrdilo MedZZ",
+        "sl": "Potrdilo MedZZ"
+      },
+      "kratek_opis": {
+        "sr": "Sačuvaj potvrdu koju dobiješ od ZZZS-a.",
+        "en": "Keep the certificate issued by ZZZS.",
+        "sl": "Shrani potrdilo, ki ga izda ZZZS."
+      },
+      "podroben_opis": {
+        "sr": "Koristi važeću potvrdu za hitnu zdravstvenu zaštitu u javnoj zdravstvenoj mreži.",
+        "_meta": {
+          "slug": "student-medzz-certificate",
+          "type": "potvrda"
+        },
+        "en": "Use the valid certificate for emergency healthcare in the public healthcare network.",
+        "sl": "Veljavno potrdilo uporabi za nujno zdravstveno oskrbo v javni zdravstveni mreži."
+      },
+      "pristojna_ustanova": {
+        "sr": "ZZZS",
+        "en": "ZZZS",
+        "sl": "ZZZS"
+      },
+      "obrazec_url": null
+    }
+  },
+  "naziv": {
+    "sr": "Potrdilo MedZZ za strane studente",
+    "en": "Potrdilo MedZZ for international students",
+    "sl": "Potrdilo MedZZ za tuje študente"
+  },
+  "opis": {
+    "sr": "Pribavi dvojezični obrazac u svojoj državi i predaj ga ZZZS-u za hitnu zdravstvenu zaštitu tokom studiranja.",
+    "_meta": {
+      "target": "NON_EU",
+      "status": "published"
+    },
+    "en": "Get the bilingual form in your country of insurance and submit it to ZZZS for emergency healthcare during your studies.",
+    "sl": "V državi zavarovanja pridobi dvojezični obrazec in ga predloži ZZZS za nujno zdravstveno oskrbo med študijem."
+  },
+  "vrstni_red": 14,
+  "steps": [
+    {
+      "id": "32c5f3ae-4677-5320-98b3-fb22e7aca89c",
+      "vrstni_red": 1,
+      "naziv": {
+        "sr": "Proveri pravo na Potrdilo MedZZ",
+        "en": "Check whether you qualify for Potrdilo MedZZ",
+        "sl": "Preveri upravičenost do Potrdila MedZZ"
+      },
+      "opis": {
+        "sr": "## Da li je ovo postupak za tebe?\n\n- Ovaj postupak važi ako privremeno boraviš u Sloveniji radi studija.\n- Moraš biti osiguran u Srbiji, BiH, Crnoj Gori ili Severnoj Makedoniji.\n- Pitaj svoj fond da li ti je osiguranje aktivno i može li da izda obrazac za Sloveniju.\n- Ako fond ne može da izda obrazac, pitaj ZZZS kako da urediš osiguranje.\n\n## Koju oznaku tražiš?\n\n- Srbija — SRB/SI 03.\n- Bosna i Hercegovina — BIH/SI 3.\n- Crna Gora — MNE/SI 03.\n- Severna Makedonija — RM/SI 3.\n\n## Šta tražiš od fakulteta?\n\n- Traži potvrdu o upisu (potrdilo o vpisu) za period koji treba da pokriješ.",
+        "_meta": {
+          "slug": "check-medzz-eligibility",
+          "summary": {
+            "sr": "Proveri aktivno osiguranje u svojoj državi i pronađi odgovarajući obrazac za Sloveniju.",
+            "en": "Check that your home insurance is active and find the form for Slovenia.",
+            "sl": "Preveri veljavnost zavarovanja v svoji državi in poišči ustrezen obrazec za Slovenijo."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "ZZZS – Studying in Slovenia",
+              "url": "https://www.zzzs.si/en/accessing-healthcare-in-slovenia/studying-in-slovenia/"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Da li je ovo postupak za tebe?",
+                "markdown": "- Ovaj postupak važi ako privremeno boraviš u Sloveniji radi studija.\n- Moraš biti osiguran u Srbiji, BiH, Crnoj Gori ili Severnoj Makedoniji.\n- Pitaj svoj fond da li ti je osiguranje aktivno i može li da izda obrazac za Sloveniju.\n- Ako fond ne može da izda obrazac, pitaj ZZZS kako da urediš osiguranje.",
+                "type": "eligibility",
+                "items": [
+                  "Ovaj postupak važi ako privremeno boraviš u Sloveniji radi studija.",
+                  "Moraš biti osiguran u Srbiji, BiH, Crnoj Gori ili Severnoj Makedoniji.",
+                  "Pitaj svoj fond da li ti je osiguranje aktivno i može li da izda obrazac za Sloveniju.",
+                  "Ako fond ne može da izda obrazac, pitaj ZZZS kako da urediš osiguranje."
+                ]
+              },
+              {
+                "title": "Koju oznaku tražiš?",
+                "markdown": "- Srbija — SRB/SI 03.\n- Bosna i Hercegovina — BIH/SI 3.\n- Crna Gora — MNE/SI 03.\n- Severna Makedonija — RM/SI 3.",
+                "type": "actions",
+                "items": [
+                  "Srbija — SRB/SI 03.",
+                  "Bosna i Hercegovina — BIH/SI 3.",
+                  "Crna Gora — MNE/SI 03.",
+                  "Severna Makedonija — RM/SI 3."
+                ]
+              },
+              {
+                "title": "Šta tražiš od fakulteta?",
+                "markdown": "- Traži potvrdu o upisu (potrdilo o vpisu) za period koji treba da pokriješ.",
+                "type": "actions",
+                "items": [
+                  "Traži potvrdu o upisu (potrdilo o vpisu) za period koji treba da pokriješ."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "Does this procedure apply to you?",
+                "markdown": "- This procedure applies if you are staying temporarily in Slovenia to study.\n- You must be insured in Serbia, Bosnia and Herzegovina, Montenegro or North Macedonia.\n- Ask your fund if your insurance is active and whether it can issue the form for Slovenia.\n- If your fund cannot issue the form, ask ZZZS how to arrange insurance.",
+                "type": "eligibility",
+                "items": [
+                  "This procedure applies if you are staying temporarily in Slovenia to study.",
+                  "You must be insured in Serbia, Bosnia and Herzegovina, Montenegro or North Macedonia.",
+                  "Ask your fund if your insurance is active and whether it can issue the form for Slovenia.",
+                  "If your fund cannot issue the form, ask ZZZS how to arrange insurance."
+                ]
+              },
+              {
+                "title": "Which form code do you need?",
+                "markdown": "- Serbia — SRB/SI 03.\n- Bosnia and Herzegovina — BIH/SI 3.\n- Montenegro — MNE/SI 03.\n- North Macedonia — RM/SI 3.",
+                "type": "actions",
+                "items": [
+                  "Serbia — SRB/SI 03.",
+                  "Bosnia and Herzegovina — BIH/SI 3.",
+                  "Montenegro — MNE/SI 03.",
+                  "North Macedonia — RM/SI 3."
+                ]
+              },
+              {
+                "title": "What should you request from your university?",
+                "markdown": "- Ask for a certificate of enrolment (potrdilo o vpisu) for the period you need to cover.",
+                "type": "actions",
+                "items": [
+                  "Ask for a certificate of enrolment (potrdilo o vpisu) for the period you need to cover."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Ali je ta postopek zate?",
+                "markdown": "- Postopek velja, če začasno bivaš v Sloveniji zaradi študija.\n- Zavarovan moraš biti v Srbiji, BiH, Črni gori ali Severni Makedoniji.\n- Vprašaj svoj zavod, ali je tvoje zavarovanje veljavno in ali lahko izda obrazec za Slovenijo.\n- Če ti zavod ne more izdati obrazca, pri ZZZS preveri, kako urediti zavarovanje.",
+                "type": "eligibility",
+                "items": [
+                  "Postopek velja, če začasno bivaš v Sloveniji zaradi študija.",
+                  "Zavarovan moraš biti v Srbiji, BiH, Črni gori ali Severni Makedoniji.",
+                  "Vprašaj svoj zavod, ali je tvoje zavarovanje veljavno in ali lahko izda obrazec za Slovenijo.",
+                  "Če ti zavod ne more izdati obrazca, pri ZZZS preveri, kako urediti zavarovanje."
+                ]
+              },
+              {
+                "title": "Katero oznako obrazca potrebuješ?",
+                "markdown": "- Srbija — SRB/SI 03.\n- Bosna in Hercegovina — BIH/SI 3.\n- Črna gora — MNE/SI 03.\n- Severna Makedonija — RM/SI 3.",
+                "type": "actions",
+                "items": [
+                  "Srbija — SRB/SI 03.",
+                  "Bosna in Hercegovina — BIH/SI 3.",
+                  "Črna gora — MNE/SI 03.",
+                  "Severna Makedonija — RM/SI 3."
+                ]
+              },
+              {
+                "title": "Kaj potrebuješ od fakultete?",
+                "markdown": "- Zaprosi za potrdilo o vpisu za obdobje, ki ga želiš pokriti.",
+                "type": "actions",
+                "items": [
+                  "Zaprosi za potrdilo o vpisu za obdobje, ki ga želiš pokriti."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## Does this procedure apply to you?\n\n- This procedure applies if you are staying temporarily in Slovenia to study.\n- You must be insured in Serbia, Bosnia and Herzegovina, Montenegro or North Macedonia.\n- Ask your fund if your insurance is active and whether it can issue the form for Slovenia.\n- If your fund cannot issue the form, ask ZZZS how to arrange insurance.\n\n## Which form code do you need?\n\n- Serbia — SRB/SI 03.\n- Bosnia and Herzegovina — BIH/SI 3.\n- Montenegro — MNE/SI 03.\n- North Macedonia — RM/SI 3.\n\n## What should you request from your university?\n\n- Ask for a certificate of enrolment (potrdilo o vpisu) for the period you need to cover.",
+        "sl": "## Ali je ta postopek zate?\n\n- Postopek velja, če začasno bivaš v Sloveniji zaradi študija.\n- Zavarovan moraš biti v Srbiji, BiH, Črni gori ali Severni Makedoniji.\n- Vprašaj svoj zavod, ali je tvoje zavarovanje veljavno in ali lahko izda obrazec za Slovenijo.\n- Če ti zavod ne more izdati obrazca, pri ZZZS preveri, kako urediti zavarovanje.\n\n## Katero oznako obrazca potrebuješ?\n\n- Srbija — SRB/SI 03.\n- Bosna in Hercegovina — BIH/SI 3.\n- Črna gora — MNE/SI 03.\n- Severna Makedonija — RM/SI 3.\n\n## Kaj potrebuješ od fakultete?\n\n- Zaprosi za potrdilo o vpisu za obdobje, ki ga želiš pokriti."
+      },
+      "ciljna_skupina": "NON_EU"
+    },
+    {
+      "id": "da53c1ec-9b1b-5906-b532-c8438013b611",
+      "vrstni_red": 2,
+      "naziv": {
+        "sr": "Pripremi dokumenta za svoj fond",
+        "en": "Prepare the documents for your insurance fund",
+        "sl": "Pripravi dokumente za svoj zavod"
+      },
+      "opis": {
+        "sr": "## Srbija — šta nosiš u RFZO?\n\n- Pripremi važeću karticu zdravstvenog osiguranja.\n- Uzmi potvrdu o upisanom semestru ili školskoj godini.\n- Zatraži nalaz i mišljenje izabranog lekara.\n\n## Srbija — ko popunjava lekarski nalaz?\n\n- „Здравствена установа“ je naziv ustanove.\n- „Осигурано лице“ i „Јединствени матични број грађана (ЈМБГ)“ označavaju pacijenta i njegov JMBG.\n- Lekar upisuje podatke o bolestima u polje „Акутне или хроничне болести у акутној фази у последњих 12 месеци“.\n- Lekar popunjava i „Налаз о здравственом стању“, upisuje datum i potpisuje nalaz.\n- Na listi država upiši Sloveniju.\n\n## Srbija — kada ideš kod stomatologa?\n\n- Ako imaš pravo na izabranog stomatologa, zamoli ga da popuni svoj deo istog obrasca.\n- Stomatolog upisuje „Здравствена установа“ i „Налаз о стању зуба“, pa upisuje datum i potpis.\n- RFZO to pravo navodi za studente do kraja propisanog školovanja, najkasnije do navršene 26. godine.\n\n## BiH — koji fond zoveš?\n\n- U Federaciji BiH javi se svom kantonalnom zavodu.\n- U Republici Srpskoj pozovi svoju poslovnicu FZO RS.\n- U Brčko distriktu pozovi FZO Brčko.\n- Pitaj fond za priloge i rok važenja BIH/SI 3 za studiranje. Kontakti su među izvorima.\n\n## BiH — šta traže HNŽ/K i Tuzlanski kanton?\n\n- Oba zavoda traže zahtev, potvrdu o redovnom studiranju i ocenu zdravstvenog stanja.\n- Za HNŽ/K ocenu izdaje izabrani lekar. Pri predaji sme biti stara najviše sedam dana.\n- Tuzlanski kanton traži ocenu ne stariju od 15 dana.\n- Za razmenu oba zavoda traže dokaz o upućivanju sa periodom razmene.\n\n## BiH — kako popunjavaš zahtev HNŽ/K?\n\n- Upiši ime, telefon i mejl.\n- Navedi Sloveniju i datume od–do.\n- Ako podnosiš za sebe, upiši ime i JMBG u „osobno za sebe“.\n- Ako podnosiš za člana porodice, upiši njegove podatke i srodstvo u tabelu.\n- Obeleži priloge. Upiši mesto i datum i potpiši.\n\n## Crna Gora — šta nosiš u FZO?\n\n- Uzmi aktuelni zahtev u svojoj područnoj jedinici i popuni ga.\n- Pripremi potvrdu o upisanoj školskoj ili studijskoj godini.\n- Zatraži potvrdu izabranog lekara da nisi imao akutne bolesti ili hronične bolesti u akutnoj fazi u prethodnih 12 meseci.\n- Pozovi svoju filijalu i proveri važenje MNE/SI 03 za tvoj period studija. Broj je među izvorima.\n\n## Severna Makedonija — šta prilažeš uz ПП1?\n\n- Predaj ПП1 područnoj službi kod koje si prijavljen.\n- Zatraži potvrdu izabranog lekara. Obrazac za žene navodi i izabranog ginekologa.\n- Priloži original potvrde o upisu na semestar ili školsku godinu.\n- Pitaj kako se pribavlja nalaz, ocena i mišljenje komisije.\n- Za osigurane izvan Skoplja fond nalaz komisije pribavlja službenim putem, prema napomeni na obrascu.\n- Pitaj područnu službu koliko traje izdavanje i koliko važi obrazac za tvoj period studija.\n\n## Severna Makedonija — kako popunjavaš ПП1?\n\n- Na vrhu upiši ime osiguranika i ime člana porodice ako podnosiš za njega.\n- Upiši mesto, ulicu, kućni broj i telefon.\n- U „Број на здравствена легитимација“ upiši broj zdravstvene knjižice.\n- U „ЕМБГ“ ili „Единствен здравствен број“ upiši odgovarajući broj nosioca osiguranja.\n- Broj člana porodice upiši u njegovo polje ako podnosiš za njega.\n- U „Работен во/осигурен преку“ upiši poslodavca ili preko koga si osiguran.\n- Upiši područnu službu, Sloveniju, svrhu studiranja i datume od–do.\n- Zaokruži priloge. Upiši mesto i datum i potpiši zahtev.",
+        "_meta": {
+          "slug": "prepare-medzz-documents",
+          "summary": {
+            "sr": "Pročitaj odeljak za državu u kojoj si osiguran i pripremi priloge koje traži tvoj fond.",
+            "en": "Read the section for your country of insurance and prepare the documents your fund requires.",
+            "sl": "Preberi razdelek za državo zavarovanja in pripravi zahtevane priloge."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "RFZO – Zdravstvena zaštita u inostranstvu",
+              "url": "https://www.rfzo.rs/index.php?Itemid=34&id=120&option=com_content&view=article"
+            },
+            {
+              "title": "RFZO – Nalaz i mišljenje izabranog lekara",
+              "url": "https://www.rfzo.rs/download/ino/Nalaz%20i%20misljenje%20izabranog%20lekara1.pdf"
+            },
+            {
+              "title": "ZZO HNŽ/K – Redovito školovanje i studentska razmjena",
+              "url": "https://www.zzo.ba/index.php/bs/novost/redovito-skolovanje-i-studentska-razmjena-u-inozemstvu-kako-ostvariti-pravo-na-hitnu-zdravstvenu-zastitu"
+            },
+            {
+              "title": "ZZO HNŽ/K – Zahtjev za izdavanje dvojezične tiskanice",
+              "url": "https://www.zzo.ba/assets/media/novi-zahtjev-za-izdavanje-potvrde-o-pravu-na-davanje-u-naravi-za-vrijeme-privremenog-boravka-u-inozemstvu.docx"
+            },
+            {
+              "title": "ZZO TK – INO osiguranje",
+              "url": "https://zzotk.ba/inoosiguranje/"
+            },
+            {
+              "title": "ZZOR FBiH – Pitanja i odgovori",
+              "url": "https://zzofbih.ba/bs/pitanja-i-odgovori/"
+            },
+            {
+              "title": "FZO Republike Srpske – Kontakt",
+              "url": "https://zdravstvo-srpske.org/o-fondu/kontakt/"
+            },
+            {
+              "title": "FZO Brčko – INO osiguranje i kontakt",
+              "url": "https://fzobrcko.ba/ino-osiguranje"
+            },
+            {
+              "title": "FZO Crne Gore – Osiguranici i osigurana lica",
+              "url": "https://fzocg.me/osiguranici-i-osigurana-lica-fonda/"
+            },
+            {
+              "title": "FZO Crne Gore – Područne jedinice",
+              "url": "https://fzocg.me/podrucne-jedinice/"
+            },
+            {
+              "title": "FZO Severne Makedonije – Obrasci",
+              "url": "https://fzo.org.mk/osigurenici/obrasci"
+            },
+            {
+              "title": "FZO Severne Makedonije – Obrazec ПП1",
+              "url": "https://fzo.org.mk/WBStorage/Files/PP1%20Elektronski%20Obrazec.pdf"
+            },
+            {
+              "title": "FZO Severne Makedonije – Područne službe",
+              "url": "https://fzo.org.mk/podrachna-sluzhba-fond-za-zdravstveno-osiguruvane-na-makedonija"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "study-admission",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "required",
+              "condition": null
+            },
+            {
+              "slug": "rfzo-health-insurance-card",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ako obrazac tražiš od RFZO u Srbiji.",
+                "en": "If you are requesting the form from RFZO in Serbia.",
+                "sl": "Če za obrazec zaprosiš pri RFZO v Srbiji."
+              }
+            },
+            {
+              "slug": "rfzo-medzz-medical-report",
+              "roles": [
+                "potreban",
+                "za_preuzimanje"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ako obrazac tražiš od RFZO u Srbiji.",
+                "en": "If you are requesting the form from RFZO in Serbia.",
+                "sl": "Če za obrazec zaprosiš pri RFZO v Srbiji."
+              }
+            },
+            {
+              "slug": "rfzo-medzz-dental-report",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ako si osiguran preko RFZO i imaš pravo na izabranog stomatologa.",
+                "en": "If you are insured with RFZO and entitled to a chosen dentist.",
+                "sl": "Če si zavarovan pri RFZO in imaš pravico do izbranega zobozdravnika."
+              }
+            },
+            {
+              "slug": "hnzk-bilateral-certificate-request",
+              "roles": [
+                "potreban",
+                "za_preuzimanje"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ako BIH/SI 3 tražiš od ZZO HNŽ/K.",
+                "en": "If you request BIH/SI 3 from ZZO HNŽ/K.",
+                "sl": "Če za BIH/SI 3 zaprosiš pri ZZO HNŽ/K."
+              }
+            },
+            {
+              "slug": "medzz-bih-medical-assessment",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ako tvoj fond u BiH zahteva ocenu zdravstvenog stanja.",
+                "en": "If your fund in Bosnia and Herzegovina requires a health assessment.",
+                "sl": "Če tvoj zavod v BiH zahteva oceno zdravstvenega stanja."
+              }
+            },
+            {
+              "slug": "medzz-student-exchange-evidence",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ako ideš na razmenu i matični fond traži dokaz o upućivanju.",
+                "en": "If you are going on an exchange and your home insurance fund requires proof of the placement.",
+                "sl": "Če greš na izmenjavo in tvoj nosilec zdravstvenega zavarovanja zahteva dokazilo o napotitvi."
+              }
+            },
+            {
+              "slug": "medzz-local-fund-request",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ako zahtev traži FZO Crne Gore ili fond u BiH čiji obrazac nije posebno naveden u vodiču.",
+                "en": "If FZO Montenegro or a fund in Bosnia and Herzegovina whose form is not listed separately here requires an application.",
+                "sl": "Če vlogo zahteva FZO Črne gore ali zavod v BiH, katerega obrazec v vodiču ni posebej naveden."
+              }
+            },
+            {
+              "slug": "medzz-mne-medical-certificate",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ako tražiš MNE/SI 03 od FZO Crne Gore.",
+                "en": "If you are requesting MNE/SI 03 from FZO Montenegro.",
+                "sl": "Če zaprosiš za MNE/SI 03 pri FZO Črne gore."
+              }
+            },
+            {
+              "slug": "medzz-mk-pp1",
+              "roles": [
+                "potreban",
+                "za_preuzimanje"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ako tražiš RM/SI 3 u Severnoj Makedoniji.",
+                "en": "If you are requesting RM/SI 3 in North Macedonia.",
+                "sl": "Če zaprosiš za RM/SI 3 v Severni Makedoniji."
+              }
+            },
+            {
+              "slug": "medzz-mk-medical-certificate",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ako podnosiš ПП1. Obrazac za žene navodi i izabranog ginekologa.",
+                "en": "If you submit ПП1. For women, the form also lists the chosen gynaecologist.",
+                "sl": "Če oddajaš ПП1. Obrazec za ženske navaja tudi izbranega ginekologa."
+              }
+            },
+            {
+              "slug": "medzz-mk-commission-opinion",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ako područna služba traži da lično dostaviš mišljenje komisije uz ПП1.",
+                "en": "If the regional office asks you to submit the commission’s opinion yourself with ПП1.",
+                "sl": "Če območna služba zahteva, da mnenje komisije sam predložiš skupaj z vlogo ПП1."
+              }
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Srbija — šta nosiš u RFZO?",
+                "markdown": "- Pripremi važeću karticu zdravstvenog osiguranja.\n- Uzmi potvrdu o upisanom semestru ili školskoj godini.\n- Zatraži nalaz i mišljenje izabranog lekara.",
+                "type": "actions",
+                "items": [
+                  "Pripremi važeću karticu zdravstvenog osiguranja.",
+                  "Uzmi potvrdu o upisanom semestru ili školskoj godini.",
+                  "Zatraži nalaz i mišljenje izabranog lekara."
+                ]
+              },
+              {
+                "title": "Srbija — ko popunjava lekarski nalaz?",
+                "markdown": "- „Здравствена установа“ je naziv ustanove.\n- „Осигурано лице“ i „Јединствени матични број грађана (ЈМБГ)“ označavaju pacijenta i njegov JMBG.\n- Lekar upisuje podatke o bolestima u polje „Акутне или хроничне болести у акутној фази у последњих 12 месеци“.\n- Lekar popunjava i „Налаз о здравственом стању“, upisuje datum i potpisuje nalaz.\n- Na listi država upiši Sloveniju.",
+                "type": "actions",
+                "items": [
+                  "„Здравствена установа“ je naziv ustanove.",
+                  "„Осигурано лице“ i „Јединствени матични број грађана (ЈМБГ)“ označavaju pacijenta i njegov JMBG.",
+                  "Lekar upisuje podatke o bolestima u polje „Акутне или хроничне болести у акутној фази у последњих 12 месеци“.",
+                  "Lekar popunjava i „Налаз о здравственом стању“, upisuje datum i potpisuje nalaz.",
+                  "Na listi država upiši Sloveniju."
+                ]
+              },
+              {
+                "title": "Srbija — kada ideš kod stomatologa?",
+                "markdown": "- Ako imaš pravo na izabranog stomatologa, zamoli ga da popuni svoj deo istog obrasca.\n- Stomatolog upisuje „Здравствена установа“ i „Налаз о стању зуба“, pa upisuje datum i potpis.\n- RFZO to pravo navodi za studente do kraja propisanog školovanja, najkasnije do navršene 26. godine.",
+                "type": "actions",
+                "items": [
+                  "Ako imaš pravo na izabranog stomatologa, zamoli ga da popuni svoj deo istog obrasca.",
+                  "Stomatolog upisuje „Здравствена установа“ i „Налаз о стању зуба“, pa upisuje datum i potpis.",
+                  "RFZO to pravo navodi za studente do kraja propisanog školovanja, najkasnije do navršene 26. godine."
+                ]
+              },
+              {
+                "title": "BiH — koji fond zoveš?",
+                "markdown": "- U Federaciji BiH javi se svom kantonalnom zavodu.\n- U Republici Srpskoj pozovi svoju poslovnicu FZO RS.\n- U Brčko distriktu pozovi FZO Brčko.\n- Pitaj fond za priloge i rok važenja BIH/SI 3 za studiranje. Kontakti su među izvorima.",
+                "type": "location",
+                "items": [
+                  "U Federaciji BiH javi se svom kantonalnom zavodu.",
+                  "U Republici Srpskoj pozovi svoju poslovnicu FZO RS.",
+                  "U Brčko distriktu pozovi FZO Brčko.",
+                  "Pitaj fond za priloge i rok važenja BIH/SI 3 za studiranje. Kontakti su među izvorima."
+                ]
+              },
+              {
+                "title": "BiH — šta traže HNŽ/K i Tuzlanski kanton?",
+                "markdown": "- Oba zavoda traže zahtev, potvrdu o redovnom studiranju i ocenu zdravstvenog stanja.\n- Za HNŽ/K ocenu izdaje izabrani lekar. Pri predaji sme biti stara najviše sedam dana.\n- Tuzlanski kanton traži ocenu ne stariju od 15 dana.\n- Za razmenu oba zavoda traže dokaz o upućivanju sa periodom razmene.",
+                "type": "actions",
+                "items": [
+                  "Oba zavoda traže zahtev, potvrdu o redovnom studiranju i ocenu zdravstvenog stanja.",
+                  "Za HNŽ/K ocenu izdaje izabrani lekar. Pri predaji sme biti stara najviše sedam dana.",
+                  "Tuzlanski kanton traži ocenu ne stariju od 15 dana.",
+                  "Za razmenu oba zavoda traže dokaz o upućivanju sa periodom razmene."
+                ]
+              },
+              {
+                "title": "BiH — kako popunjavaš zahtev HNŽ/K?",
+                "markdown": "- Upiši ime, telefon i mejl.\n- Navedi Sloveniju i datume od–do.\n- Ako podnosiš za sebe, upiši ime i JMBG u „osobno za sebe“.\n- Ako podnosiš za člana porodice, upiši njegove podatke i srodstvo u tabelu.\n- Obeleži priloge. Upiši mesto i datum i potpiši.",
+                "type": "actions",
+                "items": [
+                  "Upiši ime, telefon i mejl.",
+                  "Navedi Sloveniju i datume od–do.",
+                  "Ako podnosiš za sebe, upiši ime i JMBG u „osobno za sebe“.",
+                  "Ako podnosiš za člana porodice, upiši njegove podatke i srodstvo u tabelu.",
+                  "Obeleži priloge. Upiši mesto i datum i potpiši."
+                ]
+              },
+              {
+                "title": "Crna Gora — šta nosiš u FZO?",
+                "markdown": "- Uzmi aktuelni zahtev u svojoj područnoj jedinici i popuni ga.\n- Pripremi potvrdu o upisanoj školskoj ili studijskoj godini.\n- Zatraži potvrdu izabranog lekara da nisi imao akutne bolesti ili hronične bolesti u akutnoj fazi u prethodnih 12 meseci.\n- Pozovi svoju filijalu i proveri važenje MNE/SI 03 za tvoj period studija. Broj je među izvorima.",
+                "type": "actions",
+                "items": [
+                  "Uzmi aktuelni zahtev u svojoj područnoj jedinici i popuni ga.",
+                  "Pripremi potvrdu o upisanoj školskoj ili studijskoj godini.",
+                  "Zatraži potvrdu izabranog lekara da nisi imao akutne bolesti ili hronične bolesti u akutnoj fazi u prethodnih 12 meseci.",
+                  "Pozovi svoju filijalu i proveri važenje MNE/SI 03 za tvoj period studija. Broj je među izvorima."
+                ]
+              },
+              {
+                "title": "Severna Makedonija — šta prilažeš uz ПП1?",
+                "markdown": "- Predaj ПП1 područnoj službi kod koje si prijavljen.\n- Zatraži potvrdu izabranog lekara. Obrazac za žene navodi i izabranog ginekologa.\n- Priloži original potvrde o upisu na semestar ili školsku godinu.\n- Pitaj kako se pribavlja nalaz, ocena i mišljenje komisije.\n- Za osigurane izvan Skoplja fond nalaz komisije pribavlja službenim putem, prema napomeni na obrascu.\n- Pitaj područnu službu koliko traje izdavanje i koliko važi obrazac za tvoj period studija.",
+                "type": "actions",
+                "items": [
+                  "Predaj ПП1 područnoj službi kod koje si prijavljen.",
+                  "Zatraži potvrdu izabranog lekara. Obrazac za žene navodi i izabranog ginekologa.",
+                  "Priloži original potvrde o upisu na semestar ili školsku godinu.",
+                  "Pitaj kako se pribavlja nalaz, ocena i mišljenje komisije.",
+                  "Za osigurane izvan Skoplja fond nalaz komisije pribavlja službenim putem, prema napomeni na obrascu.",
+                  "Pitaj područnu službu koliko traje izdavanje i koliko važi obrazac za tvoj period studija."
+                ]
+              },
+              {
+                "title": "Severna Makedonija — kako popunjavaš ПП1?",
+                "markdown": "- Na vrhu upiši ime osiguranika i ime člana porodice ako podnosiš za njega.\n- Upiši mesto, ulicu, kućni broj i telefon.\n- U „Број на здравствена легитимација“ upiši broj zdravstvene knjižice.\n- U „ЕМБГ“ ili „Единствен здравствен број“ upiši odgovarajući broj nosioca osiguranja.\n- Broj člana porodice upiši u njegovo polje ako podnosiš za njega.\n- U „Работен во/осигурен преку“ upiši poslodavca ili preko koga si osiguran.\n- Upiši područnu službu, Sloveniju, svrhu studiranja i datume od–do.\n- Zaokruži priloge. Upiši mesto i datum i potpiši zahtev.",
+                "type": "actions",
+                "items": [
+                  "Na vrhu upiši ime osiguranika i ime člana porodice ako podnosiš za njega.",
+                  "Upiši mesto, ulicu, kućni broj i telefon.",
+                  "U „Број на здравствена легитимација“ upiši broj zdravstvene knjižice.",
+                  "U „ЕМБГ“ ili „Единствен здравствен број“ upiši odgovarajući broj nosioca osiguranja.",
+                  "Broj člana porodice upiši u njegovo polje ako podnosiš za njega.",
+                  "U „Работен во/осигурен преку“ upiši poslodavca ili preko koga si osiguran.",
+                  "Upiši područnu službu, Sloveniju, svrhu studiranja i datume od–do.",
+                  "Zaokruži priloge. Upiši mesto i datum i potpiši zahtev."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "Serbia — what do you bring to RFZO?",
+                "markdown": "- Have your valid health insurance card ready.\n- Get proof of enrolment for your semester or academic year.\n- Request a report and opinion from your chosen doctor.",
+                "type": "actions",
+                "items": [
+                  "Have your valid health insurance card ready.",
+                  "Get proof of enrolment for your semester or academic year.",
+                  "Request a report and opinion from your chosen doctor."
+                ]
+              },
+              {
+                "title": "Serbia — who completes the medical report?",
+                "markdown": "- “Здравствена установа” gives the healthcare institution’s name.\n- “Осигурано лице” and “Јединствени матични број грађана (ЈМБГ)” identify the patient and their JMBG.\n- The doctor records illnesses in “Акутне или хроничне болести у акутној фази у последњих 12 месеци”.\n- The doctor also fills in “Налаз о здравственом стању”, then dates and signs the report.\n- Enter Slovenia on the list of countries.",
+                "type": "actions",
+                "items": [
+                  "“Здравствена установа” gives the healthcare institution’s name.",
+                  "“Осигурано лице” and “Јединствени матични број грађана (ЈМБГ)” identify the patient and their JMBG.",
+                  "The doctor records illnesses in “Акутне или хроничне болести у акутној фази у последњих 12 месеци”.",
+                  "The doctor also fills in “Налаз о здравственом стању”, then dates and signs the report.",
+                  "Enter Slovenia on the list of countries."
+                ]
+              },
+              {
+                "title": "Serbia — when do you need a dentist’s report?",
+                "markdown": "- If you are entitled to a chosen dentist, ask them to complete their section of the same form.\n- The dentist completes “Здравствена установа” and “Налаз о стању зуба”, then dates and signs the report.\n- RFZO lists this entitlement for students until the end of their course, up to their 26th birthday.",
+                "type": "actions",
+                "items": [
+                  "If you are entitled to a chosen dentist, ask them to complete their section of the same form.",
+                  "The dentist completes “Здравствена установа” and “Налаз о стању зуба”, then dates and signs the report.",
+                  "RFZO lists this entitlement for students until the end of their course, up to their 26th birthday."
+                ]
+              },
+              {
+                "title": "Bosnia and Herzegovina — which fund should you call?",
+                "markdown": "- In the Federation of Bosnia and Herzegovina, contact your cantonal institute.\n- In Republika Srpska, call your FZO RS branch.\n- In Brčko District, call FZO Brčko.\n- Ask your fund what to bring and how long BIH/SI 3 is valid for study. Contacts are in the sources.",
+                "type": "location",
+                "items": [
+                  "In the Federation of Bosnia and Herzegovina, contact your cantonal institute.",
+                  "In Republika Srpska, call your FZO RS branch.",
+                  "In Brčko District, call FZO Brčko.",
+                  "Ask your fund what to bring and how long BIH/SI 3 is valid for study. Contacts are in the sources."
+                ]
+              },
+              {
+                "title": "Bosnia and Herzegovina — what do HNŽ/K and Tuzla Canton require?",
+                "markdown": "- Both funds require an application, proof of regular study and a health assessment.\n- For HNŽ/K, your chosen doctor issues the assessment. It must be no more than seven days old when you apply.\n- Tuzla Canton requires an assessment no more than 15 days old.\n- For exchanges, both funds require evidence of the placement with the exchange dates.",
+                "type": "actions",
+                "items": [
+                  "Both funds require an application, proof of regular study and a health assessment.",
+                  "For HNŽ/K, your chosen doctor issues the assessment. It must be no more than seven days old when you apply.",
+                  "Tuzla Canton requires an assessment no more than 15 days old.",
+                  "For exchanges, both funds require evidence of the placement with the exchange dates."
+                ]
+              },
+              {
+                "title": "Bosnia and Herzegovina — how do you fill in the HNŽ/K application?",
+                "markdown": "- Enter your name, phone number and email address.\n- Enter Slovenia and the start and end dates.\n- If you are applying for yourself, enter your name and JMBG under “osobno za sebe”.\n- If you are applying for a family member, enter their details and relationship in the table.\n- Tick the documents enclosed. Enter the place and date, then sign.",
+                "type": "actions",
+                "items": [
+                  "Enter your name, phone number and email address.",
+                  "Enter Slovenia and the start and end dates.",
+                  "If you are applying for yourself, enter your name and JMBG under “osobno za sebe”.",
+                  "If you are applying for a family member, enter their details and relationship in the table.",
+                  "Tick the documents enclosed. Enter the place and date, then sign."
+                ]
+              },
+              {
+                "title": "Montenegro — what do you bring to FZO?",
+                "markdown": "- Get the current application from your regional branch and fill it in.\n- Have proof of enrolment for your current school or academic year ready.\n- Ask your chosen doctor to confirm no acute illness or chronic illness in an acute phase in the past 12 months.\n- Call your branch to check how long MNE/SI 03 covers your studies. The number is in the sources.",
+                "type": "actions",
+                "items": [
+                  "Get the current application from your regional branch and fill it in.",
+                  "Have proof of enrolment for your current school or academic year ready.",
+                  "Ask your chosen doctor to confirm no acute illness or chronic illness in an acute phase in the past 12 months.",
+                  "Call your branch to check how long MNE/SI 03 covers your studies. The number is in the sources."
+                ]
+              },
+              {
+                "title": "North Macedonia — what goes with ПП1?",
+                "markdown": "- Submit ПП1 to the regional office where you are registered.\n- Ask your chosen doctor for a medical certificate. The form also lists a chosen gynaecologist for women.\n- Attach the original certificate of enrolment for the semester or academic year.\n- Ask how to obtain the commission’s findings, assessment and opinion.\n- The form says the fund obtains the commission’s report for people insured outside Skopje.\n- Ask your regional office how long it takes to issue the form and how long it covers your studies.",
+                "type": "actions",
+                "items": [
+                  "Submit ПП1 to the regional office where you are registered.",
+                  "Ask your chosen doctor for a medical certificate. The form also lists a chosen gynaecologist for women.",
+                  "Attach the original certificate of enrolment for the semester or academic year.",
+                  "Ask how to obtain the commission’s findings, assessment and opinion.",
+                  "The form says the fund obtains the commission’s report for people insured outside Skopje.",
+                  "Ask your regional office how long it takes to issue the form and how long it covers your studies."
+                ]
+              },
+              {
+                "title": "North Macedonia — how do you fill in ПП1?",
+                "markdown": "- At the top, enter the insured person’s name and the family member’s name if applying for them.\n- Enter the town, street, house number and phone number.\n- In “Број на здравствена легитимација”, enter the health insurance card number.\n- In “ЕМБГ” or “Единствен здравствен број”, enter the insurance holder’s applicable number.\n- Enter the family member’s number in their field if you are applying on their behalf.\n- In “Работен во/осигурен преку”, enter your employer or the organisation through which you are insured.\n- Enter your regional office, Slovenia, study as your reason for travel, and the start and end dates.\n- Circle the attachments. Enter the place and date, then sign the application.",
+                "type": "actions",
+                "items": [
+                  "At the top, enter the insured person’s name and the family member’s name if applying for them.",
+                  "Enter the town, street, house number and phone number.",
+                  "In “Број на здравствена легитимација”, enter the health insurance card number.",
+                  "In “ЕМБГ” or “Единствен здравствен број”, enter the insurance holder’s applicable number.",
+                  "Enter the family member’s number in their field if you are applying on their behalf.",
+                  "In “Работен во/осигурен преку”, enter your employer or the organisation through which you are insured.",
+                  "Enter your regional office, Slovenia, study as your reason for travel, and the start and end dates.",
+                  "Circle the attachments. Enter the place and date, then sign the application."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Srbija — kaj prineseš na RFZO?",
+                "markdown": "- Pripravi veljavno kartico zdravstvenega zavarovanja.\n- Pridobi potrdilo o vpisu v semester ali študijsko leto.\n- Zaprosi za izvid in mnenje izbranega zdravnika.",
+                "type": "actions",
+                "items": [
+                  "Pripravi veljavno kartico zdravstvenega zavarovanja.",
+                  "Pridobi potrdilo o vpisu v semester ali študijsko leto.",
+                  "Zaprosi za izvid in mnenje izbranega zdravnika."
+                ]
+              },
+              {
+                "title": "Srbija — kdo izpolni zdravniški izvid?",
+                "markdown": "- »Здравствена установа« je naziv ustanove.\n- »Осигурано лице« in »Јединствени матични број грађана (ЈМБГ)« označujeta pacienta in njegov JMBG.\n- Zdravnik vpiše bolezni v »Акутне или хроничне болести у акутној фази у последњих 12 месеци«.\n- Zdravnik izpolni še »Налаз о здравственом стању«, vpiše datum in podpiše izvid.\n- Na seznam držav vpiši Slovenijo.",
+                "type": "actions",
+                "items": [
+                  "»Здравствена установа« je naziv ustanove.",
+                  "»Осигурано лице« in »Јединствени матични број грађана (ЈМБГ)« označujeta pacienta in njegov JMBG.",
+                  "Zdravnik vpiše bolezni v »Акутне или хроничне болести у акутној фази у последњих 12 месеци«.",
+                  "Zdravnik izpolni še »Налаз о здравственом стању«, vpiše datum in podpiše izvid.",
+                  "Na seznam držav vpiši Slovenijo."
+                ]
+              },
+              {
+                "title": "Srbija — kdaj potrebuješ zobozdravnika?",
+                "markdown": "- Če imaš pravico do izbranega zobozdravnika, ga prosi, da izpolni svoj del istega obrazca.\n- Zobozdravnik izpolni »Здравствена установа« in »Налаз о стању зуба« ter vpiše datum in se podpiše.\n- RFZO to pravico navaja za študente do konca predpisanega študija, najdlje do dopolnjenega 26. leta.",
+                "type": "actions",
+                "items": [
+                  "Če imaš pravico do izbranega zobozdravnika, ga prosi, da izpolni svoj del istega obrazca.",
+                  "Zobozdravnik izpolni »Здравствена установа« in »Налаз о стању зуба« ter vpiše datum in se podpiše.",
+                  "RFZO to pravico navaja za študente do konca predpisanega študija, najdlje do dopolnjenega 26. leta."
+                ]
+              },
+              {
+                "title": "BiH — kateri zavod pokličeš?",
+                "markdown": "- V Federaciji BiH se obrni na svoj kantonalni zavod.\n- V Republiki Srbski pokliči svojo enoto FZO RS.\n- V okrožju Brčko pokliči FZO Brčko.\n- Vprašaj zavod za priloge in veljavnost BIH/SI 3 za študij. Stiki so med viri.",
+                "type": "location",
+                "items": [
+                  "V Federaciji BiH se obrni na svoj kantonalni zavod.",
+                  "V Republiki Srbski pokliči svojo enoto FZO RS.",
+                  "V okrožju Brčko pokliči FZO Brčko.",
+                  "Vprašaj zavod za priloge in veljavnost BIH/SI 3 za študij. Stiki so med viri."
+                ]
+              },
+              {
+                "title": "BiH — kaj zahtevata HNŽ/K in Tuzlanski kanton?",
+                "markdown": "- Oba zavoda zahtevata vlogo, potrdilo o rednem študiju in oceno zdravstvenega stanja.\n- Za HNŽ/K oceno izda izbrani zdravnik. Ob oddaji je lahko stara največ sedem dni.\n- Tuzlanski kanton zahteva oceno, ki ni starejša od 15 dni.\n- Za izmenjavo oba zavoda zahtevata dokazilo o napotitvi z obdobjem izmenjave.",
+                "type": "actions",
+                "items": [
+                  "Oba zavoda zahtevata vlogo, potrdilo o rednem študiju in oceno zdravstvenega stanja.",
+                  "Za HNŽ/K oceno izda izbrani zdravnik. Ob oddaji je lahko stara največ sedem dni.",
+                  "Tuzlanski kanton zahteva oceno, ki ni starejša od 15 dni.",
+                  "Za izmenjavo oba zavoda zahtevata dokazilo o napotitvi z obdobjem izmenjave."
+                ]
+              },
+              {
+                "title": "BiH — kako izpolniš vlogo HNŽ/K?",
+                "markdown": "- Vpiši ime, telefonsko številko in e-poštni naslov.\n- Navedi Slovenijo ter datuma začetka in konca.\n- Če vlagaš zase, v »osobno za sebe« vpiši ime in JMBG.\n- Če vlagaš za družinskega člana, vpiši njegove podatke in sorodstvo v tabelo.\n- Označi priloge. Vpiši kraj in datum ter se podpiši.",
+                "type": "actions",
+                "items": [
+                  "Vpiši ime, telefonsko številko in e-poštni naslov.",
+                  "Navedi Slovenijo ter datuma začetka in konca.",
+                  "Če vlagaš zase, v »osobno za sebe« vpiši ime in JMBG.",
+                  "Če vlagaš za družinskega člana, vpiši njegove podatke in sorodstvo v tabelo.",
+                  "Označi priloge. Vpiši kraj in datum ter se podpiši."
+                ]
+              },
+              {
+                "title": "Črna gora — kaj prineseš na FZO?",
+                "markdown": "- V svoji območni enoti vzemi veljavni obrazec vloge in ga izpolni.\n- Pripravi potrdilo o vpisu v šolsko ali študijsko leto.\n- Prosi izbranega zdravnika za potrdilo, da v zadnjih 12 mesecih nisi imel akutnih bolezni ali kroničnih bolezni v akutni fazi.\n- Pri svoji enoti preveri veljavnost MNE/SI 03 za svoje obdobje študija. Številka je med viri.",
+                "type": "actions",
+                "items": [
+                  "V svoji območni enoti vzemi veljavni obrazec vloge in ga izpolni.",
+                  "Pripravi potrdilo o vpisu v šolsko ali študijsko leto.",
+                  "Prosi izbranega zdravnika za potrdilo, da v zadnjih 12 mesecih nisi imel akutnih bolezni ali kroničnih bolezni v akutni fazi.",
+                  "Pri svoji enoti preveri veljavnost MNE/SI 03 za svoje obdobje študija. Številka je med viri."
+                ]
+              },
+              {
+                "title": "Severna Makedonija — kaj priložiš vlogi ПП1?",
+                "markdown": "- Oddaj ПП1 območni službi, pri kateri si prijavljen.\n- Zaprosi za potrdilo izbranega zdravnika. Obrazec za ženske navaja tudi izbranega ginekologa.\n- Priloži izvirnik potrdila o vpisu v semester ali študijsko leto.\n- Vprašaj, kako pridobiš izvid, oceno in mnenje komisije.\n- Po opombi na obrazcu zavod za zavarovance zunaj Skopja izvid komisije pridobi po uradni dolžnosti.\n- Pri območni službi preveri rok izdaje in veljavnost obrazca za svoje obdobje študija.",
+                "type": "actions",
+                "items": [
+                  "Oddaj ПП1 območni službi, pri kateri si prijavljen.",
+                  "Zaprosi za potrdilo izbranega zdravnika. Obrazec za ženske navaja tudi izbranega ginekologa.",
+                  "Priloži izvirnik potrdila o vpisu v semester ali študijsko leto.",
+                  "Vprašaj, kako pridobiš izvid, oceno in mnenje komisije.",
+                  "Po opombi na obrazcu zavod za zavarovance zunaj Skopja izvid komisije pridobi po uradni dolžnosti.",
+                  "Pri območni službi preveri rok izdaje in veljavnost obrazca za svoje obdobje študija."
+                ]
+              },
+              {
+                "title": "Severna Makedonija — kako izpolniš ПП1?",
+                "markdown": "- Na vrh vpiši ime zavarovanca in ime družinskega člana, če vlagaš zanj.\n- Vpiši kraj, ulico, hišno številko in telefon.\n- V »Број на здравствена легитимација« vpiši številko zdravstvene izkaznice.\n- V »ЕМБГ« ali »Единствен здравствен број« vpiši ustrezno številko nosilca zavarovanja.\n- Številko družinskega člana vpiši v njegovo polje, če vlagaš zanj.\n- V »Работен во/осигурен преку« vpiši delodajalca ali subjekt, prek katerega si zavarovan.\n- Vpiši območno službo, Slovenijo, namen študija ter datuma začetka in konca.\n- Obkroži priloge. Vpiši kraj in datum ter podpiši vlogo.",
+                "type": "actions",
+                "items": [
+                  "Na vrh vpiši ime zavarovanca in ime družinskega člana, če vlagaš zanj.",
+                  "Vpiši kraj, ulico, hišno številko in telefon.",
+                  "V »Број на здравствена легитимација« vpiši številko zdravstvene izkaznice.",
+                  "V »ЕМБГ« ali »Единствен здравствен број« vpiši ustrezno številko nosilca zavarovanja.",
+                  "Številko družinskega člana vpiši v njegovo polje, če vlagaš zanj.",
+                  "V »Работен во/осигурен преку« vpiši delodajalca ali subjekt, prek katerega si zavarovan.",
+                  "Vpiši območno službo, Slovenijo, namen študija ter datuma začetka in konca.",
+                  "Obkroži priloge. Vpiši kraj in datum ter podpiši vlogo."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## Serbia — what do you bring to RFZO?\n\n- Have your valid health insurance card ready.\n- Get proof of enrolment for your semester or academic year.\n- Request a report and opinion from your chosen doctor.\n\n## Serbia — who completes the medical report?\n\n- “Здравствена установа” gives the healthcare institution’s name.\n- “Осигурано лице” and “Јединствени матични број грађана (ЈМБГ)” identify the patient and their JMBG.\n- The doctor records illnesses in “Акутне или хроничне болести у акутној фази у последњих 12 месеци”.\n- The doctor also fills in “Налаз о здравственом стању”, then dates and signs the report.\n- Enter Slovenia on the list of countries.\n\n## Serbia — when do you need a dentist’s report?\n\n- If you are entitled to a chosen dentist, ask them to complete their section of the same form.\n- The dentist completes “Здравствена установа” and “Налаз о стању зуба”, then dates and signs the report.\n- RFZO lists this entitlement for students until the end of their course, up to their 26th birthday.\n\n## Bosnia and Herzegovina — which fund should you call?\n\n- In the Federation of Bosnia and Herzegovina, contact your cantonal institute.\n- In Republika Srpska, call your FZO RS branch.\n- In Brčko District, call FZO Brčko.\n- Ask your fund what to bring and how long BIH/SI 3 is valid for study. Contacts are in the sources.\n\n## Bosnia and Herzegovina — what do HNŽ/K and Tuzla Canton require?\n\n- Both funds require an application, proof of regular study and a health assessment.\n- For HNŽ/K, your chosen doctor issues the assessment. It must be no more than seven days old when you apply.\n- Tuzla Canton requires an assessment no more than 15 days old.\n- For exchanges, both funds require evidence of the placement with the exchange dates.\n\n## Bosnia and Herzegovina — how do you fill in the HNŽ/K application?\n\n- Enter your name, phone number and email address.\n- Enter Slovenia and the start and end dates.\n- If you are applying for yourself, enter your name and JMBG under “osobno za sebe”.\n- If you are applying for a family member, enter their details and relationship in the table.\n- Tick the documents enclosed. Enter the place and date, then sign.\n\n## Montenegro — what do you bring to FZO?\n\n- Get the current application from your regional branch and fill it in.\n- Have proof of enrolment for your current school or academic year ready.\n- Ask your chosen doctor to confirm no acute illness or chronic illness in an acute phase in the past 12 months.\n- Call your branch to check how long MNE/SI 03 covers your studies. The number is in the sources.\n\n## North Macedonia — what goes with ПП1?\n\n- Submit ПП1 to the regional office where you are registered.\n- Ask your chosen doctor for a medical certificate. The form also lists a chosen gynaecologist for women.\n- Attach the original certificate of enrolment for the semester or academic year.\n- Ask how to obtain the commission’s findings, assessment and opinion.\n- The form says the fund obtains the commission’s report for people insured outside Skopje.\n- Ask your regional office how long it takes to issue the form and how long it covers your studies.\n\n## North Macedonia — how do you fill in ПП1?\n\n- At the top, enter the insured person’s name and the family member’s name if applying for them.\n- Enter the town, street, house number and phone number.\n- In “Број на здравствена легитимација”, enter the health insurance card number.\n- In “ЕМБГ” or “Единствен здравствен број”, enter the insurance holder’s applicable number.\n- Enter the family member’s number in their field if you are applying on their behalf.\n- In “Работен во/осигурен преку”, enter your employer or the organisation through which you are insured.\n- Enter your regional office, Slovenia, study as your reason for travel, and the start and end dates.\n- Circle the attachments. Enter the place and date, then sign the application.",
+        "sl": "## Srbija — kaj prineseš na RFZO?\n\n- Pripravi veljavno kartico zdravstvenega zavarovanja.\n- Pridobi potrdilo o vpisu v semester ali študijsko leto.\n- Zaprosi za izvid in mnenje izbranega zdravnika.\n\n## Srbija — kdo izpolni zdravniški izvid?\n\n- »Здравствена установа« je naziv ustanove.\n- »Осигурано лице« in »Јединствени матични број грађана (ЈМБГ)« označujeta pacienta in njegov JMBG.\n- Zdravnik vpiše bolezni v »Акутне или хроничне болести у акутној фази у последњих 12 месеци«.\n- Zdravnik izpolni še »Налаз о здравственом стању«, vpiše datum in podpiše izvid.\n- Na seznam držav vpiši Slovenijo.\n\n## Srbija — kdaj potrebuješ zobozdravnika?\n\n- Če imaš pravico do izbranega zobozdravnika, ga prosi, da izpolni svoj del istega obrazca.\n- Zobozdravnik izpolni »Здравствена установа« in »Налаз о стању зуба« ter vpiše datum in se podpiše.\n- RFZO to pravico navaja za študente do konca predpisanega študija, najdlje do dopolnjenega 26. leta.\n\n## BiH — kateri zavod pokličeš?\n\n- V Federaciji BiH se obrni na svoj kantonalni zavod.\n- V Republiki Srbski pokliči svojo enoto FZO RS.\n- V okrožju Brčko pokliči FZO Brčko.\n- Vprašaj zavod za priloge in veljavnost BIH/SI 3 za študij. Stiki so med viri.\n\n## BiH — kaj zahtevata HNŽ/K in Tuzlanski kanton?\n\n- Oba zavoda zahtevata vlogo, potrdilo o rednem študiju in oceno zdravstvenega stanja.\n- Za HNŽ/K oceno izda izbrani zdravnik. Ob oddaji je lahko stara največ sedem dni.\n- Tuzlanski kanton zahteva oceno, ki ni starejša od 15 dni.\n- Za izmenjavo oba zavoda zahtevata dokazilo o napotitvi z obdobjem izmenjave.\n\n## BiH — kako izpolniš vlogo HNŽ/K?\n\n- Vpiši ime, telefonsko številko in e-poštni naslov.\n- Navedi Slovenijo ter datuma začetka in konca.\n- Če vlagaš zase, v »osobno za sebe« vpiši ime in JMBG.\n- Če vlagaš za družinskega člana, vpiši njegove podatke in sorodstvo v tabelo.\n- Označi priloge. Vpiši kraj in datum ter se podpiši.\n\n## Črna gora — kaj prineseš na FZO?\n\n- V svoji območni enoti vzemi veljavni obrazec vloge in ga izpolni.\n- Pripravi potrdilo o vpisu v šolsko ali študijsko leto.\n- Prosi izbranega zdravnika za potrdilo, da v zadnjih 12 mesecih nisi imel akutnih bolezni ali kroničnih bolezni v akutni fazi.\n- Pri svoji enoti preveri veljavnost MNE/SI 03 za svoje obdobje študija. Številka je med viri.\n\n## Severna Makedonija — kaj priložiš vlogi ПП1?\n\n- Oddaj ПП1 območni službi, pri kateri si prijavljen.\n- Zaprosi za potrdilo izbranega zdravnika. Obrazec za ženske navaja tudi izbranega ginekologa.\n- Priloži izvirnik potrdila o vpisu v semester ali študijsko leto.\n- Vprašaj, kako pridobiš izvid, oceno in mnenje komisije.\n- Po opombi na obrazcu zavod za zavarovance zunaj Skopja izvid komisije pridobi po uradni dolžnosti.\n- Pri območni službi preveri rok izdaje in veljavnost obrazca za svoje obdobje študija.\n\n## Severna Makedonija — kako izpolniš ПП1?\n\n- Na vrh vpiši ime zavarovanca in ime družinskega člana, če vlagaš zanj.\n- Vpiši kraj, ulico, hišno številko in telefon.\n- V »Број на здравствена легитимација« vpiši številko zdravstvene izkaznice.\n- V »ЕМБГ« ali »Единствен здравствен број« vpiši ustrezno številko nosilca zavarovanja.\n- Številko družinskega člana vpiši v njegovo polje, če vlagaš zanj.\n- V »Работен во/осигурен преку« vpiši delodajalca ali subjekt, prek katerega si zavarovan.\n- Vpiši območno službo, Slovenijo, namen študija ter datuma začetka in konca.\n- Obkroži priloge. Vpiši kraj in datum ter podpiši vlogo."
+      },
+      "ciljna_skupina": "NON_EU"
+    },
+    {
+      "id": "e028952d-ffa5-52b8-bc8e-bccc1d720bf6",
+      "vrstni_red": 3,
+      "naziv": {
+        "sr": "Preuzmi dvojezični obrazac",
+        "en": "Collect the bilingual form",
+        "sl": "Prevzemi dvojezični obrazec"
+      },
+      "opis": {
+        "sr": "## Gde podnosiš zahtev?\n\n- Predaj dokumenta svojoj filijali pre odlaska u Sloveniju.\n- Reci da ideš u Sloveniju na studije.\n- Navedi period sa potvrde o upisu.\n\n## Šta možeš da kažeš na šalteru RFZO-a?\n\n- „Dobar dan, studiram u Sloveniji. Potreban mi je obrazac SRB/SI 03 za ZZZS.“\n- „Za koji period možete da mi izdate obrazac?“\n- Ako si osiguran u drugoj državi, navedi oznaku svog obrasca.\n\n## Šta proveravaš pri preuzimanju?\n\n- Na izdatom obrascu proveri ime, prezime, državu i datume važenja.\n- Ako nešto nedostaje ili je upisano pogrešno, traži ispravku pre predaje ZZZS-u.",
+        "_meta": {
+          "slug": "collect-bilateral-form",
+          "summary": {
+            "sr": "Podnesi zahtev svom fondu i proveri podatke i rok na izdatom obrascu.",
+            "en": "Apply to your home insurance fund and check the details and validity dates on the issued form.",
+            "sl": "Oddaj vlogo svojemu nosilcu zavarovanja in preveri podatke ter veljavnost na izdanem obrazcu."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "ZZZS – Studying in Slovenia",
+              "url": "https://www.zzzs.si/en/accessing-healthcare-in-slovenia/studying-in-slovenia/"
+            },
+            {
+              "title": "RFZO – Zdravstvena zaštita u inostranstvu",
+              "url": "https://www.rfzo.rs/index.php?Itemid=34&id=120&option=com_content&view=article"
+            },
+            {
+              "title": "RFZO – Kontakt",
+              "url": "https://rfzo.rs/kontakt"
+            },
+            {
+              "title": "ZZO HNŽ/K – Redovito školovanje i studentska razmjena",
+              "url": "https://www.zzo.ba/index.php/bs/novost/redovito-skolovanje-i-studentska-razmjena-u-inozemstvu-kako-ostvariti-pravo-na-hitnu-zdravstvenu-zastitu"
+            },
+            {
+              "title": "ZZO TK – INO osiguranje",
+              "url": "https://zzotk.ba/inoosiguranje/"
+            },
+            {
+              "title": "FZO Crne Gore – Osiguranici i osigurana lica",
+              "url": "https://fzocg.me/osiguranici-i-osigurana-lica-fonda/"
+            },
+            {
+              "title": "FZO Severne Makedonije – Obrasci",
+              "url": "https://fzo.org.mk/osigurenici/obrasci"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Gde podnosiš zahtev?",
+                "markdown": "- Predaj dokumenta svojoj filijali pre odlaska u Sloveniju.\n- Reci da ideš u Sloveniju na studije.\n- Navedi period sa potvrde o upisu.",
+                "type": "location",
+                "items": [
+                  "Predaj dokumenta svojoj filijali pre odlaska u Sloveniju.",
+                  "Reci da ideš u Sloveniju na studije.",
+                  "Navedi period sa potvrde o upisu."
+                ]
+              },
+              {
+                "title": "Šta možeš da kažeš na šalteru RFZO-a?",
+                "markdown": "- „Dobar dan, studiram u Sloveniji. Potreban mi je obrazac SRB/SI 03 za ZZZS.“\n- „Za koji period možete da mi izdate obrazac?“\n- Ako si osiguran u drugoj državi, navedi oznaku svog obrasca.",
+                "type": "actions",
+                "items": [
+                  "„Dobar dan, studiram u Sloveniji. Potreban mi je obrazac SRB/SI 03 za ZZZS.“",
+                  "„Za koji period možete da mi izdate obrazac?“",
+                  "Ako si osiguran u drugoj državi, navedi oznaku svog obrasca."
+                ]
+              },
+              {
+                "title": "Šta proveravaš pri preuzimanju?",
+                "markdown": "- Na izdatom obrascu proveri ime, prezime, državu i datume važenja.\n- Ako nešto nedostaje ili je upisano pogrešno, traži ispravku pre predaje ZZZS-u.",
+                "type": "result",
+                "items": [
+                  "Na izdatom obrascu proveri ime, prezime, državu i datume važenja.",
+                  "Ako nešto nedostaje ili je upisano pogrešno, traži ispravku pre predaje ZZZS-u."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "Where do you apply?",
+                "markdown": "- Submit your documents to your local branch before travelling to Slovenia.\n- Say that you are going to Slovenia to study.\n- Give the dates on your enrolment certificate.",
+                "type": "location",
+                "items": [
+                  "Submit your documents to your local branch before travelling to Slovenia.",
+                  "Say that you are going to Slovenia to study.",
+                  "Give the dates on your enrolment certificate."
+                ]
+              },
+              {
+                "title": "What can you say at the RFZO counter?",
+                "markdown": "- “Hello, I’m studying in Slovenia. I need form SRB/SI 03 for ZZZS.”\n- “What period can you issue the form for?”\n- If you are insured in another country, give the code for your form.",
+                "type": "actions",
+                "items": [
+                  "“Hello, I’m studying in Slovenia. I need form SRB/SI 03 for ZZZS.”",
+                  "“What period can you issue the form for?”",
+                  "If you are insured in another country, give the code for your form."
+                ]
+              },
+              {
+                "title": "What should you check when you collect it?",
+                "markdown": "- Check your first name, surname, destination and validity dates on the form.\n- If anything is missing or incorrect, ask your fund to fix it before submitting to ZZZS.",
+                "type": "result",
+                "items": [
+                  "Check your first name, surname, destination and validity dates on the form.",
+                  "If anything is missing or incorrect, ask your fund to fix it before submitting to ZZZS."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kje oddaš vlogo?",
+                "markdown": "- Pred odhodom v Slovenijo predloži dokumente svoji enoti.\n- Povej, da greš na študij v Slovenijo.\n- Navedi obdobje s potrdila o vpisu.",
+                "type": "location",
+                "items": [
+                  "Pred odhodom v Slovenijo predloži dokumente svoji enoti.",
+                  "Povej, da greš na študij v Slovenijo.",
+                  "Navedi obdobje s potrdila o vpisu."
+                ]
+              },
+              {
+                "title": "Kaj lahko rečeš na okencu RFZO?",
+                "markdown": "- »Dober dan, študiram v Sloveniji. Za ZZZS potrebujem obrazec SRB/SI 03.«\n- »Za katero obdobje mi lahko izdate obrazec?«\n- Če si zavarovan v drugi državi, navedi oznako svojega obrazca.",
+                "type": "actions",
+                "items": [
+                  "»Dober dan, študiram v Sloveniji. Za ZZZS potrebujem obrazec SRB/SI 03.«",
+                  "»Za katero obdobje mi lahko izdate obrazec?«",
+                  "Če si zavarovan v drugi državi, navedi oznako svojega obrazca."
+                ]
+              },
+              {
+                "title": "Kaj preveriš ob prevzemu?",
+                "markdown": "- Na izdanem obrazcu preveri ime, priimek, državo in datume veljavnosti.\n- Če kaj manjka ali je narobe, pred oddajo na ZZZS prosi za popravek.",
+                "type": "result",
+                "items": [
+                  "Na izdanem obrazcu preveri ime, priimek, državo in datume veljavnosti.",
+                  "Če kaj manjka ali je narobe, pred oddajo na ZZZS prosi za popravek."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## Where do you apply?\n\n- Submit your documents to your local branch before travelling to Slovenia.\n- Say that you are going to Slovenia to study.\n- Give the dates on your enrolment certificate.\n\n## What can you say at the RFZO counter?\n\n- “Hello, I’m studying in Slovenia. I need form SRB/SI 03 for ZZZS.”\n- “What period can you issue the form for?”\n- If you are insured in another country, give the code for your form.\n\n## What should you check when you collect it?\n\n- Check your first name, surname, destination and validity dates on the form.\n- If anything is missing or incorrect, ask your fund to fix it before submitting to ZZZS.",
+        "sl": "## Kje oddaš vlogo?\n\n- Pred odhodom v Slovenijo predloži dokumente svoji enoti.\n- Povej, da greš na študij v Slovenijo.\n- Navedi obdobje s potrdila o vpisu.\n\n## Kaj lahko rečeš na okencu RFZO?\n\n- »Dober dan, študiram v Sloveniji. Za ZZZS potrebujem obrazec SRB/SI 03.«\n- »Za katero obdobje mi lahko izdate obrazec?«\n- Če si zavarovan v drugi državi, navedi oznako svojega obrazca.\n\n## Kaj preveriš ob prevzemu?\n\n- Na izdanem obrazcu preveri ime, priimek, državo in datume veljavnosti.\n- Če kaj manjka ali je narobe, pred oddajo na ZZZS prosi za popravek."
+      },
+      "ciljna_skupina": "NON_EU"
+    },
+    {
+      "id": "f2695178-238f-5547-b267-b83bfa447ce3",
+      "vrstni_red": 4,
+      "naziv": {
+        "sr": "Predaj obrazac ZZZS-u",
+        "en": "Submit the form to ZZZS",
+        "sl": "Predloži obrazec ZZZS"
+      },
+      "opis": {
+        "sr": "## Gde predaješ obrazac?\n\n- Predaj dvojezični obrazac jedinici ZZZS-a (območna enota) prema mestu privremenog boravka.\n- Ako ideš na šalter, ponesi važeći pasoš radi identifikacije.\n\n## Šta da pitaš pre odlaska?\n\n- Pozovi svoju jedinicu ili ZZZS na 01 30 77 300.\n- Pitaj da li primaju obrazac mejlom ili poštom.\n- Proveri da li traže original i dodatne priloge.\n- Ako ne potvrde drugi način predaje, odnesi obrazac lično.\n\n## Šta možeš da kažeš na šalteru ZZZS-a?\n\n- „Dober dan, študiram v Sloveniji in imam obrazec SRB/SI 03.“\n- „Rad bi pridobil Potrdilo MedZZ. Ali potrebujem še kakšen dokument?“\n- Ako si osiguran u drugoj državi, zameni oznaku obrasca.\n\n## Šta dobijaš?\n\n- ZZZS ti izdaje Potrdilo MedZZ.\n- Proveri podatke i period važenja.\n- Sačuvaj potvrdu za odlazak kod lekara.",
+        "_meta": {
+          "slug": "submit-medzz-to-zzzs",
+          "summary": {
+            "sr": "Predaj obrazac svoje države. Za odlazak na šalter ponesi važeći pasoš radi identifikacije.",
+            "en": "Submit the form issued in your country. Bring a valid passport for identification if you go in person.",
+            "sl": "Predloži obrazec svoje države. Za osebni obisk vzemi veljaven potni list za identifikacijo."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "ZZZS – Studying in Slovenia",
+              "url": "https://www.zzzs.si/en/accessing-healthcare-in-slovenia/studying-in-slovenia/"
+            },
+            {
+              "title": "ZZZS – Vsebinsko navodilo, 11.2",
+              "url": "https://api.zzzs.si/ZZZS/info/egradiva.nsf/0/8b39572a03527fecc12585a0002c4d20/%24FILE/VSEBINSKO_NAVODILO_v28_6_12_2024_ci_P.pdf#page=44"
+            },
+            {
+              "title": "ZZZS – Contacts",
+              "url": "https://www.zzzs.si/en/about-us/contacts/"
+            },
+            {
+              "title": "ZZZS – Kontaktni center",
+              "url": "https://www.zzzs.si/kontaktni-center-zzzs/"
+            }
+          ],
+          "documents": [
+            {
+              "slug": "srb-si-03",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ako si osiguran u Srbiji i koristiš ovaj sporazum.",
+                "en": "If you are insured in Serbia and are using this bilateral agreement.",
+                "sl": "Če si zavarovan v Srbiji in uveljavljaš pravice po tem sporazumu."
+              }
+            },
+            {
+              "slug": "bih-si-3",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ako si osiguran u Bosni i Hercegovini i koristiš ovaj sporazum.",
+                "en": "If you are insured in Bosnia and Herzegovina and are using this bilateral agreement.",
+                "sl": "Če si zavarovan v Bosni in Hercegovini in uveljavljaš pravice po tem sporazumu."
+              }
+            },
+            {
+              "slug": "mne-si-03",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ako si osiguran u Crnoj Gori i koristiš ovaj sporazum.",
+                "en": "If you are insured in Montenegro and are using this bilateral agreement.",
+                "sl": "Če si zavarovan v Črni gori in uveljavljaš pravice po tem sporazumu."
+              }
+            },
+            {
+              "slug": "rm-si-3",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "conditional",
+              "condition": {
+                "sr": "Ako si osiguran u Severnoj Makedoniji i koristiš ovaj sporazum.",
+                "en": "If you are insured in North Macedonia and are using this bilateral agreement.",
+                "sl": "Če si zavarovan v Severni Makedoniji in uveljavljaš pravice po tem sporazumu."
+              }
+            },
+            {
+              "slug": "passport",
+              "roles": [
+                "potreban"
+              ],
+              "requirement": "optional",
+              "condition": null
+            },
+            {
+              "slug": "student-medzz-certificate",
+              "roles": [
+                "dobijate"
+              ],
+              "requirement": "required",
+              "condition": null
+            }
+          ],
+          "sections": {
+            "sr": [
+              {
+                "title": "Gde predaješ obrazac?",
+                "markdown": "- Predaj dvojezični obrazac jedinici ZZZS-a (območna enota) prema mestu privremenog boravka.\n- Ako ideš na šalter, ponesi važeći pasoš radi identifikacije.",
+                "type": "location",
+                "items": [
+                  "Predaj dvojezični obrazac jedinici ZZZS-a (območna enota) prema mestu privremenog boravka.",
+                  "Ako ideš na šalter, ponesi važeći pasoš radi identifikacije."
+                ]
+              },
+              {
+                "title": "Šta da pitaš pre odlaska?",
+                "markdown": "- Pozovi svoju jedinicu ili ZZZS na 01 30 77 300.\n- Pitaj da li primaju obrazac mejlom ili poštom.\n- Proveri da li traže original i dodatne priloge.\n- Ako ne potvrde drugi način predaje, odnesi obrazac lično.",
+                "type": "actions",
+                "items": [
+                  "Pozovi svoju jedinicu ili ZZZS na 01 30 77 300.",
+                  "Pitaj da li primaju obrazac mejlom ili poštom.",
+                  "Proveri da li traže original i dodatne priloge.",
+                  "Ako ne potvrde drugi način predaje, odnesi obrazac lično."
+                ]
+              },
+              {
+                "title": "Šta možeš da kažeš na šalteru ZZZS-a?",
+                "markdown": "- „Dober dan, študiram v Sloveniji in imam obrazec SRB/SI 03.“\n- „Rad bi pridobil Potrdilo MedZZ. Ali potrebujem še kakšen dokument?“\n- Ako si osiguran u drugoj državi, zameni oznaku obrasca.",
+                "type": "actions",
+                "items": [
+                  "„Dober dan, študiram v Sloveniji in imam obrazec SRB/SI 03.“",
+                  "„Rad bi pridobil Potrdilo MedZZ. Ali potrebujem še kakšen dokument?“",
+                  "Ako si osiguran u drugoj državi, zameni oznaku obrasca."
+                ]
+              },
+              {
+                "title": "Šta dobijaš?",
+                "markdown": "- ZZZS ti izdaje Potrdilo MedZZ.\n- Proveri podatke i period važenja.\n- Sačuvaj potvrdu za odlazak kod lekara.",
+                "type": "result",
+                "items": [
+                  "ZZZS ti izdaje Potrdilo MedZZ.",
+                  "Proveri podatke i period važenja.",
+                  "Sačuvaj potvrdu za odlazak kod lekara."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "Where do you submit the form?",
+                "markdown": "- Submit the bilingual form to the ZZZS regional unit (območna enota) for your temporary address.\n- Bring a valid passport for identification if you visit in person.",
+                "type": "location",
+                "items": [
+                  "Submit the bilingual form to the ZZZS regional unit (območna enota) for your temporary address.",
+                  "Bring a valid passport for identification if you visit in person."
+                ]
+              },
+              {
+                "title": "What should you ask before visiting?",
+                "markdown": "- Call your ZZZS unit or the contact centre on 01 30 77 300.\n- Ask whether they accept the form by email or post.\n- Check whether you need the original and any other documents.\n- If they do not confirm another way to submit, take the form in person.",
+                "type": "actions",
+                "items": [
+                  "Call your ZZZS unit or the contact centre on 01 30 77 300.",
+                  "Ask whether they accept the form by email or post.",
+                  "Check whether you need the original and any other documents.",
+                  "If they do not confirm another way to submit, take the form in person."
+                ]
+              },
+              {
+                "title": "What can you say at the ZZZS counter?",
+                "markdown": "- „Dober dan, študiram v Sloveniji in imam obrazec SRB/SI 03.“\n- „Rad bi pridobil Potrdilo MedZZ. Ali potrebujem še kakšen dokument?“\n- Use a different form code if you are insured in another country.",
+                "type": "actions",
+                "items": [
+                  "„Dober dan, študiram v Sloveniji in imam obrazec SRB/SI 03.“",
+                  "„Rad bi pridobil Potrdilo MedZZ. Ali potrebujem še kakšen dokument?“",
+                  "Use a different form code if you are insured in another country."
+                ]
+              },
+              {
+                "title": "What do you get?",
+                "markdown": "- ZZZS issues your Potrdilo MedZZ.\n- Check your details and the validity dates.\n- Keep the certificate for visits to a healthcare provider.",
+                "type": "result",
+                "items": [
+                  "ZZZS issues your Potrdilo MedZZ.",
+                  "Check your details and the validity dates.",
+                  "Keep the certificate for visits to a healthcare provider."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kje oddaš obrazec?",
+                "markdown": "- Dvojezični obrazec oddaj območni enoti ZZZS glede na kraj začasnega bivanja.\n- Za obisk na okencu vzemi veljaven potni list za identifikacijo.",
+                "type": "location",
+                "items": [
+                  "Dvojezični obrazec oddaj območni enoti ZZZS glede na kraj začasnega bivanja.",
+                  "Za obisk na okencu vzemi veljaven potni list za identifikacijo."
+                ]
+              },
+              {
+                "title": "Kaj vprašati pred obiskom?",
+                "markdown": "- Pokliči svojo enoto ali ZZZS na 01 30 77 300.\n- Vprašaj, ali obrazec sprejmejo po e-pošti ali pošti.\n- Preveri, ali zahtevajo izvirnik in dodatne priloge.\n- Če ne potrdijo drugega načina oddaje, obrazec odnesi osebno.",
+                "type": "actions",
+                "items": [
+                  "Pokliči svojo enoto ali ZZZS na 01 30 77 300.",
+                  "Vprašaj, ali obrazec sprejmejo po e-pošti ali pošti.",
+                  "Preveri, ali zahtevajo izvirnik in dodatne priloge.",
+                  "Če ne potrdijo drugega načina oddaje, obrazec odnesi osebno."
+                ]
+              },
+              {
+                "title": "Kaj lahko rečeš na okencu ZZZS?",
+                "markdown": "- „Dober dan, študiram v Sloveniji in imam obrazec SRB/SI 03.“\n- „Rad bi pridobil Potrdilo MedZZ. Ali potrebujem še kakšen dokument?“\n- Če si zavarovan v drugi državi, zamenjaj oznako obrazca.",
+                "type": "actions",
+                "items": [
+                  "„Dober dan, študiram v Sloveniji in imam obrazec SRB/SI 03.“",
+                  "„Rad bi pridobil Potrdilo MedZZ. Ali potrebujem še kakšen dokument?“",
+                  "Če si zavarovan v drugi državi, zamenjaj oznako obrazca."
+                ]
+              },
+              {
+                "title": "Kaj dobiš?",
+                "markdown": "- ZZZS ti izda Potrdilo MedZZ.\n- Preveri podatke in obdobje veljavnosti.\n- Potrdilo shrani za obisk pri zdravniku.",
+                "type": "result",
+                "items": [
+                  "ZZZS ti izda Potrdilo MedZZ.",
+                  "Preveri podatke in obdobje veljavnosti.",
+                  "Potrdilo shrani za obisk pri zdravniku."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## Where do you submit the form?\n\n- Submit the bilingual form to the ZZZS regional unit (območna enota) for your temporary address.\n- Bring a valid passport for identification if you visit in person.\n\n## What should you ask before visiting?\n\n- Call your ZZZS unit or the contact centre on 01 30 77 300.\n- Ask whether they accept the form by email or post.\n- Check whether you need the original and any other documents.\n- If they do not confirm another way to submit, take the form in person.\n\n## What can you say at the ZZZS counter?\n\n- „Dober dan, študiram v Sloveniji in imam obrazec SRB/SI 03.“\n- „Rad bi pridobil Potrdilo MedZZ. Ali potrebujem še kakšen dokument?“\n- Use a different form code if you are insured in another country.\n\n## What do you get?\n\n- ZZZS issues your Potrdilo MedZZ.\n- Check your details and the validity dates.\n- Keep the certificate for visits to a healthcare provider.",
+        "sl": "## Kje oddaš obrazec?\n\n- Dvojezični obrazec oddaj območni enoti ZZZS glede na kraj začasnega bivanja.\n- Za obisk na okencu vzemi veljaven potni list za identifikacijo.\n\n## Kaj vprašati pred obiskom?\n\n- Pokliči svojo enoto ali ZZZS na 01 30 77 300.\n- Vprašaj, ali obrazec sprejmejo po e-pošti ali pošti.\n- Preveri, ali zahtevajo izvirnik in dodatne priloge.\n- Če ne potrdijo drugega načina oddaje, obrazec odnesi osebno.\n\n## Kaj lahko rečeš na okencu ZZZS?\n\n- „Dober dan, študiram v Sloveniji in imam obrazec SRB/SI 03.“\n- „Rad bi pridobil Potrdilo MedZZ. Ali potrebujem še kakšen dokument?“\n- Če si zavarovan v drugi državi, zamenjaj oznako obrazca.\n\n## Kaj dobiš?\n\n- ZZZS ti izda Potrdilo MedZZ.\n- Preveri podatke in obdobje veljavnosti.\n- Potrdilo shrani za obisk pri zdravniku."
+      },
+      "ciljna_skupina": "NON_EU"
+    },
+    {
+      "id": "eb231313-ae9d-57e2-a990-1c4e04b6f32f",
+      "vrstni_red": 5,
+      "naziv": {
+        "sr": "Koristi potvrdu i proveri važenje",
+        "en": "Use the certificate and check its validity",
+        "sl": "Uporabi potrdilo in preveri veljavnost"
+      },
+      "opis": {
+        "sr": "## Kada koristiš Potrdilo MedZZ?\n\n- Pokaži važeću potvrdu za hitnu pomoć u javnoj zdravstvenoj mreži.\n- Ako još nemaš potvrdu, u hitnom slučaju možeš izuzetno da pokažeš dvojezični obrazac.\n- Isti izuzetak važi van radnog vremena ZZZS-a.\n\n## Šta još da proveriš sa ZZZS-om?\n\n- Potvrdom se ne uključuješ u slovenačko obavezno osiguranje.\n- Za redovne preglede, planirano lečenje ili privatne usluge proveri pokriće sa ZZZS-om.\n- Ako želiš ličnog lekara, pitaj ZZZS da li imaš pravo na izbor po svom osnovu osiguranja.\n\n## Koliko važi obrazac?\n\n- Srbija — RFZO može izdati obrazac za semestar ili školsku godinu.\n- BiH — za redovne studente HNŽ/K navodi akademsku godinu, a Tuzlanski kanton jedan semestar.\n- Za razmenu oba fonda priznaju trajanje razmene, najduže jednu školsku ili akademsku godinu.\n- Ako si osiguran u drugom delu BiH, proveri rok u svojoj poslovnici.\n- Crna Gora i Severna Makedonija — pitaj svoju područnu jedinicu za studentski rok.\n- Crnogorsko uputstvo navodi 90 dana za turistički ili privatni put.\n\n## Kako obnavljaš potvrdu?\n\n- Ako nastavljaš studije, pogledaj datume na svom obrascu i potvrdi.\n- Pre isteka pitaj svoj fond šta treba za novi obrazac i kada može da ga izda.\n- Sa ZZZS-om proveri predaju novog obrasca da ne bi bilo prekida pokrića.",
+        "_meta": {
+          "slug": "use-and-renew-medzz",
+          "summary": {
+            "sr": "Pokaži potvrdu za hitnu zdravstvenu zaštitu i raspitaj se o ponovnom izdavanju pre isteka.",
+            "en": "Show the certificate for emergency healthcare and ask about reissue before it expires.",
+            "sl": "Pokaži potrdilo pri uveljavljanju nujne zdravstvene oskrbe in se pred iztekom pozanimaj o ponovni izdaji."
+          },
+          "required": true,
+          "sources": [
+            {
+              "title": "ZZZS – Studying in Slovenia",
+              "url": "https://www.zzzs.si/en/accessing-healthcare-in-slovenia/studying-in-slovenia/"
+            },
+            {
+              "title": "ZZZS – Vsebinsko navodilo, 11.2",
+              "url": "https://api.zzzs.si/ZZZS/info/egradiva.nsf/0/8b39572a03527fecc12585a0002c4d20/%24FILE/VSEBINSKO_NAVODILO_v28_6_12_2024_ci_P.pdf#page=44"
+            },
+            {
+              "title": "RFZO – Zdravstvena zaštita u inostranstvu",
+              "url": "https://www.rfzo.rs/index.php?Itemid=34&id=120&option=com_content&view=article"
+            },
+            {
+              "title": "ZZO HNŽ/K – Redovito školovanje i studentska razmjena",
+              "url": "https://www.zzo.ba/index.php/bs/novost/redovito-skolovanje-i-studentska-razmjena-u-inozemstvu-kako-ostvariti-pravo-na-hitnu-zdravstvenu-zastitu"
+            },
+            {
+              "title": "ZZO TK – INO osiguranje",
+              "url": "https://zzotk.ba/inoosiguranje/"
+            },
+            {
+              "title": "FZO Republike Srpske – Kontakt",
+              "url": "https://zdravstvo-srpske.org/o-fondu/kontakt/"
+            },
+            {
+              "title": "FZO Brčko – INO osiguranje i kontakt",
+              "url": "https://fzobrcko.ba/ino-osiguranje"
+            },
+            {
+              "title": "FZO Crne Gore – Osiguranici i osigurana lica",
+              "url": "https://fzocg.me/osiguranici-i-osigurana-lica-fonda/"
+            },
+            {
+              "title": "FZO Crne Gore – Područne jedinice",
+              "url": "https://fzocg.me/podrucne-jedinice/"
+            },
+            {
+              "title": "FZO Severne Makedonije – Područne službe",
+              "url": "https://fzo.org.mk/podrachna-sluzhba-fond-za-zdravstveno-osiguruvane-na-makedonija"
+            }
+          ],
+          "documents": [],
+          "sections": {
+            "sr": [
+              {
+                "title": "Kada koristiš Potrdilo MedZZ?",
+                "markdown": "- Pokaži važeću potvrdu za hitnu pomoć u javnoj zdravstvenoj mreži.\n- Ako još nemaš potvrdu, u hitnom slučaju možeš izuzetno da pokažeš dvojezični obrazac.\n- Isti izuzetak važi van radnog vremena ZZZS-a.",
+                "type": "actions",
+                "items": [
+                  "Pokaži važeću potvrdu za hitnu pomoć u javnoj zdravstvenoj mreži.",
+                  "Ako još nemaš potvrdu, u hitnom slučaju možeš izuzetno da pokažeš dvojezični obrazac.",
+                  "Isti izuzetak važi van radnog vremena ZZZS-a."
+                ]
+              },
+              {
+                "title": "Šta još da proveriš sa ZZZS-om?",
+                "markdown": "- Potvrdom se ne uključuješ u slovenačko obavezno osiguranje.\n- Za redovne preglede, planirano lečenje ili privatne usluge proveri pokriće sa ZZZS-om.\n- Ako želiš ličnog lekara, pitaj ZZZS da li imaš pravo na izbor po svom osnovu osiguranja.",
+                "type": "warning",
+                "items": [
+                  "Potvrdom se ne uključuješ u slovenačko obavezno osiguranje.",
+                  "Za redovne preglede, planirano lečenje ili privatne usluge proveri pokriće sa ZZZS-om.",
+                  "Ako želiš ličnog lekara, pitaj ZZZS da li imaš pravo na izbor po svom osnovu osiguranja."
+                ]
+              },
+              {
+                "title": "Koliko važi obrazac?",
+                "markdown": "- Srbija — RFZO može izdati obrazac za semestar ili školsku godinu.\n- BiH — za redovne studente HNŽ/K navodi akademsku godinu, a Tuzlanski kanton jedan semestar.\n- Za razmenu oba fonda priznaju trajanje razmene, najduže jednu školsku ili akademsku godinu.\n- Ako si osiguran u drugom delu BiH, proveri rok u svojoj poslovnici.\n- Crna Gora i Severna Makedonija — pitaj svoju područnu jedinicu za studentski rok.\n- Crnogorsko uputstvo navodi 90 dana za turistički ili privatni put.",
+                "type": "deadline",
+                "items": [
+                  "Srbija — RFZO može izdati obrazac za semestar ili školsku godinu.",
+                  "BiH — za redovne studente HNŽ/K navodi akademsku godinu, a Tuzlanski kanton jedan semestar.",
+                  "Za razmenu oba fonda priznaju trajanje razmene, najduže jednu školsku ili akademsku godinu.",
+                  "Ako si osiguran u drugom delu BiH, proveri rok u svojoj poslovnici.",
+                  "Crna Gora i Severna Makedonija — pitaj svoju područnu jedinicu za studentski rok.",
+                  "Crnogorsko uputstvo navodi 90 dana za turistički ili privatni put."
+                ]
+              },
+              {
+                "title": "Kako obnavljaš potvrdu?",
+                "markdown": "- Ako nastavljaš studije, pogledaj datume na svom obrascu i potvrdi.\n- Pre isteka pitaj svoj fond šta treba za novi obrazac i kada može da ga izda.\n- Sa ZZZS-om proveri predaju novog obrasca da ne bi bilo prekida pokrića.",
+                "type": "actions",
+                "items": [
+                  "Ako nastavljaš studije, pogledaj datume na svom obrascu i potvrdi.",
+                  "Pre isteka pitaj svoj fond šta treba za novi obrazac i kada može da ga izda.",
+                  "Sa ZZZS-om proveri predaju novog obrasca da ne bi bilo prekida pokrića."
+                ]
+              }
+            ],
+            "en": [
+              {
+                "title": "When do you use Potrdilo MedZZ?",
+                "markdown": "- Show your valid certificate for emergency care in the public healthcare network.\n- If you do not have the certificate yet, you can show the bilingual form in an emergency.\n- The same exception applies outside ZZZS office hours.",
+                "type": "actions",
+                "items": [
+                  "Show your valid certificate for emergency care in the public healthcare network.",
+                  "If you do not have the certificate yet, you can show the bilingual form in an emergency.",
+                  "The same exception applies outside ZZZS office hours."
+                ]
+              },
+              {
+                "title": "What else should you check with ZZZS?",
+                "markdown": "- The certificate does not enrol you in Slovenian compulsory health insurance.\n- Ask ZZZS about coverage for routine care, planned treatment or private services.\n- If you want a personal doctor, ask ZZZS if your insurance gives you the right to choose one.",
+                "type": "warning",
+                "items": [
+                  "The certificate does not enrol you in Slovenian compulsory health insurance.",
+                  "Ask ZZZS about coverage for routine care, planned treatment or private services.",
+                  "If you want a personal doctor, ask ZZZS if your insurance gives you the right to choose one."
+                ]
+              },
+              {
+                "title": "How long is the form valid?",
+                "markdown": "- Serbia — RFZO can issue the form for a semester or an academic year.\n- Bosnia and Herzegovina — for regular students, HNŽ/K specifies an academic year and Tuzla Canton one semester.\n- For exchanges, both funds cover the exchange period up to one school or academic year.\n- If you are insured elsewhere in Bosnia and Herzegovina, check with your branch.\n- Montenegro and North Macedonia — ask your regional branch how long the form is valid for students.\n- Montenegro’s guidance specifies 90 days for tourist or private travel.",
+                "type": "deadline",
+                "items": [
+                  "Serbia — RFZO can issue the form for a semester or an academic year.",
+                  "Bosnia and Herzegovina — for regular students, HNŽ/K specifies an academic year and Tuzla Canton one semester.",
+                  "For exchanges, both funds cover the exchange period up to one school or academic year.",
+                  "If you are insured elsewhere in Bosnia and Herzegovina, check with your branch.",
+                  "Montenegro and North Macedonia — ask your regional branch how long the form is valid for students.",
+                  "Montenegro’s guidance specifies 90 days for tourist or private travel."
+                ]
+              },
+              {
+                "title": "How do you renew the certificate?",
+                "markdown": "- If you continue studying, check the dates on your form and certificate.\n- Before expiry, ask your fund what you need for a new form and when it can be issued.\n- Ask ZZZS how to submit the new form without a gap in coverage.",
+                "type": "actions",
+                "items": [
+                  "If you continue studying, check the dates on your form and certificate.",
+                  "Before expiry, ask your fund what you need for a new form and when it can be issued.",
+                  "Ask ZZZS how to submit the new form without a gap in coverage."
+                ]
+              }
+            ],
+            "sl": [
+              {
+                "title": "Kdaj uporabiš Potrdilo MedZZ?",
+                "markdown": "- Za nujno pomoč v javni zdravstveni mreži pokaži veljavno potrdilo.\n- Če potrdila še nimaš, lahko v nujnem primeru izjemoma pokažeš dvojezični obrazec.\n- Ista izjema velja zunaj poslovnega časa ZZZS.",
+                "type": "actions",
+                "items": [
+                  "Za nujno pomoč v javni zdravstveni mreži pokaži veljavno potrdilo.",
+                  "Če potrdila še nimaš, lahko v nujnem primeru izjemoma pokažeš dvojezični obrazec.",
+                  "Ista izjema velja zunaj poslovnega časa ZZZS."
+                ]
+              },
+              {
+                "title": "Kaj še preveriš pri ZZZS?",
+                "markdown": "- Potrdilo te ne vključi v slovensko obvezno zdravstveno zavarovanje.\n- Pri ZZZS preveri kritje za redne preglede, načrtovano zdravljenje ali zasebne storitve.\n- Če želiš osebnega zdravnika, pri ZZZS preveri pravico do izbire po svoji osnovi zavarovanja.",
+                "type": "warning",
+                "items": [
+                  "Potrdilo te ne vključi v slovensko obvezno zdravstveno zavarovanje.",
+                  "Pri ZZZS preveri kritje za redne preglede, načrtovano zdravljenje ali zasebne storitve.",
+                  "Če želiš osebnega zdravnika, pri ZZZS preveri pravico do izbire po svoji osnovi zavarovanja."
+                ]
+              },
+              {
+                "title": "Kako dolgo velja obrazec?",
+                "markdown": "- Srbija — RFZO lahko izda obrazec za semester ali šolsko leto.\n- BiH — za redne študente HNŽ/K navaja študijsko leto, Tuzlanski kanton pa en semester.\n- Za izmenjavo oba zavoda upoštevata njeno trajanje, največ eno šolsko ali študijsko leto.\n- Če si zavarovan drugje v BiH, preveri rok pri svoji enoti.\n- Črna gora in Severna Makedonija — pri svoji območni enoti preveri rok za študente.\n- Črnogorsko navodilo navaja 90 dni za turistična ali zasebna potovanja.",
+                "type": "deadline",
+                "items": [
+                  "Srbija — RFZO lahko izda obrazec za semester ali šolsko leto.",
+                  "BiH — za redne študente HNŽ/K navaja študijsko leto, Tuzlanski kanton pa en semester.",
+                  "Za izmenjavo oba zavoda upoštevata njeno trajanje, največ eno šolsko ali študijsko leto.",
+                  "Če si zavarovan drugje v BiH, preveri rok pri svoji enoti.",
+                  "Črna gora in Severna Makedonija — pri svoji območni enoti preveri rok za študente.",
+                  "Črnogorsko navodilo navaja 90 dni za turistična ali zasebna potovanja."
+                ]
+              },
+              {
+                "title": "Kako obnoviš potrdilo?",
+                "markdown": "- Če nadaljuješ študij, preveri datume na obrazcu in potrdilu.\n- Pred iztekom vprašaj svoj zavod, kaj potrebuješ za nov obrazec in kdaj ga lahko izda.\n- Pri ZZZS preveri, kako oddaš nov obrazec brez prekinitve kritja.",
+                "type": "actions",
+                "items": [
+                  "Če nadaljuješ študij, preveri datume na obrazcu in potrdilu.",
+                  "Pred iztekom vprašaj svoj zavod, kaj potrebuješ za nov obrazec in kdaj ga lahko izda.",
+                  "Pri ZZZS preveri, kako oddaš nov obrazec brez prekinitve kritja."
+                ]
+              }
+            ]
+          }
+        },
+        "en": "## When do you use Potrdilo MedZZ?\n\n- Show your valid certificate for emergency care in the public healthcare network.\n- If you do not have the certificate yet, you can show the bilingual form in an emergency.\n- The same exception applies outside ZZZS office hours.\n\n## What else should you check with ZZZS?\n\n- The certificate does not enrol you in Slovenian compulsory health insurance.\n- Ask ZZZS about coverage for routine care, planned treatment or private services.\n- If you want a personal doctor, ask ZZZS if your insurance gives you the right to choose one.\n\n## How long is the form valid?\n\n- Serbia — RFZO can issue the form for a semester or an academic year.\n- Bosnia and Herzegovina — for regular students, HNŽ/K specifies an academic year and Tuzla Canton one semester.\n- For exchanges, both funds cover the exchange period up to one school or academic year.\n- If you are insured elsewhere in Bosnia and Herzegovina, check with your branch.\n- Montenegro and North Macedonia — ask your regional branch how long the form is valid for students.\n- Montenegro’s guidance specifies 90 days for tourist or private travel.\n\n## How do you renew the certificate?\n\n- If you continue studying, check the dates on your form and certificate.\n- Before expiry, ask your fund what you need for a new form and when it can be issued.\n- Ask ZZZS how to submit the new form without a gap in coverage.",
+        "sl": "## Kdaj uporabiš Potrdilo MedZZ?\n\n- Za nujno pomoč v javni zdravstveni mreži pokaži veljavno potrdilo.\n- Če potrdila še nimaš, lahko v nujnem primeru izjemoma pokažeš dvojezični obrazec.\n- Ista izjema velja zunaj poslovnega časa ZZZS.\n\n## Kaj še preveriš pri ZZZS?\n\n- Potrdilo te ne vključi v slovensko obvezno zdravstveno zavarovanje.\n- Pri ZZZS preveri kritje za redne preglede, načrtovano zdravljenje ali zasebne storitve.\n- Če želiš osebnega zdravnika, pri ZZZS preveri pravico do izbire po svoji osnovi zavarovanja.\n\n## Kako dolgo velja obrazec?\n\n- Srbija — RFZO lahko izda obrazec za semester ali šolsko leto.\n- BiH — za redne študente HNŽ/K navaja študijsko leto, Tuzlanski kanton pa en semester.\n- Za izmenjavo oba zavoda upoštevata njeno trajanje, največ eno šolsko ali študijsko leto.\n- Če si zavarovan drugje v BiH, preveri rok pri svoji enoti.\n- Črna gora in Severna Makedonija — pri svoji območni enoti preveri rok za študente.\n- Črnogorsko navodilo navaja 90 dni za turistična ali zasebna potovanja.\n\n## Kako obnoviš potrdilo?\n\n- Če nadaljuješ študij, preveri datume na obrazcu in potrdilu.\n- Pred iztekom vprašaj svoj zavod, kaj potrebuješ za nov obrazec in kdaj ga lahko izda.\n- Pri ZZZS preveri, kako oddaš nov obrazec brez prekinitve kritja."
+      },
+      "ciljna_skupina": "NON_EU"
     }
   ],
   "institutions": [
@@ -8602,9 +11599,9 @@ declare
     }
   },
   "naziv": {
-    "sl": "Prvo dovoljenje za začasno prebivanje zaradi študija",
-    "en": "First temporary residence permit for studies",
-    "sr": "Prva dozvola za privremeni boravak radi studiranja"
+    "sl": "Prvo dovoljenje za prebivanje zaradi študija",
+    "en": "First student residence permit",
+    "sr": "Prva studentska dozvola boravka"
   },
   "opis": {
     "sl": "Postopek za državljane tretjih držav, ki študirajo v Sloveniji, od oddaje prošnje do prijave začasnega prebivališča.",
@@ -9803,9 +12800,9 @@ declare
     }
   },
   "naziv": {
-    "sr": "Produženje dozvole za privremeni boravak radi studiranja",
-    "sl": "Podaljšanje dovoljenja za začasno prebivanje zaradi študija",
-    "en": "Renewing a temporary residence permit for studies"
+    "sr": "Produženje studentske dozvole boravka",
+    "sl": "Podaljšanje dovoljenja za prebivanje zaradi študija",
+    "en": "Student residence permit renewal"
   },
   "opis": {
     "sr": "Produži važeću studentsku dozvolu pre isteka i proveri prijavu adrese nakon uručenja nove kartice.",
@@ -11047,9 +14044,9 @@ declare
     }
   },
   "naziv": {
-    "sr": "Dobijanje slovenačkog poreskog broja",
-    "en": "Get a Slovenian tax number",
-    "sl": "Pridobitev slovenske davčne številke"
+    "sr": "Slovenački poreski broj",
+    "en": "Slovenian tax number",
+    "sl": "Slovenska davčna številka"
   },
   "opis": {
     "sr": "Proveri da li ti je davčna številka već dodeljena i saznaj kako da podneseš DR-02 za prvi upis u poreski registar.",
@@ -12019,9 +15016,9 @@ declare
     }
   },
   "naziv": {
-    "sr": "Utvrđivanje poreskog rezidentstva nakon dolaska u Sloveniju",
-    "en": "Determining tax residence when moving to Slovenia",
-    "sl": "Ugotovitev rezidentskega statusa – prihod v Republiko Slovenijo"
+    "sr": "Poresko rezidentstvo po dolasku",
+    "en": "Tax residence on arrival",
+    "sl": "Davčno rezidentstvo ob prihodu"
   },
   "opis": {
     "sr": "Podnesi zahtev FURS-u da utvrdi tvoj poreski status nakon preseljenja ili povratka u Sloveniju.",
@@ -12043,7 +15040,7 @@ declare
         "sl": "Preveri, ali moraš urediti davčno rezidentstvo"
       },
       "opis": {
-        "sr": "## Kada podnosiš zahtev?\n\n- Ako se doseliš ili vratiš u Sloveniju i uspostaviš veze koje utiču na poresko rezidentstvo, podnesi zahtev FURS-u da utvrdi tvoj status. Poreski status uređuje FURS. Adresu i dozvolu za boravak uređuješ u odgovarajućem postupku kod upravne enote.\n- FURS, između ostalog, procenjuje prijavljeno stalno prebivalište, uobičajeno mesto stanovanja, središte ličnih i ekonomskih interesa i prisustvo u Sloveniji duže od 183 dana u kalendarskoj godini. Druge veze mogu biti dovoljne i pre tog praga.\n\n## Ako si u Sloveniji isključivo zbog studiranja\n\n- FURS navodi da se osoba koja je došla isključivo zbog studiranja smatra nerezidentom. Ako ispunjavaš kriterijume za rezidentstvo ili su ti se okolnosti promenile, možeš podneti zahtev da FURS utvrdi tvoj status.\n- Ako te dve države smatraju poreskim rezidentom, navedi to FURS-u. Sporazum o izbegavanju dvostrukog oporezivanja može uticati na status za taj period.\n\n## Koji rok važi?\n\n- eDavki navodi rok od 8 dana od nastanka promene koja utiče na poresko rezidentstvo. Utvrdi datum te promene i spremi odgovarajuće dokaze.",
+        "sr": "## Kada podnosiš zahtev?\n\n- Ako se doseliš ili vratiš u Sloveniju i uspostaviš veze koje utiču na poresko rezidentstvo, podnesi zahtev FURS-u da utvrdi tvoj status.\n- Poreski status uređuje FURS.\n- Adresu i dozvolu za boravak uređuješ u odgovarajućem postupku kod upravne enote.\n\n## Šta FURS proverava?\n\n- FURS uzima u obzir prijavljeno stalno prebivalište i uobičajeno mesto stanovanja.\n- Gleda i gde je središte tvojih ličnih i ekonomskih interesa.\n- Jedan od kriterijuma je prisustvo u Sloveniji duže od 183 dana u kalendarskoj godini.\n- Druge veze mogu biti dovoljne i pre tog praga.\n\n## Ako si u Sloveniji isključivo zbog studiranja\n\n- FURS navodi da se osoba koja je došla isključivo zbog studiranja smatra nerezidentom.\n- Ako ispunjavaš kriterijume za rezidentstvo ili su ti se okolnosti promenile, možeš podneti zahtev da FURS utvrdi tvoj status.\n- Ako te dve države smatraju poreskim rezidentom, navedi to FURS-u.\n- Sporazum o izbegavanju dvostrukog oporezivanja može uticati na status za taj period.\n\n## Koji rok važi?\n\n- eDavki navodi rok od 8 dana od nastanka promene koja utiče na poresko rezidentstvo.\n- Utvrdi datum te promene i spremi odgovarajuće dokaze.",
         "_meta": {
           "slug": "check-tax-residency",
           "summary": {
@@ -12079,91 +15076,136 @@ declare
             "sr": [
               {
                 "title": "Kada podnosiš zahtev?",
-                "markdown": "- Ako se doseliš ili vratiš u Sloveniju i uspostaviš veze koje utiču na poresko rezidentstvo, podnesi zahtev FURS-u da utvrdi tvoj status. Poreski status uređuje FURS. Adresu i dozvolu za boravak uređuješ u odgovarajućem postupku kod upravne enote.\n- FURS, između ostalog, procenjuje prijavljeno stalno prebivalište, uobičajeno mesto stanovanja, središte ličnih i ekonomskih interesa i prisustvo u Sloveniji duže od 183 dana u kalendarskoj godini. Druge veze mogu biti dovoljne i pre tog praga.",
+                "markdown": "- Ako se doseliš ili vratiš u Sloveniju i uspostaviš veze koje utiču na poresko rezidentstvo, podnesi zahtev FURS-u da utvrdi tvoj status.\n- Poreski status uređuje FURS.\n- Adresu i dozvolu za boravak uređuješ u odgovarajućem postupku kod upravne enote.",
                 "type": "eligibility",
                 "items": [
-                  "Ako se doseliš ili vratiš u Sloveniju i uspostaviš veze koje utiču na poresko rezidentstvo, podnesi zahtev FURS-u da utvrdi tvoj status. Poreski status uređuje FURS. Adresu i dozvolu za boravak uređuješ u odgovarajućem postupku kod upravne enote.",
-                  "FURS, između ostalog, procenjuje prijavljeno stalno prebivalište, uobičajeno mesto stanovanja, središte ličnih i ekonomskih interesa i prisustvo u Sloveniji duže od 183 dana u kalendarskoj godini. Druge veze mogu biti dovoljne i pre tog praga."
+                  "Ako se doseliš ili vratiš u Sloveniju i uspostaviš veze koje utiču na poresko rezidentstvo, podnesi zahtev FURS-u da utvrdi tvoj status.",
+                  "Poreski status uređuje FURS.",
+                  "Adresu i dozvolu za boravak uređuješ u odgovarajućem postupku kod upravne enote."
+                ]
+              },
+              {
+                "title": "Šta FURS proverava?",
+                "markdown": "- FURS uzima u obzir prijavljeno stalno prebivalište i uobičajeno mesto stanovanja.\n- Gleda i gde je središte tvojih ličnih i ekonomskih interesa.\n- Jedan od kriterijuma je prisustvo u Sloveniji duže od 183 dana u kalendarskoj godini.\n- Druge veze mogu biti dovoljne i pre tog praga.",
+                "type": "eligibility",
+                "items": [
+                  "FURS uzima u obzir prijavljeno stalno prebivalište i uobičajeno mesto stanovanja.",
+                  "Gleda i gde je središte tvojih ličnih i ekonomskih interesa.",
+                  "Jedan od kriterijuma je prisustvo u Sloveniji duže od 183 dana u kalendarskoj godini.",
+                  "Druge veze mogu biti dovoljne i pre tog praga."
                 ]
               },
               {
                 "title": "Ako si u Sloveniji isključivo zbog studiranja",
-                "markdown": "- FURS navodi da se osoba koja je došla isključivo zbog studiranja smatra nerezidentom. Ako ispunjavaš kriterijume za rezidentstvo ili su ti se okolnosti promenile, možeš podneti zahtev da FURS utvrdi tvoj status.\n- Ako te dve države smatraju poreskim rezidentom, navedi to FURS-u. Sporazum o izbegavanju dvostrukog oporezivanja može uticati na status za taj period.",
+                "markdown": "- FURS navodi da se osoba koja je došla isključivo zbog studiranja smatra nerezidentom.\n- Ako ispunjavaš kriterijume za rezidentstvo ili su ti se okolnosti promenile, možeš podneti zahtev da FURS utvrdi tvoj status.\n- Ako te dve države smatraju poreskim rezidentom, navedi to FURS-u.\n- Sporazum o izbegavanju dvostrukog oporezivanja može uticati na status za taj period.",
                 "type": "warning",
                 "items": [
-                  "FURS navodi da se osoba koja je došla isključivo zbog studiranja smatra nerezidentom. Ako ispunjavaš kriterijume za rezidentstvo ili su ti se okolnosti promenile, možeš podneti zahtev da FURS utvrdi tvoj status.",
-                  "Ako te dve države smatraju poreskim rezidentom, navedi to FURS-u. Sporazum o izbegavanju dvostrukog oporezivanja može uticati na status za taj period."
+                  "FURS navodi da se osoba koja je došla isključivo zbog studiranja smatra nerezidentom.",
+                  "Ako ispunjavaš kriterijume za rezidentstvo ili su ti se okolnosti promenile, možeš podneti zahtev da FURS utvrdi tvoj status.",
+                  "Ako te dve države smatraju poreskim rezidentom, navedi to FURS-u.",
+                  "Sporazum o izbegavanju dvostrukog oporezivanja može uticati na status za taj period."
                 ]
               },
               {
                 "title": "Koji rok važi?",
-                "markdown": "- eDavki navodi rok od 8 dana od nastanka promene koja utiče na poresko rezidentstvo. Utvrdi datum te promene i spremi odgovarajuće dokaze.",
+                "markdown": "- eDavki navodi rok od 8 dana od nastanka promene koja utiče na poresko rezidentstvo.\n- Utvrdi datum te promene i spremi odgovarajuće dokaze.",
                 "type": "deadline",
                 "items": [
-                  "eDavki navodi rok od 8 dana od nastanka promene koja utiče na poresko rezidentstvo. Utvrdi datum te promene i spremi odgovarajuće dokaze."
+                  "eDavki navodi rok od 8 dana od nastanka promene koja utiče na poresko rezidentstvo.",
+                  "Utvrdi datum te promene i spremi odgovarajuće dokaze."
                 ]
               }
             ],
             "en": [
               {
                 "title": "When should you apply?",
-                "markdown": "- If you move or return to Slovenia and establish ties that affect tax residence, apply to FURS for a determination. FURS deals with tax status. Address registration and residence permits are handled through the respective administrative unit procedures.\n- FURS considers factors including officially registered permanent residence, habitual residence, the centre of personal and economic interests, and presence in Slovenia for more than 183 days in a calendar year. Other ties may be sufficient before reaching that threshold.",
+                "markdown": "- If you move or return to Slovenia and establish ties that affect tax residence, apply to FURS for a determination.\n- FURS deals with tax status.\n- Address registration and residence permits are handled through the respective administrative unit procedures.",
                 "type": "eligibility",
                 "items": [
-                  "If you move or return to Slovenia and establish ties that affect tax residence, apply to FURS for a determination. FURS deals with tax status. Address registration and residence permits are handled through the respective administrative unit procedures.",
-                  "FURS considers factors including officially registered permanent residence, habitual residence, the centre of personal and economic interests, and presence in Slovenia for more than 183 days in a calendar year. Other ties may be sufficient before reaching that threshold."
+                  "If you move or return to Slovenia and establish ties that affect tax residence, apply to FURS for a determination.",
+                  "FURS deals with tax status.",
+                  "Address registration and residence permits are handled through the respective administrative unit procedures."
+                ]
+              },
+              {
+                "title": "What does FURS consider?",
+                "markdown": "- FURS considers your registered permanent residence and your habitual home.\n- It also considers where your personal and economic interests are centred.\n- One criterion is presence in Slovenia for more than 183 days in the calendar year.\n- Other ties may be sufficient before reaching that threshold.",
+                "type": "eligibility",
+                "items": [
+                  "FURS considers your registered permanent residence and your habitual home.",
+                  "It also considers where your personal and economic interests are centred.",
+                  "One criterion is presence in Slovenia for more than 183 days in the calendar year.",
+                  "Other ties may be sufficient before reaching that threshold."
                 ]
               },
               {
                 "title": "If you are in Slovenia solely to study",
-                "markdown": "- FURS states that a person who came solely to study is treated as a non-resident. If you meet residence criteria or your circumstances have changed, you can apply for FURS to determine your status.\n- If two countries treat you as a tax resident, tell FURS. A double taxation treaty may affect your status for that period.",
+                "markdown": "- FURS states that a person who came solely to study is treated as a non-resident.\n- If you meet residence criteria or your circumstances have changed, you can apply for FURS to determine your status.\n- If two countries treat you as a tax resident, tell FURS.\n- A double taxation treaty may affect your status for that period.",
                 "type": "warning",
                 "items": [
-                  "FURS states that a person who came solely to study is treated as a non-resident. If you meet residence criteria or your circumstances have changed, you can apply for FURS to determine your status.",
-                  "If two countries treat you as a tax resident, tell FURS. A double taxation treaty may affect your status for that period."
+                  "FURS states that a person who came solely to study is treated as a non-resident.",
+                  "If you meet residence criteria or your circumstances have changed, you can apply for FURS to determine your status.",
+                  "If two countries treat you as a tax resident, tell FURS.",
+                  "A double taxation treaty may affect your status for that period."
                 ]
               },
               {
                 "title": "What is the deadline?",
-                "markdown": "- eDavki gives a deadline of 8 days from the change that affects tax residence. Identify the date of that change and gather the supporting evidence.",
+                "markdown": "- eDavki gives a deadline of 8 days from the change that affects tax residence.\n- Identify the date of that change and gather the supporting evidence.",
                 "type": "deadline",
                 "items": [
-                  "eDavki gives a deadline of 8 days from the change that affects tax residence. Identify the date of that change and gather the supporting evidence."
+                  "eDavki gives a deadline of 8 days from the change that affects tax residence.",
+                  "Identify the date of that change and gather the supporting evidence."
                 ]
               }
             ],
             "sl": [
               {
                 "title": "Kdaj vložiš vlogo?",
-                "markdown": "- Če se preseliš ali vrneš v Slovenijo in vzpostaviš vezi, ki vplivajo na davčno rezidentstvo, vloži vlogo pri FURS-u za ugotovitev statusa. Davčni status ureja FURS. Prijavo naslova in dovoljenje za prebivanje urediš v ustreznem postopku pri upravni enoti.\n- FURS med drugim presoja uradno prijavljeno stalno prebivališče, običajno bivališče, središče osebnih in ekonomskih interesov ter prisotnost v Sloveniji več kot 183 dni v koledarskem letu. Druge vezi lahko zadoščajo že pred tem pragom.",
+                "markdown": "- Če se preseliš ali vrneš v Slovenijo in vzpostaviš vezi, ki vplivajo na davčno rezidentstvo, vloži vlogo pri FURS-u za ugotovitev statusa.\n- Davčni status ureja FURS.\n- Prijavo naslova in dovoljenje za prebivanje urediš v ustreznem postopku pri upravni enoti.",
                 "type": "eligibility",
                 "items": [
-                  "Če se preseliš ali vrneš v Slovenijo in vzpostaviš vezi, ki vplivajo na davčno rezidentstvo, vloži vlogo pri FURS-u za ugotovitev statusa. Davčni status ureja FURS. Prijavo naslova in dovoljenje za prebivanje urediš v ustreznem postopku pri upravni enoti.",
-                  "FURS med drugim presoja uradno prijavljeno stalno prebivališče, običajno bivališče, središče osebnih in ekonomskih interesov ter prisotnost v Sloveniji več kot 183 dni v koledarskem letu. Druge vezi lahko zadoščajo že pred tem pragom."
+                  "Če se preseliš ali vrneš v Slovenijo in vzpostaviš vezi, ki vplivajo na davčno rezidentstvo, vloži vlogo pri FURS-u za ugotovitev statusa.",
+                  "Davčni status ureja FURS.",
+                  "Prijavo naslova in dovoljenje za prebivanje urediš v ustreznem postopku pri upravni enoti."
+                ]
+              },
+              {
+                "title": "Kaj preverja FURS?",
+                "markdown": "- FURS upošteva prijavljeno stalno prebivališče in običajno bivališče.\n- Preveri tudi središče tvojih osebnih in ekonomskih interesov.\n- Eno od meril je prisotnost v Sloveniji več kot 183 dni v koledarskem letu.\n- Druge vezi lahko zadoščajo že pred tem pragom.",
+                "type": "eligibility",
+                "items": [
+                  "FURS upošteva prijavljeno stalno prebivališče in običajno bivališče.",
+                  "Preveri tudi središče tvojih osebnih in ekonomskih interesov.",
+                  "Eno od meril je prisotnost v Sloveniji več kot 183 dni v koledarskem letu.",
+                  "Druge vezi lahko zadoščajo že pred tem pragom."
                 ]
               },
               {
                 "title": "Če si v Sloveniji izključno zaradi študija",
-                "markdown": "- FURS navaja, da se oseba, ki je v Slovenijo prišla izključno zaradi študija, šteje za nerezidenta. Če izpolnjuješ merila za rezidentstvo ali so se ti okoliščine spremenile, lahko vložiš vlogo, da FURS ugotovi tvoj status.\n- Če te dve državi štejeta za davčnega rezidenta, to navedi FURS-u. Sporazum o izogibanju dvojnega obdavčevanja lahko vpliva na status za to obdobje.",
+                "markdown": "- FURS navaja, da se oseba, ki je v Slovenijo prišla izključno zaradi študija, šteje za nerezidenta.\n- Če izpolnjuješ merila za rezidentstvo ali so se ti okoliščine spremenile, lahko vložiš vlogo, da FURS ugotovi tvoj status.\n- Če te dve državi štejeta za davčnega rezidenta, to navedi FURS-u.\n- Sporazum o izogibanju dvojnega obdavčevanja lahko vpliva na status za to obdobje.",
                 "type": "warning",
                 "items": [
-                  "FURS navaja, da se oseba, ki je v Slovenijo prišla izključno zaradi študija, šteje za nerezidenta. Če izpolnjuješ merila za rezidentstvo ali so se ti okoliščine spremenile, lahko vložiš vlogo, da FURS ugotovi tvoj status.",
-                  "Če te dve državi štejeta za davčnega rezidenta, to navedi FURS-u. Sporazum o izogibanju dvojnega obdavčevanja lahko vpliva na status za to obdobje."
+                  "FURS navaja, da se oseba, ki je v Slovenijo prišla izključno zaradi študija, šteje za nerezidenta.",
+                  "Če izpolnjuješ merila za rezidentstvo ali so se ti okoliščine spremenile, lahko vložiš vlogo, da FURS ugotovi tvoj status.",
+                  "Če te dve državi štejeta za davčnega rezidenta, to navedi FURS-u.",
+                  "Sporazum o izogibanju dvojnega obdavčevanja lahko vpliva na status za to obdobje."
                 ]
               },
               {
                 "title": "Kateri rok velja?",
-                "markdown": "- eDavki navaja rok 8 dni od nastanka spremembe, ki vpliva na davčno rezidentstvo. Ugotovi datum te spremembe in pripravi ustrezna dokazila.",
+                "markdown": "- eDavki navaja rok 8 dni od nastanka spremembe, ki vpliva na davčno rezidentstvo.\n- Ugotovi datum te spremembe in pripravi ustrezna dokazila.",
                 "type": "deadline",
                 "items": [
-                  "eDavki navaja rok 8 dni od nastanka spremembe, ki vpliva na davčno rezidentstvo. Ugotovi datum te spremembe in pripravi ustrezna dokazila."
+                  "eDavki navaja rok 8 dni od nastanka spremembe, ki vpliva na davčno rezidentstvo.",
+                  "Ugotovi datum te spremembe in pripravi ustrezna dokazila."
                 ]
               }
             ]
           }
         },
-        "en": "## When should you apply?\n\n- If you move or return to Slovenia and establish ties that affect tax residence, apply to FURS for a determination. FURS deals with tax status. Address registration and residence permits are handled through the respective administrative unit procedures.\n- FURS considers factors including officially registered permanent residence, habitual residence, the centre of personal and economic interests, and presence in Slovenia for more than 183 days in a calendar year. Other ties may be sufficient before reaching that threshold.\n\n## If you are in Slovenia solely to study\n\n- FURS states that a person who came solely to study is treated as a non-resident. If you meet residence criteria or your circumstances have changed, you can apply for FURS to determine your status.\n- If two countries treat you as a tax resident, tell FURS. A double taxation treaty may affect your status for that period.\n\n## What is the deadline?\n\n- eDavki gives a deadline of 8 days from the change that affects tax residence. Identify the date of that change and gather the supporting evidence.",
-        "sl": "## Kdaj vložiš vlogo?\n\n- Če se preseliš ali vrneš v Slovenijo in vzpostaviš vezi, ki vplivajo na davčno rezidentstvo, vloži vlogo pri FURS-u za ugotovitev statusa. Davčni status ureja FURS. Prijavo naslova in dovoljenje za prebivanje urediš v ustreznem postopku pri upravni enoti.\n- FURS med drugim presoja uradno prijavljeno stalno prebivališče, običajno bivališče, središče osebnih in ekonomskih interesov ter prisotnost v Sloveniji več kot 183 dni v koledarskem letu. Druge vezi lahko zadoščajo že pred tem pragom.\n\n## Če si v Sloveniji izključno zaradi študija\n\n- FURS navaja, da se oseba, ki je v Slovenijo prišla izključno zaradi študija, šteje za nerezidenta. Če izpolnjuješ merila za rezidentstvo ali so se ti okoliščine spremenile, lahko vložiš vlogo, da FURS ugotovi tvoj status.\n- Če te dve državi štejeta za davčnega rezidenta, to navedi FURS-u. Sporazum o izogibanju dvojnega obdavčevanja lahko vpliva na status za to obdobje.\n\n## Kateri rok velja?\n\n- eDavki navaja rok 8 dni od nastanka spremembe, ki vpliva na davčno rezidentstvo. Ugotovi datum te spremembe in pripravi ustrezna dokazila."
+        "en": "## When should you apply?\n\n- If you move or return to Slovenia and establish ties that affect tax residence, apply to FURS for a determination.\n- FURS deals with tax status.\n- Address registration and residence permits are handled through the respective administrative unit procedures.\n\n## What does FURS consider?\n\n- FURS considers your registered permanent residence and your habitual home.\n- It also considers where your personal and economic interests are centred.\n- One criterion is presence in Slovenia for more than 183 days in the calendar year.\n- Other ties may be sufficient before reaching that threshold.\n\n## If you are in Slovenia solely to study\n\n- FURS states that a person who came solely to study is treated as a non-resident.\n- If you meet residence criteria or your circumstances have changed, you can apply for FURS to determine your status.\n- If two countries treat you as a tax resident, tell FURS.\n- A double taxation treaty may affect your status for that period.\n\n## What is the deadline?\n\n- eDavki gives a deadline of 8 days from the change that affects tax residence.\n- Identify the date of that change and gather the supporting evidence.",
+        "sl": "## Kdaj vložiš vlogo?\n\n- Če se preseliš ali vrneš v Slovenijo in vzpostaviš vezi, ki vplivajo na davčno rezidentstvo, vloži vlogo pri FURS-u za ugotovitev statusa.\n- Davčni status ureja FURS.\n- Prijavo naslova in dovoljenje za prebivanje urediš v ustreznem postopku pri upravni enoti.\n\n## Kaj preverja FURS?\n\n- FURS upošteva prijavljeno stalno prebivališče in običajno bivališče.\n- Preveri tudi središče tvojih osebnih in ekonomskih interesov.\n- Eno od meril je prisotnost v Sloveniji več kot 183 dni v koledarskem letu.\n- Druge vezi lahko zadoščajo že pred tem pragom.\n\n## Če si v Sloveniji izključno zaradi študija\n\n- FURS navaja, da se oseba, ki je v Slovenijo prišla izključno zaradi študija, šteje za nerezidenta.\n- Če izpolnjuješ merila za rezidentstvo ali so se ti okoliščine spremenile, lahko vložiš vlogo, da FURS ugotovi tvoj status.\n- Če te dve državi štejeta za davčnega rezidenta, to navedi FURS-u.\n- Sporazum o izogibanju dvojnega obdavčevanja lahko vpliva na status za to obdobje.\n\n## Kateri rok velja?\n\n- eDavki navaja rok 8 dni od nastanka spremembe, ki vpliva na davčno rezidentstvo.\n- Ugotovi datum te spremembe in pripravi ustrezna dokazila."
       },
       "ciljna_skupina": "ALL"
     },
@@ -12176,7 +15218,7 @@ declare
         "sl": "Pripravi podatke in dokazila"
       },
       "opis": {
-        "sr": "## Koje podatke pripremaš?\n\n- Pronađi slovenačku davčnu številku. Ako je još nemaš, pogledaj vodič Dobijanje slovenačkog poreskog broja i postupak DR-02.\n- Zapiši adresu u Sloveniji, prethodnu adresu u inostranstvu, datum dolaska, planirano trajanje boravka i period za koji tražiš odluku. Pripremi podatke o tome gde živiš i gde su ti posao, porodica ili druge važne veze.\n\n## Koje dokaze prilažeš?\n\n- Priloži dokaze koji potkrepljuju tvoje navode. Na primer, priloži kopiju jedinstvene dozvole za boravak i rad ako ga imaš, ugovor o zakupu ako iznajmljuješ stan ili ugovor o radu ako se pozivaš na zaposlenje.\n- Prema slučaju pripremi dokaz o prijavljenoj adresi, radnu dozvolu ili potvrdu o studiranju. FURS može tražiti i dokaze o adresi partnera ili dece.",
+        "sr": "## Koje podatke pripremaš?\n\n- Pronađi slovenačku davčnu številku.\n- Ako je još nemaš, pogledaj vodič Dobijanje slovenačkog poreskog broja i postupak DR-02.\n- Zapiši adresu u Sloveniji, prethodnu adresu u inostranstvu, datum dolaska, planirano trajanje boravka i period za koji tražiš odluku.\n- Pripremi podatke o tome gde živiš i gde su ti posao, porodica ili druge važne veze.\n\n## Koje dokaze prilažeš?\n\n- Priloži dokaze koji potkrepljuju tvoje navode.\n- Ako imaš jedinstvenu dozvolu za boravak i rad, priloži kopiju.\n- Ako iznajmljuješ stan, priloži ugovor o zakupu.\n- Ako se pozivaš na zaposlenje, priloži ugovor o radu.\n- Prema slučaju pripremi dokaz o prijavljenoj adresi, radnu dozvolu ili potvrdu o studiranju.\n- FURS može tražiti i dokaze o adresi partnera ili dece.",
         "_meta": {
           "slug": "collect-residency-evidence",
           "summary": {
@@ -12277,67 +15319,85 @@ declare
             "sr": [
               {
                 "title": "Koje podatke pripremaš?",
-                "markdown": "- Pronađi slovenačku davčnu številku. Ako je još nemaš, pogledaj vodič Dobijanje slovenačkog poreskog broja i postupak DR-02.\n- Zapiši adresu u Sloveniji, prethodnu adresu u inostranstvu, datum dolaska, planirano trajanje boravka i period za koji tražiš odluku. Pripremi podatke o tome gde živiš i gde su ti posao, porodica ili druge važne veze.",
+                "markdown": "- Pronađi slovenačku davčnu številku.\n- Ako je još nemaš, pogledaj vodič Dobijanje slovenačkog poreskog broja i postupak DR-02.\n- Zapiši adresu u Sloveniji, prethodnu adresu u inostranstvu, datum dolaska, planirano trajanje boravka i period za koji tražiš odluku.\n- Pripremi podatke o tome gde živiš i gde su ti posao, porodica ili druge važne veze.",
                 "type": "actions",
                 "items": [
-                  "Pronađi slovenačku davčnu številku. Ako je još nemaš, pogledaj vodič Dobijanje slovenačkog poreskog broja i postupak DR-02.",
-                  "Zapiši adresu u Sloveniji, prethodnu adresu u inostranstvu, datum dolaska, planirano trajanje boravka i period za koji tražiš odluku. Pripremi podatke o tome gde živiš i gde su ti posao, porodica ili druge važne veze."
+                  "Pronađi slovenačku davčnu številku.",
+                  "Ako je još nemaš, pogledaj vodič Dobijanje slovenačkog poreskog broja i postupak DR-02.",
+                  "Zapiši adresu u Sloveniji, prethodnu adresu u inostranstvu, datum dolaska, planirano trajanje boravka i period za koji tražiš odluku.",
+                  "Pripremi podatke o tome gde živiš i gde su ti posao, porodica ili druge važne veze."
                 ]
               },
               {
                 "title": "Koje dokaze prilažeš?",
-                "markdown": "- Priloži dokaze koji potkrepljuju tvoje navode. Na primer, priloži kopiju jedinstvene dozvole za boravak i rad ako ga imaš, ugovor o zakupu ako iznajmljuješ stan ili ugovor o radu ako se pozivaš na zaposlenje.\n- Prema slučaju pripremi dokaz o prijavljenoj adresi, radnu dozvolu ili potvrdu o studiranju. FURS može tražiti i dokaze o adresi partnera ili dece.",
+                "markdown": "- Priloži dokaze koji potkrepljuju tvoje navode.\n- Ako imaš jedinstvenu dozvolu za boravak i rad, priloži kopiju.\n- Ako iznajmljuješ stan, priloži ugovor o zakupu.\n- Ako se pozivaš na zaposlenje, priloži ugovor o radu.\n- Prema slučaju pripremi dokaz o prijavljenoj adresi, radnu dozvolu ili potvrdu o studiranju.\n- FURS može tražiti i dokaze o adresi partnera ili dece.",
                 "type": "actions",
                 "items": [
-                  "Priloži dokaze koji potkrepljuju tvoje navode. Na primer, priloži kopiju jedinstvene dozvole za boravak i rad ako ga imaš, ugovor o zakupu ako iznajmljuješ stan ili ugovor o radu ako se pozivaš na zaposlenje.",
-                  "Prema slučaju pripremi dokaz o prijavljenoj adresi, radnu dozvolu ili potvrdu o studiranju. FURS može tražiti i dokaze o adresi partnera ili dece."
+                  "Priloži dokaze koji potkrepljuju tvoje navode.",
+                  "Ako imaš jedinstvenu dozvolu za boravak i rad, priloži kopiju.",
+                  "Ako iznajmljuješ stan, priloži ugovor o zakupu.",
+                  "Ako se pozivaš na zaposlenje, priloži ugovor o radu.",
+                  "Prema slučaju pripremi dokaz o prijavljenoj adresi, radnu dozvolu ili potvrdu o studiranju.",
+                  "FURS može tražiti i dokaze o adresi partnera ili dece."
                 ]
               }
             ],
             "en": [
               {
                 "title": "Which details should you gather?",
-                "markdown": "- Find your Slovenian tax number. If you do not have one yet, see the guide to getting a Slovenian tax number and the DR-02 procedure.\n- Write down your Slovenian address, previous address abroad, arrival date, expected length of stay and the period you want the decision to cover. Gather details about where you live and where your job, family or other important ties are.",
+                "markdown": "- Find your Slovenian tax number.\n- If you do not have one yet, see the guide to getting a Slovenian tax number and the DR-02 procedure.\n- Write down your Slovenian address, previous address abroad, arrival date, expected length of stay and the period you want the decision to cover.\n- Gather details about where you live and where your job, family or other important ties are.",
                 "type": "actions",
                 "items": [
-                  "Find your Slovenian tax number. If you do not have one yet, see the guide to getting a Slovenian tax number and the DR-02 procedure.",
-                  "Write down your Slovenian address, previous address abroad, arrival date, expected length of stay and the period you want the decision to cover. Gather details about where you live and where your job, family or other important ties are."
+                  "Find your Slovenian tax number.",
+                  "If you do not have one yet, see the guide to getting a Slovenian tax number and the DR-02 procedure.",
+                  "Write down your Slovenian address, previous address abroad, arrival date, expected length of stay and the period you want the decision to cover.",
+                  "Gather details about where you live and where your job, family or other important ties are."
                 ]
               },
               {
                 "title": "Which evidence should you attach?",
-                "markdown": "- Attach evidence supporting your statements. For example, include a copy of your single permit if you hold one, your lease if you rent, or your employment contract if employment is relevant to the application.\n- Depending on your case, prepare proof of registered residence, a work permit or proof of study. FURS may also request proof of your partner’s or children’s address.",
+                "markdown": "- Attach evidence supporting your statements.\n- If you have a single residence and work permit, attach a copy.\n- If you rent your home, attach the tenancy agreement.\n- If you rely on employment, attach your employment contract.\n- Depending on your case, prepare proof of registered residence, a work permit or proof of study.\n- FURS may also request proof of your partner’s or children’s address.",
                 "type": "actions",
                 "items": [
-                  "Attach evidence supporting your statements. For example, include a copy of your single permit if you hold one, your lease if you rent, or your employment contract if employment is relevant to the application.",
-                  "Depending on your case, prepare proof of registered residence, a work permit or proof of study. FURS may also request proof of your partner’s or children’s address."
+                  "Attach evidence supporting your statements.",
+                  "If you have a single residence and work permit, attach a copy.",
+                  "If you rent your home, attach the tenancy agreement.",
+                  "If you rely on employment, attach your employment contract.",
+                  "Depending on your case, prepare proof of registered residence, a work permit or proof of study.",
+                  "FURS may also request proof of your partner’s or children’s address."
                 ]
               }
             ],
             "sl": [
               {
                 "title": "Katere podatke pripraviš?",
-                "markdown": "- Poišči slovensko davčno številko. Če je še nimaš, poglej vodič Pridobitev slovenske davčne številke in postopek DR-02.\n- Zapiši naslov v Sloveniji, prejšnji naslov v tujini, datum prihoda, predvideno trajanje bivanja in obdobje, za katero želiš odločbo. Pripravi podatke o tem, kje živiš ter kje imaš zaposlitev, družino ali druge pomembne vezi.",
+                "markdown": "- Poišči slovensko davčno številko.\n- Če je še nimaš, poglej vodič Pridobitev slovenske davčne številke in postopek DR-02.\n- Zapiši naslov v Sloveniji, prejšnji naslov v tujini, datum prihoda, predvideno trajanje bivanja in obdobje, za katero želiš odločbo.\n- Pripravi podatke o tem, kje živiš ter kje imaš zaposlitev, družino ali druge pomembne vezi.",
                 "type": "actions",
                 "items": [
-                  "Poišči slovensko davčno številko. Če je še nimaš, poglej vodič Pridobitev slovenske davčne številke in postopek DR-02.",
-                  "Zapiši naslov v Sloveniji, prejšnji naslov v tujini, datum prihoda, predvideno trajanje bivanja in obdobje, za katero želiš odločbo. Pripravi podatke o tem, kje živiš ter kje imaš zaposlitev, družino ali druge pomembne vezi."
+                  "Poišči slovensko davčno številko.",
+                  "Če je še nimaš, poglej vodič Pridobitev slovenske davčne številke in postopek DR-02.",
+                  "Zapiši naslov v Sloveniji, prejšnji naslov v tujini, datum prihoda, predvideno trajanje bivanja in obdobje, za katero želiš odločbo.",
+                  "Pripravi podatke o tem, kje živiš ter kje imaš zaposlitev, družino ali druge pomembne vezi."
                 ]
               },
               {
                 "title": "Katera dokazila priložiš?",
-                "markdown": "- Priloži dokazila za svoje navedbe. Na primer, priloži kopijo enotnega dovoljenja, če ga imaš, najemno pogodbo, če najemaš stanovanje, ali pogodbo o zaposlitvi, če navajaš zaposlitev.\n- Glede na primer pripravi dokazilo o prijavljenem prebivališču, delovno dovoljenje ali potrdilo o študiju. FURS lahko zahteva tudi dokazila o naslovu partnerja ali otrok.",
+                "markdown": "- Priloži dokazila za svoje navedbe.\n- Če imaš enotno dovoljenje za prebivanje in delo, priloži kopijo.\n- Če najemaš stanovanje, priloži najemno pogodbo.\n- Če se sklicuješ na zaposlitev, priloži pogodbo o zaposlitvi.\n- Glede na primer pripravi dokazilo o prijavljenem prebivališču, delovno dovoljenje ali potrdilo o študiju.\n- FURS lahko zahteva tudi dokazila o naslovu partnerja ali otrok.",
                 "type": "actions",
                 "items": [
-                  "Priloži dokazila za svoje navedbe. Na primer, priloži kopijo enotnega dovoljenja, če ga imaš, najemno pogodbo, če najemaš stanovanje, ali pogodbo o zaposlitvi, če navajaš zaposlitev.",
-                  "Glede na primer pripravi dokazilo o prijavljenem prebivališču, delovno dovoljenje ali potrdilo o študiju. FURS lahko zahteva tudi dokazila o naslovu partnerja ali otrok."
+                  "Priloži dokazila za svoje navedbe.",
+                  "Če imaš enotno dovoljenje za prebivanje in delo, priloži kopijo.",
+                  "Če najemaš stanovanje, priloži najemno pogodbo.",
+                  "Če se sklicuješ na zaposlitev, priloži pogodbo o zaposlitvi.",
+                  "Glede na primer pripravi dokazilo o prijavljenem prebivališču, delovno dovoljenje ali potrdilo o študiju.",
+                  "FURS lahko zahteva tudi dokazila o naslovu partnerja ali otrok."
                 ]
               }
             ]
           }
         },
-        "en": "## Which details should you gather?\n\n- Find your Slovenian tax number. If you do not have one yet, see the guide to getting a Slovenian tax number and the DR-02 procedure.\n- Write down your Slovenian address, previous address abroad, arrival date, expected length of stay and the period you want the decision to cover. Gather details about where you live and where your job, family or other important ties are.\n\n## Which evidence should you attach?\n\n- Attach evidence supporting your statements. For example, include a copy of your single permit if you hold one, your lease if you rent, or your employment contract if employment is relevant to the application.\n- Depending on your case, prepare proof of registered residence, a work permit or proof of study. FURS may also request proof of your partner’s or children’s address.",
-        "sl": "## Katere podatke pripraviš?\n\n- Poišči slovensko davčno številko. Če je še nimaš, poglej vodič Pridobitev slovenske davčne številke in postopek DR-02.\n- Zapiši naslov v Sloveniji, prejšnji naslov v tujini, datum prihoda, predvideno trajanje bivanja in obdobje, za katero želiš odločbo. Pripravi podatke o tem, kje živiš ter kje imaš zaposlitev, družino ali druge pomembne vezi.\n\n## Katera dokazila priložiš?\n\n- Priloži dokazila za svoje navedbe. Na primer, priloži kopijo enotnega dovoljenja, če ga imaš, najemno pogodbo, če najemaš stanovanje, ali pogodbo o zaposlitvi, če navajaš zaposlitev.\n- Glede na primer pripravi dokazilo o prijavljenem prebivališču, delovno dovoljenje ali potrdilo o študiju. FURS lahko zahteva tudi dokazila o naslovu partnerja ali otrok."
+        "en": "## Which details should you gather?\n\n- Find your Slovenian tax number.\n- If you do not have one yet, see the guide to getting a Slovenian tax number and the DR-02 procedure.\n- Write down your Slovenian address, previous address abroad, arrival date, expected length of stay and the period you want the decision to cover.\n- Gather details about where you live and where your job, family or other important ties are.\n\n## Which evidence should you attach?\n\n- Attach evidence supporting your statements.\n- If you have a single residence and work permit, attach a copy.\n- If you rent your home, attach the tenancy agreement.\n- If you rely on employment, attach your employment contract.\n- Depending on your case, prepare proof of registered residence, a work permit or proof of study.\n- FURS may also request proof of your partner’s or children’s address.",
+        "sl": "## Katere podatke pripraviš?\n\n- Poišči slovensko davčno številko.\n- Če je še nimaš, poglej vodič Pridobitev slovenske davčne številke in postopek DR-02.\n- Zapiši naslov v Sloveniji, prejšnji naslov v tujini, datum prihoda, predvideno trajanje bivanja in obdobje, za katero želiš odločbo.\n- Pripravi podatke o tem, kje živiš ter kje imaš zaposlitev, družino ali druge pomembne vezi.\n\n## Katera dokazila priložiš?\n\n- Priloži dokazila za svoje navedbe.\n- Če imaš enotno dovoljenje za prebivanje in delo, priloži kopijo.\n- Če najemaš stanovanje, priloži najemno pogodbo.\n- Če se sklicuješ na zaposlitev, priloži pogodbo o zaposlitvi.\n- Glede na primer pripravi dokazilo o prijavljenem prebivališču, delovno dovoljenje ali potrdilo o študiju.\n- FURS lahko zahteva tudi dokazila o naslovu partnerja ali otrok."
       },
       "ciljna_skupina": "ALL"
     },
@@ -12350,7 +15410,7 @@ declare
         "sl": "Izpolni vlogo za prihod v Slovenijo"
       },
       "opis": {
-        "sr": "## Identifikacija posameznika\n\n- Ime in priimek — upiši svoje puno ime i prezime.\n- Davčna številka — upiši slovenački poreski broj.\n- Naslov v Sloveniji — upiši adresu na kojoj stanuješ u Sloveniji.\n- Datum rojstva — upiši datum rođenja.\n- Naslov v tujini pred prihodom v Republiko Slovenijo — upiši adresu na kojoj si živeo pre dolaska.\n- Kontaktni podatki (e-naslov, telefon) — upiši mejl i broj telefona na kojima si dostupan.\n- Datum prihoda v Republiko Slovenijo — upiši stvarni datum dolaska u formatu DD.MM.GGGG.\n- V Sloveniji boste bivali — označi stalno ili začasno. Za privremeni boravak upiši predviđene datume od i do.\n- Vloga se nanaša na — označi obdobje od i upiši početni datum ili označi obdobje, ko so izpolnjeni pogoji ako tražiš da se utvrdi period u kojem ispunjavaš uslove rezidentstva.\n\n## Razlog prihoda oziroma bivanja\n\n- Označi stvarni razlog. Opcije za rad razlikuju zaposlenje kod slovenačkog poslodavca na teritoriji Slovenije, dnevni dolazak na posao iz druge države, rad kod slovenačkog poslodavca pretežno izvan Slovenije (više od 183 dana u kalendarskoj godini) i upućivanje na rad u Sloveniju od stranog poslodavca.\n- Ako obavljaš delatnost u Sloveniji, označi opravljanje dejavnosti v Sloveniji. Ako dolaziš kao partner, dete ili drugi izdržavani član porodice, u Ime/priimek upiši ime i prezime te osobe, u DŠ njen poreski broj, u razmerje vaš odnos, a u čas bivanja v Sloveniji predviđeno trajanje boravka.\n- Opcija 1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 odnosi se na posebne slučajeve, uključujući određene diplomatske i konzularne statuse i rad za međunarodne organizacije ili ustanove EU. Pre označavanja proveri tačne uslove u uputstvu.\n- Ako nijedna prethodna opcija ne odgovara, označi drugi razlogi i navedi konkretan razlog, na primer studiranje, penzionisanje ili lečenje.\n\n## Izjava o zakonskem stanu\n\n- Označi da li si sam ili u braku odnosno vanbračnoj zajednici, i da li imaš decu. Gde je primenljivo, označi da li partner ili deca žive v tujini ili v Sloveniji. Ako žive u različitim državama, razjasni to u Drugi podatki.\n\n## Vezi v Sloveniji in vezi v tujini\n\n- Središče vaših osebnih interesov — označi gde su ti najvažnije lične veze, na primer gde žive partner ili deca. Ako označiš TUJINA, upiši državu. Ako nemaš lične veze ni u jednoj državi, obrazac ima opciju OSEBNIH VEZI NIMAM V NOBENI DRŽAVI.\n- Središče vaših ekonomskih interesov — označi gde su ti glavni posao, delatnost, imovina ili ulaganja. Ako su u inostranstvu, upiši državu.\n- Običajno bivališče — označi državu u kojoj redovno živiš u ustaljenom toku života. Ako označiš TUJINA, upiši državu. Obrazac ovde pita gde uobičajeno živiš duže od jedne godine.\n\n## Drugi podatki\n\n- Objasni važne okolnosti koje prethodna polja ne pokrivaju, na primer kada si se vratio u Sloveniju ili zašto su tvoje lične i ekonomske veze u različitim državama.\n\n## Priloge i potpis\n\n- U Priloge označi kopije koje šalješ i dopiši ostale dokaze. U V/Na upiši mesto, u dne datum, a u Podpis davčnega zavezanca/ke se potpiši. Potpisom potvrđuješ da su podaci istiniti, tačni i potpuni.",
+        "sr": "## Identifikacija posameznika\n\n- Ime in priimek — upiši svoje puno ime i prezime.\n- Davčna številka — upiši slovenački poreski broj.\n- Naslov v Sloveniji — upiši adresu na kojoj stanuješ u Sloveniji.\n- Datum rojstva — upiši datum rođenja.\n- Naslov v tujini pred prihodom v Republiko Slovenijo — upiši adresu na kojoj si živeo pre dolaska.\n- Kontaktni podatki (e-naslov, telefon) — upiši mejl i broj telefona na kojima si dostupan.\n\n## Datum dolaska i period za koji podnosiš zahtev\n\n- Datum prihoda v Republiko Slovenijo — upiši stvarni datum dolaska u formatu DD.MM.GGGG.\n- V Sloveniji boste bivali — označi stalno ili začasno.\n- Za privremeni boravak upiši predviđene datume od i do.\n- U Vloga se nanaša na označi obdobje od i upiši početni datum.\n- Ako tražiš da FURS utvrdi period kada ispunjavaš uslove, označi obdobje, ko so izpolnjeni pogoji.\n\n## Razlog prihoda oziroma bivanja — posao\n\n- Označi stvarni razlog.\n- Ako radiš u Sloveniji za slovenačkog poslodavca, označi odgovarajuću opciju.\n- Za svakodnevni dolazak na posao iz druge države koristi posebnu opciju.\n- Označi rad pretežno van Slovenije ako za slovenačkog poslodavca tamo radiš više od 183 dana u kalendarskoj godini.\n- Ako te strani poslodavac upućuje na rad u Sloveniju, označi tu opciju.\n- Ako obavljaš delatnost u Sloveniji, označi opravljanje dejavnosti v Sloveniji.\n\n## Ako dolaziš kao član porodice\n\n- Ako dolaziš kao izdržavani partner, dete ili drugi član porodice, popuni podatke o osobi preko koje dolaziš.\n- U Ime/priimek upiši ime i prezime te osobe.\n- U DŠ upiši njen poreski broj.\n- U razmerje navedi vaš odnos.\n- U čas bivanja v Sloveniji navedi predviđeno trajanje boravka.\n\n## Posebni i ostali razlozi dolaska\n\n- Opcija 1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 odnosi se na posebne statuse.\n- Primeri uključuju određene diplomatske i konzularne statuse i rad za međunarodne organizacije ili ustanove EU.\n- Pre označavanja proveri tačne uslove u uputstvu.\n- Ako nijedna prethodna opcija ne odgovara, označi drugi razlogi i navedi konkretan razlog, na primer studiranje, penzionisanje ili lečenje.\n\n## Izjava o zakonskem stanu\n\n- Označi da li si sam ili u braku odnosno vanbračnoj zajednici, i da li imaš decu.\n- Gde je primenljivo, označi da li partner ili deca žive v tujini ili v Sloveniji.\n- Ako žive u različitim državama, razjasni to u Drugi podatki.\n\n## Vezi v Sloveniji in vezi v tujini\n\n- Središče vaših osebnih interesov — označi gde su ti najvažnije lične veze, na primer gde žive partner ili deca.\n- Ako označiš TUJINA, upiši državu.\n- Ako nemaš lične veze ni u jednoj državi, obrazac ima opciju OSEBNIH VEZI NIMAM V NOBENI DRŽAVI.\n\n## Ekonomski interesi i uobičajeno boravište\n\n- Središče vaših ekonomskih interesov — označi gde su ti glavni posao, delatnost, imovina ili ulaganja.\n- Ako su u inostranstvu, upiši državu.\n- Običajno bivališče — označi državu u kojoj redovno živiš u ustaljenom toku života.\n- Ako označiš TUJINA, upiši državu.\n- Obrazac ovde pita gde uobičajeno živiš duže od jedne godine.\n\n## Drugi podatki\n\n- Navedi važne okolnosti koje prethodna polja ne pokrivaju.\n- Na primer, navedi kada si se vratio ili zašto su ti lične i ekonomske veze u različitim državama.\n\n## Priloge i potpis\n\n- U Priloge označi kopije koje šalješ i dopiši ostale dokaze.\n- U V/Na upiši mesto, u dne datum, a u Podpis davčnega zavezanca/ke se potpiši.\n- Potpisom potvrđuješ da su podaci istiniti, tačni i potpuni.",
         "_meta": {
           "slug": "complete-arrival-questionnaire",
           "summary": {
@@ -12384,7 +15444,7 @@ declare
             "sr": [
               {
                 "title": "Identifikacija posameznika",
-                "markdown": "- Ime in priimek — upiši svoje puno ime i prezime.\n- Davčna številka — upiši slovenački poreski broj.\n- Naslov v Sloveniji — upiši adresu na kojoj stanuješ u Sloveniji.\n- Datum rojstva — upiši datum rođenja.\n- Naslov v tujini pred prihodom v Republiko Slovenijo — upiši adresu na kojoj si živeo pre dolaska.\n- Kontaktni podatki (e-naslov, telefon) — upiši mejl i broj telefona na kojima si dostupan.\n- Datum prihoda v Republiko Slovenijo — upiši stvarni datum dolaska u formatu DD.MM.GGGG.\n- V Sloveniji boste bivali — označi stalno ili začasno. Za privremeni boravak upiši predviđene datume od i do.\n- Vloga se nanaša na — označi obdobje od i upiši početni datum ili označi obdobje, ko so izpolnjeni pogoji ako tražiš da se utvrdi period u kojem ispunjavaš uslove rezidentstva.",
+                "markdown": "- Ime in priimek — upiši svoje puno ime i prezime.\n- Davčna številka — upiši slovenački poreski broj.\n- Naslov v Sloveniji — upiši adresu na kojoj stanuješ u Sloveniji.\n- Datum rojstva — upiši datum rođenja.\n- Naslov v tujini pred prihodom v Republiko Slovenijo — upiši adresu na kojoj si živeo pre dolaska.\n- Kontaktni podatki (e-naslov, telefon) — upiši mejl i broj telefona na kojima si dostupan.",
                 "type": "actions",
                 "items": [
                   "Ime in priimek — upiši svoje puno ime i prezime.",
@@ -12392,62 +15452,113 @@ declare
                   "Naslov v Sloveniji — upiši adresu na kojoj stanuješ u Sloveniji.",
                   "Datum rojstva — upiši datum rođenja.",
                   "Naslov v tujini pred prihodom v Republiko Slovenijo — upiši adresu na kojoj si živeo pre dolaska.",
-                  "Kontaktni podatki (e-naslov, telefon) — upiši mejl i broj telefona na kojima si dostupan.",
-                  "Datum prihoda v Republiko Slovenijo — upiši stvarni datum dolaska u formatu DD.MM.GGGG.",
-                  "V Sloveniji boste bivali — označi stalno ili začasno. Za privremeni boravak upiši predviđene datume od i do.",
-                  "Vloga se nanaša na — označi obdobje od i upiši početni datum ili označi obdobje, ko so izpolnjeni pogoji ako tražiš da se utvrdi period u kojem ispunjavaš uslove rezidentstva."
+                  "Kontaktni podatki (e-naslov, telefon) — upiši mejl i broj telefona na kojima si dostupan."
                 ]
               },
               {
-                "title": "Razlog prihoda oziroma bivanja",
-                "markdown": "- Označi stvarni razlog. Opcije za rad razlikuju zaposlenje kod slovenačkog poslodavca na teritoriji Slovenije, dnevni dolazak na posao iz druge države, rad kod slovenačkog poslodavca pretežno izvan Slovenije (više od 183 dana u kalendarskoj godini) i upućivanje na rad u Sloveniju od stranog poslodavca.\n- Ako obavljaš delatnost u Sloveniji, označi opravljanje dejavnosti v Sloveniji. Ako dolaziš kao partner, dete ili drugi izdržavani član porodice, u Ime/priimek upiši ime i prezime te osobe, u DŠ njen poreski broj, u razmerje vaš odnos, a u čas bivanja v Sloveniji predviđeno trajanje boravka.\n- Opcija 1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 odnosi se na posebne slučajeve, uključujući određene diplomatske i konzularne statuse i rad za međunarodne organizacije ili ustanove EU. Pre označavanja proveri tačne uslove u uputstvu.\n- Ako nijedna prethodna opcija ne odgovara, označi drugi razlogi i navedi konkretan razlog, na primer studiranje, penzionisanje ili lečenje.",
+                "title": "Datum dolaska i period za koji podnosiš zahtev",
+                "markdown": "- Datum prihoda v Republiko Slovenijo — upiši stvarni datum dolaska u formatu DD.MM.GGGG.\n- V Sloveniji boste bivali — označi stalno ili začasno.\n- Za privremeni boravak upiši predviđene datume od i do.\n- U Vloga se nanaša na označi obdobje od i upiši početni datum.\n- Ako tražiš da FURS utvrdi period kada ispunjavaš uslove, označi obdobje, ko so izpolnjeni pogoji.",
                 "type": "actions",
                 "items": [
-                  "Označi stvarni razlog. Opcije za rad razlikuju zaposlenje kod slovenačkog poslodavca na teritoriji Slovenije, dnevni dolazak na posao iz druge države, rad kod slovenačkog poslodavca pretežno izvan Slovenije (više od 183 dana u kalendarskoj godini) i upućivanje na rad u Sloveniju od stranog poslodavca.",
-                  "Ako obavljaš delatnost u Sloveniji, označi opravljanje dejavnosti v Sloveniji. Ako dolaziš kao partner, dete ili drugi izdržavani član porodice, u Ime/priimek upiši ime i prezime te osobe, u DŠ njen poreski broj, u razmerje vaš odnos, a u čas bivanja v Sloveniji predviđeno trajanje boravka.",
-                  "Opcija 1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 odnosi se na posebne slučajeve, uključujući određene diplomatske i konzularne statuse i rad za međunarodne organizacije ili ustanove EU. Pre označavanja proveri tačne uslove u uputstvu.",
+                  "Datum prihoda v Republiko Slovenijo — upiši stvarni datum dolaska u formatu DD.MM.GGGG.",
+                  "V Sloveniji boste bivali — označi stalno ili začasno.",
+                  "Za privremeni boravak upiši predviđene datume od i do.",
+                  "U Vloga se nanaša na označi obdobje od i upiši početni datum.",
+                  "Ako tražiš da FURS utvrdi period kada ispunjavaš uslove, označi obdobje, ko so izpolnjeni pogoji."
+                ]
+              },
+              {
+                "title": "Razlog prihoda oziroma bivanja — posao",
+                "markdown": "- Označi stvarni razlog.\n- Ako radiš u Sloveniji za slovenačkog poslodavca, označi odgovarajuću opciju.\n- Za svakodnevni dolazak na posao iz druge države koristi posebnu opciju.\n- Označi rad pretežno van Slovenije ako za slovenačkog poslodavca tamo radiš više od 183 dana u kalendarskoj godini.\n- Ako te strani poslodavac upućuje na rad u Sloveniju, označi tu opciju.\n- Ako obavljaš delatnost u Sloveniji, označi opravljanje dejavnosti v Sloveniji.",
+                "type": "actions",
+                "items": [
+                  "Označi stvarni razlog.",
+                  "Ako radiš u Sloveniji za slovenačkog poslodavca, označi odgovarajuću opciju.",
+                  "Za svakodnevni dolazak na posao iz druge države koristi posebnu opciju.",
+                  "Označi rad pretežno van Slovenije ako za slovenačkog poslodavca tamo radiš više od 183 dana u kalendarskoj godini.",
+                  "Ako te strani poslodavac upućuje na rad u Sloveniju, označi tu opciju.",
+                  "Ako obavljaš delatnost u Sloveniji, označi opravljanje dejavnosti v Sloveniji."
+                ]
+              },
+              {
+                "title": "Ako dolaziš kao član porodice",
+                "markdown": "- Ako dolaziš kao izdržavani partner, dete ili drugi član porodice, popuni podatke o osobi preko koje dolaziš.\n- U Ime/priimek upiši ime i prezime te osobe.\n- U DŠ upiši njen poreski broj.\n- U razmerje navedi vaš odnos.\n- U čas bivanja v Sloveniji navedi predviđeno trajanje boravka.",
+                "type": "actions",
+                "items": [
+                  "Ako dolaziš kao izdržavani partner, dete ili drugi član porodice, popuni podatke o osobi preko koje dolaziš.",
+                  "U Ime/priimek upiši ime i prezime te osobe.",
+                  "U DŠ upiši njen poreski broj.",
+                  "U razmerje navedi vaš odnos.",
+                  "U čas bivanja v Sloveniji navedi predviđeno trajanje boravka."
+                ]
+              },
+              {
+                "title": "Posebni i ostali razlozi dolaska",
+                "markdown": "- Opcija 1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 odnosi se na posebne statuse.\n- Primeri uključuju određene diplomatske i konzularne statuse i rad za međunarodne organizacije ili ustanove EU.\n- Pre označavanja proveri tačne uslove u uputstvu.\n- Ako nijedna prethodna opcija ne odgovara, označi drugi razlogi i navedi konkretan razlog, na primer studiranje, penzionisanje ili lečenje.",
+                "type": "actions",
+                "items": [
+                  "Opcija 1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 odnosi se na posebne statuse.",
+                  "Primeri uključuju određene diplomatske i konzularne statuse i rad za međunarodne organizacije ili ustanove EU.",
+                  "Pre označavanja proveri tačne uslove u uputstvu.",
                   "Ako nijedna prethodna opcija ne odgovara, označi drugi razlogi i navedi konkretan razlog, na primer studiranje, penzionisanje ili lečenje."
                 ]
               },
               {
                 "title": "Izjava o zakonskem stanu",
-                "markdown": "- Označi da li si sam ili u braku odnosno vanbračnoj zajednici, i da li imaš decu. Gde je primenljivo, označi da li partner ili deca žive v tujini ili v Sloveniji. Ako žive u različitim državama, razjasni to u Drugi podatki.",
+                "markdown": "- Označi da li si sam ili u braku odnosno vanbračnoj zajednici, i da li imaš decu.\n- Gde je primenljivo, označi da li partner ili deca žive v tujini ili v Sloveniji.\n- Ako žive u različitim državama, razjasni to u Drugi podatki.",
                 "type": "actions",
                 "items": [
-                  "Označi da li si sam ili u braku odnosno vanbračnoj zajednici, i da li imaš decu. Gde je primenljivo, označi da li partner ili deca žive v tujini ili v Sloveniji. Ako žive u različitim državama, razjasni to u Drugi podatki."
+                  "Označi da li si sam ili u braku odnosno vanbračnoj zajednici, i da li imaš decu.",
+                  "Gde je primenljivo, označi da li partner ili deca žive v tujini ili v Sloveniji.",
+                  "Ako žive u različitim državama, razjasni to u Drugi podatki."
                 ]
               },
               {
                 "title": "Vezi v Sloveniji in vezi v tujini",
-                "markdown": "- Središče vaših osebnih interesov — označi gde su ti najvažnije lične veze, na primer gde žive partner ili deca. Ako označiš TUJINA, upiši državu. Ako nemaš lične veze ni u jednoj državi, obrazac ima opciju OSEBNIH VEZI NIMAM V NOBENI DRŽAVI.\n- Središče vaših ekonomskih interesov — označi gde su ti glavni posao, delatnost, imovina ili ulaganja. Ako su u inostranstvu, upiši državu.\n- Običajno bivališče — označi državu u kojoj redovno živiš u ustaljenom toku života. Ako označiš TUJINA, upiši državu. Obrazac ovde pita gde uobičajeno živiš duže od jedne godine.",
+                "markdown": "- Središče vaših osebnih interesov — označi gde su ti najvažnije lične veze, na primer gde žive partner ili deca.\n- Ako označiš TUJINA, upiši državu.\n- Ako nemaš lične veze ni u jednoj državi, obrazac ima opciju OSEBNIH VEZI NIMAM V NOBENI DRŽAVI.",
                 "type": "actions",
                 "items": [
-                  "Središče vaših osebnih interesov — označi gde su ti najvažnije lične veze, na primer gde žive partner ili deca. Ako označiš TUJINA, upiši državu. Ako nemaš lične veze ni u jednoj državi, obrazac ima opciju OSEBNIH VEZI NIMAM V NOBENI DRŽAVI.",
-                  "Središče vaših ekonomskih interesov — označi gde su ti glavni posao, delatnost, imovina ili ulaganja. Ako su u inostranstvu, upiši državu.",
-                  "Običajno bivališče — označi državu u kojoj redovno živiš u ustaljenom toku života. Ako označiš TUJINA, upiši državu. Obrazac ovde pita gde uobičajeno živiš duže od jedne godine."
+                  "Središče vaših osebnih interesov — označi gde su ti najvažnije lične veze, na primer gde žive partner ili deca.",
+                  "Ako označiš TUJINA, upiši državu.",
+                  "Ako nemaš lične veze ni u jednoj državi, obrazac ima opciju OSEBNIH VEZI NIMAM V NOBENI DRŽAVI."
+                ]
+              },
+              {
+                "title": "Ekonomski interesi i uobičajeno boravište",
+                "markdown": "- Središče vaših ekonomskih interesov — označi gde su ti glavni posao, delatnost, imovina ili ulaganja.\n- Ako su u inostranstvu, upiši državu.\n- Običajno bivališče — označi državu u kojoj redovno živiš u ustaljenom toku života.\n- Ako označiš TUJINA, upiši državu.\n- Obrazac ovde pita gde uobičajeno živiš duže od jedne godine.",
+                "type": "actions",
+                "items": [
+                  "Središče vaših ekonomskih interesov — označi gde su ti glavni posao, delatnost, imovina ili ulaganja.",
+                  "Ako su u inostranstvu, upiši državu.",
+                  "Običajno bivališče — označi državu u kojoj redovno živiš u ustaljenom toku života.",
+                  "Ako označiš TUJINA, upiši državu.",
+                  "Obrazac ovde pita gde uobičajeno živiš duže od jedne godine."
                 ]
               },
               {
                 "title": "Drugi podatki",
-                "markdown": "- Objasni važne okolnosti koje prethodna polja ne pokrivaju, na primer kada si se vratio u Sloveniju ili zašto su tvoje lične i ekonomske veze u različitim državama.",
+                "markdown": "- Navedi važne okolnosti koje prethodna polja ne pokrivaju.\n- Na primer, navedi kada si se vratio ili zašto su ti lične i ekonomske veze u različitim državama.",
                 "type": "actions",
                 "items": [
-                  "Objasni važne okolnosti koje prethodna polja ne pokrivaju, na primer kada si se vratio u Sloveniju ili zašto su tvoje lične i ekonomske veze u različitim državama."
+                  "Navedi važne okolnosti koje prethodna polja ne pokrivaju.",
+                  "Na primer, navedi kada si se vratio ili zašto su ti lične i ekonomske veze u različitim državama."
                 ]
               },
               {
                 "title": "Priloge i potpis",
-                "markdown": "- U Priloge označi kopije koje šalješ i dopiši ostale dokaze. U V/Na upiši mesto, u dne datum, a u Podpis davčnega zavezanca/ke se potpiši. Potpisom potvrđuješ da su podaci istiniti, tačni i potpuni.",
+                "markdown": "- U Priloge označi kopije koje šalješ i dopiši ostale dokaze.\n- U V/Na upiši mesto, u dne datum, a u Podpis davčnega zavezanca/ke se potpiši.\n- Potpisom potvrđuješ da su podaci istiniti, tačni i potpuni.",
                 "type": "actions",
                 "items": [
-                  "U Priloge označi kopije koje šalješ i dopiši ostale dokaze. U V/Na upiši mesto, u dne datum, a u Podpis davčnega zavezanca/ke se potpiši. Potpisom potvrđuješ da su podaci istiniti, tačni i potpuni."
+                  "U Priloge označi kopije koje šalješ i dopiši ostale dokaze.",
+                  "U V/Na upiši mesto, u dne datum, a u Podpis davčnega zavezanca/ke se potpiši.",
+                  "Potpisom potvrđuješ da su podaci istiniti, tačni i potpuni."
                 ]
               }
             ],
             "en": [
               {
                 "title": "Identifikacija posameznika",
-                "markdown": "- Ime in priimek — enter your full name.\n- Davčna številka — enter your Slovenian tax number.\n- Naslov v Sloveniji — enter the address where you live in Slovenia.\n- Datum rojstva — enter your date of birth.\n- Naslov v tujini pred prihodom v Republiko Slovenijo — enter the address where you lived before arriving.\n- Kontaktni podatki (e-naslov, telefon) — enter an email address and phone number where you can be reached.\n- Datum prihoda v Republiko Slovenijo — enter your actual arrival date in DD.MM.YYYY format.\n- V Sloveniji boste bivali — select stalno (permanently) or začasno (temporarily). For a temporary stay, enter the expected start and end dates.\n- Vloga se nanaša na — select obdobje od and enter the start date, or choose obdobje, ko so izpolnjeni pogoji to request a decision for the period in which you meet the tax residence conditions.",
+                "markdown": "- Ime in priimek — enter your full name.\n- Davčna številka — enter your Slovenian tax number.\n- Naslov v Sloveniji — enter the address where you live in Slovenia.\n- Datum rojstva — enter your date of birth.\n- Naslov v tujini pred prihodom v Republiko Slovenijo — enter the address where you lived before arriving.\n- Kontaktni podatki (e-naslov, telefon) — enter an email address and phone number where you can be reached.",
                 "type": "actions",
                 "items": [
                   "Ime in priimek — enter your full name.",
@@ -12455,62 +15566,113 @@ declare
                   "Naslov v Sloveniji — enter the address where you live in Slovenia.",
                   "Datum rojstva — enter your date of birth.",
                   "Naslov v tujini pred prihodom v Republiko Slovenijo — enter the address where you lived before arriving.",
-                  "Kontaktni podatki (e-naslov, telefon) — enter an email address and phone number where you can be reached.",
-                  "Datum prihoda v Republiko Slovenijo — enter your actual arrival date in DD.MM.YYYY format.",
-                  "V Sloveniji boste bivali — select stalno (permanently) or začasno (temporarily). For a temporary stay, enter the expected start and end dates.",
-                  "Vloga se nanaša na — select obdobje od and enter the start date, or choose obdobje, ko so izpolnjeni pogoji to request a decision for the period in which you meet the tax residence conditions."
+                  "Kontaktni podatki (e-naslov, telefon) — enter an email address and phone number where you can be reached."
                 ]
               },
               {
-                "title": "Razlog prihoda oziroma bivanja",
-                "markdown": "- Select the actual reason. The employment options distinguish work in Slovenia for a Slovenian employer, daily commuting from another country, work mainly outside Slovenia for a Slovenian employer (more than 183 days in the calendar year), and an assignment to Slovenia by a foreign employer.\n- If you carry out a business or professional activity in Slovenia, select opravljanje dejavnosti v Sloveniji. If you are coming as a partner, child or other dependant, enter that person’s name in Ime/priimek, tax number in DŠ, your relationship in razmerje and the expected duration in čas bivanja v Sloveniji.\n- 1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 covers special cases, including certain diplomatic or consular statuses and work for international organizations or EU institutions. Check the precise conditions before selecting it.\n- If none of the earlier options applies, select drugi razlogi and specify the reason, such as studying, retirement or medical treatment.",
+                "title": "Arrival date and period covered by the application",
+                "markdown": "- Datum prihoda v Republiko Slovenijo — enter your actual arrival date in DD.MM.YYYY format.\n- V Sloveniji boste bivali — select stalno (permanently) or začasno (temporarily).\n- For a temporary stay, enter the expected start and end dates.\n- Under Vloga se nanaša na, select obdobje od and enter the start date.\n- If you want FURS to establish the qualifying period, select obdobje, ko so izpolnjeni pogoji.",
                 "type": "actions",
                 "items": [
-                  "Select the actual reason. The employment options distinguish work in Slovenia for a Slovenian employer, daily commuting from another country, work mainly outside Slovenia for a Slovenian employer (more than 183 days in the calendar year), and an assignment to Slovenia by a foreign employer.",
-                  "If you carry out a business or professional activity in Slovenia, select opravljanje dejavnosti v Sloveniji. If you are coming as a partner, child or other dependant, enter that person’s name in Ime/priimek, tax number in DŠ, your relationship in razmerje and the expected duration in čas bivanja v Sloveniji.",
-                  "1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 covers special cases, including certain diplomatic or consular statuses and work for international organizations or EU institutions. Check the precise conditions before selecting it.",
+                  "Datum prihoda v Republiko Slovenijo — enter your actual arrival date in DD.MM.YYYY format.",
+                  "V Sloveniji boste bivali — select stalno (permanently) or začasno (temporarily).",
+                  "For a temporary stay, enter the expected start and end dates.",
+                  "Under Vloga se nanaša na, select obdobje od and enter the start date.",
+                  "If you want FURS to establish the qualifying period, select obdobje, ko so izpolnjeni pogoji."
+                ]
+              },
+              {
+                "title": "Razlog prihoda oziroma bivanja — work",
+                "markdown": "- Select the actual reason.\n- If you work in Slovenia for a Slovenian employer, select the corresponding option.\n- Use the separate option if you commute to work daily from another country.\n- Select work mainly abroad if you work outside Slovenia for a Slovenian employer for more than 183 days in the calendar year.\n- If a foreign employer posts you to Slovenia, select that option.\n- If you carry out a business or professional activity in Slovenia, select opravljanje dejavnosti v Sloveniji.",
+                "type": "actions",
+                "items": [
+                  "Select the actual reason.",
+                  "If you work in Slovenia for a Slovenian employer, select the corresponding option.",
+                  "Use the separate option if you commute to work daily from another country.",
+                  "Select work mainly abroad if you work outside Slovenia for a Slovenian employer for more than 183 days in the calendar year.",
+                  "If a foreign employer posts you to Slovenia, select that option.",
+                  "If you carry out a business or professional activity in Slovenia, select opravljanje dejavnosti v Sloveniji."
+                ]
+              },
+              {
+                "title": "If you are joining a family member",
+                "markdown": "- If you arrive as a dependent partner, child or other family member, enter the details of the person you are joining.\n- In Ime/priimek, enter that person’s first name and surname.\n- In DŠ, enter their tax number.\n- In razmerje, enter your relationship.\n- In čas bivanja v Sloveniji, enter the planned length of stay.",
+                "type": "actions",
+                "items": [
+                  "If you arrive as a dependent partner, child or other family member, enter the details of the person you are joining.",
+                  "In Ime/priimek, enter that person’s first name and surname.",
+                  "In DŠ, enter their tax number.",
+                  "In razmerje, enter your relationship.",
+                  "In čas bivanja v Sloveniji, enter the planned length of stay."
+                ]
+              },
+              {
+                "title": "Special and other reasons for arrival",
+                "markdown": "- The option 1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 covers special statuses.\n- Examples include certain diplomatic and consular statuses and work for international organisations or EU institutions.\n- Check the precise conditions before selecting it.\n- If none of the earlier options applies, select drugi razlogi and specify the reason, such as studying, retirement or medical treatment.",
+                "type": "actions",
+                "items": [
+                  "The option 1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 covers special statuses.",
+                  "Examples include certain diplomatic and consular statuses and work for international organisations or EU institutions.",
+                  "Check the precise conditions before selecting it.",
                   "If none of the earlier options applies, select drugi razlogi and specify the reason, such as studying, retirement or medical treatment."
                 ]
               },
               {
                 "title": "Izjava o zakonskem stanu",
-                "markdown": "- Indicate whether you are single, married or in a cohabiting relationship, and whether you have children. Where relevant, mark whether your partner or children live v tujini (abroad) or v Sloveniji (in Slovenia). If they live in different countries, explain in Drugi podatki.",
+                "markdown": "- Indicate whether you are single, married or in a cohabiting relationship, and whether you have children.\n- Where relevant, mark whether your partner or children live v tujini (abroad) or v Sloveniji (in Slovenia).\n- If they live in different countries, explain in Drugi podatki.",
                 "type": "actions",
                 "items": [
-                  "Indicate whether you are single, married or in a cohabiting relationship, and whether you have children. Where relevant, mark whether your partner or children live v tujini (abroad) or v Sloveniji (in Slovenia). If they live in different countries, explain in Drugi podatki."
+                  "Indicate whether you are single, married or in a cohabiting relationship, and whether you have children.",
+                  "Where relevant, mark whether your partner or children live v tujini (abroad) or v Sloveniji (in Slovenia).",
+                  "If they live in different countries, explain in Drugi podatki."
                 ]
               },
               {
                 "title": "Vezi v Sloveniji in vezi v tujini",
-                "markdown": "- Središče vaših osebnih interesov — indicate where your main personal ties are, such as where your partner or children live. If you select TUJINA, enter the country. If you have no personal ties in any country, use OSEBNIH VEZI NIMAM V NOBENI DRŽAVI.\n- Središče vaših ekonomskih interesov — indicate where your main employment, business activity, property or investments are. If abroad, enter the country.\n- Običajno bivališče — indicate the country where you normally live as part of your regular life. If you select TUJINA, enter the country. The form asks where you have habitually lived for more than one year.",
+                "markdown": "- Središče vaših osebnih interesov — indicate where your main personal ties are, such as where your partner or children live.\n- If you select TUJINA, enter the country.\n- If you have no personal ties in any country, use OSEBNIH VEZI NIMAM V NOBENI DRŽAVI.",
                 "type": "actions",
                 "items": [
-                  "Središče vaših osebnih interesov — indicate where your main personal ties are, such as where your partner or children live. If you select TUJINA, enter the country. If you have no personal ties in any country, use OSEBNIH VEZI NIMAM V NOBENI DRŽAVI.",
-                  "Središče vaših ekonomskih interesov — indicate where your main employment, business activity, property or investments are. If abroad, enter the country.",
-                  "Običajno bivališče — indicate the country where you normally live as part of your regular life. If you select TUJINA, enter the country. The form asks where you have habitually lived for more than one year."
+                  "Središče vaših osebnih interesov — indicate where your main personal ties are, such as where your partner or children live.",
+                  "If you select TUJINA, enter the country.",
+                  "If you have no personal ties in any country, use OSEBNIH VEZI NIMAM V NOBENI DRŽAVI."
+                ]
+              },
+              {
+                "title": "Economic interests and habitual residence",
+                "markdown": "- Središče vaših ekonomskih interesov — indicate where your main employment, business activity, property or investments are.\n- If abroad, enter the country.\n- Običajno bivališče — indicate the country where you normally live as part of your regular life.\n- If you select TUJINA, enter the country.\n- The form asks where you have habitually lived for more than one year.",
+                "type": "actions",
+                "items": [
+                  "Središče vaših ekonomskih interesov — indicate where your main employment, business activity, property or investments are.",
+                  "If abroad, enter the country.",
+                  "Običajno bivališče — indicate the country where you normally live as part of your regular life.",
+                  "If you select TUJINA, enter the country.",
+                  "The form asks where you have habitually lived for more than one year."
                 ]
               },
               {
                 "title": "Drugi podatki",
-                "markdown": "- Explain important circumstances not captured by earlier fields, such as when you returned to Slovenia or why your personal and economic ties are in different countries.",
+                "markdown": "- Explain any important circumstances not covered by the previous fields.\n- For example, say when you returned or why your personal and economic ties are in different countries.",
                 "type": "actions",
                 "items": [
-                  "Explain important circumstances not captured by earlier fields, such as when you returned to Slovenia or why your personal and economic ties are in different countries."
+                  "Explain any important circumstances not covered by the previous fields.",
+                  "For example, say when you returned or why your personal and economic ties are in different countries."
                 ]
               },
               {
                 "title": "Priloge and signature",
-                "markdown": "- Under Priloge, mark the copies you are enclosing and list any other evidence. Enter the place in V/Na and the date in dne, then sign in Podpis davčnega zavezanca/ke. Your signature confirms that the information is true, accurate and complete.",
+                "markdown": "- Under Priloge, mark the copies you are enclosing and list any other evidence.\n- Enter the place in V/Na and the date in dne, then sign in Podpis davčnega zavezanca/ke.\n- Your signature confirms that the information is true, accurate and complete.",
                 "type": "actions",
                 "items": [
-                  "Under Priloge, mark the copies you are enclosing and list any other evidence. Enter the place in V/Na and the date in dne, then sign in Podpis davčnega zavezanca/ke. Your signature confirms that the information is true, accurate and complete."
+                  "Under Priloge, mark the copies you are enclosing and list any other evidence.",
+                  "Enter the place in V/Na and the date in dne, then sign in Podpis davčnega zavezanca/ke.",
+                  "Your signature confirms that the information is true, accurate and complete."
                 ]
               }
             ],
             "sl": [
               {
                 "title": "Identifikacija posameznika",
-                "markdown": "- Ime in priimek — vpiši svoje polno ime in priimek.\n- Davčna številka — vpiši slovensko davčno številko.\n- Naslov v Sloveniji — vpiši naslov, na katerem prebivaš v Sloveniji.\n- Datum rojstva — vpiši datum rojstva.\n- Naslov v tujini pred prihodom v Republiko Slovenijo — vpiši naslov, na katerem si prebival pred prihodom.\n- Kontaktni podatki (e-naslov, telefon) — vpiši e-naslov in telefonsko številko, na katerih si dosegljiv.\n- Datum prihoda v Republiko Slovenijo — vpiši dejanski datum prihoda v obliki DD.MM.LLLL.\n- V Sloveniji boste bivali — označi stalno ali začasno. Pri začasnem bivanju vpiši predvidena datuma od in do.\n- Vloga se nanaša na — označi obdobje od in vpiši začetni datum ali označi obdobje, ko so izpolnjeni pogoji, če želiš ugotovitev za obdobje, v katerem izpolnjuješ pogoje za rezidenta.",
+                "markdown": "- Ime in priimek — vpiši svoje polno ime in priimek.\n- Davčna številka — vpiši slovensko davčno številko.\n- Naslov v Sloveniji — vpiši naslov, na katerem prebivaš v Sloveniji.\n- Datum rojstva — vpiši datum rojstva.\n- Naslov v tujini pred prihodom v Republiko Slovenijo — vpiši naslov, na katerem si prebival pred prihodom.\n- Kontaktni podatki (e-naslov, telefon) — vpiši e-naslov in telefonsko številko, na katerih si dosegljiv.",
                 "type": "actions",
                 "items": [
                   "Ime in priimek — vpiši svoje polno ime in priimek.",
@@ -12518,62 +15680,113 @@ declare
                   "Naslov v Sloveniji — vpiši naslov, na katerem prebivaš v Sloveniji.",
                   "Datum rojstva — vpiši datum rojstva.",
                   "Naslov v tujini pred prihodom v Republiko Slovenijo — vpiši naslov, na katerem si prebival pred prihodom.",
-                  "Kontaktni podatki (e-naslov, telefon) — vpiši e-naslov in telefonsko številko, na katerih si dosegljiv.",
-                  "Datum prihoda v Republiko Slovenijo — vpiši dejanski datum prihoda v obliki DD.MM.LLLL.",
-                  "V Sloveniji boste bivali — označi stalno ali začasno. Pri začasnem bivanju vpiši predvidena datuma od in do.",
-                  "Vloga se nanaša na — označi obdobje od in vpiši začetni datum ali označi obdobje, ko so izpolnjeni pogoji, če želiš ugotovitev za obdobje, v katerem izpolnjuješ pogoje za rezidenta."
+                  "Kontaktni podatki (e-naslov, telefon) — vpiši e-naslov in telefonsko številko, na katerih si dosegljiv."
                 ]
               },
               {
-                "title": "Razlog prihoda oziroma bivanja",
-                "markdown": "- Označi dejanski razlog. Možnosti za delo ločujejo zaposlitev pri slovenskem delodajalcu na ozemlju Slovenije, dnevni prihod na delo iz druge države, delo pri slovenskem delodajalcu pretežno zunaj Slovenije (več kot 183 dni v koledarskem letu) in napotitev na delo v Slovenijo s strani tujega delodajalca.\n- Če v Sloveniji opravljaš dejavnost, označi opravljanje dejavnosti v Sloveniji. Če prihajaš kot partner, otrok ali drug vzdrževani družinski član, v Ime/priimek vpiši ime in priimek te osebe, v DŠ njeno davčno številko, v razmerje vajino razmerje in v čas bivanja v Sloveniji predvideno trajanje bivanja.\n- Možnost 1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 se nanaša na posebne primere, med drugim na določene diplomatske in konzularne statuse ter delo za mednarodne organizacije ali ustanove EU. Preden jo označiš, preveri natančne pogoje v navodilih.\n- Če nobena prejšnja možnost ne ustreza, označi drugi razlogi in navedi dejanski razlog, na primer študij, upokojitev ali zdravljenje.",
+                "title": "Datum prihoda in obdobje vloge",
+                "markdown": "- Datum prihoda v Republiko Slovenijo — vpiši dejanski datum prihoda v obliki DD.MM.LLLL.\n- V Sloveniji boste bivali — označi stalno ali začasno.\n- Pri začasnem bivanju vpiši predvidena datuma od in do.\n- Pri Vloga se nanaša na označi obdobje od in vpiši začetni datum.\n- Če želiš, da FURS ugotovi obdobje izpolnjevanja pogojev, označi obdobje, ko so izpolnjeni pogoji.",
                 "type": "actions",
                 "items": [
-                  "Označi dejanski razlog. Možnosti za delo ločujejo zaposlitev pri slovenskem delodajalcu na ozemlju Slovenije, dnevni prihod na delo iz druge države, delo pri slovenskem delodajalcu pretežno zunaj Slovenije (več kot 183 dni v koledarskem letu) in napotitev na delo v Slovenijo s strani tujega delodajalca.",
-                  "Če v Sloveniji opravljaš dejavnost, označi opravljanje dejavnosti v Sloveniji. Če prihajaš kot partner, otrok ali drug vzdrževani družinski član, v Ime/priimek vpiši ime in priimek te osebe, v DŠ njeno davčno številko, v razmerje vajino razmerje in v čas bivanja v Sloveniji predvideno trajanje bivanja.",
-                  "Možnost 1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 se nanaša na posebne primere, med drugim na določene diplomatske in konzularne statuse ter delo za mednarodne organizacije ali ustanove EU. Preden jo označiš, preveri natančne pogoje v navodilih.",
+                  "Datum prihoda v Republiko Slovenijo — vpiši dejanski datum prihoda v obliki DD.MM.LLLL.",
+                  "V Sloveniji boste bivali — označi stalno ali začasno.",
+                  "Pri začasnem bivanju vpiši predvidena datuma od in do.",
+                  "Pri Vloga se nanaša na označi obdobje od in vpiši začetni datum.",
+                  "Če želiš, da FURS ugotovi obdobje izpolnjevanja pogojev, označi obdobje, ko so izpolnjeni pogoji."
+                ]
+              },
+              {
+                "title": "Razlog prihoda oziroma bivanja — delo",
+                "markdown": "- Označi dejanski razlog.\n- Če delaš v Sloveniji za slovenskega delodajalca, označi ustrezno možnost.\n- Za vsakodnevni prihod na delo iz druge države izberi posebno možnost.\n- Označi delo pretežno zunaj Slovenije, če tam delaš za slovenskega delodajalca več kot 183 dni v koledarskem letu.\n- Če te tuji delodajalec napoti na delo v Slovenijo, označi to možnost.\n- Če v Sloveniji opravljaš dejavnost, označi opravljanje dejavnosti v Sloveniji.",
+                "type": "actions",
+                "items": [
+                  "Označi dejanski razlog.",
+                  "Če delaš v Sloveniji za slovenskega delodajalca, označi ustrezno možnost.",
+                  "Za vsakodnevni prihod na delo iz druge države izberi posebno možnost.",
+                  "Označi delo pretežno zunaj Slovenije, če tam delaš za slovenskega delodajalca več kot 183 dni v koledarskem letu.",
+                  "Če te tuji delodajalec napoti na delo v Slovenijo, označi to možnost.",
+                  "Če v Sloveniji opravljaš dejavnost, označi opravljanje dejavnosti v Sloveniji."
+                ]
+              },
+              {
+                "title": "Če prihajaš kot družinski član",
+                "markdown": "- Če prihajaš kot vzdrževani partner, otrok ali drug družinski član, izpolni podatke o osebi, zaradi katere prihajaš.\n- V Ime/priimek vpiši ime in priimek te osebe.\n- V DŠ vpiši njeno davčno številko.\n- V razmerje navedi vajino razmerje.\n- V čas bivanja v Sloveniji navedi predvideno trajanje bivanja.",
+                "type": "actions",
+                "items": [
+                  "Če prihajaš kot vzdrževani partner, otrok ali drug družinski član, izpolni podatke o osebi, zaradi katere prihajaš.",
+                  "V Ime/priimek vpiši ime in priimek te osebe.",
+                  "V DŠ vpiši njeno davčno številko.",
+                  "V razmerje navedi vajino razmerje.",
+                  "V čas bivanja v Sloveniji navedi predvideno trajanje bivanja."
+                ]
+              },
+              {
+                "title": "Posebni in drugi razlogi prihoda",
+                "markdown": "- Možnost 1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 velja za posebne statuse.\n- Primeri vključujejo nekatere diplomatske in konzularne statuse ter delo za mednarodne organizacije ali institucije EU.\n- Preden jo označiš, preveri natančne pogoje v navodilih.\n- Če nobena prejšnja možnost ne ustreza, označi drugi razlogi in navedi dejanski razlog, na primer študij, upokojitev ali zdravljenje.",
+                "type": "actions",
+                "items": [
+                  "Možnost 1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 velja za posebne statuse.",
+                  "Primeri vključujejo nekatere diplomatske in konzularne statuse ter delo za mednarodne organizacije ali institucije EU.",
+                  "Preden jo označiš, preveri natančne pogoje v navodilih.",
                   "Če nobena prejšnja možnost ne ustreza, označi drugi razlogi in navedi dejanski razlog, na primer študij, upokojitev ali zdravljenje."
                 ]
               },
               {
                 "title": "Izjava o zakonskem stanu",
-                "markdown": "- Označi, ali si samski ali v zakonski oziroma zunajzakonski zvezi in ali imaš otroke. Kjer je ustrezno, označi, ali partner ali otroci živijo v tujini ali v Sloveniji. Če živijo v različnih državah, to pojasni v Drugi podatki.",
+                "markdown": "- Označi, ali si samski ali v zakonski oziroma zunajzakonski zvezi in ali imaš otroke.\n- Kjer je ustrezno, označi, ali partner ali otroci živijo v tujini ali v Sloveniji.\n- Če živijo v različnih državah, to pojasni v Drugi podatki.",
                 "type": "actions",
                 "items": [
-                  "Označi, ali si samski ali v zakonski oziroma zunajzakonski zvezi in ali imaš otroke. Kjer je ustrezno, označi, ali partner ali otroci živijo v tujini ali v Sloveniji. Če živijo v različnih državah, to pojasni v Drugi podatki."
+                  "Označi, ali si samski ali v zakonski oziroma zunajzakonski zvezi in ali imaš otroke.",
+                  "Kjer je ustrezno, označi, ali partner ali otroci živijo v tujini ali v Sloveniji.",
+                  "Če živijo v različnih državah, to pojasni v Drugi podatki."
                 ]
               },
               {
                 "title": "Vezi v Sloveniji in vezi v tujini",
-                "markdown": "- Središče vaših osebnih interesov — označi, kje imaš najpomembnejše osebne vezi, na primer kje živijo partner ali otroci. Če označiš TUJINA, vpiši državo. Če osebnih vezi nimaš v nobeni državi, obrazec ponuja možnost OSEBNIH VEZI NIMAM V NOBENI DRŽAVI.\n- Središče vaših ekonomskih interesov — označi, kje imaš glavno zaposlitev, dejavnost, premoženje ali naložbe. Če so v tujini, vpiši državo.\n- Običajno bivališče — označi državo, v kateri redno prebivaš v ustaljenem teku življenja. Če označiš TUJINA, vpiši državo. Obrazec tu sprašuje, kje običajno prebivaš več kot eno leto.",
+                "markdown": "- Središče vaših osebnih interesov — označi, kje imaš najpomembnejše osebne vezi, na primer kje živijo partner ali otroci.\n- Če označiš TUJINA, vpiši državo.\n- Če osebnih vezi nimaš v nobeni državi, obrazec ponuja možnost OSEBNIH VEZI NIMAM V NOBENI DRŽAVI.",
                 "type": "actions",
                 "items": [
-                  "Središče vaših osebnih interesov — označi, kje imaš najpomembnejše osebne vezi, na primer kje živijo partner ali otroci. Če označiš TUJINA, vpiši državo. Če osebnih vezi nimaš v nobeni državi, obrazec ponuja možnost OSEBNIH VEZI NIMAM V NOBENI DRŽAVI.",
-                  "Središče vaših ekonomskih interesov — označi, kje imaš glavno zaposlitev, dejavnost, premoženje ali naložbe. Če so v tujini, vpiši državo.",
-                  "Običajno bivališče — označi državo, v kateri redno prebivaš v ustaljenem teku življenja. Če označiš TUJINA, vpiši državo. Obrazec tu sprašuje, kje običajno prebivaš več kot eno leto."
+                  "Središče vaših osebnih interesov — označi, kje imaš najpomembnejše osebne vezi, na primer kje živijo partner ali otroci.",
+                  "Če označiš TUJINA, vpiši državo.",
+                  "Če osebnih vezi nimaš v nobeni državi, obrazec ponuja možnost OSEBNIH VEZI NIMAM V NOBENI DRŽAVI."
+                ]
+              },
+              {
+                "title": "Ekonomski interesi in običajno bivališče",
+                "markdown": "- Središče vaših ekonomskih interesov — označi, kje imaš glavno zaposlitev, dejavnost, premoženje ali naložbe.\n- Če so v tujini, vpiši državo.\n- Običajno bivališče — označi državo, v kateri redno prebivaš v ustaljenem teku življenja.\n- Če označiš TUJINA, vpiši državo.\n- Obrazec tu sprašuje, kje običajno prebivaš več kot eno leto.",
+                "type": "actions",
+                "items": [
+                  "Središče vaših ekonomskih interesov — označi, kje imaš glavno zaposlitev, dejavnost, premoženje ali naložbe.",
+                  "Če so v tujini, vpiši državo.",
+                  "Običajno bivališče — označi državo, v kateri redno prebivaš v ustaljenem teku življenja.",
+                  "Če označiš TUJINA, vpiši državo.",
+                  "Obrazec tu sprašuje, kje običajno prebivaš več kot eno leto."
                 ]
               },
               {
                 "title": "Drugi podatki",
-                "markdown": "- Pojasni pomembne okoliščine, ki jih prejšnja polja ne zajemajo, na primer kdaj si se vrnil v Slovenijo ali zakaj so tvoje osebne in ekonomske vezi v različnih državah.",
+                "markdown": "- Navedi pomembne okoliščine, ki jih prejšnja polja ne zajemajo.\n- Na primer navedi, kdaj si se vrnil ali zakaj so tvoje osebne in ekonomske vezi v različnih državah.",
                 "type": "actions",
                 "items": [
-                  "Pojasni pomembne okoliščine, ki jih prejšnja polja ne zajemajo, na primer kdaj si se vrnil v Slovenijo ali zakaj so tvoje osebne in ekonomske vezi v različnih državah."
+                  "Navedi pomembne okoliščine, ki jih prejšnja polja ne zajemajo.",
+                  "Na primer navedi, kdaj si se vrnil ali zakaj so tvoje osebne in ekonomske vezi v različnih državah."
                 ]
               },
               {
                 "title": "Priloge in podpis",
-                "markdown": "- V Priloge označi kopije, ki jih pošiljaš, in dopiši druga dokazila. V V/Na vpiši kraj, v dne datum, v Podpis davčnega zavezanca/ke pa se podpiši. S podpisom potrdiš, da so podatki resnični, točni in popolni.",
+                "markdown": "- V Priloge označi kopije, ki jih pošiljaš, in dopiši druga dokazila.\n- V V/Na vpiši kraj, v dne datum, v Podpis davčnega zavezanca/ke pa se podpiši.\n- S podpisom potrdiš, da so podatki resnični, točni in popolni.",
                 "type": "actions",
                 "items": [
-                  "V Priloge označi kopije, ki jih pošiljaš, in dopiši druga dokazila. V V/Na vpiši kraj, v dne datum, v Podpis davčnega zavezanca/ke pa se podpiši. S podpisom potrdiš, da so podatki resnični, točni in popolni."
+                  "V Priloge označi kopije, ki jih pošiljaš, in dopiši druga dokazila.",
+                  "V V/Na vpiši kraj, v dne datum, v Podpis davčnega zavezanca/ke pa se podpiši.",
+                  "S podpisom potrdiš, da so podatki resnični, točni in popolni."
                 ]
               }
             ]
           }
         },
-        "en": "## Identifikacija posameznika\n\n- Ime in priimek — enter your full name.\n- Davčna številka — enter your Slovenian tax number.\n- Naslov v Sloveniji — enter the address where you live in Slovenia.\n- Datum rojstva — enter your date of birth.\n- Naslov v tujini pred prihodom v Republiko Slovenijo — enter the address where you lived before arriving.\n- Kontaktni podatki (e-naslov, telefon) — enter an email address and phone number where you can be reached.\n- Datum prihoda v Republiko Slovenijo — enter your actual arrival date in DD.MM.YYYY format.\n- V Sloveniji boste bivali — select stalno (permanently) or začasno (temporarily). For a temporary stay, enter the expected start and end dates.\n- Vloga se nanaša na — select obdobje od and enter the start date, or choose obdobje, ko so izpolnjeni pogoji to request a decision for the period in which you meet the tax residence conditions.\n\n## Razlog prihoda oziroma bivanja\n\n- Select the actual reason. The employment options distinguish work in Slovenia for a Slovenian employer, daily commuting from another country, work mainly outside Slovenia for a Slovenian employer (more than 183 days in the calendar year), and an assignment to Slovenia by a foreign employer.\n- If you carry out a business or professional activity in Slovenia, select opravljanje dejavnosti v Sloveniji. If you are coming as a partner, child or other dependant, enter that person’s name in Ime/priimek, tax number in DŠ, your relationship in razmerje and the expected duration in čas bivanja v Sloveniji.\n- 1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 covers special cases, including certain diplomatic or consular statuses and work for international organizations or EU institutions. Check the precise conditions before selecting it.\n- If none of the earlier options applies, select drugi razlogi and specify the reason, such as studying, retirement or medical treatment.\n\n## Izjava o zakonskem stanu\n\n- Indicate whether you are single, married or in a cohabiting relationship, and whether you have children. Where relevant, mark whether your partner or children live v tujini (abroad) or v Sloveniji (in Slovenia). If they live in different countries, explain in Drugi podatki.\n\n## Vezi v Sloveniji in vezi v tujini\n\n- Središče vaših osebnih interesov — indicate where your main personal ties are, such as where your partner or children live. If you select TUJINA, enter the country. If you have no personal ties in any country, use OSEBNIH VEZI NIMAM V NOBENI DRŽAVI.\n- Središče vaših ekonomskih interesov — indicate where your main employment, business activity, property or investments are. If abroad, enter the country.\n- Običajno bivališče — indicate the country where you normally live as part of your regular life. If you select TUJINA, enter the country. The form asks where you have habitually lived for more than one year.\n\n## Drugi podatki\n\n- Explain important circumstances not captured by earlier fields, such as when you returned to Slovenia or why your personal and economic ties are in different countries.\n\n## Priloge and signature\n\n- Under Priloge, mark the copies you are enclosing and list any other evidence. Enter the place in V/Na and the date in dne, then sign in Podpis davčnega zavezanca/ke. Your signature confirms that the information is true, accurate and complete.",
-        "sl": "## Identifikacija posameznika\n\n- Ime in priimek — vpiši svoje polno ime in priimek.\n- Davčna številka — vpiši slovensko davčno številko.\n- Naslov v Sloveniji — vpiši naslov, na katerem prebivaš v Sloveniji.\n- Datum rojstva — vpiši datum rojstva.\n- Naslov v tujini pred prihodom v Republiko Slovenijo — vpiši naslov, na katerem si prebival pred prihodom.\n- Kontaktni podatki (e-naslov, telefon) — vpiši e-naslov in telefonsko številko, na katerih si dosegljiv.\n- Datum prihoda v Republiko Slovenijo — vpiši dejanski datum prihoda v obliki DD.MM.LLLL.\n- V Sloveniji boste bivali — označi stalno ali začasno. Pri začasnem bivanju vpiši predvidena datuma od in do.\n- Vloga se nanaša na — označi obdobje od in vpiši začetni datum ali označi obdobje, ko so izpolnjeni pogoji, če želiš ugotovitev za obdobje, v katerem izpolnjuješ pogoje za rezidenta.\n\n## Razlog prihoda oziroma bivanja\n\n- Označi dejanski razlog. Možnosti za delo ločujejo zaposlitev pri slovenskem delodajalcu na ozemlju Slovenije, dnevni prihod na delo iz druge države, delo pri slovenskem delodajalcu pretežno zunaj Slovenije (več kot 183 dni v koledarskem letu) in napotitev na delo v Slovenijo s strani tujega delodajalca.\n- Če v Sloveniji opravljaš dejavnost, označi opravljanje dejavnosti v Sloveniji. Če prihajaš kot partner, otrok ali drug vzdrževani družinski član, v Ime/priimek vpiši ime in priimek te osebe, v DŠ njeno davčno številko, v razmerje vajino razmerje in v čas bivanja v Sloveniji predvideno trajanje bivanja.\n- Možnost 1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 se nanaša na posebne primere, med drugim na določene diplomatske in konzularne statuse ter delo za mednarodne organizacije ali ustanove EU. Preden jo označiš, preveri natančne pogoje v navodilih.\n- Če nobena prejšnja možnost ne ustreza, označi drugi razlogi in navedi dejanski razlog, na primer študij, upokojitev ali zdravljenje.\n\n## Izjava o zakonskem stanu\n\n- Označi, ali si samski ali v zakonski oziroma zunajzakonski zvezi in ali imaš otroke. Kjer je ustrezno, označi, ali partner ali otroci živijo v tujini ali v Sloveniji. Če živijo v različnih državah, to pojasni v Drugi podatki.\n\n## Vezi v Sloveniji in vezi v tujini\n\n- Središče vaših osebnih interesov — označi, kje imaš najpomembnejše osebne vezi, na primer kje živijo partner ali otroci. Če označiš TUJINA, vpiši državo. Če osebnih vezi nimaš v nobeni državi, obrazec ponuja možnost OSEBNIH VEZI NIMAM V NOBENI DRŽAVI.\n- Središče vaših ekonomskih interesov — označi, kje imaš glavno zaposlitev, dejavnost, premoženje ali naložbe. Če so v tujini, vpiši državo.\n- Običajno bivališče — označi državo, v kateri redno prebivaš v ustaljenem teku življenja. Če označiš TUJINA, vpiši državo. Obrazec tu sprašuje, kje običajno prebivaš več kot eno leto.\n\n## Drugi podatki\n\n- Pojasni pomembne okoliščine, ki jih prejšnja polja ne zajemajo, na primer kdaj si se vrnil v Slovenijo ali zakaj so tvoje osebne in ekonomske vezi v različnih državah.\n\n## Priloge in podpis\n\n- V Priloge označi kopije, ki jih pošiljaš, in dopiši druga dokazila. V V/Na vpiši kraj, v dne datum, v Podpis davčnega zavezanca/ke pa se podpiši. S podpisom potrdiš, da so podatki resnični, točni in popolni."
+        "en": "## Identifikacija posameznika\n\n- Ime in priimek — enter your full name.\n- Davčna številka — enter your Slovenian tax number.\n- Naslov v Sloveniji — enter the address where you live in Slovenia.\n- Datum rojstva — enter your date of birth.\n- Naslov v tujini pred prihodom v Republiko Slovenijo — enter the address where you lived before arriving.\n- Kontaktni podatki (e-naslov, telefon) — enter an email address and phone number where you can be reached.\n\n## Arrival date and period covered by the application\n\n- Datum prihoda v Republiko Slovenijo — enter your actual arrival date in DD.MM.YYYY format.\n- V Sloveniji boste bivali — select stalno (permanently) or začasno (temporarily).\n- For a temporary stay, enter the expected start and end dates.\n- Under Vloga se nanaša na, select obdobje od and enter the start date.\n- If you want FURS to establish the qualifying period, select obdobje, ko so izpolnjeni pogoji.\n\n## Razlog prihoda oziroma bivanja — work\n\n- Select the actual reason.\n- If you work in Slovenia for a Slovenian employer, select the corresponding option.\n- Use the separate option if you commute to work daily from another country.\n- Select work mainly abroad if you work outside Slovenia for a Slovenian employer for more than 183 days in the calendar year.\n- If a foreign employer posts you to Slovenia, select that option.\n- If you carry out a business or professional activity in Slovenia, select opravljanje dejavnosti v Sloveniji.\n\n## If you are joining a family member\n\n- If you arrive as a dependent partner, child or other family member, enter the details of the person you are joining.\n- In Ime/priimek, enter that person’s first name and surname.\n- In DŠ, enter their tax number.\n- In razmerje, enter your relationship.\n- In čas bivanja v Sloveniji, enter the planned length of stay.\n\n## Special and other reasons for arrival\n\n- The option 1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 covers special statuses.\n- Examples include certain diplomatic and consular statuses and work for international organisations or EU institutions.\n- Check the precise conditions before selecting it.\n- If none of the earlier options applies, select drugi razlogi and specify the reason, such as studying, retirement or medical treatment.\n\n## Izjava o zakonskem stanu\n\n- Indicate whether you are single, married or in a cohabiting relationship, and whether you have children.\n- Where relevant, mark whether your partner or children live v tujini (abroad) or v Sloveniji (in Slovenia).\n- If they live in different countries, explain in Drugi podatki.\n\n## Vezi v Sloveniji in vezi v tujini\n\n- Središče vaših osebnih interesov — indicate where your main personal ties are, such as where your partner or children live.\n- If you select TUJINA, enter the country.\n- If you have no personal ties in any country, use OSEBNIH VEZI NIMAM V NOBENI DRŽAVI.\n\n## Economic interests and habitual residence\n\n- Središče vaših ekonomskih interesov — indicate where your main employment, business activity, property or investments are.\n- If abroad, enter the country.\n- Običajno bivališče — indicate the country where you normally live as part of your regular life.\n- If you select TUJINA, enter the country.\n- The form asks where you have habitually lived for more than one year.\n\n## Drugi podatki\n\n- Explain any important circumstances not covered by the previous fields.\n- For example, say when you returned or why your personal and economic ties are in different countries.\n\n## Priloge and signature\n\n- Under Priloge, mark the copies you are enclosing and list any other evidence.\n- Enter the place in V/Na and the date in dne, then sign in Podpis davčnega zavezanca/ke.\n- Your signature confirms that the information is true, accurate and complete.",
+        "sl": "## Identifikacija posameznika\n\n- Ime in priimek — vpiši svoje polno ime in priimek.\n- Davčna številka — vpiši slovensko davčno številko.\n- Naslov v Sloveniji — vpiši naslov, na katerem prebivaš v Sloveniji.\n- Datum rojstva — vpiši datum rojstva.\n- Naslov v tujini pred prihodom v Republiko Slovenijo — vpiši naslov, na katerem si prebival pred prihodom.\n- Kontaktni podatki (e-naslov, telefon) — vpiši e-naslov in telefonsko številko, na katerih si dosegljiv.\n\n## Datum prihoda in obdobje vloge\n\n- Datum prihoda v Republiko Slovenijo — vpiši dejanski datum prihoda v obliki DD.MM.LLLL.\n- V Sloveniji boste bivali — označi stalno ali začasno.\n- Pri začasnem bivanju vpiši predvidena datuma od in do.\n- Pri Vloga se nanaša na označi obdobje od in vpiši začetni datum.\n- Če želiš, da FURS ugotovi obdobje izpolnjevanja pogojev, označi obdobje, ko so izpolnjeni pogoji.\n\n## Razlog prihoda oziroma bivanja — delo\n\n- Označi dejanski razlog.\n- Če delaš v Sloveniji za slovenskega delodajalca, označi ustrezno možnost.\n- Za vsakodnevni prihod na delo iz druge države izberi posebno možnost.\n- Označi delo pretežno zunaj Slovenije, če tam delaš za slovenskega delodajalca več kot 183 dni v koledarskem letu.\n- Če te tuji delodajalec napoti na delo v Slovenijo, označi to možnost.\n- Če v Sloveniji opravljaš dejavnost, označi opravljanje dejavnosti v Sloveniji.\n\n## Če prihajaš kot družinski član\n\n- Če prihajaš kot vzdrževani partner, otrok ali drug družinski član, izpolni podatke o osebi, zaradi katere prihajaš.\n- V Ime/priimek vpiši ime in priimek te osebe.\n- V DŠ vpiši njeno davčno številko.\n- V razmerje navedi vajino razmerje.\n- V čas bivanja v Sloveniji navedi predvideno trajanje bivanja.\n\n## Posebni in drugi razlogi prihoda\n\n- Možnost 1., 2. ali 3. točka prvega odstavka 7. člena ZDoh-2 velja za posebne statuse.\n- Primeri vključujejo nekatere diplomatske in konzularne statuse ter delo za mednarodne organizacije ali institucije EU.\n- Preden jo označiš, preveri natančne pogoje v navodilih.\n- Če nobena prejšnja možnost ne ustreza, označi drugi razlogi in navedi dejanski razlog, na primer študij, upokojitev ali zdravljenje.\n\n## Izjava o zakonskem stanu\n\n- Označi, ali si samski ali v zakonski oziroma zunajzakonski zvezi in ali imaš otroke.\n- Kjer je ustrezno, označi, ali partner ali otroci živijo v tujini ali v Sloveniji.\n- Če živijo v različnih državah, to pojasni v Drugi podatki.\n\n## Vezi v Sloveniji in vezi v tujini\n\n- Središče vaših osebnih interesov — označi, kje imaš najpomembnejše osebne vezi, na primer kje živijo partner ali otroci.\n- Če označiš TUJINA, vpiši državo.\n- Če osebnih vezi nimaš v nobeni državi, obrazec ponuja možnost OSEBNIH VEZI NIMAM V NOBENI DRŽAVI.\n\n## Ekonomski interesi in običajno bivališče\n\n- Središče vaših ekonomskih interesov — označi, kje imaš glavno zaposlitev, dejavnost, premoženje ali naložbe.\n- Če so v tujini, vpiši državo.\n- Običajno bivališče — označi državo, v kateri redno prebivaš v ustaljenem teku življenja.\n- Če označiš TUJINA, vpiši državo.\n- Obrazec tu sprašuje, kje običajno prebivaš več kot eno leto.\n\n## Drugi podatki\n\n- Navedi pomembne okoliščine, ki jih prejšnja polja ne zajemajo.\n- Na primer navedi, kdaj si se vrnil ali zakaj so tvoje osebne in ekonomske vezi v različnih državah.\n\n## Priloge in podpis\n\n- V Priloge označi kopije, ki jih pošiljaš, in dopiši druga dokazila.\n- V V/Na vpiši kraj, v dne datum, v Podpis davčnega zavezanca/ke pa se podpiši.\n- S podpisom potrdiš, da so podatki resnični, točni in popolni."
       },
       "ciljna_skupina": "ALL"
     },
@@ -12586,7 +15799,7 @@ declare
         "sl": "Vloži vlogo pri FURS-u"
       },
       "opis": {
-        "sr": "## Kako predaješ zahtev?\n\n- U eDavki izaberi Lastni dokument (NF-LD) i dodaj popunjen i potpisan obrazac sa dokazima. Sačuvaj potvrdu o predaji.\n- Zahtev možeš predati i lično, poštom ili mejlom kao potpisan sken sa prilozima. Za kontakt kreni od finansijskog ureda u kojem si upisan u poreski registar, kako upućuje obaveštenje FURS-a.\n\n## Da li se plaća taksa?\n\n- eDavki navodi da za podnošenje ovog zahteva nema administrativne takse.",
+        "sr": "## Kako predaješ zahtev?\n\n- U eDavki izaberi Lastni dokument (NF-LD) i dodaj popunjen i potpisan obrazac sa dokazima. Sačuvaj potvrdu o predaji.\n- Zahtev možeš predati i lično, poštom ili mejlom kao potpisan sken sa prilozima.\n- Za kontakt kreni od finansijskog ureda u kojem si upisan u poreski registar, kako upućuje obaveštenje FURS-a.\n\n## Da li se plaća taksa?\n\n- eDavki navodi da za podnošenje ovog zahteva nema administrativne takse.",
         "_meta": {
           "slug": "submit-residency-application",
           "summary": {
@@ -12614,11 +15827,12 @@ declare
             "sr": [
               {
                 "title": "Kako predaješ zahtev?",
-                "markdown": "- U eDavki izaberi Lastni dokument (NF-LD) i dodaj popunjen i potpisan obrazac sa dokazima. Sačuvaj potvrdu o predaji.\n- Zahtev možeš predati i lično, poštom ili mejlom kao potpisan sken sa prilozima. Za kontakt kreni od finansijskog ureda u kojem si upisan u poreski registar, kako upućuje obaveštenje FURS-a.",
+                "markdown": "- U eDavki izaberi Lastni dokument (NF-LD) i dodaj popunjen i potpisan obrazac sa dokazima. Sačuvaj potvrdu o predaji.\n- Zahtev možeš predati i lično, poštom ili mejlom kao potpisan sken sa prilozima.\n- Za kontakt kreni od finansijskog ureda u kojem si upisan u poreski registar, kako upućuje obaveštenje FURS-a.",
                 "type": "location",
                 "items": [
                   "U eDavki izaberi Lastni dokument (NF-LD) i dodaj popunjen i potpisan obrazac sa dokazima. Sačuvaj potvrdu o predaji.",
-                  "Zahtev možeš predati i lično, poštom ili mejlom kao potpisan sken sa prilozima. Za kontakt kreni od finansijskog ureda u kojem si upisan u poreski registar, kako upućuje obaveštenje FURS-a."
+                  "Zahtev možeš predati i lično, poštom ili mejlom kao potpisan sken sa prilozima.",
+                  "Za kontakt kreni od finansijskog ureda u kojem si upisan u poreski registar, kako upućuje obaveštenje FURS-a."
                 ]
               },
               {
@@ -12633,11 +15847,12 @@ declare
             "en": [
               {
                 "title": "How do you submit the application?",
-                "markdown": "- In eDavki, select Lastni dokument (NF-LD), attach the completed and signed form and evidence, and keep proof of submission.\n- You can also submit in person, by post or by email as a signed scan with attachments. For contact details, start with the financial office where you are registered for tax, as the FURS notice advises.",
+                "markdown": "- In eDavki, select Lastni dokument (NF-LD), attach the completed and signed form and evidence, and keep proof of submission.\n- You can also submit in person, by post or by email as a signed scan with attachments.\n- For contact details, start with the financial office where you are registered for tax, as the FURS notice advises.",
                 "type": "location",
                 "items": [
                   "In eDavki, select Lastni dokument (NF-LD), attach the completed and signed form and evidence, and keep proof of submission.",
-                  "You can also submit in person, by post or by email as a signed scan with attachments. For contact details, start with the financial office where you are registered for tax, as the FURS notice advises."
+                  "You can also submit in person, by post or by email as a signed scan with attachments.",
+                  "For contact details, start with the financial office where you are registered for tax, as the FURS notice advises."
                 ]
               },
               {
@@ -12652,11 +15867,12 @@ declare
             "sl": [
               {
                 "title": "Kako oddaš vlogo?",
-                "markdown": "- V eDavkih izberi Lastni dokument (NF-LD) in dodaj izpolnjen in podpisan obrazec z dokazili. Shrani potrdilo o oddaji.\n- Vlogo lahko oddaš tudi osebno, po pošti ali po e-pošti kot podpisan sken s prilogami. Za stik začni pri finančnem uradu, pri katerem si vpisan v davčni register, kot svetuje obvestilo FURS-a.",
+                "markdown": "- V eDavkih izberi Lastni dokument (NF-LD) in dodaj izpolnjen in podpisan obrazec z dokazili. Shrani potrdilo o oddaji.\n- Vlogo lahko oddaš tudi osebno, po pošti ali po e-pošti kot podpisan sken s prilogami.\n- Za stik začni pri finančnem uradu, pri katerem si vpisan v davčni register, kot svetuje obvestilo FURS-a.",
                 "type": "location",
                 "items": [
                   "V eDavkih izberi Lastni dokument (NF-LD) in dodaj izpolnjen in podpisan obrazec z dokazili. Shrani potrdilo o oddaji.",
-                  "Vlogo lahko oddaš tudi osebno, po pošti ali po e-pošti kot podpisan sken s prilogami. Za stik začni pri finančnem uradu, pri katerem si vpisan v davčni register, kot svetuje obvestilo FURS-a."
+                  "Vlogo lahko oddaš tudi osebno, po pošti ali po e-pošti kot podpisan sken s prilogami.",
+                  "Za stik začni pri finančnem uradu, pri katerem si vpisan v davčni register, kot svetuje obvestilo FURS-a."
                 ]
               },
               {
@@ -12670,8 +15886,8 @@ declare
             ]
           }
         },
-        "en": "## How do you submit the application?\n\n- In eDavki, select Lastni dokument (NF-LD), attach the completed and signed form and evidence, and keep proof of submission.\n- You can also submit in person, by post or by email as a signed scan with attachments. For contact details, start with the financial office where you are registered for tax, as the FURS notice advises.\n\n## Is there a fee?\n\n- eDavki states that there is no administrative fee for filing this application.",
-        "sl": "## Kako oddaš vlogo?\n\n- V eDavkih izberi Lastni dokument (NF-LD) in dodaj izpolnjen in podpisan obrazec z dokazili. Shrani potrdilo o oddaji.\n- Vlogo lahko oddaš tudi osebno, po pošti ali po e-pošti kot podpisan sken s prilogami. Za stik začni pri finančnem uradu, pri katerem si vpisan v davčni register, kot svetuje obvestilo FURS-a.\n\n## Ali je treba plačati takso?\n\n- eDavki navaja, da za vložitev te vloge ni upravne takse."
+        "en": "## How do you submit the application?\n\n- In eDavki, select Lastni dokument (NF-LD), attach the completed and signed form and evidence, and keep proof of submission.\n- You can also submit in person, by post or by email as a signed scan with attachments.\n- For contact details, start with the financial office where you are registered for tax, as the FURS notice advises.\n\n## Is there a fee?\n\n- eDavki states that there is no administrative fee for filing this application.",
+        "sl": "## Kako oddaš vlogo?\n\n- V eDavkih izberi Lastni dokument (NF-LD) in dodaj izpolnjen in podpisan obrazec z dokazili. Shrani potrdilo o oddaji.\n- Vlogo lahko oddaš tudi osebno, po pošti ali po e-pošti kot podpisan sken s prilogami.\n- Za stik začni pri finančnem uradu, pri katerem si vpisan v davčni register, kot svetuje obvestilo FURS-a.\n\n## Ali je treba plačati takso?\n\n- eDavki navaja, da za vložitev te vloge ni upravne takse."
       },
       "ciljna_skupina": "ALL"
     },
@@ -12684,7 +15900,7 @@ declare
         "sl": "Spremljaj obravnavo in po potrebi dopolni vlogo"
       },
       "opis": {
-        "sr": "## Kako odgovaraš na zahtev za dopunu?\n\n- Sačuvaj kopiju zahteva i priloga. Ako FURS traži dodatne dokaze, pročitaj koje okolnosti treba potkrepiti, kako da pošalješ odgovor i koji je rok iz poziva.\n- Ako FURS traži dokaz o mestu stanovanja porodice ili drugoj vezi, dostavi dokument koji pokriva relevantni period ili objasni okolnosti prema uputstvu iz poziva.",
+        "sr": "## Kako odgovaraš na zahtev za dopunu?\n\n- Sačuvaj kopiju zahteva i priloga.\n- Ako FURS traži dodatne dokaze, pročitaj koje okolnosti treba potkrepiti, kako da pošalješ odgovor i koji je rok iz poziva.\n- Ako FURS traži dokaz o mestu stanovanja porodice ili drugoj vezi, dostavi dokument za traženi period.\n- Okolnosti možeš objasniti prema uputstvu u pozivu.",
         "_meta": {
           "slug": "follow-residency-application",
           "summary": {
@@ -12721,40 +15937,46 @@ declare
             "sr": [
               {
                 "title": "Kako odgovaraš na zahtev za dopunu?",
-                "markdown": "- Sačuvaj kopiju zahteva i priloga. Ako FURS traži dodatne dokaze, pročitaj koje okolnosti treba potkrepiti, kako da pošalješ odgovor i koji je rok iz poziva.\n- Ako FURS traži dokaz o mestu stanovanja porodice ili drugoj vezi, dostavi dokument koji pokriva relevantni period ili objasni okolnosti prema uputstvu iz poziva.",
+                "markdown": "- Sačuvaj kopiju zahteva i priloga.\n- Ako FURS traži dodatne dokaze, pročitaj koje okolnosti treba potkrepiti, kako da pošalješ odgovor i koji je rok iz poziva.\n- Ako FURS traži dokaz o mestu stanovanja porodice ili drugoj vezi, dostavi dokument za traženi period.\n- Okolnosti možeš objasniti prema uputstvu u pozivu.",
                 "type": "actions",
                 "items": [
-                  "Sačuvaj kopiju zahteva i priloga. Ako FURS traži dodatne dokaze, pročitaj koje okolnosti treba potkrepiti, kako da pošalješ odgovor i koji je rok iz poziva.",
-                  "Ako FURS traži dokaz o mestu stanovanja porodice ili drugoj vezi, dostavi dokument koji pokriva relevantni period ili objasni okolnosti prema uputstvu iz poziva."
+                  "Sačuvaj kopiju zahteva i priloga.",
+                  "Ako FURS traži dodatne dokaze, pročitaj koje okolnosti treba potkrepiti, kako da pošalješ odgovor i koji je rok iz poziva.",
+                  "Ako FURS traži dokaz o mestu stanovanja porodice ili drugoj vezi, dostavi dokument za traženi period.",
+                  "Okolnosti možeš objasniti prema uputstvu u pozivu."
                 ]
               }
             ],
             "en": [
               {
                 "title": "How do you respond to a request for more evidence?",
-                "markdown": "- Keep a copy of the application and attachments. If FURS asks for additional evidence, check what you must demonstrate, how to respond and the deadline stated in the notice.\n- If FURS asks for evidence of where your family lives or of another tie, submit evidence covering the relevant period or explain the circumstances as directed in the notice.",
+                "markdown": "- Keep a copy of the application and attachments.\n- If FURS asks for additional evidence, check what you must demonstrate, how to respond and the deadline stated in the notice.\n- If FURS asks for proof of where your family lives or another tie, provide a document for the period requested.\n- You can explain the circumstances as instructed in the notice.",
                 "type": "actions",
                 "items": [
-                  "Keep a copy of the application and attachments. If FURS asks for additional evidence, check what you must demonstrate, how to respond and the deadline stated in the notice.",
-                  "If FURS asks for evidence of where your family lives or of another tie, submit evidence covering the relevant period or explain the circumstances as directed in the notice."
+                  "Keep a copy of the application and attachments.",
+                  "If FURS asks for additional evidence, check what you must demonstrate, how to respond and the deadline stated in the notice.",
+                  "If FURS asks for proof of where your family lives or another tie, provide a document for the period requested.",
+                  "You can explain the circumstances as instructed in the notice."
                 ]
               }
             ],
             "sl": [
               {
                 "title": "Kako odgovoriš na poziv za dopolnitev?",
-                "markdown": "- Shrani kopijo vloge in prilog. Če FURS zahteva dodatna dokazila, preveri, katere okoliščine moraš dokazati, kako pošlješ odgovor in kateri rok je naveden v pozivu.\n- Če FURS zahteva dokazilo o prebivališču družine ali drugi vezi, predloži dokument za ustrezno obdobje oziroma pojasni okoliščine po navodilih v pozivu.",
+                "markdown": "- Shrani kopijo vloge in prilog.\n- Če FURS zahteva dodatna dokazila, preveri, katere okoliščine moraš dokazati, kako pošlješ odgovor in kateri rok je naveden v pozivu.\n- Če FURS zahteva dokazilo o bivanju družine ali drugi vezi, ga predloži za zahtevano obdobje.\n- Okoliščine lahko pojasniš po navodilih iz poziva.",
                 "type": "actions",
                 "items": [
-                  "Shrani kopijo vloge in prilog. Če FURS zahteva dodatna dokazila, preveri, katere okoliščine moraš dokazati, kako pošlješ odgovor in kateri rok je naveden v pozivu.",
-                  "Če FURS zahteva dokazilo o prebivališču družine ali drugi vezi, predloži dokument za ustrezno obdobje oziroma pojasni okoliščine po navodilih v pozivu."
+                  "Shrani kopijo vloge in prilog.",
+                  "Če FURS zahteva dodatna dokazila, preveri, katere okoliščine moraš dokazati, kako pošlješ odgovor in kateri rok je naveden v pozivu.",
+                  "Če FURS zahteva dokazilo o bivanju družine ali drugi vezi, ga predloži za zahtevano obdobje.",
+                  "Okoliščine lahko pojasniš po navodilih iz poziva."
                 ]
               }
             ]
           }
         },
-        "en": "## How do you respond to a request for more evidence?\n\n- Keep a copy of the application and attachments. If FURS asks for additional evidence, check what you must demonstrate, how to respond and the deadline stated in the notice.\n- If FURS asks for evidence of where your family lives or of another tie, submit evidence covering the relevant period or explain the circumstances as directed in the notice.",
-        "sl": "## Kako odgovoriš na poziv za dopolnitev?\n\n- Shrani kopijo vloge in prilog. Če FURS zahteva dodatna dokazila, preveri, katere okoliščine moraš dokazati, kako pošlješ odgovor in kateri rok je naveden v pozivu.\n- Če FURS zahteva dokazilo o prebivališču družine ali drugi vezi, predloži dokument za ustrezno obdobje oziroma pojasni okoliščine po navodilih v pozivu."
+        "en": "## How do you respond to a request for more evidence?\n\n- Keep a copy of the application and attachments.\n- If FURS asks for additional evidence, check what you must demonstrate, how to respond and the deadline stated in the notice.\n- If FURS asks for proof of where your family lives or another tie, provide a document for the period requested.\n- You can explain the circumstances as instructed in the notice.",
+        "sl": "## Kako odgovoriš na poziv za dopolnitev?\n\n- Shrani kopijo vloge in prilog.\n- Če FURS zahteva dodatna dokazila, preveri, katere okoliščine moraš dokazati, kako pošlješ odgovor in kateri rok je naveden v pozivu.\n- Če FURS zahteva dokazilo o bivanju družine ali drugi vezi, ga predloži za zahtevano obdobje.\n- Okoliščine lahko pojasniš po navodilih iz poziva."
       },
       "ciljna_skupina": "ALL"
     },
@@ -12767,7 +15989,7 @@ declare
         "sl": "Preveri odločbo in obvesti izplačevalce"
       },
       "opis": {
-        "sr": "## Šta dobijaš od FURS-a?\n\n- FURS izdaje odločbo o ugotovitvi rezidentskega statusa. Proveri utvrđeni status i period na koji se odluka odnosi. Sačuvaj kopiju i pročitaj pouku o pravnom leku ako smatraš da je nešto pogrešno.\n\n## Koga obaveštavaš i šta dalje proveravaš?\n\n- Obavesti isplatioce prihoda u Sloveniji, na primer poslodavca ili studentski servis, o utvrđenom ili promenjenom statusu i dostavi im odluku FURS-a.\n- Proveri poreske obaveze za period iz odluke. Slovenački rezidenti načelno prijavljuju oporezivi prihod iz Slovenije i inostranstva. Nerezidenti u Sloveniji podležu porezu na prihode sa izvorom u Sloveniji, uz primenu odgovarajućeg međunarodnog sporazuma.",
+        "sr": "## Šta dobijaš od FURS-a?\n\n- FURS izdaje odločbo o ugotovitvi rezidentskega statusa.\n- Proveri utvrđeni status i period na koji se odluka odnosi.\n- Sačuvaj kopiju i pročitaj pouku o pravnom leku ako smatraš da je nešto pogrešno.\n\n## Koga obaveštavaš i šta dalje proveravaš?\n\n- Obavesti slovenačke isplatioce o utvrđenom ili promenjenom statusu.\n- Dostavi odluku FURS-a poslodavcu, studentskom servisu ili drugom isplatiocu.\n- Proveri poreske obaveze za period iz odluke.\n- Slovenački rezidenti načelno prijavljuju oporezivi prihod iz Slovenije i inostranstva.\n- Nerezidenti u Sloveniji podležu porezu na prihode sa izvorom u Sloveniji, uz primenu odgovarajućeg međunarodnog sporazuma.",
         "_meta": {
           "slug": "receive-residency-decision",
           "summary": {
@@ -12800,64 +16022,79 @@ declare
             "sr": [
               {
                 "title": "Šta dobijaš od FURS-a?",
-                "markdown": "- FURS izdaje odločbo o ugotovitvi rezidentskega statusa. Proveri utvrđeni status i period na koji se odluka odnosi. Sačuvaj kopiju i pročitaj pouku o pravnom leku ako smatraš da je nešto pogrešno.",
+                "markdown": "- FURS izdaje odločbo o ugotovitvi rezidentskega statusa.\n- Proveri utvrđeni status i period na koji se odluka odnosi.\n- Sačuvaj kopiju i pročitaj pouku o pravnom leku ako smatraš da je nešto pogrešno.",
                 "type": "result",
                 "items": [
-                  "FURS izdaje odločbo o ugotovitvi rezidentskega statusa. Proveri utvrđeni status i period na koji se odluka odnosi. Sačuvaj kopiju i pročitaj pouku o pravnom leku ako smatraš da je nešto pogrešno."
+                  "FURS izdaje odločbo o ugotovitvi rezidentskega statusa.",
+                  "Proveri utvrđeni status i period na koji se odluka odnosi.",
+                  "Sačuvaj kopiju i pročitaj pouku o pravnom leku ako smatraš da je nešto pogrešno."
                 ]
               },
               {
                 "title": "Koga obaveštavaš i šta dalje proveravaš?",
-                "markdown": "- Obavesti isplatioce prihoda u Sloveniji, na primer poslodavca ili studentski servis, o utvrđenom ili promenjenom statusu i dostavi im odluku FURS-a.\n- Proveri poreske obaveze za period iz odluke. Slovenački rezidenti načelno prijavljuju oporezivi prihod iz Slovenije i inostranstva. Nerezidenti u Sloveniji podležu porezu na prihode sa izvorom u Sloveniji, uz primenu odgovarajućeg međunarodnog sporazuma.",
+                "markdown": "- Obavesti slovenačke isplatioce o utvrđenom ili promenjenom statusu.\n- Dostavi odluku FURS-a poslodavcu, studentskom servisu ili drugom isplatiocu.\n- Proveri poreske obaveze za period iz odluke.\n- Slovenački rezidenti načelno prijavljuju oporezivi prihod iz Slovenije i inostranstva.\n- Nerezidenti u Sloveniji podležu porezu na prihode sa izvorom u Sloveniji, uz primenu odgovarajućeg međunarodnog sporazuma.",
                 "type": "actions",
                 "items": [
-                  "Obavesti isplatioce prihoda u Sloveniji, na primer poslodavca ili studentski servis, o utvrđenom ili promenjenom statusu i dostavi im odluku FURS-a.",
-                  "Proveri poreske obaveze za period iz odluke. Slovenački rezidenti načelno prijavljuju oporezivi prihod iz Slovenije i inostranstva. Nerezidenti u Sloveniji podležu porezu na prihode sa izvorom u Sloveniji, uz primenu odgovarajućeg međunarodnog sporazuma."
+                  "Obavesti slovenačke isplatioce o utvrđenom ili promenjenom statusu.",
+                  "Dostavi odluku FURS-a poslodavcu, studentskom servisu ili drugom isplatiocu.",
+                  "Proveri poreske obaveze za period iz odluke.",
+                  "Slovenački rezidenti načelno prijavljuju oporezivi prihod iz Slovenije i inostranstva.",
+                  "Nerezidenti u Sloveniji podležu porezu na prihode sa izvorom u Sloveniji, uz primenu odgovarajućeg međunarodnog sporazuma."
                 ]
               }
             ],
             "en": [
               {
                 "title": "What do you receive from FURS?",
-                "markdown": "- FURS issues an odločba o ugotovitvi rezidentskega statusa, a decision establishing tax residence. Check the status and the period covered. Keep a copy and read the appeal instructions if you think something is incorrect.",
+                "markdown": "- FURS issues an odločba o ugotovitvi rezidentskega statusa, a decision establishing tax residence.\n- Check the status and the period covered.\n- Keep a copy and read the appeal instructions if you think something is incorrect.",
                 "type": "result",
                 "items": [
-                  "FURS issues an odločba o ugotovitvi rezidentskega statusa, a decision establishing tax residence. Check the status and the period covered. Keep a copy and read the appeal instructions if you think something is incorrect."
+                  "FURS issues an odločba o ugotovitvi rezidentskega statusa, a decision establishing tax residence.",
+                  "Check the status and the period covered.",
+                  "Keep a copy and read the appeal instructions if you think something is incorrect."
                 ]
               },
               {
                 "title": "Who must you notify and what should you check next?",
-                "markdown": "- Tell your Slovenian income payers, such as your employer or student employment service, about the established or changed status and give them the FURS decision.\n- Check your tax obligations for the period in the decision. Slovenian tax residents generally report taxable income from Slovenia and abroad. Non-residents are taxed in Slovenia on Slovenian-source income, subject to the applicable treaty.",
+                "markdown": "- Notify Slovenian payers of your confirmed or changed status.\n- Send the FURS decision to your employer, student work agency or other payer.\n- Check your tax obligations for the period in the decision.\n- Slovenian tax residents generally report taxable income from Slovenia and abroad.\n- Non-residents are taxed in Slovenia on Slovenian-source income, subject to the applicable treaty.",
                 "type": "actions",
                 "items": [
-                  "Tell your Slovenian income payers, such as your employer or student employment service, about the established or changed status and give them the FURS decision.",
-                  "Check your tax obligations for the period in the decision. Slovenian tax residents generally report taxable income from Slovenia and abroad. Non-residents are taxed in Slovenia on Slovenian-source income, subject to the applicable treaty."
+                  "Notify Slovenian payers of your confirmed or changed status.",
+                  "Send the FURS decision to your employer, student work agency or other payer.",
+                  "Check your tax obligations for the period in the decision.",
+                  "Slovenian tax residents generally report taxable income from Slovenia and abroad.",
+                  "Non-residents are taxed in Slovenia on Slovenian-source income, subject to the applicable treaty."
                 ]
               }
             ],
             "sl": [
               {
                 "title": "Kaj prejmeš od FURS-a?",
-                "markdown": "- FURS izda odločbo o ugotovitvi rezidentskega statusa. Preveri ugotovljeni status in obdobje, na katero se odločba nanaša. Shrani kopijo in preberi pravni pouk, če meniš, da je kaj napačno.",
+                "markdown": "- FURS izda odločbo o ugotovitvi rezidentskega statusa.\n- Preveri ugotovljeni status in obdobje, na katero se odločba nanaša.\n- Shrani kopijo in preberi pravni pouk, če meniš, da je kaj napačno.",
                 "type": "result",
                 "items": [
-                  "FURS izda odločbo o ugotovitvi rezidentskega statusa. Preveri ugotovljeni status in obdobje, na katero se odločba nanaša. Shrani kopijo in preberi pravni pouk, če meniš, da je kaj napačno."
+                  "FURS izda odločbo o ugotovitvi rezidentskega statusa.",
+                  "Preveri ugotovljeni status in obdobje, na katero se odločba nanaša.",
+                  "Shrani kopijo in preberi pravni pouk, če meniš, da je kaj napačno."
                 ]
               },
               {
                 "title": "Koga obvestiš in kaj preveriš?",
-                "markdown": "- Obvesti izplačevalce dohodkov v Sloveniji, na primer delodajalca ali študentski servis, o ugotovljenem ali spremenjenem statusu in jim predloži odločbo FURS-a.\n- Preveri davčne obveznosti za obdobje iz odločbe. Slovenski rezidenti praviloma prijavljajo obdavčljive dohodke iz Slovenije in tujine. Nerezidenti v Sloveniji plačujejo davek od dohodkov z virom v Sloveniji ob upoštevanju ustreznega mednarodnega sporazuma.",
+                "markdown": "- Slovenske izplačevalce obvesti o ugotovljenem ali spremenjenem statusu.\n- Odločbo FURS pošlji delodajalcu, študentskemu servisu ali drugemu izplačevalcu.\n- Preveri davčne obveznosti za obdobje iz odločbe.\n- Slovenski rezidenti praviloma prijavljajo obdavčljive dohodke iz Slovenije in tujine.\n- Nerezidenti v Sloveniji plačujejo davek od dohodkov z virom v Sloveniji ob upoštevanju ustreznega mednarodnega sporazuma.",
                 "type": "actions",
                 "items": [
-                  "Obvesti izplačevalce dohodkov v Sloveniji, na primer delodajalca ali študentski servis, o ugotovljenem ali spremenjenem statusu in jim predloži odločbo FURS-a.",
-                  "Preveri davčne obveznosti za obdobje iz odločbe. Slovenski rezidenti praviloma prijavljajo obdavčljive dohodke iz Slovenije in tujine. Nerezidenti v Sloveniji plačujejo davek od dohodkov z virom v Sloveniji ob upoštevanju ustreznega mednarodnega sporazuma."
+                  "Slovenske izplačevalce obvesti o ugotovljenem ali spremenjenem statusu.",
+                  "Odločbo FURS pošlji delodajalcu, študentskemu servisu ali drugemu izplačevalcu.",
+                  "Preveri davčne obveznosti za obdobje iz odločbe.",
+                  "Slovenski rezidenti praviloma prijavljajo obdavčljive dohodke iz Slovenije in tujine.",
+                  "Nerezidenti v Sloveniji plačujejo davek od dohodkov z virom v Sloveniji ob upoštevanju ustreznega mednarodnega sporazuma."
                 ]
               }
             ]
           }
         },
-        "en": "## What do you receive from FURS?\n\n- FURS issues an odločba o ugotovitvi rezidentskega statusa, a decision establishing tax residence. Check the status and the period covered. Keep a copy and read the appeal instructions if you think something is incorrect.\n\n## Who must you notify and what should you check next?\n\n- Tell your Slovenian income payers, such as your employer or student employment service, about the established or changed status and give them the FURS decision.\n- Check your tax obligations for the period in the decision. Slovenian tax residents generally report taxable income from Slovenia and abroad. Non-residents are taxed in Slovenia on Slovenian-source income, subject to the applicable treaty.",
-        "sl": "## Kaj prejmeš od FURS-a?\n\n- FURS izda odločbo o ugotovitvi rezidentskega statusa. Preveri ugotovljeni status in obdobje, na katero se odločba nanaša. Shrani kopijo in preberi pravni pouk, če meniš, da je kaj napačno.\n\n## Koga obvestiš in kaj preveriš?\n\n- Obvesti izplačevalce dohodkov v Sloveniji, na primer delodajalca ali študentski servis, o ugotovljenem ali spremenjenem statusu in jim predloži odločbo FURS-a.\n- Preveri davčne obveznosti za obdobje iz odločbe. Slovenski rezidenti praviloma prijavljajo obdavčljive dohodke iz Slovenije in tujine. Nerezidenti v Sloveniji plačujejo davek od dohodkov z virom v Sloveniji ob upoštevanju ustreznega mednarodnega sporazuma."
+        "en": "## What do you receive from FURS?\n\n- FURS issues an odločba o ugotovitvi rezidentskega statusa, a decision establishing tax residence.\n- Check the status and the period covered.\n- Keep a copy and read the appeal instructions if you think something is incorrect.\n\n## Who must you notify and what should you check next?\n\n- Notify Slovenian payers of your confirmed or changed status.\n- Send the FURS decision to your employer, student work agency or other payer.\n- Check your tax obligations for the period in the decision.\n- Slovenian tax residents generally report taxable income from Slovenia and abroad.\n- Non-residents are taxed in Slovenia on Slovenian-source income, subject to the applicable treaty.",
+        "sl": "## Kaj prejmeš od FURS-a?\n\n- FURS izda odločbo o ugotovitvi rezidentskega statusa.\n- Preveri ugotovljeni status in obdobje, na katero se odločba nanaša.\n- Shrani kopijo in preberi pravni pouk, če meniš, da je kaj napačno.\n\n## Koga obvestiš in kaj preveriš?\n\n- Slovenske izplačevalce obvesti o ugotovljenem ali spremenjenem statusu.\n- Odločbo FURS pošlji delodajalcu, študentskemu servisu ali drugemu izplačevalcu.\n- Preveri davčne obveznosti za obdobje iz odločbe.\n- Slovenski rezidenti praviloma prijavljajo obdavčljive dohodke iz Slovenije in tujine.\n- Nerezidenti v Sloveniji plačujejo davek od dohodkov z virom v Sloveniji ob upoštevanju ustreznega mednarodnega sporazuma."
       },
       "ciljna_skupina": "ALL"
     }
@@ -13179,9 +16416,9 @@ declare
     }
   },
   "naziv": {
-    "sr": "Prijava privremenog prebivališta u Sloveniji",
+    "sr": "Prijava privremene adrese",
     "sl": "Prijava začasnega prebivališča",
-    "en": "Registering a temporary address in Slovenia"
+    "en": "Register a temporary address"
   },
   "opis": {
     "sr": "Proveri ko prijavljuje tvoju adresu, koje dokaze pripremaš i kada ističe rok za prijavu.",
@@ -14009,9 +17246,9 @@ declare
     }
   },
   "naziv": {
-    "sr": "Kurs slovenačkog ZIP za 22,60 € (oko 6 meseci)",
-    "en": "ZIP Slovenian course for €22.60 (around 6 months)",
-    "sl": "Tečaj slovenščine ZIP za 22,60 € (približno 6 mesecev)"
+    "sr": "Kurs slovenačkog ZIP – 22,60 €",
+    "en": "ZIP Slovenian course – €22.60",
+    "sl": "Tečaj slovenščine ZIP – 22,60 €"
   },
   "opis": {
     "sr": "Za potvrdu za upis plaćaš upravnu taksu od 22,60 €. Program pokriva 180 školskih časova nastave i obavezni materijal. Prevoz i dodatni pribor plaćaš sam.",
@@ -14033,7 +17270,7 @@ declare
         "sl": "Preveri, ali izpolnjuješ pogoje za ZIP"
       },
       "opis": {
-        "sr": "## Ko može da se prijavi?\n\n- Ako si državljanin zemlje van EU, EEP i Švajcarske, proveri da li imaš jedan od sledećih statusa u Sloveniji.\n- Imaš dozvolu za stalni boravak ili dozvolu za privremeni boravak izdatu na najmanje godinu dana. Gleda se period na koji je dozvola izdata.\n- Imaš dozvolu kao član porodice slovenačkog državljanina ili državljanina EU. Za ovaj slučaj nema uslova da dozvola važi najmanje godinu dana.\n- Imaš priznatu privremenu zaštitu.\n\n## Kada ne ispunjavaš uslove?\n\n- Pravo nemaš ako si u Sloveniji završio neki nivo školovanja na slovenačkom ili si trenutno upisan u redovni obrazovni program koji se u Sloveniji izvodi na slovenačkom.\n- Ako studiraš na engleskom, proveri ostale uslove. Redovne studije na slovenačkom isključuju pravo na ZIP.\n- Pravo nemaš ni ako već imaš potvrdu o položenom slovenačkom na osnovnom ili višem nivou ili si već iskoristio pravo na ZIP.",
+        "sr": "## Ko može da se prijavi?\n\n- Ako si državljanin zemlje van EU, EEP i Švajcarske, proveri da li imaš jedan od sledećih statusa u Sloveniji.\n- Imaš dozvolu za stalni boravak ili dozvolu za privremeni boravak izdatu na najmanje godinu dana.\n- Gleda se period na koji je dozvola izdata.\n- Imaš dozvolu kao član porodice slovenačkog državljanina ili državljanina EU.\n- Za ovaj slučaj nema uslova da dozvola važi najmanje godinu dana.\n- Imaš priznatu privremenu zaštitu.\n\n## Kada ne ispunjavaš uslove?\n\n- Pravo nemaš ako si u Sloveniji završio neki nivo školovanja na slovenačkom.\n- Pravo nemaš ni ako si u Sloveniji trenutno upisan u redovni program na slovenačkom.\n- Ako studiraš na engleskom, proveri ostale uslove.\n- Redovne studije na slovenačkom isključuju pravo na ZIP.\n- Pravo nemaš ako već imaš potvrdu o položenom slovenačkom na osnovnom ili višem nivou.\n- Pravo nemaš ni ako si ga već iskoristio za ZIP.",
         "_meta": {
           "slug": "check-zip-eligibility",
           "summary": {
@@ -14057,76 +17294,91 @@ declare
             "sr": [
               {
                 "title": "Ko može da se prijavi?",
-                "markdown": "- Ako si državljanin zemlje van EU, EEP i Švajcarske, proveri da li imaš jedan od sledećih statusa u Sloveniji.\n- Imaš dozvolu za stalni boravak ili dozvolu za privremeni boravak izdatu na najmanje godinu dana. Gleda se period na koji je dozvola izdata.\n- Imaš dozvolu kao član porodice slovenačkog državljanina ili državljanina EU. Za ovaj slučaj nema uslova da dozvola važi najmanje godinu dana.\n- Imaš priznatu privremenu zaštitu.",
+                "markdown": "- Ako si državljanin zemlje van EU, EEP i Švajcarske, proveri da li imaš jedan od sledećih statusa u Sloveniji.\n- Imaš dozvolu za stalni boravak ili dozvolu za privremeni boravak izdatu na najmanje godinu dana.\n- Gleda se period na koji je dozvola izdata.\n- Imaš dozvolu kao član porodice slovenačkog državljanina ili državljanina EU.\n- Za ovaj slučaj nema uslova da dozvola važi najmanje godinu dana.\n- Imaš priznatu privremenu zaštitu.",
                 "type": "eligibility",
                 "items": [
                   "Ako si državljanin zemlje van EU, EEP i Švajcarske, proveri da li imaš jedan od sledećih statusa u Sloveniji.",
-                  "Imaš dozvolu za stalni boravak ili dozvolu za privremeni boravak izdatu na najmanje godinu dana. Gleda se period na koji je dozvola izdata.",
-                  "Imaš dozvolu kao član porodice slovenačkog državljanina ili državljanina EU. Za ovaj slučaj nema uslova da dozvola važi najmanje godinu dana.",
+                  "Imaš dozvolu za stalni boravak ili dozvolu za privremeni boravak izdatu na najmanje godinu dana.",
+                  "Gleda se period na koji je dozvola izdata.",
+                  "Imaš dozvolu kao član porodice slovenačkog državljanina ili državljanina EU.",
+                  "Za ovaj slučaj nema uslova da dozvola važi najmanje godinu dana.",
                   "Imaš priznatu privremenu zaštitu."
                 ]
               },
               {
                 "title": "Kada ne ispunjavaš uslove?",
-                "markdown": "- Pravo nemaš ako si u Sloveniji završio neki nivo školovanja na slovenačkom ili si trenutno upisan u redovni obrazovni program koji se u Sloveniji izvodi na slovenačkom.\n- Ako studiraš na engleskom, proveri ostale uslove. Redovne studije na slovenačkom isključuju pravo na ZIP.\n- Pravo nemaš ni ako već imaš potvrdu o položenom slovenačkom na osnovnom ili višem nivou ili si već iskoristio pravo na ZIP.",
+                "markdown": "- Pravo nemaš ako si u Sloveniji završio neki nivo školovanja na slovenačkom.\n- Pravo nemaš ni ako si u Sloveniji trenutno upisan u redovni program na slovenačkom.\n- Ako studiraš na engleskom, proveri ostale uslove.\n- Redovne studije na slovenačkom isključuju pravo na ZIP.\n- Pravo nemaš ako već imaš potvrdu o položenom slovenačkom na osnovnom ili višem nivou.\n- Pravo nemaš ni ako si ga već iskoristio za ZIP.",
                 "type": "warning",
                 "items": [
-                  "Pravo nemaš ako si u Sloveniji završio neki nivo školovanja na slovenačkom ili si trenutno upisan u redovni obrazovni program koji se u Sloveniji izvodi na slovenačkom.",
-                  "Ako studiraš na engleskom, proveri ostale uslove. Redovne studije na slovenačkom isključuju pravo na ZIP.",
-                  "Pravo nemaš ni ako već imaš potvrdu o položenom slovenačkom na osnovnom ili višem nivou ili si već iskoristio pravo na ZIP."
+                  "Pravo nemaš ako si u Sloveniji završio neki nivo školovanja na slovenačkom.",
+                  "Pravo nemaš ni ako si u Sloveniji trenutno upisan u redovni program na slovenačkom.",
+                  "Ako studiraš na engleskom, proveri ostale uslove.",
+                  "Redovne studije na slovenačkom isključuju pravo na ZIP.",
+                  "Pravo nemaš ako već imaš potvrdu o položenom slovenačkom na osnovnom ili višem nivou.",
+                  "Pravo nemaš ni ako si ga već iskoristio za ZIP."
                 ]
               }
             ],
             "en": [
               {
                 "title": "Who can apply?",
-                "markdown": "- If you are a national of a country outside the EU, EEA and Switzerland, check whether you have one of the following statuses in Slovenia.\n- You have a permanent residence permit or a temporary residence permit issued for at least one year. Check the period the permit was issued for.\n- You hold a residence permit as the family member of a Slovenian or EU citizen. The one-year minimum permit validity does not apply in this case.\n- You have been granted temporary protection.",
+                "markdown": "- If you are a national of a country outside the EU, EEA and Switzerland, check whether you have one of the following statuses in Slovenia.\n- You have a permanent residence permit or a temporary residence permit issued for at least one year.\n- Check the period the permit was issued for.\n- You hold a residence permit as the family member of a Slovenian or EU citizen.\n- The one-year minimum permit validity does not apply in this case.\n- You have been granted temporary protection.",
                 "type": "eligibility",
                 "items": [
                   "If you are a national of a country outside the EU, EEA and Switzerland, check whether you have one of the following statuses in Slovenia.",
-                  "You have a permanent residence permit or a temporary residence permit issued for at least one year. Check the period the permit was issued for.",
-                  "You hold a residence permit as the family member of a Slovenian or EU citizen. The one-year minimum permit validity does not apply in this case.",
+                  "You have a permanent residence permit or a temporary residence permit issued for at least one year.",
+                  "Check the period the permit was issued for.",
+                  "You hold a residence permit as the family member of a Slovenian or EU citizen.",
+                  "The one-year minimum permit validity does not apply in this case.",
                   "You have been granted temporary protection."
                 ]
               },
               {
                 "title": "When are you ineligible?",
-                "markdown": "- You are ineligible if you completed any level of education in Slovenian in Slovenia or are currently enrolled in a regular education programme taught in Slovenian in Slovenia.\n- If you study in English, check the other conditions. Regular studies taught in Slovenian rule out eligibility for ZIP.\n- You are also ineligible if you already hold a certificate for passing a Slovenian exam at basic level or higher, or have already used your entitlement to ZIP.",
+                "markdown": "- You are ineligible if you completed any level of education in Slovenian in Slovenia.\n- You are also ineligible if you are currently enrolled in a regular programme taught in Slovenian in Slovenia.\n- If you study in English, check the other conditions.\n- Regular studies taught in Slovenian rule out eligibility for ZIP.\n- You are ineligible if you have a certificate for passing Slovenian at basic level or higher.\n- You are also ineligible if you have already used your entitlement to ZIP.",
                 "type": "warning",
                 "items": [
-                  "You are ineligible if you completed any level of education in Slovenian in Slovenia or are currently enrolled in a regular education programme taught in Slovenian in Slovenia.",
-                  "If you study in English, check the other conditions. Regular studies taught in Slovenian rule out eligibility for ZIP.",
-                  "You are also ineligible if you already hold a certificate for passing a Slovenian exam at basic level or higher, or have already used your entitlement to ZIP."
+                  "You are ineligible if you completed any level of education in Slovenian in Slovenia.",
+                  "You are also ineligible if you are currently enrolled in a regular programme taught in Slovenian in Slovenia.",
+                  "If you study in English, check the other conditions.",
+                  "Regular studies taught in Slovenian rule out eligibility for ZIP.",
+                  "You are ineligible if you have a certificate for passing Slovenian at basic level or higher.",
+                  "You are also ineligible if you have already used your entitlement to ZIP."
                 ]
               }
             ],
             "sl": [
               {
                 "title": "Kdo se lahko prijavi?",
-                "markdown": "- Če si državljan države zunaj EU, EGP in Švice, preveri, ali imaš v Sloveniji enega od naslednjih statusov.\n- Imaš dovoljenje za stalno prebivanje ali dovoljenje za začasno prebivanje, izdano za najmanj eno leto. Upošteva se obdobje, za katero je bilo dovoljenje izdano.\n- Imaš dovoljenje za prebivanje kot družinski član slovenskega državljana ali državljana EU. V tem primeru dovoljenju ni treba veljati najmanj eno leto.\n- Imaš priznano začasno zaščito.",
+                "markdown": "- Če si državljan države zunaj EU, EGP in Švice, preveri, ali imaš v Sloveniji enega od naslednjih statusov.\n- Imaš dovoljenje za stalno prebivanje ali dovoljenje za začasno prebivanje, izdano za najmanj eno leto.\n- Upošteva se obdobje, za katero je bilo dovoljenje izdano.\n- Imaš dovoljenje za prebivanje kot družinski član slovenskega državljana ali državljana EU.\n- V tem primeru dovoljenju ni treba veljati najmanj eno leto.\n- Imaš priznano začasno zaščito.",
                 "type": "eligibility",
                 "items": [
                   "Če si državljan države zunaj EU, EGP in Švice, preveri, ali imaš v Sloveniji enega od naslednjih statusov.",
-                  "Imaš dovoljenje za stalno prebivanje ali dovoljenje za začasno prebivanje, izdano za najmanj eno leto. Upošteva se obdobje, za katero je bilo dovoljenje izdano.",
-                  "Imaš dovoljenje za prebivanje kot družinski član slovenskega državljana ali državljana EU. V tem primeru dovoljenju ni treba veljati najmanj eno leto.",
+                  "Imaš dovoljenje za stalno prebivanje ali dovoljenje za začasno prebivanje, izdano za najmanj eno leto.",
+                  "Upošteva se obdobje, za katero je bilo dovoljenje izdano.",
+                  "Imaš dovoljenje za prebivanje kot družinski član slovenskega državljana ali državljana EU.",
+                  "V tem primeru dovoljenju ni treba veljati najmanj eno leto.",
                   "Imaš priznano začasno zaščito."
                 ]
               },
               {
                 "title": "Kdaj ne izpolnjuješ pogojev?",
-                "markdown": "- Do programa nisi upravičen, če si v Sloveniji končal katerokoli stopnjo šolanja v slovenščini ali si trenutno vpisan v redni izobraževalni program, ki v Sloveniji poteka v slovenščini.\n- Če študiraš v angleščini, preveri še ostale pogoje. Redni študij v slovenščini izključuje pravico do programa ZIP.\n- Prav tako nisi upravičen, če že imaš potrdilo o opravljenem izpitu iz slovenščine na osnovni ali višji ravni ali si že izkoristil pravico do programa ZIP.",
+                "markdown": "- Pravice nimaš, če si v Sloveniji končal katero od ravni izobraževanja v slovenščini.\n- Pravice nimaš niti, če si v Sloveniji trenutno vpisan v redni program v slovenščini.\n- Če študiraš v angleščini, preveri še ostale pogoje.\n- Redni študij v slovenščini izključuje pravico do programa ZIP.\n- Pravice nimaš, če že imaš potrdilo o opravljenem izpitu iz slovenščine na osnovni ali višji ravni.\n- Pravice nimaš niti, če si jo za ZIP že izkoristil.",
                 "type": "warning",
                 "items": [
-                  "Do programa nisi upravičen, če si v Sloveniji končal katerokoli stopnjo šolanja v slovenščini ali si trenutno vpisan v redni izobraževalni program, ki v Sloveniji poteka v slovenščini.",
-                  "Če študiraš v angleščini, preveri še ostale pogoje. Redni študij v slovenščini izključuje pravico do programa ZIP.",
-                  "Prav tako nisi upravičen, če že imaš potrdilo o opravljenem izpitu iz slovenščine na osnovni ali višji ravni ali si že izkoristil pravico do programa ZIP."
+                  "Pravice nimaš, če si v Sloveniji končal katero od ravni izobraževanja v slovenščini.",
+                  "Pravice nimaš niti, če si v Sloveniji trenutno vpisan v redni program v slovenščini.",
+                  "Če študiraš v angleščini, preveri še ostale pogoje.",
+                  "Redni študij v slovenščini izključuje pravico do programa ZIP.",
+                  "Pravice nimaš, če že imaš potrdilo o opravljenem izpitu iz slovenščine na osnovni ali višji ravni.",
+                  "Pravice nimaš niti, če si jo za ZIP že izkoristil."
                 ]
               }
             ]
           }
         },
-        "en": "## Who can apply?\n\n- If you are a national of a country outside the EU, EEA and Switzerland, check whether you have one of the following statuses in Slovenia.\n- You have a permanent residence permit or a temporary residence permit issued for at least one year. Check the period the permit was issued for.\n- You hold a residence permit as the family member of a Slovenian or EU citizen. The one-year minimum permit validity does not apply in this case.\n- You have been granted temporary protection.\n\n## When are you ineligible?\n\n- You are ineligible if you completed any level of education in Slovenian in Slovenia or are currently enrolled in a regular education programme taught in Slovenian in Slovenia.\n- If you study in English, check the other conditions. Regular studies taught in Slovenian rule out eligibility for ZIP.\n- You are also ineligible if you already hold a certificate for passing a Slovenian exam at basic level or higher, or have already used your entitlement to ZIP.",
-        "sl": "## Kdo se lahko prijavi?\n\n- Če si državljan države zunaj EU, EGP in Švice, preveri, ali imaš v Sloveniji enega od naslednjih statusov.\n- Imaš dovoljenje za stalno prebivanje ali dovoljenje za začasno prebivanje, izdano za najmanj eno leto. Upošteva se obdobje, za katero je bilo dovoljenje izdano.\n- Imaš dovoljenje za prebivanje kot družinski član slovenskega državljana ali državljana EU. V tem primeru dovoljenju ni treba veljati najmanj eno leto.\n- Imaš priznano začasno zaščito.\n\n## Kdaj ne izpolnjuješ pogojev?\n\n- Do programa nisi upravičen, če si v Sloveniji končal katerokoli stopnjo šolanja v slovenščini ali si trenutno vpisan v redni izobraževalni program, ki v Sloveniji poteka v slovenščini.\n- Če študiraš v angleščini, preveri še ostale pogoje. Redni študij v slovenščini izključuje pravico do programa ZIP.\n- Prav tako nisi upravičen, če že imaš potrdilo o opravljenem izpitu iz slovenščine na osnovni ali višji ravni ali si že izkoristil pravico do programa ZIP."
+        "en": "## Who can apply?\n\n- If you are a national of a country outside the EU, EEA and Switzerland, check whether you have one of the following statuses in Slovenia.\n- You have a permanent residence permit or a temporary residence permit issued for at least one year.\n- Check the period the permit was issued for.\n- You hold a residence permit as the family member of a Slovenian or EU citizen.\n- The one-year minimum permit validity does not apply in this case.\n- You have been granted temporary protection.\n\n## When are you ineligible?\n\n- You are ineligible if you completed any level of education in Slovenian in Slovenia.\n- You are also ineligible if you are currently enrolled in a regular programme taught in Slovenian in Slovenia.\n- If you study in English, check the other conditions.\n- Regular studies taught in Slovenian rule out eligibility for ZIP.\n- You are ineligible if you have a certificate for passing Slovenian at basic level or higher.\n- You are also ineligible if you have already used your entitlement to ZIP.",
+        "sl": "## Kdo se lahko prijavi?\n\n- Če si državljan države zunaj EU, EGP in Švice, preveri, ali imaš v Sloveniji enega od naslednjih statusov.\n- Imaš dovoljenje za stalno prebivanje ali dovoljenje za začasno prebivanje, izdano za najmanj eno leto.\n- Upošteva se obdobje, za katero je bilo dovoljenje izdano.\n- Imaš dovoljenje za prebivanje kot družinski član slovenskega državljana ali državljana EU.\n- V tem primeru dovoljenju ni treba veljati najmanj eno leto.\n- Imaš priznano začasno zaščito.\n\n## Kdaj ne izpolnjuješ pogojev?\n\n- Pravice nimaš, če si v Sloveniji končal katero od ravni izobraževanja v slovenščini.\n- Pravice nimaš niti, če si v Sloveniji trenutno vpisan v redni program v slovenščini.\n- Če študiraš v angleščini, preveri še ostale pogoje.\n- Redni študij v slovenščini izključuje pravico do programa ZIP.\n- Pravice nimaš, če že imaš potrdilo o opravljenem izpitu iz slovenščine na osnovni ali višji ravni.\n- Pravice nimaš niti, če si jo za ZIP že izkoristil."
       },
       "ciljna_skupina": "NON_EU"
     },
@@ -14139,7 +17391,7 @@ declare
         "sl": "Izpolni zahtevek za ZIP"
       },
       "opis": {
-        "sr": "## Kako da popuniš obrazac?\n\n- Ime – upiši ime kako je navedeno u pasošu.\n- Priimek – upiši prezime kako je navedeno u pasošu.\n- Datum rojstva – upiši datum rođenja.\n- Kraj in država rojstva – upiši mesto i državu rođenja.\n- Naslov prebivališča – upiši adresu prebivališta u Sloveniji.\n- Vrsta osebnega dokumenta – upiši vrstu isprave, na primer potni list.\n- Zahtevek oddajam za – zaokruži tačku 1 za ZIP (enotni program) i prvi besplatan ispit. Tačka 2 je za poseban neformalni program na nivou preživljavanja.\n- Izjavljam – pročitaj izjavu o školovanju i prethodnom ispitu i proveri da li ispunjavaš uslove pre potpisivanja.\n- Kraj in datum – upiši mesto i datum potpisivanja.\n- Podpis vlagatelja/-ice – potpiši zahtev.",
+        "sr": "## Podaci o tebi\n\n- Ime – upiši ime kako je navedeno u pasošu.\n- Priimek – upiši prezime kako je navedeno u pasošu.\n- Datum rojstva – upiši datum rođenja.\n- Kraj in država rojstva – upiši mesto i državu rođenja.\n- Naslov prebivališča – upiši adresu prebivališta u Sloveniji.\n- Vrsta osebnega dokumenta – upiši vrstu isprave, na primer potni list.\n\n## Izbor programa i potpis\n\n- Zahtevek oddajam za – zaokruži tačku 1 za ZIP (enotni program) i prvi besplatan ispit.\n- Tačka 2 je za poseban neformalni program na nivou preživljavanja.\n- Izjavljam – pročitaj izjavu o školovanju i prethodnom ispitu i proveri da li ispunjavaš uslove pre potpisivanja.\n- Kraj in datum – upiši mesto i datum potpisivanja.\n- Podpis vlagatelja/-ice – potpiši zahtev.",
         "_meta": {
           "slug": "fill-zip-form",
           "summary": {
@@ -14172,8 +17424,8 @@ declare
           "sections": {
             "sr": [
               {
-                "title": "Kako da popuniš obrazac?",
-                "markdown": "- Ime – upiši ime kako je navedeno u pasošu.\n- Priimek – upiši prezime kako je navedeno u pasošu.\n- Datum rojstva – upiši datum rođenja.\n- Kraj in država rojstva – upiši mesto i državu rođenja.\n- Naslov prebivališča – upiši adresu prebivališta u Sloveniji.\n- Vrsta osebnega dokumenta – upiši vrstu isprave, na primer potni list.\n- Zahtevek oddajam za – zaokruži tačku 1 za ZIP (enotni program) i prvi besplatan ispit. Tačka 2 je za poseban neformalni program na nivou preživljavanja.\n- Izjavljam – pročitaj izjavu o školovanju i prethodnom ispitu i proveri da li ispunjavaš uslove pre potpisivanja.\n- Kraj in datum – upiši mesto i datum potpisivanja.\n- Podpis vlagatelja/-ice – potpiši zahtev.",
+                "title": "Podaci o tebi",
+                "markdown": "- Ime – upiši ime kako je navedeno u pasošu.\n- Priimek – upiši prezime kako je navedeno u pasošu.\n- Datum rojstva – upiši datum rođenja.\n- Kraj in država rojstva – upiši mesto i državu rođenja.\n- Naslov prebivališča – upiši adresu prebivališta u Sloveniji.\n- Vrsta osebnega dokumenta – upiši vrstu isprave, na primer potni list.",
                 "type": "actions",
                 "items": [
                   "Ime – upiši ime kako je navedeno u pasošu.",
@@ -14181,8 +17433,16 @@ declare
                   "Datum rojstva – upiši datum rođenja.",
                   "Kraj in država rojstva – upiši mesto i državu rođenja.",
                   "Naslov prebivališča – upiši adresu prebivališta u Sloveniji.",
-                  "Vrsta osebnega dokumenta – upiši vrstu isprave, na primer potni list.",
-                  "Zahtevek oddajam za – zaokruži tačku 1 za ZIP (enotni program) i prvi besplatan ispit. Tačka 2 je za poseban neformalni program na nivou preživljavanja.",
+                  "Vrsta osebnega dokumenta – upiši vrstu isprave, na primer potni list."
+                ]
+              },
+              {
+                "title": "Izbor programa i potpis",
+                "markdown": "- Zahtevek oddajam za – zaokruži tačku 1 za ZIP (enotni program) i prvi besplatan ispit.\n- Tačka 2 je za poseban neformalni program na nivou preživljavanja.\n- Izjavljam – pročitaj izjavu o školovanju i prethodnom ispitu i proveri da li ispunjavaš uslove pre potpisivanja.\n- Kraj in datum – upiši mesto i datum potpisivanja.\n- Podpis vlagatelja/-ice – potpiši zahtev.",
+                "type": "actions",
+                "items": [
+                  "Zahtevek oddajam za – zaokruži tačku 1 za ZIP (enotni program) i prvi besplatan ispit.",
+                  "Tačka 2 je za poseban neformalni program na nivou preživljavanja.",
                   "Izjavljam – pročitaj izjavu o školovanju i prethodnom ispitu i proveri da li ispunjavaš uslove pre potpisivanja.",
                   "Kraj in datum – upiši mesto i datum potpisivanja.",
                   "Podpis vlagatelja/-ice – potpiši zahtev."
@@ -14191,8 +17451,8 @@ declare
             ],
             "en": [
               {
-                "title": "How do you fill in the form?",
-                "markdown": "- Ime – enter your given name as it appears in your passport.\n- Priimek – enter your surname as it appears in your passport.\n- Datum rojstva – enter your date of birth.\n- Kraj in država rojstva – enter your place and country of birth.\n- Naslov prebivališča – enter your residential address in Slovenia.\n- Vrsta osebnega dokumenta – enter your document type, for example potni list for a passport.\n- Zahtevek oddajam za – circle option 1 for ZIP (enotni program) and the first free exam. Option 2 is for the separate informal course at survival level.\n- Izjavljam – read the declaration about schooling and previous exams, and check that you meet the conditions before signing.\n- Kraj in datum – enter the place and date of signing.\n- Podpis vlagatelja/-ice – sign the application.",
+                "title": "Your details",
+                "markdown": "- Ime – enter your given name as it appears in your passport.\n- Priimek – enter your surname as it appears in your passport.\n- Datum rojstva – enter your date of birth.\n- Kraj in država rojstva – enter your place and country of birth.\n- Naslov prebivališča – enter your residential address in Slovenia.\n- Vrsta osebnega dokumenta – enter your document type, for example potni list for a passport.",
                 "type": "actions",
                 "items": [
                   "Ime – enter your given name as it appears in your passport.",
@@ -14200,8 +17460,16 @@ declare
                   "Datum rojstva – enter your date of birth.",
                   "Kraj in država rojstva – enter your place and country of birth.",
                   "Naslov prebivališča – enter your residential address in Slovenia.",
-                  "Vrsta osebnega dokumenta – enter your document type, for example potni list for a passport.",
-                  "Zahtevek oddajam za – circle option 1 for ZIP (enotni program) and the first free exam. Option 2 is for the separate informal course at survival level.",
+                  "Vrsta osebnega dokumenta – enter your document type, for example potni list for a passport."
+                ]
+              },
+              {
+                "title": "Programme choice and signature",
+                "markdown": "- Zahtevek oddajam za – circle option 1 for ZIP (enotni program) and the first free exam.\n- Option 2 is for the separate informal course at survival level.\n- Izjavljam – read the declaration about schooling and previous exams, and check that you meet the conditions before signing.\n- Kraj in datum – enter the place and date of signing.\n- Podpis vlagatelja/-ice – sign the application.",
+                "type": "actions",
+                "items": [
+                  "Zahtevek oddajam za – circle option 1 for ZIP (enotni program) and the first free exam.",
+                  "Option 2 is for the separate informal course at survival level.",
                   "Izjavljam – read the declaration about schooling and previous exams, and check that you meet the conditions before signing.",
                   "Kraj in datum – enter the place and date of signing.",
                   "Podpis vlagatelja/-ice – sign the application."
@@ -14210,8 +17478,8 @@ declare
             ],
             "sl": [
               {
-                "title": "Kako izpolniš obrazec?",
-                "markdown": "- Ime – vpiši ime, kot je navedeno v potnem listu.\n- Priimek – vpiši priimek, kot je naveden v potnem listu.\n- Datum rojstva – vpiši datum rojstva.\n- Kraj in država rojstva – vpiši kraj in državo rojstva.\n- Naslov prebivališča – vpiši naslov prebivališča v Sloveniji.\n- Vrsta osebnega dokumenta – vpiši vrsto dokumenta, na primer potni list.\n- Zahtevek oddajam za – obkroži točko 1 za ZIP (enotni program) in prvi brezplačni preizkus. Točka 2 je namenjena neformalnemu programu na preživetveni ravni.\n- Izjavljam – preberi izjavo o šolanju in predhodnem izpitu ter pred podpisom preveri, ali izpolnjuješ pogoje.\n- Kraj in datum – vpiši kraj in datum podpisa.\n- Podpis vlagatelja/-ice – podpiši zahtevek.",
+                "title": "Tvoji podatki",
+                "markdown": "- Ime – vpiši ime, kot je navedeno v potnem listu.\n- Priimek – vpiši priimek, kot je naveden v potnem listu.\n- Datum rojstva – vpiši datum rojstva.\n- Kraj in država rojstva – vpiši kraj in državo rojstva.\n- Naslov prebivališča – vpiši naslov prebivališča v Sloveniji.\n- Vrsta osebnega dokumenta – vpiši vrsto dokumenta, na primer potni list.",
                 "type": "actions",
                 "items": [
                   "Ime – vpiši ime, kot je navedeno v potnem listu.",
@@ -14219,8 +17487,16 @@ declare
                   "Datum rojstva – vpiši datum rojstva.",
                   "Kraj in država rojstva – vpiši kraj in državo rojstva.",
                   "Naslov prebivališča – vpiši naslov prebivališča v Sloveniji.",
-                  "Vrsta osebnega dokumenta – vpiši vrsto dokumenta, na primer potni list.",
-                  "Zahtevek oddajam za – obkroži točko 1 za ZIP (enotni program) in prvi brezplačni preizkus. Točka 2 je namenjena neformalnemu programu na preživetveni ravni.",
+                  "Vrsta osebnega dokumenta – vpiši vrsto dokumenta, na primer potni list."
+                ]
+              },
+              {
+                "title": "Izbira programa in podpis",
+                "markdown": "- Zahtevek oddajam za – obkroži točko 1 za ZIP (enotni program) in prvi brezplačni preizkus.\n- Točka 2 je namenjena neformalnemu programu na preživetveni ravni.\n- Izjavljam – preberi izjavo o šolanju in predhodnem izpitu ter pred podpisom preveri, ali izpolnjuješ pogoje.\n- Kraj in datum – vpiši kraj in datum podpisa.\n- Podpis vlagatelja/-ice – podpiši zahtevek.",
+                "type": "actions",
+                "items": [
+                  "Zahtevek oddajam za – obkroži točko 1 za ZIP (enotni program) in prvi brezplačni preizkus.",
+                  "Točka 2 je namenjena neformalnemu programu na preživetveni ravni.",
                   "Izjavljam – preberi izjavo o šolanju in predhodnem izpitu ter pred podpisom preveri, ali izpolnjuješ pogoje.",
                   "Kraj in datum – vpiši kraj in datum podpisa.",
                   "Podpis vlagatelja/-ice – podpiši zahtevek."
@@ -14229,8 +17505,8 @@ declare
             ]
           }
         },
-        "en": "## How do you fill in the form?\n\n- Ime – enter your given name as it appears in your passport.\n- Priimek – enter your surname as it appears in your passport.\n- Datum rojstva – enter your date of birth.\n- Kraj in država rojstva – enter your place and country of birth.\n- Naslov prebivališča – enter your residential address in Slovenia.\n- Vrsta osebnega dokumenta – enter your document type, for example potni list for a passport.\n- Zahtevek oddajam za – circle option 1 for ZIP (enotni program) and the first free exam. Option 2 is for the separate informal course at survival level.\n- Izjavljam – read the declaration about schooling and previous exams, and check that you meet the conditions before signing.\n- Kraj in datum – enter the place and date of signing.\n- Podpis vlagatelja/-ice – sign the application.",
-        "sl": "## Kako izpolniš obrazec?\n\n- Ime – vpiši ime, kot je navedeno v potnem listu.\n- Priimek – vpiši priimek, kot je naveden v potnem listu.\n- Datum rojstva – vpiši datum rojstva.\n- Kraj in država rojstva – vpiši kraj in državo rojstva.\n- Naslov prebivališča – vpiši naslov prebivališča v Sloveniji.\n- Vrsta osebnega dokumenta – vpiši vrsto dokumenta, na primer potni list.\n- Zahtevek oddajam za – obkroži točko 1 za ZIP (enotni program) in prvi brezplačni preizkus. Točka 2 je namenjena neformalnemu programu na preživetveni ravni.\n- Izjavljam – preberi izjavo o šolanju in predhodnem izpitu ter pred podpisom preveri, ali izpolnjuješ pogoje.\n- Kraj in datum – vpiši kraj in datum podpisa.\n- Podpis vlagatelja/-ice – podpiši zahtevek."
+        "en": "## Your details\n\n- Ime – enter your given name as it appears in your passport.\n- Priimek – enter your surname as it appears in your passport.\n- Datum rojstva – enter your date of birth.\n- Kraj in država rojstva – enter your place and country of birth.\n- Naslov prebivališča – enter your residential address in Slovenia.\n- Vrsta osebnega dokumenta – enter your document type, for example potni list for a passport.\n\n## Programme choice and signature\n\n- Zahtevek oddajam za – circle option 1 for ZIP (enotni program) and the first free exam.\n- Option 2 is for the separate informal course at survival level.\n- Izjavljam – read the declaration about schooling and previous exams, and check that you meet the conditions before signing.\n- Kraj in datum – enter the place and date of signing.\n- Podpis vlagatelja/-ice – sign the application.",
+        "sl": "## Tvoji podatki\n\n- Ime – vpiši ime, kot je navedeno v potnem listu.\n- Priimek – vpiši priimek, kot je naveden v potnem listu.\n- Datum rojstva – vpiši datum rojstva.\n- Kraj in država rojstva – vpiši kraj in državo rojstva.\n- Naslov prebivališča – vpiši naslov prebivališča v Sloveniji.\n- Vrsta osebnega dokumenta – vpiši vrsto dokumenta, na primer potni list.\n\n## Izbira programa in podpis\n\n- Zahtevek oddajam za – obkroži točko 1 za ZIP (enotni program) in prvi brezplačni preizkus.\n- Točka 2 je namenjena neformalnemu programu na preživetveni ravni.\n- Izjavljam – preberi izjavo o šolanju in predhodnem izpitu ter pred podpisom preveri, ali izpolnjuješ pogoje.\n- Kraj in datum – vpiši kraj in datum podpisa.\n- Podpis vlagatelja/-ice – podpiši zahtevek."
       },
       "ciljna_skupina": "NON_EU"
     },
@@ -14243,7 +17519,7 @@ declare
         "sl": "Oddaj zahtevek, plačaj 22,60 € in prevzemi potrdilo"
       },
       "opis": {
-        "sr": "## Kako predaješ zahtev?\n\n- Prema Infotujci, potpisan zahtev možeš predati bilo kojoj upravnoj enoti u Sloveniji lično, poštom ili mejlom. Na spisku upravnih enota pronađi adresu ili mejl izabrane enote.\n- Za ličnu predaju ponesi važeći pasoš za identifikaciju. Drži pri ruci dokument kojim možeš da proveriš svoj boravišni status ako enota zatraži podatke ili dopunu.\n\n## Koliko plaćaš?\n\n- Upravna taksa iznosi 22,60 € i plaća se pre izdavanja potvrde. Proveri način plaćanja kod enote kojoj predaješ zahtev.\n- Taksa je za potvrdu. Nastava i obavezni nastavni materijal su pokriveni programom.\n\n## Šta dobijaš?\n\n- Ako upravna enota utvrdi da ispunjavaš uslove, izdaje ti Potrdilo o izpolnjevanju pogojev. Sačuvaj potvrdu za upis i eventualni ispit.",
+        "sr": "## Kako predaješ zahtev?\n\n- Prema Infotujci, potpisan zahtev možeš predati bilo kojoj upravnoj enoti u Sloveniji lično, poštom ili mejlom.\n- Na spisku upravnih enota pronađi adresu ili mejl izabrane enote.\n- Za ličnu predaju ponesi važeći pasoš za identifikaciju.\n- Drži pri ruci dokument kojim možeš da proveriš svoj boravišni status ako enota zatraži podatke ili dopunu.\n\n## Koliko plaćaš?\n\n- Upravna taksa iznosi 22,60 € i plaća se pre izdavanja potvrde.\n- Proveri način plaćanja kod enote kojoj predaješ zahtev.\n- Taksa je za potvrdu. Nastava i obavezni nastavni materijal su pokriveni programom.\n\n## Šta dobijaš?\n\n- Ako upravna enota utvrdi da ispunjavaš uslove, izdaje ti Potrdilo o izpolnjevanju pogojev.\n- Sačuvaj potvrdu za upis i eventualni ispit.",
         "_meta": {
           "slug": "submit-zip-application",
           "summary": {
@@ -14300,91 +17576,103 @@ declare
             "sr": [
               {
                 "title": "Kako predaješ zahtev?",
-                "markdown": "- Prema Infotujci, potpisan zahtev možeš predati bilo kojoj upravnoj enoti u Sloveniji lično, poštom ili mejlom. Na spisku upravnih enota pronađi adresu ili mejl izabrane enote.\n- Za ličnu predaju ponesi važeći pasoš za identifikaciju. Drži pri ruci dokument kojim možeš da proveriš svoj boravišni status ako enota zatraži podatke ili dopunu.",
+                "markdown": "- Prema Infotujci, potpisan zahtev možeš predati bilo kojoj upravnoj enoti u Sloveniji lično, poštom ili mejlom.\n- Na spisku upravnih enota pronađi adresu ili mejl izabrane enote.\n- Za ličnu predaju ponesi važeći pasoš za identifikaciju.\n- Drži pri ruci dokument kojim možeš da proveriš svoj boravišni status ako enota zatraži podatke ili dopunu.",
                 "type": "location",
                 "items": [
-                  "Prema Infotujci, potpisan zahtev možeš predati bilo kojoj upravnoj enoti u Sloveniji lično, poštom ili mejlom. Na spisku upravnih enota pronađi adresu ili mejl izabrane enote.",
-                  "Za ličnu predaju ponesi važeći pasoš za identifikaciju. Drži pri ruci dokument kojim možeš da proveriš svoj boravišni status ako enota zatraži podatke ili dopunu."
+                  "Prema Infotujci, potpisan zahtev možeš predati bilo kojoj upravnoj enoti u Sloveniji lično, poštom ili mejlom.",
+                  "Na spisku upravnih enota pronađi adresu ili mejl izabrane enote.",
+                  "Za ličnu predaju ponesi važeći pasoš za identifikaciju.",
+                  "Drži pri ruci dokument kojim možeš da proveriš svoj boravišni status ako enota zatraži podatke ili dopunu."
                 ]
               },
               {
                 "title": "Koliko plaćaš?",
-                "markdown": "- Upravna taksa iznosi 22,60 € i plaća se pre izdavanja potvrde. Proveri način plaćanja kod enote kojoj predaješ zahtev.\n- Taksa je za potvrdu. Nastava i obavezni nastavni materijal su pokriveni programom.",
+                "markdown": "- Upravna taksa iznosi 22,60 € i plaća se pre izdavanja potvrde.\n- Proveri način plaćanja kod enote kojoj predaješ zahtev.\n- Taksa je za potvrdu. Nastava i obavezni nastavni materijal su pokriveni programom.",
                 "type": "fees",
                 "items": [
-                  "Upravna taksa iznosi 22,60 € i plaća se pre izdavanja potvrde. Proveri način plaćanja kod enote kojoj predaješ zahtev.",
+                  "Upravna taksa iznosi 22,60 € i plaća se pre izdavanja potvrde.",
+                  "Proveri način plaćanja kod enote kojoj predaješ zahtev.",
                   "Taksa je za potvrdu. Nastava i obavezni nastavni materijal su pokriveni programom."
                 ]
               },
               {
                 "title": "Šta dobijaš?",
-                "markdown": "- Ako upravna enota utvrdi da ispunjavaš uslove, izdaje ti Potrdilo o izpolnjevanju pogojev. Sačuvaj potvrdu za upis i eventualni ispit.",
+                "markdown": "- Ako upravna enota utvrdi da ispunjavaš uslove, izdaje ti Potrdilo o izpolnjevanju pogojev.\n- Sačuvaj potvrdu za upis i eventualni ispit.",
                 "type": "result",
                 "items": [
-                  "Ako upravna enota utvrdi da ispunjavaš uslove, izdaje ti Potrdilo o izpolnjevanju pogojev. Sačuvaj potvrdu za upis i eventualni ispit."
+                  "Ako upravna enota utvrdi da ispunjavaš uslove, izdaje ti Potrdilo o izpolnjevanju pogojev.",
+                  "Sačuvaj potvrdu za upis i eventualni ispit."
                 ]
               }
             ],
             "en": [
               {
                 "title": "How do you submit the application?",
-                "markdown": "- According to Infotujci, you can submit the signed application to any Slovenian administrative unit in person, by post or by email. Find the address or email of the unit you choose in the official directory.\n- Bring a valid passport for identification if applying in person. Keep the document showing your residence status handy in case the unit requests information or further evidence.",
+                "markdown": "- According to Infotujci, you can submit the signed application to any Slovenian administrative unit in person, by post or by email.\n- Find the address or email of the unit you choose in the official directory.\n- Bring a valid passport for identification if applying in person.\n- Keep the document showing your residence status handy in case the unit requests information or further evidence.",
                 "type": "location",
                 "items": [
-                  "According to Infotujci, you can submit the signed application to any Slovenian administrative unit in person, by post or by email. Find the address or email of the unit you choose in the official directory.",
-                  "Bring a valid passport for identification if applying in person. Keep the document showing your residence status handy in case the unit requests information or further evidence."
+                  "According to Infotujci, you can submit the signed application to any Slovenian administrative unit in person, by post or by email.",
+                  "Find the address or email of the unit you choose in the official directory.",
+                  "Bring a valid passport for identification if applying in person.",
+                  "Keep the document showing your residence status handy in case the unit requests information or further evidence."
                 ]
               },
               {
                 "title": "What do you pay?",
-                "markdown": "- The administrative fee is €22.60 and is payable before the certificate is issued. Check payment instructions with the unit handling your application.\n- The fee is for issuing the certificate. The programme covers tuition and required course materials.",
+                "markdown": "- The administrative fee is €22.60 and is payable before the certificate is issued.\n- Check payment instructions with the unit handling your application.\n- The fee is for issuing the certificate. The programme covers tuition and required course materials.",
                 "type": "fees",
                 "items": [
-                  "The administrative fee is €22.60 and is payable before the certificate is issued. Check payment instructions with the unit handling your application.",
+                  "The administrative fee is €22.60 and is payable before the certificate is issued.",
+                  "Check payment instructions with the unit handling your application.",
                   "The fee is for issuing the certificate. The programme covers tuition and required course materials."
                 ]
               },
               {
                 "title": "What do you receive?",
-                "markdown": "- If the administrative unit confirms you qualify, it issues the Potrdilo o izpolnjevanju pogojev. Keep it for enrolment and for the exam if you decide to take it.",
+                "markdown": "- If the administrative unit confirms you qualify, it issues the Potrdilo o izpolnjevanju pogojev.\n- Keep it for enrolment and for the exam if you decide to take it.",
                 "type": "result",
                 "items": [
-                  "If the administrative unit confirms you qualify, it issues the Potrdilo o izpolnjevanju pogojev. Keep it for enrolment and for the exam if you decide to take it."
+                  "If the administrative unit confirms you qualify, it issues the Potrdilo o izpolnjevanju pogojev.",
+                  "Keep it for enrolment and for the exam if you decide to take it."
                 ]
               }
             ],
             "sl": [
               {
                 "title": "Kako oddaš zahtevek?",
-                "markdown": "- Po navodilih portala Infotujci lahko podpisani zahtevek oddaš na kateri koli upravni enoti v Sloveniji osebno, po pošti ali po e-pošti. Na seznamu upravnih enot poišči naslov ali e-naslov izbrane enote.\n- Za osebno oddajo prinesi veljaven potni list za identifikacijo. Pripravi tudi dokument, s katerim lahko preveriš svoj status prebivanja, če upravna enota zahteva podatke ali dopolnitev.",
+                "markdown": "- Po navodilih portala Infotujci lahko podpisani zahtevek oddaš na kateri koli upravni enoti v Sloveniji osebno, po pošti ali po e-pošti.\n- Na seznamu upravnih enot poišči naslov ali e-naslov izbrane enote.\n- Za osebno oddajo prinesi veljaven potni list za identifikacijo.\n- Pripravi tudi dokument, s katerim lahko preveriš svoj status prebivanja, če upravna enota zahteva podatke ali dopolnitev.",
                 "type": "location",
                 "items": [
-                  "Po navodilih portala Infotujci lahko podpisani zahtevek oddaš na kateri koli upravni enoti v Sloveniji osebno, po pošti ali po e-pošti. Na seznamu upravnih enot poišči naslov ali e-naslov izbrane enote.",
-                  "Za osebno oddajo prinesi veljaven potni list za identifikacijo. Pripravi tudi dokument, s katerim lahko preveriš svoj status prebivanja, če upravna enota zahteva podatke ali dopolnitev."
+                  "Po navodilih portala Infotujci lahko podpisani zahtevek oddaš na kateri koli upravni enoti v Sloveniji osebno, po pošti ali po e-pošti.",
+                  "Na seznamu upravnih enot poišči naslov ali e-naslov izbrane enote.",
+                  "Za osebno oddajo prinesi veljaven potni list za identifikacijo.",
+                  "Pripravi tudi dokument, s katerim lahko preveriš svoj status prebivanja, če upravna enota zahteva podatke ali dopolnitev."
                 ]
               },
               {
                 "title": "Koliko plačaš?",
-                "markdown": "- Upravna taksa znaša 22,60 € in se plača pred izdajo potrdila. Način plačila preveri pri enoti, na kateri oddaš zahtevek.\n- Taksa je za potrdilo. Pouk in obvezno učno gradivo krije program.",
+                "markdown": "- Upravna taksa znaša 22,60 € in se plača pred izdajo potrdila.\n- Način plačila preveri pri enoti, na kateri oddaš zahtevek.\n- Taksa je za potrdilo. Pouk in obvezno učno gradivo krije program.",
                 "type": "fees",
                 "items": [
-                  "Upravna taksa znaša 22,60 € in se plača pred izdajo potrdila. Način plačila preveri pri enoti, na kateri oddaš zahtevek.",
+                  "Upravna taksa znaša 22,60 € in se plača pred izdajo potrdila.",
+                  "Način plačila preveri pri enoti, na kateri oddaš zahtevek.",
                   "Taksa je za potrdilo. Pouk in obvezno učno gradivo krije program."
                 ]
               },
               {
                 "title": "Kaj dobiš?",
-                "markdown": "- Če upravna enota ugotovi, da izpolnjuješ pogoje, ti izda Potrdilo o izpolnjevanju pogojev. Shrani ga za vpis in morebitni izpit.",
+                "markdown": "- Če upravna enota ugotovi, da izpolnjuješ pogoje, ti izda Potrdilo o izpolnjevanju pogojev.\n- Shrani ga za vpis in morebitni izpit.",
                 "type": "result",
                 "items": [
-                  "Če upravna enota ugotovi, da izpolnjuješ pogoje, ti izda Potrdilo o izpolnjevanju pogojev. Shrani ga za vpis in morebitni izpit."
+                  "Če upravna enota ugotovi, da izpolnjuješ pogoje, ti izda Potrdilo o izpolnjevanju pogojev.",
+                  "Shrani ga za vpis in morebitni izpit."
                 ]
               }
             ]
           }
         },
-        "en": "## How do you submit the application?\n\n- According to Infotujci, you can submit the signed application to any Slovenian administrative unit in person, by post or by email. Find the address or email of the unit you choose in the official directory.\n- Bring a valid passport for identification if applying in person. Keep the document showing your residence status handy in case the unit requests information or further evidence.\n\n## What do you pay?\n\n- The administrative fee is €22.60 and is payable before the certificate is issued. Check payment instructions with the unit handling your application.\n- The fee is for issuing the certificate. The programme covers tuition and required course materials.\n\n## What do you receive?\n\n- If the administrative unit confirms you qualify, it issues the Potrdilo o izpolnjevanju pogojev. Keep it for enrolment and for the exam if you decide to take it.",
-        "sl": "## Kako oddaš zahtevek?\n\n- Po navodilih portala Infotujci lahko podpisani zahtevek oddaš na kateri koli upravni enoti v Sloveniji osebno, po pošti ali po e-pošti. Na seznamu upravnih enot poišči naslov ali e-naslov izbrane enote.\n- Za osebno oddajo prinesi veljaven potni list za identifikacijo. Pripravi tudi dokument, s katerim lahko preveriš svoj status prebivanja, če upravna enota zahteva podatke ali dopolnitev.\n\n## Koliko plačaš?\n\n- Upravna taksa znaša 22,60 € in se plača pred izdajo potrdila. Način plačila preveri pri enoti, na kateri oddaš zahtevek.\n- Taksa je za potrdilo. Pouk in obvezno učno gradivo krije program.\n\n## Kaj dobiš?\n\n- Če upravna enota ugotovi, da izpolnjuješ pogoje, ti izda Potrdilo o izpolnjevanju pogojev. Shrani ga za vpis in morebitni izpit."
+        "en": "## How do you submit the application?\n\n- According to Infotujci, you can submit the signed application to any Slovenian administrative unit in person, by post or by email.\n- Find the address or email of the unit you choose in the official directory.\n- Bring a valid passport for identification if applying in person.\n- Keep the document showing your residence status handy in case the unit requests information or further evidence.\n\n## What do you pay?\n\n- The administrative fee is €22.60 and is payable before the certificate is issued.\n- Check payment instructions with the unit handling your application.\n- The fee is for issuing the certificate. The programme covers tuition and required course materials.\n\n## What do you receive?\n\n- If the administrative unit confirms you qualify, it issues the Potrdilo o izpolnjevanju pogojev.\n- Keep it for enrolment and for the exam if you decide to take it.",
+        "sl": "## Kako oddaš zahtevek?\n\n- Po navodilih portala Infotujci lahko podpisani zahtevek oddaš na kateri koli upravni enoti v Sloveniji osebno, po pošti ali po e-pošti.\n- Na seznamu upravnih enot poišči naslov ali e-naslov izbrane enote.\n- Za osebno oddajo prinesi veljaven potni list za identifikacijo.\n- Pripravi tudi dokument, s katerim lahko preveriš svoj status prebivanja, če upravna enota zahteva podatke ali dopolnitev.\n\n## Koliko plačaš?\n\n- Upravna taksa znaša 22,60 € in se plača pred izdajo potrdila.\n- Način plačila preveri pri enoti, na kateri oddaš zahtevek.\n- Taksa je za potrdilo. Pouk in obvezno učno gradivo krije program.\n\n## Kaj dobiš?\n\n- Če upravna enota ugotovi, da izpolnjuješ pogoje, ti izda Potrdilo o izpolnjevanju pogojev.\n- Shrani ga za vpis in morebitni izpit."
       },
       "ciljna_skupina": "NON_EU"
     },
@@ -14397,7 +17685,7 @@ declare
         "sl": "Poišči izvajalca in se vpiši"
       },
       "opis": {
-        "sr": "## Kako da se upišeš?\n\n- Na mapi Infotujci izaberi filter Začetna integracija priseljencev (ZIP) i pronađi ovlašćenog izvođača u mestu koje ti odgovara.\n- Pitaj kada kreće sledeća grupa i ima li mesta. Predaj Potrdilo o izpolnjevanju pogojev, preuzmi Potrdilo o vpisu i dogovori početno testiranje.\n\n## Mejl za izvođača\n\n- Zameni ime u uglastim zagradama i pošalji poruku izabranom izvođaču.\n- Zadeva: Prijava na tečaj slovenščine ZIP\n- Spoštovani, želim se prijaviti na tečaj slovenščine v okviru programa Začetna integracija priseljencev (ZIP). Potrdilo upravne enote o izpolnjevanju pogojev že imam. Kdaj se začne naslednja skupina, ali imate še prosta mesta in kako se lahko prijavim na uvodno testiranje? Hvala in lep pozdrav, [ime in priimek]",
+        "sr": "## Kako da se upišeš?\n\n- Na mapi Infotujci izaberi filter Začetna integracija priseljencev (ZIP) i pronađi ovlašćenog izvođača u mestu koje ti odgovara.\n- Pitaj kada kreće sledeća grupa i ima li mesta.\n- Predaj Potrdilo o izpolnjevanju pogojev, preuzmi Potrdilo o vpisu i dogovori početno testiranje.\n\n## Mejl za izvođača\n\n- Zameni ime u uglastim zagradama i pošalji poruku izabranom izvođaču.\n- Zadeva: Prijava na tečaj slovenščine ZIP\n- Spoštovani, rad/-a bi se vpisal/-a na ZIP. Potrdilo upravne enote že imam. Kdaj začne naslednja skupina, ali je še prostor in kako se prijavim na uvodno testiranje? Hvala, [ime in priimek]",
         "_meta": {
           "slug": "enrol-with-zip-provider",
           "summary": {
@@ -14442,70 +17730,73 @@ declare
             "sr": [
               {
                 "title": "Kako da se upišeš?",
-                "markdown": "- Na mapi Infotujci izaberi filter Začetna integracija priseljencev (ZIP) i pronađi ovlašćenog izvođača u mestu koje ti odgovara.\n- Pitaj kada kreće sledeća grupa i ima li mesta. Predaj Potrdilo o izpolnjevanju pogojev, preuzmi Potrdilo o vpisu i dogovori početno testiranje.",
+                "markdown": "- Na mapi Infotujci izaberi filter Začetna integracija priseljencev (ZIP) i pronađi ovlašćenog izvođača u mestu koje ti odgovara.\n- Pitaj kada kreće sledeća grupa i ima li mesta.\n- Predaj Potrdilo o izpolnjevanju pogojev, preuzmi Potrdilo o vpisu i dogovori početno testiranje.",
                 "type": "actions",
                 "items": [
                   "Na mapi Infotujci izaberi filter Začetna integracija priseljencev (ZIP) i pronađi ovlašćenog izvođača u mestu koje ti odgovara.",
-                  "Pitaj kada kreće sledeća grupa i ima li mesta. Predaj Potrdilo o izpolnjevanju pogojev, preuzmi Potrdilo o vpisu i dogovori početno testiranje."
+                  "Pitaj kada kreće sledeća grupa i ima li mesta.",
+                  "Predaj Potrdilo o izpolnjevanju pogojev, preuzmi Potrdilo o vpisu i dogovori početno testiranje."
                 ]
               },
               {
                 "title": "Mejl za izvođača",
-                "markdown": "- Zameni ime u uglastim zagradama i pošalji poruku izabranom izvođaču.\n- Zadeva: Prijava na tečaj slovenščine ZIP\n- Spoštovani, želim se prijaviti na tečaj slovenščine v okviru programa Začetna integracija priseljencev (ZIP). Potrdilo upravne enote o izpolnjevanju pogojev že imam. Kdaj se začne naslednja skupina, ali imate še prosta mesta in kako se lahko prijavim na uvodno testiranje? Hvala in lep pozdrav, [ime in priimek]",
+                "markdown": "- Zameni ime u uglastim zagradama i pošalji poruku izabranom izvođaču.\n- Zadeva: Prijava na tečaj slovenščine ZIP\n- Spoštovani, rad/-a bi se vpisal/-a na ZIP. Potrdilo upravne enote že imam. Kdaj začne naslednja skupina, ali je še prostor in kako se prijavim na uvodno testiranje? Hvala, [ime in priimek]",
                 "type": "actions",
                 "items": [
                   "Zameni ime u uglastim zagradama i pošalji poruku izabranom izvođaču.",
                   "Zadeva: Prijava na tečaj slovenščine ZIP",
-                  "Spoštovani, želim se prijaviti na tečaj slovenščine v okviru programa Začetna integracija priseljencev (ZIP). Potrdilo upravne enote o izpolnjevanju pogojev že imam. Kdaj se začne naslednja skupina, ali imate še prosta mesta in kako se lahko prijavim na uvodno testiranje? Hvala in lep pozdrav, [ime in priimek]"
+                  "Spoštovani, rad/-a bi se vpisal/-a na ZIP. Potrdilo upravne enote že imam. Kdaj začne naslednja skupina, ali je še prostor in kako se prijavim na uvodno testiranje? Hvala, [ime in priimek]"
                 ]
               }
             ],
             "en": [
               {
                 "title": "How do you enrol?",
-                "markdown": "- On the Infotujci map, select the Začetna integracija priseljencev (ZIP) filter and find an authorised provider in a location that works for you.\n- Ask when the next group starts and whether there are places available. Submit your Potrdilo o izpolnjevanju pogojev, collect the Potrdilo o vpisu and arrange a placement test.",
+                "markdown": "- On the Infotujci map, select the Začetna integracija priseljencev (ZIP) filter and find an authorised provider in a location that works for you.\n- Ask when the next group starts and whether there are places available.\n- Submit your Potrdilo o izpolnjevanju pogojev, collect the Potrdilo o vpisu and arrange a placement test.",
                 "type": "actions",
                 "items": [
                   "On the Infotujci map, select the Začetna integracija priseljencev (ZIP) filter and find an authorised provider in a location that works for you.",
-                  "Ask when the next group starts and whether there are places available. Submit your Potrdilo o izpolnjevanju pogojev, collect the Potrdilo o vpisu and arrange a placement test."
+                  "Ask when the next group starts and whether there are places available.",
+                  "Submit your Potrdilo o izpolnjevanju pogojev, collect the Potrdilo o vpisu and arrange a placement test."
                 ]
               },
               {
                 "title": "Email to the provider",
-                "markdown": "- Replace the name in square brackets and send the message to your chosen provider.\n- Zadeva: Prijava na tečaj slovenščine ZIP\n- Spoštovani, želim se prijaviti na tečaj slovenščine v okviru programa Začetna integracija priseljencev (ZIP). Potrdilo upravne enote o izpolnjevanju pogojev že imam. Kdaj se začne naslednja skupina, ali imate še prosta mesta in kako se lahko prijavim na uvodno testiranje? Hvala in lep pozdrav, [ime in priimek]",
+                "markdown": "- Replace the name in square brackets and send the message to your chosen provider.\n- Zadeva: Prijava na tečaj slovenščine ZIP\n- Spoštovani, rad/-a bi se vpisal/-a na ZIP. Potrdilo upravne enote že imam. Kdaj začne naslednja skupina, ali je še prostor in kako se prijavim na uvodno testiranje? Hvala, [ime in priimek]",
                 "type": "actions",
                 "items": [
                   "Replace the name in square brackets and send the message to your chosen provider.",
                   "Zadeva: Prijava na tečaj slovenščine ZIP",
-                  "Spoštovani, želim se prijaviti na tečaj slovenščine v okviru programa Začetna integracija priseljencev (ZIP). Potrdilo upravne enote o izpolnjevanju pogojev že imam. Kdaj se začne naslednja skupina, ali imate še prosta mesta in kako se lahko prijavim na uvodno testiranje? Hvala in lep pozdrav, [ime in priimek]"
+                  "Spoštovani, rad/-a bi se vpisal/-a na ZIP. Potrdilo upravne enote že imam. Kdaj začne naslednja skupina, ali je še prostor in kako se prijavim na uvodno testiranje? Hvala, [ime in priimek]"
                 ]
               }
             ],
             "sl": [
               {
                 "title": "Kako se vpišeš?",
-                "markdown": "- Na zemljevidu portala Infotujci izberi filter Začetna integracija priseljencev (ZIP) in poišči pooblaščenega izvajalca v kraju, ki ti ustreza.\n- Vprašaj, kdaj začne naslednja skupina in ali so še prosta mesta. Oddaj Potrdilo o izpolnjevanju pogojev, prevzemi Potrdilo o vpisu in se dogovori za uvodno testiranje.",
+                "markdown": "- Na zemljevidu portala Infotujci izberi filter Začetna integracija priseljencev (ZIP) in poišči pooblaščenega izvajalca v kraju, ki ti ustreza.\n- Vprašaj, kdaj začne naslednja skupina in ali so še prosta mesta.\n- Oddaj Potrdilo o izpolnjevanju pogojev, prevzemi Potrdilo o vpisu in se dogovori za uvodno testiranje.",
                 "type": "actions",
                 "items": [
                   "Na zemljevidu portala Infotujci izberi filter Začetna integracija priseljencev (ZIP) in poišči pooblaščenega izvajalca v kraju, ki ti ustreza.",
-                  "Vprašaj, kdaj začne naslednja skupina in ali so še prosta mesta. Oddaj Potrdilo o izpolnjevanju pogojev, prevzemi Potrdilo o vpisu in se dogovori za uvodno testiranje."
+                  "Vprašaj, kdaj začne naslednja skupina in ali so še prosta mesta.",
+                  "Oddaj Potrdilo o izpolnjevanju pogojev, prevzemi Potrdilo o vpisu in se dogovori za uvodno testiranje."
                 ]
               },
               {
                 "title": "E-pošta izvajalcu",
-                "markdown": "- Zamenjaj ime v oglatih oklepajih in sporočilo pošlji izbranemu izvajalcu.\n- Zadeva: Prijava na tečaj slovenščine ZIP\n- Spoštovani, želim se prijaviti na tečaj slovenščine v okviru programa Začetna integracija priseljencev (ZIP). Potrdilo upravne enote o izpolnjevanju pogojev že imam. Kdaj se začne naslednja skupina, ali imate še prosta mesta in kako se lahko prijavim na uvodno testiranje? Hvala in lep pozdrav, [ime in priimek]",
+                "markdown": "- Zamenjaj ime v oglatih oklepajih in sporočilo pošlji izbranemu izvajalcu.\n- Zadeva: Prijava na tečaj slovenščine ZIP\n- Spoštovani, rad/-a bi se vpisal/-a na ZIP. Potrdilo upravne enote že imam. Kdaj začne naslednja skupina, ali je še prostor in kako se prijavim na uvodno testiranje? Hvala, [ime in priimek]",
                 "type": "actions",
                 "items": [
                   "Zamenjaj ime v oglatih oklepajih in sporočilo pošlji izbranemu izvajalcu.",
                   "Zadeva: Prijava na tečaj slovenščine ZIP",
-                  "Spoštovani, želim se prijaviti na tečaj slovenščine v okviru programa Začetna integracija priseljencev (ZIP). Potrdilo upravne enote o izpolnjevanju pogojev že imam. Kdaj se začne naslednja skupina, ali imate še prosta mesta in kako se lahko prijavim na uvodno testiranje? Hvala in lep pozdrav, [ime in priimek]"
+                  "Spoštovani, rad/-a bi se vpisal/-a na ZIP. Potrdilo upravne enote že imam. Kdaj začne naslednja skupina, ali je še prostor in kako se prijavim na uvodno testiranje? Hvala, [ime in priimek]"
                 ]
               }
             ]
           }
         },
-        "en": "## How do you enrol?\n\n- On the Infotujci map, select the Začetna integracija priseljencev (ZIP) filter and find an authorised provider in a location that works for you.\n- Ask when the next group starts and whether there are places available. Submit your Potrdilo o izpolnjevanju pogojev, collect the Potrdilo o vpisu and arrange a placement test.\n\n## Email to the provider\n\n- Replace the name in square brackets and send the message to your chosen provider.\n- Zadeva: Prijava na tečaj slovenščine ZIP\n- Spoštovani, želim se prijaviti na tečaj slovenščine v okviru programa Začetna integracija priseljencev (ZIP). Potrdilo upravne enote o izpolnjevanju pogojev že imam. Kdaj se začne naslednja skupina, ali imate še prosta mesta in kako se lahko prijavim na uvodno testiranje? Hvala in lep pozdrav, [ime in priimek]",
-        "sl": "## Kako se vpišeš?\n\n- Na zemljevidu portala Infotujci izberi filter Začetna integracija priseljencev (ZIP) in poišči pooblaščenega izvajalca v kraju, ki ti ustreza.\n- Vprašaj, kdaj začne naslednja skupina in ali so še prosta mesta. Oddaj Potrdilo o izpolnjevanju pogojev, prevzemi Potrdilo o vpisu in se dogovori za uvodno testiranje.\n\n## E-pošta izvajalcu\n\n- Zamenjaj ime v oglatih oklepajih in sporočilo pošlji izbranemu izvajalcu.\n- Zadeva: Prijava na tečaj slovenščine ZIP\n- Spoštovani, želim se prijaviti na tečaj slovenščine v okviru programa Začetna integracija priseljencev (ZIP). Potrdilo upravne enote o izpolnjevanju pogojev že imam. Kdaj se začne naslednja skupina, ali imate še prosta mesta in kako se lahko prijavim na uvodno testiranje? Hvala in lep pozdrav, [ime in priimek]"
+        "en": "## How do you enrol?\n\n- On the Infotujci map, select the Začetna integracija priseljencev (ZIP) filter and find an authorised provider in a location that works for you.\n- Ask when the next group starts and whether there are places available.\n- Submit your Potrdilo o izpolnjevanju pogojev, collect the Potrdilo o vpisu and arrange a placement test.\n\n## Email to the provider\n\n- Replace the name in square brackets and send the message to your chosen provider.\n- Zadeva: Prijava na tečaj slovenščine ZIP\n- Spoštovani, rad/-a bi se vpisal/-a na ZIP. Potrdilo upravne enote že imam. Kdaj začne naslednja skupina, ali je še prostor in kako se prijavim na uvodno testiranje? Hvala, [ime in priimek]",
+        "sl": "## Kako se vpišeš?\n\n- Na zemljevidu portala Infotujci izberi filter Začetna integracija priseljencev (ZIP) in poišči pooblaščenega izvajalca v kraju, ki ti ustreza.\n- Vprašaj, kdaj začne naslednja skupina in ali so še prosta mesta.\n- Oddaj Potrdilo o izpolnjevanju pogojev, prevzemi Potrdilo o vpisu in se dogovori za uvodno testiranje.\n\n## E-pošta izvajalcu\n\n- Zamenjaj ime v oglatih oklepajih in sporočilo pošlji izbranemu izvajalcu.\n- Zadeva: Prijava na tečaj slovenščine ZIP\n- Spoštovani, rad/-a bi se vpisal/-a na ZIP. Potrdilo upravne enote že imam. Kdaj začne naslednja skupina, ali je še prostor in kako se prijavim na uvodno testiranje? Hvala, [ime in priimek]"
       },
       "ciljna_skupina": "NON_EU"
     },
@@ -14518,7 +17809,7 @@ declare
         "sl": "Opravi uvodno testiranje in obiskuj tečaj"
       },
       "opis": {
-        "sr": "## Kako izgleda kurs?\n\n- Izvođač proverava tvoje znanje slovenačkog i raspoređuje te u grupu. Na testiranju reci ako ti posao, briga o deci ili druge obaveze utiču na raspoloživost.\n- Program obuhvata 180 školskih časova i obično traje oko šest meseci. Tačan raspored i datum početka dobijaš od izvođača.\n- Ako na internoj proveri ne dostigneš očekivane rezultate, možeš dobiti još 60 časova.\n\n## Kada počinje kurs?\n\n- Uredba propisuje da izvođač treba da te uključi u program u roku od dva meseca od dana kada je primio potvrdu upravne enote.\n\n## Šta plaćaš tokom kursa?\n\n- Sam pokrivaš prevoz i dodatni pribor ili materijal. Program pokriva nastavu i obavezni nastavni materijal.\n\n## Šta dobijaš posle kursa?\n\n- Izvođač izdaje Potrdilo o zaključeni udeležbi v enotnem programu. Sačuvaj ga ako planiraš da polažeš ispit.",
+        "sr": "## Kako izgleda kurs?\n\n- Izvođač proverava tvoje znanje slovenačkog i raspoređuje te u grupu.\n- Na testiranju reci ako ti posao, briga o deci ili druge obaveze utiču na raspoloživost.\n- Program obuhvata 180 školskih časova i obično traje oko šest meseci.\n- Tačan raspored i datum početka dobijaš od izvođača.\n- Ako na internoj proveri ne dostigneš očekivane rezultate, možeš dobiti još 60 časova.\n\n## Kada počinje kurs?\n\n- Uredba propisuje da izvođač treba da te uključi u program u roku od dva meseca od dana kada je primio potvrdu upravne enote.\n\n## Šta plaćaš tokom kursa?\n\n- Sam pokrivaš prevoz i dodatni pribor ili materijal.\n- Program pokriva nastavu i obavezni nastavni materijal.\n\n## Šta dobijaš posle kursa?\n\n- Izvođač izdaje Potrdilo o zaključeni udeležbi v enotnem programu. Sačuvaj ga ako planiraš da polažeš ispit.",
         "_meta": {
           "slug": "attend-zip-course",
           "summary": {
@@ -14551,11 +17842,13 @@ declare
             "sr": [
               {
                 "title": "Kako izgleda kurs?",
-                "markdown": "- Izvođač proverava tvoje znanje slovenačkog i raspoređuje te u grupu. Na testiranju reci ako ti posao, briga o deci ili druge obaveze utiču na raspoloživost.\n- Program obuhvata 180 školskih časova i obično traje oko šest meseci. Tačan raspored i datum početka dobijaš od izvođača.\n- Ako na internoj proveri ne dostigneš očekivane rezultate, možeš dobiti još 60 časova.",
+                "markdown": "- Izvođač proverava tvoje znanje slovenačkog i raspoređuje te u grupu.\n- Na testiranju reci ako ti posao, briga o deci ili druge obaveze utiču na raspoloživost.\n- Program obuhvata 180 školskih časova i obično traje oko šest meseci.\n- Tačan raspored i datum početka dobijaš od izvođača.\n- Ako na internoj proveri ne dostigneš očekivane rezultate, možeš dobiti još 60 časova.",
                 "type": "actions",
                 "items": [
-                  "Izvođač proverava tvoje znanje slovenačkog i raspoređuje te u grupu. Na testiranju reci ako ti posao, briga o deci ili druge obaveze utiču na raspoloživost.",
-                  "Program obuhvata 180 školskih časova i obično traje oko šest meseci. Tačan raspored i datum početka dobijaš od izvođača.",
+                  "Izvođač proverava tvoje znanje slovenačkog i raspoređuje te u grupu.",
+                  "Na testiranju reci ako ti posao, briga o deci ili druge obaveze utiču na raspoloživost.",
+                  "Program obuhvata 180 školskih časova i obično traje oko šest meseci.",
+                  "Tačan raspored i datum početka dobijaš od izvođača.",
                   "Ako na internoj proveri ne dostigneš očekivane rezultate, možeš dobiti još 60 časova."
                 ]
               },
@@ -14569,10 +17862,11 @@ declare
               },
               {
                 "title": "Šta plaćaš tokom kursa?",
-                "markdown": "- Sam pokrivaš prevoz i dodatni pribor ili materijal. Program pokriva nastavu i obavezni nastavni materijal.",
+                "markdown": "- Sam pokrivaš prevoz i dodatni pribor ili materijal.\n- Program pokriva nastavu i obavezni nastavni materijal.",
                 "type": "fees",
                 "items": [
-                  "Sam pokrivaš prevoz i dodatni pribor ili materijal. Program pokriva nastavu i obavezni nastavni materijal."
+                  "Sam pokrivaš prevoz i dodatni pribor ili materijal.",
+                  "Program pokriva nastavu i obavezni nastavni materijal."
                 ]
               },
               {
@@ -14587,11 +17881,13 @@ declare
             "en": [
               {
                 "title": "What happens during the course?",
-                "markdown": "- The provider assesses your Slovenian and assigns you to a group. At the placement test, say if work, childcare or other commitments affect your availability.\n- The programme includes 180 teaching hours and typically takes around six months. The provider will give you the schedule and start date.\n- If you fall short of the expected learning outcomes on the internal assessment, you can receive another 60 hours.",
+                "markdown": "- The provider assesses your Slovenian and assigns you to a group.\n- At the placement test, say if work, childcare or other commitments affect your availability.\n- The programme includes 180 teaching hours and typically takes around six months.\n- The provider will give you the schedule and start date.\n- If you fall short of the expected learning outcomes on the internal assessment, you can receive another 60 hours.",
                 "type": "actions",
                 "items": [
-                  "The provider assesses your Slovenian and assigns you to a group. At the placement test, say if work, childcare or other commitments affect your availability.",
-                  "The programme includes 180 teaching hours and typically takes around six months. The provider will give you the schedule and start date.",
+                  "The provider assesses your Slovenian and assigns you to a group.",
+                  "At the placement test, say if work, childcare or other commitments affect your availability.",
+                  "The programme includes 180 teaching hours and typically takes around six months.",
+                  "The provider will give you the schedule and start date.",
                   "If you fall short of the expected learning outcomes on the internal assessment, you can receive another 60 hours."
                 ]
               },
@@ -14605,10 +17901,11 @@ declare
               },
               {
                 "title": "What do you pay during the course?",
-                "markdown": "- You cover travel and any extra learning supplies or materials. The programme covers tuition and required course materials.",
+                "markdown": "- You cover travel and any extra learning supplies or materials.\n- The programme covers tuition and required course materials.",
                 "type": "fees",
                 "items": [
-                  "You cover travel and any extra learning supplies or materials. The programme covers tuition and required course materials."
+                  "You cover travel and any extra learning supplies or materials.",
+                  "The programme covers tuition and required course materials."
                 ]
               },
               {
@@ -14623,11 +17920,13 @@ declare
             "sl": [
               {
                 "title": "Kako poteka tečaj?",
-                "markdown": "- Izvajalec preveri tvoje znanje slovenščine in te razporedi v skupino. Na testiranju povej, če delo, skrb za otroke ali druge obveznosti vplivajo na tvojo razpoložljivost.\n- Program obsega 180 pedagoških ur in običajno traja približno šest mesecev. Točen urnik in datum začetka sporoči izvajalec.\n- Če na internem preizkusu ne dosežeš pričakovanih učnih rezultatov, lahko dobiš še 60 ur.",
+                "markdown": "- Izvajalec preveri tvoje znanje slovenščine in te razporedi v skupino.\n- Na testiranju povej, če delo, skrb za otroke ali druge obveznosti vplivajo na tvojo razpoložljivost.\n- Program obsega 180 pedagoških ur in običajno traja približno šest mesecev.\n- Točen urnik in datum začetka sporoči izvajalec.\n- Če na internem preizkusu ne dosežeš pričakovanih učnih rezultatov, lahko dobiš še 60 ur.",
                 "type": "actions",
                 "items": [
-                  "Izvajalec preveri tvoje znanje slovenščine in te razporedi v skupino. Na testiranju povej, če delo, skrb za otroke ali druge obveznosti vplivajo na tvojo razpoložljivost.",
-                  "Program obsega 180 pedagoških ur in običajno traja približno šest mesecev. Točen urnik in datum začetka sporoči izvajalec.",
+                  "Izvajalec preveri tvoje znanje slovenščine in te razporedi v skupino.",
+                  "Na testiranju povej, če delo, skrb za otroke ali druge obveznosti vplivajo na tvojo razpoložljivost.",
+                  "Program obsega 180 pedagoških ur in običajno traja približno šest mesecev.",
+                  "Točen urnik in datum začetka sporoči izvajalec.",
                   "Če na internem preizkusu ne dosežeš pričakovanih učnih rezultatov, lahko dobiš še 60 ur."
                 ]
               },
@@ -14641,10 +17940,11 @@ declare
               },
               {
                 "title": "Kaj plačaš med tečajem?",
-                "markdown": "- Prevoz ter dodatne učne pripomočke ali dodatno gradivo plačaš sam. Pouk in obvezno učno gradivo krije program.",
+                "markdown": "- Prevoz ter dodatne učne pripomočke ali dodatno gradivo plačaš sam.\n- Pouk in obvezno učno gradivo krije program.",
                 "type": "fees",
                 "items": [
-                  "Prevoz ter dodatne učne pripomočke ali dodatno gradivo plačaš sam. Pouk in obvezno učno gradivo krije program."
+                  "Prevoz ter dodatne učne pripomočke ali dodatno gradivo plačaš sam.",
+                  "Pouk in obvezno učno gradivo krije program."
                 ]
               },
               {
@@ -14658,8 +17958,8 @@ declare
             ]
           }
         },
-        "en": "## What happens during the course?\n\n- The provider assesses your Slovenian and assigns you to a group. At the placement test, say if work, childcare or other commitments affect your availability.\n- The programme includes 180 teaching hours and typically takes around six months. The provider will give you the schedule and start date.\n- If you fall short of the expected learning outcomes on the internal assessment, you can receive another 60 hours.\n\n## When does the course start?\n\n- The regulation requires the provider to include you in the programme within two months of receiving the administrative unit''s certificate.\n\n## What do you pay during the course?\n\n- You cover travel and any extra learning supplies or materials. The programme covers tuition and required course materials.\n\n## What do you receive after the course?\n\n- The provider issues a Potrdilo o zaključeni udeležbi v enotnem programu. Keep it if you plan to take the exam.",
-        "sl": "## Kako poteka tečaj?\n\n- Izvajalec preveri tvoje znanje slovenščine in te razporedi v skupino. Na testiranju povej, če delo, skrb za otroke ali druge obveznosti vplivajo na tvojo razpoložljivost.\n- Program obsega 180 pedagoških ur in običajno traja približno šest mesecev. Točen urnik in datum začetka sporoči izvajalec.\n- Če na internem preizkusu ne dosežeš pričakovanih učnih rezultatov, lahko dobiš še 60 ur.\n\n## Kdaj se začne tečaj?\n\n- Po uredbi te mora izvajalec vključiti v program najpozneje v dveh mesecih od prejema potrdila upravne enote.\n\n## Kaj plačaš med tečajem?\n\n- Prevoz ter dodatne učne pripomočke ali dodatno gradivo plačaš sam. Pouk in obvezno učno gradivo krije program.\n\n## Kaj dobiš po tečaju?\n\n- Izvajalec izda Potrdilo o zaključeni udeležbi v enotnem programu. Shrani ga, če nameravaš opravljati izpit."
+        "en": "## What happens during the course?\n\n- The provider assesses your Slovenian and assigns you to a group.\n- At the placement test, say if work, childcare or other commitments affect your availability.\n- The programme includes 180 teaching hours and typically takes around six months.\n- The provider will give you the schedule and start date.\n- If you fall short of the expected learning outcomes on the internal assessment, you can receive another 60 hours.\n\n## When does the course start?\n\n- The regulation requires the provider to include you in the programme within two months of receiving the administrative unit''s certificate.\n\n## What do you pay during the course?\n\n- You cover travel and any extra learning supplies or materials.\n- The programme covers tuition and required course materials.\n\n## What do you receive after the course?\n\n- The provider issues a Potrdilo o zaključeni udeležbi v enotnem programu. Keep it if you plan to take the exam.",
+        "sl": "## Kako poteka tečaj?\n\n- Izvajalec preveri tvoje znanje slovenščine in te razporedi v skupino.\n- Na testiranju povej, če delo, skrb za otroke ali druge obveznosti vplivajo na tvojo razpoložljivost.\n- Program obsega 180 pedagoških ur in običajno traja približno šest mesecev.\n- Točen urnik in datum začetka sporoči izvajalec.\n- Če na internem preizkusu ne dosežeš pričakovanih učnih rezultatov, lahko dobiš še 60 ur.\n\n## Kdaj se začne tečaj?\n\n- Po uredbi te mora izvajalec vključiti v program najpozneje v dveh mesecih od prejema potrdila upravne enote.\n\n## Kaj plačaš med tečajem?\n\n- Prevoz ter dodatne učne pripomočke ali dodatno gradivo plačaš sam.\n- Pouk in obvezno učno gradivo krije program.\n\n## Kaj dobiš po tečaju?\n\n- Izvajalec izda Potrdilo o zaključeni udeležbi v enotnem programu. Shrani ga, če nameravaš opravljati izpit."
       },
       "ciljna_skupina": "NON_EU"
     },
@@ -14672,7 +17972,7 @@ declare
         "sl": "Prijavi se na prvi brezplačni preizkus"
       },
       "opis": {
-        "sr": "## Kako se prijavljuješ?\n\n- Izaberi nivo koji ti treba. Infotujci navodi A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) i C1–C2 (raven odličnosti).\n- Proveri termine i prijavi se kod ovlašćenog izvođača koji nudi taj nivo. Ispit možeš polagati i kod drugog izvođača.\n- Za polaganje nakon ZIP-a predaj Potrdilo o izpolnjevanju pogojev iz upravne enote i Potrdilo o zaključeni udeležbi v enotnem programu od izvođača. Koristi potvrdu koju već imaš za ZIP.\n\n## Do kada polažeš?\n\n- Izađi na ispit u roku od godinu dana od izdavanja potvrde o završenom pohađanju ZIP-a. Rezerviši termin dovoljno rano da i sam ispit bude u tom roku.\n\n## Šta je pokriveno?\n\n- Prvo polaganje je besplatno. Ako ne položiš, sledeće polaganje plaćaš sam. Prevoz snosiš sam.\n\n## Šta dobijaš ako položiš?\n\n- Dobijaš javno važeće uverenje o položenom ispitu (spričevalo).",
+        "sr": "## Kako se prijavljuješ?\n\n- Izaberi nivo koji ti treba.\n- Infotujci navodi A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) i C1–C2 (raven odličnosti).\n- Proveri termine i prijavi se kod ovlašćenog izvođača koji nudi taj nivo.\n- Ispit možeš polagati i kod drugog izvođača.\n\n## Šta prilažeš posle ZIP-a?\n\n- Za ispit posle ZIP-a priloži Potrdilo o izpolnjevanju pogojev iz upravne enote.\n- Priloži i Potrdilo o zaključeni udeležbi v enotnem programu koje ti je dao izvođač.\n- Koristi potvrdu koju već imaš za ZIP.\n\n## Do kada polažeš?\n\n- Izađi na ispit u roku od godinu dana od izdavanja potvrde o završenom pohađanju ZIP-a.\n- Rezerviši termin dovoljno rano da i sam ispit bude u tom roku.\n\n## Šta je pokriveno?\n\n- Prvo polaganje je besplatno. Ako ne položiš, sledeće polaganje plaćaš sam. Prevoz snosiš sam.\n\n## Šta dobijaš ako položiš?\n\n- Dobijaš javno važeće uverenje o položenom ispitu (spričevalo).",
         "_meta": {
           "slug": "take-first-slovenian-exam",
           "summary": {
@@ -14725,20 +18025,32 @@ declare
             "sr": [
               {
                 "title": "Kako se prijavljuješ?",
-                "markdown": "- Izaberi nivo koji ti treba. Infotujci navodi A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) i C1–C2 (raven odličnosti).\n- Proveri termine i prijavi se kod ovlašćenog izvođača koji nudi taj nivo. Ispit možeš polagati i kod drugog izvođača.\n- Za polaganje nakon ZIP-a predaj Potrdilo o izpolnjevanju pogojev iz upravne enote i Potrdilo o zaključeni udeležbi v enotnem programu od izvođača. Koristi potvrdu koju već imaš za ZIP.",
+                "markdown": "- Izaberi nivo koji ti treba.\n- Infotujci navodi A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) i C1–C2 (raven odličnosti).\n- Proveri termine i prijavi se kod ovlašćenog izvođača koji nudi taj nivo.\n- Ispit možeš polagati i kod drugog izvođača.",
                 "type": "actions",
                 "items": [
-                  "Izaberi nivo koji ti treba. Infotujci navodi A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) i C1–C2 (raven odličnosti).",
-                  "Proveri termine i prijavi se kod ovlašćenog izvođača koji nudi taj nivo. Ispit možeš polagati i kod drugog izvođača.",
-                  "Za polaganje nakon ZIP-a predaj Potrdilo o izpolnjevanju pogojev iz upravne enote i Potrdilo o zaključeni udeležbi v enotnem programu od izvođača. Koristi potvrdu koju već imaš za ZIP."
+                  "Izaberi nivo koji ti treba.",
+                  "Infotujci navodi A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) i C1–C2 (raven odličnosti).",
+                  "Proveri termine i prijavi se kod ovlašćenog izvođača koji nudi taj nivo.",
+                  "Ispit možeš polagati i kod drugog izvođača."
+                ]
+              },
+              {
+                "title": "Šta prilažeš posle ZIP-a?",
+                "markdown": "- Za ispit posle ZIP-a priloži Potrdilo o izpolnjevanju pogojev iz upravne enote.\n- Priloži i Potrdilo o zaključeni udeležbi v enotnem programu koje ti je dao izvođač.\n- Koristi potvrdu koju već imaš za ZIP.",
+                "type": "actions",
+                "items": [
+                  "Za ispit posle ZIP-a priloži Potrdilo o izpolnjevanju pogojev iz upravne enote.",
+                  "Priloži i Potrdilo o zaključeni udeležbi v enotnem programu koje ti je dao izvođač.",
+                  "Koristi potvrdu koju već imaš za ZIP."
                 ]
               },
               {
                 "title": "Do kada polažeš?",
-                "markdown": "- Izađi na ispit u roku od godinu dana od izdavanja potvrde o završenom pohađanju ZIP-a. Rezerviši termin dovoljno rano da i sam ispit bude u tom roku.",
+                "markdown": "- Izađi na ispit u roku od godinu dana od izdavanja potvrde o završenom pohađanju ZIP-a.\n- Rezerviši termin dovoljno rano da i sam ispit bude u tom roku.",
                 "type": "deadline",
                 "items": [
-                  "Izađi na ispit u roku od godinu dana od izdavanja potvrde o završenom pohađanju ZIP-a. Rezerviši termin dovoljno rano da i sam ispit bude u tom roku."
+                  "Izađi na ispit u roku od godinu dana od izdavanja potvrde o završenom pohađanju ZIP-a.",
+                  "Rezerviši termin dovoljno rano da i sam ispit bude u tom roku."
                 ]
               },
               {
@@ -14761,20 +18073,32 @@ declare
             "en": [
               {
                 "title": "How do you book?",
-                "markdown": "- Choose the level you need. Infotujci lists A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) and C1–C2 (raven odličnosti).\n- Check exam dates and book with an authorised provider offering that level. You can take the exam with a different provider.\n- For the exam after ZIP, submit the administrative unit''s Potrdilo o izpolnjevanju pogojev and the provider''s Potrdilo o zaključeni udeležbi v enotnem programu. Use the eligibility certificate you already have for ZIP.",
+                "markdown": "- Choose the level you need.\n- Infotujci lists A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) and C1–C2 (raven odličnosti).\n- Check exam dates and book with an authorised provider offering that level.\n- You can take the exam with a different provider.",
                 "type": "actions",
                 "items": [
-                  "Choose the level you need. Infotujci lists A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) and C1–C2 (raven odličnosti).",
-                  "Check exam dates and book with an authorised provider offering that level. You can take the exam with a different provider.",
-                  "For the exam after ZIP, submit the administrative unit''s Potrdilo o izpolnjevanju pogojev and the provider''s Potrdilo o zaključeni udeležbi v enotnem programu. Use the eligibility certificate you already have for ZIP."
+                  "Choose the level you need.",
+                  "Infotujci lists A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) and C1–C2 (raven odličnosti).",
+                  "Check exam dates and book with an authorised provider offering that level.",
+                  "You can take the exam with a different provider."
+                ]
+              },
+              {
+                "title": "What do you attach after ZIP?",
+                "markdown": "- For the exam after ZIP, attach the Potrdilo o izpolnjevanju pogojev from the administrative unit.\n- Also attach the Potrdilo o zaključeni udeležbi v enotnem programu from your course provider.\n- Use the eligibility certificate you already have for ZIP.",
+                "type": "actions",
+                "items": [
+                  "For the exam after ZIP, attach the Potrdilo o izpolnjevanju pogojev from the administrative unit.",
+                  "Also attach the Potrdilo o zaključeni udeležbi v enotnem programu from your course provider.",
+                  "Use the eligibility certificate you already have for ZIP."
                 ]
               },
               {
                 "title": "When must you take the exam?",
-                "markdown": "- Sit the exam within one year of the date your ZIP completion certificate was issued. Book early enough for the exam itself to take place before the deadline.",
+                "markdown": "- Sit the exam within one year of the date your ZIP completion certificate was issued.\n- Book early enough for the exam itself to take place before the deadline.",
                 "type": "deadline",
                 "items": [
-                  "Sit the exam within one year of the date your ZIP completion certificate was issued. Book early enough for the exam itself to take place before the deadline."
+                  "Sit the exam within one year of the date your ZIP completion certificate was issued.",
+                  "Book early enough for the exam itself to take place before the deadline."
                 ]
               },
               {
@@ -14797,20 +18121,32 @@ declare
             "sl": [
               {
                 "title": "Kako se prijaviš?",
-                "markdown": "- Izberi raven, ki jo potrebuješ. Portal Infotujci navaja A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) in C1–C2 (raven odličnosti).\n- Preveri termine in se prijavi pri pooblaščenem izvajalcu, ki izvaja preizkus na tej ravni. Izpit lahko opravljaš tudi pri drugem izvajalcu.\n- Po ZIP-u predloži Potrdilo o izpolnjevanju pogojev upravne enote in Potrdilo o zaključeni udeležbi v enotnem programu, ki ga izda izvajalec. Uporabi potrdilo, ki ga že imaš za ZIP.",
+                "markdown": "- Izberi raven, ki jo potrebuješ.\n- Portal Infotujci navaja A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) in C1–C2 (raven odličnosti).\n- Preveri termine in se prijavi pri pooblaščenem izvajalcu, ki izvaja preizkus na tej ravni.\n- Izpit lahko opravljaš tudi pri drugem izvajalcu.",
                 "type": "actions",
                 "items": [
-                  "Izberi raven, ki jo potrebuješ. Portal Infotujci navaja A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) in C1–C2 (raven odličnosti).",
-                  "Preveri termine in se prijavi pri pooblaščenem izvajalcu, ki izvaja preizkus na tej ravni. Izpit lahko opravljaš tudi pri drugem izvajalcu.",
-                  "Po ZIP-u predloži Potrdilo o izpolnjevanju pogojev upravne enote in Potrdilo o zaključeni udeležbi v enotnem programu, ki ga izda izvajalec. Uporabi potrdilo, ki ga že imaš za ZIP."
+                  "Izberi raven, ki jo potrebuješ.",
+                  "Portal Infotujci navaja A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) in C1–C2 (raven odličnosti).",
+                  "Preveri termine in se prijavi pri pooblaščenem izvajalcu, ki izvaja preizkus na tej ravni.",
+                  "Izpit lahko opravljaš tudi pri drugem izvajalcu."
+                ]
+              },
+              {
+                "title": "Kaj priložiš po ZIP?",
+                "markdown": "- Za izpit po ZIP priloži Potrdilo o izpolnjevanju pogojev upravne enote.\n- Priloži tudi Potrdilo o zaključeni udeležbi v enotnem programu, ki ga je izdal izvajalec.\n- Uporabi potrdilo, ki ga že imaš za ZIP.",
+                "type": "actions",
+                "items": [
+                  "Za izpit po ZIP priloži Potrdilo o izpolnjevanju pogojev upravne enote.",
+                  "Priloži tudi Potrdilo o zaključeni udeležbi v enotnem programu, ki ga je izdal izvajalec.",
+                  "Uporabi potrdilo, ki ga že imaš za ZIP."
                 ]
               },
               {
                 "title": "Do kdaj moraš opravljati preizkus?",
-                "markdown": "- Izpita se udeleži v enem letu od izdaje potrdila o zaključeni udeležbi v programu ZIP. Prijavi se dovolj zgodaj, da bo tudi izpit v tem roku.",
+                "markdown": "- Izpita se udeleži v enem letu od izdaje potrdila o zaključeni udeležbi v programu ZIP.\n- Prijavi se dovolj zgodaj, da bo tudi izpit v tem roku.",
                 "type": "deadline",
                 "items": [
-                  "Izpita se udeleži v enem letu od izdaje potrdila o zaključeni udeležbi v programu ZIP. Prijavi se dovolj zgodaj, da bo tudi izpit v tem roku."
+                  "Izpita se udeleži v enem letu od izdaje potrdila o zaključeni udeležbi v programu ZIP.",
+                  "Prijavi se dovolj zgodaj, da bo tudi izpit v tem roku."
                 ]
               },
               {
@@ -14832,8 +18168,8 @@ declare
             ]
           }
         },
-        "en": "## How do you book?\n\n- Choose the level you need. Infotujci lists A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) and C1–C2 (raven odličnosti).\n- Check exam dates and book with an authorised provider offering that level. You can take the exam with a different provider.\n- For the exam after ZIP, submit the administrative unit''s Potrdilo o izpolnjevanju pogojev and the provider''s Potrdilo o zaključeni udeležbi v enotnem programu. Use the eligibility certificate you already have for ZIP.\n\n## When must you take the exam?\n\n- Sit the exam within one year of the date your ZIP completion certificate was issued. Book early enough for the exam itself to take place before the deadline.\n\n## What''s covered?\n\n- The first exam attempt is free. If you do not pass, you pay for the next attempt. You cover your travel costs.\n\n## What do you get if you pass?\n\n- You receive an officially recognised exam certificate (spričevalo).",
-        "sl": "## Kako se prijaviš?\n\n- Izberi raven, ki jo potrebuješ. Portal Infotujci navaja A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) in C1–C2 (raven odličnosti).\n- Preveri termine in se prijavi pri pooblaščenem izvajalcu, ki izvaja preizkus na tej ravni. Izpit lahko opravljaš tudi pri drugem izvajalcu.\n- Po ZIP-u predloži Potrdilo o izpolnjevanju pogojev upravne enote in Potrdilo o zaključeni udeležbi v enotnem programu, ki ga izda izvajalec. Uporabi potrdilo, ki ga že imaš za ZIP.\n\n## Do kdaj moraš opravljati preizkus?\n\n- Izpita se udeleži v enem letu od izdaje potrdila o zaključeni udeležbi v programu ZIP. Prijavi se dovolj zgodaj, da bo tudi izpit v tem roku.\n\n## Kaj je krito?\n\n- Prvi preizkus je brezplačen. Če ga ne opraviš, naslednjega plačaš sam. Stroške prevoza kriješ sam.\n\n## Kaj dobiš, če opraviš preizkus?\n\n- Dobiš javno veljavno spričevalo o opravljenem izpitu."
+        "en": "## How do you book?\n\n- Choose the level you need.\n- Infotujci lists A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) and C1–C2 (raven odličnosti).\n- Check exam dates and book with an authorised provider offering that level.\n- You can take the exam with a different provider.\n\n## What do you attach after ZIP?\n\n- For the exam after ZIP, attach the Potrdilo o izpolnjevanju pogojev from the administrative unit.\n- Also attach the Potrdilo o zaključeni udeležbi v enotnem programu from your course provider.\n- Use the eligibility certificate you already have for ZIP.\n\n## When must you take the exam?\n\n- Sit the exam within one year of the date your ZIP completion certificate was issued.\n- Book early enough for the exam itself to take place before the deadline.\n\n## What''s covered?\n\n- The first exam attempt is free. If you do not pass, you pay for the next attempt. You cover your travel costs.\n\n## What do you get if you pass?\n\n- You receive an officially recognised exam certificate (spričevalo).",
+        "sl": "## Kako se prijaviš?\n\n- Izberi raven, ki jo potrebuješ.\n- Portal Infotujci navaja A1 (vstopna raven), A2–B1 (osnovna raven), B2 (višja raven) in C1–C2 (raven odličnosti).\n- Preveri termine in se prijavi pri pooblaščenem izvajalcu, ki izvaja preizkus na tej ravni.\n- Izpit lahko opravljaš tudi pri drugem izvajalcu.\n\n## Kaj priložiš po ZIP?\n\n- Za izpit po ZIP priloži Potrdilo o izpolnjevanju pogojev upravne enote.\n- Priloži tudi Potrdilo o zaključeni udeležbi v enotnem programu, ki ga je izdal izvajalec.\n- Uporabi potrdilo, ki ga že imaš za ZIP.\n\n## Do kdaj moraš opravljati preizkus?\n\n- Izpita se udeleži v enem letu od izdaje potrdila o zaključeni udeležbi v programu ZIP.\n- Prijavi se dovolj zgodaj, da bo tudi izpit v tem roku.\n\n## Kaj je krito?\n\n- Prvi preizkus je brezplačen. Če ga ne opraviš, naslednjega plačaš sam. Stroške prevoza kriješ sam.\n\n## Kaj dobiš, če opraviš preizkus?\n\n- Dobiš javno veljavno spričevalo o opravljenem izpitu."
       },
       "ciljna_skupina": "NON_EU"
     }

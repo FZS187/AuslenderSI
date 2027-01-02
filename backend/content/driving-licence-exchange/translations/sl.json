@@ -1,7 +1,7 @@
 {
   "_source": {
     "title": [
-      "d3cfcb046915d704e1625f5ab5dc319a4f630d6bd63d0df46a0337ea872370bb"
+      "ac8a77b88b380e8aee54abce563de92c8e85f49dfea018ac4afae2441b98016c"
     ],
     "summary": [
       "0b9c1ef1cc9c63693a5f37ad23691e7ae3d4dd2405026d5ad8a01dcd517bbb9a"
@@ -13,13 +13,23 @@
       "5251276f97b2ea36170b5ec646f5086a792c2511383ecf0552a71fe0b1f8fc4b"
     ],
     "steps/check-exchange-eligibility/markdown": [
-      "f3ca6018754b1533137d7b77192055175a063bbdd689502253cdadb681c1b955",
-      "1f4bdc0c7d355d3713fb8d24e0c2b1608df4e7a9899e9a97fde5924780ad8042",
-      "be3762c44f8f9270b8f8f362d9fef4d74d01ec159423fb903fd458976527d7f2",
-      "85e7d0e9684c6cfd708faca2094870138509309e4f37fdc72173960700db828e",
+      "968d7822d2baf2a36cde6b60033753ff34fb30c1e87e04815759e0736d4a9855",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ddde18bbd0b65b624191c7f5a71405110275ab35a999650035fd5954b8817627",
+      "52bdb1a054225de6884fd4ea7822f2d6350677d4f72a70ba890a25cdf3892c75",
+      "05e58ba1c82f442c7cad5a2d6986785b6a3e9f4a3b37ef457dc48f3501902e5b",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "c23a7772e381621c7c11a9d1c4a3a931f17de7a3d06de10f9a358389480fffbd",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "f6e21eab7ab8e71f7950bad850181fcb3846951212c9aeea584be4bfae365403",
+      "cb3adce4e8e9a8a256b2f742a5621547d5dd68549bf0802e2075975f656426bd",
+      "c79c3ad30fe69e20c4facdb2b028b6eef31e14cdb0d937c5d15d4a07074d8dc6",
+      "c8e17e05f0a4b6b10efff3b9f7e0657f427b47da7f6b486536fd60bd55dd79e5",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "8a38772175870a3714bdf5ce98792f469f19332a06707d6e4c0b6c866474379e",
-      "2262eb76a1cddec211e17c2504c8b8371a5af0b0ea9d85baaafa2e28b0008822",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ae4c267dc7b3bfff5225494ccbef8c027b9b49d27d85ac16a17d99fc7afc03b5",
+      "2598e804b67393b5de783234dc128fdf834cf294f10a438d4e23f8a737d03492",
       "388374355e2a0e696bd49cfcf4e798bfd425e14b19f8ea9ec4144b4481aababb"
     ],
     "steps/check-practical-test/title": [
@@ -30,19 +40,32 @@
     ],
     "steps/check-practical-test/markdown": [
       "438fe49346f5bf9a993a80ab8dee7ffe894791dc1500b363e9b75fdde59e01fa",
-      "70755844ef29e73c523c82315039dd3db16ae7fea2d25a07927323b0c959a6fe",
-      "4a4e23a2720a8e0dc808c46b28a4e3e6f8862f441ea28d0a5f9ffe1501d6a92e",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "56155064728535476f8b661d2a886e945077a42fa00bb26d36e815e7675e13f6",
+      "e09a2cecf1c25c3f255e1098ea6985ec5b8aa3762d307ecb165c15383791fcb9",
+      "e72880a25cc9f53d1b8587ecf3dfb8acec94a04e0df3213684174e456ca19348",
+      "e665a7575c48e03d98d8e39abfef5cad22a6a59b68f6a442efd7b77242ae19f7",
       "01c6a5505630ba2b5aa56236121348878098081e87087300690cb6b98de323c4",
-      "647c5c79c6f18829a370f1934a69f9cb633b28c803d0ae68d170a0797fa88554",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "1d3ecf58d9a2ae072eb64b256d2f7689a75b87a37a151e3ef75344c499f675ba",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a6a7e2cab0e483ee4a826ab42d540c4a883229e53bbe2ceed72a49840c853238",
+      "1fee6a45607b5ce9cd94dc6050a7a220ff8b2db0d71e53db5e8e44f7345d9df4",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "2aecf3c68d8ccb5c7e14ecc379680da5b28abe7a4631ffa6a0c93d86b9c8a7ef",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "ea2959fb229ed2a0bdd1ecdb8dfd00ce94a22ec9aeb4296e2d8bd3b25074da12",
       "01f89992438d5047a88d081e0e02665663c1efe39b1dbbd9de6656f095a39988",
-      "d31ed055838e250c1d3a1af49a1839ee7cb0480b4958c6211382258231cff0e4",
-      "96afb94c6c2b804b4b3de150f078a4667f71ce70569f93e172f5ac07c855f528",
+      "0fa0722700eb444875ae7b07bfbf9614a97e977f87b6958426b5b3e29235829f",
+      "cabf9c744aa51b4e5ffbe50e1b2faf6c30063b8716656de77109b58faf57600e",
+      "fb8b83bb479a53bc547ae9b40da1417ccb5ac0f28b02e64a4f710b37d51744af",
+      "1c26ce086cd26e648eeec4b294ec079a8856b844a3ef0b1fee578d2083b92644",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "ea15820ab0c610438c6db668b923b5a4dc727a783f6066642e2ea6a1e0a47882",
-      "c5288c316914bb2af09dac4588ba25f041e84546a4513ad37faba38244484d3e"
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "d811de73ee78c02d4cba2000e951900b186ec7ff48f360276b517ce79ea27ae6",
+      "d58b0e5390a25fd3d79a2788d569d8a8629315163b92ccfdcdcf5784d4bdd98a",
+      "59602763ba6be2688f3c240d9db179ef1375e3c8f665bd1d5e04606e270a28cb"
     ],
     "steps/prepare-licence-documents/title": [
       "0135a49d9504e07d91c04485820cb14883af5e64d75fa68730ee095f6eacf82d"
@@ -52,17 +75,32 @@
     ],
     "steps/prepare-licence-documents/markdown": [
       "75121a6a7f44cc8b9e7ea123280b404d2f9793d821297fde5ab86f6a729b0b5c",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "ef61f9b59f3e4b25e745eb534905b3391513efbbadf7b0959157bf05681d3718",
-      "4474c3cffe739d19e4ad0025772389f388fe535ba35767b82453872e8f60a25c",
+      "d8599bbcf52f4524be62b4dab85a336c8ec2709b4a4b53e4e8410a06177d093f",
+      "fa8348f6ad41611e8c64d3531d0d2eb939c6463d9e8b2f88b5dd751fb75ffb72",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "d56de60a11c9786100345e2b1c0a07ab18d8f3d91c772e8d8719c06d2dcca42c",
-      "42bb7a4282913a552201d06511ad3fcdd427a76286bf80891136a91da3eb5c57",
-      "d630aae7e503f6e011b0e5d0067cfb61b51f83909305de835142cbc14045de29",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "b607697f623861e7018a92c4a1f498277623200e858dd93b308e2f81efde23da",
-      "76dbb4eaafb46f40e93480a3c5176509fdd98d04b332d361b59fc12fc947522f",
-      "5b24c5e8983e7a65ed730aafbfdcbdec71c213b88443a593515d2f3999bcecff",
-      "4c54d23117d8167e392573c3e5b387ebea1d9abf8197f84109f709c18d4eff57"
+      "6150a54fd373eeac9ea863d8272dc17e49a8a3fd5acd449a5aca45660366e8d0",
+      "3ff40880ae312282315031639f2f6d6d9674e18caa06a584a940940d3d9e0825",
+      "130f367e0b4d43084cc8b771fba35078dd3169152f8bdd6e8a68c79a93f32015",
+      "c1a8f3efd1e5f3099e0d701e0c26017192464380172a4315aeed5e32a387dd28",
+      "b96783336ec2d7c52e9423a7d3988b5ec80099fe9b8700de55dc4cf59420ef91",
+      "66426f1b7048fb58b17eedc31f04393484b772c1b98725cddfb5c806a6a08e89",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "f8e761a13224b72f1a1b1e3fcbd370287e22d59b7372a4bccb7172d9db493fd6",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "069c47a1a32dd8525cfe2454d47d1d5b9520596acba1f91cbf5fef9e1eadd353",
+      "f4f90eda6d983ffb6a6201a2b14a8fb4d1ec8fdeca2499561a4b3aed804037c0",
+      "78a6ebd466121e0aadd029e8da0a9b0d1dcac93beaeb2945c74f54765423dc01",
+      "0798e57d9dfc18b41ee7efdc053fea4db2400f08e2a8e1d2522ce79f336dbe36",
+      "72e5be9e9949519b4547cfac482d7594cebd62fa99290115703172291e9d49d7",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "019f998bd676f5c88e599e8fe8f41f3b3b615abde03eb82c019402719895ba65",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "01951ffb2656fd5848c26f7b071e65ac45929a62d83e6a848b94f5d56c692fc0",
+      "e8200c697735f9c18a7dcb1c2f883b3b0bfa2a97ee4ce339d311ae2af85b7d30"
     ],
     "steps/prepare-licence-documents/conditions/passport": [
       "39fe71b0b122cb260c77c7ca42c5a9341441dce5bfce50ecd1b106fd196f8b36"
@@ -86,16 +124,32 @@
       "8d28e0926c67231c9ba8dbcd45a19244e4cccde5c57611f02fa3a4a1905731da"
     ],
     "steps/get-driving-medical-certificate/markdown": [
+      "29184c2d66dbedfec3304013796b98256fa2c6fcf4d9a8eafe28cbb44547c584",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "7a2a8edbfb70e6f6d19fa64258e2e22e38ff93b4345ffee332858fd05642930a",
+      "825181e20f6ca24f741c46a6230834d26ebf8f2d713ba38aedb8e04e82150b89",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "5e01e3e02fa21adf2f48413140b8f9eb506244c82293452a2abc23038b69dcb3",
-      "dc77c65dd38277e9bdc7f16897598544f2157726e07b65ba6dcf4aab0e5fc70e",
-      "c7e3553e1f64be8c238f9e44f034dc68ac66fd5f68d088b7a2a338274618dae4",
-      "2ca1f02f67bf223fb08af7889c54a7f15b8a9e38be6b70c53c81ac41cf97f890",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "566f1e4da16efe6e642a54096db867fd6ac13d80f5b6057de2556ee1ef7d7b57",
+      "6af7198b6cfea46cdbf2f25e7bc65c0b9f421c0ca9a0a3588fa2381c68c7c13d",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "32fd65f0dc18d50d1333a0170e8006d88c1326202f5b724b4529a5d4f53170d4",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "561e8d3ef2dd0d11263753b5bbd08947499b76a579d112e491562e0b241c2c0e",
+      "67bf2f9656ca67f880a53adde49da389c0150518ef8b5ff48e0f126808aa18fe",
+      "64a2eb78b885f4ab49a103149a62401dcefcfa40f38e7cbf02b402f185903bc6",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "e50bfb4a35731aa3b68a8956de92025cf1625127415bab418558289dc5d78499",
-      "bfb321863d818339b34bdb0a73646e7067c0463168f3f228ae199f2261b88cf4",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "7e37b1d6a66032e7599267d295e91bd87692a26973fafe595b9ca25668911223",
+      "8f34d7f375126a598baa13f155505bbdd5c2ad70ed1a4fb8edb521f273cc0c6a",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "29a568292c8ff02d796dd76c0c56beb7f9f744fb611bfca89a4555572aee1b4e",
-      "2d6e16bcaf91f03a8746fe7e0b851f84e3d07b3b31cf20c58f763628deaa3305"
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "6e5886d7701072b71ef6837693a765681846200f0c8f7c34b2249ac40d05a741",
+      "535e32a408a6379cfd0d50e43f0acd08d97d777f1825c35e831b4971c92d7681",
+      "30e1d5b557dca41369c308fabfcc24d5e42b239d190aab5cec15de776257949e"
     ],
     "steps/get-driving-medical-certificate/conditions/driving-medical-certificate": [
       "e6eb426d2d80449e13f42985bbc1ad806863bdda2c83ca22eed6edcd2cfcfc79"
@@ -108,25 +162,49 @@
     ],
     "steps/submit-licence-exchange/markdown": [
       "00ac3ba4e1060b41dfdfde891ba7bf1f117ad690d159e16f6bc795f944b62f9a",
-      "b37f3550b409eff4f1f3c3476ef4cd1f6f9fc9eb24089e8a0884bd85acaca385",
-      "4755f3c4bd3a2d45058383987bb8f53f6d034c13a43260497e9a410f9f175092",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "8031ec24af83eae68309abf639988feca26281674646744b07e0002ec1835a0f",
-      "752db2a37b24948128ffd4d796fa6e7c949c4aff5c0f99033edb245e5c6c2569",
-      "6120d13685cb442e14e1f2ae679028a3b8e11f1c4102b0b44699bce9b4ee3f25",
-      "d2a2996792afaeb738311254271522512d9c5e5c37f265165bc2edbf858323dd",
+      "dd0d093a42c5cf512865b06d22fca0e3e7281f1c42cbd7be65ac365b8a801483",
+      "1aa8b73c8c237850143a3b7294f7a1c8d580b74a5e33cae116cdad331107d58c",
+      "d0732ccc28d246278ed23bab4d894951822a41deb429522ce4264fc2054a0b26",
+      "11cf8a1eee2d46d2c4ab53a708d6fb6f812606d95d008caf335f0d77252dec91",
+      "876d45de47deac64b28fb5f8bc2938b7043d71c5d7696d46ce7b87f686247267",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "275b7e3455492a84d2f97903d06c7657efcc8cde489b6aeb5cc8560e97dc515e",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "796178f7586acd29bb11882924ff1f20f412f4650a73de9bcdfbfc2e151534c9",
+      "ce88578cf94da77a6994946216b34dd49fa0fecb23d08f1c2b03c5ab4cd9d449",
+      "c9fffe2b40808ddf6ff514555a69c910b1cdace7da7f5f6fc67c5c8b3bd90941",
+      "5e3f1023a0aa7fa8b1d1236c9a5ba1f3d68f0d11340c9ffac17bf4918718301f",
+      "cef696152cc9b365163355d69fbe0f0c64a5c3ea1bae57ac925b46bc500c912a",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a8666b77aa05768aa1b615608cf3c08570b36b40530bd33792a6bf87d1a6105a",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "9b74214589c8685b5f231315727c31cc9cf4d4d1af3ca03641af9a96a40cb183",
+      "2869f90bed4d748d36df715aeadcd32f57f3960fd8f0cb81d197c60a5d5793cd",
+      "009618516aeca34136ce2052d1fa8be5ffc1fd95f0dd925401ad1edba73d8204",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a85b689aec41bf423993cadba473632493121aec364e2f1cf4c2658cef0fe1db",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "58c93b922953cc257c2d6c06f3301826a027371db6f177b1f56501db0792a775",
-      "6f41e22006f84c75fbb14cd4d7be8a435c97efc73f1fa275a555c38e2b19b500",
-      "6119a7a0c385feb65411dcf0aae1d659a656212ecf81ea36793485e0c2751cf4",
+      "e2fb4179cfb6f39f1c44590a342d8e95cdf5543ea8bdf3bc5d97f19829e1627f",
+      "31e8f18f663b240acb7794d1cce811222a5b868f8bdbe9680f13f62c2167a691",
+      "b02640a4e5333a39c63e3fe9d950e5841135c77b7451f24e00aa2bcb67957765",
+      "4df021c34bb22f477960d9cff60544f90c56114f7136e74f3c09db42af0ba0ef",
+      "afbb156a08cfa6613771e29d1f712e27608b117fb5e45dee8032a261968eedfe",
+      "55eeffb481269f1d4566a7a8eaa3b848a9e31d58031685d7ab0ab1ed7a0ea419",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "267f39a0c721c395072d46e4fd5d2ad29c82ccf31418ee6f3b4bd5b3ae9f69f5",
-      "7b6ca9be56090a3783be7a1e8a4215296bf2fd5e9f3186a6b04d9ff9e321f156",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a2505fc77fb6dc741492b3b4cc3a4e63e62874f3b75326292f5a6a44b50c79f4",
+      "28bac5dc850a6b47e51467bb73924ba025ecbcf14741c54966e31cb74b5abb92",
       "cc8086f0389ede563cea9567af0e6f75fa5931e88283104b101c1c397218e448",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "8e58e16bf0c98e36da8c6a790d6ce2953003a752e5c48da958b67e7188971d74",
-      "a85f26e77f1a2362254e80bf6c2789ad7b11286a60a94ab7201c7570db06eedd",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "8e6a7312e3412aaf180eb7321e541bca599f2d847f3244eca3462296643d9d3d",
+      "ccf935e9e48de56a4266e91eff34f91ef706b57ddaa1721c4aaceeffeae60e10",
       "f018f91ab932850b1d75376bf1518c165a87c3e182ad2cff04a65690f16f0ed7",
-      "725b834378dbde9ade51b4a8ec2baa1bda6bc9943827ecf8d4febcab56305c17"
+      "96e7aab8f51dfc7bfb34db2f8c31bdd7c0ff5d1073d89ba652bf8e26aa72a7da"
     ],
     "steps/take-licence-practical-test/title": [
       "ae0adee02352ca75b31235d28dea71a580cd25ddd3b85cdd78be0a3c5d5619c1"
@@ -136,14 +214,23 @@
     ],
     "steps/take-licence-practical-test/markdown": [
       "50985169065f273bafac829b0c448722d2fe400ed66191b8aa4a30c257519b3d",
-      "f7de683ccc96c2d0a31dcbb9deea8b15682fb063660a0d211c53b6aec60a46be",
-      "705c720bb0c0465afe31309d136df49da1adf33400ac9d3958ca652cd1b686ed",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "3d745bb541bcbccf20b752b4fb0d61abaada89eecfafec20050479f18948eb45",
+      "38d4f0342ced365c84eb826958d15d0ae7ccd9db50431ed2bc298796dd9581e9",
+      "f0fefa71784f73d5d2c8cb161695b38d04536598259ea0732fc00788e94edb61",
+      "adafee166e2fdef6f01807e11bc183fcb60290fae34295a69faaff90fc63307c",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "adfdec802d782c1c8cca2be227d43cdb07555731fb0da0a8b02aee8c8ef5fef3",
-      "a5d4a860663b29f736252421600d65683366f801682533a274ada8d436965446",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "0241c2c277c5ab94ae6f88ecee5b1811bdff915208ef96b9701af8a0eaa70271",
+      "f98eeec32287aeb94e5ec220c5b1b0f46e56065c453663ec5ba22145671bb1f1",
+      "0026d633ae18dc43017c13b8142c71795edb4cc6f4e78bbbf9c6373bf54c047d",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "8aee22fb108b76eca8b0bebeac6b879c7fa04399ed823d2731076fbd4b4b31eb",
-      "093e94c64d8ebf1c90fdc19828b54e9a45a510ec807e5eb60e874908fa39816c"
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "f9a4acafd769e921b1a796c321b6afa4ca13a765fa1aa93247ab064f8f58908c",
+      "7ab223d2d8fcc2fd1fe588800d8472a0d69f37f4cb32b64fd2ff9b6b0a6b383a",
+      "3eae06e120a6e5315f499bca2b06f396ead04f6bf75fe7c8101cb3b783af98ac"
     ],
     "steps/take-licence-practical-test/conditions/driving-practical-test-proof": [
       "6608d9cea1e9a4c2c1903cdd6bbfe4cbc8073d4b4656583c88192db5b4cda27a"
@@ -156,11 +243,15 @@
     ],
     "steps/receive-slovenian-driving-licence/markdown": [
       "527786b529983bad5c033c1eb9153d6348a09c680025778129731cef35cb99e3",
-      "4879e3fc03f7b58a820c4c32f7c905b7c78b00ba25c2c78f4819e12ecf2a0cd7",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "104a2a813ddbf4aa6f266d99eedf5ff7233c06a734cf406c963aaa0e14d25926",
+      "9ec65141fce9bf83901c7c087cdb3e654d8c4f00c4a337da87bba57682b89aed",
       "de19adca7a021122ad45abdbae010b9e8451b02ecf532a067a4849ef6922e7c1",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "1049f3309c4c185ee774a67502f17de6dd410f7b05f23f5c258ed87f5e015855",
-      "9c26cd83dfa98b6e625ba06142c649734141e770185aa8a352e96c9c1f22e488"
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "0174a77553904e8b53b5619fb66d626975486be4fbff6279101f02baa87adf5e",
+      "d3de922a86ae2f0b1552e2f6eca3596162cd47d4c0e3f326609e2a92c6b56f10"
     ],
     "documents/foreign-driving-licence/title": [
       "2e8fe8dbf0d66b12fafab13cac62a9e0d0eccef295276cd34c1a5eef6719cc09"
@@ -307,23 +398,23 @@
       "3db4e1181cdd6f046265128c23dff665c61c8e2be215c02e2d9d14eeed99b83d"
     ]
   },
-  "title": "Zamenjava tujega vozniškega dovoljenja za slovensko",
+  "title": "Zamenjava tujega vozniškega dovoljenja",
   "summary": "Glede na državo izdaje preveri pogoje, rok in potrebo po izpitu. Vlogo oddaj osebno na upravni enoti.",
   "steps": {
     "check-exchange-eligibility": {
       "title": "Preveri, ali lahko zamenjaš dovoljenje",
       "summary": "Preveri veljavnost tujega dovoljenja in pogoj običajnega prebivališča v Sloveniji.",
-      "markdown": "## eligibility | Kaj najprej preveriš?\n- Za zamenjavo potrebuješ veljavno tuje vozniško dovoljenje. Če je poteklo, je odvzeto ali začasno odvzeto oziroma imaš prepoved vožnje ali izdaje dovoljenja, svoj primer preveri pri upravni enoti.\n- Običajno prebivališče je kraj, kjer zaradi osebnih ali poklicnih vezi živiš najmanj 185 dni v koledarskem letu. Ta pogoj preveri ločeno od datuma prijave naslova.\n- Če si začasno prebivališče prijavil pred kratkim, Infotujci kot izhodišče navaja šest mesecev od prve prijave. Pri upravni enoti preveri, kdaj izpolnjuješ pogoj običajnega prebivališča.\n\n## warning | Če si v Sloveniji zaradi študija\n- Obiskovanje šole ali fakultete samo po sebi ne pomeni prenosa običajnega prebivališča. Če si tukaj samo zaradi študija, Infotujci navaja, da na tej podlagi ne izpolnjuješ pogoja za zamenjavo.\n- Če imaš s Slovenijo tudi druge osebne ali poklicne vezi, vprašaj upravno enoto, kako bo ugotovila tvoje običajno prebivališče."
+      "markdown": "## eligibility | Ali je dovoljenje veljavno?\n\n- Za zamenjavo potrebuješ veljavno tuje vozniško dovoljenje.\n- Če je dovoljenje poteklo ali je odvzeto, preveri primer pri upravni enoti. Enako velja za začasni odvzem.\n- Preveri tudi, če imaš prepoved vožnje ali izdaje dovoljenja.\n\n## eligibility | Ali izpolnjuješ pogoj običajnega prebivališča?\n\n- Običajno prebivališče je kraj, kjer zaradi osebnih ali poklicnih vezi živiš najmanj 185 dni v koledarskem letu.\n- Ta pogoj preveri ločeno od datuma prijave naslova.\n- Če si začasno prebivališče prijavil pred kratkim, Infotujci kot izhodišče navaja šest mesecev od prve prijave.\n- Pri upravni enoti preveri, kdaj izpolnjuješ pogoj običajnega prebivališča.\n\n## warning | Če si v Sloveniji zaradi študija\n\n- Obiskovanje šole ali fakultete samo po sebi ne pomeni prenosa običajnega prebivališča.\n- Če si tukaj samo zaradi študija, Infotujci navaja, da na tej podlagi ne izpolnjuješ pogoja za zamenjavo.\n- Če imaš s Slovenijo tudi druge osebne ali poklicne vezi, vprašaj upravno enoto, kako bo ugotovila tvoje običajno prebivališče."
     },
     "check-practical-test": {
       "title": "Preveri, ali moraš opraviti praktični izpit",
       "summary": "Preveri državo izdaje, kategorije in datum prijave prebivališča v Sloveniji.",
-      "markdown": "## deadline | Srbija, BiH, Črna gora, Severna Makedonija in Kosovo\n- Veljavno dovoljenje iz teh petih držav lahko zamenjaš brez praktičnega izpita najpozneje eno leto od dneva prijave prebivališča v Sloveniji, če izpolnjuješ tudi druge pogoje.\n- Po več kot enem letu velja redna zamenjava po 67. členu in potrebuješ praktični izpit. Rok teče od prijave prebivališča, pravilo pa velja od 20. decembra 2025.\n- Postopek, začet pred 20. decembrom 2025, se konča po prejšnjih pravilih s praktičnim izpitom.\n- Primer za srbsko dovoljenje: če si prebivališče prijavil 15. februarja 2026, se enoletni rok izteče 15. februarja 2027. Preveri pogoje in pravočasno oddaj vlogo, da lahko upravna enota zamenjavo opravi v roku.\n\n## eligibility | Kako je z drugimi državami?\n- EU, Islandija, Lihtenštajn in Norveška – zamenjava veljavnega dovoljenja je prostovoljna in praktični izpit ni potreben.\n- Švica, San Marino, Združeno kraljestvo, otok Man, Guernsey, Jersey in Gibraltar – pri zamenjavi praktični izpit ni potreben.\n- Japonska – izjema pri praktičnem izpitu velja za AM, A1, A2, A, B1 in B. Južna Koreja, ZAE in Avstralija – izjema velja za B1 in B.\n- Za druge države in kategorije je praktični izpit praviloma potreben. Če si dovoljenje EU/EGP pridobil z zamenjavo dovoljenja tretje države, vprašaj upravno enoto, kako bo obravnavala tvoje dovoljenje.\n\n## warning | Če imaš srbsko dovoljenje vrste probna vozačka dozvola\n- Navedeni uradni viri ne potrjujejo, da lahko srbsko dovoljenje vrste probna vozačka dozvola zamenjaš. Pred naročanjem na pregled ali izpit pri upravni enoti preveri svojo vrsto dovoljenja. Posebej preveri, ali smeš s tem dovoljenjem voziti v Sloveniji."
+      "markdown": "## deadline | Srbija, BiH, Črna gora, Severna Makedonija in Kosovo\n\n- Veljavno dovoljenje iz teh petih držav lahko zamenjaš brez praktičnega izpita, če izpolnjuješ druge pogoje.\n- Rok za zamenjavo brez izpita je eno leto od prijave prebivališča v Sloveniji.\n- Po več kot enem letu velja redna zamenjava po 67. členu in potrebuješ praktični izpit.\n- Rok teče od prijave prebivališča, pravilo pa velja od 20. decembra 2025.\n- Postopek, začet pred 20. decembrom 2025, se konča po prejšnjih pravilih s praktičnim izpitom.\n\n## deadline | Primer roka za dovoljenje iz Srbije\n\n- Če si s srbskim dovoljenjem prijavil prebivališče 15. februarja 2026, rok poteče 15. februarja 2027.\n- Preveri pogoje in oddaj vlogo dovolj zgodaj, da upravna enota zamenjavo opravi v roku.\n\n## eligibility | Kako je z drugimi državami?\n\n- EU, Islandija, Lihtenštajn in Norveška – zamenjava veljavnega dovoljenja je prostovoljna in praktični izpit ni potreben.\n- Švica, San Marino, Združeno kraljestvo, otok Man, Guernsey, Jersey in Gibraltar – pri zamenjavi praktični izpit ni potreben.\n- Japonska – izjema pri praktičnem izpitu velja za AM, A1, A2, A, B1 in B.\n- Južna Koreja, ZAE in Avstralija – izjema velja za B1 in B.\n- Za druge države in kategorije je praktični izpit praviloma potreben.\n- Če si dovoljenje EU/EGP pridobil z zamenjavo dovoljenja tretje države, vprašaj upravno enoto, kako bo obravnavala tvoje dovoljenje.\n\n## warning | Če imaš srbsko dovoljenje vrste probna vozačka dozvola\n\n- Navedeni uradni viri ne potrjujejo, da lahko srbsko dovoljenje vrste probna vozačka dozvola zamenjaš.\n- Pred naročanjem na pregled ali izpit pri upravni enoti preveri svojo vrsto dovoljenja.\n- Posebej preveri, ali smeš s tem dovoljenjem voziti v Sloveniji."
     },
     "prepare-licence-documents": {
       "title": "Pripravi dokumente",
       "summary": "Pripravi tuje dovoljenje in fotografijo. Če nisi državljan EU, prinesi veljaven potni list. Državljani EU lahko uporabijo veljavno osebno izkaznico države EU ali potni list.",
-      "markdown": "## actions | Kaj prineseš\n- Prinesi izvirnik veljavnega tujega vozniškega dovoljenja in fotografijo 35 × 45 mm ali referenčno številko e-fotografije pooblaščenega fotografa.\n- Če nisi državljan EU, pripravi veljaven potni list. Če si državljan EU, pripravi veljavno osebno izkaznico države EU ali potni list.\n\n## actions | Kako dokažeš prebivanje v državi izdaje?\n- Za dovoljenje iz Srbije, BiH, Črne gore, Severne Makedonije ali Kosova pripravi dokaz, da si ob pridobitvi dovoljenja izpolnjeval pogoj najmanj šestmesečnega prebivanja v državi izdaje. Pravilnik določa izjemo za dovoljenja iz EU, Islandije, Norveške in Lihtenštajna.\n- Za Srbijo pripravi na primer potrdilo o prebivališču za ustrezno obdobje. Šolske listine, pogodba o zaposlitvi ali najemna pogodba lahko podprejo dokaz o dejanskem prebivanju. Vprašaj upravno enoto, katera dokazila sprejme v tvojem primeru.\n\n## warning | Preverjanje dovoljenja, prevod in dodatna dokazila\n- Upravna enota lahko nekatere podatke pridobi po uradni dolžnosti. Preveri, ali moraš sam pridobiti potrdilo o pristnosti, kategorijah ali prepovedi vožnje.\n- Če za srbsko dovoljenje zahtevajo potrdilo izdajatelja, se obrni na pristojno enoto srbskega MUP, ki je dovoljenje izdala, in pojasni zahtevo upravne enote. Pri srbskem konzulatu v Ljubljani preveri, ali ti lahko pomaga na daljavo.\n- Če kategorije ali veljavnost iz dovoljenja niso razvidne, lahko upravna enota zahteva overjen prevod ali drugo sprejemljivo dokazilo. Pred plačilom preveri, katero dokazilo sprejme.",
+      "markdown": "## actions | Kaj prineseš\n\n- Prinesi izvirnik veljavnega tujega vozniškega dovoljenja in fotografijo 35 × 45 mm ali referenčno številko e-fotografije pooblaščenega fotografa.\n- Če nisi državljan EU, pripravi veljaven potni list.\n- Če si državljan EU, pripravi veljavno osebno izkaznico države EU ali potni list.\n\n## actions | Kako dokažeš prebivanje v državi izdaje?\n\n- Za dovoljenje iz Srbije, BiH, Črne gore, Severne Makedonije ali Kosova pripravi dokazilo o bivanju v državi izdaje.\n- Dokaži, da si ob pridobitvi dovoljenja izpolnjeval pogoj najmanj šestih mesecev bivanja.\n- Pravilnik določa izjemo za dovoljenja iz EU, Islandije, Norveške in Lihtenštajna.\n- Za Srbijo pripravi na primer potrdilo o prebivališču za ustrezno obdobje.\n- Šolske listine, pogodba o zaposlitvi ali najemna pogodba lahko podprejo dokaz o dejanskem prebivanju.\n- Vprašaj upravno enoto, katera dokazila sprejme v tvojem primeru.\n\n## warning | Ali potrebuješ potrdilo izdajatelja?\n\n- Upravna enota lahko nekatere podatke pridobi po uradni dolžnosti.\n- Preveri, ali moraš sam pridobiti potrdilo o pristnosti, kategorijah ali prepovedi vožnje.\n- Če za srbsko dovoljenje zahtevajo potrdilo izdajatelja, se obrni na enoto MUP, ki ga je izdala.\n- MUP povej, katero dokazilo zahteva upravna enota.\n- Pri srbskem konzulatu v Ljubljani preveri, ali ti lahko pomaga na daljavo.\n\n## warning | Kdaj potrebuješ prevod ali drugo dokazilo?\n\n- Če kategorije ali veljavnost iz dovoljenja niso razvidne, lahko upravna enota zahteva overjen prevod ali drugo sprejemljivo dokazilo.\n- Pred plačilom preveri, katero dokazilo sprejme.",
       "conditions": {
         "passport": "Če nisi državljan EU, prinesi veljaven potni list. Če si državljan EU, lahko uporabiš potni list namesto veljavne osebne izkaznice države EU.",
         "national-identity-card": "Prinesi kot alternativo potnemu listu le, če si državljan EU in imaš veljavno osebno izkaznico države EU.",
@@ -335,7 +426,7 @@
     "get-driving-medical-certificate": {
       "title": "Opravi zdravniški pregled, če je potreben",
       "summary": "Naroči se na pregled za kategorije, ki jih želiš zamenjati, in pripravi spričevalo za upravno enoto.",
-      "markdown": "## actions | Kako se naročiš na pregled?\n- Za dovoljenja iz Srbije, BiH, Črne gore, Severne Makedonije in Kosova pripravi zdravniško spričevalo tudi ob oprostitvi praktičnega izpita.\n- Obrni se na pooblaščenega izvajalca medicine dela, prometa in športa. Povej, da menjaš tuje dovoljenje, navedi kategorije in vprašaj, kaj moraš prinesti.\n- Za ustrezne kategorije dobiš zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo. Infotujci navaja triletno veljavnost. Preveri, kaj piše na tvojem spričevalu.\n\n## eligibility | Kdaj ga lahko izpustiš?\n- Izjema pri zamenjavi velja za dovoljenja iz EU, Islandije, Norveške, Lihtenštajna, Švice, San Marina, Združenega kraljestva, otoka Man, Guernseyja, Jerseyja in Gibraltarja.\n\n## fees | Primer cene\n- ZD Logatec navaja 60,75 € za pregled kandidata prve skupine, kamor spada kategorija B. To je primer iz cenika. Vprašaj po ceni za zamenjavo tujega dovoljenja in doplačilih za morebitne dodatne preglede.",
+      "markdown": "## eligibility | Kdaj potrebuješ zdravniško spričevalo?\n\n- Za dovoljenje iz Srbije, BiH, Črne gore, Severne Makedonije ali Kosova potrebuješ zdravniško spričevalo.\n- Spričevalo potrebuješ tudi, če si oproščen praktičnega izpita.\n\n## actions | Kako se naročiš na pregled?\n\n- Obrni se na pooblaščenega izvajalca medicine dela, prometa in športa.\n- Povej, da menjaš tuje dovoljenje, navedi kategorije in vprašaj, kaj moraš prinesti.\n\n## result | Kaj dobiš in koliko časa velja?\n\n- Za ustrezne kategorije dobiš zdravniško spričevalo o telesni in duševni zmožnosti za vožnjo.\n- Infotujci navaja triletno veljavnost.\n- Preveri, kaj piše na tvojem spričevalu.\n\n## eligibility | Kdaj ga lahko izpustiš?\n\n- Pri zamenjavi dovoljenj iz EU, Islandije, Norveške in Lihtenštajna velja izjema.\n- Izjema velja tudi za Švico, San Marino, Združeno kraljestvo, otok Man, Guernsey, Jersey in Gibraltar.\n\n## fees | Primer cene\n\n- ZD Logatec navaja 60,75 € za pregled kandidata prve skupine, kamor spada kategorija B.\n- To je primer iz cenika.\n- Vprašaj po ceni za zamenjavo tujega dovoljenja in doplačilih za morebitne dodatne preglede.",
       "conditions": {
         "driving-medical-certificate": "Obvezno za dovoljenja iz petih držav v regiji. Za druga dovoljenja preveri izjeme v koraku za pregled."
       }
@@ -343,12 +434,12 @@
     "submit-licence-exchange": {
       "title": "Vlogo oddaj osebno na upravni enoti",
       "summary": "Na okencu preveri podatke na obrazcu, podpiši vlogo in plačaj stroške izdaje.",
-      "markdown": "## location | Kje in kako oddaš vlogo?\n- Izberi upravno enoto v Sloveniji in preveri termin za zamenjavo dovoljenja. Vlogo oddaj osebno, kot določata pravilnik in eUprava.\n- Na okencu povej, da želiš zamenjavo tujega vozniškega dovoljenja. Preveri podatke in podpiši vlogo pred uradno osebo. V uradnem PDF obrazcu Priloga 1 si lahko obrazec ogledaš vnaprej.\n\n## actions | Kaj preveriš na obrazcu?\n- EMŠO – preveri enotno matično številko občana. Priimek in ime – preveri priimek in ime po osebnem dokumentu.\n- Naslov prebivališča – preveri svoj naslov. Prosim za – preveri, ali je navedena zamenjava tujega dovoljenja. Datum vloge – preveri dan oddaje.\n- Obrazec vozniškega dovoljenja velja do – preveri veljavnost kartice. Kategorija, Datum izdaje, Velja do in Omejitve (12.) – preveri priznane kategorije, datume in kode omejitev, na primer za očala.\n- Priimek in ime ter podpis zakonitega zastopnika in naslednje polje Naslov prebivališča se nanašata na zakonitega zastopnika, če sodeluje v postopku.\n- Podpis prosilca – podpiši se pred uradno osebo. Upravna enota in Številka registra sta uradna podatka. Način in datum vročitve (PO / UE) beleži način in datum vročitve, Podpis prejemnika pa se nanaša na vročitev.\n- Na hrbtni strani je prostor za črtno kodo in fotografijo. Odstranljivi del Potrdilo o prejemu vloge izpolni upravna enota. Če ga potrebuješ med čakanjem na dovoljenje, vprašaj, ali ga prejmeš in kje velja.\n\n## fees | Kaj plačaš?\n- Portal SPOT za zamenjavo dovoljenja navaja 25,85 €. Pri upravni enoti preveri znesek in način plačila ter shrani dokazilo o plačilu.\n- Zdravniški pregled, fotografijo, morebitni prevod, izpit in storitve šole vožnje plačaš posebej, kadar so potrebni.\n\n## actions | E-pošta za preverjanje konkretnega primera\n- Prilagodi podatke v oglatih oklepajih in pošlji sporočilo izbrani upravni enoti, če imaš srbsko dovoljenje vrste probna vozačka dozvola ali želiš preveriti izpit in dodatna dokazila.\n- Zadeva: Zamenjava tujega vozniškega dovoljenja\n- Pozdravljeni, imam vozniško dovoljenje, izdano v [država izdaje], vrste [redno ali probna vozačka dozvola], za kategorijo [kategorija]. Prebivališče v Sloveniji sem prijavil/-a [datum]. Ali lahko to dovoljenje zamenjam za slovensko in ali potrebujem praktični izpit? Prosim, sporočite tudi, ali podatke preverite sami oziroma katero potrdilo izdajatelja ali prevod moram predložiti. Hvala in lep pozdrav, [ime in priimek]"
+      "markdown": "## location | Kje in kako oddaš vlogo?\n\n- Izberi upravno enoto v Sloveniji in preveri termin za zamenjavo dovoljenja.\n- Vlogo oddaj osebno, kot določata pravilnik in eUprava.\n- Na okencu povej, da želiš zamenjavo tujega vozniškega dovoljenja.\n- Preveri podatke in podpiši vlogo pred uradno osebo.\n- V uradnem PDF obrazcu Priloga 1 si lahko obrazec ogledaš vnaprej.\n\n## actions | Obrazec — osebni podatki in vloga\n\n- EMŠO – preveri enotno matično številko občana.\n- Priimek in ime – preveri priimek in ime po osebnem dokumentu.\n- Naslov prebivališča – preveri svoj naslov.\n- Prosim za – preveri, ali je navedena zamenjava tujega dovoljenja.\n- Datum vloge – preveri dan oddaje.\n\n## actions | Obrazec — veljavnost in kategorije\n\n- Obrazec vozniškega dovoljenja velja do – preveri veljavnost kartice.\n- V Kategorija, Datum izdaje in Velja do preveri priznane kategorije in datume.\n- V Omejitve (12.) preveri kode omejitev, na primer za očala.\n\n## actions | Obrazec — podpis in potrdilo o prejemu\n\n- Priimek in ime ter podpis zakonitega zastopnika in naslednje polje Naslov prebivališča se nanašata na zakonitega zastopnika, če sodeluje v postopku.\n- Podpis prosilca – podpiši se pred uradno osebo.\n- Upravna enota in Številka registra sta uradna podatka.\n- Način in datum vročitve (PO / UE) beleži način in datum vročitve, Podpis prejemnika pa se nanaša na vročitev.\n- Na hrbtni strani je prostor za črtno kodo in fotografijo.\n- Odstranljivi del Potrdilo o prejemu vloge izpolni upravna enota.\n- Če ga potrebuješ med čakanjem na dovoljenje, vprašaj, ali ga prejmeš in kje velja.\n\n## fees | Kaj plačaš?\n\n- Portal SPOT za zamenjavo dovoljenja navaja 25,85 €.\n- Pri upravni enoti preveri znesek in način plačila ter shrani dokazilo o plačilu.\n- Zdravniški pregled, fotografijo, morebitni prevod, izpit in storitve šole vožnje plačaš posebej, kadar so potrebni.\n\n## actions | E-pošta za preverjanje konkretnega primera\n\n- Zamenjaj podatke v oglatih oklepajih.\n- Piši upravni enoti, če imaš poskusno dovoljenje ali nisi prepričan glede izpita in dodatnih dokazil.\n- Zadeva: Zamenjava tujega vozniškega dovoljenja\n- Pozdravljeni, imam dovoljenje iz [država izdaje], vrsta [redno/probno], kategorija [kategorija]. Prebivališče sem prijavil/-a [datum]. Ali je zamenjava mogoča? Ali potrebujem praktični izpit? Ali podatke preverite sami ali potrebujem potrdilo izdajatelja oziroma prevod? Hvala, [ime in priimek]"
     },
     "take-licence-practical-test": {
       "title": "Opravi praktični izpit, če je potreben",
       "summary": "Upoštevaj poziv za dopolnitev, dogovori se za vozilo s šolo vožnje in se prijavi na upravni enoti.",
-      "markdown": "## actions | Kako se prijaviš in opravljaš izpit?\n- Če upravna enota ugotovi, da potrebuješ izpit, upoštevaj njen poziv za dopolnitev. S šolo vožnje se dogovori za vozilo, pripravo in kategorijo, ki jo potrebuješ.\n- Na praktični izpit se prijavi pri upravni enoti in preveri proste termine. Ko izpit opraviš, predloži dokazilo, če ga enota ne more pridobiti iz uradne evidence.\n\n## deadline | Rok za dopolnitev\n- Infotujci navaja 180 dni za predložitev dokazila o opravljenem izpitu. Upoštevaj rok iz svojega poziva. Če ga iz upravičenega razloga ne moreš spoštovati, pred iztekom zaprosi upravno enoto za podaljšanje.\n\n## fees | Primer za kategorijo B\n- AVP po objavljeni tarifi navaja 37,50 € za praktični izpit kategorije B. Šola vožnje posebej zaračuna vozilo in dogovorjene storitve. Ob prijavi preveri znesek.",
+      "markdown": "## actions | Kako se prijaviš in opravljaš izpit?\n\n- Če upravna enota ugotovi, da potrebuješ izpit, upoštevaj njen poziv za dopolnitev.\n- S šolo vožnje se dogovori za vozilo, pripravo in kategorijo, ki jo potrebuješ.\n- Na praktični izpit se prijavi pri upravni enoti in preveri proste termine.\n- Ko izpit opraviš, predloži dokazilo, če ga enota ne more pridobiti iz uradne evidence.\n\n## deadline | Rok za dopolnitev\n\n- Infotujci navaja 180 dni za predložitev dokazila o opravljenem izpitu.\n- Upoštevaj rok iz svojega poziva.\n- Če ga iz upravičenega razloga ne moreš spoštovati, pred iztekom zaprosi upravno enoto za podaljšanje.\n\n## fees | Primer za kategorijo B\n\n- AVP po objavljeni tarifi navaja 37,50 € za praktični izpit kategorije B.\n- Šola vožnje posebej zaračuna vozilo in dogovorjene storitve.\n- Ob prijavi preveri znesek.",
       "conditions": {
         "driving-practical-test-proof": "Potrebuješ ga, če je za zamenjavo zahtevan praktični del izpita."
       }
@@ -356,7 +447,7 @@
     "receive-slovenian-driving-licence": {
       "title": "Prevzemi in preveri slovensko dovoljenje",
       "summary": "Dogovori se za vročitev in oddajo tujega dovoljenja, nato preveri podatke na novi kartici.",
-      "markdown": "## actions | Kako dobiš novo dovoljenje?\n- Ob oddaji vloge se dogovori o načinu vročitve in kdaj oddaš izvirnik tujega dovoljenja. Če ga še imaš, glede oddaje izvirnika in osebnega prevzema upoštevaj navodila upravne enote.\n- Po prevzemu preveri ime in priimek, veljavnost kartice, priznane kategorije, njihovo veljavnost in omejitve.\n\n## result | Kaj se zgodi s starim dovoljenjem?\n- Upravna enota zamenjano dovoljenje vrne pristojnemu organu, ki ga je izdal. Nacionalne kategorije brez slovenske ustreznice se lahko opustijo."
+      "markdown": "## actions | Kako dobiš novo dovoljenje?\n\n- Ob oddaji vloge se dogovori o načinu vročitve in kdaj oddaš izvirnik tujega dovoljenja.\n- Če ga še imaš, glede oddaje izvirnika in osebnega prevzema upoštevaj navodila upravne enote.\n- Po prevzemu preveri ime in priimek, veljavnost kartice, priznane kategorije, njihovo veljavnost in omejitve.\n\n## result | Kaj se zgodi s starim dovoljenjem?\n\n- Upravna enota zamenjano dovoljenje vrne pristojnemu organu, ki ga je izdal.\n- Nacionalne kategorije brez slovenske ustreznice se lahko opustijo."
     }
   },
   "documents": {

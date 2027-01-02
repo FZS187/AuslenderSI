@@ -14,7 +14,7 @@
     "health-insurance",
     "eu-student-financial-declaration"
   ],
-  "title": { "sr": "Potvrda o prijavi boravka za studente iz EU" },
+  "title": { "sr": "Prijava boravka za studente iz EU" },
   "summary": { "sr": "Podnesi zahtev za Potrdilo o prijavi prebivanja ako studiraš u Sloveniji i planiraš da ostaneš duže od 90 dana." },
   "steps": [
     {

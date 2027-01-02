@@ -117,7 +117,8 @@ test('published procedures match Serbian and Croatian profiles in catalog order'
   const licenceExchange = 'zamenjava_tujega_vozniskega_dovoljenja'
   const personalDoctor = 'izbira_osebnega_zdravnika'
   const familyHealthInsurance = 'prijava_druzinskega_clana_v_zavarovanje'
-  const nonEu = ['prvo_dovoljenje', ...common, 'podaljsanje_dovoljenja', ...bankAccounts, ...taxGuides, 'tecaj_slovenscine_zip', licenceExchange, personalDoctor, familyHealthInsurance]
+  const studentMedzz = 'pridobitev_potrdila_medzz'
+  const nonEu = ['prvo_dovoljenje', ...common, 'podaljsanje_dovoljenja', ...bankAccounts, ...taxGuides, 'tecaj_slovenscine_zip', licenceExchange, personalDoctor, familyHealthInsurance, studentMedzz]
   const eu = [...common, 'eu_residence_registration', ...bankAccounts, ...taxGuides, licenceExchange, personalDoctor, familyHealthInsurance]
   for (const [country, group, expected] of [['RS', 'NON_EU', nonEu], ['HR', 'EU', eu]]) {
     const { token } = await account(t, 'catalog', { puno_ime: 'Test Student', drzavljanstvo: country })
@@ -133,6 +134,12 @@ test('published procedures match Serbian and Croatian profiles in catalog order'
       method: 'POST', token, body: { drzavljanstvo: country, ustanova: 'furs' },
     }), 'Read FURS catalog')
     assert.deepEqual(furs.map(({ koda }) => koda), ['davcna_stevilka', ...taxGuides])
+    const zzzs = ok(await api('/rest/v1/rpc/katalog_postopkov', {
+      method: 'POST', token, body: { drzavljanstvo: country, ustanova: 'zzzs' },
+    }), 'Read ZZZS catalog')
+    assert.deepEqual(zzzs.map(({ koda }) => koda), [
+      personalDoctor, familyHealthInsurance, ...(group === 'NON_EU' ? [studentMedzz] : []),
+    ])
   }
 })
 

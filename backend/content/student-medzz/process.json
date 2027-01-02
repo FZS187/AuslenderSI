@@ -1,0 +1,674 @@
+{
+  "code": "pridobitev_potrdila_medzz",
+  "target": "NON_EU",
+  "status": "published",
+  "institutions": [
+    "zzzs"
+  ],
+  "order": 14,
+  "checklist": [
+    "study-admission",
+    "rfzo-health-insurance-card",
+    "rfzo-medzz-medical-report",
+    "rfzo-medzz-dental-report",
+    "hnzk-bilateral-certificate-request",
+    "medzz-bih-medical-assessment",
+    "medzz-student-exchange-evidence",
+    "medzz-local-fund-request",
+    "medzz-mne-medical-certificate",
+    "medzz-mk-pp1",
+    "medzz-mk-medical-certificate",
+    "medzz-mk-commission-opinion",
+    "srb-si-03",
+    "bih-si-3",
+    "mne-si-03",
+    "rm-si-3",
+    "passport"
+  ],
+  "title": {
+    "sr": "Potrdilo MedZZ za strane studente"
+  },
+  "summary": {
+    "sr": "Pribavi dvojezični obrazac u svojoj državi i predaj ga ZZZS-u za hitnu zdravstvenu zaštitu tokom studiranja."
+  },
+  "steps": [
+    {
+      "slug": "check-medzz-eligibility",
+      "order": 1,
+      "required": true,
+      "title": {
+        "sr": "Proveri pravo na Potrdilo MedZZ"
+      },
+      "summary": {
+        "sr": "Proveri aktivno osiguranje u svojoj državi i pronađi odgovarajući obrazac za Sloveniju."
+      },
+      "markdown": {
+        "sr": "check-medzz-eligibility.sr.md"
+      },
+      "sources": [
+        {
+          "title": "ZZZS – Studying in Slovenia",
+          "url": "https://www.zzzs.si/en/accessing-healthcare-in-slovenia/studying-in-slovenia/"
+        }
+      ],
+      "documents": []
+    },
+    {
+      "slug": "prepare-medzz-documents",
+      "order": 2,
+      "required": true,
+      "title": {
+        "sr": "Pripremi dokumenta za svoj fond"
+      },
+      "summary": {
+        "sr": "Pročitaj odeljak za državu u kojoj si osiguran i pripremi priloge koje traži tvoj fond."
+      },
+      "markdown": {
+        "sr": "prepare-medzz-documents.sr.md"
+      },
+      "sources": [
+        {
+          "title": "RFZO – Zdravstvena zaštita u inostranstvu",
+          "url": "https://www.rfzo.rs/index.php?Itemid=34&id=120&option=com_content&view=article"
+        },
+        {
+          "title": "RFZO – Nalaz i mišljenje izabranog lekara",
+          "url": "https://www.rfzo.rs/download/ino/Nalaz%20i%20misljenje%20izabranog%20lekara1.pdf"
+        },
+        {
+          "title": "ZZO HNŽ/K – Redovito školovanje i studentska razmjena",
+          "url": "https://www.zzo.ba/index.php/bs/novost/redovito-skolovanje-i-studentska-razmjena-u-inozemstvu-kako-ostvariti-pravo-na-hitnu-zdravstvenu-zastitu"
+        },
+        {
+          "title": "ZZO HNŽ/K – Zahtjev za izdavanje dvojezične tiskanice",
+          "url": "https://www.zzo.ba/assets/media/novi-zahtjev-za-izdavanje-potvrde-o-pravu-na-davanje-u-naravi-za-vrijeme-privremenog-boravka-u-inozemstvu.docx"
+        },
+        {
+          "title": "ZZO TK – INO osiguranje",
+          "url": "https://zzotk.ba/inoosiguranje/"
+        },
+        {
+          "title": "ZZOR FBiH – Pitanja i odgovori",
+          "url": "https://zzofbih.ba/bs/pitanja-i-odgovori/"
+        },
+        {
+          "title": "FZO Republike Srpske – Kontakt",
+          "url": "https://zdravstvo-srpske.org/o-fondu/kontakt/"
+        },
+        {
+          "title": "FZO Brčko – INO osiguranje i kontakt",
+          "url": "https://fzobrcko.ba/ino-osiguranje"
+        },
+        {
+          "title": "FZO Crne Gore – Osiguranici i osigurana lica",
+          "url": "https://fzocg.me/osiguranici-i-osigurana-lica-fonda/"
+        },
+        {
+          "title": "FZO Crne Gore – Područne jedinice",
+          "url": "https://fzocg.me/podrucne-jedinice/"
+        },
+        {
+          "title": "FZO Severne Makedonije – Obrasci",
+          "url": "https://fzo.org.mk/osigurenici/obrasci"
+        },
+        {
+          "title": "FZO Severne Makedonije – Obrazec ПП1",
+          "url": "https://fzo.org.mk/WBStorage/Files/PP1%20Elektronski%20Obrazec.pdf"
+        },
+        {
+          "title": "FZO Severne Makedonije – Područne službe",
+          "url": "https://fzo.org.mk/podrachna-sluzhba-fond-za-zdravstveno-osiguruvane-na-makedonija"
+        }
+      ],
+      "documents": [
+        {
+          "slug": "study-admission",
+          "title": {
+            "sr": "Potvrda o upisu ili odgovarajući dokaz o prijemu"
+          },
+          "summary": {
+            "sr": "Od ustanove traži potrdilo o vpisu ili drugi dokaz o prijemu koji odgovara tvom programu."
+          },
+          "details": {
+            "sr": "Za redovne studije obrati se studentskoj službi ustanove. Za razmenu ili obuku traži dokaz od ustanove ili organizacije koja vodi program. U odgovarajućim slučajevima potvrdu može izdati nadležni državni organ ili davalac stipendije."
+          },
+          "authority": {
+            "sr": "Obrazovna ustanova ili drugi nadležni izdavalac za tvoj program"
+          },
+          "type": "potvrda",
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "required"
+        },
+        {
+          "slug": "rfzo-health-insurance-card",
+          "type": "licni_dokument",
+          "title": {
+            "sr": "Važeća kartica zdravstvenog osiguranja RFZO"
+          },
+          "summary": {
+            "sr": "Pripremi svoju važeću zdravstvenu karticu."
+          },
+          "authority": {
+            "sr": "RFZO"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Ako obrazac tražiš od RFZO u Srbiji."
+          },
+          "details": {
+            "sr": "Karticu podnosiš matičnoj filijali RFZO uz nalaz lekara i potvrdu o upisu."
+          }
+        },
+        {
+          "slug": "rfzo-medzz-medical-report",
+          "type": "potvrda",
+          "title": {
+            "sr": "Nalaz izabranog lekara za RFZO"
+          },
+          "summary": {
+            "sr": "Zatraži da lekar popuni i potpiše svoj deo nalaza."
+          },
+          "authority": {
+            "sr": "Izabrani lekar u Srbiji"
+          },
+          "url": "https://www.rfzo.rs/download/ino/Nalaz%20i%20misljenje%20izabranog%20lekara1.pdf",
+          "roles": [
+            "potreban",
+            "za_preuzimanje"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Ako obrazac tražiš od RFZO u Srbiji."
+          },
+          "details": {
+            "sr": "U istom obrascu je deo za stomatologa. Popunjava se ako imaš pravo na izabranog stomatologa."
+          }
+        },
+        {
+          "slug": "rfzo-medzz-dental-report",
+          "type": "potvrda",
+          "title": {
+            "sr": "Nalaz izabranog stomatologa za RFZO"
+          },
+          "summary": {
+            "sr": "Zatraži nalaz u stomatološkom delu istog obrasca RFZO."
+          },
+          "authority": {
+            "sr": "Izabrani stomatolog u Srbiji"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Ako si osiguran preko RFZO i imaš pravo na izabranog stomatologa."
+          },
+          "details": {
+            "sr": "Stomatolog navodi stanje zuba, datum i potpis na istom obrascu na kojem je nalaz izabranog lekara."
+          }
+        },
+        {
+          "slug": "hnzk-bilateral-certificate-request",
+          "type": "obrazac",
+          "title": {
+            "sr": "Zahtev za dvojezičnu potvrdu ZZO HNŽ/K"
+          },
+          "summary": {
+            "sr": "Popuni zahtev za Sloveniju i označi priloge."
+          },
+          "authority": {
+            "sr": "ZZO HNŽ/K"
+          },
+          "url": "https://www.zzo.ba/assets/media/novi-zahtjev-za-izdavanje-potvrde-o-pravu-na-davanje-u-naravi-za-vrijeme-privremenog-boravka-u-inozemstvu.docx",
+          "roles": [
+            "potreban",
+            "za_preuzimanje"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Ako BIH/SI 3 tražiš od ZZO HNŽ/K."
+          },
+          "details": {
+            "sr": "Podnesi zahtev u nadležnom područnom uredu svog zavoda."
+          }
+        },
+        {
+          "slug": "medzz-bih-medical-assessment",
+          "type": "potvrda",
+          "title": {
+            "sr": "Ocena zdravstvenog stanja za matični fond u BiH"
+          },
+          "summary": {
+            "sr": "Pitaj fond koji lekar izdaje ocenu i koliko dugo važi."
+          },
+          "authority": {
+            "sr": "Nadležni lekar prema pravilima fonda u BiH"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Ako tvoj fond u BiH zahteva ocenu zdravstvenog stanja."
+          },
+          "details": {
+            "sr": "HNŽ/K navodi najviše sedam dana starosti nalaza, a Tuzlanski kanton najviše 15 dana."
+          }
+        },
+        {
+          "slug": "medzz-student-exchange-evidence",
+          "type": "potvrda",
+          "title": {
+            "sr": "Dokaz o upućivanju na studentsku razmenu"
+          },
+          "summary": {
+            "sr": "Traži potvrdu sa navedenim trajanjem razmene."
+          },
+          "authority": {
+            "sr": "Ustanova koja te upućuje na razmenu"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Ako ideš na razmenu i matični fond traži dokaz o upućivanju."
+          },
+          "details": {
+            "sr": "HNŽ/K i Tuzlanski kanton navode dokaz sa periodom razmene za svoje osiguranike koji idu na razmenu."
+          }
+        },
+        {
+          "slug": "medzz-local-fund-request",
+          "type": "obrazac",
+          "title": {
+            "sr": "Zahtev lokalnog fonda za dvojezičnu potvrdu"
+          },
+          "summary": {
+            "sr": "Uzmi važeći zahtev u svojoj filijali i navedi studiranje u Sloveniji."
+          },
+          "authority": {
+            "sr": "Matični fond zdravstvenog osiguranja"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Ako zahtev traži FZO Crne Gore ili fond u BiH čiji obrazac nije posebno naveden u vodiču."
+          },
+          "details": {
+            "sr": "Pitaj filijalu koji se zahtev koristi za privremeni boravak radi studiranja."
+          }
+        },
+        {
+          "slug": "medzz-mne-medical-certificate",
+          "type": "potvrda",
+          "title": {
+            "sr": "Potvrda izabranog lekara za FZO Crne Gore"
+          },
+          "summary": {
+            "sr": "Zatraži potvrdu o zdravstvenom stanju prema uputstvu fonda."
+          },
+          "authority": {
+            "sr": "Izabrani lekar u Crnoj Gori"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Ako tražiš MNE/SI 03 od FZO Crne Gore."
+          },
+          "details": {
+            "sr": "FZO navodi potvrdu da u prethodnih 12 meseci nisi bolovao od akutnih bolesti ili hroničnih bolesti u akutnoj fazi."
+          }
+        },
+        {
+          "slug": "medzz-mk-pp1",
+          "type": "obrazac",
+          "title": {
+            "sr": "Zahtev ПП1"
+          },
+          "summary": {
+            "sr": "Popuni ПП1 za Sloveniju i označi koje priloge prilažeš."
+          },
+          "authority": {
+            "sr": "FZO Severne Makedonije"
+          },
+          "url": "https://fzo.org.mk/WBStorage/Files/PP1%20Elektronski%20Obrazec.pdf",
+          "roles": [
+            "potreban",
+            "za_preuzimanje"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Ako tražiš RM/SI 3 u Severnoj Makedoniji."
+          },
+          "details": {
+            "sr": "Predaj zahtev područnoj službi kod koje si prijavljen na osiguranje."
+          }
+        },
+        {
+          "slug": "medzz-mk-medical-certificate",
+          "type": "potvrda",
+          "title": {
+            "sr": "Potvrda o zdravstvenom stanju za ПП1"
+          },
+          "summary": {
+            "sr": "Zatraži potvrdu izabranog lekara prema spisku na obrascu."
+          },
+          "authority": {
+            "sr": "Izabrani lekar u Severnoj Makedoniji"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Ako podnosiš ПП1. Obrazac za žene navodi i izabranog ginekologa."
+          },
+          "details": {
+            "sr": "Koristi spisak priloga u obrascu ПП1 i proveri postupak sa svojom područnom službom."
+          }
+        },
+        {
+          "slug": "medzz-mk-commission-opinion",
+          "type": "potvrda",
+          "title": {
+            "sr": "Nalaz, ocena i mišljenje lekarske komisije za ПП1"
+          },
+          "summary": {
+            "sr": "Pitaj područnu službu kako se pribavlja nalaz komisije."
+          },
+          "authority": {
+            "sr": "Lekarska komisija FZO Severne Makedonije"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Ako područna služba traži da lično dostaviš mišljenje komisije uz ПП1."
+          },
+          "details": {
+            "sr": "Prema napomeni na obrascu, za osiguranike izvan Skoplja dokument službeno pribavlja FZO."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "collect-bilateral-form",
+      "order": 3,
+      "required": true,
+      "title": {
+        "sr": "Preuzmi dvojezični obrazac"
+      },
+      "summary": {
+        "sr": "Podnesi zahtev svom fondu i proveri podatke i rok na izdatom obrascu."
+      },
+      "markdown": {
+        "sr": "collect-bilateral-form.sr.md"
+      },
+      "sources": [
+        {
+          "title": "ZZZS – Studying in Slovenia",
+          "url": "https://www.zzzs.si/en/accessing-healthcare-in-slovenia/studying-in-slovenia/"
+        },
+        {
+          "title": "RFZO – Zdravstvena zaštita u inostranstvu",
+          "url": "https://www.rfzo.rs/index.php?Itemid=34&id=120&option=com_content&view=article"
+        },
+        {
+          "title": "RFZO – Kontakt",
+          "url": "https://rfzo.rs/kontakt"
+        },
+        {
+          "title": "ZZO HNŽ/K – Redovito školovanje i studentska razmjena",
+          "url": "https://www.zzo.ba/index.php/bs/novost/redovito-skolovanje-i-studentska-razmjena-u-inozemstvu-kako-ostvariti-pravo-na-hitnu-zdravstvenu-zastitu"
+        },
+        {
+          "title": "ZZO TK – INO osiguranje",
+          "url": "https://zzotk.ba/inoosiguranje/"
+        },
+        {
+          "title": "FZO Crne Gore – Osiguranici i osigurana lica",
+          "url": "https://fzocg.me/osiguranici-i-osigurana-lica-fonda/"
+        },
+        {
+          "title": "FZO Severne Makedonije – Obrasci",
+          "url": "https://fzo.org.mk/osigurenici/obrasci"
+        }
+      ],
+      "documents": []
+    },
+    {
+      "slug": "submit-medzz-to-zzzs",
+      "order": 4,
+      "required": true,
+      "title": {
+        "sr": "Predaj obrazac ZZZS-u"
+      },
+      "summary": {
+        "sr": "Predaj obrazac svoje države. Za odlazak na šalter ponesi važeći pasoš radi identifikacije."
+      },
+      "markdown": {
+        "sr": "submit-medzz-to-zzzs.sr.md"
+      },
+      "sources": [
+        {
+          "title": "ZZZS – Studying in Slovenia",
+          "url": "https://www.zzzs.si/en/accessing-healthcare-in-slovenia/studying-in-slovenia/"
+        },
+        {
+          "title": "ZZZS – Vsebinsko navodilo, 11.2",
+          "url": "https://api.zzzs.si/ZZZS/info/egradiva.nsf/0/8b39572a03527fecc12585a0002c4d20/%24FILE/VSEBINSKO_NAVODILO_v28_6_12_2024_ci_P.pdf#page=44"
+        },
+        {
+          "title": "ZZZS – Contacts",
+          "url": "https://www.zzzs.si/en/about-us/contacts/"
+        },
+        {
+          "title": "ZZZS – Kontaktni center",
+          "url": "https://www.zzzs.si/kontaktni-center-zzzs/"
+        }
+      ],
+      "documents": [
+        {
+          "slug": "srb-si-03",
+          "type": "potvrda",
+          "title": {
+            "sr": "SRB/SI 03"
+          },
+          "summary": {
+            "sr": "Predaj dvojezični obrazac koji je izdao tvoj fond."
+          },
+          "authority": {
+            "sr": "RFZO"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Ako si osiguran u Srbiji i koristiš ovaj sporazum."
+          },
+          "details": {
+            "sr": "Traži SRB/SI 03 od svog fonda za studiranje u Sloveniji i proveri upisani period važenja."
+          }
+        },
+        {
+          "slug": "bih-si-3",
+          "type": "potvrda",
+          "title": {
+            "sr": "BIH/SI 3"
+          },
+          "summary": {
+            "sr": "Predaj dvojezični obrazac koji je izdao tvoj fond."
+          },
+          "authority": {
+            "sr": "Nadležni fond ili zavod u BiH"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Ako si osiguran u Bosni i Hercegovini i koristiš ovaj sporazum."
+          },
+          "details": {
+            "sr": "Traži BIH/SI 3 od svog fonda za studiranje u Sloveniji i proveri upisani period važenja."
+          }
+        },
+        {
+          "slug": "mne-si-03",
+          "type": "potvrda",
+          "title": {
+            "sr": "MNE/SI 03"
+          },
+          "summary": {
+            "sr": "Predaj dvojezični obrazac koji je izdao tvoj fond."
+          },
+          "authority": {
+            "sr": "FZO Crne Gore"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Ako si osiguran u Crnoj Gori i koristiš ovaj sporazum."
+          },
+          "details": {
+            "sr": "Traži MNE/SI 03 od svog fonda za studiranje u Sloveniji i proveri upisani period važenja."
+          }
+        },
+        {
+          "slug": "rm-si-3",
+          "type": "potvrda",
+          "title": {
+            "sr": "RM/SI 3"
+          },
+          "summary": {
+            "sr": "Predaj dvojezični obrazac koji je izdao tvoj fond."
+          },
+          "authority": {
+            "sr": "FZO Severne Makedonije"
+          },
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "conditional",
+          "condition": {
+            "sr": "Ako si osiguran u Severnoj Makedoniji i koristiš ovaj sporazum."
+          },
+          "details": {
+            "sr": "Traži RM/SI 3 od svog fonda za studiranje u Sloveniji i proveri upisani period važenja."
+          }
+        },
+        {
+          "slug": "passport",
+          "title": {
+            "sr": "Važeći pasoš"
+          },
+          "summary": {
+            "sr": "Pripremi važeći pasoš."
+          },
+          "details": {
+            "sr": "Ako ti treba novi pasoš, obrati se nadležnom organu svoje države. Način predaje i posebne uslove važenja proveri u uputstvu za korak."
+          },
+          "authority": {
+            "sr": "Organ tvoje države zadužen za izdavanje pasoša"
+          },
+          "type": "licni_dokument",
+          "roles": [
+            "potreban"
+          ],
+          "requirement": "optional"
+        },
+        {
+          "slug": "student-medzz-certificate",
+          "type": "potvrda",
+          "title": {
+            "sr": "Potrdilo MedZZ"
+          },
+          "summary": {
+            "sr": "Sačuvaj potvrdu koju dobiješ od ZZZS-a."
+          },
+          "authority": {
+            "sr": "ZZZS"
+          },
+          "roles": [
+            "dobijate"
+          ],
+          "requirement": "required",
+          "details": {
+            "sr": "Koristi važeću potvrdu za hitnu zdravstvenu zaštitu u javnoj zdravstvenoj mreži."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "use-and-renew-medzz",
+      "order": 5,
+      "required": true,
+      "title": {
+        "sr": "Koristi potvrdu i proveri važenje"
+      },
+      "summary": {
+        "sr": "Pokaži potvrdu za hitnu zdravstvenu zaštitu i raspitaj se o ponovnom izdavanju pre isteka."
+      },
+      "markdown": {
+        "sr": "use-and-renew-medzz.sr.md"
+      },
+      "sources": [
+        {
+          "title": "ZZZS – Studying in Slovenia",
+          "url": "https://www.zzzs.si/en/accessing-healthcare-in-slovenia/studying-in-slovenia/"
+        },
+        {
+          "title": "ZZZS – Vsebinsko navodilo, 11.2",
+          "url": "https://api.zzzs.si/ZZZS/info/egradiva.nsf/0/8b39572a03527fecc12585a0002c4d20/%24FILE/VSEBINSKO_NAVODILO_v28_6_12_2024_ci_P.pdf#page=44"
+        },
+        {
+          "title": "RFZO – Zdravstvena zaštita u inostranstvu",
+          "url": "https://www.rfzo.rs/index.php?Itemid=34&id=120&option=com_content&view=article"
+        },
+        {
+          "title": "ZZO HNŽ/K – Redovito školovanje i studentska razmjena",
+          "url": "https://www.zzo.ba/index.php/bs/novost/redovito-skolovanje-i-studentska-razmjena-u-inozemstvu-kako-ostvariti-pravo-na-hitnu-zdravstvenu-zastitu"
+        },
+        {
+          "title": "ZZO TK – INO osiguranje",
+          "url": "https://zzotk.ba/inoosiguranje/"
+        },
+        {
+          "title": "FZO Republike Srpske – Kontakt",
+          "url": "https://zdravstvo-srpske.org/o-fondu/kontakt/"
+        },
+        {
+          "title": "FZO Brčko – INO osiguranje i kontakt",
+          "url": "https://fzobrcko.ba/ino-osiguranje"
+        },
+        {
+          "title": "FZO Crne Gore – Osiguranici i osigurana lica",
+          "url": "https://fzocg.me/osiguranici-i-osigurana-lica-fonda/"
+        },
+        {
+          "title": "FZO Crne Gore – Područne jedinice",
+          "url": "https://fzocg.me/podrucne-jedinice/"
+        },
+        {
+          "title": "FZO Severne Makedonije – Područne službe",
+          "url": "https://fzo.org.mk/podrachna-sluzhba-fond-za-zdravstveno-osiguruvane-na-makedonija"
+        }
+      ],
+      "documents": []
+    }
+  ]
+}

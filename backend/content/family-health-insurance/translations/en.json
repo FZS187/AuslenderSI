@@ -1,7 +1,7 @@
 {
   "_source": {
     "title": [
-      "f8e1c4ae0ec73dd5d0da4eb078f60b7f72468b297f8317a3c8dd31acc2139c83"
+      "9cb6aa6bb451c94f28ded1e195b5c3b6ca6012a6dce0e34981d191c3b51e52f3"
     ],
     "summary": [
       "91243a755968ed2f7c0351aa827de9b1fef41bd87825b1a10bada06975b05e58"
@@ -14,16 +14,30 @@
     ],
     "steps/check-family-eligibility/markdown": [
       "0ec0ec0923d98a98121168d67fc36fc39d7cd18489ead71395f0c0d4e4089e91",
-      "52e96c0b1b1c58c35592e1f35de0a9ddf6db4592bb7dd9bbc540bc2fd5edd8e3",
-      "f6bb5717e8e1492462bae16e788484d0ecfbfce02d56dc51488c86b2a965dfaa",
-      "0f1f32fe10a821265c907dcefc46c5e527749b421d52279eb818dbee479f885e",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a0ed985f8b9bbf56c1e90e55e61890829bf8cf6e055bdfdf61ccad8502fd3577",
+      "369ecf6274647d7e6b08372b618c105880098938fc469d1903191c3364bd1c1f",
+      "ddcff7718fb3019a891e04a363179aafc86027ce31ba1da9c7464b97c8903d7d",
+      "58fd3452ca3bf8916ba45dee1aa12f62f20e42e072e9a8df417b6684d98a5036",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "59444d94de38c80c8c9ca8079753ad5202133d606e39e1262d849b00bbd01efd",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a50531ac9d314cfbddce6ba556baa8bb2cc7a6047007c0c264b2df8cc553cadf",
+      "f9070438a081baca845f6adcf95371a4e7e65b46baa2055103cfcbd5003efe59",
+      "723f4a73c72f883320d989d328ef92a33bdddfbf3bfdc58233f1456ded960cec",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "3b8c0b0929bd322837c0da8feefafb8e1744760d30b545d7f531d28ba9a5598e",
-      "cc7ae76ba97e863c6ed803af7918cd9734bbdaf8729c1d1ac19627b30b765541",
-      "f033a1b96fa1d9869242f4de3837cd09ca5e8c5fb3af99be739d3bb0d94a35b3",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "98c95ac8c1f5ae8bfcc9e722c927160c709c16bd49d7db2058fd9c78595dc765",
+      "ea362431432aceb536653c178fe9030c4e165d092e0c63073012a9b1cb7daca9",
+      "6188382aef1f315128c5d66b8e433208996f67183c71bd78181bd0792aafe74f",
+      "e348eee0ad9712fcbd454300572bf31f580ed87a2a654ebfa0134342711d9d2b",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "d676729a248f85bb1c943dc97d13ab1c472f6ceaafc56e8dace8db38f52bac79",
-      "33ffe5df8a9fee41219e2f8321e2582082168f50706f566f3b7ef41c0d502714"
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "8088ef0aab0dc80a9e9a85c0c1cc34a99ffaa5883b518580d8bcf05f30c55f29",
+      "77cf0e7c1aca45cf35e40479ec174e840d6f81b6d129e29b29b45af086ab7e34",
+      "5dbd2968abaf40be13a950552ff855daa2c8a547eb7be52951a356edab723b60"
     ],
     "steps/prepare-family-evidence/title": [
       "946d863a3af369ad83f728ef7425c14102b107ba8fc19be2da5f28041bcaf2dd"
@@ -32,19 +46,43 @@
       "17cb8224da5d269dcf77274ce184503b3083a78b3485ab2644f9eda55ed15d25"
     ],
     "steps/prepare-family-evidence/markdown": [
-      "f8f73f56788842312446167056c924cfb843500b62c58b649b2ec013671766f4",
-      "a55a70b6a85c3e2d0939dc0e356c618c681eeb8c0c5e0a4e778e119ee0e30815",
-      "058b17df11726490b77d154d15aa15504aba984800c63613023e5cda2ec9fb1d",
-      "7b74cd50395aadbd627c37ce4d97cfa1bbe3bc27f759f6c5c45c55335d42cb9f",
+      "0ff25868bb6e2a8988db8f3f465bece1a87ce9b28aa5ab072e79e951fb327e5b",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "210fd85cc441fcfbf59a503013f6efaa919c98cdbbccc99ba516de36bc0aad45",
+      "441b47e898fd7eff1ac174feb1ba912b51be17b73c6e4a531b2a5ebeabc254fe",
+      "258d8fb3f83d1f9bcdb3f4dc2861b4a2738713d2d15e7c3c0e27f4f0bc3374ff",
+      "1492ab16940d3c662efffcb699f2e69c7f14773824fc01fcf06654ad46f9d4dc",
+      "4040843151fb46201e4f2f570420963b8fe4d2932e947375876223d2bd204db1",
+      "d82a6328bc2e9bbc10a61450f7f7ef49c4a6ab224046772ea363c31eed2f6c49",
+      "03c2ea44c690bbf459ba486f6a48fdbcf826657ff9ef4d7caf0b33e55d570c8e",
+      "07a337e64ea03c6f2827ec88bae58b0bfb996bfdf700fa1c3cb0450f7fb7e7e0",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "243f60d34c21c16338385a73bad0ff17eb47be48744622594f2d78b799d38e75",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "49e9cf02678b508053ba300e34bab936705336c88d771f973e69ee57910a7561",
+      "dc1356f1169b7abf86bab6737c509c89b3da5ff152ac4e0b9c325e3aa317a968",
+      "1abb86c02c4d84f1ce83ebc4005e2d4090008148dabcc63f3aa7290433f35f24",
+      "ddb4e15232c1cc1c061b654d03ea0de761ffb62ec13e6ae749705d935660548a",
+      "0784c77fde3bbfb35102bbbd54ad115800a78d3220c473235bb31b9e3c0cc1df",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a747163e8d629ea83e4dddc4eaba75fa9c8192caec40d4133c0830cd482c9fb1",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "000163d226725a4a3a5d7c6549ef2a572290867a2c842101e2995ab8d67914a5",
-      "6c45305b23f28680b74302b4a35d493da7dc923b3f834079bd7fcd47b29ef239",
-      "d13a18f2942d23f9ababedcafdd104ef93c5039df8933b9abfcfcab0b1cfc50d",
+      "f7422960df76954707a79e2b77f725e6a118d873a1d90d73a64090bbd4ed21f9",
+      "503f0d0bd7d72cc841370eac5a6a0ecddb5af2eba613fa95e9def35cd2446182",
+      "4b2f64086c6db92fa736c7a1347e6a3e7def5e0b38ee8d7914297377b647544b",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "783a7a5ac8f3d38a0fab469de07cae9738ea1bff13969ac1edf5f0dd6772fb73",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "9436f9bd3827213080360e92dce8e489a5f296d6d3b149ba4a079c9eae5d3f0d",
+      "1ac3effa2d640293e74b66c346564b0730804a9524c78c9417a0ac21294d4eb7",
+      "30193cd4eecfec3797e057324a5eb3f281e64e66f2c5a07cff63df3e018a8fd4",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "997979267b2dcfa084bdbeff52504c47df980cad29b8eabcb0bc9bf8da2edb52",
-      "f2498114dba3d819bf1a10c031f2ea80e49a2d271a189b3f3d1929b0f7a7c1af",
-      "d7e50e208ce9f2d52d9d46ff6089cafb3068ab464e6831a983feb31268207c20"
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "53b74569f3b9d62b7374a6bc40382e68f592ae6cdd303c65743ce997694a2f83",
+      "3482a90a83ee05603b8ce6a2964eb3e4e1daba7ee0c9e197b9f5e1b2fb4aab48",
+      "0c2066a0d3dc6e0f25376f05230fcfbecca07a416947ff7811213cd05c282394",
+      "9de9c48ec990796868ebf1a7b2273ffb9f1fa0192f2bb8a3a343088780498f51"
     ],
     "steps/prepare-family-evidence/conditions/family-insurance-other-basis": [
       "a40d7e123cfc347b444f05d44ec0336e9a0816b8accc87cf0d1e3dcf3c5f92fa"
@@ -81,23 +119,66 @@
     ],
     "steps/complete-mdc-form/markdown": [
       "698ecac4475408f4d3156abc9952980db82d914b527797465e2bf22cb3e2bbef",
-      "5064b0baac720125ebf7ceda840077dc3e6b66bd29d90d8886b252c24fbaff92",
-      "19307da9c1669821457df87c238be1a8db246a0658c404d60d7b218a0cb45564",
-      "3cbc6bb50b60fba8e0a7e81828a359ff435afcf1434d3c98898af35389bb4019",
-      "1443d92f18f59f4501e1ab7c77996251b4dd8072a52d04094fe63a728a41822f",
-      "e9e12cb20daaaea38a636a6239244b0eb82b8e3a2935fd8b1ef6cb6a4815a751",
-      "9e371c746e60aad17ac178cdd36c1b7d016b3b7e3de3e68d84eeb235c93d605b",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "a930d7580286bfb0975b0fd6c6997518017ec9e3a883383915fc4d91916d2912",
-      "511eb9c0421c1c6b40502fec8db32bd77a35d263c6a220f1a823de071b64565b",
-      "2c53d9d2df256a074667a25a43907e26746ef44bf63a8a6cb10e456261e99126",
-      "8ccb41dfd5a2d503cf2212ac14df103c9b194004a598cc0f5b3891c67505c604",
-      "8ec136f830281bc0b615ef801ec8940a0389ce7b9ac87de06ecbef91728a2dd9",
-      "00b7fe0a2606560a35f4d0ed5388fd4f754eba38a3d46db0ad4d8f978d096347",
+      "1fb5e1f04442f66e6879029839b07edfbaaa3447ecc9443e79ee11fbf3531fcb",
+      "153ceac56c08d872f225b1163dbdc1c42f053dfca99a3fab8a78b4d359a63579",
+      "a12d1d6ea6d3b0877c1227fba9c243679036654dff6584580e6416616cb334fd",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "4e7c1f59793abd67789e9ceca8cdefc730e717941ffe04399a5f9c8068ea1f86",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "773c1f66bbef6aa1a06a2b794740a64d9459e6ade89ceacf66eac47826b12058",
+      "a38c0e70fadd87cbe008f9c424c7608d8f7fbed82083e3395232e882bb2244ae",
+      "28ed5912dda3f75decf270f8d98add460d27b57ff991490f7bd5ffa59f523e53",
+      "e62baf60da9a0d2acca0fed7e9e3499a5a716798eb2339c9c2e4ce8d61d7c56b",
+      "7d8fca7fdb658db10034d568da5bd82c3ebf0fe47c38d24587333893bc8882a0",
+      "e1a8bbb81afb10269f9d467852dda5b4f53a109b6d030750f8bc69897cf8626f",
+      "f446a9ae964af0bb971d295e60e9cd9a4da514e90672e7514868c348e9644447",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ff5bdb7f2c463b92cb55b1150aad13d544f79a63ef8721457da38094c78784da",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "e9e12cb20daaaea38a636a6239244b0eb82b8e3a2935fd8b1ef6cb6a4815a751",
+      "cc6698bdf7819c91dc229ab48380d4ad55a4df29a9c8a2239f95607b86d2bf5c",
+      "d502f344e52d82bc7ec1f7c86cd4239994e08fe744b44b7cf20e08cc2c18bbf9",
+      "b081e1831634d5bc0bacff5dd6d148c370d319bb52a185e11ad7dc17a8e9bded",
+      "d3e282f0d83e2655f4499c02c2facf9a04b448f33db9ff18a2f1cd7de64a6b5e",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a3a9f2e6ade5db2764c14bf617a6d4a541ef7a03b5cb77c0ad40e374d2f3f621",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "cb2e1a1353271d3e947fe5f23841faf9a6a7d2f8fffb2429abc1080eadd25bfd",
+      "284ea9737baa9edabbb5cffb2abd759c7f9ea2fde48e504c39b68f79eea0d610",
+      "4401908d54573b9c9eb972209bb2f1c64f47536101fca08680d800210a2b2ccf",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "a485c3053d1e6dc21914d1766feb83d81cc8487f6e27b231614bd303ee555c9e",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "4fb0b2f5548e0e6de03c2278587cd6bbd002840cd5d47dc4305886597fe01877",
+      "438c61c6e79b6f6284d513a769b21adb4e890a32c84c0285e579e64ea4fb33c2",
+      "8fe3abdd7a03c1b94809f79782c6609931d67899d645dfc9a29dbf559b9b3ca9",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "e8b5ed0c2adf5590b1a515585f170fee4a7c27089ca12f9b4aaab0ef77207460",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dc31a2841e458f30d6595dac298f647fba5544732672fd80f686c1eda1bc1b23",
+      "12591242a6e803468b17f79f686ff16134e71a414eca456fb23cbd7445c26b10",
+      "2f8a113eb5fb43ec51000a9d98e31d45a7d2c08079d833644f1ef7d25f220b94",
+      "dd38a47d60769d98a5474682a9f5f32a73fb8c14b1a9f0e2136f8563e1256581",
+      "d0e060a984eb01bfb4eca8df987c21156417b04669312108fcba4d53083b3d17",
+      "77b12b235f11f9a5394e4a058fe0e6833ac7b4e0657af01ab3c6860da308559c",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "e60cb2a941f5ff4cfa34a65fcbd6a11aca21c75774b7af55b1e0944ad80b0eca",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "c9b133bca7b7f5121f455e98650b4e0af0a07f95e7a0b57ace6e9c2bfa2ac52a",
+      "6a366e1fb080ff2bac3216d578fe82e441a5b36243246dce46846aedc9950be7",
+      "999a163c3064442f639bf7ca7b2f3e15c67a2f91039ec4c5297c0450d02cf86b",
+      "f8ca83ce9528b2ff480e8c2bd2c033f8c3b1f96bbdf8a202df1d39fe0df2cdb8",
+      "5ae6843fffed80e2847a450897b5afed85997a57f284dbb83c79971f42f89683",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "8bd0140b8860098ba2604857ad70dcdee1eb193978526721e0b319ebbeada355",
-      "f966d64fab3c94a7da294d033ea7d8e3c7f42e11ea525c205492e9ecffdfc99b",
-      "1187f95862bf602095526f02390debeab9e9404ad09234c0d396ea771ec0a028"
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dc29daf53c1b7c4331739a0ee239c457a9906960f93a04959587ea06908ef045",
+      "9a04b60903bcd7cde22aabdba4f5f786c0dfe9d3986f1087d9d587e167f74ae0",
+      "20043277154cdf01fa71d968b32f7e44dac4a874fea5641ede23fd1c1001740d",
+      "6a73d3be99017989fb5612b23e76719628154fbf5edda97eaa1188fd8e14f5b3",
+      "c89d8b374ebcf3ce914d20197a3f88a246386ec232c456238a05efd43411e222",
+      "761d65ca11d45dd78677dfcc8d6e0a37a34fe4bc46126d6e2791fae0b9d76fd2"
     ],
     "steps/submit-family-insurance/title": [
       "c4c33d003a7a7696894e37baa60c95909c3817a40253e0a1ac49431d086483bd"
@@ -107,11 +188,21 @@
     ],
     "steps/submit-family-insurance/markdown": [
       "81a011c1295b9fc467aeca479f944a920c82db18faf8c9909ffc9d5f660b1a66",
-      "da88ecc125f1613d2ef27cbaf5747e27271945c95c142c1c25e558f181caeeab",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "2c75fe6e8df23cae16b2e5fd17346c7f5dec9fef70d700f7f1711f7eecb9bd3c",
-      "fd449d28a2779b159402d6f3d3fc5aeec3016cc4125419ed73a8bceade95d38d",
-      "ce3f0696b5526a9fffc332ea76058898011dc0b1b6e4f7595b3485bf40ceabe0",
+      "c2cd91f1dc163d229afadae6f111573f59102c3e2ae4a8543590c14f42e8fb23",
+      "c5ecaa9c383799bedb7eee3c23c0aae03b4d96789ef6cb550ab9eb3db5f6510f",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "cdfc2bdf2f0f77b09f160835e8ca2d35c37e223051554344216a434413ccb1ee",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "24e7ee90b8221ead8bff0f3d0284643cf70d2f3d7a88c0673d41e7003a9b79ab",
+      "9f927bd8148433ab2d238717000fec22bd4d208b5c649c4ee20e6e6409d17424",
+      "64c875f68369f7dfe92841872755c34c8b914b17c5f0546536af7c64111c4cb2",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "2440cc29c6e7c39709e91258d9aad0095a8aa3232f671d82bbf66500f74741af",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "e1480873c9c7981b7af9b11c6ddad41332317076d8a863af3d0d52afd9bc36aa",
+      "e8b51d68c2b5a23993d7f89bce45fde4a615ac283011e694cc53313604381d95",
+      "4e46d34df6c2ab4e7767d2b3835c4accf879c6f8f776987da70bf652e564626c",
       "95eec081527b92def6e745218370321398a33dd84e37579ab2f07684e66c4b8f"
     ],
     "steps/verify-family-insurance/title": [
@@ -122,14 +213,22 @@
     ],
     "steps/verify-family-insurance/markdown": [
       "a157c0f012daed3eff0d3a86562bb3e1424052c20957b79e4a5bbbaaf5cdbe77",
-      "e5b45704e4b40e81758e922cd165c5f4493f7e212b1967348de49431a2c071a7",
-      "8df5da38336da2c4294c900c9ef248ac723afbd12c2a25b3f11764c37f0230b0",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "14c4e27f0099480efc1b90a773905701e2e77a633b50084cf08332c42615accd",
+      "14ca8b8a7acbe7ffdf9af40f9c03292910485167660d1559c9d23be10af7b648",
+      "d6245a0a3e5a138c783fc8a324232559f497f7619199c5e4e03581380e39fdaf",
+      "98eb47025c40dd0054ca50a59d8ded931c21aeac47b57d912641d0e2f6bc95e6",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "2649b30d3f24fc6459f0ead337aa58d6095bc928f6a994fb3124cb6827c4be1d",
-      "aa85c045d45fa564f0edbd2948352ccd41f7360a4d19aea5940b6768c4960963",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "e6961ab8aca601735b6c3622c724a9a3f5502cbfdd19d272266318f42e0600ec",
+      "d7d28f9ade0da8d293abdc7e16c4a712d85a0365e4722d0ebf478fde8632f27b",
+      "b9168363f42519f82893b052cd6ad1e40f7121157ea843014ebc94cdbaabea61",
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "fda4f2570b2a4e21eefdb4be47539f88fef7e45e9f9e7e17d3d26aebcf54d5ba",
-      "2139c8277b9684b49f39ac03f346b674df351830128b9833cccf74446684c061"
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "0f8875c50c02634a4ad87ac7cf3577e1c2656351b484fb3f7bfe845a028106b4",
+      "e1ea199ba16a78304b5f7efa43725a1cdcd3daff1f71dc472ab8177e6157bb43"
     ],
     "documents/family-insurance-other-basis/title": [
       "742ebafda7a6f0bb0412f24e8b4e7a229c10f46daa11568a45a6a758409b4d08"
@@ -264,18 +363,18 @@
       "6da63cee75bc25566643740d28c36dcf9ceb03d6e37bbc9ac5143aba011bfeda"
     ]
   },
-  "title": "Enrol a family member in compulsory health insurance",
+  "title": "Health insurance for a family member",
   "summary": "Check eligibility for cover through a family member, complete form M-DČ and submit it to ZZZS.",
   "steps": {
     "check-family-eligibility": {
       "title": "Check who can be enrolled",
       "summary": "Check the basis of insurance, family relationship and where the family member lives.",
-      "markdown": "## eligibility | Who submits the application?\n- The insurance holder (nosilec zavarovanja) submits the application. This is the insured person whose compulsory health insurance allows a family member to be covered.\n- You can enrol your spouse, unmarried partner, former spouse or partner receiving court-ordered maintenance from you, or your child. Check whether the family member has a basis for insurance that takes priority, such as employment.\n- For an immediate family member living in Slovenia, ZZZS requires permanent residence or temporary residence valid for at least three more months. Extended family members, such as a stepchild or grandchild, have additional conditions and need permanent residence in Slovenia for enrolment on the domestic basis.\n\n## eligibility | When can a child be insured through a parent?\n- If a child continues education after turning 18, cover on this basis may continue until the end of their education, up to the end of the school or academic year in which they turn 26.\n- If a child became completely and permanently unable to work by age 18 or by the end of regular education, ask ZZZS about the special basis, required evidence and whether the insurance holder needs to support the child financially.\n\n## warning | If the family member lives abroad\n- Before submitting the application, ask ZZZS to confirm the correct basis and evidence given the family member's country of residence and existing insurance. Also check if the member has temporary residence in Slovenia and permanent residence abroad."
+      "markdown": "## eligibility | Who submits the application?\n\n- The insurance holder (nosilec zavarovanja) submits the application.\n- This is the insured person whose compulsory health insurance allows a family member to be covered.\n- You can enrol your spouse, unmarried partner, former spouse or partner receiving court-ordered maintenance from you, or your child.\n- Check whether the family member has a basis for insurance that takes priority, such as employment.\n\n## eligibility | When does residence matter?\n\n- For an immediate family member living in Slovenia, ZZZS requires permanent residence or temporary residence valid for at least three more months.\n- Wider family members, such as stepchildren or grandchildren, must meet additional conditions.\n- For domestic registration, they must have permanent residence in Slovenia.\n\n## eligibility | When can a child be insured through a parent?\n\n- A child who continues education after turning 18 can stay insured until the end of their studies.\n- Cover ends at the latest at the end of the school or academic year in which the child turns 26.\n- A separate basis applies to total and permanent incapacity for work arising by age 18 or the end of regular education.\n- Ask ZZZS to confirm the basis, required evidence and maintenance condition.\n\n## warning | If the family member lives abroad\n\n- Before filing, ask ZZZS to confirm the insurance basis and evidence needed.\n- Give the family member’s country of residence and existing coverage.\n- Also check if the member has temporary residence in Slovenia and permanent residence abroad."
     },
     "prepare-family-evidence": {
       "title": "Gather evidence for your family relationship",
       "summary": "Check which evidence ZZZS can obtain itself and which declarations the family member needs to sign.",
-      "markdown": "## actions | For a spouse or partner\n- The spouse, unmarried partner or former spouse in the applicable category completes and signs Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi, the declaration about other grounds for insurance.\n- Enter Ime in priimek (given name and surname) and EMŠO (Slovenian personal identification number) of the person being enrolled. Telefonska številka and Elektronski naslov are optional. Tick DA or NE for each question. If the form asks for more information after a DA answer, enter the country or basis of the pension or insurance as requested. Enter Datum and sign in Podpis.\n- For an unmarried partnership, both partners complete Izjava o obstoju zunajzakonske skupnosti. Enter each partner's priimek in ime (surname and given name) and datum rojstva (date of birth). Add the Datum and sign in your respective fields. If the marriage is missing from the Slovenian civil register, prepare a marriage register extract. For a former spouse, attach the court decision awarding maintenance.\n\n## actions | For a child\n- Prepare a birth register extract if the birth is missing from the Slovenian civil register.\n- If the child attends school or university abroad after turning 18, attach a certificate for each school or academic year. If the child is already covered and turns 18, submit it within eight days of their birthday. Provide the next certificate before the previous one expires.\n- For a child placed with a family for adoption, attach the decision of the competent authority. If the application rests on permanent incapacity for work, prepare proof of total and permanent incapacity and when it arose. Check whether proof of financial support is required as well.\n\n## warning | What does ZZZS check and when is more evidence needed?\n- ZZZS checks registered residence, Slovenian civil records and schooling in Slovenia through official records when the data is available.\n- For permanent residence abroad, ask ZZZS which proof of insurance or lack of insurance to provide. Before paying to translate or legalise a foreign extract, ask what ZZZS requires for your document.",
+      "markdown": "## actions | Declaration on other insurance grounds\n\n- The spouse, cohabiting partner or eligible former spouse completes and signs the declaration.\n- Use Izjava o (ne)izpolnjevanju pogojev za zavarovanje po drugi podlagi.\n- Enter Ime in priimek (given name and surname) and EMŠO (Slovenian personal identification number) of the person being enrolled.\n- Telefonska številka and Elektronski naslov are optional.\n- Tick DA or NE for each question.\n- If the form asks for more information after a DA answer, enter the country or basis of the pension or insurance as requested.\n- Enter Datum and sign in Podpis.\n\n## actions | Evidence of partnership, marriage or maintenance\n\n- For a cohabiting partnership, complete Izjava o obstoju zunajzakonske skupnosti.\n- Enter priimek in ime and datum rojstva for both partners.\n- Enter the Datum and each sign your own field.\n- If the marriage is not recorded in the Slovenian civil register, prepare a marriage register extract.\n- For a former spouse, attach the court decision on maintenance.\n\n## actions | For a child — birth and education\n\n- Prepare a birth register extract if the birth is missing from the Slovenian civil register.\n- If the child attends school or university abroad after turning 18, attach a certificate for each school or academic year.\n- If the child is already covered and turns 18, submit it within eight days of their birthday.\n- Provide the next certificate before the previous one expires.\n\n## actions | For a child — adoption or incapacity for work\n\n- For a child placed with a family for adoption, attach the decision of the competent authority.\n- If the application rests on permanent incapacity for work, prepare proof of total and permanent incapacity and when it arose.\n- Check whether proof of financial support is required as well.\n\n## warning | What does ZZZS check and when is more evidence needed?\n\n- ZZZS checks registered residence and Slovenian civil records directly if those records are available.\n- ZZZS also checks schooling in Slovenia directly when the record is available.\n- For permanent residence abroad, ask ZZZS which proof of insurance or lack of insurance to provide.\n- Before paying to translate or legalise a foreign extract, ask what ZZZS requires for your document.",
       "conditions": {
         "family-insurance-other-basis": "Attach for a spouse, unmarried partner or former spouse in the applicable category.",
         "family-insurance-partnership": "Attach if enrolling an unmarried partner.",
@@ -291,17 +390,17 @@
     "complete-mdc-form": {
       "title": "Complete both parts of form M-DČ",
       "summary": "Complete Prijava and Potrdilo o prijavi. Choose the codes for the insurance basis and family relationship.",
-      "markdown": "## actions | Who fills in the form?\n- Download the M-DČ PDF and save it to your computer before filling it in. The insurance holder completes both pages, Prijava (application) and Potrdilo o prijavi (confirmation of enrolment). A single form can cover up to two family members.\n- 1 EMŠO, 2 Priimek and 3 Ime refer to the insurance holder. Enter their Slovenian personal identification number, surname and given name.\n- 4 EMŠO is the family member's Slovenian personal identification number. For basis 098 or 109, if the family member does not have an EMŠO, enter their date of birth in DDMMYYYY format.\n- Fill in 5 Državljanstvo only if the family member is not a Slovenian citizen. Enter the three-digit country code from the SURS classification or 999 for a stateless person. In 6 Priimek and 7 Ime, enter the family member's surname and given name.\n- For 8 Vrsta dogodka, enter 1 for registration. Leave 9 Vzrok odjave (reason for deregistration) blank.\n- 10 Datum dogodka is the start date of insurance. For a newborn, enter the date of birth. For an eligible spouse transferring from previous insurance, the instructions give the first day after the previous cover ends. If the date is unclear, check with ZZZS.\n\n## actions | How do you choose the codes and enter a foreign address?\n- 11 Podlaga za zavarovanje. Code 077 usually applies to a family member who lives in Slovenia and meets the conditions. Code 098 applies in eligible cases under the agreements with Bosnia and Herzegovina, Montenegro, North Macedonia and Serbia. Code 109 applies in eligible cases involving the EU, EEA or Switzerland.\n- For example, a spouse from Serbia living in Slovenia who meets the conditions usually enrols on basis 077. For a spouse living in Serbia, check whether they qualify for 098. If the member lives in Croatia, confirm the code with ZZZS, as its sources differ.\n- For 12 Sorodstvo, enter 1 for a spouse or partner in an eligible category or 2 for a child who is an immediate family member. Special codes are 3 for a parent, 4 for a child in the extended family, 5 for a child with a disability in the immediate family and 6 for a child with a disability in the extended family. Only 1, 2 and 5 are allowed under 098.\n- Leave 13 Potrdilo o šolanju do blank for a regular child enrolment, as shown in the ZZZS instructions. Attach the certificate of education abroad when required.\n- For 098 or 109, complete Stalno prebivališče v tujini (permanent residence abroad). For 14 Naselje, ulica, hišna številka, enter the locality, street and house number. For 15 Številka in kraj pošte, enter the postcode and postal town. For 16 Država, enter the three-digit country code. If both members have the same foreign address, enter it for the first member only.\n\n## actions | What do you fill in at the end?\n- Use Opombe for additional information. Enter the date you filled out the form in Datum izpolnitve prijave. The insurance holder signs both parts in Podpis nosilca zavarovanja. ZZZS completes Potrditev prejema prijave and Potrditev vpisa v evidenco.\n- The form also covers long-term care insurance (zavarovanje za dolgotrajno oskrbo) when the conditions are met. When an already insured child turns 18, ZZZS checks eligibility and enrols them on its own initiative if they qualify."
+      "markdown": "## actions | Who fills in the form?\n\n- Download the M-DČ PDF and save it to your computer before filling it in.\n- The insurance holder completes both pages, Prijava (application) and Potrdilo o prijavi (confirmation of enrolment).\n- A single form can cover up to two family members.\n\n## actions | M-DČ — insurance holder and family member\n\n- 1 EMŠO, 2 Priimek and 3 Ime refer to the insurance holder.\n- Enter their Slovenian personal identification number, surname and given name.\n- 4 EMŠO is the family member's Slovenian personal identification number.\n- For basis 098 or 109, if the family member does not have an EMŠO, enter their date of birth in DDMMYYYY format.\n- Fill in 5 Državljanstvo only if the family member is not a Slovenian citizen.\n- Enter the three-digit country code from the SURS classification or 999 for a stateless person.\n- In 6 Priimek and 7 Ime, enter the family member's surname and given name.\n\n## actions | M-DČ — type and date of registration\n\n- For 8 Vrsta dogodka, enter 1 for registration. Leave 9 Vzrok odjave (reason for deregistration) blank.\n- 10 Datum dogodka is the start date of insurance.\n- For a newborn, enter the date of birth.\n- For an eligible spouse transferring from previous insurance, the instructions give the first day after the previous cover ends.\n- If the date is unclear, check with ZZZS.\n\n## actions | 11 Podlaga za zavarovanje\n\n- Code 077 usually applies to a family member who lives in Slovenia and meets the conditions.\n- Code 098 applies in eligible cases under the agreements with Bosnia and Herzegovina, Montenegro, North Macedonia and Serbia.\n- Code 109 applies in eligible cases involving the EU, EEA or Switzerland.\n\n## actions | Examples for Serbia and Croatia\n\n- Code 077 usually applies to a spouse from Serbia who lives in Slovenia and meets the requirements.\n- For a spouse living in Serbia, check the conditions for code 098.\n- If the family member lives in Croatia, ask ZZZS which code to use. Its guidance differs between sources.\n\n## actions | 12 Sorodstvo / 13 Potrdilo o šolanju do\n\n- For 12 Sorodstvo, enter 1 for a spouse or partner in an eligible category or 2 for a child who is an immediate family member.\n- Code 3 is for a parent and 4 for a child in the wider family category.\n- For a child with a disability, use 5 for immediate family or 6 for wider family.\n- Only 1, 2 and 5 are allowed under 098.\n- Leave 13 Potrdilo o šolanju do blank for a regular child enrolment, as shown in the ZZZS instructions.\n- Attach the certificate of education abroad when required.\n\n## actions | Stalno prebivališče v tujini\n\n- For code 098 or 109, complete Stalno prebivališče v tujini.\n- In 14 Naselje, ulica, hišna številka, enter the locality, street and house number.\n- In 15 Številka in kraj pošte, enter the postcode and town.\n- In 16 Država, enter the three-digit code of the country of residence.\n- If both family members have the same address abroad, enter it only for the first.\n\n## actions | What do you fill in at the end?\n\n- Use Opombe for additional information.\n- Enter the date you filled out the form in Datum izpolnitve prijave.\n- The insurance holder signs both parts in Podpis nosilca zavarovanja.\n- ZZZS completes Potrditev prejema prijave and Potrditev vpisa v evidenco.\n- The form also covers long-term care insurance (zavarovanje za dolgotrajno oskrbo) when the conditions are met.\n- When an already insured child turns 18, ZZZS checks eligibility and enrols them on its own initiative if they qualify."
     },
     "submit-family-insurance": {
       "title": "Submit the application to ZZZS",
       "summary": "Submit both signed parts of form M-DČ and the applicable supporting documents to a ZZZS regional unit or branch.",
-      "markdown": "## deadline | When should you apply?\n- Apply within eight days of meeting the conditions for insurance. Register a newborn as soon as possible and no later than 60 days after birth.\n\n## location | How do you submit the application?\n- Submit both parts of M-DČ and the applicable attachments in person or by post to a ZZZS regional unit (območna enota) or branch (izpostava). The insurance holder signs both paper pages by hand. The family member signs their own declaration, and both partners sign the unmarried partnership declaration.\n- To submit by email, sign the PDF with a qualified digital signature. Each signatory uses their own qualified digital certificate to sign the document they are responsible for. Email the signed files and attachments to the official address of the chosen unit or branch.\n- Optionally include a phone number in case ZZZS needs further information."
+      "markdown": "## deadline | When should you apply?\n\n- Apply within eight days of meeting the conditions for insurance.\n- Register a newborn as soon as possible and no later than 60 days after birth.\n\n## location | How do you submit on paper?\n\n- Submit both parts of M-DČ and the applicable attachments in person or by post to a ZZZS regional unit (območna enota) or branch (izpostava).\n- The insurance holder signs both paper pages by hand.\n- The family member signs their own declaration, and both partners sign the unmarried partnership declaration.\n\n## location | How do you submit by email?\n\n- To submit by email, sign the PDF with a qualified digital signature.\n- Each signatory uses their own qualified digital certificate to sign the document they are responsible for.\n- Email the signed files and attachments to the official address of the chosen unit or branch.\n- Optionally include a phone number in case ZZZS needs further information."
     },
     "verify-family-insurance": {
       "title": "Wait for confirmation and check insurance status",
       "summary": "Check the confirmation and the family member's insurance status. Report changes if the circumstances change.",
-      "markdown": "## result | What do you receive after applying?\n- ZZZS keeps Prijava and posts confirmation of enrolment to the insurance holder. Check the family member's details and the enrolment date on the confirmation.\n- Use the registered member's ZZZS number on the Status zavarovanja page to check their insurance status. If you do not yet have the number or the confirmation, ask the ZZZS unit processing the application.\n\n## fees | Is there a contribution to pay?\n- ZZZS usually sends the insured spouse or partner a monthly payment slip for the compulsory health contribution (OZP). Children covered as family members are exempt from OZP. Ask ZZZS what applies in your case and check the current amount if you are liable to pay.\n\n## deadline | What if circumstances change?\n- The insurance holder reports a change or deregistration to ZZZS within eight days of the change in details or the end of eligibility. For example, report it if the member gains a basis of insurance that takes priority through employment or no longer qualifies as a family member."
+      "markdown": "## result | What do you receive after applying?\n\n- ZZZS keeps Prijava and posts confirmation of enrolment to the insurance holder.\n- Check the family member's details and the enrolment date on the confirmation.\n- Use the registered member's ZZZS number on the Status zavarovanja page to check their insurance status.\n- If you do not yet have the number or the confirmation, ask the ZZZS unit processing the application.\n\n## fees | Is there a contribution to pay?\n\n- ZZZS usually sends the insured spouse or partner a monthly payment slip for the compulsory health contribution (OZP).\n- Children covered as family members are exempt from OZP.\n- Ask ZZZS what applies in your case and check the current amount if you are liable to pay.\n\n## deadline | What if circumstances change?\n\n- The insurance holder reports a change or deregistration to ZZZS within eight days of the change in details or the end of eligibility.\n- For example, report it if the member gains a basis of insurance that takes priority through employment or no longer qualifies as a family member."
     }
   },
   "documents": {
